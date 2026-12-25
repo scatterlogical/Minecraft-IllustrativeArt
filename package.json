@@ -1,0 +1,11 @@
+{
+  "name": "minecraft-illustrative-art",
+  "private": true,
+  "scripts": {
+    "example": "node aethernaut.cjs && node render.cjs Aethernaut classic 512 out/Normal.svg out/Talking.svg"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "sharp": "0.35.6"
+  }
+}

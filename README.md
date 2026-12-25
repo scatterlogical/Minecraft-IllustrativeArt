@@ -35,3 +35,19 @@ Check the result in your game with your renderer, shaders, equipment and skin la
 Import the example's Normal and Talking PNG files separately in the Avatar Editor. Choose Wide
 (Classic). Keep the SVG files for editing. Speech switching requires Plasmo Voice.
 See [DynamicSkins](https://modrinth.com/mod/dynamicskins) for installation details.
+
+## Reference skins
+
+| Skin | Arms | Normal | Talking |
+| --- | --- | --- | --- |
+| [Aethernaut](Aethernaut/) | Classic | [PNG](Aethernaut/Aethernaut-Normal-512.png) | [PNG](Aethernaut/Aethernaut-Talking-512.png) |
+| [Rumi](Rumi/) | Slim | [PNG](Rumi/Rumi-512.png) | [PNG](Rumi/Rumi-Talking-512.png) |
+
+![Aethernaut three-view preview](Aethernaut/Aethernaut-Normal-512-Preview.png)
+
+Edit the Aethernaut generator to change both expressions together. To make direct SVG edits,
+copy the reference files and pass your copies to the renderer. To reproduce the Rumi pair use
+
+```sh
+node render.cjs Rumi slim 512 Rumi/Rumi.svg Rumi/Rumi-Talking.svg
+```
