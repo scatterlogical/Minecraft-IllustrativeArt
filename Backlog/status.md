@@ -147,3 +147,17 @@ The per-mod archives were checked against the combined build at both sizes.
 | [wave6d](wave6d.csv) | 10 | 410 | 0 | 194 | 352 | 58 |
 | [wave6e](wave6e.csv) | 2 | 422 | 0 | 102 | 422 | 0 |
 | [wave6f](wave6f.csv) | 4 | 268 | 0 | 88 | 268 | 0 |
+
+Wave 6 adds 2535 illustrated paths across 23 mods. Of the 3990 candidates, 1455 retain their original
+resources pending review. The queue now contains 9319 candidates across 74 namespaces, excluding review work.
+The new images alone total 158.44 MiB at 128x and 39.61 MiB at 64x as raw RGBA before mipmaps or compression.
+These figures do not measure client VRAM usage.
+
+The master build produced 239 packs and 41005 PNG paths per size. All 46 Wave 6 standalone archives
+matched their batch and master copies byte for byte. Both combined builds preserved the assets of the
+individual packs and the 922 atlas source entries.
+
+Of 2535 new paths, 2476 matched the captured frame count and aspect ratio. The 59 unobserved paths
+include all 30 Dash Panels textures, all 27 Let It Walk textures and the Incognito and Suffocation icons.
+Client checks should cover those first, then Railcraft gauge joins, Just Dire Things canister layers,
+Create control surfaces and the transitions between illustrated machine faces and original active animations.
