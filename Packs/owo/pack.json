@@ -1,0 +1,14 @@
+{
+  "namespace": "owo",
+  "version": "0.12.15.6-beta.1+1.21",
+  "native": {},
+  "review": {
+    "gui/buttons": "Check source layout, scaling or renderer use",
+    "gui/dropdown_icons": "Check source layout, scaling or renderer use",
+    "gui/icons": "Check source layout, scaling or renderer use",
+    "gui/scrollbar": "Check source layout, scaling or renderer use",
+    "gui/slim_slider": "Check source layout, scaling or renderer use",
+    "gui/smol_checkbox": "Check source layout, scaling or renderer use",
+    "gui/tabs": "Check source layout, scaling or renderer use"
+  }
+}

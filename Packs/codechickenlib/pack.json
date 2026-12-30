@@ -1,0 +1,26 @@
+{
+  "namespace": "codechickenlib",
+  "version": "4.6.1.529",
+  "native": {},
+  "review": {
+    "gui/cursors/drag": "Check source layout, scaling or renderer use",
+    "gui/cursors/resize_diag_tlbr": "Check source layout, scaling or renderer use",
+    "gui/cursors/resize_diag_trbl": "Check source layout, scaling or renderer use",
+    "gui/cursors/resize_h": "Check source layout, scaling or renderer use",
+    "gui/cursors/resize_v": "Check source layout, scaling or renderer use",
+    "gui/dynamic/button_borderless": "Check source layout, scaling or renderer use",
+    "gui/dynamic/button_borderless_pressed": "Check source layout, scaling or renderer use",
+    "gui/dynamic/button_highlight": "Check source layout, scaling or renderer use",
+    "gui/dynamic/button_highlight_borderless": "Check source layout, scaling or renderer use",
+    "gui/dynamic/button_highlight_pressed": "Check source layout, scaling or renderer use",
+    "gui/dynamic/button_pressed": "Check source layout, scaling or renderer use",
+    "gui/dynamic/button_vanilla": "Check source layout, scaling or renderer use",
+    "gui/dynamic/button_vanilla_disabled": "Check source layout, scaling or renderer use",
+    "gui/dynamic/gui_borderless": "Check source layout, scaling or renderer use",
+    "gui/dynamic/gui_vanilla": "Check source layout, scaling or renderer use",
+    "gui/widgets/energy_empty": "Check source layout, scaling or renderer use",
+    "gui/widgets/energy_full": "Check source layout, scaling or renderer use",
+    "gui/widgets/progress_arrow_empty": "Check source layout, scaling or renderer use",
+    "gui/widgets/progress_arrow_full": "Check source layout, scaling or renderer use"
+  }
+}

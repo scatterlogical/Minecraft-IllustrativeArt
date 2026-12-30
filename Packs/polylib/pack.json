@@ -1,0 +1,32 @@
+{
+  "namespace": "polylib",
+  "version": "2100.1.0-build.183",
+  "native": {
+    "creeperhost": "Preserve original identity or technical resource",
+    "minetogether": "Preserve original identity or technical resource"
+  },
+  "review": {
+    "gui/cursors/drag": "Check source layout, scaling or renderer use",
+    "gui/cursors/resize_diag_tlbr": "Check source layout, scaling or renderer use",
+    "gui/cursors/resize_diag_trbl": "Check source layout, scaling or renderer use",
+    "gui/cursors/resize_h": "Check source layout, scaling or renderer use",
+    "gui/cursors/resize_v": "Check source layout, scaling or renderer use",
+    "gui/dynamic/button_borderless": "Check source layout, scaling or renderer use",
+    "gui/dynamic/button_borderless_pressed": "Check source layout, scaling or renderer use",
+    "gui/dynamic/button_highlight": "Check source layout, scaling or renderer use",
+    "gui/dynamic/button_highlight_borderless": "Check source layout, scaling or renderer use",
+    "gui/dynamic/button_highlight_pressed": "Check source layout, scaling or renderer use",
+    "gui/dynamic/button_pressed": "Check source layout, scaling or renderer use",
+    "gui/dynamic/button_vanilla": "Check source layout, scaling or renderer use",
+    "gui/dynamic/button_vanilla_disabled": "Check source layout, scaling or renderer use",
+    "gui/dynamic/gui_borderless": "Check source layout, scaling or renderer use",
+    "gui/dynamic/gui_vanilla": "Check source layout, scaling or renderer use",
+    "gui/widgets/energy_empty": "Check source layout, scaling or renderer use",
+    "gui/widgets/energy_full": "Check source layout, scaling or renderer use",
+    "gui/widgets/progress_arrow_empty": "Check source layout, scaling or renderer use",
+    "gui/widgets/progress_arrow_full": "Check source layout, scaling or renderer use",
+    "gui/widgets/tank_window": "Check source layout, scaling or renderer use",
+    "gui_sheet": "Check source layout, scaling or renderer use",
+    "toast": "Check source layout, scaling or renderer use"
+  }
+}

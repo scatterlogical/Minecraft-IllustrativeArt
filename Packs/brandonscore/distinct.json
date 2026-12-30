@@ -1,0 +1,18 @@
+[
+  [
+    "gui/dark/button",
+    "gui/dark/button_disabled"
+  ],
+  [
+    "gui/dark/global_icon",
+    "gui/dark/global_icon_inactive"
+  ],
+  [
+    "gui/light/button",
+    "gui/light/button_disabled"
+  ],
+  [
+    "gui/light/global_icon",
+    "gui/light/global_icon_inactive"
+  ]
+]
