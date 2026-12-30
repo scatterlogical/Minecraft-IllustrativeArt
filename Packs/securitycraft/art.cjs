@@ -34,7 +34,7 @@ module.exports=kit=>{
    if(has('door'))return plate(s,29,5,70,118)+plate(d,36,15,56,99)+
     place(40,26,48,has('scanner')?f.eye(t):has('keypad')?pad(l):lock(s,j))
    if(has('mask'))return f.eye(d)
-   if(has('holder'))return (has('full')?rot(12,card(b,3)):'')+plate(h,7,52,114,59,8)+gem(b,64,80,.6)
+   if(has('holder'))return (has('full')?small(rot(12,card(b,3)),105):'')+plate(h,7,52,114,59,8)+gem(b,64,80,.6)
    if(has('keycard'))return card([d,s,t,l,b,v][index],index)
    if(has('keypad'))return pad(l)
    if(has('tune'))return plate(d,26,6,76,116)+plate(t,33,13,62,56)+place(38,16,51,rune(q,'music'))+gem(s,64,93,1)

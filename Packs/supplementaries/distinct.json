@@ -270,5 +270,11 @@
     "block/way_signs/way_sign_oak",
     "block/way_signs/way_sign_spruce",
     "block/way_signs/way_sign_warped"
+  ],
+  [
+    "block/turn_table_side_left",
+    "block/turn_table_side_left_on",
+    "block/turn_table_side_right",
+    "block/turn_table_side_right_on"
   ]
 ]

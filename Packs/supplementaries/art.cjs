@@ -87,14 +87,15 @@ module.exports=kit=>{
   if(has('bell')&&!has('bellows'))return item?bell(has('cracked')?o:b):top?port(b):bottom?port(d,b):
    f.strip(on?a:has('cracked')?o:b,true)
   if(has('goblet'))return plate(b,57,53,14,56)+plate(b,33,103,62,15)+path(has('silver')?s:b,3,'M17 12H111L90 69H39Z',5)
-  if(has('faucet'))return line(s,'M23 115V33Q23 12 57 15H82Q107 16 106 51',20)+plate(b,87,46,34,16)
+  if(has('faucet'))return line(s,'M23 110V33Q23 12 57 15H82Q107 16 106 51',20)+plate(b,87,46,34,16)
   if(has('wind_vane'))return plate(s,58,11,12,109)+arrows(b)
   if(has('crank'))return item?f.wrench(o):has('base')?port(h,b):f.pipe(h,s)
-  if(has('basket'))return has('cloth')?f.cushion(j):item?f.bag(h,!has('open')):f.boards(top?b:bottom?h:o)
+  if(has('basket'))return has('cloth')?small(f.cushion(j),item?96:128):
+   item?f.bag(h,!has('open')):f.boards(top?b:bottom?h:o)
   if(has('fire_pit'))return item?f.place(22,4,84,f.fire(a))+plate(d,10,86,108,24):side?f.strip(d):port(d,top?h:d)
   if(has('flower_box'))return item?small(f.sprig(l,j),93)+plate(h,10,78,108,37):top?slab(h):f.boards(h)
   if(has('shelf'))return item?f.board(h,5,39,118,39):f.boards(h,3)
-  if(has('pignata'))return item?f.box(m):repeat(5,i=>plate([j,b,t,l,m][i],0,26*i,128,26))
+  if(has('pignata'))return item?f.box(m):fill(m,2)+repeat(5,i=>plate([j,b,t,l,m][i],0,26*i,128,26))
   if(item||key.startsWith('mob_effect')){
    if(has('altimeter'))return f.dial(s,-18)
    if(has('dagger'))return f.tool(c,'dagger')
@@ -125,7 +126,7 @@ module.exports=kit=>{
    if(has('lumisene'))return has('bucket')?f.bucket(s,t):f.flask(t)
    if(has('lantern'))return lantern(s)
    if(has('disc'))return f.disc(t)
-   if(has('party_hat'))return path(has('christmas')?j:v,3,'M15 111L64 14 111 111Z',5)+gem(q,64,18,.96)+
+   if(has('party_hat'))return path(has('christmas')?j:v,3,'M15 111L64 14 111 111Z',5)+gem(q,64,22,.87)+
     repeat(3,i=>plate(b,50-i*10,46+i*24,28+i*20,9))
    if(has('quiver'))return f.bag(h,true)+repeat(3,i=>place(24+i*26,1,30,rune(q,'up')))
    if(n==='rope')return f.spool(h)
@@ -168,7 +169,7 @@ module.exports=kit=>{
   if(has('feather')||has('fodder'))return f.pave(has('feather')?q:b,'basket_weave_paving')
   if(has('post')||has('stand'))return f.strip(h,true)
   if(has('bars')||has('gate'))return f.grille(trim,true)+plate(trim,0,top?12:100,128,16)
-  if(has('urn'))return top?port(c):f.strip(c,true)+plate(b,0,24,128,12)
+  if(n.startsWith('urn_')||has('golden_urn'))return top?port(c):f.strip(c,true)+plate(b,0,24,128,12)
   if(has('grouper')||has('relayer')||has('laser')){
    const active=on?j:has('semi')?a:d
    if(has('laser'))return bottom?slab(d):f.switcher(side?s:b,active)

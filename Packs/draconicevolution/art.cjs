@@ -15,8 +15,8 @@ module.exports=kit=>{
   if(has('chaos_crystal'))return f.jewel(d)+small(f.spark(j),59)
   if(item){
    if(has('dislocator'))return f.medallion(has('advanced')?b:has('un_bound')?s:has('bound')?t:v,rune(q,'portal'))
-   if(has('magnet'))return line(has('advanced')?a:v,'M28 15V78Q64 143 100 78V15',24)+
-    repeat(2,i=>plate(s,14+72*i,6,28,27))
+   if(has('magnet'))return line(has('advanced')?a:v,'M28 19V78Q64 139 100 78V19',24)+
+    repeat(2,i=>plate(s,14+72*i,9,28,27))
    if(has('exchanger'))return f.wand(v,rune(b,'twin'))
    if(has('spawner'))return f.box(m)+small(f.eye(v),58)
    if(has('binder'))return f.wand(b,f.link(v))

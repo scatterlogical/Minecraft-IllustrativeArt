@@ -38,6 +38,8 @@ module.exports=kit=>{
     (lit||has('layer')?bulbs(mix,has('large')?1.35:1):has('holly')?spin(4,gem(j,36,30,.65)):'')
   }
   if(has('bow')&&!has('bowl'))return bow(ink)
+  if(has('berry_string'))return small(line(h,'M11 27Q49 136 117 29',4)+
+   repeat(7,i=>gem(j,13+i*17,35+45*Math.sin(i*Math.PI/6),.75)),111)
   if(has('garland')||has('layer')||has('berry_string')){
    const angle=has('diag')?45:has('vert')?90:0
    const trim=repeat(7,i=>leaf(pine,i*19,66,36,.75)+leaf(l,i*19,61,121,.61))
@@ -49,7 +51,8 @@ module.exports=kit=>{
    const phase=Number(n.match(/multi_?(\d)/)?.[1]||0)
    const wire=plate(has('white')?q:pine,0,29,128,has('mini')?5:10)
    const group=wire+(has('wire')?'':bulbs(mix,has('mini')?.65:has('icicle')?1.3:1,phase,ink))
-   if(item)return rot(-24,small(group,94)+place(17,49,94,group)+(has('twinkling')?f.spark(b,87,25,.65):''))
+   if(item&&has('bulbs'))return rot(-15,small(group,106))
+   if(item)return rot(-24,small(group,94)+place(17,49,94,group)+(has('twinkling')?f.spark(b,80,35,.59):''))
    return rot(has('vertical')?90:has('diag')?45:has('top')?180:0,group)
   }
   if(has('ornament'))return plate(b,51,8,26,24)+round(has('metal')?s:ink,64,72,1.04)+small(rune(q,'frost'),59)
@@ -66,8 +69,8 @@ module.exports=kit=>{
    spin(3,gem(has('white')?q:j,64,92,.77)))
   if(has('gingerbread_cookie'))return cookie('M47 40L39 20 54 6H75L87 23 79 40 117 37 121 56 84 69 103 108 80 119 '+
    '63 92 46 119 24 107 40 68 8 58 10 36Z')
-  if(has('candy_cane'))return rot(24,line(q,'M45 118V35Q45 1 77 9Q108 16 96 45',20)+
-   repeat(4,i=>line(j,'M38 '+(38+i*22)+'l15 -7',6)))
+  if(has('candy_cane'))return small(rot(24,line(q,'M45 118V35Q45 1 77 9Q108 16 96 45',20)+
+   repeat(4,i=>line(j,'M38 '+(38+i*22)+'l15 -7',6))),103)
   if(has('star'))return rune(b,'star')
   if(has('dreidel'))return f.strip(ink,true)
   if(folder('dreidel'))return f.boards(h)+small(rune(q,{share:'twin',all:'yes',none:'no',half:'down'}[n]))
@@ -75,17 +78,23 @@ module.exports=kit=>{
   if(has('log'))return (has('inside')?slab(h):f.strip(h,true))+small(f.fire(has('burning')?a:d))
   if(has('disc'))return f.disc(index===1?j:pine)
   if(has('manual'))return f.book(j)+small(rune(q,'frost'),47)
-  if(has('template'))return f.seal(d,f.jewel(t))
-  if(has('seeds')||has('ground'))return f.dust(has('mint')?l:o)
+  if(has('template'))return f.seal(d,f.jewel(has('diamond')?t:s))
+  if(has('ground'))return f.dust(b)
+  if(has('seeds'))return f.dust(has('mint')?l:o)
   if(has('holly')||has('greenery')||has('poinsettia'))return small(f.sprig(pine,j),109)
   if(has('leaf'))return leaf(t,41,108,28,2.32)
   if(has('bottle')||has('extract'))return f.flask(has('extract')?j:t)
   if(has('mint_cocoa')||has('cocoa')||has('beer')||has('nog')||has('mug')||has('cider')){
    return mug(has('mint')?t:has('cocoa')?h:has('nog')?q:has('cider')?o:has('glass')?e:ink)
   }
-  if(folder('pie')||has('cake')||has('pie')||has('pudding')||has('gingerbread')){
+  if(has('gingerbread_dough'))return plate(o,12,32,103,67,17)+gem(b,51,53,.6)+gem(h,89,67,.64)
+  if(has('rugelach'))return rot(-24,path(o,3,'M7 44L36 22 114 42 96 99 31 88Z',5)+
+   repeat(3,i=>plate(b,30+23*i,33+i*3,12,58,4)))
+  if(has('latke'))return round(b,64,64,1.06)+spin(7,line(o,'M55 23L73 33',4))
+  if(has('gingerbread'))return f.pave(o,index===1?'square_paving':index===2?'running_bond':'flagstone')
+  if(folder('pie')||has('cake')||has('pie')||has('pudding')){
    if(item)return f.box(has('pie')?a:h)+plate(q,28,33,72,17)+gem(j,65,26,.73)
-   return fill(has('pudding')?h:o,3)+repeat(14,i=>gem(has('fruit')?j:b,9+i*37%111,10+i*21%106,.42))+
+   return fill(has('pudding')?h:has('pumpkin')?a:o,3)+repeat(14,i=>gem(has('fruit')?j:b,9+i*37%111,10+i*21%106,.42))+
     (has('side')?plate(q,0,0,128,36):has('top')?f.frame(q):'')
   }
   if(has('ham')||has('dinner'))return rot(38,plate(q,53,6,22,108)+round(has('cooked')?h:has('ham')?m:o,64,54,1))

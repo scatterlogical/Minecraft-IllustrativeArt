@@ -48,7 +48,7 @@ module.exports=kit=>{
     'square_paving':'running_bond')
    if(has('polished'))return slab(c)
    if(has('chorus'))return has('stem')?f.strip(c,true):f.draw(key,c,s)
-   if(has('azure'))return f.ashlar(c,0,0,128,128)
+   if(has('azure'))return fill(c,1)+f.ashlar(c,0,0,128,128)
    if(has('respawner'))return f.control(d,f.skull(j))
    if(has('anvil'))return f.press(d,true)
    if(has('statue'))return rune(q,'life')

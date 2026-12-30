@@ -84,5 +84,17 @@
     "block/lights/icicle_bulbs_red",
     "block/lights/icicle_bulbs_white",
     "block/lights/icicle_bulbs_yellow"
+  ],
+  [
+    "item/iron_upgrade_smithing_template",
+    "item/diamond_upgrade_smithing_template"
+  ],
+  [
+    "item/gingerbread_dough",
+    "item/cookie_dough",
+    "item/latke",
+    "item/rugelach",
+    "item/sweet_potato",
+    "item/fruitcake"
   ]
 ]
