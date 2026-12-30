@@ -51,17 +51,15 @@
     "h": 256,
     "scale": 2,
     "parts": [
-      ["panel:steel", 0, 0, 150, 150],
-      ["panel:red", 0, 150, 27, 104],
-      ["meter:red", 4, 154, 19, 96],
-      ["panel:paper", 150, 0, 18, 18],
-      ["strip:paper", 150, 24, 21, 3],
-      ["strip:paper", 150, 39, 22, 4],
-      ["strip:paper", 0, 254, 14, 2],
+      ["panel:off", 0, 0, 150, 150],
+      ["slots", 150, 0, 18, 18],
+      ["progress:right", 150, 18, 22, 15],
+      ["progress:rightHot", 150, 34, 22, 10],
+      ["dual:red", 0, 150, 27, 105],
+      ["tank:light", 27, 150, 15, 67],
       ["bar:orange", 28, 217, 3, 13],
       ["bar:orange", 38, 217, 3, 13],
-      ["bar:orange", 33, 219, 3, 11],
-      ["slots", 150, 0, 18, 18]
+      ["bar:orange", 33, 219, 3, 11]
     ]
   },
   "gui/industrial_manager0": {

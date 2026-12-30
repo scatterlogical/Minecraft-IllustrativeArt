@@ -1,0 +1,90 @@
+{
+  "filter_screen": {
+    "w": 224,
+    "h": 206,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 224, 115],
+      ["panel:paper", 24, 111, 176, 95],
+      ["slots", 7, 89, 162, 18],
+      ["slots", 31, 123, 162, 54],
+      ["slots", 31, 181, 162, 18]
+    ]
+  },
+  "arrow_buttons": {
+    "w": 34,
+    "h": 33,
+    "scale": 4,
+    "parts": [
+      ["up:steel", 1, 1, 15, 9],
+      ["down:steel", 18, 1, 15, 9],
+      ["up:hot", 1, 12, 15, 9],
+      ["down:hot", 18, 12, 15, 9],
+      ["up:off", 1, 23, 15, 9],
+      ["down:off", 18, 23, 15, 9]
+    ]
+  },
+  "blacklist_button": {
+    "w": 40,
+    "h": 60,
+    "scale": 4,
+    "parts": [
+      ["panel:steel", 0, 0, 20, 20],
+      ["strip:white", 4, 6, 12, 8],
+      ["panel:steel", 20, 0, 20, 20],
+      ["strip:black", 24, 6, 12, 8],
+      ["panel:light", 0, 20, 20, 20],
+      ["strip:white", 4, 26, 12, 8],
+      ["panel:light", 20, 20, 20, 20],
+      ["strip:black", 24, 26, 12, 8],
+      ["panel:dark", 0, 40, 20, 20],
+      ["strip:white", 4, 46, 12, 8],
+      ["panel:dark", 20, 40, 20, 20],
+      ["strip:black", 24, 46, 12, 8]
+    ]
+  },
+  "durability_button": {
+    "w": 40,
+    "h": 60,
+    "scale": 4,
+    "parts": [
+      ["panel:steel", 0, 0, 20, 20],
+      ["sword:bright", 1, 1, 18, 18],
+      ["bar:green", 4, 16, 12, 3],
+      ["panel:steel", 20, 0, 20, 20],
+      ["sword:off", 21, 1, 18, 18],
+      ["bar:off", 24, 16, 12, 3],
+      ["panel:light", 0, 20, 20, 20],
+      ["sword:bright", 1, 21, 18, 18],
+      ["bar:green", 4, 36, 12, 3],
+      ["panel:light", 20, 20, 20, 20],
+      ["sword:off", 21, 21, 18, 18],
+      ["bar:off", 24, 36, 12, 3],
+      ["panel:dark", 0, 40, 20, 20],
+      ["sword:bright", 1, 41, 18, 18],
+      ["bar:green", 4, 56, 12, 3],
+      ["panel:dark", 20, 40, 20, 20],
+      ["sword:off", 21, 41, 18, 18],
+      ["bar:off", 24, 56, 12, 3]
+    ]
+  },
+  "visualize_button": {
+    "w": 40,
+    "h": 60,
+    "scale": 4,
+    "parts": [
+      ["panel:steel", 0, 0, 20, 20],
+      ["box:gold", 1, 1, 18, 18],
+      ["panel:steel", 20, 0, 20, 20],
+      ["box:off", 21, 1, 18, 18],
+      ["panel:light", 0, 20, 20, 20],
+      ["box:gold", 1, 21, 18, 18],
+      ["panel:light", 20, 20, 20, 20],
+      ["box:off", 21, 21, 18, 18],
+      ["panel:dark", 0, 40, 20, 20],
+      ["box:gold", 1, 41, 18, 18],
+      ["panel:dark", 20, 40, 20, 20],
+      ["box:off", 21, 41, 18, 18]
+    ]
+  }
+}

@@ -1,10 +1,11 @@
 // Native UV coordinates are independent of raster density. Each stamp draws within its assigned cell.
-const {ink,box,group,trace,palette,shine,dim,on,scale,rot,repeat,fill,alpha,ring,dot,path,full,
+const {ink,box,group,trace,palette,blend,shine,dim,on,scale,rot,repeat,fill,alpha,ring,dot,path,full,
   stone,well,strip,frame,stud,pin,spark}=require('./enamel.cjs')
 const {button,icon}=require('./signs.cjs')
 const illustration=require('./illustrations.cjs')
 const patterns=require('./patterns.cjs')
 const panelArt=require('./panel_art.cjs')
+const viewCamera=require('./view_camera.cjs')
 function widget(type,w,h,key){
   const [name,state]=type.split(':'),c=palette(state)
   const local=body=>full(w,h,body)
@@ -14,6 +15,12 @@ function widget(type,w,h,key){
   const panel=panelArt(name,state,c,w,h,key)
   if(panel!==null)return panel
   switch(name){
+    case 'viewCamera':return viewCamera(state,palette('light'),w,h)
+    case 'response':{
+      const term=state==='incremental'?'M12 4H3L9 12L3 20H12':'M6 4L3 20M12 10L5 15L10 20'
+      const expression=term+'M15 12L21 20M15 20L21 12'
+      return local(path(expression,ink,4.5)+path(expression,palette('white'),2.6))
+    }
     case 'slots':{
       const cell=well(18,18,'#877d81')
       return repeat(h/18,j=>repeat(w/18,i=>on(i*18,j*18,cell)))
@@ -27,6 +34,17 @@ function widget(type,w,h,key){
     case 'bar':case 'strip':case 'chalk':return strip(w,h,swatch)
     case 'spark':return local(spark(c))
     case 'slider':return strip(w,h,'#80604a')+on(w*.68,0,strip(w*.14,h,'#fff5e2'))
+    case 'tintline':return repeat(w,i=>box(i,0,1,h,blend('#161421',c,i/(w-1))))
+    case 'volumeRange':return alpha(.5,repeat(w,i=>box(i,0,1,h,blend('#f3241d','#46e531',i/(w-1)))))
+    case 'altarMatrix':return repeat(11,j=>repeat(11,i=>on(i*8,j*8,well(8,8,'#211f2c'))))
+    case 'factor':{
+      const numeral={2:'M4 1H6V3H4V5H6',3:'M4 1H6V5H4M4 3H6',8:'M4 1H6V5H4ZM4 3H6'}
+      const operator=state.startsWith('by')?path('M.5 2L2.5 4M2.5 2L.5 4',ink):
+        path('M.5 3H2.5',ink)+dot(1.5,1.3,.55,ink)+dot(1.5,4.7,.55,ink)
+      return scale(w/7,h/6,operator+path(numeral[state.at(-1)],ink))
+    }
+    case 'cycleTrade':return local(trace('M2 4L6 7Q16-2 22 10Q26 17 17 22L14 18Q22 10 12 9L10 10L13 13H2Z',
+      dim(c),1.5,c)+fill('M3 7L6 9Q13 1 20 10Q13 4 7 11H3Z',shine(c)))
     case 'thumbtack':return local(pin(c))
     case 'star':return local(spark(c))
     case 'ribbon':{

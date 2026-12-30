@@ -97,7 +97,12 @@ module.exports=(key,[width,height])=>{
    return square(rune(t,has('left')?'back':'arrow'))
   }
   if(/dye_color|conduit_icon|machine_state|smelter|glass_|damage_filter/.test(key))return square(mechanism(key,name))
-  if(has('energy_bar'))return track(has('error')?j:b)
+  if(has('energy_bar')){
+   const broken=has('error'),tint=broken?b:t
+   const ticks=repeat(13,i=>alpha(.25,fill(d,1,2,hgt*(i+1)/14,w-4,1.5)))
+   const warning=plate(b,0,0,w,hgt*8/52,2)+place(w*.30,1,w*.4,icon('priority',d))
+   return track(tint)+ticks+(broken?warning:'')
+  }
   if(has('crosshair_wand'))return has('full')?square(rune(v,'spark')):track(v)
   if(has('/icon/'))return square(({aureal:rune(b,'spark'),souls:rune(t,'fire'),
    blood:rune(j,'water'),experience:rune(l,'gem')})[name])

@@ -13,6 +13,8 @@
     "scale": 2,
     "parts": [
       ["panel:paper", 0, 0, 183, 202],
+      ["bar:steel", 90, 2, 2, 160],
+      ["bar:steel", 2, 161, 179, 2],
       ["slots", 36, 89, 18, 18],
       ["slots", 125, 89, 18, 18]
     ]
@@ -71,14 +73,21 @@
     "scale": 2,
     "parts": [
       ["panel:paper", 0, 0, 176, 212],
-      ["meter", 12, 18, 18, 66],
-      ["well", 32, 18, 84, 66],
-      ["border", 94, 87, 78, 39],
-      ["panel:paper", 176, 0, 48, 30],
+      ["well", 12, 18, 18, 66],
+      ["well", 32, 18, 18, 66],
+      ["well", 98, 18, 18, 66],
+      ["progress:right", 50, 42, 48, 16],
+      ["progress:down", 73, 50, 16, 16],
       ["slots", 72, 66, 18, 18],
+      ["border:cyan", 94, 94, 78, 32],
+      ["bar:hot", 95, 95, 76, 10],
+      ["progress:upGreen", 125, 87, 16, 15],
       ["slots", 97, 105, 72, 18],
       ["slots", 7, 129, 162, 54],
-      ["slots", 7, 187, 162, 18]
+      ["slots", 7, 187, 162, 18],
+      ["tile:paper", 176, 0, 48, 30],
+      ["progress:rightHot", 176, 6, 48, 16],
+      ["progress:downHot", 198, 15, 18, 15]
     ]
   },
   "gui/gui_fluid_tank": {
@@ -289,15 +298,23 @@
     "scale": 2,
     "parts": [
       ["panel:paper", 0, 0, 176, 212],
-      ["well", 12, 18, 84, 66],
-      ["border", 94, 87, 78, 39],
-      ["panel:paper", 176, 0, 48, 30],
-      ["border", 180, 4, 40, 22],
+      ["well", 12, 18, 18, 66],
       ["slots", 37, 18, 18, 18],
+      ["bar:steel", 44, 36, 4, 13],
+      ["well", 78, 18, 18, 66],
+      ["progress:right", 30, 42, 48, 16],
+      ["progress:down", 53, 50, 16, 16],
       ["slots", 52, 66, 18, 18],
+      ["border:cyan", 94, 94, 78, 32],
+      ["bar:hot", 95, 95, 76, 10],
+      ["progress:upGreen", 125, 87, 16, 15],
       ["slots", 97, 105, 72, 18],
       ["slots", 7, 129, 162, 54],
-      ["slots", 7, 187, 162, 18]
+      ["slots", 7, 187, 162, 18],
+      ["tile:paper", 176, 0, 48, 30],
+      ["progress:rightHot", 176, 6, 48, 16],
+      ["progress:downHot", 198, 15, 18, 15],
+      ["bar:light", 190, 0, 4, 14]
     ]
   },
   "gui/gui_universal_sensor": {
@@ -586,16 +603,17 @@
     "scale": 2,
     "parts": [
       ["panel:paper", 0, 0, 83, 42],
-      ["border", 20, 4, 43, 34],
-      ["strip:paper", 83, 19, 30, 4],
-      ["strip:paper", 109, 9, 4, 10],
-      ["strip:paper", 109, 23, 4, 10],
-      ["strip:paper", 113, 9, 13, 3],
-      ["strip:paper", 110, 33, 15, 2],
-      ["strip:paper", 113, 31, 13, 2],
-      ["slots", 65, 0, 18, 18],
       ["slots", 0, 12, 18, 18],
-      ["slots", 65, 24, 18, 18]
+      ["slots", 65, 0, 18, 18],
+      ["slots", 65, 24, 18, 18],
+      ["bar:steel", 20, 19, 26, 4],
+      ["bar:steel", 45, 8, 4, 27],
+      ["progress:right", 46, 2, 17, 13],
+      ["progress:right", 46, 27, 17, 13],
+      ["bar:light", 83, 19, 26, 4],
+      ["bar:light", 108, 8, 4, 27],
+      ["progress:rightHot", 109, 2, 17, 13],
+      ["progress:rightHot", 109, 27, 17, 13]
     ]
   },
   "gui/jei/gui_jei_fluid_mixer": {
@@ -627,7 +645,14 @@
     "scale": 2,
     "parts": [
       ["panel:paper", 0, 0, 147, 74],
-      ["well:lime", 5, 25, 33, 27],
+      ["bar:steel", 17, 10, 101, 3],
+      ["bar:steel", 17, 10, 3, 18],
+      ["progress:down", 111, 11, 17, 16],
+      ["bar:steel", 17, 61, 104, 3],
+      ["bar:steel", 118, 46, 3, 18],
+      ["progress:up", 11, 46, 15, 16],
+      ["well:green", 5, 25, 33, 27],
+      ["gear:lime", 9, 25, 26, 26],
       ["slots", 53, 28, 18, 18],
       ["slots", 75, 28, 18, 18],
       ["slots", 111, 28, 18, 18]
@@ -639,9 +664,10 @@
     "scale": 2,
     "parts": [
       ["panel:paper", 0, 0, 120, 18],
-      ["well", 83, 4, 33, 10],
       ["slots", 0, 0, 18, 18],
-      ["slots", 64, 0, 18, 18]
+      ["slots", 64, 0, 18, 18],
+      ["progress:right", 23, 1, 36, 15],
+      ["progress:rightHot", 83, 0, 36, 16]
     ]
   },
   "gui/jei/gui_jei_pressure_chamber": {
@@ -661,7 +687,10 @@
     "parts": [
       ["panel:paper", 0, 0, 120, 54],
       ["slots", 17, 33, 18, 18],
-      ["slots", 87, 33, 18, 18]
+      ["slots", 87, 33, 18, 18],
+      ["progress:downDark", 55, 20, 11, 12],
+      ["progress:left", 35, 34, 17, 15],
+      ["progress:right", 70, 34, 17, 15]
     ]
   },
   "gui/jei/gui_jei_thermopneumatic_processing_plant": {

@@ -28,7 +28,5 @@
 "item/polymer_clay":{"kind":"token","grid":[16,16,1,1],"dye":"o31","poses":["3de6708a0f487b"]},
 "item/prediction":{"kind":"token","grid":[16,16,1,1],"dye":"g4","poses":["bc37c154a1f1d5"]},
 "item/prediction_matrix":{"kind":"token","grid":[16,16,1,1],"dye":"p40","poses":["6f46c7d8521920"]},
-"item/twilight_prediction":{"kind":"token","grid":[16,16,1,1],"dye":"u22","poses":["18e56025bb40bb"]},
-"jei/loot_fabricator":{"kind":"alloy","grid":[256,256,1,1],"dye":"n21","poses":["c38237059bcb72"]},
-"jei/sim_chamber":{"kind":"alloy","grid":[256,256,1,1],"dye":"n21","poses":["6d18b5302bba83"]}
+"item/twilight_prediction":{"kind":"token","grid":[16,16,1,1],"dye":"u22","poses":["18e56025bb40bb"]}
 }

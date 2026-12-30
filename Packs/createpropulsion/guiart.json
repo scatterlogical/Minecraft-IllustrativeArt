@@ -4,8 +4,8 @@
     "h": 320,
     "scale": 2,
     "parts": [
-      ["energy+cross", 0, 0, 160, 160],
-      ["energy+cross", 160, 0, 160, 160]
+      ["response:direct", 7, 19, 146, 122],
+      ["response:incremental", 167, 19, 146, 122]
     ]
   },
   "gui/sprites/creative_casing_banner": {

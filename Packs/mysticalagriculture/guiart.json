@@ -20,5 +20,86 @@
       ["slots", 7, 111, 162, 54],
       ["slots", 7, 169, 162, 18]
     ]
+  },
+  "jei/crux": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 80, 54],
+      ["slots", 0, 0, 18, 54],
+      ["well", 54, 15, 26, 26],
+      ["progress:right", 25, 20, 22, 15]
+    ]
+  },
+  "jei/enchanter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 144, 26],
+      ["slots", 0, 4, 18, 18],
+      ["slots", 22, 4, 18, 18],
+      ["slots", 62, 4, 18, 18],
+      ["plus:steel", 45, 7, 12, 12],
+      ["progress:right", 88, 5, 22, 15],
+      ["well", 118, 0, 26, 26]
+    ]
+  },
+  "jei/infusion": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 144, 81],
+      ["slots", 32, 0, 18, 18],
+      ["slots", 6, 6, 18, 18],
+      ["slots", 58, 6, 18, 18],
+      ["slots", 0, 32, 18, 18],
+      ["slots", 64, 32, 18, 18],
+      ["slots", 6, 58, 18, 18],
+      ["slots", 58, 58, 18, 18],
+      ["slots", 32, 63, 18, 18],
+      ["well", 28, 28, 26, 26],
+      ["well", 118, 28, 26, 26],
+      ["progress:right", 89, 33, 22, 15]
+    ]
+  },
+  "jei/reprocessor": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 82, 26],
+      ["slots", 0, 4, 18, 18],
+      ["well", 56, 0, 26, 26],
+      ["progress:right", 25, 5, 22, 15],
+      ["progress:rightHot", 85, 0, 24, 17]
+    ]
+  },
+  "jei/soul_extractor": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 104, 26],
+      ["slots", 0, 4, 18, 18],
+      ["slots", 22, 4, 18, 18],
+      ["well", 78, 0, 26, 26],
+      ["progress:right", 47, 5, 22, 15],
+      ["progress:rightHot", 107, 0, 24, 17]
+    ]
+  },
+  "jei/soulium_spawner": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 82, 26],
+      ["slots", 0, 4, 18, 18],
+      ["well", 56, 0, 26, 26],
+      ["progress:right", 25, 5, 22, 15],
+      ["progress:rightHot", 85, 0, 24, 17]
+    ]
   }
 }

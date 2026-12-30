@@ -4,7 +4,8 @@
     "h": 256,
     "scale": 2,
     "parts": [
-      ["panel:paper", 0, 0, 126, 70]
+      ["panel:paper", 0, 0, 126, 70],
+      ["progress:rightDark", 51, 28, 22, 15]
     ]
   }
 }

@@ -4,7 +4,8 @@
     "h": 32,
     "scale": 4,
     "parts": [
-      ["revert", 0, 0, 18, 28]
+      ["cycleTrade:steel", 0, 0, 18, 14],
+      ["cycleTrade:white", 0, 14, 18, 14]
     ]
   },
   "gui/container/auto_trader": {

@@ -4,7 +4,10 @@
     "h": 92,
     "scale": 2,
     "parts": [
-      ["panel:gold", 0, 0, 300, 92]
+      ["tab:gold", 0, 0, 300, 15],
+      ["textPDA:light", 4, 2, 20, 11],
+      ["panel:umber", 0, 15, 300, 77],
+      ["well:sand", 10, 23, 279, 60]
     ]
   }
 }

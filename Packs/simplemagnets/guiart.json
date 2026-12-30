@@ -1,0 +1,162 @@
+{
+  "blacklist_button": {
+    "w": 40,
+    "h": 60,
+    "scale": 4,
+    "parts": [
+      ["panel:steel", 0, 0, 20, 20],
+      ["strip:white", 4, 6, 12, 8],
+      ["panel:steel", 20, 0, 20, 20],
+      ["strip:black", 24, 6, 12, 8],
+      ["panel:light", 0, 20, 20, 20],
+      ["strip:white", 4, 26, 12, 8],
+      ["panel:light", 20, 20, 20, 20],
+      ["strip:black", 24, 26, 12, 8],
+      ["panel:dark", 0, 40, 20, 20],
+      ["strip:white", 4, 46, 12, 8],
+      ["panel:dark", 20, 40, 20, 20],
+      ["strip:black", 24, 46, 12, 8]
+    ]
+  },
+  "checkmarkbox": {
+    "w": 40,
+    "h": 60,
+    "scale": 4,
+    "parts": [
+      ["panel:steel", 0, 0, 20, 20],
+      ["check:green", 1, 1, 18, 18],
+      ["panel:steel", 20, 0, 20, 20],
+      ["cross:red", 21, 1, 18, 18],
+      ["panel:light", 0, 20, 20, 20],
+      ["check:green", 1, 21, 18, 18],
+      ["panel:light", 20, 20, 20, 20],
+      ["cross:red", 21, 21, 18, 18],
+      ["panel:dark", 0, 40, 20, 20],
+      ["check:green", 1, 41, 18, 18],
+      ["panel:dark", 20, 40, 20, 20],
+      ["cross:red", 21, 41, 18, 18]
+    ]
+  },
+  "demagnetization_coil_screen": {
+    "w": 170,
+    "h": 82,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 170, 82]
+    ]
+  },
+  "durability_button": {
+    "w": 40,
+    "h": 60,
+    "scale": 4,
+    "parts": [
+      ["panel:steel", 0, 0, 20, 20],
+      ["sword:bright", 1, 1, 18, 18],
+      ["bar:green", 4, 16, 12, 3],
+      ["panel:steel", 20, 0, 20, 20],
+      ["sword:off", 21, 1, 18, 18],
+      ["bar:off", 24, 16, 12, 3],
+      ["panel:light", 0, 20, 20, 20],
+      ["sword:bright", 1, 21, 18, 18],
+      ["bar:green", 4, 36, 12, 3],
+      ["panel:light", 20, 20, 20, 20],
+      ["sword:off", 21, 21, 18, 18],
+      ["bar:off", 24, 36, 12, 3],
+      ["panel:dark", 0, 40, 20, 20],
+      ["sword:bright", 1, 41, 18, 18],
+      ["bar:green", 4, 56, 12, 3],
+      ["panel:dark", 20, 40, 20, 20],
+      ["sword:off", 21, 41, 18, 18],
+      ["bar:off", 24, 56, 12, 3]
+    ]
+  },
+  "filtered_demagnetization_coil_screen": {
+    "w": 224,
+    "h": 206,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 224, 115],
+      ["panel:paper", 24, 111, 176, 95],
+      ["slots", 7, 89, 162, 18],
+      ["slots", 31, 123, 162, 54],
+      ["slots", 31, 181, 162, 18]
+    ]
+  },
+  "left_right_arrow_buttons": {
+    "w": 22,
+    "h": 51,
+    "scale": 4,
+    "parts": [
+      ["right:steel", 1, 1, 9, 15],
+      ["left:steel", 12, 1, 9, 15],
+      ["right:hot", 1, 18, 9, 15],
+      ["left:hot", 12, 18, 9, 15],
+      ["right:off", 1, 35, 9, 15],
+      ["left:off", 12, 35, 9, 15]
+    ]
+  },
+  "plus_minus_buttons": {
+    "w": 34,
+    "h": 51,
+    "scale": 4,
+    "parts": [
+      ["plus:steel", 1, 1, 15, 15],
+      ["minus:steel", 18, 1, 15, 15],
+      ["plus:hot", 1, 18, 15, 15],
+      ["minus:hot", 18, 18, 15, 15],
+      ["plus:off", 1, 35, 15, 15],
+      ["minus:off", 18, 35, 15, 15]
+    ]
+  },
+  "screen": {
+    "w": 224,
+    "h": 196,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 64, 0, 96, 22],
+      ["panel:paper", 0, 13, 224, 92],
+      ["panel:paper", 24, 101, 176, 95],
+      ["well:paper", 26, 22, 64, 20],
+      ["well:paper", 134, 22, 64, 20],
+      ["well:paper", 5, 32, 106, 29],
+      ["well:paper", 113, 32, 106, 29],
+      ["well:paper", 80, 65, 64, 18],
+      ["well:paper", 5, 75, 214, 26],
+      ["slots", 7, 79, 162, 18],
+      ["slots", 31, 113, 162, 54],
+      ["slots", 31, 171, 162, 18]
+    ]
+  },
+  "up_down_arrow_buttons": {
+    "w": 34,
+    "h": 33,
+    "scale": 4,
+    "parts": [
+      ["up:steel", 1, 1, 15, 9],
+      ["down:steel", 18, 1, 15, 9],
+      ["up:hot", 1, 12, 15, 9],
+      ["down:hot", 18, 12, 15, 9],
+      ["up:off", 1, 23, 15, 9],
+      ["down:off", 18, 23, 15, 9]
+    ]
+  },
+  "visualize_button": {
+    "w": 40,
+    "h": 60,
+    "scale": 4,
+    "parts": [
+      ["panel:steel", 0, 0, 20, 20],
+      ["box:gold", 1, 1, 18, 18],
+      ["panel:steel", 20, 0, 20, 20],
+      ["box:off", 21, 1, 18, 18],
+      ["panel:light", 0, 20, 20, 20],
+      ["box:gold", 1, 21, 18, 18],
+      ["panel:light", 20, 20, 20, 20],
+      ["box:off", 21, 21, 18, 18],
+      ["panel:dark", 0, 40, 20, 20],
+      ["box:gold", 1, 41, 18, 18],
+      ["panel:dark", 20, 40, 20, 20],
+      ["box:off", 21, 41, 18, 18]
+    ]
+  }
+}

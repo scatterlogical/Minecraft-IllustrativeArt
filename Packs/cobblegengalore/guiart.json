@@ -6,7 +6,9 @@
     "parts": [
       ["panel:paper", 0, 0, 126, 70],
       ["slots", 9, 26, 18, 18],
-      ["slots", 100, 26, 18, 18]
+      ["slots", 100, 26, 18, 18],
+      ["progress:rightDark", 29, 27, 22, 15],
+      ["progress:leftDark", 77, 27, 21, 15]
     ]
   },
   "gui/jei/consume_indicator": {

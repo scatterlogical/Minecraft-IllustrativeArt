@@ -1,0 +1,134 @@
+{
+  "item_screen": {
+    "w": 202,
+    "h": 180,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 202, 89],
+      ["panel:paper", 13, 85, 176, 95],
+      ["slots", 20, 97, 162, 54],
+      ["slots", 20, 155, 162, 18],
+      ["slots", 92, 24, 18, 18],
+      ["grid:paper", 94, 26, 14, 14],
+      ["slots", 7, 63, 162, 18]
+    ]
+  },
+  "liquid_screen": {
+    "w": 202,
+    "h": 180,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 202, 89],
+      ["panel:paper", 13, 85, 176, 95],
+      ["slots", 20, 97, 162, 54],
+      ["slots", 20, 155, 162, 18],
+      ["slots", 92, 24, 18, 18],
+      ["bucket:blue", 94, 26, 14, 14],
+      ["slots", 7, 63, 162, 18]
+    ]
+  },
+  "energy_screen": {
+    "w": 202,
+    "h": 187,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 202, 96],
+      ["panel:paper", 13, 92, 176, 95],
+      ["slots", 20, 104, 162, 54],
+      ["slots", 20, 162, 162, 18],
+      ["slots", 92, 24, 18, 18],
+      ["dust:red", 94, 26, 14, 14],
+      ["well:paper", 9, 62, 184, 25]
+    ]
+  },
+  "ultimate_screen": {
+    "w": 202,
+    "h": 247,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 202, 156],
+      ["panel:paper", 13, 152, 176, 95],
+      ["slots", 20, 164, 162, 54],
+      ["slots", 20, 222, 162, 18],
+      ["slots", 62, 24, 18, 18],
+      ["grid:paper", 64, 26, 14, 14],
+      ["slots", 92, 24, 18, 18],
+      ["bucket:blue", 94, 26, 14, 14],
+      ["slots", 122, 24, 18, 18],
+      ["dust:red", 124, 26, 14, 14],
+      ["slots", 7, 63, 162, 18],
+      ["slots", 7, 93, 162, 18],
+      ["well:paper", 9, 123, 184, 25]
+    ]
+  },
+  "arrow_buttons": {
+    "w": 22,
+    "h": 51,
+    "scale": 4,
+    "parts": [
+      ["right:steel", 1, 1, 9, 15],
+      ["left:steel", 12, 1, 9, 15],
+      ["right:hot", 1, 18, 9, 15],
+      ["left:hot", 12, 18, 9, 15],
+      ["right:off", 1, 35, 9, 15],
+      ["left:off", 12, 35, 9, 15]
+    ]
+  },
+  "blacklist_button": {
+    "w": 40,
+    "h": 60,
+    "scale": 4,
+    "parts": [
+      ["panel:steel", 0, 0, 20, 20],
+      ["strip:white", 4, 6, 12, 8],
+      ["panel:steel", 20, 0, 20, 20],
+      ["strip:black", 24, 6, 12, 8],
+      ["panel:light", 0, 20, 20, 20],
+      ["strip:white", 4, 26, 12, 8],
+      ["panel:light", 20, 20, 20, 20],
+      ["strip:black", 24, 26, 12, 8],
+      ["panel:dark", 0, 40, 20, 20],
+      ["strip:white", 4, 46, 12, 8],
+      ["panel:dark", 20, 40, 20, 20],
+      ["strip:black", 24, 46, 12, 8]
+    ]
+  },
+  "checkmarkbox": {
+    "w": 40,
+    "h": 60,
+    "scale": 4,
+    "parts": [
+      ["panel:steel", 0, 0, 20, 20],
+      ["check:green", 1, 1, 18, 18],
+      ["panel:steel", 20, 0, 20, 20],
+      ["cross:red", 21, 1, 18, 18],
+      ["panel:light", 0, 20, 20, 20],
+      ["check:green", 1, 21, 18, 18],
+      ["panel:light", 20, 20, 20, 20],
+      ["cross:red", 21, 21, 18, 18],
+      ["panel:dark", 0, 40, 20, 20],
+      ["check:green", 1, 41, 18, 18],
+      ["panel:dark", 20, 40, 20, 20],
+      ["cross:red", 21, 41, 18, 18]
+    ]
+  },
+  "toggle_tab": {
+    "w": 16,
+    "h": 27,
+    "scale": 4,
+    "parts": [
+      ["panel:steel", 0, 0, 8, 9],
+      ["right:bright", 1, 1, 6, 7],
+      ["panel:steel", 8, 0, 8, 9],
+      ["left:bright", 9, 1, 6, 7],
+      ["panel:light", 0, 9, 8, 9],
+      ["right:bright", 1, 10, 6, 7],
+      ["panel:light", 8, 9, 8, 9],
+      ["left:bright", 9, 10, 6, 7],
+      ["panel:dark", 0, 18, 8, 9],
+      ["right:bright", 1, 19, 6, 7],
+      ["panel:dark", 8, 18, 8, 9],
+      ["left:bright", 9, 19, 6, 7]
+    ]
+  }
+}

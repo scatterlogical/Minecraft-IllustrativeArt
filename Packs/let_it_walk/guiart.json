@@ -13,8 +13,20 @@
     "h": 256,
     "scale": 2,
     "parts": [
-      ["panel:steel", 0, 0, 176, 109],
-      ["well", 7, 7, 162, 95]
+      ["panel:steel", 0, 0, 176, 80],
+      ["tab:gray", 0, 0, 176, 15],
+      ["strip:off", 109, 15, 1, 64],
+      ["tab:gray", 11, 22, 18, 10],
+      ["tab:gray", 35, 22, 18, 10],
+      ["tab:gray", 59, 22, 18, 10],
+      ["tab:gray", 83, 22, 18, 10],
+      ["slots", 11, 33, 18, 36],
+      ["slots", 35, 33, 18, 36],
+      ["slots", 59, 33, 18, 36],
+      ["slots", 83, 33, 18, 36],
+      ["panel:paper", 0, 80, 176, 29],
+      ["strip:off", 145, 80, 1, 29],
+      ["!check:green", 151, 85, 18, 18]
     ]
   },
   "gui/sprites/hud/updated_hud_base": {

@@ -4,12 +4,16 @@
     "h": 200,
     "scale": 2,
     "parts": [
-      ["panel:paper", 0, 0, 114, 95],
-      ["well", 7, 7, 100, 81],
-      ["well:red", 8, 10, 93, 5],
-      ["well:green", 8, 25, 93, 5],
-      ["well:blue", 8, 40, 93, 5],
-      ["well", 8, 55, 93, 5]
+      ["panel:paper", 0, 0, 110, 95],
+      ["well:steel", 7, 7, 96, 55],
+      ["tintline:red", 9, 11, 92, 3],
+      ["tintline:green", 9, 26, 92, 3],
+      ["tintline:blue", 9, 41, 92, 3],
+      ["tintline:white", 9, 56, 92, 3],
+      ["!check:green", 16, 70, 15, 16],
+      ["well:steel", 40, 72, 29, 9],
+      ["!cross:red", 78, 70, 15, 16],
+      ["strip:light", 110, 0, 4, 7]
     ]
   }
 }

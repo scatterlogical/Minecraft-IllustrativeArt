@@ -37,5 +37,32 @@
     "parts": [
       ["panel:dark", 0, 0, 113, 100]
     ]
+  },
+  "jei/loot_fabricator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:black", 0, 0, 103, 30],
+      ["well:dark", 9, 7, 16, 16],
+      ["well:off", 34, 12, 35, 6],
+      ["bar:cyan", 0, 30, 35, 6]
+    ]
+  },
+  "jei/sim_chamber": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:black", 24, 0, 92, 24],
+      ["well:dark", 3, 3, 18, 18],
+      ["border:cyan", 3, 3, 18, 18],
+      ["well:dark", 28, 4, 16, 16],
+      ["well:dark", 96, 4, 16, 16],
+      ["well:off", 52, 9, 35, 6],
+      ["well:dark", 65, 25, 18, 18],
+      ["panel:dark", 2, 27, 61, 14],
+      ["bar:cyan", 0, 43, 35, 6]
+    ]
   }
 }

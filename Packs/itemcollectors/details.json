@@ -1,9 +1,4 @@
 {
   "advanced_collector": {"kind":"alloy","grid":[32,32,1,1],"dye":"k11","poses":["a01c1d6c780639"]},
-  "arrow_buttons": {"kind":"alloy","grid":[34,33,1,1],"dye":"q30","poses":["f9b3f92b2d4043"]},
-  "basic_collector": {"kind":"alloy","grid":[32,32,1,1],"dye":"o12","poses":["7ee6d63dbc8727"]},
-  "blacklist_button": {"kind":"alloy","grid":[40,60,1,1],"dye":"g4","poses":["c49d85c75f013c"]},
-  "durability_button": {"kind":"alloy","grid":[40,60,1,1],"dye":"g4","poses":["740bb3bfcdf37c"]},
-  "filter_screen": {"kind":"alloy","grid":[224,206,1,1],"dye":"g7","poses":["11f73ed8920172"]},
-  "visualize_button": {"kind":"alloy","grid":[40,60,1,1],"dye":"d40","poses":["576c2d3f609a32"]}
+  "basic_collector": {"kind":"alloy","grid":[32,32,1,1],"dye":"o12","poses":["7ee6d63dbc8727"]}
 }

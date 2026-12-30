@@ -85,11 +85,13 @@ module.exports=k=>{
   const spark=poly(amber,4,'1 11L4 5 7 8 9 1 12 8 14 7 15 12 11 15 5 15',1)
   const upgrade=slot(0,80,steel,at(2.5,.5,bolt(brass)))+slot(18,80,steel,place(1,1,16,plate(steel)))+
     slot(36,80,steel,place(1,1,16,k.dust(red)))+slot(0,98,steel,place(1,1,16,k.fan(amber)))
-  const background=slot(0,0)+slot(18,0,teal,alpha(.55,drop))+
+  const checker=around(16,i=>rect(1+4*(i%4),1+4*Math.floor(i/4),4,4,steel[(i+Math.floor(i/4))%2?2:4]))
+  const extra=slot(225,236,grey)+at(245,233,hollow(grey,10,10))+at(245,245,shell(grey,10,10))
+  const background=slot(0,0)+slot(18,0,teal,alpha(.55,drop))+slot(36,0,steel,checker)+
     around(4,i=>slot(72+i*18,0,i%2?teal:steel,alpha(.72,lock(i<2?brass:violet))))
   sheet('container/slot_atlas',background+around(4,i=>at(144+20*i,0,symbol(i)))+at(230,0,bolt(steel))+
     at(243,0,bolt(amber))+extract+at(60,18,rim(teal,20,20))+at(80,18,button(steel,20,20))+
-    at(0,58,powder)+at(22,58,spark)+controller+toggle+window+upgrade+rect(0,255,1,1,steel[0]))
+    at(0,58,powder)+at(22,58,spark)+controller+toggle+window+upgrade+extra+rect(0,255,1,1,steel[0]))
   // REI uses eleven fast-to-thermal neutron marks and two interaction diagrams.
   const neutron=i=>{
     const m=ramp([188-15*i,32+5*i,32+17*i].map(n=>n.toString(16).padStart(2,'0')).join(''))

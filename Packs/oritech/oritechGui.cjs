@@ -79,10 +79,14 @@ module.exports=kit=>{
     [3,'M53 5H75L72 13H55Z',2],[5,'M55 7H71L56 9Z']
   ]))))
   const machine=m=>{
-    const bar=full(iron,0)+box(iron,1,5,1,118,126)+box(iron,2,12,3,98,122)
-    return fit(0,0,96,384,bar+box(m,2,12,3,103,122)+box(m,4,19,3,24,122)+box(m,3,43,3,54,122))+
-      fit(96,0,96,384,bar)+many(2,i=>shift(i*96+192,0,fit(0,0,96,384,bar)+
-        many(16,j=>box(i?iron:m,i?3:4,6,4+24*j,84,17))))
+    // Each fuel has 24-pixel full and depleted bars. A transparent tank sits beside both.
+    const bar=(material,level)=>box(material,0,0,0,96,384)+box(material,1,5,0,86,384)+
+      box(material,level,11,0,74,384)+box(material,level+1,17,0,16,384)+
+      many(16,j=>box(material,level+1,36,24*j+4,44,16))
+    const tank=box(iron,1,192,0,4,200)+box(steel,5,244,0,4,200)+box(iron,1,196,0,48,4)+
+      box(steel,5,196,196,48,4)+many(7,j=>box(iron,1,196,24+24*j,j===3?23:11,4)+
+        box(iron,1,j===3?222:233,24+24*j,j===3?22:11,4))
+    return bar(m,3)+shift(96,0,bar(m,1))+tank+box(steel,4,248,0,144,200)
   }
   return path=>{
     const n=path.split('/').pop()
@@ -93,10 +97,14 @@ module.exports=kit=>{
     if(n==='center')return draw(lens(iron)+place(28,28,72,lens(aqua)),64)
     if(n.startsWith('ring_'))return draw(dial(6-Number(n.at(-1))),64)
     if(n.startsWith('arrow_'))return draw(arrow(n.endsWith('full')?lime:iron),29,16)
-    if(n.startsWith('machine_gui_components'))return {body:machine(n.endsWith('souls')?aqua:amber),w:392,h:384}
+    if(n.startsWith('machine_gui_components'))return {body:machine(n.endsWith('souls')?grape:hot),w:392,h:384}
     if(n.startsWith('gui_base')){
       const h=n.endsWith('tall')?744:664
-      return {body:base(704,h),w:704,h}
+      const slots=many(36,i=>{
+        const x=4*(7+i%9*18),y=h-4*(i<27?83-18*Math.floor(i/9):25)
+        return box(steel,5,x,y,72,72)+box(iron,1,x,y,68,68)+box(iron,3,x+4,y+4,64,64)
+      })
+      return {body:base(704,h)+slots,w:704,h}
     }
     if(n==='book_slot_background')return draw(alpha(.55,pair(p(iron,[[2,'M61 33L11 14V92L61 110Z',5],
       [4,'M17 24L55 37V49L17 36Z']]))))

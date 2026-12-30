@@ -1,0 +1,65 @@
+{
+  "screen/energy_bars": {
+    "w": 165,
+    "h": 41,
+    "scale": 2,
+    "parts": [
+      ["meter:black", 0, 0, 15, 41],
+      ["meter:gray", 15, 0, 15, 41],
+      ["meter:red", 30, 0, 15, 41],
+      ["meter:cyan", 45, 0, 15, 41],
+      ["meter:purple", 60, 0, 15, 41],
+      ["meter:green", 75, 0, 15, 41],
+      ["meter:orange", 90, 0, 15, 41],
+      ["meter:yellow", 105, 0, 15, 41],
+      ["meter:blue", 120, 0, 15, 41],
+      ["meter:magenta", 135, 0, 15, 41],
+      ["meter:white", 150, 0, 15, 41],
+      ["border:light", 15, 0, 15, 41]
+    ]
+  },
+  "screen/highlight_area_buttons": {
+    "w": 40,
+    "h": 60,
+    "scale": 4,
+    "parts": [
+      ["panel:steel", 0, 0, 20, 20],
+      ["check:green", 1, 1, 18, 18],
+      ["panel:steel", 20, 0, 20, 20],
+      ["cross:red", 21, 1, 18, 18],
+      ["panel:light", 0, 20, 20, 20],
+      ["check:green", 1, 21, 18, 18],
+      ["panel:light", 20, 20, 20, 20],
+      ["cross:red", 21, 21, 18, 18],
+      ["panel:dark", 0, 40, 20, 20],
+      ["check:green", 1, 41, 18, 18],
+      ["panel:dark", 20, 40, 20, 20],
+      ["cross:red", 21, 41, 18, 18]
+    ]
+  },
+  "screen/redstone_mode_buttons": {
+    "w": 51,
+    "h": 51,
+    "scale": 4,
+    "parts": [
+      ["panel:steel", 0, 0, 17, 17],
+      ["torch:gold", 1, 1, 15, 15],
+      ["panel:steel", 17, 0, 17, 17],
+      ["dust:red", 18, 1, 15, 15],
+      ["panel:steel", 34, 0, 17, 17],
+      ["dust:off", 35, 1, 15, 15],
+      ["panel:light", 0, 17, 17, 17],
+      ["torch:gold", 1, 18, 15, 15],
+      ["panel:light", 17, 17, 17, 17],
+      ["dust:red", 18, 18, 15, 15],
+      ["panel:light", 34, 17, 17, 17],
+      ["dust:off", 35, 18, 15, 15],
+      ["panel:dark", 0, 34, 17, 17],
+      ["torch:gold", 1, 35, 15, 15],
+      ["panel:dark", 17, 34, 17, 17],
+      ["dust:red", 18, 35, 15, 15],
+      ["panel:dark", 34, 34, 17, 17],
+      ["dust:off", 35, 35, 15, 15]
+    ]
+  }
+}

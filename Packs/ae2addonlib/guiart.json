@@ -1,0 +1,11 @@
+{
+  "guis/states": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["plus:light", 0, 0, 16, 16],
+      ["panel:steel", 176, 128, 18, 20]
+    ]
+  }
+}

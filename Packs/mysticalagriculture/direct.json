@@ -901,10 +901,5 @@
 "item/unattuned_augment":{"kind":"token","grid":[16,16,1,1],"dye":"g7","poses":["2245e0bce452f0"]},
 "item/upgrade_base":{"kind":"token","grid":[16,16,1,1],"dye":"n70","poses":["f64edd6f259eef"]},
 "item/wand":{"kind":"token","grid":[16,16,1,1],"dye":"e22","poses":["5273ffd2f179c2"]},
-"item/watering_can":{"kind":"token","grid":[16,16,1,1],"dye":"g5","poses":["5356e265dbc739"]},
-"jei/crux":{"kind":"alloy","grid":[256,256,1,1],"dye":"g7","poses":["ff920f5347e48e"]},
-"jei/enchanter":{"kind":"alloy","grid":[256,256,1,1],"dye":"g7","poses":["d539dc8099aebf"]},
-"jei/infusion":{"kind":"alloy","grid":[256,256,1,1],"dye":"g7","poses":["2d1e704b85a59f"]},
-"jei/reprocessor":{"kind":"alloy","grid":[256,256,1,1],"dye":"g7","poses":["a7eb3950243cf7"]},
-"jei/soulium_spawner":{"kind":"alloy","grid":[256,256,1,1],"dye":"g7","poses":["a7eb3950243cf7"]}
+"item/watering_can":{"kind":"token","grid":[16,16,1,1],"dye":"g5","poses":["5356e265dbc739"]}
 }

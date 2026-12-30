@@ -4,7 +4,23 @@
     "h": 256,
     "scale": 2,
     "parts": [
-      ["checker:pink", 0, 0, 256, 256]
+      ["gear:light", 0, 0, 16, 16],
+      ["list:light", 240, 192, 16, 16],
+      ["panel:steel", 240, 240, 16, 16],
+      ["panel:steel", 208, 224, 9, 9],
+      ["panel:hot", 218, 224, 9, 9],
+      ["panel:light_blue", 227, 224, 8, 8],
+      ["panel:steel", 208, 240, 9, 9],
+      ["panel:hot", 218, 240, 9, 9],
+      ["panel:light_blue", 227, 240, 8, 8],
+      ["factor:by2", 0, 240, 7, 6],
+      ["factor:by3", 12, 240, 7, 6],
+      ["factor:by8", 24, 240, 7, 6],
+      ["arrows:light", 192, 240, 8, 8],
+      ["factor:divide2", 0, 248, 7, 6],
+      ["factor:divide3", 12, 248, 7, 6],
+      ["factor:divide8", 24, 248, 7, 6],
+      ["arrows:light", 192, 248, 8, 8]
     ]
   }
 }
