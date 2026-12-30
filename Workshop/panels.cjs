@@ -42,7 +42,8 @@ module.exports=kit=>{
     case 'tropical':return upper?repeat(5,i=>plate(wood,0,18+i*21,128,11)):slats(4)
     case 'metal_windowed':return upper?light+grid(1):f.vent(s)
     case 'metal_hospital':return fill(q,4)+(upper?plate(j,54,24,20,80)+plate(j,24,54,80,20):'')
-    case 'metal_warning':return fill(b,3)+repeat(5,i=>rot(45,plate(d,i*42-32,-33,20,194)))
+    case 'metal_warning':return fill(b,3)+repeat(4,i=>at(0,i*32,
+     path(d,3,'M0 32L32 0H64L32 32Z M64 32L96 0H128L96 32Z')))
     case 'metal_reinforced':return f.vent(s)+rot(45,cross)
     case 'metal':return hatch?grid(2):f.vent(s)
     case 'metal_full':return plate(s,0,0,128,128)

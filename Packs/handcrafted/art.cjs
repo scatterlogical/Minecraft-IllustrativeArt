@@ -33,7 +33,7 @@ module.exports=kit=>{
   if(kind==='fancy_painting')return plate(b,5,13,118,102,7)+plate(u,14,22,100,84)+round(a,83,46,.35)+
    path(l,2,'M14 90L37 50 68 84 91 69 114 96V104H14Z')
   if(kind==='stackable_jar')return fill(j,2)+repeat(4,i=>board(h,0,7*i,128,7))+plate(q,24,43,80,50)+gem(j,64,68,1)
-  if(kind==='stackable_book'&&type==='item')return place(1,25,111,f.book(h))+place(14,0,100,f.book(l))
+  if(kind==='stackable_book'&&type==='item')return place(6,21,104,f.book(h))+place(14,0,100,f.book(l))
   if(part==='overlay')return overlay(name)
   if(name==='metal_particles')return f.ashlar(s,0,0,128,128)
   if(name==='bench'||name==='frozen_bench')return boards(name==='bench'?h:f.c.e,4)

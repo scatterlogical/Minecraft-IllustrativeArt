@@ -20,7 +20,7 @@ module.exports=kit=>{
   if(key==='sea_salt'||key==='wheat_flour')return f.dust(key==='sea_salt'?s:q)
   const bread=paint(h,[[3,'M24 108V57L10 42 15 21 38 10 89 10 114 25 116 45 104 55V108Z',5]])+
    plate(key.includes('toast')?b:q,30,32,68,70,9)+plate(key.includes('toast')?b:q,20,18,88,29,11)
-  if(key.includes('cheese'))return rot(-12,place(8,33,94,bread)+plate(a,7,58,110,34)+place(20,-1,99,bread))
+  if(key.includes('cheese'))return rot(-12,place(8,33,94,bread)+plate(a,7,58,110,34)+place(20,5,96,bread))
   return rot(12,bread+(key.includes('jam')?plate(jam,33,36,59,57,14)+gem(jam,52,51,.84):''))
  }
  return key=>{

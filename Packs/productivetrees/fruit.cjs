@@ -72,7 +72,7 @@ module.exports=f=>{
       spark(q,x-11,y-10,.27)
     })+leaf
    }
-   case 'banana':return repeat(name==='buddhas_hand'?4:2,i=>rot(i*16-12,paint(c,[
+   case 'banana':return repeat(name==='buddhas_hand'?4:2,i=>rot(name==='buddhas_hand'?i*9-13:i*16-12,paint(c,[
     [3,'M13 69L42 81 76 71 91 47 94 14 108 12 109 57 93 90 60 108 33 105 13 91Z',4],
     [1,'M15 86L42 98 74 92 105 51 91 87 60 105 35 102Z'],
     [5,'M24 78L52 84 78 73 63 85 43 88Z']

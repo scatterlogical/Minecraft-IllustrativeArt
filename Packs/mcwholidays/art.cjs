@@ -30,7 +30,7 @@ module.exports=kit=>{
   const colors={...f.dyes,golden:'fcb832',silver:'c2d8dd',dark_blue:'263d7c'}
   const m=f.match(colors,name)?f.color(colors,name):j
   const paper=body=>has('doormat')?f.cushion(h)+place(17,17,94,body):rot(has('_2')?12:has('_3')?-12:0,body)
-  if(has('candy_cane'))return rot(23,candy)
+  if(has('candy_cane'))return at(4,14,rot(23,candy),.94)
   if(has('candy'))return fill(m,3)+repeat(has('slim')?8:4,i=>rot(45,fill(q,4,0,i*(has('slim')?20:40)-15,128,9)))
   if(has('present'))return paper(gift(m)+(has('top')?rot(35,ring(b,42,64,.67)+ring(b,86,64,.67)):''))
   if(has('ribbon'))return fill(m,3)+repeat(4,i=>plate(m,i*32,0,32,128,2))
