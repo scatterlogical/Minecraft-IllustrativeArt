@@ -93,3 +93,4 @@ The per-mod archives were checked against the combined build at both sizes.
 | [wave4f](wave4f.csv) | 1 | 493 | 0 | 737 | 490 | 3 |
 | [wave4g](wave4g.csv) | 8 | 641 | 9 | 131 | 641 | 0 |
 | [wave4h](wave4h.csv) | 10 | 454 | 1 | 114 | 454 | 0 |
+| [wave4i](wave4i.csv) | 2 | 521 | 0 | 229 | 512 | 9 |

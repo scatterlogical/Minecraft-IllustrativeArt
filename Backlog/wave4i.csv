@@ -1,0 +1,751 @@
+namespace,version,path,treatment,note
+deeperdarker,1.4.1,block/ancient_vase,illustrated,
+deeperdarker,1.4.1,block/bloom_door_bottom,illustrated,
+deeperdarker,1.4.1,block/bloom_door_top,illustrated,
+deeperdarker,1.4.1,block/bloom_planks,illustrated,
+deeperdarker,1.4.1,block/bloom_trapdoor,illustrated,
+deeperdarker,1.4.1,block/blooming_moss_block,illustrated,
+deeperdarker,1.4.1,block/blooming_sculk_stone,illustrated,
+deeperdarker,1.4.1,block/blooming_sculk_stone_top,illustrated,
+deeperdarker,1.4.1,block/blooming_stem,illustrated,
+deeperdarker,1.4.1,block/blooming_stem_thin,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,block/bordered_lite_block,illustrated,
+deeperdarker,1.4.1,block/chiseled_gloomslate,illustrated,
+deeperdarker,1.4.1,block/chiseled_sculk_stone,illustrated,
+deeperdarker,1.4.1,block/cobbled_gloomslate,illustrated,
+deeperdarker,1.4.1,block/cobbled_sculk_stone,illustrated,
+deeperdarker,1.4.1,block/crystallized_amber_inner,illustrated,
+deeperdarker,1.4.1,block/crystallized_amber_outer,illustrated,
+deeperdarker,1.4.1,block/cut_gloomslate,illustrated,
+deeperdarker,1.4.1,block/cut_sculk_stone,illustrated,
+deeperdarker,1.4.1,block/echo_door_bottom,illustrated,
+deeperdarker,1.4.1,block/echo_door_top,illustrated,
+deeperdarker,1.4.1,block/echo_leaves,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/echo_log,illustrated,
+deeperdarker,1.4.1,block/echo_log_top,illustrated,
+deeperdarker,1.4.1,block/echo_planks,illustrated,
+deeperdarker,1.4.1,block/echo_sapling,illustrated,
+deeperdarker,1.4.1,block/echo_soil,illustrated,
+deeperdarker,1.4.1,block/echo_trapdoor,illustrated,
+deeperdarker,1.4.1,block/enriched_gloomslate_bricks,illustrated,
+deeperdarker,1.4.1,block/gleam_gel_block,illustrated,
+deeperdarker,1.4.1,block/glooming_sculk,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/glooming_sculk_top,illustrated,
+deeperdarker,1.4.1,block/gloomslate,illustrated,
+deeperdarker,1.4.1,block/gloomslate_bricks,illustrated,
+deeperdarker,1.4.1,block/gloomslate_coal_ore,illustrated,
+deeperdarker,1.4.1,block/gloomslate_copper_ore,illustrated,
+deeperdarker,1.4.1,block/gloomslate_diamond_ore,illustrated,
+deeperdarker,1.4.1,block/gloomslate_emerald_ore,illustrated,
+deeperdarker,1.4.1,block/gloomslate_gold_ore,illustrated,
+deeperdarker,1.4.1,block/gloomslate_iron_ore,illustrated,
+deeperdarker,1.4.1,block/gloomslate_lapis_ore,illustrated,
+deeperdarker,1.4.1,block/gloomslate_light,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/gloomslate_redstone_ore,illustrated,
+deeperdarker,1.4.1,block/gloomslate_tiles,illustrated,
+deeperdarker,1.4.1,block/gloomy_cactus_side,illustrated,
+deeperdarker,1.4.1,block/gloomy_cactus_top,illustrated,
+deeperdarker,1.4.1,block/gloomy_geyser,illustrated,
+deeperdarker,1.4.1,block/gloomy_grass,illustrated,
+deeperdarker,1.4.1,block/gloomy_sculk,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/glowing_flowers,illustrated,
+deeperdarker,1.4.1,block/glowing_flowers_stem,illustrated,
+deeperdarker,1.4.1,block/glowing_grass,illustrated,
+deeperdarker,1.4.1,block/glowing_roots,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/glowing_roots_plant,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/glowing_vines,illustrated,
+deeperdarker,1.4.1,block/glowing_vines_plant,illustrated,
+deeperdarker,1.4.1,block/glowing_vines_plant_berries,illustrated,
+deeperdarker,1.4.1,block/ice_lily,illustrated,
+deeperdarker,1.4.1,block/lily_flower,illustrated,
+deeperdarker,1.4.1,block/lite_block,illustrated,
+deeperdarker,1.4.1,block/otherside_portal,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,block/polished_gloomslate,illustrated,
+deeperdarker,1.4.1,block/polished_sculk_stone,illustrated,
+deeperdarker,1.4.1,block/porous_sculk_gleam_0,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/porous_sculk_gleam_1,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/porous_sculk_gleam_2,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/porous_sculk_gleam_3,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/porous_sculk_gleam_4,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/porous_sculk_gleam_5,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/porous_sculk_gleam_6,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/sculk_gleam,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/sculk_grime,illustrated,
+deeperdarker,1.4.1,block/sculk_grime_bricks,illustrated,
+deeperdarker,1.4.1,block/sculk_jaw,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,block/sculk_jaw_biting,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,block/sculk_jaw_side,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,block/sculk_stone,illustrated,
+deeperdarker,1.4.1,block/sculk_stone_bricks,illustrated,
+deeperdarker,1.4.1,block/sculk_stone_coal_ore,illustrated,
+deeperdarker,1.4.1,block/sculk_stone_copper_ore,illustrated,
+deeperdarker,1.4.1,block/sculk_stone_diamond_ore,illustrated,
+deeperdarker,1.4.1,block/sculk_stone_emerald_ore,illustrated,
+deeperdarker,1.4.1,block/sculk_stone_gold_ore,illustrated,
+deeperdarker,1.4.1,block/sculk_stone_iron_ore,illustrated,
+deeperdarker,1.4.1,block/sculk_stone_lapis_ore,illustrated,
+deeperdarker,1.4.1,block/sculk_stone_redstone_ore,illustrated,
+deeperdarker,1.4.1,block/sculk_stone_tiles,illustrated,
+deeperdarker,1.4.1,block/sculk_tendrils,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/sculk_tendrils_plant,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/sculk_vines,illustrated,
+deeperdarker,1.4.1,block/sculk_vines_plant,illustrated,
+deeperdarker,1.4.1,block/smooth_gloomslate,illustrated,
+deeperdarker,1.4.1,block/smooth_sculk_stone,illustrated,
+deeperdarker,1.4.1,block/soundproof_glass,review,Check aspect and frame timing
+deeperdarker,1.4.1,block/stripped_blooming_stem,illustrated,
+deeperdarker,1.4.1,block/stripped_echo_log,illustrated,
+deeperdarker,1.4.1,block/stripped_echo_log_top,illustrated,
+deeperdarker,1.4.1,entity/anger_pot,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/angler_fish,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/angler_fish_glow,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/boat/bloom,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/boat/echo,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/chest_boat/bloom,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/chest_boat/echo,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/fear_pot,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/gloomslate_pot/brittle_pottery_pattern,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/gloomslate_pot/dark_heart_pottery_pattern,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/gloomslate_pot/gloomslate_pot_base,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/gloomslate_pot/gloomslate_pot_side,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/gloomslate_pot/listener_pottery_pattern,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/gloomslate_pot/snapper_pottery_pattern,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/gloomslate_pot/temple_pottery_pattern,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/gloomslate_pot/transmission_pottery_pattern,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/gloomslate_pot/ward_pottery_pattern,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/gloomslate_pot/wayfinder_pottery_pattern,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/sculk_centipede,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/sculk_leech,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/sculk_phantom,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/sculk_snapper,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/shattered,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/shriek_worm,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/sludge,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/sorrow_pot,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/soul_elytra,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/stalker,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,gui/advancements/root,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,item/ancient_compass_00,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_01,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_02,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_03,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_04,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_05,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_06,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_07,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_08,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_09,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_10,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_11,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_12,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_13,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_14,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_15,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_16,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_17,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_18,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_19,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_20,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_21,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_22,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_23,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_24,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_25,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_26,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_27,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_28,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_29,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_30,illustrated,
+deeperdarker,1.4.1,item/ancient_compass_31,illustrated,
+deeperdarker,1.4.1,item/angler_fish,illustrated,
+deeperdarker,1.4.1,item/black_sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/black_sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,item/bloom_berries,illustrated,
+deeperdarker,1.4.1,item/bloom_boat,illustrated,
+deeperdarker,1.4.1,item/bloom_chest_boat,illustrated,
+deeperdarker,1.4.1,item/bloom_door,illustrated,
+deeperdarker,1.4.1,item/bloom_hanging_sign,illustrated,
+deeperdarker,1.4.1,item/bloom_sign,illustrated,
+deeperdarker,1.4.1,item/blue_sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/blue_sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,item/brittle_gloomsherd,illustrated,
+deeperdarker,1.4.1,item/brown_sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/brown_sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,item/cooked_angler_fish,illustrated,
+deeperdarker,1.4.1,item/cyan_sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/cyan_sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,item/dark_heart_gloomsherd,illustrated,
+deeperdarker,1.4.1,item/echo_boat,illustrated,
+deeperdarker,1.4.1,item/echo_chest_boat,illustrated,
+deeperdarker,1.4.1,item/echo_door,illustrated,
+deeperdarker,1.4.1,item/echo_hanging_sign,illustrated,
+deeperdarker,1.4.1,item/echo_sign,illustrated,
+deeperdarker,1.4.1,item/empty_slot_shard,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,item/gleam_gel,illustrated,
+deeperdarker,1.4.1,item/gloomsherd,illustrated,
+deeperdarker,1.4.1,item/glowing_flowers,illustrated,
+deeperdarker,1.4.1,item/gray_sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/gray_sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,item/green_sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/green_sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,item/grime_ball,illustrated,
+deeperdarker,1.4.1,item/grime_brick,illustrated,
+deeperdarker,1.4.1,item/heart_of_the_deep,illustrated,
+deeperdarker,1.4.1,item/light_blue_sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/light_blue_sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,item/light_gray_sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/light_gray_sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,item/lime_sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/lime_sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,item/listener_gloomsherd,illustrated,
+deeperdarker,1.4.1,item/lite,illustrated,
+deeperdarker,1.4.1,item/magenta_sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/magenta_sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,item/orange_sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/orange_sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,item/pink_sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/pink_sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,item/purple_sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/purple_sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,item/red_sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/red_sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,item/reinforced_echo_shard,illustrated,
+deeperdarker,1.4.1,item/resonarium,illustrated,
+deeperdarker,1.4.1,item/resonarium_axe,illustrated,
+deeperdarker,1.4.1,item/resonarium_boots,illustrated,
+deeperdarker,1.4.1,item/resonarium_chestplate,illustrated,
+deeperdarker,1.4.1,item/resonarium_helmet,illustrated,
+deeperdarker,1.4.1,item/resonarium_hoe,illustrated,
+deeperdarker,1.4.1,item/resonarium_leggings,illustrated,
+deeperdarker,1.4.1,item/resonarium_pickaxe,illustrated,
+deeperdarker,1.4.1,item/resonarium_plate,illustrated,
+deeperdarker,1.4.1,item/resonarium_shovel,illustrated,
+deeperdarker,1.4.1,item/resonarium_sword,illustrated,
+deeperdarker,1.4.1,item/resonarium_upgrade_smithing_template,illustrated,
+deeperdarker,1.4.1,item/sculk_bone,illustrated,
+deeperdarker,1.4.1,item/sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,item/snapper_gloomsherd,illustrated,
+deeperdarker,1.4.1,item/sonorous_staff,illustrated,
+deeperdarker,1.4.1,item/sonorous_staff_charged,illustrated,
+deeperdarker,1.4.1,item/sonorous_staff_charging,review,Check aspect and frame timing
+deeperdarker,1.4.1,item/soul_crystal,illustrated,
+deeperdarker,1.4.1,item/soul_dust,illustrated,
+deeperdarker,1.4.1,item/soul_elytra,illustrated,
+deeperdarker,1.4.1,item/soul_elytra_broken,illustrated,
+deeperdarker,1.4.1,item/temple_gloomsherd,illustrated,
+deeperdarker,1.4.1,item/transmission_gloomsherd,illustrated,
+deeperdarker,1.4.1,item/ward_gloomsherd,illustrated,
+deeperdarker,1.4.1,item/warden_axe,illustrated,
+deeperdarker,1.4.1,item/warden_boots,illustrated,
+deeperdarker,1.4.1,item/warden_carapace,illustrated,
+deeperdarker,1.4.1,item/warden_chestplate,illustrated,
+deeperdarker,1.4.1,item/warden_helmet,illustrated,
+deeperdarker,1.4.1,item/warden_hoe,illustrated,
+deeperdarker,1.4.1,item/warden_leggings,illustrated,
+deeperdarker,1.4.1,item/warden_pickaxe,illustrated,
+deeperdarker,1.4.1,item/warden_shovel,illustrated,
+deeperdarker,1.4.1,item/warden_sword,illustrated,
+deeperdarker,1.4.1,item/warden_upgrade_smithing_template,illustrated,
+deeperdarker,1.4.1,item/wayfinder_gloomsherd,illustrated,
+deeperdarker,1.4.1,item/white_sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/white_sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,item/yellow_sculk_transmitter,illustrated,
+deeperdarker,1.4.1,item/yellow_sculk_transmitter_linked,illustrated,
+deeperdarker,1.4.1,mob_effect/sculk_affinity,illustrated,
+deeperdarker,1.4.1,mob_effect/sculk_omen,illustrated,
+deeperdarker,1.4.1,models/armor/resonarium_layer_1,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,models/armor/resonarium_layer_2,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,models/armor/warden_layer_1,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,models/armor/warden_layer_2,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,models/armor/warden_layer_3,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,painting/abstraction,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,painting/adventure,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,painting/carrot,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,painting/clouds,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,painting/echoer,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,painting/millipede,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,painting/ooze,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,trims/items/warden_helmet_trim,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,block/amorous_bristle,illustrated,
+undergarden,0.9.6,block/ancient_root_door_bottom,illustrated,
+undergarden,0.9.6,block/ancient_root_door_top,illustrated,
+undergarden,0.9.6,block/ancient_root_end,illustrated,
+undergarden,0.9.6,block/ancient_root_planks,illustrated,
+undergarden,0.9.6,block/ancient_root_side,illustrated,
+undergarden,0.9.6,block/ancient_root_trapdoor,illustrated,
+undergarden,0.9.6,block/ashen_deepturf,illustrated,
+undergarden,0.9.6,block/ashen_deepturf_block_side,illustrated,
+undergarden,0.9.6,block/ashen_deepturf_block_top,illustrated,
+undergarden,0.9.6,block/blisterberry_bush_0,illustrated,
+undergarden,0.9.6,block/blisterberry_bush_1,illustrated,
+undergarden,0.9.6,block/blisterberry_bush_2,illustrated,
+undergarden,0.9.6,block/blisterberry_bush_3,illustrated,
+undergarden,0.9.6,block/blood_mushroom,illustrated,
+undergarden,0.9.6,block/blood_mushroom_cap,illustrated,
+undergarden,0.9.6,block/blood_mushroom_stem,illustrated,
+undergarden,0.9.6,block/blue_mogmoss_rug,illustrated,
+undergarden,0.9.6,block/boomgourd_side,illustrated,
+undergarden,0.9.6,block/boomgourd_top,illustrated,
+undergarden,0.9.6,block/butterbunch,illustrated,
+undergarden,0.9.6,block/carved_gloomgourd,illustrated,
+undergarden,0.9.6,block/chiseled_depthrock_bricks,illustrated,
+undergarden,0.9.6,block/chiseled_shiverstone_bricks,illustrated,
+undergarden,0.9.6,block/chiseled_tremblecrust_bricks,illustrated,
+undergarden,0.9.6,block/cloggrum_bars,illustrated,
+undergarden,0.9.6,block/cloggrum_block,illustrated,
+undergarden,0.9.6,block/cloggrum_lantern,illustrated,
+undergarden,0.9.6,block/cloggrum_tiles,illustrated,
+undergarden,0.9.6,block/coarse_deepsoil,illustrated,
+undergarden,0.9.6,block/cracked_depthrock_bricks,illustrated,
+undergarden,0.9.6,block/cracked_shiverstone_bricks,illustrated,
+undergarden,0.9.6,block/cracked_tremblecrust_bricks,illustrated,
+undergarden,0.9.6,block/deepsoil,illustrated,
+undergarden,0.9.6,block/deepsoil_farmland,illustrated,
+undergarden,0.9.6,block/deepsoil_farmland_moist,illustrated,
+undergarden,0.9.6,block/deepturf,illustrated,
+undergarden,0.9.6,block/deepturf_block_side,illustrated,
+undergarden,0.9.6,block/deepturf_block_side_overlay,illustrated,
+undergarden,0.9.6,block/deepturf_block_top,illustrated,
+undergarden,0.9.6,block/denizen_totem_active,illustrated,
+undergarden,0.9.6,block/denizen_totem_inactive,illustrated,
+undergarden,0.9.6,block/denizen_totem_top,illustrated,
+undergarden,0.9.6,block/depthrock,illustrated,
+undergarden,0.9.6,block/depthrock_bed,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,block/depthrock_bricks,illustrated,
+undergarden,0.9.6,block/depthrock_cloggrum_ore,illustrated,
+undergarden,0.9.6,block/depthrock_coal_ore,illustrated,
+undergarden,0.9.6,block/depthrock_diamond_ore,illustrated,
+undergarden,0.9.6,block/depthrock_gold_ore,illustrated,
+undergarden,0.9.6,block/depthrock_iron_ore,illustrated,
+undergarden,0.9.6,block/depthrock_pebble,illustrated,
+undergarden,0.9.6,block/depthrock_pebbles,illustrated,
+undergarden,0.9.6,block/depthrock_regalium_ore,illustrated,
+undergarden,0.9.6,block/depthrock_tiles,illustrated,
+undergarden,0.9.6,block/depthrock_utherium_ore,illustrated,
+undergarden,0.9.6,block/ditchbulb_plant,illustrated,
+undergarden,0.9.6,block/ditchbulb_plant_bulb,illustrated,
+undergarden,0.9.6,block/ditchbulb_plant_ungrown,illustrated,
+undergarden,0.9.6,block/ditchbulb_plant_ungrown_bulb,illustrated,
+undergarden,0.9.6,block/dreadrock,illustrated,
+undergarden,0.9.6,block/dreadrock_bricks,illustrated,
+undergarden,0.9.6,block/dreadrock_rogdorium_ore,illustrated,
+undergarden,0.9.6,block/dreadrock_utherium_ore,illustrated,
+undergarden,0.9.6,block/droopvine,illustrated,
+undergarden,0.9.6,block/droopvine_glowy,illustrated,
+undergarden,0.9.6,block/droopvine_plant,illustrated,
+undergarden,0.9.6,block/droopvine_plant_glowy,illustrated,
+undergarden,0.9.6,block/engorged_blood_mushroom_cap,illustrated,
+undergarden,0.9.6,block/engorged_blood_mushroom_cap_2,illustrated,
+undergarden,0.9.6,block/engorged_blood_mushroom_cap_3,illustrated,
+undergarden,0.9.6,block/forgotten_block,illustrated,
+undergarden,0.9.6,block/froststeel_block,illustrated,
+undergarden,0.9.6,block/frozen_deepturf,illustrated,
+undergarden,0.9.6,block/frozen_deepturf_block_side,illustrated,
+undergarden,0.9.6,block/frozen_deepturf_block_top,illustrated,
+undergarden,0.9.6,block/glitterkelp,review,Check aspect and frame timing
+undergarden,0.9.6,block/glitterkelp_plant,review,Check aspect and frame timing
+undergarden,0.9.6,block/gloom_o_lantern,illustrated,
+undergarden,0.9.6,block/gloom_o_lantern_shard,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,block/gloomgourd_side,illustrated,
+undergarden,0.9.6,block/gloomgourd_top,illustrated,
+undergarden,0.9.6,block/goo_block_bottom,illustrated,
+undergarden,0.9.6,block/goo_block_side,illustrated,
+undergarden,0.9.6,block/goo_block_top,illustrated,
+undergarden,0.9.6,block/grongle_door_bottom,illustrated,
+undergarden,0.9.6,block/grongle_door_top,illustrated,
+undergarden,0.9.6,block/grongle_leaves,illustrated,
+undergarden,0.9.6,block/grongle_log_end,illustrated,
+undergarden,0.9.6,block/grongle_log_side,illustrated,
+undergarden,0.9.6,block/grongle_planks,illustrated,
+undergarden,0.9.6,block/grongle_sapling,illustrated,
+undergarden,0.9.6,block/grongle_trapdoor,illustrated,
+undergarden,0.9.6,block/gronglet,illustrated,
+undergarden,0.9.6,block/hanging_grongle_leaves,illustrated,
+undergarden,0.9.6,block/hanging_grongle_leaves_top,illustrated,
+undergarden,0.9.6,block/indigo_mushroom,illustrated,
+undergarden,0.9.6,block/indigo_mushroom_cap,illustrated,
+undergarden,0.9.6,block/indigo_mushroom_stem,illustrated,
+undergarden,0.9.6,block/infuser_inactive,illustrated,
+undergarden,0.9.6,block/infuser_infusing_rogdorium,illustrated,
+undergarden,0.9.6,block/infuser_infusing_utherium,illustrated,
+undergarden,0.9.6,block/ink_mushroom,illustrated,
+undergarden,0.9.6,block/ink_mushroom_cap,illustrated,
+undergarden,0.9.6,block/loose_tremblecrust,illustrated,
+undergarden,0.9.6,block/miserabell,illustrated,
+undergarden,0.9.6,block/mogmoss_rug,illustrated,
+undergarden,0.9.6,block/mushroom_veil,illustrated,
+undergarden,0.9.6,block/mushroom_veil_end,illustrated,
+undergarden,0.9.6,block/polished_depthrock,illustrated,
+undergarden,0.9.6,block/puff_mushroom,illustrated,
+undergarden,0.9.6,block/puff_mushroom_cap,illustrated,
+undergarden,0.9.6,block/puff_mushroom_stem,illustrated,
+undergarden,0.9.6,block/raw_cloggrum_block,illustrated,
+undergarden,0.9.6,block/raw_froststeel_block,illustrated,
+undergarden,0.9.6,block/regalium_block_side,illustrated,
+undergarden,0.9.6,block/regalium_block_top,illustrated,
+undergarden,0.9.6,block/rogdoric_ancient_root_side,illustrated,
+undergarden,0.9.6,block/rogdoric_gronglet,illustrated,
+undergarden,0.9.6,block/rogdorium_block,illustrated,
+undergarden,0.9.6,block/sediment,illustrated,
+undergarden,0.9.6,block/sediment_glass,illustrated,
+undergarden,0.9.6,block/sediment_glass_pane_top,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,block/seeping_ink,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,block/shard_torch,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,block/shimmerweed,illustrated,
+undergarden,0.9.6,block/shimmerweed_bulb,illustrated,
+undergarden,0.9.6,block/shiverstone,illustrated,
+undergarden,0.9.6,block/shiverstone_bricks,illustrated,
+undergarden,0.9.6,block/shiverstone_cloggrum_ore,illustrated,
+undergarden,0.9.6,block/shiverstone_coal_ore,illustrated,
+undergarden,0.9.6,block/shiverstone_diamond_ore,illustrated,
+undergarden,0.9.6,block/shiverstone_froststeel_ore,illustrated,
+undergarden,0.9.6,block/shiverstone_iron_ore,illustrated,
+undergarden,0.9.6,block/shiverstone_regalium_ore,illustrated,
+undergarden,0.9.6,block/shiverstone_utherium_ore,illustrated,
+undergarden,0.9.6,block/smog_vent_side,illustrated,
+undergarden,0.9.6,block/smog_vent_top,illustrated,
+undergarden,0.9.6,block/smogstem_door_bottom,illustrated,
+undergarden,0.9.6,block/smogstem_door_top,illustrated,
+undergarden,0.9.6,block/smogstem_leaves,illustrated,
+undergarden,0.9.6,block/smogstem_log_end,illustrated,
+undergarden,0.9.6,block/smogstem_log_side,illustrated,
+undergarden,0.9.6,block/smogstem_planks,illustrated,
+undergarden,0.9.6,block/smogstem_sapling,illustrated,
+undergarden,0.9.6,block/smogstem_trapdoor,illustrated,
+undergarden,0.9.6,block/stripped_grongle_log_end,illustrated,
+undergarden,0.9.6,block/stripped_grongle_log_side,illustrated,
+undergarden,0.9.6,block/stripped_smogstem_log_end,illustrated,
+undergarden,0.9.6,block/stripped_smogstem_log_side,illustrated,
+undergarden,0.9.6,block/stripped_wigglewood_log_end,illustrated,
+undergarden,0.9.6,block/stripped_wigglewood_log_side,illustrated,
+undergarden,0.9.6,block/tall_deepturf_bottom,illustrated,
+undergarden,0.9.6,block/tall_deepturf_top,illustrated,
+undergarden,0.9.6,block/tall_shimmerweed_bottom,illustrated,
+undergarden,0.9.6,block/tall_shimmerweed_bulb,illustrated,
+undergarden,0.9.6,block/tall_shimmerweed_top,illustrated,
+undergarden,0.9.6,block/tremblecrust,illustrated,
+undergarden,0.9.6,block/tremblecrust_bricks,illustrated,
+undergarden,0.9.6,block/tremblecrust_utherium_ore,illustrated,
+undergarden,0.9.6,block/underbean_bush_0,illustrated,
+undergarden,0.9.6,block/underbean_bush_1,illustrated,
+undergarden,0.9.6,block/underbean_bush_2,illustrated,
+undergarden,0.9.6,block/underbean_bush_3,illustrated,
+undergarden,0.9.6,block/undergarden_portal,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,block/utheric_gronglet,illustrated,
+undergarden,0.9.6,block/utherium_block,illustrated,
+undergarden,0.9.6,block/utherium_growth,illustrated,
+undergarden,0.9.6,block/veil_mushroom,illustrated,
+undergarden,0.9.6,block/veil_mushroom_cap,illustrated,
+undergarden,0.9.6,block/veil_mushroom_stem,illustrated,
+undergarden,0.9.6,block/wigglewood_door_bottom,illustrated,
+undergarden,0.9.6,block/wigglewood_door_top,illustrated,
+undergarden,0.9.6,block/wigglewood_leaves,illustrated,
+undergarden,0.9.6,block/wigglewood_log_end,illustrated,
+undergarden,0.9.6,block/wigglewood_log_side,illustrated,
+undergarden,0.9.6,block/wigglewood_planks,illustrated,
+undergarden,0.9.6,block/wigglewood_sapling,illustrated,
+undergarden,0.9.6,block/wigglewood_trapdoor,illustrated,
+undergarden,0.9.6,entity/boat/ancient_root,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/boat/grongle,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/boat/smogstem,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/boat/wigglewood,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/brute,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/brute_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/chest_boat/ancient_root,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/chest_boat/grongle,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/chest_boat/smogstem,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/chest_boat/wigglewood,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/denizen,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/denizen2,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/denizen2_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/denizen_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/dweller,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/dweller_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/dweller_saddle,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/forgotten,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/forgotten_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/forgotten_guardian,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/forgotten_guardian_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/gloomper,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/gloomper_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/greater_dweller,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/greater_dweller_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/gwib,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/gwib_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/gwibling,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/gwibling_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/minion,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/minion_eye,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/mog,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/mog_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/mog_naked,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/muncher,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/muncher_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/nargoyle,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/pot,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/potguy,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/potguy_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/rotbeast,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/rotbeast_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/rotbelcher,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/rotbelcher_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/rotling,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/rotling_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/rotwalker,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/rotwalker_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/scintling,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/scintling_glow,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/signs/ancient_root,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/signs/grongle,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/signs/hanging/ancient_root,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/signs/hanging/grongle,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/signs/hanging/smogstem,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/signs/hanging/wigglewood,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/signs/smogstem,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/signs/wigglewood,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/smog_mog,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/smog_mog_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/smog_mog_naked,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/sploogie,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/stoneborn,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/stoneborn_eyes,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,environment/otherside_vortex,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,fluid/virulent_mix_flow,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,fluid/virulent_mix_still,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/container/infuser/infuser,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/hanging_signs/ancient_root,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/hanging_signs/grongle,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/hanging_signs/smogstem,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/hanging_signs/wigglewood,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/brittleness_armor/empty,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/brittleness_armor/full,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/brittleness_armor/half,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/container/infuser/progress_bar_left,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/container/infuser/progress_bar_right,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/container/infuser/progress_bar_vertical,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/container/infuser/slot_blocked,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/utheric_infection/empty,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/utheric_infection/full,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/utheric_infection/full_lethal,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/utheric_infection/half,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/virulence_hearts/half,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/virulence_hearts/half_blinking,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/virulence_hearts/hardcore,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/virulence_hearts/hardcore_blinking,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/virulence_hearts/hardcore_half,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/virulence_hearts/hardcore_half_blinking,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/virulence_hearts/normal,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/virulence_hearts/normal_blinking,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,item/ancient_chestplate,illustrated,
+undergarden,0.9.6,item/ancient_helmet,illustrated,
+undergarden,0.9.6,item/ancient_leggings,illustrated,
+undergarden,0.9.6,item/ancient_root_boat,illustrated,
+undergarden,0.9.6,item/ancient_root_chest_boat,illustrated,
+undergarden,0.9.6,item/ancient_root_door,illustrated,
+undergarden,0.9.6,item/ancient_root_hanging_sign,illustrated,
+undergarden,0.9.6,item/ancient_root_sign,illustrated,
+undergarden,0.9.6,item/blisterberry,illustrated,
+undergarden,0.9.6,item/blisterbomb,illustrated,
+undergarden,0.9.6,item/blood_globule,illustrated,
+undergarden,0.9.6,item/bloody_stew,illustrated,
+undergarden,0.9.6,item/blue_mogmoss,illustrated,
+undergarden,0.9.6,item/brute_tusk,illustrated,
+undergarden,0.9.6,item/bucket_content/fallback,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,item/bucket_content/gwibling,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,item/catalyst,illustrated,
+undergarden,0.9.6,item/cloggrum_axe,illustrated,
+undergarden,0.9.6,item/cloggrum_battleaxe,illustrated,
+undergarden,0.9.6,item/cloggrum_battleaxe_inventory,illustrated,
+undergarden,0.9.6,item/cloggrum_boots,illustrated,
+undergarden,0.9.6,item/cloggrum_bucket,illustrated,
+undergarden,0.9.6,item/cloggrum_chestplate,illustrated,
+undergarden,0.9.6,item/cloggrum_helmet,illustrated,
+undergarden,0.9.6,item/cloggrum_hoe,illustrated,
+undergarden,0.9.6,item/cloggrum_ingot,illustrated,
+undergarden,0.9.6,item/cloggrum_lantern_item,illustrated,
+undergarden,0.9.6,item/cloggrum_leggings,illustrated,
+undergarden,0.9.6,item/cloggrum_nugget,illustrated,
+undergarden,0.9.6,item/cloggrum_pickaxe,illustrated,
+undergarden,0.9.6,item/cloggrum_shield,illustrated,
+undergarden,0.9.6,item/cloggrum_shovel,illustrated,
+undergarden,0.9.6,item/cloggrum_sword,illustrated,
+undergarden,0.9.6,item/cooked_gwibling,illustrated,
+undergarden,0.9.6,item/crumbling_catalyst,illustrated,
+undergarden,0.9.6,item/denizen_mask,illustrated,
+undergarden,0.9.6,item/depthrock_pebble,illustrated,
+undergarden,0.9.6,item/ditchbulb,illustrated,
+undergarden,0.9.6,item/ditchbulb_paste,illustrated,
+undergarden,0.9.6,item/droopvine_item,illustrated,
+undergarden,0.9.6,item/dweller_steak,illustrated,
+undergarden,0.9.6,item/empty_slot_battleaxe,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,item/forgotten_axe,illustrated,
+undergarden,0.9.6,item/forgotten_battleaxe,illustrated,
+undergarden,0.9.6,item/forgotten_battleaxe_inventory,illustrated,
+undergarden,0.9.6,item/forgotten_hoe,illustrated,
+undergarden,0.9.6,item/forgotten_ingot,illustrated,
+undergarden,0.9.6,item/forgotten_nugget,illustrated,
+undergarden,0.9.6,item/forgotten_pickaxe,illustrated,
+undergarden,0.9.6,item/forgotten_shovel,illustrated,
+undergarden,0.9.6,item/forgotten_sword,illustrated,
+undergarden,0.9.6,item/forgotten_upgrade_smithing_template,illustrated,
+undergarden,0.9.6,item/froststeel_axe,illustrated,
+undergarden,0.9.6,item/froststeel_boots,illustrated,
+undergarden,0.9.6,item/froststeel_chestplate,illustrated,
+undergarden,0.9.6,item/froststeel_helmet,illustrated,
+undergarden,0.9.6,item/froststeel_hoe,illustrated,
+undergarden,0.9.6,item/froststeel_ingot,illustrated,
+undergarden,0.9.6,item/froststeel_leggings,illustrated,
+undergarden,0.9.6,item/froststeel_nugget,illustrated,
+undergarden,0.9.6,item/froststeel_pickaxe,illustrated,
+undergarden,0.9.6,item/froststeel_shovel,illustrated,
+undergarden,0.9.6,item/froststeel_sword,illustrated,
+undergarden,0.9.6,item/glitterkelp,illustrated,
+undergarden,0.9.6,item/gloomgourd_pie,illustrated,
+undergarden,0.9.6,item/gloomgourd_seeds,illustrated,
+undergarden,0.9.6,item/gloomper_leg,illustrated,
+undergarden,0.9.6,item/goo_ball,illustrated,
+undergarden,0.9.6,item/grongle_boat,illustrated,
+undergarden,0.9.6,item/grongle_chest_boat,illustrated,
+undergarden,0.9.6,item/grongle_door,illustrated,
+undergarden,0.9.6,item/grongle_hanging_sign,illustrated,
+undergarden,0.9.6,item/grongle_sign,illustrated,
+undergarden,0.9.6,item/gwibling_bucket,illustrated,
+undergarden,0.9.6,item/indigo_stew,illustrated,
+undergarden,0.9.6,item/inky_stew,illustrated,
+undergarden,0.9.6,item/mogmoss,illustrated,
+undergarden,0.9.6,item/music_disc_gloomper_anthem,illustrated,
+undergarden,0.9.6,item/music_disc_gloomper_secret,illustrated,
+undergarden,0.9.6,item/music_disc_limax_maximus,illustrated,
+undergarden,0.9.6,item/music_disc_mammoth,illustrated,
+undergarden,0.9.6,item/music_disc_relict,illustrated,
+undergarden,0.9.6,item/raw_cloggrum,illustrated,
+undergarden,0.9.6,item/raw_dweller_meat,illustrated,
+undergarden,0.9.6,item/raw_froststeel,illustrated,
+undergarden,0.9.6,item/raw_gloomper_leg,illustrated,
+undergarden,0.9.6,item/raw_gwibling,illustrated,
+undergarden,0.9.6,item/regalium_crystal,illustrated,
+undergarden,0.9.6,item/roasted_underbeans,illustrated,
+undergarden,0.9.6,item/rogdorium,illustrated,
+undergarden,0.9.6,item/rogdorium_nugget,illustrated,
+undergarden,0.9.6,item/rogdorium_slot,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,item/rotten_blisterberry,illustrated,
+undergarden,0.9.6,item/slingshot,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_0,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_1,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_2,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_blisterberry_0,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_blisterberry_1,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_blisterberry_2,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_gooball_0,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_gooball_1,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_gooball_2,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_gronglet_0,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_gronglet_1,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_gronglet_2,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_rogdoric_gronglet_0,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_rogdoric_gronglet_1,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_rogdoric_gronglet_2,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_self_0,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_self_1,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_self_2,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_utheric_gronglet_0,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_utheric_gronglet_1,illustrated,
+undergarden,0.9.6,item/slingshot_pulling_utheric_gronglet_2,illustrated,
+undergarden,0.9.6,item/slop_bowl,illustrated,
+undergarden,0.9.6,item/smogstem_boat,illustrated,
+undergarden,0.9.6,item/smogstem_chest_boat,illustrated,
+undergarden,0.9.6,item/smogstem_door,illustrated,
+undergarden,0.9.6,item/smogstem_hanging_sign,illustrated,
+undergarden,0.9.6,item/smogstem_sign,illustrated,
+undergarden,0.9.6,item/spear,illustrated,
+undergarden,0.9.6,item/spear_inventory,illustrated,
+undergarden,0.9.6,item/twistytwig,illustrated,
+undergarden,0.9.6,item/underbean_on_a_stick,illustrated,
+undergarden,0.9.6,item/underbeans,illustrated,
+undergarden,0.9.6,item/utheric_cluster,illustrated,
+undergarden,0.9.6,item/utheric_shard,illustrated,
+undergarden,0.9.6,item/utherium_axe,illustrated,
+undergarden,0.9.6,item/utherium_boots,illustrated,
+undergarden,0.9.6,item/utherium_chestplate,illustrated,
+undergarden,0.9.6,item/utherium_crystal,illustrated,
+undergarden,0.9.6,item/utherium_helmet,illustrated,
+undergarden,0.9.6,item/utherium_hoe,illustrated,
+undergarden,0.9.6,item/utherium_leggings,illustrated,
+undergarden,0.9.6,item/utherium_pickaxe,illustrated,
+undergarden,0.9.6,item/utherium_shovel,illustrated,
+undergarden,0.9.6,item/utherium_slot,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,item/utherium_sword,illustrated,
+undergarden,0.9.6,item/veiled_stew,illustrated,
+undergarden,0.9.6,item/virulent_mix_bucket,illustrated,
+undergarden,0.9.6,item/wigglewood_boat,illustrated,
+undergarden,0.9.6,item/wigglewood_chest_boat,illustrated,
+undergarden,0.9.6,item/wigglewood_door,illustrated,
+undergarden,0.9.6,item/wigglewood_hanging_sign,illustrated,
+undergarden,0.9.6,item/wigglewood_sign,illustrated,
+undergarden,0.9.6,misc/gloomgourd_overlay,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,misc/utheric_infection_overlay,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,mob_effect/brittleness,illustrated,
+undergarden,0.9.6,mob_effect/chilly,illustrated,
+undergarden,0.9.6,mob_effect/featherweight,illustrated,
+undergarden,0.9.6,mob_effect/gooey,illustrated,
+undergarden,0.9.6,mob_effect/purity,illustrated,
+undergarden,0.9.6,mob_effect/virulence,illustrated,
+undergarden,0.9.6,mob_effect/virulent_resistance,illustrated,
+undergarden,0.9.6,models/armor/ancient_layer_1,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,models/armor/ancient_layer_2,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,models/armor/cloggrum_layer_1,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,models/armor/cloggrum_layer_2,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,models/armor/denizen_mask,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,models/armor/froststeel_layer_1,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,models/armor/froststeel_layer_2,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,models/armor/utherium_layer_1,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,models/armor/utherium_layer_2,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/gloomper_fart_1,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/gloomper_fart_2,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/gloomper_fart_3,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/grongle_spore_1,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/grongle_spore_2,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/grongle_spore_3,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_sparkle_1,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_sparkle_2,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_sparkle_3,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_1,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_10,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_11,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_12,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_13,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_14,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_15,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_16,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_17,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_18,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_19,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_2,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_20,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_21,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_22,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_3,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_4,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_5,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_6,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_7,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_8,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/rogdorium_wisp_9,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/shard,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/shimmer_0,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/shimmer_1,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/shimmer_2,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/shimmer_3,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/shimmer_4,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/shimmer_5,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/snowflake_1,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/snowflake_2,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/snowflake_3,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/utherium_crit,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,particle/utherium_flame,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,trims/color_palettes/cloggrum,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,trims/color_palettes/forgotten,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,trims/color_palettes/froststeel,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,trims/color_palettes/regalium,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,trims/color_palettes/utherium,review,Needs dedicated drawing or model verification
