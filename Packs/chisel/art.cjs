@@ -4,7 +4,8 @@ module.exports=kit=>{
  const {plate,path,paint,fill,gem,repeat,at,rot,mirror,group,frame,alpha,ring,boards,board,flange,glass,
   four,spin,pin,ashlar,pave,repeatGrid,slab,match,ramp,timber,dyes,rock,pulse,gear,place,neutral}=f
  const {d,b,s,h,q}=f.c
- const swatches={...rock,...timber,...dyes,bricks:'a55849',nether_brick:'532935',coal_block:'383441',
+ const swatches={...rock,...timber,...dyes,iron_block:'adbcc5',gold_block:'f0ba3c',
+  bricks:'a55849',nether_brick:'532935',coal_block:'383441',
   diamond_block:'5ee5e4',emerald_block:'32cd79',end_stone:'d7d794',glowstone:'ebbf6c',ice:'9dc3f0',
   lapis_block:'274cad',prismarine:'5aaf9c',purpur:'bf8dbc',redstone_block:'b82324',glass:'a7dfe9'}
  function face(style,material,index){
@@ -81,7 +82,9 @@ module.exports=kit=>{
   const art=styles[style]()
   return material==='ice'?alpha(.74,art):art
  }
+ const direct=require('./direct.cjs')(f,swatches,face)
  return key=>{
+  if(!key.startsWith('block/ctm/'))return direct(key)
   const [,,style,material,id]=key.split('/')
   if(!id)return place(4,4,120,gear(b,64,64,material.startsWith('mini')?.84:1.35))
   if(/^\d+$/.test(id)){
