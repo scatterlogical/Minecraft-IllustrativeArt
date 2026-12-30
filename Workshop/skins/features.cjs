@@ -51,7 +51,24 @@ function slider(key){
  const lid=stroke('M4 16L16 18 28 16',ink,2)
  return repeat(4,i=>at(i*32,32,asleep?lid:eye))+at(48,16,rune(ink,12)+rune(c,8)+rune(ivory,3))
 }
+// GeckoLib maps six separate faces to the torso. The north face carries the single crystal eye.
+// Continue the light quartz band around the sides without repeating the eye on the back.
+function amethystGolem(){
+ const quartz=(w)=>path('#39244d','M0 7L'+w*.5+' 8.7 '+w+' 7V12H0Z')+
+  path('#85739b','M0 7.5L'+w*.5+' 9.2 '+w+' 7.5V11L'+w*.5+' 12 0 11Z')+
+  path('#e1d8ef','M0 7.5L'+w*.5+' 9.1 '+w+' 7.5V8.8L'+w*.5+' 10.9 0 8.8Z')
+ const eye=path('#382044','M3.5 5.4L6 1.3 8.5 5.4 6 9.6Z')+
+  path('#9058ca','M4.4 5.5L6 2.2 7.6 5.5 6 8.7Z')+
+  path('#92e7ff','M5 5L6 3 7 5 6 8Z')+path('#ffffff','M5 5L6 3V7Z')+
+  path('#dab1fa','M0 2L1.8 .3H5L3 1.3ZM7 .3H10.2L12 2 9 1.3Z')
+ const point=path('#a06ae1','M1 8L3 3 5 4 6 0 9 4 10 3 11 8Z')+
+  path('#f5daff','M4 6L6 0 7 2ZM8 6L10 3 10.4 4Z')+path('#714eaf','M6 0L8 3 6 7 7 2Z')
+ return quartz(12)+eye+at(0,12,quartz(12))+at(12,0,quartz(10))+at(12,12,quartz(10))+
+  at(22,20,point)+at(0,24,point)
+}
+
 module.exports=(ns,key,w,h,seed)=>{
+ if(ns==='ars_nouveau'&&key==='entity/amethyst_golem')return amethystGolem()
  const name=key.split('/').pop()
  if(ns==='railcraft')return rail(key,name)
  if(ns==='aether'&&key.includes('/slider/'))return slider(key)

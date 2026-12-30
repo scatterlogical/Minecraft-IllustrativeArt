@@ -1,3 +1,4 @@
+const rails=require('./rails.cjs')
 module.exports=f=>{
  const {match,dyes,color,fill,plate,rot,repeat,at,frame,gem,path,ring,alpha,glass,spin,pave,four,pin,
   ramp,repeatGrid,group,cushion,mark}=f
@@ -7,9 +8,7 @@ module.exports=f=>{
   const m=match(dyes,material)?color(dyes,material):material.includes('glass')?f.c.e:ramp('a45f45')
   const base=fill(m,3)
   const border=(tone,width)=>{
-   const edge=plate(tone,0,0,128,width,2)
-   const pair=edge+rot(180,edge)
-   return (id===1||id===3?'':pair)+(id===2||id===3?'':rot(90,pair))
+   return rails(f,tone,width,id,style,material)
   }
   const lines=(tone,count)=>repeat(count,i=>plate(tone,128*(i+.5)/count-3,0,6,128,1))
   const flower=spin(8,gem(m,64,27,1.1))+gem(m,64,64,.9)
@@ -50,7 +49,7 @@ module.exports=f=>{
    else if(!has('clear'))art+=lines(lead,has('vertical')?6:2)
    if(clear&&has('diamond_bordered'))art+=lattice
    if(clear&&has('oak')){
-    const surround=four(plate(lead,0,0,128,13,2))
+    const surround=id<0?four(plate(lead,0,0,128,13,2)):''
     return art+surround+border(lead,16)
    }
    return art+border(lead,5)

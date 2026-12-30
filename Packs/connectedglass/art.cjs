@@ -13,8 +13,9 @@ module.exports=kit=>{
   const scratch=repeat(4,i=>rot(i*90,path(m,4,'M11 79L53 43 25 71Z M55 51L61 46 56 53Z')))
   const centre=pane+alpha(clear?.13:.49,glint)+(rough?alpha(.43,scratch):'')
   if(rule){
-   const border=alpha(clear?.35:.82,plate(m,0,0,128,dark?6:4,1))
-   const corner=alpha(clear?.35:.82,path(m,3,'M0 0H6L4 4 0 6Z'))
+   const opacity=key==='clear_glass/clear_glass'?1:clear?.35:.82
+   const border=alpha(opacity,plate(m,0,0,128,dark?6:4,1))
+   const corner=alpha(opacity,path(m,3,'M0 0H6L4 4 0 6Z'))
    return neighbours(f,'connectedglass',key,rule,centre,border,corner)
   }
   return centre+(edge?trim:'')

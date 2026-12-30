@@ -1,3 +1,4 @@
+const rails=require('./rails.cjs')
 module.exports=f=>{
  const {at,rot,plate,path,boards,board,match,timber,ramp,repeat,fill,pave,gem,group,pin,
   frame,alpha,four,ring,glass,mirror,place,spin,repeatGrid}=f
@@ -14,9 +15,7 @@ module.exports=f=>{
   const window=plate(m,12,14,104,100,5,true)
   const handle=plate(b,98,12,17,32,5)+pin(106,26,1.2)
   const trim=()=>{
-   const beam=plate(m,0,0,128,12,3)
-   const pair=beam+rot(180,beam)
-   return (id===1||id===3?'':pair)+(id===2||id===3?'':rot(90,pair))
+   return rails(f,m,12,id,style,material)
   }
   const ribs=(count,color=m)=>repeat(count,i=>plate(color,128/count*(i+.5)-4,0,8,128,2))
   if(material.endsWith('_door')||material.endsWith('_trapdoor')){

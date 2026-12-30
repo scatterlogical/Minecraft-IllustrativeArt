@@ -1,3 +1,4 @@
+const rails=require('./rails.cjs')
 // Chipped numbers its connected faces from zero. Unnumbered names are the standalone faces.
 module.exports=f=>{
  const {rock,ramp,repeat,fill,plate,at,rot,group,mirror,gem,path,paint,frame,ring,alpha,ashlar,pave,
@@ -18,9 +19,7 @@ module.exports=f=>{
   const cut=(x,y,w,h,i=1)=>ashlar(m,x,y,w,h,i)
   const face=base+cut(0,0,128,128)
   const trim=(size=11)=>{
-   const end=plate(m,0,0,128,size,2)
-   const pair=end+rot(180,end)
-   return (id===1||id===3?'':pair)+(id===2||id===3?'':rot(90,pair))
+   return rails(f,m,size,id,style,material)
   }
   const rough=repeat(17,i=>at(6+i*47%115,8+i*71%111,path(m,i%3?2:4,'M-4 3L1 -3 8 0 3 1Z')))
   const crack=path(m,0,'M23 0H32L38 21 59 38 55 64 85 82 78 105 94 128H88L72 109 76 86 49 68 52 40 33 24Z')
@@ -44,6 +43,11 @@ module.exports=f=>{
    if(expression)return face+path(m,1,expression,3)
    if(has('spider'))return face+spin(8,path(m,1,'M60 55L51 33 62 11 57 34 67 48Z'))+ring(m,64,64,.8)
    if(has('common_textures'))return base+alpha(.26,rough)+trim(6)
+   if(style==='bordered_X'){
+    const inset=path(m,2,'M0 64L64 0 128 64 64 128ZM13 64L64 115 115 64 64 13Z')
+    const facet=path(m,4,'M13 64L64 13 85 34 64 23Z M64 115L115 64 103 87Z')
+    return base+inset+facet+alpha(.33,rough)+trim(13)
+   }
    if(has('bordered'))return base+(has('brick')?scale(has('tiny')?2:1,pattern('running_bond')):
     has('tiled')?pattern('square_paving'):cut(0,0,128,128))+trim(13)
    if(has('pillar')&&!has('bricks')||has('column')){
