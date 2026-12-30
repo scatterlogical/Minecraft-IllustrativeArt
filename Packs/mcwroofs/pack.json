@@ -1,0 +1,12 @@
+{
+  "namespace": "mcwroofs",
+  "version": "2.3.2",
+  "native": {
+    "block/air": "Air"
+  },
+  "review": {
+    "block/grass": "Check foliage tint and shape",
+    "block/grass_block_top": "Check foliage tint and shape",
+    "block/water_gutter": "Confirm animation timing"
+  }
+}

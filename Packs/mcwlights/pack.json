@@ -1,0 +1,25 @@
+{
+  "namespace": "mcwlights",
+  "version": "1.1.5",
+  "native": {},
+  "review": {
+    "block/acacia_ceiling_fan": "Confirm animation timing",
+    "block/bell_lantern": "Confirm animation timing",
+    "block/birch_ceiling_fan": "Confirm animation timing",
+    "block/chain_lantern": "Confirm animation timing",
+    "block/cherry_ceiling_fan": "Confirm animation timing",
+    "block/covered_lantern": "Confirm animation timing",
+    "block/crimson_ceiling_fan": "Confirm animation timing",
+    "block/cross_lantern": "Confirm animation timing",
+    "block/dark_oak_ceiling_fan": "Confirm animation timing",
+    "block/festive_lantern": "Confirm animation timing",
+    "block/garden_light": "Confirm animation timing",
+    "block/jungle_ceiling_fan": "Confirm animation timing",
+    "block/mangrove_ceiling_fan": "Confirm animation timing",
+    "block/oak_ceiling_fan": "Confirm animation timing",
+    "block/spruce_ceiling_fan": "Confirm animation timing",
+    "block/striped_lantern": "Confirm animation timing",
+    "block/tavern_lantern": "Confirm animation timing",
+    "block/warped_ceiling_fan": "Confirm animation timing"
+  }
+}

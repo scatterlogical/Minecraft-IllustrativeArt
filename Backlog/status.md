@@ -66,3 +66,12 @@ The per-mod archives were checked against the combined build at both sizes.
 | [wave3a](wave3a.csv) | 1 | 2755 | 1 | 636 | 2755 | 0 |
 | [wave3b](wave3b.csv) | 2 | 1198 | 49 | 307 | 1198 | 0 |
 | [wave3c](wave3c.csv) | 1 | 1980 | 41 | 476 | 1980 | 0 |
+| [wave3d](wave3d.csv) | 7 | 669 | 1 | 89 | 669 | 0 |
+
+Wave 3 adds 6602 illustrated paths in 11 standalone packs. The remaining queue contains
+27528 candidate paths across 163 namespaces. See the linked CSVs for paths left native or awaiting review.
+
+Check orchard leaf tint, staged fruit and door alignment in the client. Test furniture with connected
+drawers and shelf overlays. The Design n Decor medium and large containers assume a 4 by 4 layout
+from the atlas dimensions, with repeated panels. Verify connected vault faces and catwalk cutouts.
+Check Macaw's door and shutter transparency, particularly with shaders.
