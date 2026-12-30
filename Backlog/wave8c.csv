@@ -74,8 +74,8 @@ little_big_redstone,1.9.13-1.21.1,block/microchip/side/purple,review,Check aspec
 little_big_redstone,1.9.13-1.21.1,block/microchip/side/red,review,Check aspect and frame timing
 little_big_redstone,1.9.13-1.21.1,block/microchip/side/white,review,Check aspect and frame timing
 little_big_redstone,1.9.13-1.21.1,block/microchip/side/yellow,review,Check aspect and frame timing
-little_big_redstone,1.9.13-1.21.1,block/microchip/signal_off_overlay,review,Check shader or layer alignment and tint
-little_big_redstone,1.9.13-1.21.1,block/microchip/signal_on_overlay,review,Check shader or layer alignment and tint
+little_big_redstone,1.9.13-1.21.1,block/microchip/signal_off_overlay,illustrated,
+little_big_redstone,1.9.13-1.21.1,block/microchip/signal_on_overlay,illustrated,
 little_big_redstone,1.9.13-1.21.1,block/microchip/top/black,review,Check aspect and frame timing
 little_big_redstone,1.9.13-1.21.1,block/microchip/top/blue,review,Check aspect and frame timing
 little_big_redstone,1.9.13-1.21.1,block/microchip/top/brown,review,Check aspect and frame timing
@@ -109,28 +109,28 @@ little_big_redstone,1.9.13-1.21.1,block/sticky_note/red,illustrated,
 little_big_redstone,1.9.13-1.21.1,block/sticky_note/text,illustrated,
 little_big_redstone,1.9.13-1.21.1,block/sticky_note/white,illustrated,
 little_big_redstone,1.9.13-1.21.1,block/sticky_note/yellow,illustrated,
-little_big_redstone,1.9.13-1.21.1,font/logic/and_gate,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/battery,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/calculator,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/comparator,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/debugger,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/io,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/nand_gate,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/nor_gate,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/not_gate,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/or_gate,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/pulse_throttler,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/randomizer,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/reader,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/rs_nor_latch,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/selector,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/sequencer,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/t_flip_flop,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/tag,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/logic/xor_gate,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/sticky_note/bulletpoint,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/sticky_note/checkbox_checked,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,font/sticky_note/checkbox_unchecked,review,Needs dedicated drawing or model verification
+little_big_redstone,1.9.13-1.21.1,font/logic/and_gate,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/battery,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/calculator,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/comparator,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/debugger,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/io,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/nand_gate,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/nor_gate,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/not_gate,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/or_gate,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/pulse_throttler,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/randomizer,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/reader,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/rs_nor_latch,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/selector,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/sequencer,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/t_flip_flop,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/tag,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/logic/xor_gate,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/sticky_note/bulletpoint,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/sticky_note/checkbox_checked,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,font/sticky_note/checkbox_unchecked,review,Check interface layout and sprite bounds
 little_big_redstone,1.9.13-1.21.1,gui/container/logic_array/inventory_background,review,Check interface layout and sprite bounds
 little_big_redstone,1.9.13-1.21.1,gui/container/logic_array/microchip_inventory_background,review,Check interface layout and sprite bounds
 little_big_redstone,1.9.13-1.21.1,gui/container/logic_config/background,review,Check interface layout and sprite bounds
@@ -254,37 +254,37 @@ little_big_redstone,1.9.13-1.21.1,item/sticky_note/red,illustrated,
 little_big_redstone,1.9.13-1.21.1,item/sticky_note/text,illustrated,
 little_big_redstone,1.9.13-1.21.1,item/sticky_note/white,illustrated,
 little_big_redstone,1.9.13-1.21.1,item/sticky_note/yellow,illustrated,
-little_big_redstone,1.9.13-1.21.1,logic/and_gate,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/background_circle,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/background_square,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/battery,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/border_circle,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/border_square,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/calculator_addition,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/calculator_subtraction,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/comparator,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/debugger,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/io_input,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/io_output,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/misconfigured,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/nand_gate,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/nor_gate,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/not_gate,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/or_gate,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/port_input,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/port_output,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/pulse_throttler,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/randomizer,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/reader,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/rs_nor_latch_off,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/rs_nor_latch_on,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/scanline,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/selector,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/sequencer,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/t_flip_flop_off,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/t_flip_flop_on,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/tag,review,Needs dedicated drawing or model verification
-little_big_redstone,1.9.13-1.21.1,logic/xor_gate,review,Needs dedicated drawing or model verification
+little_big_redstone,1.9.13-1.21.1,logic/and_gate,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/background_circle,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/background_square,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/battery,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/border_circle,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/border_square,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/calculator_addition,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/calculator_subtraction,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/comparator,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/debugger,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/io_input,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/io_output,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/misconfigured,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/nand_gate,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/nor_gate,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/not_gate,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/or_gate,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/port_input,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/port_output,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/pulse_throttler,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/randomizer,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/reader,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/rs_nor_latch_off,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/rs_nor_latch_on,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/scanline,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/selector,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/sequencer,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/t_flip_flop_off,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/t_flip_flop_on,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/tag,review,Check logic diagram and part layout
+little_big_redstone,1.9.13-1.21.1,logic/xor_gate,review,Check logic diagram and part layout
 morered,6.0.0.3,block/and_2_gate_middle_overlay,review,Check shader or layer alignment and tint
 morered,6.0.0.3,block/and_gate_middle_overlay,review,Check shader or layer alignment and tint
 morered,6.0.0.3,block/and_gate_symbol,illustrated,
@@ -337,16 +337,16 @@ morered,6.0.0.3,block/or_gate_output_overlay,review,Check shader or layer alignm
 morered,6.0.0.3,block/or_gate_symbol,illustrated,
 morered,6.0.0.3,block/orange_network_cable,illustrated,
 morered,6.0.0.3,block/pink_network_cable,illustrated,
-morered,6.0.0.3,block/placeholder_blank,review,Needs dedicated drawing or model verification
-morered,6.0.0.3,block/placeholder_down,review,Needs dedicated drawing or model verification
-morered,6.0.0.3,block/placeholder_east,review,Needs dedicated drawing or model verification
-morered,6.0.0.3,block/placeholder_in,review,Needs dedicated drawing or model verification
-morered,6.0.0.3,block/placeholder_north,review,Needs dedicated drawing or model verification
-morered,6.0.0.3,block/placeholder_out,review,Needs dedicated drawing or model verification
-morered,6.0.0.3,block/placeholder_south,review,Needs dedicated drawing or model verification
-morered,6.0.0.3,block/placeholder_thonk,review,Needs dedicated drawing or model verification
-morered,6.0.0.3,block/placeholder_up,review,Needs dedicated drawing or model verification
-morered,6.0.0.3,block/placeholder_west,review,Needs dedicated drawing or model verification
+morered,6.0.0.3,block/placeholder_blank,review,Keep original technical texture pending inspection
+morered,6.0.0.3,block/placeholder_down,review,Keep original technical texture pending inspection
+morered,6.0.0.3,block/placeholder_east,review,Keep original technical texture pending inspection
+morered,6.0.0.3,block/placeholder_in,review,Keep original technical texture pending inspection
+morered,6.0.0.3,block/placeholder_north,review,Keep original technical texture pending inspection
+morered,6.0.0.3,block/placeholder_out,review,Keep original technical texture pending inspection
+morered,6.0.0.3,block/placeholder_south,review,Keep original technical texture pending inspection
+morered,6.0.0.3,block/placeholder_thonk,review,Keep original technical texture pending inspection
+morered,6.0.0.3,block/placeholder_up,review,Keep original technical texture pending inspection
+morered,6.0.0.3,block/placeholder_west,review,Keep original technical texture pending inspection
 morered,6.0.0.3,block/plate_overlay,review,Check shader or layer alignment and tint
 morered,6.0.0.3,block/plate_torch,illustrated,
 morered,6.0.0.3,block/purple_network_cable,illustrated,
@@ -365,7 +365,7 @@ morered,6.0.0.3,block/xor_gate_output_overlay,review,Check shader or layer align
 morered,6.0.0.3,block/xor_gate_symbol,illustrated,
 morered,6.0.0.3,block/yellow_network_cable,illustrated,
 morered,6.0.0.3,item/bundled_cable_spool,illustrated,
-morered,6.0.0.3,item/placeholder,review,Needs dedicated drawing or model verification
+morered,6.0.0.3,item/placeholder,review,Keep original technical texture pending inspection
 morered,6.0.0.3,item/red_alloy_ingot,illustrated,
 morered,6.0.0.3,item/redwire_spool,illustrated,
 redstonepen,1.11.42,block/basic_gauge_inner,illustrated,
@@ -393,7 +393,7 @@ redstonepen,1.11.42,block/relay_block,illustrated,
 redstonepen,1.11.42,block/relay_track,illustrated,
 redstonepen,1.11.42,block/track,illustrated,
 redstonepen,1.11.42,block/track_connection,illustrated,
-redstonepen,1.11.42,block/track_overlay,review,Check shader or layer alignment and tint
+redstonepen,1.11.42,block/track_overlay,illustrated,
 redstonepen,1.11.42,block/track_particle,review,Needs dedicated drawing or model verification
 redstonepen,1.11.42,gui/control_box_gui,review,Check interface layout and sprite bounds
 redstonepen,1.11.42,item/pen,illustrated,

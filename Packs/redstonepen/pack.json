@@ -4,7 +4,6 @@
   "native": {},
   "review": {
     "gui/control_box_gui": "Check interface layout and sprite bounds",
-    "block/track_overlay": "Check shader or layer alignment and tint",
     "block/track_particle": "Needs dedicated drawing or model verification"
   }
 }

@@ -10,6 +10,14 @@ module.exports=kit=>{
   const item=key.startsWith('item/'),index=Number(n.match(/[0-9]+$/)?.[0]||0)
   const c=has('reinforced')?d:has('compressed')?s:has('pneumatic')?t:f.hueFor(n,h)
   if(item){
+   if(has('memory_stick_layer'))return rot(31,plate(q,42,index===1?56:91,44,9))
+   if(has('eyepiece'))return gem(t,82,63,.78)
+   if(has('overlay')){
+    if(has('helmet'))return f.neutral(path(q,4,'M29 64L81 53 96 61 78 64 81 60 43 72Z'))
+    if(has('boots'))return place(3,26,77,plate(q,49,20,53,9))+place(49,37,77,plate(q,49,20,53,9))
+    if(has('chestplate'))return index===2?gem(q,64,90,.52):plate(q,36,63,16,10)
+    if(has('leggings'))return repeat(2,i=>plate(q,21+i*60,80,26,11))
+   }
    if(has('canister'))return has('array')?repeat(3,i=>plate(c,13+35*i,17,32,95,9)+gem(t,29+35*i,43,.67)):
     plate(c,32,17,64,99,14)+plate(s,43,5,42,20)+small(f.dial(b),56)
    if(has('bandage'))return rot(28,plate(q,37,7,54,114)+small(rune(j,'heal'),47))

@@ -15,7 +15,7 @@
     "gui/sprites/window_darkmode": "Check interface layout and sprite bounds",
     "gui/sprites/window_inner": "Check interface layout and sprite bounds",
     "gui/sprites/window_inner_darkmode": "Check interface layout and sprite bounds",
-    "guide/buttons": "Needs dedicated drawing or model verification",
-    "guide/diamond": "Needs dedicated drawing or model verification"
+    "guide/buttons": "Check interface layout and sprite bounds",
+    "guide/diamond": "Check book page and illustration layout"
   }
 }

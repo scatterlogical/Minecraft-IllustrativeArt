@@ -200,10 +200,10 @@ The per-mod archives were checked against the combined build at both sizes.
 
 | Batch | Packs | Illustrated | Native | Review | Atlas matches | Unobserved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [wave8a](wave8a.csv) | 6 | 236 | 0 | 42 | 165 | 71 |
-| [wave8b](wave8b.csv) | 7 | 185 | 0 | 458 | 185 | 0 |
-| [wave8c](wave8c.csv) | 5 | 232 | 0 | 201 | 232 | 0 |
-| [wave8d](wave8d.csv) | 4 | 265 | 0 | 678 | 265 | 0 |
-| [wave8e](wave8e.csv) | 6 | 216 | 0 | 116 | 216 | 0 |
-| [wave8f](wave8f.csv) | 13 | 125 | 9 | 1068 | 110 | 15 |
+| [wave8a](wave8a.csv) | 6 | 243 | 0 | 35 | 172 | 71 |
+| [wave8b](wave8b.csv) | 7 | 188 | 0 | 455 | 188 | 0 |
+| [wave8c](wave8c.csv) | 5 | 235 | 0 | 198 | 235 | 0 |
+| [wave8d](wave8d.csv) | 4 | 274 | 0 | 669 | 274 | 0 |
+| [wave8e](wave8e.csv) | 6 | 219 | 0 | 113 | 219 | 0 |
+| [wave8f](wave8f.csv) | 13 | 129 | 9 | 1064 | 114 | 15 |
 | [wave8g](wave8g.csv) | 2 | 10 | 0 | 18 | 10 | 0 |

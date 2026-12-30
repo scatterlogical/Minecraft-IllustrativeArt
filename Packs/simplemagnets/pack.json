@@ -3,15 +3,15 @@
   "version": "1.1.12+c",
   "native": {},
   "review": {
-    "blacklist_button": "Needs dedicated drawing or model verification",
+    "blacklist_button": "Check interface layout and sprite bounds",
     "checkmarkbox": "Needs dedicated drawing or model verification",
-    "demagnetization_coil_screen": "Needs dedicated drawing or model verification",
-    "durability_button": "Needs dedicated drawing or model verification",
-    "filtered_demagnetization_coil_screen": "Needs dedicated drawing or model verification",
-    "left_right_arrow_buttons": "Needs dedicated drawing or model verification",
-    "plus_minus_buttons": "Needs dedicated drawing or model verification",
-    "screen": "Needs dedicated drawing or model verification",
-    "up_down_arrow_buttons": "Needs dedicated drawing or model verification",
-    "visualize_button": "Needs dedicated drawing or model verification"
+    "demagnetization_coil_screen": "Check interface layout and sprite bounds",
+    "durability_button": "Check interface layout and sprite bounds",
+    "filtered_demagnetization_coil_screen": "Check interface layout and sprite bounds",
+    "left_right_arrow_buttons": "Check interface layout and sprite bounds",
+    "plus_minus_buttons": "Check interface layout and sprite bounds",
+    "screen": "Check interface layout and sprite bounds",
+    "up_down_arrow_buttons": "Check interface layout and sprite bounds",
+    "visualize_button": "Check interface layout and sprite bounds"
   }
 }

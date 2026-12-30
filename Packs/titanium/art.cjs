@@ -19,7 +19,7 @@ module.exports=kit=>{
   const part=()=>{
    if(has('casing'))return small(frame(c),100)
    if(has('grindings')||has('flakes'))return repeat(6,i=>gem(c,22+i*37%90,43+i*23%60,.68))
-   if(has('purified'))return f.dust(c)+f.spark(q,70,23,.66)
+   if(has('purified'))return f.dust(c)+f.spark(q,70,30,.56)
    if(has('reinforced'))return f.part(c,'plate')+small(has('alt')?rune(s,'shield'):frame(s),66)
    if(has('dense'))return place(8,33,92,f.part(c,'plate'))+place(24,6,92,f.part(c,'plate'))
    if(has('pebbles'))return repeat(4,i=>round(c,24+i*25,76-i%2*31,.38))

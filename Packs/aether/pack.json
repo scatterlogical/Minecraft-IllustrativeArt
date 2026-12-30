@@ -86,7 +86,7 @@
     "entity/mobs/moa/skins/valkyrie_moa/valkyrie_moa_saddle": "Check mapped mesh UVs",
     "entity/mobs/zephyr/zephyr_classic": "Check mapped mesh UVs",
     "entity/projectile/crystals/electric_ball": "Check mapped mesh UVs",
-    "font/logomarks": "Needs dedicated drawing or model verification",
+    "font/logomarks": "Check interface layout and sprite bounds",
     "gui/menu_api/menu_icon_aether": "Check interface layout and sprite bounds",
     "gui/sprites/boss_bar/slider": "Check interface layout and sprite bounds",
     "gui/sprites/boss_bar/slider_background": "Check interface layout and sprite bounds",
@@ -223,8 +223,8 @@
     "trims/color_palettes/golden_amber": "Check mapped mesh UVs",
     "trims/color_palettes/gravitite": "Check mapped mesh UVs",
     "trims/color_palettes/zanite": "Check mapped mesh UVs",
-    "blur/inebriation_vignette": "Needs dedicated drawing or model verification",
-    "blur/remedy_vignette": "Needs dedicated drawing or model verification",
-    "blur/shield_of_repulsion_vignette": "Needs dedicated drawing or model verification"
+    "blur/inebriation_vignette": "Check renderer and layer alignment",
+    "blur/remedy_vignette": "Check renderer and layer alignment",
+    "blur/shield_of_repulsion_vignette": "Check renderer and layer alignment"
   }
 }

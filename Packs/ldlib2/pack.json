@@ -124,7 +124,7 @@
     "gui/slot": "Check interface layout and sprite bounds",
     "gui/tabs_left": "Check interface layout and sprite bounds",
     "gui/up": "Check interface layout and sprite bounds",
-    "block/machine_coil_cupronickel_bloom_ctm": "Needs dedicated drawing or model verification",
-    "block/machine_coil_cupronickel_ctm": "Needs dedicated drawing or model verification"
+    "block/machine_coil_cupronickel_bloom_ctm": "Check connected tile layout and joins",
+    "block/machine_coil_cupronickel_ctm": "Check connected tile layout and joins"
   }
 }

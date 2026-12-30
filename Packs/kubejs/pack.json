@@ -9,20 +9,17 @@
     "block/thick_fluid_still": "Check aspect and frame timing",
     "block/thin_fluid_flow": "Check aspect and frame timing",
     "block/thin_fluid_still": "Check aspect and frame timing",
-    "font/icons/crafting": "Needs dedicated drawing or model verification",
-    "font/icons/kube": "Needs dedicated drawing or model verification",
-    "font/icons/vscode": "Needs dedicated drawing or model verification",
+    "font/icons/crafting": "Check interface layout and sprite bounds",
+    "font/icons/kube": "Check interface layout and sprite bounds",
+    "font/icons/vscode": "Check interface layout and sprite bounds",
     "gui/container/generic_background": "Check interface layout and sprite bounds",
     "item/superthermal_transference_coil": "Check aspect and frame timing",
     "misc/wildcard": "Needs dedicated drawing or model verification",
     "kubejs_logo": "Needs dedicated drawing or model verification",
     "scatternauts/quest_arrow": "Needs dedicated drawing or model verification",
     "block/base": "Needs dedicated drawing or model verification",
-    "block/example_block": "Needs dedicated drawing or model verification",
+    "block/example_block": "Keep original technical texture pending inspection",
     "block/unknown": "Needs dedicated drawing or model verification",
-    "item/bucket": "Needs dedicated drawing or model verification",
-    "item/bucket_fluid": "Needs dedicated drawing or model verification",
-    "item/bucket_mask": "Check shader or layer alignment and tint",
-    "item/example_item": "Needs dedicated drawing or model verification"
+    "item/example_item": "Keep original technical texture pending inspection"
   }
 }

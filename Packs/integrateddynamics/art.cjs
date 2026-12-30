@@ -24,6 +24,7 @@ module.exports=kit=>{
   if(has('cable'))return f.pipe(c)
   if(has('door'))return f.draw('block/menril_door_'+(has('upper')?'top':'bottom'),c,d)
   if(has('torch'))return plate(has('stone')?s:h,53,24,22,104)+gem(t,64,25,1.2)
+  if(has('overlay'))return repeat(4,i=>plate(q,42,85-16*i,44,10))
   if(has('battery'))return has('up')?port(c,b):slab(d)+small(f.battery(has('creative')?v:t,has('full')?4:1),112)
   if(has('brick'))return f.pave(c,'running_bond')
   if(has('squeezer'))return rot(has('_y')?90:0,slab(c)+f.press(s,false))

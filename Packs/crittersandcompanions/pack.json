@@ -147,6 +147,6 @@
     "gui/roly_poly_chest": "Check interface layout and sprite bounds",
     "gui/sprites/roly_poly/remove_chest": "Check interface layout and sprite bounds",
     "gui/sprites/roly_poly/remove_chest_highlighted": "Check interface layout and sprite bounds",
-    "item/armor/acorn": "Needs dedicated drawing or model verification"
+    "item/armor/acorn": "Check mapped mesh UVs"
   }
 }

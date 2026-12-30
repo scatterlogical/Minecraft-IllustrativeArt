@@ -9,13 +9,6 @@
     "particle/sparkle_1": "Check particle transparency and timing",
     "particle/sparkle_2": "Check particle transparency and timing",
     "particle/sparkle_3": "Check particle transparency and timing",
-    "block/gleaming_salad_details": "Needs dedicated drawing or model verification",
-    "block/gleaming_salad_leftovers": "Needs dedicated drawing or model verification",
-    "block/honey_glazed_ham_details": "Needs dedicated drawing or model verification",
-    "block/honey_glazed_ham_leftovers": "Needs dedicated drawing or model verification",
-    "block/roast_chicken_details": "Needs dedicated drawing or model verification",
-    "block/roast_chicken_leftovers": "Needs dedicated drawing or model verification",
-    "block/shepherds_pie_leftovers": "Needs dedicated drawing or model verification",
-    "item/debug_pumpkin_pie": "Needs dedicated drawing or model verification"
+    "item/debug_pumpkin_pie": "Keep original technical texture pending inspection"
   }
 }

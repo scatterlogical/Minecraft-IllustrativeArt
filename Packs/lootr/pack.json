@@ -9,13 +9,13 @@
     "gui/sprites/toast/container_alert": "Check interface layout and sprite bounds",
     "gui/sprites/toast/decay": "Check interface layout and sprite bounds",
     "gui/sprites/toast/refresh": "Check interface layout and sprite bounds",
-    "chest_trapped": "Needs dedicated drawing or model verification",
-    "chest_trapped_opened": "Needs dedicated drawing or model verification",
-    "old_chest": "Needs dedicated drawing or model verification",
-    "old_chest_opened": "Needs dedicated drawing or model verification",
-    "old_chest_trapped": "Needs dedicated drawing or model verification",
-    "old_chest_trapped_opened": "Needs dedicated drawing or model verification",
-    "old_shulker": "Needs dedicated drawing or model verification",
-    "old_shulker_opened": "Needs dedicated drawing or model verification"
+    "chest_trapped": "Check mapped mesh UVs",
+    "chest_trapped_opened": "Check mapped mesh UVs",
+    "old_chest": "Check mapped mesh UVs",
+    "old_chest_opened": "Check mapped mesh UVs",
+    "old_chest_trapped": "Check mapped mesh UVs",
+    "old_chest_trapped_opened": "Check mapped mesh UVs",
+    "old_shulker": "Check mapped mesh UVs",
+    "old_shulker_opened": "Check mapped mesh UVs"
   }
 }

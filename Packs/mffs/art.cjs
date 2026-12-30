@@ -20,7 +20,7 @@ module.exports=kit=>{
    if(has('sphere'))return round(t,64,64,1.19)+gem(q,45,39,.59)
    if(has('dome'))return path(t,3,'M6 93Q64 -63 122 93Q64 116 6 93Z',4)
    if(has('custom'))return f.gear(t,64,64)
-   return plate(t,23,25,82,83,15)+ring(has('tube')?d:t,64,28,.83)
+   return plate(t,23,25,82,83,15)+ring(has('tube')?d:t,64,35,.83)
   }
   if(has('focus'))return f.medallion(s,rune(t,'aim'))
   if(has('handbook'))return f.book(t)

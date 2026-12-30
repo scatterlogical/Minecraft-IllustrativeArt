@@ -224,7 +224,7 @@ crittersandcompanions,2.7.1,gui/sprites/roly_poly/remove_chest,review,Check inte
 crittersandcompanions,2.7.1,gui/sprites/roly_poly/remove_chest_highlighted,review,Check interface layout and sprite bounds
 crittersandcompanions,2.7.1,item/acorn,illustrated,
 crittersandcompanions,2.7.1,item/acorn_hat,illustrated,
-crittersandcompanions,2.7.1,item/armor/acorn,review,Needs dedicated drawing or model verification
+crittersandcompanions,2.7.1,item/armor/acorn,review,Check mapped mesh UVs
 crittersandcompanions,2.7.1,item/bucket_content/dumbo_octopus,illustrated,
 crittersandcompanions,2.7.1,item/bucket_content/koi_fish,illustrated,
 crittersandcompanions,2.7.1,item/bucket_content/sea_bunny,illustrated,
@@ -324,20 +324,20 @@ lootr,1.21.1-1.11.38.127,block/old_opened_barrel_top_open,illustrated,
 lootr,1.21.1-1.11.38.127,block/silver_planks,illustrated,
 lootr,1.21.1-1.11.38.127,block/suspicious_gravel_open,illustrated,
 lootr,1.21.1-1.11.38.127,block/suspicious_sand_open,illustrated,
-lootr,1.21.1-1.11.38.127,chest_trapped,review,Needs dedicated drawing or model verification
-lootr,1.21.1-1.11.38.127,chest_trapped_opened,review,Needs dedicated drawing or model verification
+lootr,1.21.1-1.11.38.127,chest_trapped,review,Check mapped mesh UVs
+lootr,1.21.1-1.11.38.127,chest_trapped_opened,review,Check mapped mesh UVs
 lootr,1.21.1-1.11.38.127,entity/decorated_pot/loot_pottery_pattern,review,Check mapped mesh UVs
 lootr,1.21.1-1.11.38.127,entity/loot_pot,review,Check mapped mesh UVs
 lootr,1.21.1-1.11.38.127,entity/loot_pot_open,review,Check mapped mesh UVs
 lootr,1.21.1-1.11.38.127,gui/sprites/toast/container_alert,review,Check interface layout and sprite bounds
 lootr,1.21.1-1.11.38.127,gui/sprites/toast/decay,review,Check interface layout and sprite bounds
 lootr,1.21.1-1.11.38.127,gui/sprites/toast/refresh,review,Check interface layout and sprite bounds
-lootr,1.21.1-1.11.38.127,old_chest,review,Needs dedicated drawing or model verification
-lootr,1.21.1-1.11.38.127,old_chest_opened,review,Needs dedicated drawing or model verification
-lootr,1.21.1-1.11.38.127,old_chest_trapped,review,Needs dedicated drawing or model verification
-lootr,1.21.1-1.11.38.127,old_chest_trapped_opened,review,Needs dedicated drawing or model verification
-lootr,1.21.1-1.11.38.127,old_shulker,review,Needs dedicated drawing or model verification
-lootr,1.21.1-1.11.38.127,old_shulker_opened,review,Needs dedicated drawing or model verification
+lootr,1.21.1-1.11.38.127,old_chest,review,Check mapped mesh UVs
+lootr,1.21.1-1.11.38.127,old_chest_opened,review,Check mapped mesh UVs
+lootr,1.21.1-1.11.38.127,old_chest_trapped,review,Check mapped mesh UVs
+lootr,1.21.1-1.11.38.127,old_chest_trapped_opened,review,Check mapped mesh UVs
+lootr,1.21.1-1.11.38.127,old_shulker,review,Check mapped mesh UVs
+lootr,1.21.1-1.11.38.127,old_shulker_opened,review,Check mapped mesh UVs
 modularbees,1.21.1-3.4-neoforge,block/bee_extractor,illustrated,
 modularbees,1.21.1-3.4-neoforge,block/beehive_alveary,illustrated,
 modularbees,1.21.1-3.4-neoforge,block/beehive_border,illustrated,
@@ -414,179 +414,179 @@ quark,4.1-490,block/chute_side,illustrated,
 quark,4.1-490,block/cloud,illustrated,
 quark,4.1-490,block/deepslate_furnace_top,illustrated,
 quark,4.1-490,block/gold_bars_but_its_actually_just_one,illustrated,
-quark,4.1-490,block/magnet_north_on_overlay,review,Check shader or layer alignment and tint
-quark,4.1-490,block/magnet_side_on_overlay,review,Check shader or layer alignment and tint
-quark,4.1-490,block/magnet_south_on_overlay,review,Check shader or layer alignment and tint
+quark,4.1-490,block/magnet_north_on_overlay,illustrated,
+quark,4.1-490,block/magnet_side_on_overlay,illustrated,
+quark,4.1-490,block/magnet_south_on_overlay,illustrated,
 quark,4.1-490,block/randomizer_off,illustrated,
 quark,4.1-490,block/randomizer_on_left,illustrated,
 quark,4.1-490,block/randomizer_on_right,illustrated,
-quark,4.1-490,block/tiny_potato/ace,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/agender,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/aro,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/aureylian,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/bi,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/bob,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/bosnia,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/default,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/genderfluid,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/gray,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/halloween,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/lesbian,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/pan,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/pride,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/robo,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/sus,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/tomato,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/trans,review,Needs dedicated drawing or model verification
-quark,4.1-490,block/tiny_potato/wire,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/cheer,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/clap,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/custom,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/dab,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/dance,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/exorcist,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/facepalm,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/headbang,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/jet,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/no,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/patreon_t1,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/patreon_t2,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/patreon_t3,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/patreon_t4,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/patreon_t99,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/point,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/salute,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/shrug,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/think,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/tpose,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/wave,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/weep,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/yes,review,Needs dedicated drawing or model verification
-quark,4.1-490,emote/zombie,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/crab/blue,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/crab/green,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/crab/red,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/forgotten/main,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/foxhound/black/hostile,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/foxhound/black/idle,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/foxhound/black/sleeping,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/foxhound/blue/hostile,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/foxhound/blue/idle,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/foxhound/blue/sleeping,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/foxhound/red/hostile,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/foxhound/red/idle,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/foxhound/red/sleeping,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/frog,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/shiba/shiba0,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/shiba/shiba1,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/shiba/shiba2,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/shiba/shiba_rare,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/stoneling/andesite,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/stoneling/basalt,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/stoneling/diorite,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/stoneling/granite,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/stoneling/jasper,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/stoneling/limestone,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/stoneling/marble,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/stoneling/slate,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/stoneling/stone,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/toretoise/base,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/acebee/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/acebee/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/acebee/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/acebee/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/agenbee/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/agenbee/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/agenbee/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/agenbee/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/arobee/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/arobee/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/arobee/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/arobee/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/beefluid/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/beefluid/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/beefluid/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/beefluid/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/beequeer/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/beequeer/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/beequeer/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/beequeer/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/beesexual/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/beesexual/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/beesexual/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/beesexual/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/enbee/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/enbee/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/enbee/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/enbee/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/gaybee/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/gaybee/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/gaybee/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/gaybee/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/helen/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/helen/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/helen/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/helen/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/interbee/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/interbee/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/interbee/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/interbee/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/lesbeean/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/lesbeean/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/lesbeean/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/lesbeean/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/panbee/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/panbee/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/panbee/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/panbee/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/polysexbee/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/polysexbee/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/polysexbee/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/polysexbee/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/transbee/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/transbee/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/transbee/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/bees/transbee/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/chicken1,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/chicken2,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/chicken3,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/chicken4,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/chicken5,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/chicken6,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/chicken_shiny,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/cow1,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/cow2,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/cow3,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/cow4,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/cow_shiny,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/dolphin_shiny,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/llama_shiny,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/pig1,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/pig2,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/pig3,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/pig_shiny,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/variants/rabbit_shiny,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/wraith,review,Needs dedicated drawing or model verification
-quark,4.1-490,entity_icon/wrapped,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_black,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_blank,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_blue,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_brown,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_cyan,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_gray,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_green,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_light_blue,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_light_gray,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_lime,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_magenta,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_orange,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_pink,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_purple,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_rainbow,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_red,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_white,review,Needs dedicated drawing or model verification
-quark,4.1-490,glint/enchanted_item_glint_yellow,review,Needs dedicated drawing or model verification
+quark,4.1-490,block/tiny_potato/ace,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/agender,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/angry,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/aro,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/aureylian,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/bi,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/bob,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/bosnia,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/default,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/genderfluid,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/gray,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/halloween,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/lesbian,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/pan,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/pride,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/robo,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/sus,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/tomato,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/trans,review,Check mapped mesh UVs
+quark,4.1-490,block/tiny_potato/wire,review,Check mapped mesh UVs
+quark,4.1-490,emote/cheer,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/clap,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/custom,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/dab,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/dance,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/exorcist,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/facepalm,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/headbang,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/jet,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/no,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/patreon_t1,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/patreon_t2,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/patreon_t3,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/patreon_t4,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/patreon_t99,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/point,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/salute,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/shrug,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/think,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/tpose,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/wave,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/weep,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/yes,review,Check interface layout and sprite bounds
+quark,4.1-490,emote/zombie,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/crab/blue,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/crab/green,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/crab/red,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/forgotten/main,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/foxhound/black/hostile,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/foxhound/black/idle,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/foxhound/black/sleeping,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/foxhound/blue/hostile,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/foxhound/blue/idle,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/foxhound/blue/sleeping,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/foxhound/red/hostile,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/foxhound/red/idle,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/foxhound/red/sleeping,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/frog,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/shiba/shiba0,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/shiba/shiba1,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/shiba/shiba2,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/shiba/shiba_rare,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/stoneling/andesite,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/stoneling/basalt,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/stoneling/diorite,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/stoneling/granite,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/stoneling/jasper,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/stoneling/limestone,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/stoneling/marble,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/stoneling/slate,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/stoneling/stone,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/toretoise/base,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/acebee/angry,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/acebee/angry_nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/acebee/nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/acebee/normal,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/agenbee/angry,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/agenbee/angry_nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/agenbee/nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/agenbee/normal,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/arobee/angry,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/arobee/angry_nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/arobee/nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/arobee/normal,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/beefluid/angry,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/beefluid/angry_nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/beefluid/nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/beefluid/normal,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/beequeer/angry,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/beequeer/angry_nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/beequeer/nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/beequeer/normal,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/beesexual/angry,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/beesexual/angry_nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/beesexual/nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/beesexual/normal,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/enbee/angry,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/enbee/angry_nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/enbee/nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/enbee/normal,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/gaybee/angry,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/gaybee/angry_nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/gaybee/nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/gaybee/normal,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/helen/angry,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/helen/angry_nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/helen/nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/helen/normal,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/interbee/angry,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/interbee/angry_nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/interbee/nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/interbee/normal,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/lesbeean/angry,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/lesbeean/angry_nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/lesbeean/nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/lesbeean/normal,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/panbee/angry,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/panbee/angry_nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/panbee/nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/panbee/normal,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/polysexbee/angry,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/polysexbee/angry_nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/polysexbee/nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/polysexbee/normal,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/transbee/angry,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/transbee/angry_nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/transbee/nectar,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/bees/transbee/normal,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/chicken1,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/chicken2,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/chicken3,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/chicken4,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/chicken5,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/chicken6,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/chicken_shiny,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/cow1,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/cow2,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/cow3,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/cow4,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/cow_shiny,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/dolphin_shiny,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/llama_shiny,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/pig1,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/pig2,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/pig3,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/pig_shiny,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/variants/rabbit_shiny,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/wraith,review,Check interface layout and sprite bounds
+quark,4.1-490,entity_icon/wrapped,review,Check interface layout and sprite bounds
+quark,4.1-490,glint/enchanted_item_glint_black,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_blank,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_blue,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_brown,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_cyan,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_gray,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_green,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_light_blue,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_light_gray,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_lime,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_magenta,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_orange,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_pink,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_purple,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_rainbow,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_red,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_white,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_yellow,review,Check renderer and layer alignment
 quark,4.1-490,gui/container/feeding_trough,review,Check interface layout and sprite bounds
 quark,4.1-490,gui/reacharound_overlay_horizontal,review,Check interface layout and sprite bounds
 quark,4.1-490,gui/reacharound_overlay_vertical,review,Check interface layout and sprite bounds
@@ -617,28 +617,28 @@ quark,4.1-490,item/track_incomplete/track_incomplete_blossom,illustrated,
 quark,4.1-490,item/track_incomplete/track_incomplete_blossom_narrow,illustrated,
 quark,4.1-490,item/track_incomplete/track_incomplete_blossom_wide,illustrated,
 quark,4.1-490,misc/dev_cape,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/foxhound/foxhound_armor,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/shiba/shiba_armor,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/shiba/shiba_rad,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/allay1,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/allay2,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/allay3,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/allay4,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/allay5,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/allay_shiny,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/armadillo_shiny,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/bees/mlbeem/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/bees/mlbeem/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/bees/mlbeem/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/bees/mlbeem/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/bees/polyamorbee/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/bees/polyamorbee/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/bees/polyamorbee/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/bees/polyamorbee/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/bees/salmacibee/angry,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/bees/salmacibee/angry_nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/bees/salmacibee/nectar,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/bees/salmacibee/normal,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/frog_shiny,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/variants/kotobirb,review,Needs dedicated drawing or model verification
+quark,4.1-490,model/entity/foxhound/foxhound_armor,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/shiba/shiba_armor,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/shiba/shiba_rad,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/allay1,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/allay2,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/allay3,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/allay4,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/allay5,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/allay_shiny,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/armadillo_shiny,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/bees/mlbeem/angry,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/bees/mlbeem/angry_nectar,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/bees/mlbeem/nectar,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/bees/mlbeem/normal,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/bees/polyamorbee/angry,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/bees/polyamorbee/angry_nectar,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/bees/polyamorbee/nectar,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/bees/polyamorbee/normal,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/bees/salmacibee/angry,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/bees/salmacibee/angry_nectar,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/bees/salmacibee/nectar,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/bees/salmacibee/normal,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/frog_shiny,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/variants/kotobirb,review,Check mapped mesh UVs
 quark,4.1-490,models/armor/backpack_layer_1,review,Check mapped mesh UVs

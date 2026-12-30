@@ -57,10 +57,6 @@
     "gui/sprites/yes": "Check interface layout and sprite bounds",
     "map/decorations/dummy1": "Check interface layout and sprite bounds",
     "map/decorations/dummy2": "Check interface layout and sprite bounds",
-    "map/decorations/generic_structure": "Check interface layout and sprite bounds",
-    "item/gui_slots/empty_slot_banner": "Needs dedicated drawing or model verification",
-    "item/gui_slots/empty_slot_filled_map": "Needs dedicated drawing or model verification",
-    "item/gui_slots/empty_slot_glass_pane": "Needs dedicated drawing or model verification",
-    "item/gui_slots/empty_slot_paper": "Needs dedicated drawing or model verification"
+    "map/decorations/generic_structure": "Check interface layout and sprite bounds"
   }
 }

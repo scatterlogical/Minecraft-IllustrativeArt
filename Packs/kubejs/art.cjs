@@ -9,6 +9,11 @@ module.exports=kit=>{
   const n=key.split('/').pop(),has=x=>n.includes(x),folder=x=>key.includes('/'+x+'/')
   const item=key.startsWith('item/'),index=Number(n.match(/[0-9]+$/)?.[0]||0)
   const c=medium(n),metal=f.metal(n)
+  if(n==='bucket')return f.bucket(s)
+  if(has('bucket_')){
+   const liquid='M18 30L39 24H94L110 30 95 37 88 74 75 68 74 39H36Z'
+   return has('mask')?f.neutral(path(q,5,liquid)):f.neutral(path(q,3,liquid,3)+path(q,5,'M25 31L39 26H78L46 33Z'))
+  }
   if(has('cell')){
    const glyph=f.match(f.dyes,n)&&!has('sand')?'water':has('lava')?'fire':'earth'
    return item?plate(s,16,8,96,112,12)+plate(d,24,15,80,95,8)+plate(c,31,22,66,59)+
