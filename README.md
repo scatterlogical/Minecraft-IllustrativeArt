@@ -3,7 +3,7 @@
 A small SVG workshop for faceted Minecraft textures and HD player skins.
 
 - [Illustration and skin specification](STYLE.md)
-- [Aethernaut example](aethernaut.cjs)
+- [Aethernaut example](PlayerSkins/aethernaut.cjs)
 - [Player renderer](renderer.js)
 - [Silent Gear and Metalworks texture sources](SilentGear/)
 - [Modern Dynamics](ModernDynamics/)
@@ -48,14 +48,14 @@ See [DynamicSkins](https://modrinth.com/mod/dynamicskins) for installation detai
 
 | Skin | Arms | Normal | Talking |
 | --- | --- | --- | --- |
-| [Aethernaut](Aethernaut/) | Classic | [PNG](Aethernaut/Aethernaut-Normal-512.png) | [PNG](Aethernaut/Aethernaut-Talking-512.png) |
-| [Rumi](Rumi/) | Slim | [PNG](Rumi/Rumi-512.png) | [PNG](Rumi/Rumi-Talking-512.png) |
+| [Aethernaut](PlayerSkins/Aethernaut/) | Classic | [PNG](PlayerSkins/Aethernaut/Aethernaut-Normal-512.png) | [PNG](PlayerSkins/Aethernaut/Aethernaut-Talking-512.png) |
+| [Rumi](PlayerSkins/Rumi/) | Slim | [PNG](PlayerSkins/Rumi/Rumi-512.png) | [PNG](PlayerSkins/Rumi/Rumi-Talking-512.png) |
 
-![Aethernaut three-view preview](Aethernaut/Aethernaut-Normal-512-Preview.png)
+![Aethernaut three-view preview](PlayerSkins/Aethernaut/Aethernaut-Normal-512-Preview.png)
 
 Edit the Aethernaut generator to change both expressions together. To make direct SVG edits,
 copy the reference files and pass your copies to the renderer. To reproduce the Rumi pair use
 
 ```sh
-node render.cjs Rumi slim 512 Rumi/Rumi.svg Rumi/Rumi-Talking.svg
+node render.cjs Rumi slim 512 PlayerSkins/Rumi/Rumi.svg PlayerSkins/Rumi/Rumi-Talking.svg
 ```
