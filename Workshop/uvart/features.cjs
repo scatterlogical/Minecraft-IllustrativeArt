@@ -68,6 +68,8 @@ function details(ns,key,w,h){
   if(name==='ghost'&&!part.includes('chest'))return pair(8,8,8,8)
  }
  if(ns==='twilightforest'){
+  const woodland=require('./woodland.cjs')(name)
+  if(woodland)return woodland
   if(/^(adherent|redcap|snowqueen|wraith|skeletondruid|phantomskeleton|knightphantom)/.test(name))return pair(8,8,8,8)
   if(name.startsWith('tinybird'))return pair(3,3,4,4)
   if(name.startsWith('towerghast')||name.startsWith('towerboss')){
