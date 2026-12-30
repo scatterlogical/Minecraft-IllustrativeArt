@@ -219,5 +219,23 @@
     "item/fiery_leggings",
     "item/fiery_pickaxe",
     "item/fiery_sword"
+  ],
+  [
+    "map/decorations/aurora_palace",
+    "map/decorations/dark_tower",
+    "map/decorations/final_castle",
+    "map/decorations/hedge_maze",
+    "map/decorations/hydra_lair",
+    "map/decorations/knight_stronghold",
+    "map/decorations/labyrinth",
+    "map/decorations/large_hollow_hill",
+    "map/decorations/lich_tower",
+    "map/decorations/medium_hollow_hill",
+    "map/decorations/naga_courtyard",
+    "map/decorations/quest_grove",
+    "map/decorations/questing_grove",
+    "map/decorations/small_hollow_hill",
+    "map/decorations/troll_caves",
+    "map/decorations/yeti_lair"
   ]
 ]

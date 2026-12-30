@@ -23,7 +23,10 @@ module.exports=kit=>{
  }).join('')
  const cycles=require('./cycles.json')
  const animated=require('../../Workshop/animated_items.cjs')(f)
+ const landmarks=require('./landmarks.json')
+ const marker=require('../../Workshop/landmarks.cjs')(f)
  return key=>{
+  if(Object.hasOwn(landmarks,key))return marker(key)
   if(Object.hasOwn(cycles,key))return animated(key,cycles[key])
   const n=key.split('/').pop(),has=x=>n.includes(x),folder=x=>key.includes('/'+x+'/')
   const item=key.startsWith('item/'),index=Number(n.match(/[0-9]+$/)?.[0]||0)
