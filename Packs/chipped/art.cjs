@@ -2,6 +2,8 @@
 module.exports=kit=>{
  const f=require('../../Workshop/fabric.cjs')(kit)
  const draw={}
+ const garden=require("./garden.cjs")(f)
+ const plants=new Set(require("./garden.json"))
  const craft=require("./craft.cjs")(f)
  const fixtures=new Set(require("./craft.json"))
  const harvest=require("./harvest.cjs")(f)
@@ -255,6 +257,7 @@ module.exports=kit=>{
   const name=pattern||part||material
   const style=name.replace(material,'X').replace(/_ctm$/,'')
   const side=id===undefined?-1:Number(id)
+  if(plants.has(key))return garden(material,name)
   if(crops.has(key))return harvest(material,name)
   const render=draw[material]
   if(!render)throw Error(key)
