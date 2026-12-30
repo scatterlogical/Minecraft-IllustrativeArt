@@ -10,5 +10,5 @@ module.exports=(kit,ns,key,recipe)=>{
   const art=require('../arcana.cjs')(kit)
   return {body:variants.rail(art,key.slice(5,-5)),w:128,h:128}
  }
- return draw(kit,ns,key,recipe,table)
+ return require('../alignment/fixtures.cjs')(ns,key)??draw(kit,ns,key,recipe,table)
 }
