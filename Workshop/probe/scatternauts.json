@@ -133,7 +133,10 @@
       "valhelsia_core-neoforge-1.21.1-1.1.5.jar",
       "xtonesreworked-1.1.1-1.21.1.jar"
     ],
-    "heap_mib": 4500
+    "heap_mib": 4500,
+    "generated_packs": [
+      "moonlight:merged_pack"
+    ]
   },
   {
     "targets": [

@@ -79,7 +79,35 @@ per batch. For 128x, split batches further if required by available memory. The 
 controls automatic grouping for the resource pass. Run python Workshop/probe/test_probe.py to test
 the screenshot classifier, provider check and grouping logic without launching a client.
 
-The Supplementaries batch exposed a resource priority conflict. Moonlight supplied a 32x32 version of
-supplementaries:textures/item/party_hat_christmas.png through moonlight:merged_pack in the 64x run.
-This is still flagged as a provider error. The runner continues the remaining batches and exits with
-a failure at the end. Check review.tsv and resources.tsv before assuming a batch crashed.
+The Supplementaries batch reproduces a precedence issue with five files, including the Christmas party hat.
+The plans put moonlight:merged_pack before the illustrated ZIPs in options.txt. In the resource pack UI
+keep the illustrated packs above Moonlight. The runner fails on an unexpected provider.
+
+## Inventory, reloads and GUI draws
+
+Run the targeted stack plan against a clean client and each resolution. The comparison requires matching
+mods, identical registry IDs and unchanged pack digests. It rejects new findings and missing atlas targets.
+The contact sheet uses Sharp and groups stock, 64x and 128x cells from left to right. A rendered default
+stack and a loaded alternative sprite do not exercise every possible component value.
+
+~~~bat
+set "RUN=python Workshop\probe\run.py C:\ProbeClient"
+set "P=Workshop\probe"
+%RUN% out\stock --mods C:\Mods --plan %P%\inventory.json --baseline
+%RUN% out\items64 --mods C:\Mods --plan %P%\inventory.json --size 64
+%RUN% out\items128 --mods C:\Mods --plan %P%\inventory.json --size 128
+python %P%\compare_inventory.py out\all out\cells --stock out\stock --small out\items64 --large out\items128
+node %P%\review_items.cjs out\cells
+python %P%\gui_plan.py out\all out\gui
+for %%S in (64 128) do (
+    %RUN% out\reload%%S --mods C:\Mods --plan %P%\reload.json --size %%S
+    %RUN% out\gui%%S --mods C:\Mods --plan out\gui\plan-%%S.json --release out\gui --size %%S
+)
+~~~
+
+Use a .cmd file for the loop. Both reload and GUI plans wait for two resource reloads before capture.
+The GUI plan extracts only the selected images and their metadata. It uses the real client renderer to
+draw texture sheets and GUI sprites, including scaled variants. Inspect probe/gui-*.png and gui-review.tsv
+in each batch. It does not open the mod-specific screens or simulate clicks. To keep only the reports,
+captures and hashes after a batch, add --clean-inputs. Add --compact for low-memory environments.
+Run python -B -m unittest discover -s Workshop/probe for the offline tests.

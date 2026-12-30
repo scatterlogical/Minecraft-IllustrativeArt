@@ -32,6 +32,9 @@ public final class Probe {
     private final Path output = Path.of("probe");
     private final List<String> rows = new ArrayList<>();
     private final List<ItemStack> items = new ArrayList<>();
+    private final GuiReview gui = new GuiReview();
+    private int remaining = Integer.getInteger("illustrated.reloads", 0);
+    private java.util.concurrent.CompletableFuture<Void> reload;
     private int cursor;
     private boolean started;
     private boolean done;
@@ -126,6 +129,7 @@ public final class Probe {
             }
         }
         items.sort(java.util.Comparator.comparing(stack -> BuiltInRegistries.ITEM.getKey(stack.getItem())));
+        gui.load(output);
         started = true;
     }
 
@@ -137,9 +141,25 @@ public final class Probe {
         if (!(event.getScreen() instanceof TitleScreen)
                 && !screen.equals("com.maxenonyme.createsubmarine.submarine.client.DeepSeasSafetyScreen")) return;
         try {
+            if (reload != null) {
+                if (!reload.isDone()) return;
+                reload.join();
+                reload = null;
+                Files.writeString(output.resolve("reload-" + remaining + ".txt"), "complete");
+            }
+            if (remaining > 0) {
+                remaining--;
+                Files.createDirectories(output);
+                reload = client.reloadResourcePacks();
+                return;
+            }
             if (!started) {
                 System.out.println("Capture screen " + screen);
                 inventory(client);
+            }
+            if (gui.pending()) {
+                gui.page(client, event.getGuiGraphics());
+                return;
             }
             if (cursor < items.size()) page(client, event.getGuiGraphics());
             if (cursor == items.size()) {

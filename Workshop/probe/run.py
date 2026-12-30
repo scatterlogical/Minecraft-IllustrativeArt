@@ -1,5 +1,6 @@
 """Run independent Minecraft 1.21.1 / NeoForge 21.1.265 client probes in fresh game directories."""
 import argparse
+import hashlib
 import json
 import os
 import platform
@@ -76,7 +77,7 @@ def build(home, output, jars, compiler):
     extra += list((home / "lib/net/minecraft/client").glob("1.21.1-*/*-srg.jar"))
     command = ["java", "-jar", compiler, "-21"] if compiler else ["javac", "--release", "21"]
     subprocess.run(command + ["-proc:none", "-cp", os.pathsep.join(map(str, jars + extra)),
-                              "-d", classes, HERE / "Probe.java"], check=True)
+                              "-d", classes, HERE / "Probe.java", HERE / "GuiReview.java"], check=True)
     with ZipFile(output / "probe.jar", "w") as archive:
         for file in classes.rglob("*"):
             if file.is_file():
@@ -92,16 +93,30 @@ def run(args, folder, job, client):
         (folder / name).mkdir(parents=True)
     shutil.copy(args.output / "probe.jar", folder / "mods")
     (folder / "batch.json").write_text(json.dumps(job, indent=2))
+    if "gui" in job:
+        plan = Path(job["gui"])
+        if plan.name != job["gui"] or plan.suffix != ".tsv":
+            raise ValueError("Invalid GUI plan")
+        shutil.copy(args.plan.parent / plan, folder / "gui-plan.tsv")
     for mod in job["mods"]:
         path = Path(mod)
         if path.name != mod or path.suffix != ".jar" or mod == "probe.jar":
             raise ValueError(mod)
         shutil.copy(args.mods / path, folder / "mods")
     packs = ["vanilla", "mod_resources"]
+    for entry in job.get("generated_packs", []):
+        if not re.fullmatch("[a-z0-9_.-]+:[a-z0-9_./-]+", entry) or ".." in entry:
+            raise ValueError("Invalid generated pack ID")
+        packs.append(entry)
+    digests = {}
     if not args.baseline:
         for name in names:
-            shutil.copy(args.release / f"Illustrated-{name}-{args.size}x.zip", folder / f"resourcepacks/{name}.zip")
+            source = args.release / f"Illustrated-{name}-{args.size}x.zip"
+            target = folder / f"resourcepacks/{name}.zip"
+            shutil.copyfile(source, target)
+            digests[name] = hashlib.sha256(target.read_bytes()).hexdigest()
             packs.append(f"file/{name}.zip")
+    (folder / "digests.json").write_text(json.dumps(digests, indent=2))
     (folder / "options.txt").write_text(
         "version:3955\nguiScale:1\nrenderDistance:2\nmipmapLevels:0\n"
         "onboardAccessibility:false\nenableVsync:false\nresourcePacks:" + json.dumps(packs) + "\n")
@@ -111,17 +126,38 @@ def run(args, folder, job, client):
     if heap < 512:
         raise ValueError("Invalid heap size")
     collector = "-XX:+UseG1GC" if heap > 2200 else "-XX:+UseSerialGC"
+    reloads = int(job.get("reloads", 0))
+    if not 0 <= reloads <= 10:
+        raise ValueError("Invalid number of reloads")
+    environment = os.environ.copy()
+    tuning = ["-XX:ActiveProcessorCount=4", collector]
+    if args.compact:
+        tuning = ["-XX:ActiveProcessorCount=3", "-XX:TieredStopAtLevel=1", "-XX:+UseSerialGC"]
+        environment.update(MALLOC_ARENA_MAX="2", LP_NUM_THREADS="2")
     command = [
         "java", "-Dillustrated.probe=true", "-Dillustrated.mods=" + ",".join(names),
-        "-Dillustrated.baseline=" + str(args.baseline).lower(), "-XX:ActiveProcessorCount=4",
-        f"-Xmx{heap}m", collector, "-Djava.awt.headless=true", *options,
+        "-Dillustrated.baseline=" + str(args.baseline).lower(), f"-Dillustrated.reloads={reloads}",
+        f"-Xmx{heap}m", *tuning, "-Djava.awt.headless=true", *options,
         "-cp", os.pathsep.join(map(str, jars)), neo["mainClass"], *neo["arguments"]["game"],
         "--version", "1.21.1", "--gameDir", str(folder), "--assetsDir", str(args.home / "assets"),
         "--assetIndex", index, "--accessToken", "0", "--username", "TextureTest", "--width", "1024", "--height", "768"
     ]
     with (folder / "client.log").open("wb") as log:
-        subprocess.run(command, cwd=folder, check=True, timeout=args.timeout, stdout=log, stderr=subprocess.STDOUT)
-    return review(folder)
+        subprocess.run(command, cwd=folder, check=True, timeout=args.timeout, env=environment,
+                       stdout=log, stderr=subprocess.STDOUT)
+    counts = review(folder)
+    for number in range(reloads):
+        if (folder / "probe" / f"reload-{number}.txt").read_text() != "complete":
+            raise ValueError("Incomplete pack reload")
+        counts["reloads"] += 1
+    if "gui" in job:
+        from gui_plan import review_gui
+        counts.update(review_gui(folder))
+    (folder / "probe/summary.json").write_text(json.dumps(counts, indent=2) + "\n", encoding="utf8")
+    if args.clean_inputs:
+        for directory in ["mods", "resourcepacks"]:
+            shutil.rmtree(folder / directory)
+    return counts
 
 
 def main():
@@ -136,6 +172,8 @@ def main():
     parser.add_argument("--mods", type=Path)
     parser.add_argument("--baseline", action="store_true")
     parser.add_argument("--ecj", type=Path)
+    parser.add_argument("--compact", action="store_true", help="Reduce compilation and native worker overhead")
+    parser.add_argument("--clean-inputs", action="store_true", help="Remove only the probe copies after review")
     args = parser.parse_args()
     if args.plan and not args.mods or args.baseline and not args.plan:
         parser.error("Model runs need --plan and --mods")
@@ -153,7 +191,7 @@ def main():
         try:
             counts = run(args, folder, job, client)
             print(folder.name, dict(counts), flush=True)
-            if counts["provider_error"]:
+            if counts["provider_error"] or counts["gui_error"]:
                 failures.append(folder.name)
         except (OSError, subprocess.SubprocessError, ValueError, KeyError) as error:
             detail = error.__class__.__name__ if isinstance(error, subprocess.SubprocessError) else str(error)
