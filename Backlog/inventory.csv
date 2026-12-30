@@ -23,9 +23,9 @@ almostunified,AlmostUnified,1.21.1-1.4.2,1,wave1
 amendments,Amendments,unknown,4,wave1
 another_furniture,Another Furniture,unknown,18,wave2d
 apollib,Apollib,1.2.0,1,wave1
-apotheosis,Apotheosis,8.9.0,29,queued
+apotheosis,Apotheosis,8.9.0,29,wave5c
 apothic_attributes,Apothic Attributes,2.11.0,0,direct
-apothic_enchanting,Apothic Enchanting,1.6.4,228,queued
+apothic_enchanting,Apothic Enchanting,1.6.4,228,wave5c
 apothic_spawners,Apothic Spawners,1.4.0,1,wave1
 appleskin,AppleSkin,3.0.9+mc1.21,0,direct
 appmek,Applied Mekanistics,1.6.3,14,wave2b
@@ -133,7 +133,7 @@ enderstorage,EnderStorage,2.13.0.191,0,direct
 energymeter,Energy Meter,1.21.1-0.5.3,37,queued
 entangled,Entangled,1.3.21,0,direct
 everythingcopper,Everything is Copper,1.21.1-2.4.5,20,wave2a
-evilcraft,EvilCraft,1.2.99,38,queued
+evilcraft,EvilCraft,1.2.99,38,wave5c
 evilcraftcompat,Evilcraftcompat,unknown,5,wave1
 excessive_utilities,Excessive Utilities,1.11.0,926,wave4c
 expandedae,Expanded AE,2.1.1,84,wave4h
@@ -212,7 +212,7 @@ logisticsnetworks,LogisticsNetworks,1.17.2,35,wave4h
 lollipop,Lollipop,unknown,6,wave1
 lootr,Lootr,1.21.1-1.11.38.127,26,queued
 luminax,Luminax,1.3.1,16,wave2c
-mahoutsukai,Mahou Tsukai,1.21.1-v1.36.29,180,queued
+mahoutsukai,Mahou Tsukai,1.21.1-v1.36.29,180,wave5c
 mcjtylib,McJtyLib,1.21-9.0.22,1,wave1
 mcwbridges,Macaw's Bridges,3.1.2,3,wave1
 mcwdoors,Macaw's Doors,1.1.5,254,wave3d
@@ -249,8 +249,8 @@ moreoverlays,More Overlays Updated,1.24.2,1,wave1
 morered,More Red,6.0.0.3,83,queued
 musicnotification,Musicnotification,unknown,2,wave1
 mysticalagradditions,Mystical Agradditions,8.0.15,0,direct
-mysticalagriculture,Mystical Agriculture,8.0.29,23,queued
-mysticalautomation,Mystical Automation,1.0.8,22,queued
+mysticalagriculture,Mystical Agriculture,8.0.29,23,wave5c
+mysticalautomation,Mystical Automation,1.0.8,22,wave5c
 nameplates,Nameplates,0.1.0-alpha.2,8,wave1
 natures_spirit,Natures Spirit,unknown,155,wave4d
 naturesaura,NaturesAura,41.10,219,wave5b
@@ -277,7 +277,7 @@ polyeng,Polymorphic Energistics,0.4.1,6,wave1
 polylib,PolyLib,2100.1.0-build.183,37,queued
 polymorph,Polymorph,1.1.0+1.21.1,6,wave1
 ponder,Ponder,1.0.82+mc1.21.1,4,wave1
-potionsmaster,PotionsMaster,1.0.1,74,queued
+potionsmaster,PotionsMaster,1.0.1,74,wave5c
 powah,Powah,6.2.10,53,queued
 productivebees,Productive Bees,1.21.1-13.14.0,1453,wave4a
 productivelib,Productive Lib,1.21.1-0.2.0,17,queued
@@ -310,7 +310,7 @@ rftoolsbuilder,RFToolsBuilder,1.21-7.0.8,18,queued
 rftoolspower,RFToolsPower,1.21-7.0.6,1,wave1
 rftoolsstorage,RFToolsStorage,1.21-6.0.5,30,wave4h
 rftoolsutility,RFToolsUtility,1.21-7.0.12,4,wave1
-rootsclassic,Roots Classic,1.21.1-1.5.10,89,queued
+rootsclassic,Roots Classic,1.21.1-1.5.10,89,wave5c
 sable_kardanwelle,Create Cardan Shafts,0.1.6,1,wave1
 sabletrees,Sable Trees,0.8.2,6,wave1
 sauce,Sauce Library,0.0.61.100,16,queued
@@ -347,7 +347,7 @@ sussysniffers,Sussy Sniffers,1.21.1-0.1.3,9,wave1
 tempad,Tempad,3.0.4,144,queued
 tesseract_api,Tesseract API,1.12.19-1.21.1,1,wave1
 tfc,Tfc,unknown,220,wave4d
-theurgy,Theurgy,1.78.0,204,queued
+theurgy,Theurgy,1.78.0,204,wave5c
 tiab,Time In A Bottle,6.5.4,0,direct
 titanium,Titanium,4.0.51,67,queued
 toastcontrol,Toast Control,9.0.1,5,wave1

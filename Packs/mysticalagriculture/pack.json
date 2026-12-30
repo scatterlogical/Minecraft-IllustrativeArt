@@ -1,0 +1,12 @@
+{
+  "namespace": "mysticalagriculture",
+  "version": "8.0.29",
+  "native": {},
+  "review": {
+    "block/flower/xychorium_gem_flower": "Check aspect and frame timing",
+    "gui/furnace": "Needs dedicated drawing or model verification",
+    "item/essence/xychorium_gem_essence": "Check aspect and frame timing",
+    "item/seeds/xychorium_gem_seeds": "Check aspect and frame timing",
+    "jei/soul_extractor": "Needs dedicated drawing or model verification"
+  }
+}

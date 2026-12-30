@@ -1,0 +1,31 @@
+{
+  "namespace": "apotheosis",
+  "version": "8.9.0",
+  "native": {},
+  "review": {
+    "gui/animations/ascent": "Needs dedicated drawing or model verification",
+    "gui/animations/frontier": "Needs dedicated drawing or model verification",
+    "gui/animations/haven": "Needs dedicated drawing or model verification",
+    "gui/animations/pinnacle": "Needs dedicated drawing or model verification",
+    "gui/animations/summit": "Needs dedicated drawing or model verification",
+    "gui/book/ench_info_scn": "Needs dedicated drawing or model verification",
+    "gui/book/enchantments_window": "Needs dedicated drawing or model verification",
+    "gui/book/power_slider": "Needs dedicated drawing or model verification",
+    "gui/book/slot_selector": "Needs dedicated drawing or model verification",
+    "gui/book/weights": "Needs dedicated drawing or model verification",
+    "gui/tutorial/activate": "Needs dedicated drawing or model verification",
+    "gui/tutorial/detailed_info": "Needs dedicated drawing or model verification",
+    "gui/tutorial/introduction": "Needs dedicated drawing or model verification",
+    "gui/tutorial/tier_difficulty": "Needs dedicated drawing or model verification",
+    "gui/tutorial/tier_name": "Needs dedicated drawing or model verification",
+    "gui/tutorial/world_tiers": "Needs dedicated drawing or model verification",
+    "particle/rarity_glow": "Needs dedicated drawing or model verification",
+    "rarity/beam": "Needs dedicated drawing or model verification",
+    "rarity/glow": "Needs dedicated drawing or model verification",
+    "rarity/shadow": "Needs dedicated drawing or model verification",
+    "rarity/shadow_t1": "Needs dedicated drawing or model verification",
+    "rarity/shadow_t2": "Needs dedicated drawing or model verification",
+    "rarity/shadow_t3": "Needs dedicated drawing or model verification",
+    "rarity/shadow_t4": "Needs dedicated drawing or model verification"
+  }
+}

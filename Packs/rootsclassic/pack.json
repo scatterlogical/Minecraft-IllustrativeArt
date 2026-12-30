@@ -1,0 +1,25 @@
+{
+  "namespace": "rootsclassic",
+  "version": "1.21.1-1.5.10",
+  "native": {},
+  "review": {
+    "entity/magic": "Needs dedicated drawing or model verification",
+    "entity/skeleton_ghost": "Needs dedicated drawing or model verification",
+    "gui/jei/compat": "Needs dedicated drawing or model verification",
+    "gui/manabar": "Needs dedicated drawing or model verification",
+    "gui/sprites/hud/mana/almost_empty": "Needs dedicated drawing or model verification",
+    "gui/sprites/hud/mana/almost_full": "Needs dedicated drawing or model verification",
+    "gui/sprites/hud/mana/container": "Needs dedicated drawing or model verification",
+    "gui/sprites/hud/mana/full": "Needs dedicated drawing or model verification",
+    "gui/sprites/hud/mana/half": "Needs dedicated drawing or model verification",
+    "gui/tabletaltar": "Needs dedicated drawing or model verification",
+    "gui/tabletcrafting": "Needs dedicated drawing or model verification",
+    "gui/tabletdisplay": "Needs dedicated drawing or model verification",
+    "gui/tabletgui": "Needs dedicated drawing or model verification",
+    "gui/tabletmortar": "Needs dedicated drawing or model verification",
+    "gui/tabletsmelting": "Needs dedicated drawing or model verification",
+    "models/armor/sylvan": "Needs dedicated drawing or model verification",
+    "models/armor/wildwood": "Needs dedicated drawing or model verification",
+    "particle/magic": "Needs dedicated drawing or model verification"
+  }
+}

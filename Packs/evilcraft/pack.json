@@ -1,0 +1,27 @@
+{
+  "namespace": "evilcraft",
+  "version": "1.2.99",
+  "native": {},
+  "review": {
+    "block/eternal_water_block": "Check aspect and frame timing",
+    "block/eternal_water_block_bottom": "Check aspect and frame timing",
+    "block/eternal_water_block_top": "Check aspect and frame timing",
+    "gui/infobook/catch_spirits": "Needs dedicated drawing or model verification",
+    "gui/infobook/colossal_blood_chest": "Needs dedicated drawing or model verification",
+    "gui/infobook/dark_temple": "Needs dedicated drawing or model verification",
+    "gui/infobook/sanguinary_environmental_accumulator": "Needs dedicated drawing or model verification",
+    "gui/infobook/sanguinary_pedestal": "Needs dedicated drawing or model verification",
+    "gui/infobook/spirit_furnace": "Needs dedicated drawing or model verification",
+    "gui/infobook/undead_tree": "Needs dedicated drawing or model verification",
+    "gui/infobook/vengeance_spirit": "Needs dedicated drawing or model verification",
+    "gui/infobook/werewolf_villager": "Needs dedicated drawing or model verification",
+    "particle/blood_brick_activation": "Needs dedicated drawing or model verification",
+    "particle/blood_brick_activation_flipped": "Needs dedicated drawing or model verification",
+    "broom_part/cap_gem": "Needs dedicated drawing or model verification",
+    "broom_part/cap_head_player": "Needs dedicated drawing or model verification",
+    "broom_part/cap_metal": "Needs dedicated drawing or model verification",
+    "broom_part/ring": "Needs dedicated drawing or model verification",
+    "model/gem": "Needs dedicated drawing or model verification",
+    "model/portal_bases": "Needs dedicated drawing or model verification"
+  }
+}
