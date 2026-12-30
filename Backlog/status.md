@@ -239,3 +239,4 @@ The per-mod archives were checked against the combined build at both sizes.
 | [wave9a](wave9a.csv) | 3 | 139 | 8 | 15 | 0 | 139 |
 | [wave9b](wave9b.csv) | 4 | 197 | 4 | 12 | 0 | 197 |
 | [wave9c](wave9c.csv) | 3 | 112 | 4 | 58 | 0 | 112 |
+| [wave9d](wave9d.csv) | 2 | 106 | 6 | 4 | 0 | 106 |

@@ -1,0 +1,18 @@
+{
+  "namespace": "ftbchunks",
+  "version": "2101.1.22",
+  "native": {
+    "checkered": "Preserve original identity or technical resource",
+    "circle_mask": "Preserve original identity or technical resource",
+    "lightmap_palette": "Preserve original identity or technical resource",
+    "reduced_color_palette": "Preserve original identity or technical resource",
+    "square_mask": "Preserve original identity or technical resource",
+    "topography_palette": "Preserve original identity or technical resource"
+  },
+  "review": {
+    "circle": "Check source layout, scaling or renderer use",
+    "circle_border": "Check source layout, scaling or renderer use",
+    "square_border": "Check source layout, scaling or renderer use",
+    "waypoint_beam": "Check source layout, scaling or renderer use"
+  }
+}
