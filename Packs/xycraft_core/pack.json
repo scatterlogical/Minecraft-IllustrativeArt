@@ -1,0 +1,39 @@
+{
+  "namespace": "xycraft_core",
+  "version": "0.7.53",
+  "native": {
+    "block/empty": "Keep native branding, noise or technical helper",
+    "block/fluids/errored": "Keep native branding, noise or technical helper",
+    "block/fluids/errored_flowing": "Keep native branding, noise or technical helper",
+    "block/temp_model": "Keep native branding, noise or technical helper",
+    "item/temp": "Keep native branding, noise or technical helper"
+  },
+  "review": {
+    "gui/always_on": "Check interface layout and sprite bounds",
+    "gui/arrow": "Check interface layout and sprite bounds",
+    "gui/button_active": "Check interface layout and sprite bounds",
+    "gui/button_base": "Check interface layout and sprite bounds",
+    "gui/button_hover": "Check interface layout and sprite bounds",
+    "gui/hex6": "Check interface layout and sprite bounds",
+    "gui/high_signal": "Check interface layout and sprite bounds",
+    "gui/icons/xynergy": "Check interface layout and sprite bounds",
+    "gui/icons/xynergy_glow": "Check interface layout and sprite bounds",
+    "gui/lock": "Check interface layout and sprite bounds",
+    "gui/pulse": "Check interface layout and sprite bounds",
+    "gui/redstone": "Check interface layout and sprite bounds",
+    "gui/sliced/border": "Check interface layout and sprite bounds",
+    "gui/sliced/border_thin": "Check interface layout and sprite bounds",
+    "gui/sliced/chat_circle": "Check interface layout and sprite bounds",
+    "gui/sliced/dark_alphaed": "Check interface layout and sprite bounds",
+    "gui/sliced/default": "Check interface layout and sprite bounds",
+    "gui/sliced/inner_window": "Check interface layout and sprite bounds",
+    "gui/sliced/slot": "Check interface layout and sprite bounds",
+    "gui/sliced/slot_highlight": "Check interface layout and sprite bounds",
+    "gui/sliced/slot_higlight": "Check interface layout and sprite bounds",
+    "gui/sliced/tank": "Check interface layout and sprite bounds",
+    "gui/sliced/tank_new": "Check interface layout and sprite bounds",
+    "gui/soft_dot": "Check interface layout and sprite bounds",
+    "gui/tab": "Check interface layout and sprite bounds",
+    "gui/tank_markers": "Check interface layout and sprite bounds"
+  }
+}

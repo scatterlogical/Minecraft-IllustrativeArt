@@ -1,6 +1,6 @@
 namespace,name,version,gaps,route
 accessories,Accessories,unknown,81,queued
-actuallyadditions,Actually Additions,1.3.26,31,queued
+actuallyadditions,Actually Additions,1.3.26,31,wave8f
 additional_lights,Additional Lights,2.1.10,7,wave1
 addon_gancho,Create Grappling Hooks,1.3.0,8,wave1
 advanced_ae,Advanced AE,1.6.12-1.21.1,5,wave1
@@ -12,7 +12,7 @@ ae2wtlib,AE2WTLib,19.5.1,0,direct
 aeinfinitybooster,AEInfinityBooster,1.21.1-1.0.0.58,0,direct
 aeronautics,Create Aeronautics,1.3.2,89,wave6d
 aeroworks,Create: Aeroworks,1.5.0,72,wave6d
-aether,The Aether,1.5.10,226,queued
+aether,The Aether,1.5.10,226,wave8f
 akashictome,Akashic Tome,1.8-30,0,direct
 allthearcanistgear,All The Arcanist Gear,1.21.1-21.3.2,23,wave4e
 allthecompressed,AllTheCompressed,4.4.0,4,wave1
@@ -59,7 +59,7 @@ blue_skies,Blue Skies,unknown,66,wave4d
 botanypots,BotanyPots,21.1.44,65,wave4g
 brandonscore,Brandon's Core,3.2.1.309,125,queued
 bridgingmod,Bridging Mod,2.6.2+1.21.1,7,wave1
-buildinggadgets2,Building Gadgets 2,1.3.9,55,queued
+buildinggadgets2,Building Gadgets 2,1.3.9,55,wave8f
 byg,Byg,unknown,308,wave4d
 cabletiers,Cable Tiers,1.21.1-0.6.15,19,wave2b
 camol,Camol,1.21.1-0.4.0,1,wave1
@@ -138,7 +138,7 @@ evilcraftcompat,Evilcraftcompat,unknown,5,wave1
 excessive_utilities,Excessive Utilities,1.11.0,926,wave4c
 expandedae,Expanded AE,2.1.1,84,wave4h
 explorerscompass,Explorer's Compass,1.21.1-3.4.0-neoforge,32,wave5d
-exposure,Exposure,1.9.21,212,queued
+exposure,Exposure,1.9.21,212,wave8f
 extended_industrialization,Extended Industrialization,1.16.4-1.21.1,195,wave4e
 extendedae,ExtendedAE,1.21-2.2.35-neoforge,135,wave4h
 extradisks,Extra Disks,1.21.1-4.0.15,55,wave4h
@@ -158,8 +158,8 @@ framedblocks,FramedBlocks,10.6.3,16,wave4g
 framework,Framework,0.13.11,4,wave1
 ftbchunks,FTB Chunks,2101.1.22,26,queued
 ftbfiltersystem,FTB Filter System,21.1.4,5,wave1
-ftblibrary,FTB Library,2101.1.37,243,queued
-ftbquests,FTB Quests,2101.1.30,36,queued
+ftblibrary,FTB Library,2101.1.37,243,wave8f
+ftbquests,FTB Quests,2101.1.30,36,wave8f
 ftbteams,FTB Teams,2101.1.11,7,wave1
 functionalstorage,Functional Storage,1.21.1-1.5.8,10,wave1
 fusion,Fusion,1.3.15+a,2,wave1
@@ -167,9 +167,9 @@ fzzy_config,Fzzy Config,0.7.7+fix1+1.21+neoforge,123,queued
 gadgetsngizmos,Gadgets & Gizmos Library,2.0.0-Beta-4,3,wave1
 gastronomancy,Gastronomancy,0.1.0-alpha.38,29,wave8a
 gateways,Gateways To Eternity,5.1.0,5,wave1
-gatezero,Scatternauts: Gate Zero,1.1.0,53,queued
+gatezero,Scatternauts: Gate Zero,1.1.0,53,wave8f
 gmut,Gravitational Modulating Additional Unit,6.4,1,wave1
-guideme,GuideME,21.1.19,14,queued
+guideme,GuideME,21.1.19,14,wave8f
 handcrafted,Handcrafted,4.0.3,1009,wave3b
 herbsandharvest,Mama's Herbs and Harvest,1.21.1-24,991,wave4b
 hexcasting,Hexcasting,unknown,11,wave4d
@@ -204,7 +204,7 @@ justdirethings,Just Dire Things,1.5.7,468,wave6c
 kubejs,KubeJS,2101.7.2-build.368,137,wave8e
 laserbridges,Laser Bridges,6.2,6,wave1
 laserio,LaserIO,1.9.11,17,queued
-ldlib2,LowDragLib2,2.2.44,125,queued
+ldlib2,LowDragLib2,2.2.44,125,wave8f
 let_it_walk,Let it Walk!,1.0.0,44,wave6d
 little_big_redstone,Little Big Redstone,1.9.13-1.21.1,249,wave8c
 livingthings,Living Things,1.21.1-2.3.2,62,wave8b
@@ -240,11 +240,11 @@ mininggadgets,Mining Gadgets,1.18.8,0,direct
 mob_grinding_utils,Mob Grinding Utils,1.1.10+mc1.21.1,94,wave8d
 modern_industrialization,Modern Industrialization,2.5.11,1098,existing
 moderndynamics,Modern Dynamics,0.9.6,46,existing
-modonomicon,Modonomicon,1.121.0,31,queued
+modonomicon,Modonomicon,1.121.0,31,wave8f
 modularbees,ModularBees,1.21.1-3.4-neoforge,54,wave8b
 modularrouters,Modular Routers,13.2.7,85,wave4h
 moogs_structures,Moog's Structure Lib,3.4.2,4,wave1
-moonlight,Moonlight Lib,1.21.1-3.7.2,63,queued
+moonlight,Moonlight Lib,1.21.1-3.7.2,63,wave8f
 moreoverlays,More Overlays Updated,1.24.2,1,wave1
 morered,More Red,6.0.0.3,83,wave8c
 musicnotification,Musicnotification,unknown,2,wave1
@@ -259,7 +259,7 @@ neo_auth,NeoAuth,1.0.1,13,queued
 neovitae,Neo Vitae,1.1.48,925,wave5e
 netherportalfix,NetherPortalFix,21.1.1,1,wave1
 nochatreports,No Chat Reports,1.21.1-v2.9.1,49,queued
-not_enough_glyphs,Not Enough Glyphs,4.6.2,22,queued
+not_enough_glyphs,Not Enough Glyphs,4.6.2,22,wave8f
 numismatics,Create: Numismatics,1.1.0+neoforge-mc1.21.1,119,wave6e
 occultism,Occultism,1.224.6,446,wave5b
 offroad,Create Offroad,1.3.2,12,wave2a
@@ -288,7 +288,7 @@ quark,Quark,4.1-490,233,wave8b
 railcraft,Railcraft Reborn,1.2.16,447,wave6b
 railways,Create: Steam 'n' Rails 1.21.1,0.2.1+neoforge-mc1.21.1,141,wave4d
 rangedpumps,Ranged Pumps,1.3.0,3,wave1
-rearm,ReArm,2.6.1,42,queued
+rearm,ReArm,2.6.1,42,wave8f
 rechiseled,Rechiseled,1.2.6,682,existing
 rechiseledcreate,Rechiseled: Create,1.1.1,200,wave4g
 redstone_computer,Redstone Computer,0.1.0,1,wave1
@@ -361,7 +361,7 @@ trophymanager,Jonn's Trophies,1.21.1-3.0.0,1,wave1
 twilightforest,The Twilight Forest,4.8.3345,1065,wave5f
 undergarden,The Undergarden,0.9.6,482,wave4i
 universalgrid,Universal Grid,1.21.1-0.3.2,3,wave1
-utilitarian,Utilitarian,1.21.1-0.19.2,18,queued
+utilitarian,Utilitarian,1.21.1-0.19.2,18,wave8f
 utilityvest,Utility vest,1.3.1,5,wave1
 vegandelight,Vegan Delight,1.4.4,46,wave8a
 veil,Veil,4.3.2,8,wave1
@@ -370,7 +370,7 @@ wirelesschargers,Wireless Chargers,1.0.9+a,0,direct
 wstweaks,Wither Skeleton Tweaks,10.1.1,1,wave1
 xnet,XNet,1.21-7.0.7,0,direct
 xtonesreworked,XTones Reworked,1.1.1-1.21.1,549,wave2e
-xycraft_core,XyCraft Core,0.7.53,31,queued
+xycraft_core,XyCraft Core,0.7.53,31,wave8f
 xycraft_machines,XyCraft Machines,0.7.53,251,wave6c
 xycraft_override,XyCraft Override,0.7.53,84,wave6c
 xycraft_world,XyCraft World,0.7.53,116,wave6c

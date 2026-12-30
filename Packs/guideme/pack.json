@@ -1,0 +1,21 @@
+{
+  "namespace": "guideme",
+  "version": "21.1.19",
+  "native": {
+    "block/noise": "Keep native branding, noise or technical helper"
+  },
+  "review": {
+    "gui/sprites/background": "Check interface layout and sprite bounds",
+    "gui/sprites/large_slot": "Check interface layout and sprite bounds",
+    "gui/sprites/recipe_arrow": "Check interface layout and sprite bounds",
+    "gui/sprites/recipe_arrow_filled": "Check interface layout and sprite bounds",
+    "gui/sprites/slot": "Check interface layout and sprite bounds",
+    "gui/sprites/slot_cross": "Check interface layout and sprite bounds",
+    "gui/sprites/window": "Check interface layout and sprite bounds",
+    "gui/sprites/window_darkmode": "Check interface layout and sprite bounds",
+    "gui/sprites/window_inner": "Check interface layout and sprite bounds",
+    "gui/sprites/window_inner_darkmode": "Check interface layout and sprite bounds",
+    "guide/buttons": "Needs dedicated drawing or model verification",
+    "guide/diamond": "Needs dedicated drawing or model verification"
+  }
+}

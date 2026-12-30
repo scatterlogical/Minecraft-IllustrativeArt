@@ -1,0 +1,30 @@
+[
+  [
+    "item/black_and_white_film",
+    "item/color_film",
+    "item/developed_black_and_white_film",
+    "item/developed_color_film",
+    "item/high_sensitivity_black_and_white_film",
+    "item/high_sensitivity_color_film"
+  ],
+  [
+    "item/album",
+    "item/album_one",
+    "item/album_three",
+    "item/album_two",
+    "item/signed_album"
+  ],
+  [
+    "item/camera/camera",
+    "item/camera/camera_gold",
+    "item/camera/camera_gui",
+    "item/camera/camera_gui_gold",
+    "item/camera/flash",
+    "item/camera/flash_gold",
+    "item/camera/lens",
+    "item/camera/lens_gold",
+    "item/camera/selfie_stick",
+    "item/camera/viewfinder",
+    "item/camera/viewfinder_gold"
+  ]
+]
