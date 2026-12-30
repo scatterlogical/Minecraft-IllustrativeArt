@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scatternauts | Illustrated texture review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10151c;color:#ecede5;font:15px/1.45 system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:16px 22px 60px}h1,h2{letter-spacing:-.025em;margin:.45em 0}
+h1{font-size:clamp(26px,4vw,39px)}h2{font-size:24px}p{color:#bccbd5;margin:6px 0 16px}
+small,figcaption{font:700 13px/1.5 monospace;letter-spacing:.08em;text-transform:uppercase;color:#f5c979}
+nav{display:flex;flex-wrap:wrap;gap:7px;align-items:center;background:#10151c;padding:12px 0}
+nav{position:sticky;top:0;z-index:2;border-bottom:1px solid #394452}
+select,input,button{font:inherit;padding:8px;border:1px solid #526378;border-radius:5px;background:#1c2837;color:#fff}
+button{cursor:pointer}button:hover,button:focus{border-color:#f5c979}input{flex:1;min-width:140px}
+#position{width:95px;text-align:center;font-variant-numeric:tabular-nums}figure{margin:12px 0}
+figcaption{padding:6px 0}img{display:block;width:100%;height:auto;background:#36414d;image-rendering:pixelated}
+ul{list-style:none;padding:0;display:flex;gap:5px;flex-wrap:wrap;max-height:108px;overflow:auto}
+li{font:13px/1.6 monospace;padding:2px 6px;background:#222d39;color:#dae5e8;overflow-wrap:anywhere}
+header{padding-top:8px}#match{color:#ffce79}nav>select{max-width:100%}
+</style>
+</head>
+<body>
+<main>
+<header><small>Scatternauts &nbsp; / &nbsp; Minecraft 1.21.1</small><h1>Illustrated texture review</h1>
+<p>Compare captured frames from isolated NeoForge clients. World pages include the stock render.
+Interface pages show textures and individual controls drawn by Minecraft after two resource reloads.</p></header>
+<nav>
+<select id="section" aria-label="Collection"><option>World</option><option>Inventory</option>
+<option>Interfaces</option></select>
+<input type="search" id="query" placeholder="Filter this collection by mod or texture" aria-label="Filter">
+<select id="view" aria-label="Resolution"><option value="">Compare</option>
+<option>stock</option><option>64x</option><option>128x</option></select>
+<button id="prev" type="button" aria-label="Previous page">&larr;</button>
+<output id="position" aria-live="polite"></output>
+<button id="next" type="button" aria-label="Next page">&rarr;</button>
+</nav>
+<noscript>This local viewer requires JavaScript to switch between captures.</noscript>
+<p id="match"></p>
+<!-- screens -->
+</main>
+<script>
+const get=id=>document.getElementById(id)
+const section=get('section'),query=get('query'),view=get('view')
+const pages=Array.from(document.querySelectorAll('article'))
+let results=[],current=null,index=0
+function show(step){
+ if(current)current.hidden=true
+ if(results.length)index=(index+results.length+step)%results.length
+ current=results[index]
+ get('match').textContent=current?'':'No matches in this collection.'
+ get('position').textContent=(current?index+1:0)+' / '+results.length
+ if(!current)return
+ current.hidden=false
+ for(const figure of current.querySelectorAll('figure')){
+  figure.hidden=Boolean(view.value&&view.value!==figure.dataset.size&&section.value!=='Inventory')
+ }
+ if(window.scrollY>30)window.scrollTo(0,document.querySelector("header").offsetHeight)
+}
+function filter(){
+ const term=query.value.trim().toLowerCase()
+ results=pages.filter(p=>p.dataset.group===section.value&&p.textContent.toLowerCase().includes(term))
+ view.disabled=section.value==='Inventory'
+ view.options[1].disabled=section.value!=='World'
+ if(view.options[view.selectedIndex].disabled)view.value=''
+ index=0
+ show(0)
+}
+for(const option of section.options)option.disabled=!pages.some(p=>p.dataset.group===option.value)
+if(section.options[section.selectedIndex].disabled&&pages.length)section.value=pages[0].dataset.group
+get('next').onclick=()=>show(1)
+get('prev').onclick=()=>show(-1)
+view.onchange=()=>show(0)
+section.onchange=()=>{query.value='';filter()}
+query.oninput=filter
+document.addEventListener('keydown',event=>{
+ if(['INPUT','SELECT'].includes(event.target.tagName))return
+ if(event.key==='ArrowRight')show(1)
+ if(event.key==='ArrowLeft')show(-1)
+})
+filter()
+</script>
+</body></html>
