@@ -75,3 +75,14 @@ Check orchard leaf tint, staged fruit and door alignment in the client. Test fur
 drawers and shelf overlays. The Design n Decor medium and large containers assume a 4 by 4 layout
 from the atlas dimensions, with repeated panels. Verify connected vault faces and catwalk cutouts.
 Check Macaw's door and shutter transparency, particularly with shaders.
+
+## Wave 4
+
+Each row links to the path decisions for one batch. Run Workshop/Run.cmd with the batch ID.
+Atlas counts compare frame count and aspect ratio against Full ObservedAtlas v1.7.
+Unobserved artwork needs client verification. Timing and UV alignment are unverified in game.
+The per-mod archives were checked against the combined build at both sizes.
+
+| Batch | Packs | Illustrated | Native | Review | Atlas matches | Unobserved |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [wave4a](wave4a.csv) | 1 | 604 | 1 | 848 | 604 | 0 |
