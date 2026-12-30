@@ -86,3 +86,4 @@ The per-mod archives were checked against the combined build at both sizes.
 | Batch | Packs | Illustrated | Native | Review | Atlas matches | Unobserved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [wave4a](wave4a.csv) | 1 | 604 | 1 | 848 | 604 | 0 |
+| [wave4b](wave4b.csv) | 1 | 921 | 0 | 70 | 921 | 0 |
