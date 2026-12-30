@@ -207,3 +207,22 @@ The per-mod archives were checked against the combined build at both sizes.
 | [wave8e](wave8e.csv) | 6 | 219 | 0 | 113 | 219 | 0 |
 | [wave8f](wave8f.csv) | 13 | 129 | 9 | 1064 | 114 | 15 |
 | [wave8g](wave8g.csv) | 2 | 10 | 0 | 18 | 10 | 0 |
+
+Wave 8 assessed 3859 paths across 45 namespaces. Of 1379 static candidates in the standard item,
+block and effect folders, 1288 received illustrations, nine stay native and 82 need review.
+Those 82 include gate overlays, model sheets, connected tiles, fluids and technical placeholders.
+Simple Magnets and Trash Cans contribute another ten sprites outside the standard folders.
+
+The 1298 new paths total 81.13 MiB at 128x and 20.28 MiB at 64x in raw RGBA before mipmaps and
+compression. Client VRAM usage is unmeasured. Across all folders in this wave, 2552 paths retain
+their original resources pending review. The separate queue has 2357 paths across 24 namespaces,
+including 1002 ATM quest pictures. No standard static item, block or effect candidates remain queued.
+
+All seven batches were rendered and visually reviewed at both sizes. Of the new paths, 1212 matched
+the captured frame count and aspect ratio. The other 86 were absent from the capture, including 42
+from Vegan Delight and 22 from Gastronomancy. In-game testing is still needed for Aquaculture fish
+buckets, PneumaticCraft armour overlays, KubeJS bucket tint, Exposure frames and Energy Meter joins.
+
+The master build produced 287 packs and 43926 PNG paths per size. All 86 independent Wave 8 archives
+matched their batch and master copies byte for byte. Both combined archives passed CRC checks and
+preserved the individual assets and all 922 atlas source entries.
