@@ -53,7 +53,10 @@ module.exports=kit=>{
   if(name.endsWith('door_bottom'))return boards(m,5)+frame(m)+plate(m,23,23,82,82,9,true)+pin(109,22,1.38)
   return boards(m,4)
  }
+ const connected=require("./connected.cjs")(f,swatches)
+ const layouts=require("./layouts.json")
  return key=>{
+  if(Object.hasOwn(layouts,key))return connected(key,layouts[key])
   const [,family,part]=key.split('/'),name=key.split('/').pop()
   const label=part?family+'_'+name:name
   const material=part&&family!=='palettes'&&family!=='crushing_wheels'?name:key
