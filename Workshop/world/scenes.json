@@ -1,0 +1,654 @@
+{
+  "masonry": {
+    "mods": [
+      "architectury-13.0.11-neoforge.jar",
+      "athena-neoforge-1.21.1-4.0.6.jar",
+      "chipped-neoforge-1.21.1-4.0.2.jar",
+      "chisel-neoforge-2.0.1+mc1.21.1.jar",
+      "cryonicconfig-neoforge-1.0.0+mc1.21.11.jar",
+      "resourcefullib-neoforge-1.21-3.0.12.jar"
+    ],
+    "targets": [
+      "chipped",
+      "chisel"
+    ],
+    "blocks": [
+      "chipped:oak_large_diamond_glass",
+      "chipped:oak_large_diamond_glass_pane",
+      "chipped:blue_paper_lantern",
+      "chipped:broken_lily_pad",
+      "chipped:bordered_mud",
+      "chipped:bordered_purpur_block",
+      "chipped:bordered_red_sandstone",
+      "chipped:bordered_raw_iron_block",
+      "chisel:log_bordered/crimson_planks",
+      "chisel:cut/andesite",
+      "chisel:bubble/glass",
+      "chisel:chaotic_small/sandstone"
+    ]
+  },
+  "glass": {
+    "mods": [
+      "The_Undergarden-1.21.1-0.9.6.jar",
+      "[1.21.1] SecurityCraft v1.10.2.1.jar",
+      "cloth-config-15.0.140-neoforge.jar",
+      "connectedglass-1.1.14-neoforge-mc1.21.jar",
+      "crystalix-3.0.3.jar",
+      "fusion-1.3.15a-neoforge-mc1.21.1.jar",
+      "pneumaticcraft-repressurized-8.2.23+mc1.21.1.jar",
+      "railcraft-reborn-1.21.1-1.2.16.jar",
+      "rechiseled-1.2.6-neoforge-mc1.21.jar",
+      "simplylight-1.5.3+1.21.1-b4.jar",
+      "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "supermartijn642corelib-1.1.26-neoforge-mc1.21.jar"
+    ],
+    "targets": [
+      "connectedglass",
+      "crystalix",
+      "pneumaticcraft",
+      "railcraft",
+      "rechiseled",
+      "securitycraft",
+      "simplylight",
+      "undergarden"
+    ],
+    "blocks": [
+      "pneumaticcraft:aphorism_tile",
+      "railcraft:black_post",
+      "securitycraft:keypad_barrel",
+      "securitycraft:reinforced_blue_stained_glass_pane",
+      "undergarden:tall_deepturf",
+      "pneumaticcraft:pressure_chamber_glass",
+      "rechiseled:acacia_planks_beams",
+      "undergarden:gronglet",
+      "connectedglass:borderless_glass_blue",
+      "connectedglass:borderless_glass_blue_pane",
+      "crystalix:crystalix_glass",
+      "crystalix:clear_crystalix_glass",
+      "rechiseled:acacia_planks_beams_connecting",
+      "simplylight:edge_light",
+      "simplylight:illuminant_panel",
+      "undergarden:ancient_root_hanging_sign",
+      "pneumaticcraft:oil",
+      "pneumaticcraft:kerosene",
+      "pneumaticcraft:diesel",
+      "pneumaticcraft:lubricant"
+    ]
+  },
+  "storage": {
+    "mods": [
+      "bibliocraft-1.21.1-1.6.6.jar",
+      "commoncapabilities-1.21.1-neoforge-2.11.6.jar",
+      "cyclopscore-1.21.1-neoforge-1.30.0.jar",
+      "integratedcrafting-1.21.1-neoforge-1.8.0.jar",
+      "integrateddynamics-1.21.1-neoforge-1.38.1.jar",
+      "integratedscripting-1.21.1-neoforge-1.0.27.jar",
+      "integratedterminals-1.21.1-neoforge-1.11.1.jar",
+      "integratedtunnels-1.21.1-neoforge-1.13.0.jar",
+      "ldlib2-neoforge-1.21.1-2.2.44-all.jar",
+      "mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
+      "morered-1.21.1-6.0.0.3.jar",
+      "productivebees-1.21.1-13.14.0.jar",
+      "silent-gear-1.21.1-neoforge-4.2.1.1.jar",
+      "silent-lib-1.21.1-neoforge-10.6.0.jar",
+      "sophisticatedcore-1.21.1-1.5.19.2434.jar",
+      "sophisticatedstorage-1.21.1-1.6.10.2206.jar",
+      "xycraft_core-0.7.53-all.jar",
+      "xycraft_machines-0.7.53.jar",
+      "xycraft_world-0.7.53.jar"
+    ],
+    "targets": [
+      "bibliocraft",
+      "integratedcrafting",
+      "integrateddynamics",
+      "integratedscripting",
+      "integratedterminals",
+      "integratedtunnels",
+      "ldlib2",
+      "mcwfurnitures",
+      "morered",
+      "productivebees",
+      "silentgear",
+      "sophisticatedstorage",
+      "xycraft_machines",
+      "xycraft_world"
+    ],
+    "blocks": [
+      "productivebees:advanced_acacia_beehive",
+      "integratedcrafting:part_crafting_writer",
+      "integrateddynamics:part_audio_writer",
+      "integratedscripting:mendesite",
+      "integratedscripting:part_terminal_scripting",
+      "integratedterminals:part_terminal_crafting_job",
+      "integratedtunnels:part_exporter_energy",
+      "silentgear:alloy_forge",
+      "sophisticatedstorage:controller",
+      "sophisticatedstorage:barrel",
+      "sophisticatedstorage:shulker_box",
+      "productivebees:honey",
+      "xycraft_world:geyser",
+      "xycraft_machines:coagulated_water",
+      "xycraft_machines:buffer",
+      "bibliocraft:sword_pedestal",
+      "bibliocraft:acacia_fancy_clock",
+      "morered:and_2_gate",
+      "morered:red_alloy_wire",
+      "mcwfurnitures:acacia_kitchen_sink"
+    ],
+    "optional": [
+      "ldlib2:test_2"
+    ]
+  },
+  "decoration": {
+    "mods": [
+      "CloudGlass-1.21.1-1.1.0.jar",
+      "Cucumber-1.21.1-8.0.16.jar",
+      "FarmersDelight-1.21.1-1.3.4.jar",
+      "MysticalAgriculture-1.21.1-8.0.29.jar",
+      "MysticalAutomation-1.21.1-1.0.8.jar",
+      "NaturesAura-41.10.jar",
+      "Patchouli-1.21.1-93-NEOFORGE.jar",
+      "architectury-13.0.11-neoforge.jar",
+      "athena-neoforge-1.21.1-4.0.6.jar",
+      "curios-neoforge-9.5.1+1.21.1.jar",
+      "deeperdarker-neoforge-1.21.1-1.4.1.jar",
+      "enderio-8.2.12-beta.jar",
+      "everythingcopper-1.21.1-2.4.5.jar",
+      "forbidden_arcanus-1.21.1-2.6.2.jar",
+      "framework-neoforge-1.21.1-0.13.11.jar",
+      "geckolib-neoforge-1.21.1-4.9.3.jar",
+      "lootr-neoforge-1.21.1-1.11.38.127.jar",
+      "luminax-1.3.1_neoforge_1.21.1.jar",
+      "mcjtylib-1.21-9.0.22.jar",
+      "merrymaking-1.21.1-17.jar",
+      "moonlight-1.21.1-3.7.2-neoforge.jar",
+      "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+      "restrictions-1.21-7.0.3.jar",
+      "rftoolsbase-1.21-6.0.11.jar",
+      "rftoolsbuilder-1.21-7.0.8.jar",
+      "sawmill-1.21-1.8.1-neoforge.jar",
+      "supplementaries-1.21.1-4.0.2-neoforge.jar",
+      "utilitarian-1.21.1-0.19.2.jar",
+      "valhelsia_core-neoforge-1.21.1-1.1.5.jar"
+    ],
+    "targets": [
+      "deeperdarker",
+      "enderio",
+      "forbidden_arcanus",
+      "lootr",
+      "merrymaking",
+      "mysticalagriculture",
+      "naturesaura",
+      "refurbished_furniture",
+      "rftoolsbuilder",
+      "sawmill",
+      "supplementaries"
+    ],
+    "blocks": [
+      "deeperdarker:glowing_flowers",
+      "naturesaura:ancient_leaves",
+      "supplementaries:faucet",
+      "supplementaries:gunpowder",
+      "enderio:advanced_capacitor_bank",
+      "lootr:lootr_chest",
+      "merrymaking:classic_lights_cap",
+      "mysticalagriculture:armadillo_crop",
+      "refurbished_furniture:acacia_kitchen_storage_cabinet",
+      "refurbished_furniture:andesite_stepping_stones",
+      "rftoolsbuilder:composer",
+      "sawmill:sawmill",
+      "supplementaries:cage",
+      "enderio:fluid_tank",
+      "enderio:pressurized_fluid_tank"
+    ]
+  },
+  "magic": {
+    "mods": [
+      "L_Ender's Cataclysm 1.21.1-3.33.jar",
+      "OctoLib-NEOFORGE-0.6.2+1.21.jar",
+      "Patchouli-1.21.1-93-NEOFORGE.jar",
+      "SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
+      "architectury-13.0.11-neoforge.jar",
+      "ars_additions-1.21.1-21.3.0.jar",
+      "ars_elemental-1.21.1-0.7.10.4.jar",
+      "ars_nouveau-1.21.1-5.13.3.jar",
+      "cloth-config-15.0.140-neoforge.jar",
+      "curios-neoforge-9.5.1+1.21.1.jar",
+      "geckolib-neoforge-1.21.1-4.9.3.jar",
+      "jupiter-2.3.7-1.21.1-neoforge.jar",
+      "lionfishapi-3.1.jar",
+      "modonomicon-1.21.1-neoforge-1.121.0.jar",
+      "neovitae-1.21.1-1.1.48.jar",
+      "occultism-1.21.1-neoforge-1.224.6.jar",
+      "oracle_index-neoforge-1.4.0.jar",
+      "polylib-2100.1.0-build.183-neoforge.jar",
+      "polymorph-neoforge-1.1.0+1.21.1.jar",
+      "theurgy-1.21.1-neoforge-1.78.0.jar",
+      "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar"
+    ],
+    "targets": [
+      "ars_additions",
+      "ars_elemental",
+      "ars_nouveau",
+      "cataclysm",
+      "neovitae",
+      "occultism",
+      "theurgy"
+    ],
+    "blocks": [
+      "ars_additions:ender_source_jar",
+      "neovitae:crystallarium_maleficum",
+      "neovitae:inversion_pillar_cap",
+      "neovitae:hellforged_sanguine_casing",
+      "neovitae:spirit_accumulator",
+      "occultism:large_candle",
+      "occultism:stable_wormhole",
+      "ars_elemental:air_turret",
+      "cataclysm:azure_seastone",
+      "cataclysm:void_lantern_block",
+      "theurgy:mercury_catalyst",
+      "cataclysm:cursed_tombstone",
+      "occultism:otherplanks_hanging_sign"
+    ]
+  },
+  "machines": {
+    "mods": [
+      "AdvancedAE-1.6.12-1.21.1.jar",
+      "EdivadLib-1.21-3.0.0.jar",
+      "ExtraDisks-1.21.1-4.0.15.jar",
+      "ExtraStorage-1.21.1-5.1.0.jar",
+      "Mekanism-1.21.1-10.7.19.85.jar",
+      "appliedenergistics2-19.2.17.jar",
+      "architectury-13.0.11-neoforge.jar",
+      "athena-neoforge-1.21.1-4.0.6.jar",
+      "cabletiers-neoforge-1.21.1-0.6.15.jar",
+      "connectedglass-1.1.14-neoforge-mc1.21.jar",
+      "curios-neoforge-9.5.1+1.21.1.jar",
+      "fusion-1.3.15a-neoforge-mc1.21.1.jar",
+      "geckolib-neoforge-1.21.1-4.9.3.jar",
+      "guideme-21.1.19.jar",
+      "industrialforegoing-1.21-3.6.39.jar",
+      "interdimensionalwirelesstransmitter-neoforge-1.21.1-0.1.5.jar",
+      "mekmm-1.21.1-1.4.1.jar",
+      "merequester-neoforge-1.21.1-1.5.0.jar",
+      "oritech-neoforge-1.21.1-1.2.13.jar",
+      "oritechthings-0.0.48.jar",
+      "refined-types-1.21.1-0.3.2.jar",
+      "refinedstorage-curios-integration-1.0.0.jar",
+      "refinedstorage-mekanism-integration-1.2.0.jar",
+      "refinedstorage-neoforge-2.0.9.jar",
+      "refinedstorage-quartz-arsenal-neoforge-1.0.8.jar",
+      "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "supermartijn642corelib-1.1.26-neoforge-mc1.21.jar",
+      "titanium-1.21-4.0.51.jar",
+      "universalgrid-neoforge-1.21.1-0.3.2.jar"
+    ],
+    "targets": [
+      "advanced_ae",
+      "connectedglass",
+      "industrialforegoing",
+      "mekmm",
+      "merequester",
+      "oritech",
+      "refinedtypes"
+    ],
+    "blocks": [
+      "connectedglass:borderless_glass_blue_pane",
+      "industrialforegoing:animal_baby_separator",
+      "mekmm:chemical_replicator",
+      "oritech:machine_combi_addon",
+      "oritech:accelerator_controller",
+      "refinedtypes:network_energizer",
+      "advanced_ae:quantum_infusion_block",
+      "merequester:requester"
+    ]
+  },
+  "tools": {
+    "mods": [
+      "BrandonsCore-1.21.1-3.2.1.309.jar",
+      "CodeChickenLib-1.21.1-4.6.1.529.jar",
+      "Draconic-Evolution-1.21.1-3.1.4.633.jar",
+      "aaron-1.21.1-1.21.0-build.39.jar",
+      "allthemodium-3.2.1_mc_1.21.1.jar",
+      "create-1.21.1-6.0.10.jar",
+      "curios-neoforge-9.5.1+1.21.1.jar",
+      "excessive-utilities-1.21.1-1.11.0-build.69.jar",
+      "geckolib-neoforge-1.21.1-4.9.3.jar",
+      "herbsandharvest-1.21.1-24.jar",
+      "kotlinforforge-5.12.0-all.jar",
+      "lootr-neoforge-1.21.1-1.11.38.127.jar",
+      "productivebees-1.21.1-13.14.0.jar",
+      "productivemetalworks-1.21.1-1.15.1.jar",
+      "productivetrees-1.21.1-1.1.1.jar",
+      "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+      "resourcefullib-neoforge-1.21-3.0.12.jar",
+      "sgearmetalworks-1.21.1-1.5.0.jar",
+      "silent-gear-1.21.1-neoforge-4.2.1.1.jar",
+      "silent-lib-1.21.1-neoforge-10.6.0.jar",
+      "tempad-1.21.1-3.0.4-all.jar"
+    ],
+    "targets": [
+      "draconicevolution",
+      "excessive_utilities",
+      "productivetrees",
+      "sgearmetalworks",
+      "tempad"
+    ],
+    "blocks": [
+      "draconicevolution:grinder",
+      "excessive_utilities:lapis_caelestis_black",
+      "productivetrees:finger_lime_fruit",
+      "tempad:chronomark",
+      "excessive_utilities:bedrockium_drum",
+      "sgearmetalworks:uru_metal_block",
+      "tempad:timedoor_projector",
+      "productivetrees:soul_tree_hanging_sign"
+    ]
+  },
+  "compression": {
+    "mods": [
+      "ExtendedAE-1.21-2.2.35-neoforge.jar",
+      "Glodium-1.21-2.2-neoforge.jar",
+      "Powah-6.2.10.jar",
+      "allthecompressed-1.21.1-4.4.0.jar",
+      "allthemodium-3.2.1_mc_1.21.1.jar",
+      "alltheores-3.2.0_neoforge_1.21.1.jar",
+      "allthetweaks-1.21.1-2.12.1.jar",
+      "appliedenergistics2-19.2.17.jar",
+      "architectury-13.0.11-neoforge.jar",
+      "athena-neoforge-1.21.1-4.0.6.jar",
+      "cloth-config-15.0.140-neoforge.jar",
+      "enderio-8.2.12-beta.jar",
+      "forbidden_arcanus-1.21.1-2.6.2.jar",
+      "geckolib-neoforge-1.21.1-4.9.3.jar",
+      "guideme-21.1.19.jar",
+      "megacells-4.11.0.jar",
+      "pneumaticcraft-repressurized-8.2.23+mc1.21.1.jar",
+      "productivebees-1.21.1-13.14.0.jar",
+      "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+      "resourcefullib-neoforge-1.21-3.0.12.jar",
+      "valhelsia_core-neoforge-1.21.1-1.1.5.jar",
+      "xycraft_core-0.7.53-all.jar",
+      "xycraft_world-0.7.53.jar"
+    ],
+    "targets": [
+      "allthecompressed",
+      "allthetweaks",
+      "pneumaticcraft"
+    ],
+    "blocks": [
+      "pneumaticcraft:aphorism_tile",
+      "allthecompressed:antimatter_block",
+      "allthecompressed:greg_star_block_1x",
+      "allthecompressed:compressed_iron_block_1x",
+      "pneumaticcraft:pressure_chamber_glass"
+    ]
+  },
+  "twilight": {
+    "mods": [
+      "Modern-Industrialization-2.5.11.jar",
+      "architectury-13.0.11-neoforge.jar",
+      "athena-neoforge-1.21.1-4.0.6.jar",
+      "create-1.21.1-6.0.10.jar",
+      "dyenamics-1.21.1-3.5.0.jar",
+      "dyenamicsandfriends-1.21.1-2.2.2.jar",
+      "extended-industrialization-1.16.4-1.21.1.jar",
+      "geckolib-neoforge-1.21.1-4.9.3.jar",
+      "guideme-21.1.19.jar",
+      "handcrafted-neoforge-1.21.1-4.0.3.jar",
+      "industrialization_overdrive-1.14.0+1.21.1.jar",
+      "little-big-redstone-1.9.13-1.21.1.jar",
+      "moonlight-1.21.1-3.7.2-neoforge.jar",
+      "oritech-neoforge-1.21.1-1.2.13.jar",
+      "potionsmaster-21.1.113-1.0.1.jar",
+      "resourcefullib-neoforge-1.21-3.0.12.jar",
+      "supplementaries-1.21.1-4.0.2-neoforge.jar",
+      "tesseract-api-neoforge-1.12.19-1.21.1.jar",
+      "twilightforest-1.21.1-4.8.3345-universal.jar"
+    ],
+    "targets": [
+      "dyenamicsandfriends",
+      "little_big_redstone",
+      "modern_industrialization",
+      "twilightforest"
+    ],
+    "blocks": [
+      "modern_industrialization:bronze_machine_casing",
+      "twilightforest:blue_force_field",
+      "twilightforest:candelabra",
+      "twilightforest:twisted_stone_pillar",
+      "little_big_redstone:black_microchip",
+      "twilightforest:trophy_pedestal"
+    ],
+    "optional": [
+      "dyenamicsandfriends:supplementaries_aquamarine_present"
+    ]
+  },
+  "industry": {
+    "mods": [
+      "HostileNeuralNetworks-1.21.1-6.5.1.jar",
+      "ImmersiveEngineering-1.21.1-12.4.2-194.jar",
+      "Placebo-1.21.1-9.9.4.jar",
+      "Quark-4.1-490.jar",
+      "Zeta-1.1-41.jar",
+      "blockui-1.0.212-1.21.1-snapshot.jar",
+      "create-1.21.1-6.0.10.jar",
+      "create-aeronautics-bundled-1.21.1-1.3.2.jar",
+      "curios-neoforge-9.5.1+1.21.1.jar",
+      "domum-ornamentum-1.0.236-snapshot-main.jar",
+      "mahoutsukai-1.21.1-v1.36.29.jar",
+      "sable-neoforge-1.21.1-2.0.6.jar",
+      "structurize-1.0.832-1.21.1.jar",
+      "titanium-1.21-4.0.51.jar"
+    ],
+    "targets": [
+      "domum_ornamentum",
+      "hostilenetworks",
+      "immersiveengineering",
+      "mahoutsukai",
+      "quark",
+      "simulated"
+    ],
+    "blocks": [
+      "mahoutsukai:spell_cloth",
+      "simulated:steering_wheel",
+      "domum_ornamentum:dark_brick",
+      "hostilenetworks:data_center",
+      "immersiveengineering:redstone_timer",
+      "immersiveengineering:strip_curtain",
+      "mahoutsukai:mahoujin",
+      "quark:cloud",
+      "simulated:black_nameplate",
+      "immersiveengineering:aluminum_hanging_sign"
+    ]
+  },
+  "railway": {
+    "mods": [
+      "CreateDragonsPlus-1.11.9.jar",
+      "Design-n-Decor-1.21.1-2.2b.jar",
+      "create-1.21.1-6.0.10.jar",
+      "create-enchantment-industry-2.5.4b.jar",
+      "fusion-1.3.15a-neoforge-mc1.21.1.jar",
+      "ldlib2-neoforge-1.21.1-2.2.44-all.jar",
+      "railways-0.2.1+neoforge-mc1.21.1.jar",
+      "rechiseled-1.2.6-neoforge-mc1.21.jar",
+      "rechiseledcreate-1.1.1-neoforge-mc1.21.jar",
+      "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "supermartijn642corelib-1.1.26-neoforge-mc1.21.jar"
+    ],
+    "targets": [
+      "blue_skies",
+      "byg",
+      "create",
+      "create_dragons_plus",
+      "create_enchantment_industry",
+      "dndecor",
+      "hexcasting",
+      "natures_spirit",
+      "railways",
+      "rechiseledcreate",
+      "tfc"
+    ],
+    "blocks": [
+      "dndecor:diagonal_girder",
+      "create_dragons_plus:dragon_breath",
+      "create_enchantment_industry:super_experience_block",
+      "rechiseledcreate:acacia_window_covered",
+      "railways:track_oak"
+    ],
+    "optional": [
+      "railways:track_blue_skies_bluebright",
+      "railways:track_byg_aspen",
+      "dndecor:amber_velvet_block",
+      "create_dragons_plus:arts_and_crafts_bleached_dye",
+      "create_enchantment_industry:ender_woven_bag",
+      "railways:track_hexcasting_edified",
+      "railways:track_natures_spirit_aspen",
+      "railways:track_tfc_acacia"
+    ]
+  },
+  "engineering": {
+    "mods": [
+      "Patchouli-1.21.1-93-NEOFORGE.jar",
+      "additional_lights-neoforge-1.21-2.1.10.jar",
+      "azimuth-1.4.10.jar",
+      "bits_n_bobs-2.3.5.jar",
+      "create-1.21.1-6.0.10.jar",
+      "create-aeronautics-bundled-1.21.1-1.3.2.jar",
+      "create_cardan_shafts-0.1.6.jar",
+      "crystalix-3.0.3.jar",
+      "curios-neoforge-9.5.1+1.21.1.jar",
+      "cyclopscore-1.21.1-neoforge-1.30.0.jar",
+      "deimos-1.21.1-neoforge-2.7.jar",
+      "evilcraft-1.21.1-neoforge-1.2.99.jar",
+      "geckolib-neoforge-1.21.1-4.9.3.jar",
+      "laserbridges-1.21.1-neoforge-6.2.jar",
+      "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+      "sable-neoforge-1.21.1-2.0.6.jar",
+      "struts-1.3.1.jar",
+      "titanium-1.21-4.0.51.jar"
+    ],
+    "targets": [
+      "additional_lights",
+      "bits_n_bobs",
+      "crystalix",
+      "evilcraft",
+      "laserbridges",
+      "offroad",
+      "sable_kardanwelle"
+    ],
+    "blocks": [
+      "crystalix:crystalix_glass",
+      "additional_lights:fire_for_fire_pit_l",
+      "crystalix:clear_crystalix_glass",
+      "evilcraft:blood_stain",
+      "laserbridges:laser_block_powered",
+      "offroad:rockcutting_wheel",
+      "sable_kardanwelle:cardan_connector",
+      "bits_n_bobs:gigantic_cogwheel"
+    ]
+  },
+  "transport": {
+    "mods": [
+      "coastersengineered-1.21.1-1.1.1.jar",
+      "create-1.21.1-6.0.10.jar",
+      "create-aeronautics-bundled-1.21.1-1.3.2.jar",
+      "create_submarine-3.4.8.jar",
+      "fusion-1.3.15a-neoforge-mc1.21.1.jar",
+      "sable-neoforge-1.21.1-2.0.6.jar",
+      "simulatedcoasters-0.1.6.jar",
+      "sodium-neoforge-0.8.13+mc1.21.1.jar"
+    ],
+    "targets": [
+      "coastersengineered",
+      "create_high_seas"
+    ],
+    "blocks": [
+      "coastersengineered:linear_motor_controller",
+      "create_high_seas:anchor"
+    ]
+  },
+  "layouts": {
+    "mods": [
+      "The_Undergarden-1.21.1-0.9.6.jar",
+      "bibliocraft-1.21.1-1.6.6.jar",
+      "deeperdarker-neoforge-1.21.1-1.4.1.jar",
+      "geckolib-neoforge-1.21.1-4.9.3.jar",
+      "moonlight-1.21.1-3.7.2-neoforge.jar",
+      "morered-1.21.1-6.0.0.3.jar",
+      "supplementaries-1.21.1-4.0.2-neoforge.jar",
+      "twilightforest-1.21.1-4.8.3345-universal.jar"
+    ],
+    "targets": [
+      "bibliocraft",
+      "deeperdarker",
+      "morered",
+      "supplementaries",
+      "twilightforest",
+      "undergarden"
+    ],
+    "blocks": [
+      "undergarden:gronglet",
+      "undergarden:rogdoric_gronglet",
+      "undergarden:utheric_gronglet",
+      "supplementaries:faucet",
+      "morered:and_2_gate",
+      "morered:red_alloy_wire",
+      "bibliocraft:acacia_fancy_clock",
+      "bibliocraft:sword_pedestal",
+      "undergarden:tall_deepturf",
+      "deeperdarker:glowing_flowers",
+      "twilightforest:candelabra",
+      "twilightforest:blue_force_field"
+    ]
+  },
+  "spells": {
+    "mods": [
+      "Patchouli-1.21.1-93-NEOFORGE.jar",
+      "SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
+      "ars_additions-1.21.1-21.3.0.jar",
+      "ars_elemental-1.21.1-0.7.10.4.jar",
+      "ars_nouveau-1.21.1-5.13.3.jar",
+      "curios-neoforge-9.5.1+1.21.1.jar",
+      "geckolib-neoforge-1.21.1-4.9.3.jar",
+      "modonomicon-1.21.1-neoforge-1.121.0.jar",
+      "neovitae-1.21.1-1.1.48.jar",
+      "occultism-1.21.1-neoforge-1.224.6.jar"
+    ],
+    "targets": [
+      "ars_additions",
+      "ars_elemental",
+      "ars_nouveau",
+      "neovitae",
+      "occultism"
+    ],
+    "blocks": [
+      "ars_additions:ender_source_jar",
+      "occultism:large_candle",
+      "occultism:stable_wormhole",
+      "ars_elemental:air_turret",
+      "neovitae:spirit_accumulator",
+      "neovitae:crystallarium_maleficum",
+      "neovitae:inversion_pillar_cap",
+      "neovitae:hellforged_sanguine_casing"
+    ]
+  },
+  "fluids": {
+    "mods": [
+      "Modern-Industrialization-2.5.11.jar",
+      "athena-neoforge-1.21.1-4.0.6.jar",
+      "enderio-8.2.12-beta.jar",
+      "guideme-21.1.19.jar"
+    ],
+    "targets": [
+      "enderio",
+      "modern_industrialization"
+    ],
+    "blocks": [
+      "enderio:fluid_tank@modern_industrialization:steam",
+      "enderio:fluid_tank@modern_industrialization:acetylene",
+      "enderio:fluid_tank@minecraft:water",
+      "enderio:advanced_capacitor_bank"
+    ]
+  }
+}
