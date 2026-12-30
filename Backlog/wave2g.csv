@@ -10,20 +10,20 @@ chipped,4.0.2,block/acacia_door/fortified_acacia_door_top,illustrated,
 chipped,4.0.2,block/acacia_door/gated_acacia_door_bottom,illustrated,
 chipped,4.0.2,block/acacia_door/gated_acacia_door_top,illustrated,
 chipped,4.0.2,block/acacia_door/glass_acacia_door_bottom,illustrated,
-chipped,4.0.2,block/acacia_door/glass_acacia_door_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/acacia_door/glass_acacia_door_top,illustrated,
 chipped,4.0.2,block/acacia_door/heavy_acacia_door_bottom,illustrated,
 chipped,4.0.2,block/acacia_door/heavy_acacia_door_top,illustrated,
 chipped,4.0.2,block/acacia_door/modern_acacia_door_bottom,illustrated,
 chipped,4.0.2,block/acacia_door/modern_acacia_door_top,illustrated,
 chipped,4.0.2,block/acacia_door/overgrown_acacia_door_bottom,illustrated,
 chipped,4.0.2,block/acacia_door/overgrown_acacia_door_top,illustrated,
-chipped,4.0.2,block/acacia_door/paneled_acacia_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/acacia_door/paneled_acacia_door_bottom,illustrated,
 chipped,4.0.2,block/acacia_door/paneled_acacia_door_top,illustrated,
 chipped,4.0.2,block/acacia_door/paper_acacia_door_bottom,illustrated,
 chipped,4.0.2,block/acacia_door/paper_acacia_door_top,illustrated,
 chipped,4.0.2,block/acacia_door/pressed_acacia_door_bottom,illustrated,
 chipped,4.0.2,block/acacia_door/pressed_acacia_door_top,illustrated,
-chipped,4.0.2,block/acacia_door/screen_acacia_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/acacia_door/screen_acacia_door_bottom,illustrated,
 chipped,4.0.2,block/acacia_door/screen_acacia_door_top,illustrated,
 chipped,4.0.2,block/acacia_door/secret_acacia_door_bottom,illustrated,
 chipped,4.0.2,block/acacia_door/secret_acacia_door_top,illustrated,
@@ -33,11 +33,11 @@ chipped,4.0.2,block/acacia_door/sliding_acacia_door_bottom,illustrated,
 chipped,4.0.2,block/acacia_door/sliding_acacia_door_top,illustrated,
 chipped,4.0.2,block/acacia_door/supported_acacia_door_bottom,illustrated,
 chipped,4.0.2,block/acacia_door/supported_acacia_door_top,illustrated,
-chipped,4.0.2,block/acacia_door/tile_windowed_acacia_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/acacia_door/tile_windowed_acacia_door_bottom,illustrated,
 chipped,4.0.2,block/acacia_door/tile_windowed_acacia_door_top,illustrated,
 chipped,4.0.2,block/acacia_door/tiled_acacia_door_bottom,illustrated,
 chipped,4.0.2,block/acacia_door/tiled_acacia_door_top,illustrated,
-chipped,4.0.2,block/acacia_door/windowed_acacia_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/acacia_door/windowed_acacia_door_bottom,illustrated,
 chipped,4.0.2,block/acacia_door/windowed_acacia_door_top,illustrated,
 chipped,4.0.2,block/acacia_leaves/apple_acacia_leaves,illustrated,
 chipped,4.0.2,block/acacia_leaves/cherry_acacia_leaves,illustrated,
@@ -287,7 +287,7 @@ chipped,4.0.2,block/amethyst_block/trodden_amethyst_block,illustrated,
 chipped,4.0.2,block/amethyst_block/unamused_amethyst_block,illustrated,
 chipped,4.0.2,block/amethyst_block/vertical_cut_amethyst_block,illustrated,
 chipped,4.0.2,block/amethyst_block/vertical_disordered_amethyst_block_bricks,illustrated,
-chipped,4.0.2,block/amethyst_block/weathered_amethyst_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/amethyst_block/weathered_amethyst_block,illustrated,
 chipped,4.0.2,block/ancient_debris/ancient_debris_bricks,illustrated,
 chipped,4.0.2,block/ancient_debris/ancient_debris_mini_tiles,illustrated,
 chipped,4.0.2,block/ancient_debris/ancient_debris_pillar,illustrated,
@@ -409,7 +409,7 @@ chipped,4.0.2,block/ancient_debris/trodden_ancient_debris,illustrated,
 chipped,4.0.2,block/ancient_debris/unamused_ancient_debris,illustrated,
 chipped,4.0.2,block/ancient_debris/vertical_cut_ancient_debris,illustrated,
 chipped,4.0.2,block/ancient_debris/vertical_disordered_ancient_debris_bricks,illustrated,
-chipped,4.0.2,block/ancient_debris/weathered_ancient_debris,review,Needs a distinct variant drawing
+chipped,4.0.2,block/ancient_debris/weathered_ancient_debris,illustrated,
 chipped,4.0.2,block/andesite/andesite_bricks,illustrated,
 chipped,4.0.2,block/andesite/andesite_mini_tiles,illustrated,
 chipped,4.0.2,block/andesite/andesite_pillar,illustrated,
@@ -531,10 +531,10 @@ chipped,4.0.2,block/andesite/trodden_andesite,illustrated,
 chipped,4.0.2,block/andesite/unamused_andesite,illustrated,
 chipped,4.0.2,block/andesite/vertical_cut_andesite,illustrated,
 chipped,4.0.2,block/andesite/vertical_disordered_andesite_bricks,illustrated,
-chipped,4.0.2,block/andesite/weathered_andesite,review,Needs a distinct variant drawing
+chipped,4.0.2,block/andesite/weathered_andesite,illustrated,
 chipped,4.0.2,block/bamboo_door/barred_bamboo_door_bottom,illustrated,
 chipped,4.0.2,block/bamboo_door/barred_bamboo_door_top,illustrated,
-chipped,4.0.2,block/bamboo_door/beach_bamboo_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/bamboo_door/beach_bamboo_door_bottom,illustrated,
 chipped,4.0.2,block/bamboo_door/beach_bamboo_door_top,illustrated,
 chipped,4.0.2,block/bamboo_door/boarded_bamboo_door_bottom,illustrated,
 chipped,4.0.2,block/bamboo_door/boarded_bamboo_door_top,illustrated,
@@ -545,20 +545,20 @@ chipped,4.0.2,block/bamboo_door/fortified_bamboo_door_top,illustrated,
 chipped,4.0.2,block/bamboo_door/gated_bamboo_door_bottom,illustrated,
 chipped,4.0.2,block/bamboo_door/gated_bamboo_door_top,illustrated,
 chipped,4.0.2,block/bamboo_door/glass_bamboo_door_bottom,illustrated,
-chipped,4.0.2,block/bamboo_door/glass_bamboo_door_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/bamboo_door/glass_bamboo_door_top,illustrated,
 chipped,4.0.2,block/bamboo_door/heavy_bamboo_door_bottom,illustrated,
 chipped,4.0.2,block/bamboo_door/heavy_bamboo_door_top,illustrated,
 chipped,4.0.2,block/bamboo_door/modern_bamboo_door_bottom,illustrated,
 chipped,4.0.2,block/bamboo_door/modern_bamboo_door_top,illustrated,
 chipped,4.0.2,block/bamboo_door/overgrown_bamboo_door_bottom,illustrated,
 chipped,4.0.2,block/bamboo_door/overgrown_bamboo_door_top,illustrated,
-chipped,4.0.2,block/bamboo_door/paneled_bamboo_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/bamboo_door/paneled_bamboo_door_bottom,illustrated,
 chipped,4.0.2,block/bamboo_door/paneled_bamboo_door_top,illustrated,
 chipped,4.0.2,block/bamboo_door/paper_bamboo_door_bottom,illustrated,
 chipped,4.0.2,block/bamboo_door/paper_bamboo_door_top,illustrated,
 chipped,4.0.2,block/bamboo_door/pressed_bamboo_door_bottom,illustrated,
 chipped,4.0.2,block/bamboo_door/pressed_bamboo_door_top,illustrated,
-chipped,4.0.2,block/bamboo_door/screen_bamboo_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/bamboo_door/screen_bamboo_door_bottom,illustrated,
 chipped,4.0.2,block/bamboo_door/screen_bamboo_door_top,illustrated,
 chipped,4.0.2,block/bamboo_door/secret_bamboo_door_bottom,illustrated,
 chipped,4.0.2,block/bamboo_door/secret_bamboo_door_top,illustrated,
@@ -568,7 +568,7 @@ chipped,4.0.2,block/bamboo_door/sliding_bamboo_door_bottom,illustrated,
 chipped,4.0.2,block/bamboo_door/sliding_bamboo_door_top,illustrated,
 chipped,4.0.2,block/bamboo_door/supported_bamboo_door_bottom,illustrated,
 chipped,4.0.2,block/bamboo_door/supported_bamboo_door_top,illustrated,
-chipped,4.0.2,block/bamboo_door/tile_windowed_bamboo_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/bamboo_door/tile_windowed_bamboo_door_bottom,illustrated,
 chipped,4.0.2,block/bamboo_door/tile_windowed_bamboo_door_top,illustrated,
 chipped,4.0.2,block/bamboo_door/tiled_bamboo_door_bottom,illustrated,
 chipped,4.0.2,block/bamboo_door/tiled_bamboo_door_top,illustrated,
@@ -627,7 +627,7 @@ chipped,4.0.2,block/bamboo_planks/slanted_bamboo_planks,illustrated,
 chipped,4.0.2,block/bamboo_planks/smooth_bamboo_planks,illustrated,
 chipped,4.0.2,block/bamboo_planks/stacked_bamboo_planks,illustrated,
 chipped,4.0.2,block/bamboo_planks/thin_bamboo_planks,illustrated,
-chipped,4.0.2,block/bamboo_planks/tied_bamboo_planks,review,Needs a distinct variant drawing
+chipped,4.0.2,block/bamboo_planks/tied_bamboo_planks,illustrated,
 chipped,4.0.2,block/bamboo_planks/tiled_bamboo_planks,illustrated,
 chipped,4.0.2,block/bamboo_planks/versailles_bamboo_planks,illustrated,
 chipped,4.0.2,block/bamboo_planks/vertical_bamboo_planks,illustrated,
@@ -662,7 +662,7 @@ chipped,4.0.2,block/barrel/acacia_barrel_side,illustrated,
 chipped,4.0.2,block/barrel/acacia_barrel_top,illustrated,
 chipped,4.0.2,block/barrel/acacia_barrel_top_open,illustrated,
 chipped,4.0.2,block/barrel/acacia_crate_side,illustrated,
-chipped,4.0.2,block/barrel/acacia_crate_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/barrel/acacia_crate_top,illustrated,
 chipped,4.0.2,block/barrel/bamboo_barrel_bottom,illustrated,
 chipped,4.0.2,block/barrel/bamboo_barrel_side,illustrated,
 chipped,4.0.2,block/barrel/bamboo_barrel_top,illustrated,
@@ -672,7 +672,7 @@ chipped,4.0.2,block/barrel/birch_barrel_side,illustrated,
 chipped,4.0.2,block/barrel/birch_barrel_top,illustrated,
 chipped,4.0.2,block/barrel/birch_barrel_top_open,illustrated,
 chipped,4.0.2,block/barrel/birch_crate_side,illustrated,
-chipped,4.0.2,block/barrel/birch_crate_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/barrel/birch_crate_top,illustrated,
 chipped,4.0.2,block/barrel/coal_barrel_bottom,illustrated,
 chipped,4.0.2,block/barrel/coal_barrel_side,illustrated,
 chipped,4.0.2,block/barrel/coal_barrel_top,illustrated,
@@ -686,90 +686,90 @@ chipped,4.0.2,block/barrel/crimson_barrel_side,illustrated,
 chipped,4.0.2,block/barrel/crimson_barrel_top,illustrated,
 chipped,4.0.2,block/barrel/crimson_barrel_top_open,illustrated,
 chipped,4.0.2,block/barrel/crimson_crate_side,illustrated,
-chipped,4.0.2,block/barrel/crimson_crate_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/barrel/crimson_crate_top,illustrated,
 chipped,4.0.2,block/barrel/dark_oak_crate_side,illustrated,
-chipped,4.0.2,block/barrel/dark_oak_crate_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/fish_barrel_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/fish_barrel_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/fish_barrel_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/fish_barrel_top_open,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/fruit_barrel_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/fruit_barrel_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/fruit_barrel_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/fruit_barrel_top_open,review,Needs a distinct variant drawing
+chipped,4.0.2,block/barrel/dark_oak_crate_top,illustrated,
+chipped,4.0.2,block/barrel/fish_barrel_bottom,illustrated,
+chipped,4.0.2,block/barrel/fish_barrel_side,illustrated,
+chipped,4.0.2,block/barrel/fish_barrel_top,illustrated,
+chipped,4.0.2,block/barrel/fish_barrel_top_open,illustrated,
+chipped,4.0.2,block/barrel/fruit_barrel_bottom,illustrated,
+chipped,4.0.2,block/barrel/fruit_barrel_side,illustrated,
+chipped,4.0.2,block/barrel/fruit_barrel_top,illustrated,
+chipped,4.0.2,block/barrel/fruit_barrel_top_open,illustrated,
 chipped,4.0.2,block/barrel/gilded_barrel_bottom,illustrated,
 chipped,4.0.2,block/barrel/gilded_barrel_side,illustrated,
 chipped,4.0.2,block/barrel/gilded_barrel_top,illustrated,
 chipped,4.0.2,block/barrel/gilded_barrel_top_open,illustrated,
-chipped,4.0.2,block/barrel/gold_barrel_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/gold_barrel_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/gold_barrel_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/gold_barrel_top_open,review,Needs a distinct variant drawing
+chipped,4.0.2,block/barrel/gold_barrel_bottom,illustrated,
+chipped,4.0.2,block/barrel/gold_barrel_side,illustrated,
+chipped,4.0.2,block/barrel/gold_barrel_top,illustrated,
+chipped,4.0.2,block/barrel/gold_barrel_top_open,illustrated,
 chipped,4.0.2,block/barrel/iron_barrel_bottom,illustrated,
 chipped,4.0.2,block/barrel/iron_barrel_side,illustrated,
 chipped,4.0.2,block/barrel/iron_barrel_top,illustrated,
 chipped,4.0.2,block/barrel/iron_barrel_top_open,illustrated,
 chipped,4.0.2,block/barrel/jungle_crate_side,illustrated,
-chipped,4.0.2,block/barrel/jungle_crate_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/barrel/jungle_crate_top,illustrated,
 chipped,4.0.2,block/barrel/mangrove_brick_barrel_bottom,illustrated,
 chipped,4.0.2,block/barrel/mangrove_brick_barrel_side,illustrated,
 chipped,4.0.2,block/barrel/mangrove_brick_barrel_top,illustrated,
 chipped,4.0.2,block/barrel/mangrove_brick_barrel_top_open,illustrated,
 chipped,4.0.2,block/barrel/mangrove_crate_side,illustrated,
-chipped,4.0.2,block/barrel/mangrove_crate_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/mangrove_tile_barrel_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/mangrove_tile_barrel_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/mangrove_tile_barrel_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/mangrove_tile_barrel_top_open,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/metal_barrel_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/metal_barrel_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/metal_barrel_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/metal_barrel_top_open,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/mushroom_barrel_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/mushroom_barrel_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/mushroom_barrel_side_open,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/mushroom_barrel_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/mushroom_barrel_top_open,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/netherite_safe_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/netherite_safe_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/netherite_safe_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/netherite_safe_top_open,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/oak_barrel_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/oak_barrel_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/oak_barrel_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/oak_barrel_top_open,review,Needs a distinct variant drawing
+chipped,4.0.2,block/barrel/mangrove_crate_top,illustrated,
+chipped,4.0.2,block/barrel/mangrove_tile_barrel_bottom,illustrated,
+chipped,4.0.2,block/barrel/mangrove_tile_barrel_side,illustrated,
+chipped,4.0.2,block/barrel/mangrove_tile_barrel_top,illustrated,
+chipped,4.0.2,block/barrel/mangrove_tile_barrel_top_open,illustrated,
+chipped,4.0.2,block/barrel/metal_barrel_bottom,illustrated,
+chipped,4.0.2,block/barrel/metal_barrel_side,illustrated,
+chipped,4.0.2,block/barrel/metal_barrel_top,illustrated,
+chipped,4.0.2,block/barrel/metal_barrel_top_open,illustrated,
+chipped,4.0.2,block/barrel/mushroom_barrel_bottom,illustrated,
+chipped,4.0.2,block/barrel/mushroom_barrel_side,illustrated,
+chipped,4.0.2,block/barrel/mushroom_barrel_side_open,illustrated,
+chipped,4.0.2,block/barrel/mushroom_barrel_top,illustrated,
+chipped,4.0.2,block/barrel/mushroom_barrel_top_open,illustrated,
+chipped,4.0.2,block/barrel/netherite_safe_bottom,illustrated,
+chipped,4.0.2,block/barrel/netherite_safe_side,illustrated,
+chipped,4.0.2,block/barrel/netherite_safe_top,illustrated,
+chipped,4.0.2,block/barrel/netherite_safe_top_open,illustrated,
+chipped,4.0.2,block/barrel/oak_barrel_bottom,illustrated,
+chipped,4.0.2,block/barrel/oak_barrel_side,illustrated,
+chipped,4.0.2,block/barrel/oak_barrel_top,illustrated,
+chipped,4.0.2,block/barrel/oak_barrel_top_open,illustrated,
 chipped,4.0.2,block/barrel/oak_crate_side,illustrated,
-chipped,4.0.2,block/barrel/oak_crate_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/reinforced_acacia_crate_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/reinforced_acacia_crate_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/reinforced_birch_crate_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/reinforced_birch_crate_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/reinforced_crimson_crate_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/reinforced_crimson_crate_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/reinforced_dark_oak_crate_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/reinforced_dark_oak_crate_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/reinforced_jungle_crate_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/reinforced_jungle_crate_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/reinforced_mangrove_crate_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/reinforced_mangrove_crate_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/reinforced_oak_crate_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/reinforced_oak_crate_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/barrel/oak_crate_top,illustrated,
+chipped,4.0.2,block/barrel/reinforced_acacia_crate_side,illustrated,
+chipped,4.0.2,block/barrel/reinforced_acacia_crate_top,illustrated,
+chipped,4.0.2,block/barrel/reinforced_birch_crate_side,illustrated,
+chipped,4.0.2,block/barrel/reinforced_birch_crate_top,illustrated,
+chipped,4.0.2,block/barrel/reinforced_crimson_crate_side,illustrated,
+chipped,4.0.2,block/barrel/reinforced_crimson_crate_top,illustrated,
+chipped,4.0.2,block/barrel/reinforced_dark_oak_crate_side,illustrated,
+chipped,4.0.2,block/barrel/reinforced_dark_oak_crate_top,illustrated,
+chipped,4.0.2,block/barrel/reinforced_jungle_crate_side,illustrated,
+chipped,4.0.2,block/barrel/reinforced_jungle_crate_top,illustrated,
+chipped,4.0.2,block/barrel/reinforced_mangrove_crate_side,illustrated,
+chipped,4.0.2,block/barrel/reinforced_mangrove_crate_top,illustrated,
+chipped,4.0.2,block/barrel/reinforced_oak_crate_side,illustrated,
+chipped,4.0.2,block/barrel/reinforced_oak_crate_top,illustrated,
 chipped,4.0.2,block/barrel/reinforced_spruce_crate_side,illustrated,
-chipped,4.0.2,block/barrel/reinforced_spruce_crate_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/barrel/reinforced_spruce_crate_top,illustrated,
 chipped,4.0.2,block/barrel/reinforced_warped_crate_side,illustrated,
-chipped,4.0.2,block/barrel/reinforced_warped_crate_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/barrel/reinforced_warped_crate_top,illustrated,
 chipped,4.0.2,block/barrel/spruce_barrel_bottom,illustrated,
 chipped,4.0.2,block/barrel/spruce_barrel_side,illustrated,
 chipped,4.0.2,block/barrel/spruce_barrel_top,illustrated,
 chipped,4.0.2,block/barrel/spruce_barrel_top_open,illustrated,
-chipped,4.0.2,block/barrel/spruce_crate_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/spruce_crate_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/varnished_barrel_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/varnished_barrel_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/varnished_barrel_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/varnished_barrel_top_open,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/warped_crate_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/barrel/warped_crate_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/barrel/spruce_crate_side,illustrated,
+chipped,4.0.2,block/barrel/spruce_crate_top,illustrated,
+chipped,4.0.2,block/barrel/varnished_barrel_bottom,illustrated,
+chipped,4.0.2,block/barrel/varnished_barrel_side,illustrated,
+chipped,4.0.2,block/barrel/varnished_barrel_top,illustrated,
+chipped,4.0.2,block/barrel/varnished_barrel_top_open,illustrated,
+chipped,4.0.2,block/barrel/warped_crate_side,illustrated,
+chipped,4.0.2,block/barrel/warped_crate_top,illustrated,
 chipped,4.0.2,block/basalt/angry_basalt,illustrated,
 chipped,4.0.2,block/basalt/basalt_bricks,illustrated,
 chipped,4.0.2,block/basalt/basalt_mini_tiles,illustrated,
@@ -890,10 +890,10 @@ chipped,4.0.2,block/basalt/tiny_layered_basalt_slabs,illustrated,
 chipped,4.0.2,block/basalt/unamused_basalt,illustrated,
 chipped,4.0.2,block/basalt/vertical_cut_basalt,illustrated,
 chipped,4.0.2,block/basalt/vertical_disordered_basalt_bricks,illustrated,
-chipped,4.0.2,block/basalt/weathered_basalt,review,Needs a distinct variant drawing
+chipped,4.0.2,block/basalt/weathered_basalt,illustrated,
 chipped,4.0.2,block/birch_door/barred_birch_door_bottom,illustrated,
 chipped,4.0.2,block/birch_door/barred_birch_door_top,illustrated,
-chipped,4.0.2,block/birch_door/beach_birch_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/birch_door/beach_birch_door_bottom,illustrated,
 chipped,4.0.2,block/birch_door/beach_birch_door_top,illustrated,
 chipped,4.0.2,block/birch_door/boarded_birch_door_bottom,illustrated,
 chipped,4.0.2,block/birch_door/boarded_birch_door_top,illustrated,
@@ -904,18 +904,18 @@ chipped,4.0.2,block/birch_door/fortified_birch_door_top,illustrated,
 chipped,4.0.2,block/birch_door/gated_birch_door_bottom,illustrated,
 chipped,4.0.2,block/birch_door/gated_birch_door_top,illustrated,
 chipped,4.0.2,block/birch_door/glass_birch_door_bottom,illustrated,
-chipped,4.0.2,block/birch_door/glass_birch_door_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/birch_door/glass_birch_door_top,illustrated,
 chipped,4.0.2,block/birch_door/heavy_birch_door_bottom,illustrated,
 chipped,4.0.2,block/birch_door/heavy_birch_door_top,illustrated,
 chipped,4.0.2,block/birch_door/modern_birch_door_bottom,illustrated,
 chipped,4.0.2,block/birch_door/modern_birch_door_top,illustrated,
 chipped,4.0.2,block/birch_door/overgrown_birch_door_bottom,illustrated,
 chipped,4.0.2,block/birch_door/overgrown_birch_door_top,illustrated,
-chipped,4.0.2,block/birch_door/paneled_birch_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/birch_door/paneled_birch_door_bottom,illustrated,
 chipped,4.0.2,block/birch_door/paneled_birch_door_top,illustrated,
 chipped,4.0.2,block/birch_door/pressed_birch_door_bottom,illustrated,
 chipped,4.0.2,block/birch_door/pressed_birch_door_top,illustrated,
-chipped,4.0.2,block/birch_door/screen_birch_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/birch_door/screen_birch_door_bottom,illustrated,
 chipped,4.0.2,block/birch_door/screen_birch_door_top,illustrated,
 chipped,4.0.2,block/birch_door/secret_birch_door_bottom,illustrated,
 chipped,4.0.2,block/birch_door/secret_birch_door_top,illustrated,
@@ -925,11 +925,11 @@ chipped,4.0.2,block/birch_door/sliding_birch_door_bottom,illustrated,
 chipped,4.0.2,block/birch_door/sliding_birch_door_top,illustrated,
 chipped,4.0.2,block/birch_door/supported_birch_door_bottom,illustrated,
 chipped,4.0.2,block/birch_door/supported_birch_door_top,illustrated,
-chipped,4.0.2,block/birch_door/tile_windowed_birch_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/birch_door/tile_windowed_birch_door_bottom,illustrated,
 chipped,4.0.2,block/birch_door/tile_windowed_birch_door_top,illustrated,
 chipped,4.0.2,block/birch_door/tiled_birch_door_bottom,illustrated,
 chipped,4.0.2,block/birch_door/tiled_birch_door_top,illustrated,
-chipped,4.0.2,block/birch_door/windowed_birch_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/birch_door/windowed_birch_door_bottom,illustrated,
 chipped,4.0.2,block/birch_door/windowed_birch_door_top,illustrated,
 chipped,4.0.2,block/birch_leaves/apple_birch_leaves,illustrated,
 chipped,4.0.2,block/birch_leaves/cherry_birch_leaves,illustrated,
@@ -1114,7 +1114,7 @@ chipped,4.0.2,block/black_glazed_terracotta/decorated_black_glazed_terracotta,il
 chipped,4.0.2,block/black_glazed_terracotta/hexagonical_black_glazed_terracotta,illustrated,
 chipped,4.0.2,block/black_glazed_terracotta/minimized_black_glazed_terracotta,illustrated,
 chipped,4.0.2,block/black_glazed_terracotta/paved_black_glazed_terracotta,illustrated,
-chipped,4.0.2,block/black_glazed_terracotta/shrunken_black_glazed_terracotta,review,Needs a distinct variant drawing
+chipped,4.0.2,block/black_glazed_terracotta/shrunken_black_glazed_terracotta,illustrated,
 chipped,4.0.2,block/black_glazed_terracotta/starry_black_glazed_terracotta,illustrated,
 chipped,4.0.2,block/black_glazed_terracotta/waved_black_glazed_terracotta,illustrated,
 chipped,4.0.2,block/black_stained_glass/arched_black_stained_glass_pillar,illustrated,
@@ -1223,7 +1223,7 @@ chipped,4.0.2,block/black_wool/harsh_quilted_black_wool,illustrated,
 chipped,4.0.2,block/black_wool/knitted_black_wool,illustrated,
 chipped,4.0.2,block/black_wool/patched_black_wool,illustrated,
 chipped,4.0.2,block/black_wool/rectangle_black_wool,illustrated,
-chipped,4.0.2,block/black_wool/rectangle_black_wool_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/black_wool/rectangle_black_wool_ctm,illustrated,
 chipped,4.0.2,block/black_wool/ribbled_black_wool,illustrated,
 chipped,4.0.2,block/black_wool/scaled_black_wool,illustrated,
 chipped,4.0.2,block/black_wool/soft_black_wool,illustrated,
@@ -1409,7 +1409,7 @@ chipped,4.0.2,block/blue_glazed_terracotta/decorated_blue_glazed_terracotta,illu
 chipped,4.0.2,block/blue_glazed_terracotta/hexagonical_blue_glazed_terracotta,illustrated,
 chipped,4.0.2,block/blue_glazed_terracotta/minimized_blue_glazed_terracotta,illustrated,
 chipped,4.0.2,block/blue_glazed_terracotta/paved_blue_glazed_terracotta,illustrated,
-chipped,4.0.2,block/blue_glazed_terracotta/shrunken_blue_glazed_terracotta,review,Needs a distinct variant drawing
+chipped,4.0.2,block/blue_glazed_terracotta/shrunken_blue_glazed_terracotta,illustrated,
 chipped,4.0.2,block/blue_glazed_terracotta/starry_blue_glazed_terracotta,illustrated,
 chipped,4.0.2,block/blue_glazed_terracotta/waved_blue_glazed_terracotta,illustrated,
 chipped,4.0.2,block/blue_ice/angry_blue_ice,illustrated,
@@ -1533,7 +1533,7 @@ chipped,4.0.2,block/blue_ice/trodden_blue_ice,illustrated,
 chipped,4.0.2,block/blue_ice/unamused_blue_ice,illustrated,
 chipped,4.0.2,block/blue_ice/vertical_cut_blue_ice,illustrated,
 chipped,4.0.2,block/blue_ice/vertical_disordered_blue_ice_bricks,illustrated,
-chipped,4.0.2,block/blue_ice/weathered_blue_ice,review,Needs a distinct variant drawing
+chipped,4.0.2,block/blue_ice/weathered_blue_ice,illustrated,
 chipped,4.0.2,block/blue_stained_glass/arched_blue_stained_glass_pillar,illustrated,
 chipped,4.0.2,block/blue_stained_glass/circular_blue_stained_glass,illustrated,
 chipped,4.0.2,block/blue_stained_glass/ctm/arched_blue_stained_glass_pillar/0,illustrated,
@@ -1640,7 +1640,7 @@ chipped,4.0.2,block/blue_wool/harsh_quilted_blue_wool,illustrated,
 chipped,4.0.2,block/blue_wool/knitted_blue_wool,illustrated,
 chipped,4.0.2,block/blue_wool/patched_blue_wool,illustrated,
 chipped,4.0.2,block/blue_wool/rectangle_blue_wool,illustrated,
-chipped,4.0.2,block/blue_wool/rectangle_blue_wool_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/blue_wool/rectangle_blue_wool_ctm,illustrated,
 chipped,4.0.2,block/blue_wool/ribbled_blue_wool,illustrated,
 chipped,4.0.2,block/blue_wool/scaled_blue_wool,illustrated,
 chipped,4.0.2,block/blue_wool/soft_blue_wool,illustrated,
@@ -1674,37 +1674,37 @@ chipped,4.0.2,block/bone_block/weaved_bone_block,illustrated,
 chipped,4.0.2,block/bone_block/weaved_bone_block_top,illustrated,
 chipped,4.0.2,block/bookshelf/ancient_cubed_oak_bookshelf,illustrated,
 chipped,4.0.2,block/bookshelf/ancient_oak_bookshelf,illustrated,
-chipped,4.0.2,block/bookshelf/ancient_oak_large_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/ancient_vertical_oak_bookshelf,review,Needs a distinct variant drawing
+chipped,4.0.2,block/bookshelf/ancient_oak_large_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/ancient_vertical_oak_bookshelf,illustrated,
 chipped,4.0.2,block/bookshelf/botanical_oak_bookshelf,illustrated,
 chipped,4.0.2,block/bookshelf/botanical_oak_cubed_bookshelf,illustrated,
-chipped,4.0.2,block/bookshelf/botanical_oak_large_bookshelf,review,Needs a distinct variant drawing
+chipped,4.0.2,block/bookshelf/botanical_oak_large_bookshelf,illustrated,
 chipped,4.0.2,block/bookshelf/cubed_oak_bookshelf,illustrated,
 chipped,4.0.2,block/bookshelf/cubed_oak_empty_bookshelf,illustrated,
-chipped,4.0.2,block/bookshelf/cubed_oak_spaced_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/cubed_oak_webbed_bookshelf,review,Needs a distinct variant drawing
+chipped,4.0.2,block/bookshelf/cubed_oak_spaced_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/cubed_oak_webbed_bookshelf,illustrated,
 chipped,4.0.2,block/bookshelf/curvy_bookshelf,illustrated,
-chipped,4.0.2,block/bookshelf/dusty_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/full_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/historical_oak_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/historical_oak_large_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/mixed_cubed_oak_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/mixed_oak_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/mixed_oak_large_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/oak_bookshelf,review,Needs a distinct variant drawing
+chipped,4.0.2,block/bookshelf/dusty_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/full_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/historical_oak_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/historical_oak_large_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/mixed_cubed_oak_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/mixed_oak_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/mixed_oak_large_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/oak_bookshelf,illustrated,
 chipped,4.0.2,block/bookshelf/oak_empty_bookshelf,illustrated,
-chipped,4.0.2,block/bookshelf/oak_large_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/oak_lighted_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/oak_lighted_large_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/oak_spaced_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/oak_spaced_large_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/oak_webbed_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/oak_webbed_large_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/vertical_botanical_oak_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/vertical_mixed_oak_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/vertical_oak_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/vertical_oak_lighted_bookshelf,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bookshelf/vertical_oak_webbed_bookshelf,review,Needs a distinct variant drawing
+chipped,4.0.2,block/bookshelf/oak_large_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/oak_lighted_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/oak_lighted_large_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/oak_spaced_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/oak_spaced_large_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/oak_webbed_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/oak_webbed_large_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/vertical_botanical_oak_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/vertical_mixed_oak_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/vertical_oak_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/vertical_oak_lighted_bookshelf,illustrated,
+chipped,4.0.2,block/bookshelf/vertical_oak_webbed_bookshelf,illustrated,
 chipped,4.0.2,block/borderless_bricks/angry_borderless_bricks,illustrated,
 chipped,4.0.2,block/borderless_bricks/blank_borderless_bricks_carving,illustrated,
 chipped,4.0.2,block/borderless_bricks/bordered_borderless_bricks,illustrated,
@@ -1825,7 +1825,7 @@ chipped,4.0.2,block/borderless_bricks/trodden_borderless_bricks,illustrated,
 chipped,4.0.2,block/borderless_bricks/unamused_borderless_bricks,illustrated,
 chipped,4.0.2,block/borderless_bricks/vertical_cut_borderless_bricks,illustrated,
 chipped,4.0.2,block/borderless_bricks/vertical_disordered_borderless_bricks_bricks,illustrated,
-chipped,4.0.2,block/borderless_bricks/weathered_borderless_bricks,review,Needs a distinct variant drawing
+chipped,4.0.2,block/borderless_bricks/weathered_borderless_bricks,illustrated,
 chipped,4.0.2,block/bricks/angry_bricks,illustrated,
 chipped,4.0.2,block/bricks/blank_bricks_carving,illustrated,
 chipped,4.0.2,block/bricks/bordered_bricks,illustrated,
@@ -1947,7 +1947,7 @@ chipped,4.0.2,block/bricks/trodden_bricks,illustrated,
 chipped,4.0.2,block/bricks/unamused_bricks,illustrated,
 chipped,4.0.2,block/bricks/vertical_cut_bricks,illustrated,
 chipped,4.0.2,block/bricks/vertical_disordered_bricks_bricks,illustrated,
-chipped,4.0.2,block/bricks/weathered_bricks,review,Needs a distinct variant drawing
+chipped,4.0.2,block/bricks/weathered_bricks,illustrated,
 chipped,4.0.2,block/brown_concrete/bolted_brown_concrete,illustrated,
 chipped,4.0.2,block/brown_concrete/brown_concrete_bricks,illustrated,
 chipped,4.0.2,block/brown_concrete/brown_concrete_panel,illustrated,
@@ -2003,7 +2003,7 @@ chipped,4.0.2,block/brown_glazed_terracotta/decorated_brown_glazed_terracotta,il
 chipped,4.0.2,block/brown_glazed_terracotta/hexagonical_brown_glazed_terracotta,illustrated,
 chipped,4.0.2,block/brown_glazed_terracotta/minimized_brown_glazed_terracotta,illustrated,
 chipped,4.0.2,block/brown_glazed_terracotta/paved_brown_glazed_terracotta,illustrated,
-chipped,4.0.2,block/brown_glazed_terracotta/shrunken_brown_glazed_terracotta,review,Needs a distinct variant drawing
+chipped,4.0.2,block/brown_glazed_terracotta/shrunken_brown_glazed_terracotta,illustrated,
 chipped,4.0.2,block/brown_glazed_terracotta/starry_brown_glazed_terracotta,illustrated,
 chipped,4.0.2,block/brown_glazed_terracotta/waved_brown_glazed_terracotta,illustrated,
 chipped,4.0.2,block/brown_mushroom/brown_mushroom_bulb,review,Check interface or custom model layout
@@ -2148,7 +2148,7 @@ chipped,4.0.2,block/brown_wool/harsh_quilted_brown_wool,illustrated,
 chipped,4.0.2,block/brown_wool/knitted_brown_wool,illustrated,
 chipped,4.0.2,block/brown_wool/patched_brown_wool,illustrated,
 chipped,4.0.2,block/brown_wool/rectangle_brown_wool,illustrated,
-chipped,4.0.2,block/brown_wool/rectangle_brown_wool_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/brown_wool/rectangle_brown_wool_ctm,illustrated,
 chipped,4.0.2,block/brown_wool/ribbled_brown_wool,illustrated,
 chipped,4.0.2,block/brown_wool/scaled_brown_wool,illustrated,
 chipped,4.0.2,block/brown_wool/soft_brown_wool,illustrated,
@@ -2279,7 +2279,7 @@ chipped,4.0.2,block/calcite/trodden_calcite,illustrated,
 chipped,4.0.2,block/calcite/unamused_calcite,illustrated,
 chipped,4.0.2,block/calcite/vertical_cut_calcite,illustrated,
 chipped,4.0.2,block/calcite/vertical_disordered_calcite_bricks,illustrated,
-chipped,4.0.2,block/calcite/weathered_calcite,review,Needs a distinct variant drawing
+chipped,4.0.2,block/calcite/weathered_calcite,illustrated,
 chipped,4.0.2,block/carved_pumpkin/anguished_carved_pumpkin,illustrated,
 chipped,4.0.2,block/carved_pumpkin/bad_time_carved_pumpkin,illustrated,
 chipped,4.0.2,block/carved_pumpkin/boo_carved_pumpkin,illustrated,
@@ -2304,7 +2304,7 @@ chipped,4.0.2,block/carved_pumpkin/upside_down_carved_pumpkin,illustrated,
 chipped,4.0.2,block/carved_pumpkin/wide_eyed_carved_pumpkin,illustrated,
 chipped,4.0.2,block/cherry_door/barred_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/barred_cherry_door_top,illustrated,
-chipped,4.0.2,block/cherry_door/beach_cherry_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/cherry_door/beach_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/beach_cherry_door_top,illustrated,
 chipped,4.0.2,block/cherry_door/boarded_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/boarded_cherry_door_top,illustrated,
@@ -2315,20 +2315,20 @@ chipped,4.0.2,block/cherry_door/fortified_cherry_door_top,illustrated,
 chipped,4.0.2,block/cherry_door/gated_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/gated_cherry_door_top,illustrated,
 chipped,4.0.2,block/cherry_door/glass_cherry_door_bottom,illustrated,
-chipped,4.0.2,block/cherry_door/glass_cherry_door_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/cherry_door/glass_cherry_door_top,illustrated,
 chipped,4.0.2,block/cherry_door/heavy_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/heavy_cherry_door_top,illustrated,
 chipped,4.0.2,block/cherry_door/modern_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/modern_cherry_door_top,illustrated,
 chipped,4.0.2,block/cherry_door/overgrown_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/overgrown_cherry_door_top,illustrated,
-chipped,4.0.2,block/cherry_door/paneled_cherry_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/cherry_door/paneled_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/paneled_cherry_door_top,illustrated,
 chipped,4.0.2,block/cherry_door/paper_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/paper_cherry_door_top,illustrated,
 chipped,4.0.2,block/cherry_door/pressed_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/pressed_cherry_door_top,illustrated,
-chipped,4.0.2,block/cherry_door/screen_cherry_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/cherry_door/screen_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/screen_cherry_door_top,illustrated,
 chipped,4.0.2,block/cherry_door/secret_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/secret_cherry_door_top,illustrated,
@@ -2338,7 +2338,7 @@ chipped,4.0.2,block/cherry_door/sliding_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/sliding_cherry_door_top,illustrated,
 chipped,4.0.2,block/cherry_door/supported_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/supported_cherry_door_top,illustrated,
-chipped,4.0.2,block/cherry_door/tile_windowed_cherry_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/cherry_door/tile_windowed_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/tile_windowed_cherry_door_top,illustrated,
 chipped,4.0.2,block/cherry_door/tiled_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/tiled_cherry_door_top,illustrated,
@@ -2698,7 +2698,7 @@ chipped,4.0.2,block/coal_block/trodden_coal_block,illustrated,
 chipped,4.0.2,block/coal_block/unamused_coal_block,illustrated,
 chipped,4.0.2,block/coal_block/vertical_cut_coal_block,illustrated,
 chipped,4.0.2,block/coal_block/vertical_disordered_coal_block_bricks,illustrated,
-chipped,4.0.2,block/coal_block/weathered_coal_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/coal_block/weathered_coal_block,illustrated,
 chipped,4.0.2,block/cobblestone/angry_cobblestone,illustrated,
 chipped,4.0.2,block/cobblestone/blank_cobblestone_carving,illustrated,
 chipped,4.0.2,block/cobblestone/bordered_cobblestone,illustrated,
@@ -2820,20 +2820,20 @@ chipped,4.0.2,block/cobblestone/trodden_cobblestone,illustrated,
 chipped,4.0.2,block/cobblestone/unamused_cobblestone,illustrated,
 chipped,4.0.2,block/cobblestone/vertical_cut_cobblestone,illustrated,
 chipped,4.0.2,block/cobblestone/vertical_disordered_cobblestone_bricks,illustrated,
-chipped,4.0.2,block/cobblestone/weathered_cobblestone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/cobblestone/weathered_cobblestone,illustrated,
 chipped,4.0.2,block/cobweb/broken_cobweb,illustrated,
-chipped,4.0.2,block/cobweb/cobweb_arch,review,Needs a distinct variant drawing
-chipped,4.0.2,block/cobweb/cobweb_floor,review,Needs a distinct variant drawing
-chipped,4.0.2,block/cobweb/dense_cobweb,review,Needs a distinct variant drawing
-chipped,4.0.2,block/cobweb/hanging_broken_cobweb,review,Needs a distinct variant drawing
-chipped,4.0.2,block/cobweb/hanging_cobweb,review,Needs a distinct variant drawing
-chipped,4.0.2,block/cobweb/scattered_cobweb,review,Needs a distinct variant drawing
-chipped,4.0.2,block/cobweb/stretched_cobweb,review,Needs a distinct variant drawing
-chipped,4.0.2,block/cobweb/stringy_cobweb,review,Needs a distinct variant drawing
-chipped,4.0.2,block/cobweb/thick_cobweb_floor,review,Needs a distinct variant drawing
+chipped,4.0.2,block/cobweb/cobweb_arch,illustrated,
+chipped,4.0.2,block/cobweb/cobweb_floor,illustrated,
+chipped,4.0.2,block/cobweb/dense_cobweb,illustrated,
+chipped,4.0.2,block/cobweb/hanging_broken_cobweb,illustrated,
+chipped,4.0.2,block/cobweb/hanging_cobweb,illustrated,
+chipped,4.0.2,block/cobweb/scattered_cobweb,illustrated,
+chipped,4.0.2,block/cobweb/stretched_cobweb,illustrated,
+chipped,4.0.2,block/cobweb/stringy_cobweb,illustrated,
+chipped,4.0.2,block/cobweb/thick_cobweb_floor,illustrated,
 chipped,4.0.2,block/crimson_door/barred_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/barred_crimson_door_top,illustrated,
-chipped,4.0.2,block/crimson_door/beach_crimson_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/crimson_door/beach_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/beach_crimson_door_top,illustrated,
 chipped,4.0.2,block/crimson_door/boarded_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/boarded_crimson_door_top,illustrated,
@@ -2844,20 +2844,20 @@ chipped,4.0.2,block/crimson_door/fortified_crimson_door_top,illustrated,
 chipped,4.0.2,block/crimson_door/gated_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/gated_crimson_door_top,illustrated,
 chipped,4.0.2,block/crimson_door/glass_crimson_door_bottom,illustrated,
-chipped,4.0.2,block/crimson_door/glass_crimson_door_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/crimson_door/glass_crimson_door_top,illustrated,
 chipped,4.0.2,block/crimson_door/heavy_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/heavy_crimson_door_top,illustrated,
 chipped,4.0.2,block/crimson_door/modern_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/modern_crimson_door_top,illustrated,
 chipped,4.0.2,block/crimson_door/overgrown_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/overgrown_crimson_door_top,illustrated,
-chipped,4.0.2,block/crimson_door/paneled_crimson_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/crimson_door/paneled_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/paneled_crimson_door_top,illustrated,
 chipped,4.0.2,block/crimson_door/paper_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/paper_crimson_door_top,illustrated,
 chipped,4.0.2,block/crimson_door/pressed_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/pressed_crimson_door_top,illustrated,
-chipped,4.0.2,block/crimson_door/screen_crimson_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/crimson_door/screen_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/screen_crimson_door_top,illustrated,
 chipped,4.0.2,block/crimson_door/secret_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/secret_crimson_door_top,illustrated,
@@ -2865,11 +2865,11 @@ chipped,4.0.2,block/crimson_door/shack_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/shack_crimson_door_top,illustrated,
 chipped,4.0.2,block/crimson_door/sliding_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/sliding_crimson_door_top,illustrated,
-chipped,4.0.2,block/crimson_door/tile_windowed_crimson_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/crimson_door/tile_windowed_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/tile_windowed_crimson_door_top,illustrated,
 chipped,4.0.2,block/crimson_door/tiled_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/tiled_crimson_door_top,illustrated,
-chipped,4.0.2,block/crimson_door/windowed_crimson_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/crimson_door/windowed_crimson_door_bottom,illustrated,
 chipped,4.0.2,block/crimson_door/windowed_crimson_door_top,illustrated,
 chipped,4.0.2,block/crimson_fungus/bulbed_crimson_fungus,review,Check interface or custom model layout
 chipped,4.0.2,block/crimson_fungus/button_crimson_fungus,review,Check interface or custom model layout
@@ -2982,21 +2982,21 @@ chipped,4.0.2,block/crimson_stem/edge_cut_crimson_stem_top,illustrated,
 chipped,4.0.2,block/crimson_stem/firewood_crimson_stem,review,Check animation timing or UVs
 chipped,4.0.2,block/crimson_stem/firewood_crimson_stem_top,illustrated,
 chipped,4.0.2,block/crimson_stem/glittering_crimson_stem,review,Check animation timing or UVs
-chipped,4.0.2,block/crimson_stem/glittering_crimson_stem_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/crimson_stem/glittering_crimson_stem_top,illustrated,
 chipped,4.0.2,block/crimson_stem/glowing_crimson_stem,review,Check animation timing or UVs
-chipped,4.0.2,block/crimson_stem/glowing_crimson_stem_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/crimson_stem/glowing_crimson_stem_top,illustrated,
 chipped,4.0.2,block/crimson_stem/mixed_crimson_stem,illustrated,
-chipped,4.0.2,block/crimson_stem/mixed_crimson_stem_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/crimson_stem/mixed_crimson_stem_top,illustrated,
 chipped,4.0.2,block/crimson_stem/nailed_crimson_stem,illustrated,
 chipped,4.0.2,block/crimson_stem/nailed_crimson_stem_top,illustrated,
 chipped,4.0.2,block/crimson_stem/planked_crimson_stem,illustrated,
 chipped,4.0.2,block/crimson_stem/planked_crimson_stem_top,illustrated,
-chipped,4.0.2,block/crimson_stem/rotten_crimson_stem,review,Needs a distinct variant drawing
-chipped,4.0.2,block/crimson_stem/rotten_crimson_stem_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/crimson_stem/rotten_crimson_stem,illustrated,
+chipped,4.0.2,block/crimson_stem/rotten_crimson_stem_top,illustrated,
 chipped,4.0.2,block/crimson_stem/shrooming_crimson_stem,illustrated,
 chipped,4.0.2,block/crimson_stem/shrooming_crimson_stem_top,illustrated,
-chipped,4.0.2,block/crimson_stem/smooth_crimson_stem,review,Needs a distinct variant drawing
-chipped,4.0.2,block/crimson_stem/smooth_crimson_stem_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/crimson_stem/smooth_crimson_stem,illustrated,
+chipped,4.0.2,block/crimson_stem/smooth_crimson_stem_top,illustrated,
 chipped,4.0.2,block/crimson_trapdoor/airy_crimson_trapdoor,illustrated,
 chipped,4.0.2,block/crimson_trapdoor/barred_crimson_trapdoor,illustrated,
 chipped,4.0.2,block/crimson_trapdoor/checkered_crimson_trapdoor,illustrated,
@@ -3142,7 +3142,7 @@ chipped,4.0.2,block/crying_obsidian/trodden_crying_obsidian,illustrated,
 chipped,4.0.2,block/crying_obsidian/unamused_crying_obsidian,illustrated,
 chipped,4.0.2,block/crying_obsidian/vertical_cut_crying_obsidian,illustrated,
 chipped,4.0.2,block/crying_obsidian/vertical_disordered_crying_obsidian_bricks,illustrated,
-chipped,4.0.2,block/crying_obsidian/weathered_crying_obsidian,review,Needs a distinct variant drawing
+chipped,4.0.2,block/crying_obsidian/weathered_crying_obsidian,illustrated,
 chipped,4.0.2,block/cyan_concrete/bolted_cyan_concrete,illustrated,
 chipped,4.0.2,block/cyan_concrete/creeper_cyan_concrete,illustrated,
 chipped,4.0.2,block/cyan_concrete/ctm/common_textures/0,illustrated,
@@ -3198,7 +3198,7 @@ chipped,4.0.2,block/cyan_glazed_terracotta/decorated_cyan_glazed_terracotta,illu
 chipped,4.0.2,block/cyan_glazed_terracotta/hexagonical_cyan_glazed_terracotta,illustrated,
 chipped,4.0.2,block/cyan_glazed_terracotta/minimized_cyan_glazed_terracotta,illustrated,
 chipped,4.0.2,block/cyan_glazed_terracotta/paved_cyan_glazed_terracotta,illustrated,
-chipped,4.0.2,block/cyan_glazed_terracotta/shrunken_cyan_glazed_terracotta,review,Needs a distinct variant drawing
+chipped,4.0.2,block/cyan_glazed_terracotta/shrunken_cyan_glazed_terracotta,illustrated,
 chipped,4.0.2,block/cyan_glazed_terracotta/starry_cyan_glazed_terracotta,illustrated,
 chipped,4.0.2,block/cyan_glazed_terracotta/waved_cyan_glazed_terracotta,illustrated,
 chipped,4.0.2,block/cyan_stained_glass/arched_cyan_stained_glass_pillar,illustrated,
@@ -3307,7 +3307,7 @@ chipped,4.0.2,block/cyan_wool/harsh_quilted_cyan_wool,illustrated,
 chipped,4.0.2,block/cyan_wool/knitted_cyan_wool,illustrated,
 chipped,4.0.2,block/cyan_wool/patched_cyan_wool,illustrated,
 chipped,4.0.2,block/cyan_wool/rectangle_cyan_wool,illustrated,
-chipped,4.0.2,block/cyan_wool/rectangle_cyan_wool_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/cyan_wool/rectangle_cyan_wool_ctm,illustrated,
 chipped,4.0.2,block/cyan_wool/ribbled_cyan_wool,illustrated,
 chipped,4.0.2,block/cyan_wool/scaled_cyan_wool,illustrated,
 chipped,4.0.2,block/cyan_wool/soft_cyan_wool,illustrated,
@@ -3319,7 +3319,7 @@ chipped,4.0.2,block/cyan_wool/windmill_cyan_wool,illustrated,
 chipped,4.0.2,block/cyan_wool/woved_cyan_wool,illustrated,
 chipped,4.0.2,block/dark_oak_door/barred_dark_oak_door_bottom,illustrated,
 chipped,4.0.2,block/dark_oak_door/barred_dark_oak_door_top,illustrated,
-chipped,4.0.2,block/dark_oak_door/beach_dark_oak_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/dark_oak_door/beach_dark_oak_door_bottom,illustrated,
 chipped,4.0.2,block/dark_oak_door/beach_dark_oak_door_top,illustrated,
 chipped,4.0.2,block/dark_oak_door/boarded_dark_oak_door_bottom,illustrated,
 chipped,4.0.2,block/dark_oak_door/boarded_dark_oak_door_top,illustrated,
@@ -3330,7 +3330,7 @@ chipped,4.0.2,block/dark_oak_door/fortified_dark_oak_door_top,illustrated,
 chipped,4.0.2,block/dark_oak_door/gated_dark_oak_door_bottom,illustrated,
 chipped,4.0.2,block/dark_oak_door/gated_dark_oak_door_top,illustrated,
 chipped,4.0.2,block/dark_oak_door/glass_dark_oak_door_bottom,illustrated,
-chipped,4.0.2,block/dark_oak_door/glass_dark_oak_door_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/dark_oak_door/glass_dark_oak_door_top,illustrated,
 chipped,4.0.2,block/dark_oak_door/heavy_dark_oak_door_bottom,illustrated,
 chipped,4.0.2,block/dark_oak_door/heavy_dark_oak_door_top,illustrated,
 chipped,4.0.2,block/dark_oak_door/modern_dark_oak_door_bottom,illustrated,
@@ -3341,7 +3341,7 @@ chipped,4.0.2,block/dark_oak_door/paper_dark_oak_door_bottom,illustrated,
 chipped,4.0.2,block/dark_oak_door/paper_dark_oak_door_top,illustrated,
 chipped,4.0.2,block/dark_oak_door/pressed_dark_oak_door_bottom,illustrated,
 chipped,4.0.2,block/dark_oak_door/pressed_dark_oak_door_top,illustrated,
-chipped,4.0.2,block/dark_oak_door/screen_dark_oak_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/dark_oak_door/screen_dark_oak_door_bottom,illustrated,
 chipped,4.0.2,block/dark_oak_door/screen_dark_oak_door_top,illustrated,
 chipped,4.0.2,block/dark_oak_door/secret_dark_oak_door_bottom,illustrated,
 chipped,4.0.2,block/dark_oak_door/secret_dark_oak_door_top,illustrated,
@@ -3351,11 +3351,11 @@ chipped,4.0.2,block/dark_oak_door/sliding_dark_oak_door_bottom,illustrated,
 chipped,4.0.2,block/dark_oak_door/sliding_dark_oak_door_top,illustrated,
 chipped,4.0.2,block/dark_oak_door/supported_dark_oak_door_bottom,illustrated,
 chipped,4.0.2,block/dark_oak_door/supported_dark_oak_door_top,illustrated,
-chipped,4.0.2,block/dark_oak_door/tile_windowed_dark_oak_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/dark_oak_door/tile_windowed_dark_oak_door_bottom,illustrated,
 chipped,4.0.2,block/dark_oak_door/tile_windowed_dark_oak_door_top,illustrated,
 chipped,4.0.2,block/dark_oak_door/tiled_dark_oak_door_bottom,illustrated,
 chipped,4.0.2,block/dark_oak_door/tiled_dark_oak_door_top,illustrated,
-chipped,4.0.2,block/dark_oak_door/windowed_dark_oak_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/dark_oak_door/windowed_dark_oak_door_bottom,illustrated,
 chipped,4.0.2,block/dark_oak_door/windowed_dark_oak_door_top,illustrated,
 chipped,4.0.2,block/dark_oak_leaves/apple_dark_oak_leaves,illustrated,
 chipped,4.0.2,block/dark_oak_leaves/cherry_dark_oak_leaves,illustrated,
@@ -3605,7 +3605,7 @@ chipped,4.0.2,block/dark_prismarine/trodden_dark_prismarine,illustrated,
 chipped,4.0.2,block/dark_prismarine/unamused_dark_prismarine,illustrated,
 chipped,4.0.2,block/dark_prismarine/vertical_cut_dark_prismarine,illustrated,
 chipped,4.0.2,block/dark_prismarine/vertical_disordered_dark_prismarine_bricks,illustrated,
-chipped,4.0.2,block/dark_prismarine/weathered_dark_prismarine,review,Needs a distinct variant drawing
+chipped,4.0.2,block/dark_prismarine/weathered_dark_prismarine,illustrated,
 chipped,4.0.2,block/deepslate/angry_deepslate,illustrated,
 chipped,4.0.2,block/deepslate/blank_deepslate_carving,illustrated,
 chipped,4.0.2,block/deepslate/bordered_deepslate,illustrated,
@@ -3722,7 +3722,7 @@ chipped,4.0.2,block/deepslate/trodden_deepslate,illustrated,
 chipped,4.0.2,block/deepslate/unamused_deepslate,illustrated,
 chipped,4.0.2,block/deepslate/vertical_cut_deepslate,illustrated,
 chipped,4.0.2,block/deepslate/vertical_disordered_deepslate_bricks,illustrated,
-chipped,4.0.2,block/deepslate/weathered_deepslate,review,Needs a distinct variant drawing
+chipped,4.0.2,block/deepslate/weathered_deepslate,illustrated,
 chipped,4.0.2,block/diamond_block/ancient_diamond_block,illustrated,
 chipped,4.0.2,block/diamond_block/chipped_diamond_block,illustrated,
 chipped,4.0.2,block/diamond_block/diamond_block_panels,illustrated,
@@ -3856,7 +3856,7 @@ chipped,4.0.2,block/diorite/trodden_diorite,illustrated,
 chipped,4.0.2,block/diorite/unamused_diorite,illustrated,
 chipped,4.0.2,block/diorite/vertical_cut_diorite,illustrated,
 chipped,4.0.2,block/diorite/vertical_disordered_diorite_bricks,illustrated,
-chipped,4.0.2,block/diorite/weathered_diorite,review,Needs a distinct variant drawing
+chipped,4.0.2,block/diorite/weathered_diorite,illustrated,
 chipped,4.0.2,block/dirt/angry_dirt,illustrated,
 chipped,4.0.2,block/dirt/blank_dirt_carving,illustrated,
 chipped,4.0.2,block/dirt/bordered_dirt,illustrated,
@@ -3986,7 +3986,7 @@ chipped,4.0.2,block/dirt/trodden_dirt,illustrated,
 chipped,4.0.2,block/dirt/unamused_dirt,illustrated,
 chipped,4.0.2,block/dirt/vertical_cut_dirt,illustrated,
 chipped,4.0.2,block/dirt/vertical_disordered_dirt_bricks,illustrated,
-chipped,4.0.2,block/dirt/weathered_dirt,review,Needs a distinct variant drawing
+chipped,4.0.2,block/dirt/weathered_dirt,illustrated,
 chipped,4.0.2,block/dried_kelp_block/bamboo_dried_kelp_block,illustrated,
 chipped,4.0.2,block/dried_kelp_block/bamboo_dried_kelp_block_top,illustrated,
 chipped,4.0.2,block/dried_kelp_block/blue_dried_kelp_block,illustrated,
@@ -4132,7 +4132,7 @@ chipped,4.0.2,block/dripstone_block/trodden_dripstone_block,illustrated,
 chipped,4.0.2,block/dripstone_block/unamused_dripstone_block,illustrated,
 chipped,4.0.2,block/dripstone_block/vertical_cut_dripstone_block,illustrated,
 chipped,4.0.2,block/dripstone_block/vertical_disordered_dripstone_block_bricks,illustrated,
-chipped,4.0.2,block/dripstone_block/weathered_dripstone_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/dripstone_block/weathered_dripstone_block,illustrated,
 chipped,4.0.2,block/emerald_block/ancient_emerald_block,illustrated,
 chipped,4.0.2,block/emerald_block/chipped_emerald_block,illustrated,
 chipped,4.0.2,block/emerald_block/embossed_emerald_block,illustrated,
@@ -4140,7 +4140,7 @@ chipped,4.0.2,block/emerald_block/emerald_block_panels,illustrated,
 chipped,4.0.2,block/emerald_block/engraved_emerald_block,illustrated,
 chipped,4.0.2,block/emerald_block/layered_emerald_block,illustrated,
 chipped,4.0.2,block/emerald_block/plated_emerald_block,illustrated,
-chipped,4.0.2,block/emerald_block/polished_emerald_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/emerald_block/polished_emerald_block,illustrated,
 chipped,4.0.2,block/emerald_block/reinforced_emerald_block,illustrated,
 chipped,4.0.2,block/emerald_block/sheet_emerald_block,illustrated,
 chipped,4.0.2,block/emerald_block/shuttered_emerald_block,illustrated,
@@ -4223,8 +4223,8 @@ chipped,4.0.2,block/end_stone/end_stone_mini_tiles,illustrated,
 chipped,4.0.2,block/end_stone/end_stone_pillar,illustrated,
 chipped,4.0.2,block/end_stone/end_stone_pillar_top,illustrated,
 chipped,4.0.2,block/end_stone/end_stone_scales,illustrated,
-chipped,4.0.2,block/end_stone/ender_pearlescent_pillar_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/end_stone/ender_pearlescent_pillar_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/end_stone/ender_pearlescent_pillar_side,illustrated,
+chipped,4.0.2,block/end_stone/ender_pearlescent_pillar_top,illustrated,
 chipped,4.0.2,block/end_stone/engraved_end_stone,illustrated,
 chipped,4.0.2,block/end_stone/eroded_end_stone,illustrated,
 chipped,4.0.2,block/end_stone/etched_end_stone_bricks,illustrated,
@@ -4268,7 +4268,7 @@ chipped,4.0.2,block/end_stone/trodden_end_stone,illustrated,
 chipped,4.0.2,block/end_stone/unamused_end_stone,illustrated,
 chipped,4.0.2,block/end_stone/vertical_cut_end_stone,illustrated,
 chipped,4.0.2,block/end_stone/vertical_disordered_end_stone_bricks,illustrated,
-chipped,4.0.2,block/end_stone/weathered_end_stone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/end_stone/weathered_end_stone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/ancient_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/angry_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/blank_gilded_blackstone_carving,illustrated,
@@ -4276,7 +4276,7 @@ chipped,4.0.2,block/gilded_blackstone/bordered_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/brick_bordered_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/carved_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/checkered_gilded_blackstone_tiles,illustrated,
-chipped,4.0.2,block/gilded_blackstone/chunky_gilded_blackstone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/gilded_blackstone/chunky_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/cobbled_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/cracked_disordered_gilded_blackstone_bricks,illustrated,
 chipped,4.0.2,block/gilded_blackstone/cracked_flat_gilded_blackstone_tiles,illustrated,
@@ -4367,7 +4367,7 @@ chipped,4.0.2,block/gilded_blackstone/overlapping_gilded_blackstone_tiles,illust
 chipped,4.0.2,block/gilded_blackstone/pillar_gilded_blackstone_bricks,illustrated,
 chipped,4.0.2,block/gilded_blackstone/polished_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/prismal_gilded_blackstone_remnants,illustrated,
-chipped,4.0.2,block/gilded_blackstone/reinforced_gilded_blackstone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/gilded_blackstone/reinforced_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/rounded_gilded_blackstone_bricks,illustrated,
 chipped,4.0.2,block/gilded_blackstone/runic_carved_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/sad_gilded_blackstone,illustrated,
@@ -4378,10 +4378,10 @@ chipped,4.0.2,block/gilded_blackstone/smooth_gilded_blackstone_column,illustrate
 chipped,4.0.2,block/gilded_blackstone/smooth_inlayed_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/smooth_ringed_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/smoothed_double_inlayed_gilded_blackstone,illustrated,
-chipped,4.0.2,block/gilded_blackstone/special_gilded_blackstone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/gilded_blackstone/special_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/spider_gilded_blackstone_carving,illustrated,
 chipped,4.0.2,block/gilded_blackstone/spiral_gilded_blackstone,illustrated,
-chipped,4.0.2,block/gilded_blackstone/spiraled_gilded_blackstone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/gilded_blackstone/spiraled_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/stacked_gilded_blackstone_bricks,illustrated,
 chipped,4.0.2,block/gilded_blackstone/thick_inlayed_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/tiled_bordered_gilded_blackstone,illustrated,
@@ -4395,7 +4395,7 @@ chipped,4.0.2,block/gilded_blackstone/trodden_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/unamused_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/vertical_cut_gilded_blackstone,illustrated,
 chipped,4.0.2,block/gilded_blackstone/vertical_disordered_gilded_blackstone_bricks,illustrated,
-chipped,4.0.2,block/gilded_blackstone/weathered_gilded_blackstone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/gilded_blackstone/weathered_gilded_blackstone,illustrated,
 chipped,4.0.2,block/glass/arched_leaded_glass_pillar,illustrated,
 chipped,4.0.2,block/glass/circle_oak_glass,illustrated,
 chipped,4.0.2,block/glass/clear_leaded_glass,illustrated,
@@ -4459,11 +4459,11 @@ chipped,4.0.2,block/glass/fancy_leaded_glass,illustrated,
 chipped,4.0.2,block/glass/large_diamond_leaded_glass,illustrated,
 chipped,4.0.2,block/glass/lead_woven_glass,illustrated,
 chipped,4.0.2,block/glass/oak_bared_glass,illustrated,
-chipped,4.0.2,block/glass/oak_bordered_glass,review,Needs a distinct variant drawing
+chipped,4.0.2,block/glass/oak_bordered_glass,illustrated,
 chipped,4.0.2,block/glass/oak_diamond_bordered_glass,illustrated,
 chipped,4.0.2,block/glass/oak_horizontal_lined_glass,illustrated,
-chipped,4.0.2,block/glass/oak_large_diamond_glass,review,Needs a distinct variant drawing
-chipped,4.0.2,block/glass/oak_line_bared_glass,review,Needs a distinct variant drawing
+chipped,4.0.2,block/glass/oak_large_diamond_glass,illustrated,
+chipped,4.0.2,block/glass/oak_line_bared_glass,illustrated,
 chipped,4.0.2,block/glass/oak_ornate_bared_glass,illustrated,
 chipped,4.0.2,block/glass/oak_snowflake_glass,illustrated,
 chipped,4.0.2,block/glass/oak_woven_glass,illustrated,
@@ -4475,35 +4475,35 @@ chipped,4.0.2,block/glass/square_oak_glass,illustrated,
 chipped,4.0.2,block/glass/vertical_leaded_glass,illustrated,
 chipped,4.0.2,block/glass_pane/circle_oak_glass_pane_top,illustrated,
 chipped,4.0.2,block/glass_pane/oak_bared_glass_pane_top,illustrated,
-chipped,4.0.2,block/glass_pane/oak_bordered_glass_pane_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/glass_pane/oak_bordered_glass_pane_top,illustrated,
 chipped,4.0.2,block/glass_pane/oak_diamond_bordered_glass_pane_top,illustrated,
 chipped,4.0.2,block/glass_pane/oak_horizontal_lined_glass_pane_top,illustrated,
-chipped,4.0.2,block/glass_pane/oak_large_diamond_glass_pane_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/glass_pane/oak_line_bared_glass_pane_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/glass_pane/oak_large_diamond_glass_pane_top,illustrated,
+chipped,4.0.2,block/glass_pane/oak_line_bared_glass_pane_top,illustrated,
 chipped,4.0.2,block/glass_pane/oak_ornate_bared_glass_pane_top,illustrated,
 chipped,4.0.2,block/glass_pane/oak_snowflake_glass_pane_top,illustrated,
 chipped,4.0.2,block/glass_pane/oak_woven_glass_pane_top,illustrated,
 chipped,4.0.2,block/glass_pane/square_oak_glass_pane_top,illustrated,
 chipped,4.0.2,block/glowstone/broken_glowstone,illustrated,
-chipped,4.0.2,block/glowstone/bulbed_glowstone,review,Needs a distinct variant drawing
-chipped,4.0.2,block/glowstone/cracked_glowstone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/glowstone/bulbed_glowstone,illustrated,
+chipped,4.0.2,block/glowstone/cracked_glowstone,illustrated,
 chipped,4.0.2,block/glowstone/double_inlayed_glowstone,illustrated,
 chipped,4.0.2,block/glowstone/edged_glowstone_lantern,illustrated,
 chipped,4.0.2,block/glowstone/fancy_glowstone_lantern,illustrated,
-chipped,4.0.2,block/glowstone/framed_glowstone_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,block/glowstone/framed_glowstone_lantern,illustrated,
 chipped,4.0.2,block/glowstone/glowing_lodestone_side,illustrated,
-chipped,4.0.2,block/glowstone/glowstone_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,block/glowstone/glowstone_lantern,illustrated,
 chipped,4.0.2,block/glowstone/hived_glowstone,illustrated,
-chipped,4.0.2,block/glowstone/inlayed_glowstone,review,Needs a distinct variant drawing
-chipped,4.0.2,block/glowstone/nether_engraved_glowstone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/glowstone/inlayed_glowstone,illustrated,
+chipped,4.0.2,block/glowstone/nether_engraved_glowstone,illustrated,
 chipped,4.0.2,block/glowstone/ornate_glowstone_lantern,illustrated,
-chipped,4.0.2,block/glowstone/patterned_glowstone,review,Needs a distinct variant drawing
-chipped,4.0.2,block/glowstone/polished_glowstone,review,Needs a distinct variant drawing
-chipped,4.0.2,block/glowstone/shimmering_glowstone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/glowstone/patterned_glowstone,illustrated,
+chipped,4.0.2,block/glowstone/polished_glowstone,illustrated,
+chipped,4.0.2,block/glowstone/shimmering_glowstone,illustrated,
 chipped,4.0.2,block/glowstone/smooth_glowstone,illustrated,
 chipped,4.0.2,block/glowstone/thick_inlayed_glowstone,illustrated,
-chipped,4.0.2,block/glowstone/tiled_glowstone_pillar,review,Needs a distinct variant drawing
-chipped,4.0.2,block/glowstone/wither_engraved_glowstone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/glowstone/tiled_glowstone_pillar,illustrated,
+chipped,4.0.2,block/glowstone/wither_engraved_glowstone,illustrated,
 chipped,4.0.2,block/gold_block/ancient_gold_block,illustrated,
 chipped,4.0.2,block/gold_block/chipped_gold_block,illustrated,
 chipped,4.0.2,block/gold_block/embossed_gold_block,illustrated,
@@ -4637,7 +4637,7 @@ chipped,4.0.2,block/granite/trodden_granite,illustrated,
 chipped,4.0.2,block/granite/unamused_granite,illustrated,
 chipped,4.0.2,block/granite/vertical_cut_granite,illustrated,
 chipped,4.0.2,block/granite/vertical_disordered_granite_bricks,illustrated,
-chipped,4.0.2,block/granite/weathered_granite,review,Needs a distinct variant drawing
+chipped,4.0.2,block/granite/weathered_granite,illustrated,
 chipped,4.0.2,block/gravel/andesite_gravel,illustrated,
 chipped,4.0.2,block/gravel/dirty_gravel,illustrated,
 chipped,4.0.2,block/gravel/dusty_gravel,illustrated,
@@ -4700,7 +4700,7 @@ chipped,4.0.2,block/gray_glazed_terracotta/gray_glazed_terracotta_tiles,illustra
 chipped,4.0.2,block/gray_glazed_terracotta/hexagonical_gray_glazed_terracotta,illustrated,
 chipped,4.0.2,block/gray_glazed_terracotta/minimized_gray_glazed_terracotta,illustrated,
 chipped,4.0.2,block/gray_glazed_terracotta/paved_gray_glazed_terracotta,illustrated,
-chipped,4.0.2,block/gray_glazed_terracotta/shrunken_gray_glazed_terracotta,review,Needs a distinct variant drawing
+chipped,4.0.2,block/gray_glazed_terracotta/shrunken_gray_glazed_terracotta,illustrated,
 chipped,4.0.2,block/gray_glazed_terracotta/starry_gray_glazed_terracotta,illustrated,
 chipped,4.0.2,block/gray_glazed_terracotta/waved_gray_glazed_terracotta,illustrated,
 chipped,4.0.2,block/gray_stained_glass/arched_gray_stained_glass_pillar,illustrated,
@@ -4809,7 +4809,7 @@ chipped,4.0.2,block/gray_wool/harsh_quilted_gray_wool,illustrated,
 chipped,4.0.2,block/gray_wool/knitted_gray_wool,illustrated,
 chipped,4.0.2,block/gray_wool/patched_gray_wool,illustrated,
 chipped,4.0.2,block/gray_wool/rectangle_gray_wool,illustrated,
-chipped,4.0.2,block/gray_wool/rectangle_gray_wool_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/gray_wool/rectangle_gray_wool_ctm,illustrated,
 chipped,4.0.2,block/gray_wool/ribbled_gray_wool,illustrated,
 chipped,4.0.2,block/gray_wool/scaled_gray_wool,illustrated,
 chipped,4.0.2,block/gray_wool/soft_gray_wool,illustrated,
@@ -4874,7 +4874,7 @@ chipped,4.0.2,block/green_glazed_terracotta/green_glazed_terracotta_tiles,illust
 chipped,4.0.2,block/green_glazed_terracotta/hexagonical_green_glazed_terracotta,illustrated,
 chipped,4.0.2,block/green_glazed_terracotta/minimized_green_glazed_terracotta,illustrated,
 chipped,4.0.2,block/green_glazed_terracotta/paved_green_glazed_terracotta,illustrated,
-chipped,4.0.2,block/green_glazed_terracotta/shrunken_green_glazed_terracotta,review,Needs a distinct variant drawing
+chipped,4.0.2,block/green_glazed_terracotta/shrunken_green_glazed_terracotta,illustrated,
 chipped,4.0.2,block/green_glazed_terracotta/starry_green_glazed_terracotta,illustrated,
 chipped,4.0.2,block/green_glazed_terracotta/waved_green_glazed_terracotta,illustrated,
 chipped,4.0.2,block/green_stained_glass/arched_green_stained_glass_pillar,illustrated,
@@ -4983,7 +4983,7 @@ chipped,4.0.2,block/green_wool/harsh_quilted_green_wool,illustrated,
 chipped,4.0.2,block/green_wool/knitted_green_wool,illustrated,
 chipped,4.0.2,block/green_wool/patched_green_wool,illustrated,
 chipped,4.0.2,block/green_wool/rectangle_green_wool,illustrated,
-chipped,4.0.2,block/green_wool/rectangle_green_wool_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/green_wool/rectangle_green_wool_ctm,illustrated,
 chipped,4.0.2,block/green_wool/ribbled_green_wool,illustrated,
 chipped,4.0.2,block/green_wool/scaled_green_wool,illustrated,
 chipped,4.0.2,block/green_wool/soft_green_wool,illustrated,
@@ -5130,35 +5130,35 @@ chipped,4.0.2,block/ice/trodden_ice,illustrated,
 chipped,4.0.2,block/ice/unamused_ice,illustrated,
 chipped,4.0.2,block/ice/vertical_cut_ice,illustrated,
 chipped,4.0.2,block/ice/vertical_disordered_ice_bricks,illustrated,
-chipped,4.0.2,block/ice/weathered_ice,review,Needs a distinct variant drawing
+chipped,4.0.2,block/ice/weathered_ice,illustrated,
 chipped,4.0.2,block/iron_bars/barbed_iron_bars,illustrated,
-chipped,4.0.2,block/iron_bars/bolted_iron_bars,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/chained_iron_bars,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/crossbolted_iron_bars,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/crossed_iron_bars,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/floral_iron_bars,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/harp_iron_bars,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/iron_bars_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/linked_iron_bars,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/loose_iron_bars,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/piked_iron_bars,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/railed_iron_bars,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/sighthole_iron_bars,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/stepped_iron_bars,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/sturdy_iron_bars,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/supported_iron_bars,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/thorned_iron_bars,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/victorian_iron_bars_pikes,review,Needs a distinct variant drawing
+chipped,4.0.2,block/iron_bars/bolted_iron_bars,illustrated,
+chipped,4.0.2,block/iron_bars/chained_iron_bars,illustrated,
+chipped,4.0.2,block/iron_bars/crossbolted_iron_bars,illustrated,
+chipped,4.0.2,block/iron_bars/crossed_iron_bars,illustrated,
+chipped,4.0.2,block/iron_bars/floral_iron_bars,illustrated,
+chipped,4.0.2,block/iron_bars/harp_iron_bars,illustrated,
+chipped,4.0.2,block/iron_bars/iron_bars_top,illustrated,
+chipped,4.0.2,block/iron_bars/linked_iron_bars,illustrated,
+chipped,4.0.2,block/iron_bars/loose_iron_bars,illustrated,
+chipped,4.0.2,block/iron_bars/piked_iron_bars,illustrated,
+chipped,4.0.2,block/iron_bars/railed_iron_bars,illustrated,
+chipped,4.0.2,block/iron_bars/sighthole_iron_bars,illustrated,
+chipped,4.0.2,block/iron_bars/stepped_iron_bars,illustrated,
+chipped,4.0.2,block/iron_bars/sturdy_iron_bars,illustrated,
+chipped,4.0.2,block/iron_bars/supported_iron_bars,illustrated,
+chipped,4.0.2,block/iron_bars/thorned_iron_bars,illustrated,
+chipped,4.0.2,block/iron_bars/victorian_iron_bars_pikes,illustrated,
 chipped,4.0.2,block/iron_bars/vined_iron_bars,illustrated,
-chipped,4.0.2,block/iron_bars/woven_iron_bars,review,Needs a distinct variant drawing
-chipped,4.0.2,block/iron_bars/zippered_iron_bars,review,Needs a distinct variant drawing
+chipped,4.0.2,block/iron_bars/woven_iron_bars,illustrated,
+chipped,4.0.2,block/iron_bars/zippered_iron_bars,illustrated,
 chipped,4.0.2,block/iron_block/ancient_iron_block,illustrated,
 chipped,4.0.2,block/iron_block/chipped_iron_block,illustrated,
 chipped,4.0.2,block/iron_block/engraved_iron_block,illustrated,
 chipped,4.0.2,block/iron_block/iron_block_panels,illustrated,
 chipped,4.0.2,block/iron_block/layered_iron_block,illustrated,
 chipped,4.0.2,block/iron_block/plated_iron_block,illustrated,
-chipped,4.0.2,block/iron_block/polished_iron_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/iron_block/polished_iron_block,illustrated,
 chipped,4.0.2,block/iron_block/pressed_iron_block,illustrated,
 chipped,4.0.2,block/iron_block/reinforced_iron_block,illustrated,
 chipped,4.0.2,block/iron_block/sheet_iron_block,illustrated,
@@ -5204,13 +5204,13 @@ chipped,4.0.2,block/jungle_door/modern_jungle_door_bottom,illustrated,
 chipped,4.0.2,block/jungle_door/modern_jungle_door_top,illustrated,
 chipped,4.0.2,block/jungle_door/overgrown_jungle_door_bottom,illustrated,
 chipped,4.0.2,block/jungle_door/overgrown_jungle_door_top,illustrated,
-chipped,4.0.2,block/jungle_door/paneled_jungle_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/jungle_door/paneled_jungle_door_bottom,illustrated,
 chipped,4.0.2,block/jungle_door/paneled_jungle_door_top,illustrated,
 chipped,4.0.2,block/jungle_door/paper_jungle_door_bottom,illustrated,
 chipped,4.0.2,block/jungle_door/paper_jungle_door_top,illustrated,
 chipped,4.0.2,block/jungle_door/pressed_jungle_door_bottom,illustrated,
 chipped,4.0.2,block/jungle_door/pressed_jungle_door_top,illustrated,
-chipped,4.0.2,block/jungle_door/screen_jungle_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/jungle_door/screen_jungle_door_bottom,illustrated,
 chipped,4.0.2,block/jungle_door/screen_jungle_door_top,illustrated,
 chipped,4.0.2,block/jungle_door/secret_jungle_door_bottom,illustrated,
 chipped,4.0.2,block/jungle_door/secret_jungle_door_top,illustrated,
@@ -5220,11 +5220,11 @@ chipped,4.0.2,block/jungle_door/sliding_jungle_door_bottom,illustrated,
 chipped,4.0.2,block/jungle_door/sliding_jungle_door_top,illustrated,
 chipped,4.0.2,block/jungle_door/supported_jungle_door_bottom,illustrated,
 chipped,4.0.2,block/jungle_door/supported_jungle_door_top,illustrated,
-chipped,4.0.2,block/jungle_door/tile_windowed_jungle_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/jungle_door/tile_windowed_jungle_door_bottom,illustrated,
 chipped,4.0.2,block/jungle_door/tile_windowed_jungle_door_top,illustrated,
 chipped,4.0.2,block/jungle_door/tiled_jungle_door_bottom,illustrated,
 chipped,4.0.2,block/jungle_door/tiled_jungle_door_top,illustrated,
-chipped,4.0.2,block/jungle_door/windowed_jungle_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/jungle_door/windowed_jungle_door_bottom,illustrated,
 chipped,4.0.2,block/jungle_door/windowed_jungle_door_top,illustrated,
 chipped,4.0.2,block/jungle_leaves/apple_jungle_leaves,illustrated,
 chipped,4.0.2,block/jungle_leaves/cherry_jungle_leaves,illustrated,
@@ -5354,29 +5354,29 @@ chipped,4.0.2,block/jungle_trapdoor/warted_jungle_trapdoor,illustrated,
 chipped,4.0.2,block/jungle_trapdoor/windowed_jungle_trapdoor,illustrated,
 chipped,4.0.2,block/jungle_trapdoor/woven_jungle_trapdoor,illustrated,
 chipped,4.0.2,block/ladder/crooked_ladder,illustrated,
-chipped,4.0.2,block/ladder/crooked_plank_ladder,review,Needs a distinct variant drawing
-chipped,4.0.2,block/ladder/crooked_ropeplank_ladder,review,Needs a distinct variant drawing
-chipped,4.0.2,block/ladder/metal_ladder,review,Needs a distinct variant drawing
-chipped,4.0.2,block/ladder/mossy_ladder,review,Needs a distinct variant drawing
-chipped,4.0.2,block/ladder/plank_ladder,review,Needs a distinct variant drawing
-chipped,4.0.2,block/ladder/railed_ladder,review,Needs a distinct variant drawing
-chipped,4.0.2,block/ladder/rope_planked_ladder,review,Needs a distinct variant drawing
-chipped,4.0.2,block/ladder/roped_ladder,review,Needs a distinct variant drawing
-chipped,4.0.2,block/ladder/strong_ladder,review,Needs a distinct variant drawing
+chipped,4.0.2,block/ladder/crooked_plank_ladder,illustrated,
+chipped,4.0.2,block/ladder/crooked_ropeplank_ladder,illustrated,
+chipped,4.0.2,block/ladder/metal_ladder,illustrated,
+chipped,4.0.2,block/ladder/mossy_ladder,illustrated,
+chipped,4.0.2,block/ladder/plank_ladder,illustrated,
+chipped,4.0.2,block/ladder/railed_ladder,illustrated,
+chipped,4.0.2,block/ladder/rope_planked_ladder,illustrated,
+chipped,4.0.2,block/ladder/roped_ladder,illustrated,
+chipped,4.0.2,block/ladder/strong_ladder,illustrated,
 chipped,4.0.2,block/lantern/blue_paper_lantern,review,Check animation timing or UVs
 chipped,4.0.2,block/lantern/burning_coal_lantern,illustrated,
 chipped,4.0.2,block/lantern/checkered_iron_lantern,review,Check animation timing or UVs
 chipped,4.0.2,block/lantern/dark_blue_paper_lantern,review,Check animation timing or UVs
-chipped,4.0.2,block/lantern/ender_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,block/lantern/ender_lantern,illustrated,
 chipped,4.0.2,block/lantern/green_paper_lantern,review,Check animation timing or UVs
 chipped,4.0.2,block/lantern/iron_bowl_lantern,review,Check animation timing or UVs
-chipped,4.0.2,block/lantern/paper_lantern_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/lantern/paper_lantern_bottom,illustrated,
 chipped,4.0.2,block/lantern/purple_paper_lantern,review,Check animation timing or UVs
 chipped,4.0.2,block/lantern/red_paper_lantern,review,Check animation timing or UVs
 chipped,4.0.2,block/lantern/small_green_lantern,illustrated,
 chipped,4.0.2,block/lantern/white_paper_lantern,review,Check animation timing or UVs
 chipped,4.0.2,block/lantern/wooden_cage_lantern,review,Check animation timing or UVs
-chipped,4.0.2,block/lantern/wrought_iron_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,block/lantern/wrought_iron_lantern,illustrated,
 chipped,4.0.2,block/lantern/yellow_tube_lantern,review,Check animation timing or UVs
 chipped,4.0.2,block/lapis_block/angry_lapis_block,illustrated,
 chipped,4.0.2,block/lapis_block/blank_lapis_block_carving,illustrated,
@@ -5499,7 +5499,7 @@ chipped,4.0.2,block/lapis_block/trodden_lapis_block,illustrated,
 chipped,4.0.2,block/lapis_block/unamused_lapis_block,illustrated,
 chipped,4.0.2,block/lapis_block/vertical_cut_lapis_block,illustrated,
 chipped,4.0.2,block/lapis_block/vertical_disordered_lapis_block_bricks,illustrated,
-chipped,4.0.2,block/lapis_block/weathered_lapis_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/lapis_block/weathered_lapis_block,illustrated,
 chipped,4.0.2,block/light_blue_concrete/bolted_light_blue_concrete,illustrated,
 chipped,4.0.2,block/light_blue_concrete/creeper_light_blue_concrete,illustrated,
 chipped,4.0.2,block/light_blue_concrete/ctm/common_textures/0,illustrated,
@@ -5555,7 +5555,7 @@ chipped,4.0.2,block/light_blue_glazed_terracotta/light_blue_glazed_terracotta_sm
 chipped,4.0.2,block/light_blue_glazed_terracotta/light_blue_glazed_terracotta_tiles,illustrated,
 chipped,4.0.2,block/light_blue_glazed_terracotta/minimized_light_blue_glazed_terracotta,illustrated,
 chipped,4.0.2,block/light_blue_glazed_terracotta/paved_light_blue_glazed_terracotta,illustrated,
-chipped,4.0.2,block/light_blue_glazed_terracotta/shrunken_light_blue_glazed_terracotta,review,Needs a distinct variant drawing
+chipped,4.0.2,block/light_blue_glazed_terracotta/shrunken_light_blue_glazed_terracotta,illustrated,
 chipped,4.0.2,block/light_blue_glazed_terracotta/starry_light_blue_glazed_terracotta,illustrated,
 chipped,4.0.2,block/light_blue_glazed_terracotta/waved_light_blue_glazed_terracotta,illustrated,
 chipped,4.0.2,block/light_blue_stained_glass/arched_light_blue_stained_glass_pillar,illustrated,
@@ -5664,7 +5664,7 @@ chipped,4.0.2,block/light_blue_wool/harsh_quilted_light_blue_wool,illustrated,
 chipped,4.0.2,block/light_blue_wool/knitted_light_blue_wool,illustrated,
 chipped,4.0.2,block/light_blue_wool/patched_light_blue_wool,illustrated,
 chipped,4.0.2,block/light_blue_wool/rectangle_light_blue_wool,illustrated,
-chipped,4.0.2,block/light_blue_wool/rectangle_light_blue_wool_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/light_blue_wool/rectangle_light_blue_wool_ctm,illustrated,
 chipped,4.0.2,block/light_blue_wool/ribbled_light_blue_wool,illustrated,
 chipped,4.0.2,block/light_blue_wool/scaled_light_blue_wool,illustrated,
 chipped,4.0.2,block/light_blue_wool/soft_light_blue_wool,illustrated,
@@ -5710,7 +5710,7 @@ chipped,4.0.2,block/light_gray_concrete/light_gray_concrete_bricks,illustrated,
 chipped,4.0.2,block/light_gray_concrete/light_gray_concrete_panel,illustrated,
 chipped,4.0.2,block/light_gray_concrete/light_gray_concrete_pillar,illustrated,
 chipped,4.0.2,block/light_gray_concrete/light_gray_concrete_pillarbottom,illustrated,
-chipped,4.0.2,block/light_gray_concrete/light_gray_concrete_pillartop,review,Needs a distinct variant drawing
+chipped,4.0.2,block/light_gray_concrete/light_gray_concrete_pillartop,illustrated,
 chipped,4.0.2,block/light_gray_concrete/light_gray_concrete_tiles,illustrated,
 chipped,4.0.2,block/light_gray_concrete/mosaic_light_gray_concrete,illustrated,
 chipped,4.0.2,block/light_gray_concrete/pegged_light_gray_concrete,illustrated,
@@ -5731,7 +5731,7 @@ chipped,4.0.2,block/light_gray_glazed_terracotta/light_gray_glazed_terracotta_sm
 chipped,4.0.2,block/light_gray_glazed_terracotta/light_gray_glazed_terracotta_tiles,illustrated,
 chipped,4.0.2,block/light_gray_glazed_terracotta/minimized_light_gray_glazed_terracotta,illustrated,
 chipped,4.0.2,block/light_gray_glazed_terracotta/paved_light_gray_glazed_terracotta,illustrated,
-chipped,4.0.2,block/light_gray_glazed_terracotta/shrunken_light_gray_glazed_terracotta,review,Needs a distinct variant drawing
+chipped,4.0.2,block/light_gray_glazed_terracotta/shrunken_light_gray_glazed_terracotta,illustrated,
 chipped,4.0.2,block/light_gray_glazed_terracotta/starry_light_gray_glazed_terracotta,illustrated,
 chipped,4.0.2,block/light_gray_glazed_terracotta/waved_light_gray_glazed_terracotta,illustrated,
 chipped,4.0.2,block/light_gray_stained_glass/arched_light_gray_stained_glass_pillar,illustrated,
@@ -5840,7 +5840,7 @@ chipped,4.0.2,block/light_gray_wool/harsh_quilted_light_gray_wool,illustrated,
 chipped,4.0.2,block/light_gray_wool/knitted_light_gray_wool,illustrated,
 chipped,4.0.2,block/light_gray_wool/patched_light_gray_wool,illustrated,
 chipped,4.0.2,block/light_gray_wool/rectangle_light_gray_wool,illustrated,
-chipped,4.0.2,block/light_gray_wool/rectangle_light_gray_wool_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/light_gray_wool/rectangle_light_gray_wool_ctm,illustrated,
 chipped,4.0.2,block/light_gray_wool/ribbled_light_gray_wool,illustrated,
 chipped,4.0.2,block/light_gray_wool/scaled_light_gray_wool,illustrated,
 chipped,4.0.2,block/light_gray_wool/soft_light_gray_wool,illustrated,
@@ -5927,7 +5927,7 @@ chipped,4.0.2,block/lime_glazed_terracotta/lime_glazed_terracotta_smooth_tiles,i
 chipped,4.0.2,block/lime_glazed_terracotta/lime_glazed_terracotta_tiles,illustrated,
 chipped,4.0.2,block/lime_glazed_terracotta/minimized_lime_glazed_terracotta,illustrated,
 chipped,4.0.2,block/lime_glazed_terracotta/paved_lime_glazed_terracotta,illustrated,
-chipped,4.0.2,block/lime_glazed_terracotta/shrunken_lime_glazed_terracotta,review,Needs a distinct variant drawing
+chipped,4.0.2,block/lime_glazed_terracotta/shrunken_lime_glazed_terracotta,illustrated,
 chipped,4.0.2,block/lime_glazed_terracotta/starry_lime_glazed_terracotta,illustrated,
 chipped,4.0.2,block/lime_glazed_terracotta/waved_lime_glazed_terracotta,illustrated,
 chipped,4.0.2,block/lime_stained_glass/arched_lime_stained_glass_pillar,illustrated,
@@ -6036,7 +6036,7 @@ chipped,4.0.2,block/lime_wool/harsh_quilted_lime_wool,illustrated,
 chipped,4.0.2,block/lime_wool/knitted_lime_wool,illustrated,
 chipped,4.0.2,block/lime_wool/patched_lime_wool,illustrated,
 chipped,4.0.2,block/lime_wool/rectangle_lime_wool,illustrated,
-chipped,4.0.2,block/lime_wool/rectangle_lime_wool_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/lime_wool/rectangle_lime_wool_ctm,illustrated,
 chipped,4.0.2,block/lime_wool/ribbled_lime_wool,illustrated,
 chipped,4.0.2,block/lime_wool/scaled_lime_wool,illustrated,
 chipped,4.0.2,block/lime_wool/soft_lime_wool,illustrated,
@@ -6048,7 +6048,7 @@ chipped,4.0.2,block/lime_wool/windmill_lime_wool,illustrated,
 chipped,4.0.2,block/lime_wool/woved_lime_wool,illustrated,
 chipped,4.0.2,block/lodestone/angry_lodestone,illustrated,
 chipped,4.0.2,block/lodestone/blank_lodestone_carving,illustrated,
-chipped,4.0.2,block/lodestone/blank_lodestone_side,review,Needs a distinct variant drawing
+chipped,4.0.2,block/lodestone/blank_lodestone_side,illustrated,
 chipped,4.0.2,block/lodestone/bordered_lodestone,illustrated,
 chipped,4.0.2,block/lodestone/brick_bordered_lodestone,illustrated,
 chipped,4.0.2,block/lodestone/carved_lodestone,illustrated,
@@ -6144,17 +6144,17 @@ chipped,4.0.2,block/lodestone/pillar_lodestone_bricks,illustrated,
 chipped,4.0.2,block/lodestone/polished_lodestone,illustrated,
 chipped,4.0.2,block/lodestone/prismal_lodestone_remnants,illustrated,
 chipped,4.0.2,block/lodestone/ring_lodestone,illustrated,
-chipped,4.0.2,block/lodestone/ring_lodestone_side,review,Needs a distinct variant drawing
+chipped,4.0.2,block/lodestone/ring_lodestone_side,illustrated,
 chipped,4.0.2,block/lodestone/rough_lodestone,illustrated,
 chipped,4.0.2,block/lodestone/rounded_lodestone_bricks,illustrated,
 chipped,4.0.2,block/lodestone/runic_carved_lodestone,illustrated,
 chipped,4.0.2,block/lodestone/sad_lodestone,illustrated,
 chipped,4.0.2,block/lodestone/sanded_lodestone,illustrated,
-chipped,4.0.2,block/lodestone/sea_lantern_lodestone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/lodestone/sea_lantern_lodestone,illustrated,
 chipped,4.0.2,block/lodestone/simple_lodestone_pillar,illustrated,
 chipped,4.0.2,block/lodestone/small_lodestone_bricks,illustrated,
 chipped,4.0.2,block/lodestone/smooth_lodestone_column,illustrated,
-chipped,4.0.2,block/lodestone/smooth_ringed_lodestone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/lodestone/smooth_ringed_lodestone,illustrated,
 chipped,4.0.2,block/lodestone/smoothed_double_inlayed_lodestone,illustrated,
 chipped,4.0.2,block/lodestone/spider_lodestone_carving,illustrated,
 chipped,4.0.2,block/lodestone/spiraled_lodestone,illustrated,
@@ -6172,10 +6172,10 @@ chipped,4.0.2,block/lodestone/unamused_lodestone,illustrated,
 chipped,4.0.2,block/lodestone/vertical_cut_lodestone,illustrated,
 chipped,4.0.2,block/lodestone/vertical_disordered_lodestone_bricks,illustrated,
 chipped,4.0.2,block/lodestone/watching_lodestone,illustrated,
-chipped,4.0.2,block/lodestone/weathered_lodestone,review,Needs a distinct variant drawing
-chipped,4.0.2,block/lodestone/wider_diamond_lodestone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/lodestone/weathered_lodestone,illustrated,
+chipped,4.0.2,block/lodestone/wider_diamond_lodestone,illustrated,
 chipped,4.0.2,block/lodestone/wider_ring_lodestone,illustrated,
-chipped,4.0.2,block/lodestone/wider_watching_lodestone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/lodestone/wider_watching_lodestone,illustrated,
 chipped,4.0.2,block/magenta_concrete/bolted_magenta_concrete,illustrated,
 chipped,4.0.2,block/magenta_concrete/creeper_magenta_concrete,illustrated,
 chipped,4.0.2,block/magenta_concrete/ctm/common_textures/0,illustrated,
@@ -6231,7 +6231,7 @@ chipped,4.0.2,block/magenta_glazed_terracotta/magenta_glazed_terracotta_smooth_t
 chipped,4.0.2,block/magenta_glazed_terracotta/magenta_glazed_terracotta_tiles,illustrated,
 chipped,4.0.2,block/magenta_glazed_terracotta/minimized_magenta_glazed_terracotta,illustrated,
 chipped,4.0.2,block/magenta_glazed_terracotta/paved_magenta_glazed_terracotta,illustrated,
-chipped,4.0.2,block/magenta_glazed_terracotta/shrunken_magenta_glazed_terracotta,review,Needs a distinct variant drawing
+chipped,4.0.2,block/magenta_glazed_terracotta/shrunken_magenta_glazed_terracotta,illustrated,
 chipped,4.0.2,block/magenta_glazed_terracotta/starry_magenta_glazed_terracotta,illustrated,
 chipped,4.0.2,block/magenta_glazed_terracotta/waved_magenta_glazed_terracotta,illustrated,
 chipped,4.0.2,block/magenta_stained_glass/arched_magenta_stained_glass_pillar,illustrated,
@@ -6340,7 +6340,7 @@ chipped,4.0.2,block/magenta_wool/harsh_quilted_magenta_wool,illustrated,
 chipped,4.0.2,block/magenta_wool/knitted_magenta_wool,illustrated,
 chipped,4.0.2,block/magenta_wool/patched_magenta_wool,illustrated,
 chipped,4.0.2,block/magenta_wool/rectangle_magenta_wool,illustrated,
-chipped,4.0.2,block/magenta_wool/rectangle_magenta_wool_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/magenta_wool/rectangle_magenta_wool_ctm,illustrated,
 chipped,4.0.2,block/magenta_wool/ribbled_magenta_wool,illustrated,
 chipped,4.0.2,block/magenta_wool/scaled_magenta_wool,illustrated,
 chipped,4.0.2,block/magenta_wool/soft_magenta_wool,illustrated,
@@ -6472,10 +6472,10 @@ chipped,4.0.2,block/magma_block/trodden_magma_block,illustrated,
 chipped,4.0.2,block/magma_block/unamused_magma_block,illustrated,
 chipped,4.0.2,block/magma_block/vertical_cut_magma_block,illustrated,
 chipped,4.0.2,block/magma_block/vertical_disordered_magma_block_bricks,illustrated,
-chipped,4.0.2,block/magma_block/weathered_magma_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/magma_block/weathered_magma_block,illustrated,
 chipped,4.0.2,block/mangrove_door/barred_mangrove_door_bottom,illustrated,
 chipped,4.0.2,block/mangrove_door/barred_mangrove_door_top,illustrated,
-chipped,4.0.2,block/mangrove_door/beach_mangrove_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mangrove_door/beach_mangrove_door_bottom,illustrated,
 chipped,4.0.2,block/mangrove_door/beach_mangrove_door_top,illustrated,
 chipped,4.0.2,block/mangrove_door/boarded_mangrove_door_bottom,illustrated,
 chipped,4.0.2,block/mangrove_door/boarded_mangrove_door_top,illustrated,
@@ -6488,14 +6488,14 @@ chipped,4.0.2,block/mangrove_door/fortified_mangrove_door_top,illustrated,
 chipped,4.0.2,block/mangrove_door/gated_mangrove_door_bottom,illustrated,
 chipped,4.0.2,block/mangrove_door/gated_mangrove_door_top,illustrated,
 chipped,4.0.2,block/mangrove_door/glass_mangrove_door_bottom,illustrated,
-chipped,4.0.2,block/mangrove_door/glass_mangrove_door_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mangrove_door/glass_mangrove_door_top,illustrated,
 chipped,4.0.2,block/mangrove_door/heavy_mangrove_door_bottom,illustrated,
 chipped,4.0.2,block/mangrove_door/heavy_mangrove_door_top,illustrated,
 chipped,4.0.2,block/mangrove_door/modern_mangrove_door_bottom,illustrated,
 chipped,4.0.2,block/mangrove_door/modern_mangrove_door_top,illustrated,
 chipped,4.0.2,block/mangrove_door/overgrown_mangrove_door_bottom,illustrated,
 chipped,4.0.2,block/mangrove_door/overgrown_mangrove_door_top,illustrated,
-chipped,4.0.2,block/mangrove_door/paneled_mangrove_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mangrove_door/paneled_mangrove_door_bottom,illustrated,
 chipped,4.0.2,block/mangrove_door/paneled_mangrove_door_top,illustrated,
 chipped,4.0.2,block/mangrove_door/paper_mangrove_door_bottom,illustrated,
 chipped,4.0.2,block/mangrove_door/paper_mangrove_door_top,illustrated,
@@ -6507,11 +6507,11 @@ chipped,4.0.2,block/mangrove_door/secret_mangrove_door_bottom,illustrated,
 chipped,4.0.2,block/mangrove_door/secret_mangrove_door_top,illustrated,
 chipped,4.0.2,block/mangrove_door/sliding_mangrove_door_bottom,illustrated,
 chipped,4.0.2,block/mangrove_door/sliding_mangrove_door_top,illustrated,
-chipped,4.0.2,block/mangrove_door/supported_mangrove_door_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/mangrove_door/supported_mangrove_door_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/mangrove_door/tile_windowed_mangrove_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mangrove_door/supported_mangrove_door_bottom,illustrated,
+chipped,4.0.2,block/mangrove_door/supported_mangrove_door_top,illustrated,
+chipped,4.0.2,block/mangrove_door/tile_windowed_mangrove_door_bottom,illustrated,
 chipped,4.0.2,block/mangrove_door/tile_windowed_mangrove_door_top,illustrated,
-chipped,4.0.2,block/mangrove_door/windowed_mangrove_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mangrove_door/windowed_mangrove_door_bottom,illustrated,
 chipped,4.0.2,block/mangrove_door/windowed_mangrove_door_top,illustrated,
 chipped,4.0.2,block/mangrove_log/bundled_mangrove_log,illustrated,
 chipped,4.0.2,block/mangrove_log/bundled_mangrove_log_top,illustrated,
@@ -6538,7 +6538,7 @@ chipped,4.0.2,block/mangrove_log/reinforced_mangrove_log_top,illustrated,
 chipped,4.0.2,block/mangrove_planks/basket_woven_mangrove_planks,illustrated,
 chipped,4.0.2,block/mangrove_planks/boxed_mangrove_planks,illustrated,
 chipped,4.0.2,block/mangrove_planks/brick_bond_mangrove_planks,illustrated,
-chipped,4.0.2,block/mangrove_planks/bricked_mangrove_planks,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mangrove_planks/bricked_mangrove_planks,illustrated,
 chipped,4.0.2,block/mangrove_planks/bricky_mangrove_planks,illustrated,
 chipped,4.0.2,block/mangrove_planks/carved_mangrove_planks,illustrated,
 chipped,4.0.2,block/mangrove_planks/chiseled_mangrove_planks,illustrated,
@@ -6577,7 +6577,7 @@ chipped,4.0.2,block/mangrove_planks/ctm/pegged_mangrove_planks_ctm/0,illustrated
 chipped,4.0.2,block/mangrove_planks/ctm/pegged_mangrove_planks_ctm/1,illustrated,
 chipped,4.0.2,block/mangrove_planks/ctm/pegged_mangrove_planks_ctm/2,illustrated,
 chipped,4.0.2,block/mangrove_planks/ctm/pegged_mangrove_planks_ctm/3,illustrated,
-chipped,4.0.2,block/mangrove_planks/cut_mangrove_planks,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mangrove_planks/cut_mangrove_planks,illustrated,
 chipped,4.0.2,block/mangrove_planks/detailed_mangrove_planks,illustrated,
 chipped,4.0.2,block/mangrove_planks/diagonal_mangrove_planks,illustrated,
 chipped,4.0.2,block/mangrove_planks/diamond_mangrove_planks,illustrated,
@@ -6597,10 +6597,10 @@ chipped,4.0.2,block/mangrove_planks/natural_mangrove_planks,illustrated,
 chipped,4.0.2,block/mangrove_planks/pegged_mangrove_planks,illustrated,
 chipped,4.0.2,block/mangrove_planks/polished_mangrove_planks,illustrated,
 chipped,4.0.2,block/mangrove_planks/railed_mangrove_planks,illustrated,
-chipped,4.0.2,block/mangrove_planks/ringed_mangrove_planks,review,Needs a distinct variant drawing
-chipped,4.0.2,block/mangrove_planks/shelved_mangrove_planks,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mangrove_planks/ringed_mangrove_planks,illustrated,
+chipped,4.0.2,block/mangrove_planks/shelved_mangrove_planks,illustrated,
 chipped,4.0.2,block/mangrove_planks/shifted_mangrove_planks,illustrated,
-chipped,4.0.2,block/mangrove_planks/sided_mangrove_planks,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mangrove_planks/sided_mangrove_planks,illustrated,
 chipped,4.0.2,block/mangrove_planks/slanted_mangrove_planks,illustrated,
 chipped,4.0.2,block/mangrove_planks/smooth_mangrove_planks,illustrated,
 chipped,4.0.2,block/mangrove_planks/stacked_mangrove_planks,illustrated,
@@ -6633,7 +6633,7 @@ chipped,4.0.2,block/mangrove_trapdoor/golden_barred_mangrove_trapdoor,illustrate
 chipped,4.0.2,block/mangrove_trapdoor/heavy_mangrove_trapdoor,illustrated,
 chipped,4.0.2,block/mangrove_trapdoor/iron_barred_mangrove_trapdoor,illustrated,
 chipped,4.0.2,block/mangrove_trapdoor/leafy_mangrove_trapdoor,illustrated,
-chipped,4.0.2,block/mangrove_trapdoor/mangrove_mangrove_trapdoor,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mangrove_trapdoor/mangrove_mangrove_trapdoor,illustrated,
 chipped,4.0.2,block/mangrove_trapdoor/meshed_mangrove_trapdoor,illustrated,
 chipped,4.0.2,block/mangrove_trapdoor/overgrown_mangrove_trapdoor,illustrated,
 chipped,4.0.2,block/mangrove_trapdoor/pointless_mangrove_trapdoor,illustrated,
@@ -6809,7 +6809,7 @@ chipped,4.0.2,block/mossy_cobblestone/trodden_mossy_cobblestone,illustrated,
 chipped,4.0.2,block/mossy_cobblestone/unamused_mossy_cobblestone,illustrated,
 chipped,4.0.2,block/mossy_cobblestone/vertical_cut_mossy_cobblestone,illustrated,
 chipped,4.0.2,block/mossy_cobblestone/vertical_disordered_mossy_cobblestone_bricks,illustrated,
-chipped,4.0.2,block/mossy_cobblestone/weathered_mossy_cobblestone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mossy_cobblestone/weathered_mossy_cobblestone,illustrated,
 chipped,4.0.2,block/mossy_stone_bricks/angry_mossy_stone_bricks,illustrated,
 chipped,4.0.2,block/mossy_stone_bricks/blank_mossy_stone_bricks_carving,illustrated,
 chipped,4.0.2,block/mossy_stone_bricks/bordered_mossy_stone_bricks,illustrated,
@@ -6932,7 +6932,7 @@ chipped,4.0.2,block/mossy_stone_bricks/trodden_mossy_stone_bricks,illustrated,
 chipped,4.0.2,block/mossy_stone_bricks/unamused_mossy_stone_bricks,illustrated,
 chipped,4.0.2,block/mossy_stone_bricks/vertical_cut_mossy_stone_bricks,illustrated,
 chipped,4.0.2,block/mossy_stone_bricks/vertical_disordered_mossy_stone_bricks_bricks,illustrated,
-chipped,4.0.2,block/mossy_stone_bricks/weathered_mossy_stone_bricks,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mossy_stone_bricks/weathered_mossy_stone_bricks,illustrated,
 chipped,4.0.2,block/mud/angled_mud_bricks,illustrated,
 chipped,4.0.2,block/mud/angry_mud,illustrated,
 chipped,4.0.2,block/mud/arrow_mud,illustrated,
@@ -7029,14 +7029,14 @@ chipped,4.0.2,block/mud/fancy_mud,illustrated,
 chipped,4.0.2,block/mud/fancy_mud_pillar,illustrated,
 chipped,4.0.2,block/mud/fine_mud_pillar,illustrated,
 chipped,4.0.2,block/mud/glad_mud,illustrated,
-chipped,4.0.2,block/mud/hard_mud,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mud/hard_mud,illustrated,
 chipped,4.0.2,block/mud/heart_mud,illustrated,
 chipped,4.0.2,block/mud/horned_mud,illustrated,
 chipped,4.0.2,block/mud/inlayed_mud,illustrated,
 chipped,4.0.2,block/mud/keyhole_mud,illustrated,
 chipped,4.0.2,block/mud/large_mud_sigil,illustrated,
 chipped,4.0.2,block/mud/large_tiled_mud,illustrated,
-chipped,4.0.2,block/mud/leaning_mud,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mud/leaning_mud,illustrated,
 chipped,4.0.2,block/mud/loreful_mud,illustrated,
 chipped,4.0.2,block/mud/massive_mud_bricks,illustrated,
 chipped,4.0.2,block/mud/mini_tiled_mud,illustrated,
@@ -7049,7 +7049,7 @@ chipped,4.0.2,block/mud/ornate_mud_pillar,illustrated,
 chipped,4.0.2,block/mud/overlapping_mud_tiles,illustrated,
 chipped,4.0.2,block/mud/pancake_mud,illustrated,
 chipped,4.0.2,block/mud/panelled_mud,illustrated,
-chipped,4.0.2,block/mud/placed_mud,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mud/placed_mud,illustrated,
 chipped,4.0.2,block/mud/polished_mud,illustrated,
 chipped,4.0.2,block/mud/prismal_mud_remnants,illustrated,
 chipped,4.0.2,block/mud/quad_mud,illustrated,
@@ -7061,7 +7061,7 @@ chipped,4.0.2,block/mud/scaly_mud,illustrated,
 chipped,4.0.2,block/mud/sigil_mud,illustrated,
 chipped,4.0.2,block/mud/simple_mud_pillar,illustrated,
 chipped,4.0.2,block/mud/small_mud_bricks,illustrated,
-chipped,4.0.2,block/mud/smooth_mud,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mud/smooth_mud,illustrated,
 chipped,4.0.2,block/mud/smooth_ringed_mud,illustrated,
 chipped,4.0.2,block/mud/smoothed_double_inlayed_mud,illustrated,
 chipped,4.0.2,block/mud/spider_mud_carving,illustrated,
@@ -7175,14 +7175,14 @@ chipped,4.0.2,block/mud_bricks/fancy_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/fancy_mud_bricks_pillar,illustrated,
 chipped,4.0.2,block/mud_bricks/fine_mud_bricks_pillar,illustrated,
 chipped,4.0.2,block/mud_bricks/glad_mud_bricks,illustrated,
-chipped,4.0.2,block/mud_bricks/hard_mud_bricks,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mud_bricks/hard_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/heart_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/horned_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/inlayed_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/keyhole_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/large_mud_bricks_sigil,illustrated,
 chipped,4.0.2,block/mud_bricks/large_tiled_mud_bricks,illustrated,
-chipped,4.0.2,block/mud_bricks/leaning_mud_bricks,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mud_bricks/leaning_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/loreful_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/massive_mud_bricks_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/mini_tiled_mud_bricks,illustrated,
@@ -7195,7 +7195,7 @@ chipped,4.0.2,block/mud_bricks/ornate_mud_bricks_pillar,illustrated,
 chipped,4.0.2,block/mud_bricks/overlapping_mud_bricks_tiles,illustrated,
 chipped,4.0.2,block/mud_bricks/pancake_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/panelled_mud_bricks,illustrated,
-chipped,4.0.2,block/mud_bricks/placed_mud_bricks,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mud_bricks/placed_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/polished_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/prismal_mud_bricks_remnants,illustrated,
 chipped,4.0.2,block/mud_bricks/quad_mud_bricks,illustrated,
@@ -7207,7 +7207,7 @@ chipped,4.0.2,block/mud_bricks/scaly_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/sigil_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/simple_mud_bricks_pillar,illustrated,
 chipped,4.0.2,block/mud_bricks/small_mud_bricks_bricks,illustrated,
-chipped,4.0.2,block/mud_bricks/smooth_mud_bricks,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mud_bricks/smooth_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/smooth_ringed_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/smoothed_double_inlayed_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/spider_mud_bricks_carving,illustrated,
@@ -7353,7 +7353,7 @@ chipped,4.0.2,block/nether_bricks/trodden_nether_bricks,illustrated,
 chipped,4.0.2,block/nether_bricks/unamused_nether_bricks,illustrated,
 chipped,4.0.2,block/nether_bricks/vertical_cut_nether_bricks,illustrated,
 chipped,4.0.2,block/nether_bricks/vertical_disordered_nether_bricks_bricks,illustrated,
-chipped,4.0.2,block/nether_bricks/weathered_nether_bricks,review,Needs a distinct variant drawing
+chipped,4.0.2,block/nether_bricks/weathered_nether_bricks,illustrated,
 chipped,4.0.2,block/nether_sprouts/bolby_nether_sprouts,review,Check interface or custom model layout
 chipped,4.0.2,block/nether_sprouts/bushy_nether_sprouts,review,Check interface or custom model layout
 chipped,4.0.2,block/nether_sprouts/corny_nether_sprouts,review,Check interface or custom model layout
@@ -7394,7 +7394,7 @@ chipped,4.0.2,block/netherite_block/engraved_netherite_block,illustrated,
 chipped,4.0.2,block/netherite_block/layered_netherite_block,illustrated,
 chipped,4.0.2,block/netherite_block/netherite_block_panels,illustrated,
 chipped,4.0.2,block/netherite_block/plated_netherite_block,illustrated,
-chipped,4.0.2,block/netherite_block/polished_netherite_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/netherite_block/polished_netherite_block,illustrated,
 chipped,4.0.2,block/netherite_block/pressed_netherite_block,illustrated,
 chipped,4.0.2,block/netherite_block/reinforced_netherite_block,illustrated,
 chipped,4.0.2,block/netherite_block/sheet_netherite_block,illustrated,
@@ -7521,10 +7521,10 @@ chipped,4.0.2,block/netherrack/trodden_netherrack,illustrated,
 chipped,4.0.2,block/netherrack/unamused_netherrack,illustrated,
 chipped,4.0.2,block/netherrack/vertical_cut_netherrack,illustrated,
 chipped,4.0.2,block/netherrack/vertical_disordered_netherrack_bricks,illustrated,
-chipped,4.0.2,block/netherrack/weathered_netherrack,review,Needs a distinct variant drawing
+chipped,4.0.2,block/netherrack/weathered_netherrack,illustrated,
 chipped,4.0.2,block/oak_door/barred_oak_door_bottom,illustrated,
 chipped,4.0.2,block/oak_door/barred_oak_door_top,illustrated,
-chipped,4.0.2,block/oak_door/beach_oak_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/oak_door/beach_oak_door_bottom,illustrated,
 chipped,4.0.2,block/oak_door/beach_oak_door_top,illustrated,
 chipped,4.0.2,block/oak_door/boarded_oak_door_bottom,illustrated,
 chipped,4.0.2,block/oak_door/boarded_oak_door_top,illustrated,
@@ -7535,18 +7535,18 @@ chipped,4.0.2,block/oak_door/fortified_oak_door_top,illustrated,
 chipped,4.0.2,block/oak_door/gated_oak_door_bottom,illustrated,
 chipped,4.0.2,block/oak_door/gated_oak_door_top,illustrated,
 chipped,4.0.2,block/oak_door/glass_oak_door_bottom,illustrated,
-chipped,4.0.2,block/oak_door/glass_oak_door_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/oak_door/glass_oak_door_top,illustrated,
 chipped,4.0.2,block/oak_door/heavy_oak_door_bottom,illustrated,
 chipped,4.0.2,block/oak_door/heavy_oak_door_top,illustrated,
 chipped,4.0.2,block/oak_door/overgrown_oak_door_bottom,illustrated,
 chipped,4.0.2,block/oak_door/overgrown_oak_door_top,illustrated,
-chipped,4.0.2,block/oak_door/paneled_oak_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/oak_door/paneled_oak_door_bottom,illustrated,
 chipped,4.0.2,block/oak_door/paneled_oak_door_top,illustrated,
 chipped,4.0.2,block/oak_door/paper_oak_door_bottom,illustrated,
 chipped,4.0.2,block/oak_door/paper_oak_door_top,illustrated,
 chipped,4.0.2,block/oak_door/pressed_oak_door_bottom,illustrated,
 chipped,4.0.2,block/oak_door/pressed_oak_door_top,illustrated,
-chipped,4.0.2,block/oak_door/screen_oak_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/oak_door/screen_oak_door_bottom,illustrated,
 chipped,4.0.2,block/oak_door/screen_oak_door_top,illustrated,
 chipped,4.0.2,block/oak_door/secret_oak_door_bottom,illustrated,
 chipped,4.0.2,block/oak_door/secret_oak_door_top,illustrated,
@@ -7556,11 +7556,11 @@ chipped,4.0.2,block/oak_door/sliding_oak_door_bottom,illustrated,
 chipped,4.0.2,block/oak_door/sliding_oak_door_top,illustrated,
 chipped,4.0.2,block/oak_door/supported_oak_door_bottom,illustrated,
 chipped,4.0.2,block/oak_door/supported_oak_door_top,illustrated,
-chipped,4.0.2,block/oak_door/tile_windowed_oak_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/oak_door/tile_windowed_oak_door_bottom,illustrated,
 chipped,4.0.2,block/oak_door/tile_windowed_oak_door_top,illustrated,
 chipped,4.0.2,block/oak_door/tiled_oak_door_bottom,illustrated,
 chipped,4.0.2,block/oak_door/tiled_oak_door_top,illustrated,
-chipped,4.0.2,block/oak_door/windowed_oak_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/oak_door/windowed_oak_door_bottom,illustrated,
 chipped,4.0.2,block/oak_door/windowed_oak_door_top,illustrated,
 chipped,4.0.2,block/oak_leaves/apple_oak_leaves,illustrated,
 chipped,4.0.2,block/oak_leaves/cherry_oak_leaves,illustrated,
@@ -7809,15 +7809,15 @@ chipped,4.0.2,block/obsidian/trodden_obsidian,illustrated,
 chipped,4.0.2,block/obsidian/unamused_obsidian,illustrated,
 chipped,4.0.2,block/obsidian/vertical_cut_obsidian,illustrated,
 chipped,4.0.2,block/obsidian/vertical_disordered_obsidian_bricks,illustrated,
-chipped,4.0.2,block/obsidian/weathered_obsidian,review,Needs a distinct variant drawing
+chipped,4.0.2,block/obsidian/weathered_obsidian,illustrated,
 chipped,4.0.2,block/ochre_froglight/ad_astra_ochre_froglight,illustrated,
-chipped,4.0.2,block/ochre_froglight/ancient_ochre_froglight,review,Needs a distinct variant drawing
-chipped,4.0.2,block/ochre_froglight/barred_ochre_froglight,review,Needs a distinct variant drawing
-chipped,4.0.2,block/ochre_froglight/elemental_ochre_froglight,review,Needs a distinct variant drawing
-chipped,4.0.2,block/ochre_froglight/exposed_ochre_froglight,review,Needs a distinct variant drawing
-chipped,4.0.2,block/ochre_froglight/glass_ochre_froglight,review,Needs a distinct variant drawing
+chipped,4.0.2,block/ochre_froglight/ancient_ochre_froglight,illustrated,
+chipped,4.0.2,block/ochre_froglight/barred_ochre_froglight,illustrated,
+chipped,4.0.2,block/ochre_froglight/elemental_ochre_froglight,illustrated,
+chipped,4.0.2,block/ochre_froglight/exposed_ochre_froglight,illustrated,
+chipped,4.0.2,block/ochre_froglight/glass_ochre_froglight,illustrated,
 chipped,4.0.2,block/ochre_froglight/reinforced_ochre_froglight,illustrated,
-chipped,4.0.2,block/ochre_froglight/round_ochre_froglight,review,Needs a distinct variant drawing
+chipped,4.0.2,block/ochre_froglight/round_ochre_froglight,illustrated,
 chipped,4.0.2,block/orange_concrete/bolted_orange_concrete,illustrated,
 chipped,4.0.2,block/orange_concrete/creeper_orange_concrete,illustrated,
 chipped,4.0.2,block/orange_concrete/ctm/common_textures/0,illustrated,
@@ -7873,7 +7873,7 @@ chipped,4.0.2,block/orange_glazed_terracotta/orange_glazed_terracotta_pillar_top
 chipped,4.0.2,block/orange_glazed_terracotta/orange_glazed_terracotta_smooth_tiles,illustrated,
 chipped,4.0.2,block/orange_glazed_terracotta/orange_glazed_terracotta_tiles,illustrated,
 chipped,4.0.2,block/orange_glazed_terracotta/paved_orange_glazed_terracotta,illustrated,
-chipped,4.0.2,block/orange_glazed_terracotta/shrunken_orange_glazed_terracotta,review,Needs a distinct variant drawing
+chipped,4.0.2,block/orange_glazed_terracotta/shrunken_orange_glazed_terracotta,illustrated,
 chipped,4.0.2,block/orange_glazed_terracotta/starry_orange_glazed_terracotta,illustrated,
 chipped,4.0.2,block/orange_glazed_terracotta/waved_orange_glazed_terracotta,illustrated,
 chipped,4.0.2,block/orange_stained_glass/arched_orange_stained_glass_pillar,illustrated,
@@ -7982,7 +7982,7 @@ chipped,4.0.2,block/orange_wool/harsh_quilted_orange_wool,illustrated,
 chipped,4.0.2,block/orange_wool/knitted_orange_wool,illustrated,
 chipped,4.0.2,block/orange_wool/patched_orange_wool,illustrated,
 chipped,4.0.2,block/orange_wool/rectangle_orange_wool,illustrated,
-chipped,4.0.2,block/orange_wool/rectangle_orange_wool_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/orange_wool/rectangle_orange_wool_ctm,illustrated,
 chipped,4.0.2,block/orange_wool/ribbled_orange_wool,illustrated,
 chipped,4.0.2,block/orange_wool/scaled_orange_wool,illustrated,
 chipped,4.0.2,block/orange_wool/soft_orange_wool,illustrated,
@@ -8113,7 +8113,7 @@ chipped,4.0.2,block/packed_ice/trodden_packed_ice,illustrated,
 chipped,4.0.2,block/packed_ice/unamused_packed_ice,illustrated,
 chipped,4.0.2,block/packed_ice/vertical_cut_packed_ice,illustrated,
 chipped,4.0.2,block/packed_ice/vertical_disordered_packed_ice_bricks,illustrated,
-chipped,4.0.2,block/packed_ice/weathered_packed_ice,review,Needs a distinct variant drawing
+chipped,4.0.2,block/packed_ice/weathered_packed_ice,illustrated,
 chipped,4.0.2,block/packed_mud/angled_packed_mud_bricks,illustrated,
 chipped,4.0.2,block/packed_mud/angry_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/arrow_packed_mud,illustrated,
@@ -8210,14 +8210,14 @@ chipped,4.0.2,block/packed_mud/fancy_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/fancy_packed_mud_pillar,illustrated,
 chipped,4.0.2,block/packed_mud/fine_packed_mud_pillar,illustrated,
 chipped,4.0.2,block/packed_mud/glad_packed_mud,illustrated,
-chipped,4.0.2,block/packed_mud/hard_packed_mud,review,Needs a distinct variant drawing
+chipped,4.0.2,block/packed_mud/hard_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/heart_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/horned_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/inlayed_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/keyhole_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/large_packed_mud_sigil,illustrated,
 chipped,4.0.2,block/packed_mud/large_tiled_packed_mud,illustrated,
-chipped,4.0.2,block/packed_mud/leaning_packed_mud,review,Needs a distinct variant drawing
+chipped,4.0.2,block/packed_mud/leaning_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/loreful_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/massive_packed_mud_bricks,illustrated,
 chipped,4.0.2,block/packed_mud/mini_tiled_packed_mud,illustrated,
@@ -8230,7 +8230,7 @@ chipped,4.0.2,block/packed_mud/packed_mud_pillar_top,illustrated,
 chipped,4.0.2,block/packed_mud/packed_mud_scales,illustrated,
 chipped,4.0.2,block/packed_mud/pancake_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/panelled_packed_mud,illustrated,
-chipped,4.0.2,block/packed_mud/placed_packed_mud,review,Needs a distinct variant drawing
+chipped,4.0.2,block/packed_mud/placed_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/polished_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/prismal_packed_mud_remnants,illustrated,
 chipped,4.0.2,block/packed_mud/quad_packed_mud,illustrated,
@@ -8242,7 +8242,7 @@ chipped,4.0.2,block/packed_mud/scaly_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/sigil_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/simple_packed_mud_pillar,illustrated,
 chipped,4.0.2,block/packed_mud/small_packed_mud_bricks,illustrated,
-chipped,4.0.2,block/packed_mud/smooth_packed_mud,review,Needs a distinct variant drawing
+chipped,4.0.2,block/packed_mud/smooth_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/smooth_ringed_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/smoothed_double_inlayed_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/spider_packed_mud_carving,illustrated,
@@ -8261,13 +8261,13 @@ chipped,4.0.2,block/packed_mud/unamused_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/vertical_cut_packed_mud,illustrated,
 chipped,4.0.2,block/packed_mud/vertical_disordered_packed_mud_bricks,illustrated,
 chipped,4.0.2,block/pearlescent_froglight/ad_astra_pearlescent_froglight,illustrated,
-chipped,4.0.2,block/pearlescent_froglight/ancient_pearlescent_froglight,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pearlescent_froglight/barred_pearlescent_froglight,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pearlescent_froglight/elemental_pearlescent_froglight,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pearlescent_froglight/exposed_pearlescent_froglight,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pearlescent_froglight/glass_pearlescent_froglight,review,Needs a distinct variant drawing
+chipped,4.0.2,block/pearlescent_froglight/ancient_pearlescent_froglight,illustrated,
+chipped,4.0.2,block/pearlescent_froglight/barred_pearlescent_froglight,illustrated,
+chipped,4.0.2,block/pearlescent_froglight/elemental_pearlescent_froglight,illustrated,
+chipped,4.0.2,block/pearlescent_froglight/exposed_pearlescent_froglight,illustrated,
+chipped,4.0.2,block/pearlescent_froglight/glass_pearlescent_froglight,illustrated,
 chipped,4.0.2,block/pearlescent_froglight/reinforced_pearlescent_froglight,illustrated,
-chipped,4.0.2,block/pearlescent_froglight/round_pearlescent_froglight,review,Needs a distinct variant drawing
+chipped,4.0.2,block/pearlescent_froglight/round_pearlescent_froglight,illustrated,
 chipped,4.0.2,block/pink_concrete/bolted_pink_concrete,illustrated,
 chipped,4.0.2,block/pink_concrete/creeper_pink_concrete,illustrated,
 chipped,4.0.2,block/pink_concrete/ctm/common_textures/0,illustrated,
@@ -8323,7 +8323,7 @@ chipped,4.0.2,block/pink_glazed_terracotta/pink_glazed_terracotta_pillar_sides,i
 chipped,4.0.2,block/pink_glazed_terracotta/pink_glazed_terracotta_pillar_top,illustrated,
 chipped,4.0.2,block/pink_glazed_terracotta/pink_glazed_terracotta_smooth_tiles,illustrated,
 chipped,4.0.2,block/pink_glazed_terracotta/pink_glazed_terracotta_tiles,illustrated,
-chipped,4.0.2,block/pink_glazed_terracotta/shrunken_pink_glazed_terracotta,review,Needs a distinct variant drawing
+chipped,4.0.2,block/pink_glazed_terracotta/shrunken_pink_glazed_terracotta,illustrated,
 chipped,4.0.2,block/pink_glazed_terracotta/starry_pink_glazed_terracotta,illustrated,
 chipped,4.0.2,block/pink_glazed_terracotta/waved_pink_glazed_terracotta,illustrated,
 chipped,4.0.2,block/pink_stained_glass/arched_pink_stained_glass_pillar,illustrated,
@@ -8432,7 +8432,7 @@ chipped,4.0.2,block/pink_wool/harsh_quilted_pink_wool,illustrated,
 chipped,4.0.2,block/pink_wool/knitted_pink_wool,illustrated,
 chipped,4.0.2,block/pink_wool/patched_pink_wool,illustrated,
 chipped,4.0.2,block/pink_wool/rectangle_pink_wool,illustrated,
-chipped,4.0.2,block/pink_wool/rectangle_pink_wool_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/pink_wool/rectangle_pink_wool_ctm,illustrated,
 chipped,4.0.2,block/pink_wool/ribbled_pink_wool,illustrated,
 chipped,4.0.2,block/pink_wool/scaled_pink_wool,illustrated,
 chipped,4.0.2,block/pink_wool/soft_pink_wool,illustrated,
@@ -8710,7 +8710,7 @@ chipped,4.0.2,block/prismarine/trodden_prismarine,illustrated,
 chipped,4.0.2,block/prismarine/unamused_prismarine,illustrated,
 chipped,4.0.2,block/prismarine/vertical_cut_prismarine,illustrated,
 chipped,4.0.2,block/prismarine/vertical_disordered_prismarine_bricks,illustrated,
-chipped,4.0.2,block/prismarine/weathered_prismarine,review,Needs a distinct variant drawing
+chipped,4.0.2,block/prismarine/weathered_prismarine,illustrated,
 chipped,4.0.2,block/pumpkin/autumnkin_bottom,illustrated,
 chipped,4.0.2,block/pumpkin/autumnkin_side,illustrated,
 chipped,4.0.2,block/pumpkin/autumnkin_top,illustrated,
@@ -8814,7 +8814,7 @@ chipped,4.0.2,block/purple_glazed_terracotta/purple_glazed_terracotta_pillar_sid
 chipped,4.0.2,block/purple_glazed_terracotta/purple_glazed_terracotta_pillar_top,illustrated,
 chipped,4.0.2,block/purple_glazed_terracotta/purple_glazed_terracotta_smooth_tiles,illustrated,
 chipped,4.0.2,block/purple_glazed_terracotta/purple_glazed_terracotta_tiles,illustrated,
-chipped,4.0.2,block/purple_glazed_terracotta/shrunken_purple_glazed_terracotta,review,Needs a distinct variant drawing
+chipped,4.0.2,block/purple_glazed_terracotta/shrunken_purple_glazed_terracotta,illustrated,
 chipped,4.0.2,block/purple_glazed_terracotta/starry_purple_glazed_terracotta,illustrated,
 chipped,4.0.2,block/purple_glazed_terracotta/waved_purple_glazed_terracotta,illustrated,
 chipped,4.0.2,block/purple_stained_glass/arched_purple_stained_glass_pillar,illustrated,
@@ -8923,7 +8923,7 @@ chipped,4.0.2,block/purple_wool/harsh_quilted_purple_wool,illustrated,
 chipped,4.0.2,block/purple_wool/knitted_purple_wool,illustrated,
 chipped,4.0.2,block/purple_wool/patched_purple_wool,illustrated,
 chipped,4.0.2,block/purple_wool/rectangle_purple_wool,illustrated,
-chipped,4.0.2,block/purple_wool/rectangle_purple_wool_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/purple_wool/rectangle_purple_wool_ctm,illustrated,
 chipped,4.0.2,block/purple_wool/ribbled_purple_wool,illustrated,
 chipped,4.0.2,block/purple_wool/scaled_purple_wool,illustrated,
 chipped,4.0.2,block/purple_wool/soft_purple_wool,illustrated,
@@ -9053,7 +9053,7 @@ chipped,4.0.2,block/purpur_block/trodden_purpur_block,illustrated,
 chipped,4.0.2,block/purpur_block/unamused_purpur_block,illustrated,
 chipped,4.0.2,block/purpur_block/vertical_cut_purpur_block,illustrated,
 chipped,4.0.2,block/purpur_block/vertical_disordered_purpur_block_bricks,illustrated,
-chipped,4.0.2,block/purpur_block/weathered_purpur_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/purpur_block/weathered_purpur_block,illustrated,
 chipped,4.0.2,block/quartz_block/angry_quartz_block,illustrated,
 chipped,4.0.2,block/quartz_block/blank_quartz_block_carving,illustrated,
 chipped,4.0.2,block/quartz_block/bordered_quartz_block,illustrated,
@@ -9171,7 +9171,7 @@ chipped,4.0.2,block/quartz_block/trodden_quartz_block,illustrated,
 chipped,4.0.2,block/quartz_block/unamused_quartz_block,illustrated,
 chipped,4.0.2,block/quartz_block/vertical_cut_quartz_block,illustrated,
 chipped,4.0.2,block/quartz_block/vertical_disordered_quartz_block_bricks,illustrated,
-chipped,4.0.2,block/quartz_block/weathered_quartz_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/quartz_block/weathered_quartz_block,illustrated,
 chipped,4.0.2,block/raw_copper_block/angry_raw_copper_block,illustrated,
 chipped,4.0.2,block/raw_copper_block/blank_raw_copper_block_carving,illustrated,
 chipped,4.0.2,block/raw_copper_block/bordered_raw_copper_block,illustrated,
@@ -9301,7 +9301,7 @@ chipped,4.0.2,block/raw_copper_block/trodden_raw_copper_block,illustrated,
 chipped,4.0.2,block/raw_copper_block/unamused_raw_copper_block,illustrated,
 chipped,4.0.2,block/raw_copper_block/vertical_cut_raw_copper_block,illustrated,
 chipped,4.0.2,block/raw_copper_block/vertical_disordered_raw_copper_block_bricks,illustrated,
-chipped,4.0.2,block/raw_copper_block/weathered_raw_copper_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/raw_copper_block/weathered_raw_copper_block,illustrated,
 chipped,4.0.2,block/raw_gold_block/angry_raw_gold_block,illustrated,
 chipped,4.0.2,block/raw_gold_block/blank_raw_gold_block_carving,illustrated,
 chipped,4.0.2,block/raw_gold_block/bordered_raw_gold_block,illustrated,
@@ -9423,7 +9423,7 @@ chipped,4.0.2,block/raw_gold_block/trodden_raw_gold_block,illustrated,
 chipped,4.0.2,block/raw_gold_block/unamused_raw_gold_block,illustrated,
 chipped,4.0.2,block/raw_gold_block/vertical_cut_raw_gold_block,illustrated,
 chipped,4.0.2,block/raw_gold_block/vertical_disordered_raw_gold_block_bricks,illustrated,
-chipped,4.0.2,block/raw_gold_block/weathered_raw_gold_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/raw_gold_block/weathered_raw_gold_block,illustrated,
 chipped,4.0.2,block/raw_iron_block/angry_raw_iron_block,illustrated,
 chipped,4.0.2,block/raw_iron_block/blank_raw_iron_block_carving,illustrated,
 chipped,4.0.2,block/raw_iron_block/bordered_raw_iron_block,illustrated,
@@ -9545,7 +9545,7 @@ chipped,4.0.2,block/raw_iron_block/trodden_raw_iron_block,illustrated,
 chipped,4.0.2,block/raw_iron_block/unamused_raw_iron_block,illustrated,
 chipped,4.0.2,block/raw_iron_block/vertical_cut_raw_iron_block,illustrated,
 chipped,4.0.2,block/raw_iron_block/vertical_disordered_raw_iron_block_bricks,illustrated,
-chipped,4.0.2,block/raw_iron_block/weathered_raw_iron_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/raw_iron_block/weathered_raw_iron_block,illustrated,
 chipped,4.0.2,block/red_concrete/bolted_red_concrete,illustrated,
 chipped,4.0.2,block/red_concrete/creeper_red_concrete,illustrated,
 chipped,4.0.2,block/red_concrete/ctm/common_textures/0,illustrated,
@@ -9585,7 +9585,7 @@ chipped,4.0.2,block/red_concrete/red_concrete_bricks,illustrated,
 chipped,4.0.2,block/red_concrete/red_concrete_panel,illustrated,
 chipped,4.0.2,block/red_concrete/red_concrete_pillar,illustrated,
 chipped,4.0.2,block/red_concrete/red_concrete_pillarbottom,illustrated,
-chipped,4.0.2,block/red_concrete/red_concrete_pillartop,review,Needs a distinct variant drawing
+chipped,4.0.2,block/red_concrete/red_concrete_pillartop,illustrated,
 chipped,4.0.2,block/red_concrete/red_concrete_tiles,illustrated,
 chipped,4.0.2,block/red_concrete/reinforced_red_concrete,illustrated,
 chipped,4.0.2,block/red_concrete/rusted_red_concrete,illustrated,
@@ -9603,7 +9603,7 @@ chipped,4.0.2,block/red_glazed_terracotta/red_glazed_terracotta_pillar_sides,ill
 chipped,4.0.2,block/red_glazed_terracotta/red_glazed_terracotta_pillar_top,illustrated,
 chipped,4.0.2,block/red_glazed_terracotta/red_glazed_terracotta_smooth_tiles,illustrated,
 chipped,4.0.2,block/red_glazed_terracotta/red_glazed_terracotta_tiles,illustrated,
-chipped,4.0.2,block/red_glazed_terracotta/shrunken_red_glazed_terracotta,review,Needs a distinct variant drawing
+chipped,4.0.2,block/red_glazed_terracotta/shrunken_red_glazed_terracotta,illustrated,
 chipped,4.0.2,block/red_glazed_terracotta/starry_red_glazed_terracotta,illustrated,
 chipped,4.0.2,block/red_glazed_terracotta/waved_red_glazed_terracotta,illustrated,
 chipped,4.0.2,block/red_mushroom/bulbed_red_mushroom,review,Check interface or custom model layout
@@ -9756,7 +9756,7 @@ chipped,4.0.2,block/red_nether_bricks/trodden_red_nether_bricks,illustrated,
 chipped,4.0.2,block/red_nether_bricks/unamused_red_nether_bricks,illustrated,
 chipped,4.0.2,block/red_nether_bricks/vertical_cut_red_nether_bricks,illustrated,
 chipped,4.0.2,block/red_nether_bricks/vertical_disordered_red_nether_bricks_bricks,illustrated,
-chipped,4.0.2,block/red_nether_bricks/weathered_red_nether_bricks,review,Needs a distinct variant drawing
+chipped,4.0.2,block/red_nether_bricks/weathered_red_nether_bricks,illustrated,
 chipped,4.0.2,block/red_sandstone/angry_red_sandstone,illustrated,
 chipped,4.0.2,block/red_sandstone/blank_red_sandstone_carving,illustrated,
 chipped,4.0.2,block/red_sandstone/bordered_red_sandstone,illustrated,
@@ -9878,7 +9878,7 @@ chipped,4.0.2,block/red_sandstone/trodden_red_sandstone,illustrated,
 chipped,4.0.2,block/red_sandstone/unamused_red_sandstone,illustrated,
 chipped,4.0.2,block/red_sandstone/vertical_cut_red_sandstone,illustrated,
 chipped,4.0.2,block/red_sandstone/vertical_disordered_red_sandstone_bricks,illustrated,
-chipped,4.0.2,block/red_sandstone/weathered_red_sandstone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/red_sandstone/weathered_red_sandstone,illustrated,
 chipped,4.0.2,block/red_stained_glass/arched_red_stained_glass_pillar,illustrated,
 chipped,4.0.2,block/red_stained_glass/circular_red_stained_glass,illustrated,
 chipped,4.0.2,block/red_stained_glass/ctm/arched_red_stained_glass_pillar/0,illustrated,
@@ -9985,7 +9985,7 @@ chipped,4.0.2,block/red_wool/harsh_quilted_red_wool,illustrated,
 chipped,4.0.2,block/red_wool/knitted_red_wool,illustrated,
 chipped,4.0.2,block/red_wool/patched_red_wool,illustrated,
 chipped,4.0.2,block/red_wool/rectangle_red_wool,illustrated,
-chipped,4.0.2,block/red_wool/rectangle_red_wool_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/red_wool/rectangle_red_wool_ctm,illustrated,
 chipped,4.0.2,block/red_wool/ribbled_red_wool,illustrated,
 chipped,4.0.2,block/red_wool/scaled_red_wool,illustrated,
 chipped,4.0.2,block/red_wool/soft_red_wool,illustrated,
@@ -10116,53 +10116,53 @@ chipped,4.0.2,block/redstone_block/trodden_redstone_block,illustrated,
 chipped,4.0.2,block/redstone_block/unamused_redstone_block,illustrated,
 chipped,4.0.2,block/redstone_block/vertical_cut_redstone_block,illustrated,
 chipped,4.0.2,block/redstone_block/vertical_disordered_redstone_block_bricks,illustrated,
-chipped,4.0.2,block/redstone_block/weathered_redstone_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/redstone_block/weathered_redstone_block,illustrated,
 chipped,4.0.2,block/redstone_lamp/edged_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/edged_redstone_lamp_on,illustrated,
-chipped,4.0.2,block/redstone_lamp/edged_white_redstone_lamp,review,Needs a distinct variant drawing
+chipped,4.0.2,block/redstone_lamp/edged_white_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/edged_white_redstone_lamp_on,illustrated,
 chipped,4.0.2,block/redstone_lamp/fancy_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/fancy_redstone_lamp_on,illustrated,
-chipped,4.0.2,block/redstone_lamp/fancy_white_redstone_lamp,review,Needs a distinct variant drawing
+chipped,4.0.2,block/redstone_lamp/fancy_white_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/fancy_white_redstone_lamp_on,illustrated,
 chipped,4.0.2,block/redstone_lamp/hived_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/hived_redstone_lamp_on,illustrated,
-chipped,4.0.2,block/redstone_lamp/hived_white_redstone_lamp,review,Needs a distinct variant drawing
+chipped,4.0.2,block/redstone_lamp/hived_white_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/hived_white_redstone_lamp_on,illustrated,
 chipped,4.0.2,block/redstone_lamp/inlayed_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/inlayed_redstone_lamp_on,illustrated,
-chipped,4.0.2,block/redstone_lamp/inlayed_white_redstone_lamp,review,Needs a distinct variant drawing
+chipped,4.0.2,block/redstone_lamp/inlayed_white_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/inlayed_white_redstone_lamp_on,illustrated,
 chipped,4.0.2,block/redstone_lamp/nice_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/nice_redstone_lamp_on,illustrated,
-chipped,4.0.2,block/redstone_lamp/nice_white_redstone_lamp,review,Needs a distinct variant drawing
+chipped,4.0.2,block/redstone_lamp/nice_white_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/nice_white_redstone_lamp_on,illustrated,
 chipped,4.0.2,block/redstone_lamp/ornate_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/ornate_redstone_lamp_on,illustrated,
-chipped,4.0.2,block/redstone_lamp/ornate_white_redstone_lamp,review,Needs a distinct variant drawing
+chipped,4.0.2,block/redstone_lamp/ornate_white_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/ornate_white_redstone_lamp_on,illustrated,
 chipped,4.0.2,block/redstone_lamp/reinforced_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/reinforced_redstone_lamp_on,illustrated,
-chipped,4.0.2,block/redstone_lamp/reinforced_white_redstone_lamp,review,Needs a distinct variant drawing
+chipped,4.0.2,block/redstone_lamp/reinforced_white_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/reinforced_white_redstone_lamp_on,illustrated,
 chipped,4.0.2,block/redstone_lamp/smooth_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/smooth_redstone_lamp_on,illustrated,
-chipped,4.0.2,block/redstone_lamp/smooth_white_redstone_lamp,review,Needs a distinct variant drawing
+chipped,4.0.2,block/redstone_lamp/smooth_white_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/smooth_white_redstone_lamp_on,illustrated,
 chipped,4.0.2,block/redstone_lamp/thick_inlayed_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/thick_inlayed_redstone_lamp_on,illustrated,
-chipped,4.0.2,block/redstone_lamp/thick_white_inlayed_redstone_lamp,review,Needs a distinct variant drawing
+chipped,4.0.2,block/redstone_lamp/thick_white_inlayed_redstone_lamp,illustrated,
 chipped,4.0.2,block/redstone_lamp/thick_white_inlayed_redstone_lamp_on,illustrated,
 chipped,4.0.2,block/redstone_torch/blue_redstone_torch,illustrated,
-chipped,4.0.2,block/redstone_torch/blue_redstone_torch_on,review,Needs a distinct variant drawing
-chipped,4.0.2,block/redstone_torch/crimson_redstone_torch,review,Needs a distinct variant drawing
-chipped,4.0.2,block/redstone_torch/crimson_redstone_torch_on,review,Needs a distinct variant drawing
-chipped,4.0.2,block/redstone_torch/green_redstone_torch,review,Needs a distinct variant drawing
-chipped,4.0.2,block/redstone_torch/green_redstone_torch_on,review,Needs a distinct variant drawing
-chipped,4.0.2,block/redstone_torch/lightstick_redstone_torch,review,Needs a distinct variant drawing
-chipped,4.0.2,block/redstone_torch/lightstick_redstone_torch_on,review,Needs a distinct variant drawing
-chipped,4.0.2,block/redstone_torch/yellow_redstone_torch,review,Needs a distinct variant drawing
-chipped,4.0.2,block/redstone_torch/yellow_redstone_torch_on,review,Needs a distinct variant drawing
+chipped,4.0.2,block/redstone_torch/blue_redstone_torch_on,illustrated,
+chipped,4.0.2,block/redstone_torch/crimson_redstone_torch,illustrated,
+chipped,4.0.2,block/redstone_torch/crimson_redstone_torch_on,illustrated,
+chipped,4.0.2,block/redstone_torch/green_redstone_torch,illustrated,
+chipped,4.0.2,block/redstone_torch/green_redstone_torch_on,illustrated,
+chipped,4.0.2,block/redstone_torch/lightstick_redstone_torch,illustrated,
+chipped,4.0.2,block/redstone_torch/lightstick_redstone_torch_on,illustrated,
+chipped,4.0.2,block/redstone_torch/yellow_redstone_torch,illustrated,
+chipped,4.0.2,block/redstone_torch/yellow_redstone_torch_on,illustrated,
 chipped,4.0.2,block/sand/ash_sand,illustrated,
 chipped,4.0.2,block/sand/coarse_sand,illustrated,
 chipped,4.0.2,block/sand/desert_sand,illustrated,
@@ -10296,41 +10296,41 @@ chipped,4.0.2,block/sandstone/trodden_sandstone,illustrated,
 chipped,4.0.2,block/sandstone/unamused_sandstone,illustrated,
 chipped,4.0.2,block/sandstone/vertical_cut_sandstone,illustrated,
 chipped,4.0.2,block/sandstone/vertical_disordered_sandstone_bricks,illustrated,
-chipped,4.0.2,block/sandstone/weathered_sandstone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/sandstone/weathered_sandstone,illustrated,
 chipped,4.0.2,block/sea_lantern/broken_sea_lantern,illustrated,
-chipped,4.0.2,block/sea_lantern/bulbed_sea_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/sea_lantern/cracked_sea_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,block/sea_lantern/bulbed_sea_lantern,illustrated,
+chipped,4.0.2,block/sea_lantern/cracked_sea_lantern,illustrated,
 chipped,4.0.2,block/sea_lantern/double_inlayed_sea_lantern,illustrated,
 chipped,4.0.2,block/sea_lantern/fancy_sea_lantern,illustrated,
-chipped,4.0.2,block/sea_lantern/framed_sea_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,block/sea_lantern/framed_sea_lantern,illustrated,
 chipped,4.0.2,block/sea_lantern/hived_sea_lantern,illustrated,
-chipped,4.0.2,block/sea_lantern/inlayed_sea_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,block/sea_lantern/inlayed_sea_lantern,illustrated,
 chipped,4.0.2,block/sea_lantern/ornate_sea_lantern,illustrated,
-chipped,4.0.2,block/sea_lantern/polished_sea_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,block/sea_lantern/polished_sea_lantern,illustrated,
 chipped,4.0.2,block/sea_lantern/reinforced_sea_lantern,illustrated,
 chipped,4.0.2,block/sea_lantern/sea_lodestone_side,illustrated,
-chipped,4.0.2,block/sea_lantern/shimmering_sea_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,block/sea_lantern/shimmering_sea_lantern,illustrated,
 chipped,4.0.2,block/sea_lantern/smooth_sea_lantern,illustrated,
-chipped,4.0.2,block/sea_lantern/special_sea_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,block/sea_lantern/special_sea_lantern,illustrated,
 chipped,4.0.2,block/sea_lantern/thick_inlayed_sea_lantern,illustrated,
-chipped,4.0.2,block/sea_lantern/tiled_sea_lantern_pillar,review,Needs a distinct variant drawing
+chipped,4.0.2,block/sea_lantern/tiled_sea_lantern_pillar,illustrated,
 chipped,4.0.2,block/shroomlight/broken_shroomlight,illustrated,
-chipped,4.0.2,block/shroomlight/cracked_shroomlight,review,Needs a distinct variant drawing
+chipped,4.0.2,block/shroomlight/cracked_shroomlight,illustrated,
 chipped,4.0.2,block/shroomlight/double_inlayed_shroomlight,illustrated,
 chipped,4.0.2,block/shroomlight/edged_shroomlight_lantern,illustrated,
 chipped,4.0.2,block/shroomlight/fancy_shroomlight_lantern,illustrated,
-chipped,4.0.2,block/shroomlight/framed_shroomlight_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,block/shroomlight/framed_shroomlight_lantern,illustrated,
 chipped,4.0.2,block/shroomlight/hived_shroomlight,illustrated,
-chipped,4.0.2,block/shroomlight/inlayed_shroomlight,review,Needs a distinct variant drawing
+chipped,4.0.2,block/shroomlight/inlayed_shroomlight,illustrated,
 chipped,4.0.2,block/shroomlight/ornate_shroomlight_lantern,illustrated,
-chipped,4.0.2,block/shroomlight/polished_shroomlight,review,Needs a distinct variant drawing
+chipped,4.0.2,block/shroomlight/polished_shroomlight,illustrated,
 chipped,4.0.2,block/shroomlight/reinforced_shroomlight,illustrated,
-chipped,4.0.2,block/shroomlight/shimmering_shroomlight,review,Needs a distinct variant drawing
-chipped,4.0.2,block/shroomlight/shroomlight_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/shroomlight/shroomlight_lodestone_side,review,Needs a distinct variant drawing
+chipped,4.0.2,block/shroomlight/shimmering_shroomlight,illustrated,
+chipped,4.0.2,block/shroomlight/shroomlight_lantern,illustrated,
+chipped,4.0.2,block/shroomlight/shroomlight_lodestone_side,illustrated,
 chipped,4.0.2,block/shroomlight/smooth_shroomlight,illustrated,
 chipped,4.0.2,block/shroomlight/thick_inlayed_shroomlight,illustrated,
-chipped,4.0.2,block/shroomlight/tiled_shroomlight_pillar,review,Needs a distinct variant drawing
+chipped,4.0.2,block/shroomlight/tiled_shroomlight_pillar,illustrated,
 chipped,4.0.2,block/smooth_stone/angry_smooth_stone,illustrated,
 chipped,4.0.2,block/smooth_stone/blank_smooth_stone_carving,illustrated,
 chipped,4.0.2,block/smooth_stone/bordered_smooth_stone,illustrated,
@@ -10460,7 +10460,7 @@ chipped,4.0.2,block/smooth_stone/trodden_smooth_stone,illustrated,
 chipped,4.0.2,block/smooth_stone/unamused_smooth_stone,illustrated,
 chipped,4.0.2,block/smooth_stone/vertical_cut_smooth_stone,illustrated,
 chipped,4.0.2,block/smooth_stone/vertical_disordered_smooth_stone_bricks,illustrated,
-chipped,4.0.2,block/smooth_stone/weathered_smooth_stone,review,Needs a distinct variant drawing
+chipped,4.0.2,block/smooth_stone/weathered_smooth_stone,illustrated,
 chipped,4.0.2,block/snow_block/angry_snow_block,illustrated,
 chipped,4.0.2,block/snow_block/blank_snow_block_carving,illustrated,
 chipped,4.0.2,block/snow_block/bordered_snow_block,illustrated,
@@ -10582,7 +10582,7 @@ chipped,4.0.2,block/snow_block/trodden_snow_block,illustrated,
 chipped,4.0.2,block/snow_block/unamused_snow_block,illustrated,
 chipped,4.0.2,block/snow_block/vertical_cut_snow_block,illustrated,
 chipped,4.0.2,block/snow_block/vertical_disordered_snow_block_bricks,illustrated,
-chipped,4.0.2,block/snow_block/weathered_snow_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/snow_block/weathered_snow_block,illustrated,
 chipped,4.0.2,block/soul_lantern/blue_paper_soul_lantern,review,Check animation timing or UVs
 chipped,4.0.2,block/soul_lantern/blue_tube_soul_lantern,review,Check animation timing or UVs
 chipped,4.0.2,block/soul_lantern/checkered_iron_soul_lantern,review,Check animation timing or UVs
@@ -10624,7 +10624,7 @@ chipped,4.0.2,block/sponge/smooth_sponge,illustrated,
 chipped,4.0.2,block/sponge/soft_sponge,illustrated,
 chipped,4.0.2,block/spruce_door/barred_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/barred_spruce_door_top,illustrated,
-chipped,4.0.2,block/spruce_door/beach_spruce_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/spruce_door/beach_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/beach_spruce_door_top,illustrated,
 chipped,4.0.2,block/spruce_door/dual_paneled_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/dual_paneled_spruce_door_top,illustrated,
@@ -10633,20 +10633,20 @@ chipped,4.0.2,block/spruce_door/fortified_spruce_door_top,illustrated,
 chipped,4.0.2,block/spruce_door/gated_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/gated_spruce_door_top,illustrated,
 chipped,4.0.2,block/spruce_door/glass_spruce_door_bottom,illustrated,
-chipped,4.0.2,block/spruce_door/glass_spruce_door_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/spruce_door/glass_spruce_door_top,illustrated,
 chipped,4.0.2,block/spruce_door/heavy_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/heavy_spruce_door_top,illustrated,
 chipped,4.0.2,block/spruce_door/modern_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/modern_spruce_door_top,illustrated,
 chipped,4.0.2,block/spruce_door/overgrown_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/overgrown_spruce_door_top,illustrated,
-chipped,4.0.2,block/spruce_door/paneled_spruce_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/spruce_door/paneled_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/paneled_spruce_door_top,illustrated,
 chipped,4.0.2,block/spruce_door/paper_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/paper_spruce_door_top,illustrated,
 chipped,4.0.2,block/spruce_door/pressed_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/pressed_spruce_door_top,illustrated,
-chipped,4.0.2,block/spruce_door/screen_spruce_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/spruce_door/screen_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/screen_spruce_door_top,illustrated,
 chipped,4.0.2,block/spruce_door/secret_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/secret_spruce_door_top,illustrated,
@@ -10656,11 +10656,11 @@ chipped,4.0.2,block/spruce_door/sliding_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/sliding_spruce_door_top,illustrated,
 chipped,4.0.2,block/spruce_door/supported_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/supported_spruce_door_top,illustrated,
-chipped,4.0.2,block/spruce_door/tile_windowed_spruce_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/spruce_door/tile_windowed_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/tile_windowed_spruce_door_top,illustrated,
 chipped,4.0.2,block/spruce_door/tiled_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/tiled_spruce_door_top,illustrated,
-chipped,4.0.2,block/spruce_door/windowed_spruce_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/spruce_door/windowed_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/windowed_spruce_door_top,illustrated,
 chipped,4.0.2,block/spruce_leaves/apple_spruce_leaves,illustrated,
 chipped,4.0.2,block/spruce_leaves/cherry_spruce_leaves,illustrated,
@@ -11096,8 +11096,8 @@ chipped,4.0.2,block/stripped_jungle_log/knotted_stripped_jungle_log_top,illustra
 chipped,4.0.2,block/stripped_jungle_log/l_sign_stripped_jungle_log,illustrated,
 chipped,4.0.2,block/stripped_jungle_log/l_sign_stripped_jungle_log_top,illustrated,
 chipped,4.0.2,block/stripped_jungle_log/layered_stripped_jungle_log,illustrated,
-chipped,4.0.2,block/stripped_jungle_log/layered_stripped_jungle_log_17,review,Needs a distinct variant drawing
-chipped,4.0.2,block/stripped_jungle_log/layered_stripped_jungle_log_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/stripped_jungle_log/layered_stripped_jungle_log_17,illustrated,
+chipped,4.0.2,block/stripped_jungle_log/layered_stripped_jungle_log_top,illustrated,
 chipped,4.0.2,block/stripped_jungle_log/lumpy_stripped_jungle_log,illustrated,
 chipped,4.0.2,block/stripped_jungle_log/lumpy_stripped_jungle_log_top,illustrated,
 chipped,4.0.2,block/stripped_jungle_log/m_sign_stripped_jungle_log,illustrated,
@@ -11302,14 +11302,14 @@ chipped,4.0.2,block/terracotta/terracotta_tile,illustrated,
 chipped,4.0.2,block/terracotta/terracotta_tiles,illustrated,
 chipped,4.0.2,block/terracotta/triangular_terracotta,illustrated,
 chipped,4.0.2,block/torch/acacia_torch,illustrated,
-chipped,4.0.2,block/torch/birch_torch,review,Needs a distinct variant drawing
-chipped,4.0.2,block/torch/crimson_torch,review,Needs a distinct variant drawing
-chipped,4.0.2,block/torch/dark_oak_torch,review,Needs a distinct variant drawing
-chipped,4.0.2,block/torch/glow_torch,review,Needs a distinct variant drawing
-chipped,4.0.2,block/torch/iron_torch,review,Needs a distinct variant drawing
-chipped,4.0.2,block/torch/jungle_torch,review,Needs a distinct variant drawing
-chipped,4.0.2,block/torch/spruce_torch,review,Needs a distinct variant drawing
-chipped,4.0.2,block/torch/warped_torch,review,Needs a distinct variant drawing
+chipped,4.0.2,block/torch/birch_torch,illustrated,
+chipped,4.0.2,block/torch/crimson_torch,illustrated,
+chipped,4.0.2,block/torch/dark_oak_torch,illustrated,
+chipped,4.0.2,block/torch/glow_torch,illustrated,
+chipped,4.0.2,block/torch/iron_torch,illustrated,
+chipped,4.0.2,block/torch/jungle_torch,illustrated,
+chipped,4.0.2,block/torch/spruce_torch,illustrated,
+chipped,4.0.2,block/torch/warped_torch,illustrated,
 chipped,4.0.2,block/tuff/angry_tuff,illustrated,
 chipped,4.0.2,block/tuff/blank_tuff_carving,illustrated,
 chipped,4.0.2,block/tuff/bordered_tuff,illustrated,
@@ -11431,15 +11431,15 @@ chipped,4.0.2,block/tuff/tuff_scales,illustrated,
 chipped,4.0.2,block/tuff/unamused_tuff,illustrated,
 chipped,4.0.2,block/tuff/vertical_cut_tuff,illustrated,
 chipped,4.0.2,block/tuff/vertical_disordered_tuff_bricks,illustrated,
-chipped,4.0.2,block/tuff/weathered_tuff,review,Needs a distinct variant drawing
+chipped,4.0.2,block/tuff/weathered_tuff,illustrated,
 chipped,4.0.2,block/verdant_froglight/ad_astra_verdant_froglight,illustrated,
-chipped,4.0.2,block/verdant_froglight/ancient_verdant_froglight,review,Needs a distinct variant drawing
-chipped,4.0.2,block/verdant_froglight/barred_verdant_froglight,review,Needs a distinct variant drawing
-chipped,4.0.2,block/verdant_froglight/elemental_verdant_froglight,review,Needs a distinct variant drawing
-chipped,4.0.2,block/verdant_froglight/exposed_verdant_froglight,review,Needs a distinct variant drawing
-chipped,4.0.2,block/verdant_froglight/glass_verdant_froglight,review,Needs a distinct variant drawing
+chipped,4.0.2,block/verdant_froglight/ancient_verdant_froglight,illustrated,
+chipped,4.0.2,block/verdant_froglight/barred_verdant_froglight,illustrated,
+chipped,4.0.2,block/verdant_froglight/elemental_verdant_froglight,illustrated,
+chipped,4.0.2,block/verdant_froglight/exposed_verdant_froglight,illustrated,
+chipped,4.0.2,block/verdant_froglight/glass_verdant_froglight,illustrated,
 chipped,4.0.2,block/verdant_froglight/reinforced_verdant_froglight,illustrated,
-chipped,4.0.2,block/verdant_froglight/round_verdant_froglight,review,Needs a distinct variant drawing
+chipped,4.0.2,block/verdant_froglight/round_verdant_froglight,illustrated,
 chipped,4.0.2,block/vine/droopy_vine,illustrated,
 chipped,4.0.2,block/vine/flowery_vine,illustrated,
 chipped,4.0.2,block/vine/ivy_vine,illustrated,
@@ -11453,7 +11453,7 @@ chipped,4.0.2,block/vine/thin_vine,illustrated,
 chipped,4.0.2,block/vine/warped_vine,illustrated,
 chipped,4.0.2,block/warped_door/barred_warped_door_bottom,illustrated,
 chipped,4.0.2,block/warped_door/barred_warped_door_top,illustrated,
-chipped,4.0.2,block/warped_door/beach_warped_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/warped_door/beach_warped_door_bottom,illustrated,
 chipped,4.0.2,block/warped_door/beach_warped_door_top,illustrated,
 chipped,4.0.2,block/warped_door/boarded_warped_door_bottom,illustrated,
 chipped,4.0.2,block/warped_door/boarded_warped_door_top,illustrated,
@@ -11464,18 +11464,18 @@ chipped,4.0.2,block/warped_door/fortified_warped_door_top,illustrated,
 chipped,4.0.2,block/warped_door/gated_warped_door_bottom,illustrated,
 chipped,4.0.2,block/warped_door/gated_warped_door_top,illustrated,
 chipped,4.0.2,block/warped_door/glass_warped_door_bottom,illustrated,
-chipped,4.0.2,block/warped_door/glass_warped_door_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/warped_door/glass_warped_door_top,illustrated,
 chipped,4.0.2,block/warped_door/heavy_warped_door_bottom,illustrated,
 chipped,4.0.2,block/warped_door/heavy_warped_door_top,illustrated,
 chipped,4.0.2,block/warped_door/modern_warped_door_bottom,illustrated,
 chipped,4.0.2,block/warped_door/modern_warped_door_top,illustrated,
-chipped,4.0.2,block/warped_door/paneled_warped_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/warped_door/paneled_warped_door_bottom,illustrated,
 chipped,4.0.2,block/warped_door/paneled_warped_door_top,illustrated,
 chipped,4.0.2,block/warped_door/paper_warped_door_bottom,illustrated,
 chipped,4.0.2,block/warped_door/paper_warped_door_top,illustrated,
 chipped,4.0.2,block/warped_door/pressed_warped_door_bottom,illustrated,
 chipped,4.0.2,block/warped_door/pressed_warped_door_top,illustrated,
-chipped,4.0.2,block/warped_door/screen_warped_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/warped_door/screen_warped_door_bottom,illustrated,
 chipped,4.0.2,block/warped_door/screen_warped_door_top,illustrated,
 chipped,4.0.2,block/warped_door/secret_warped_door_bottom,illustrated,
 chipped,4.0.2,block/warped_door/secret_warped_door_top,illustrated,
@@ -11485,11 +11485,11 @@ chipped,4.0.2,block/warped_door/sliding_warped_door_botto,illustrated,
 chipped,4.0.2,block/warped_door/sliding_warped_door_top,illustrated,
 chipped,4.0.2,block/warped_door/supported_warped_door_bottom,illustrated,
 chipped,4.0.2,block/warped_door/supported_warped_door_top,illustrated,
-chipped,4.0.2,block/warped_door/tile_windowed_warped_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/warped_door/tile_windowed_warped_door_bottom,illustrated,
 chipped,4.0.2,block/warped_door/tile_windowed_warped_door_top,illustrated,
 chipped,4.0.2,block/warped_door/tiled_warped_door_bottom,illustrated,
 chipped,4.0.2,block/warped_door/tiled_warped_door_top,illustrated,
-chipped,4.0.2,block/warped_door/windowed_warped_door_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/warped_door/windowed_warped_door_bottom,illustrated,
 chipped,4.0.2,block/warped_door/windowed_warped_door_top,illustrated,
 chipped,4.0.2,block/warped_fungus/bulbed_warped_fungus,review,Check interface or custom model layout
 chipped,4.0.2,block/warped_fungus/button_warped_fungus,review,Check interface or custom model layout
@@ -11573,7 +11573,7 @@ chipped,4.0.2,block/warped_planks/warped_planks_mosaic,illustrated,
 chipped,4.0.2,block/warped_planks/warped_planks_panel,illustrated,
 chipped,4.0.2,block/warped_planks/warped_planks_shavings,illustrated,
 chipped,4.0.2,block/warped_planks/whirlwind_warped_planks,illustrated,
-chipped,4.0.2,block/warped_planks/whirlwind_warped_planks_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/warped_planks/whirlwind_warped_planks_ctm,illustrated,
 chipped,4.0.2,block/warped_planks/wickered_warped_planks,illustrated,
 chipped,4.0.2,block/warped_roots/bloomed_warped_roots,review,Check interface or custom model layout
 chipped,4.0.2,block/warped_roots/flowering_warped_roots,review,Check interface or custom model layout
@@ -11600,11 +11600,11 @@ chipped,4.0.2,block/warped_stem/nailed_warped_stem_top,illustrated,
 chipped,4.0.2,block/warped_stem/planked_warped_stem,illustrated,
 chipped,4.0.2,block/warped_stem/planked_warped_stem_top,illustrated,
 chipped,4.0.2,block/warped_stem/rotted_warped_stem,illustrated,
-chipped,4.0.2,block/warped_stem/rotted_warped_stem_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/warped_stem/rotted_warped_stem_top,illustrated,
 chipped,4.0.2,block/warped_stem/shrooming_warped_stem,illustrated,
 chipped,4.0.2,block/warped_stem/shrooming_warped_stem_top,illustrated,
-chipped,4.0.2,block/warped_stem/smooth_warped_stem,review,Needs a distinct variant drawing
-chipped,4.0.2,block/warped_stem/smooth_warped_stem_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/warped_stem/smooth_warped_stem,illustrated,
+chipped,4.0.2,block/warped_stem/smooth_warped_stem_top,illustrated,
 chipped,4.0.2,block/warped_trapdoor/airy_warped_trapdoor,illustrated,
 chipped,4.0.2,block/warped_trapdoor/barred_warped_trapdoor,illustrated,
 chipped,4.0.2,block/warped_trapdoor/checkered_warped_trapdoor,illustrated,
@@ -11624,7 +11624,7 @@ chipped,4.0.2,block/warped_trapdoor/solid_warped_trapdoor,illustrated,
 chipped,4.0.2,block/warped_trapdoor/suspicious_warped_trapdoor,illustrated,
 chipped,4.0.2,block/warped_trapdoor/twisted_warped_trapdoor,illustrated,
 chipped,4.0.2,block/warped_trapdoor/vined_warped_trapdoor,illustrated,
-chipped,4.0.2,block/warped_trapdoor/warped_warped_trapdoor,review,Needs a distinct variant drawing
+chipped,4.0.2,block/warped_trapdoor/warped_warped_trapdoor,illustrated,
 chipped,4.0.2,block/warped_trapdoor/warted_warped_trapdoor,illustrated,
 chipped,4.0.2,block/warped_trapdoor/windowed_warped_trapdoor,illustrated,
 chipped,4.0.2,block/warped_trapdoor/woven_warped_trapdoor,illustrated,
@@ -11737,7 +11737,7 @@ chipped,4.0.2,block/white_glazed_terracotta/decorated_white_glazed_terracotta,il
 chipped,4.0.2,block/white_glazed_terracotta/hexagonical_white_glazed_terracotta,illustrated,
 chipped,4.0.2,block/white_glazed_terracotta/minimized_white_glazed_terracotta,illustrated,
 chipped,4.0.2,block/white_glazed_terracotta/paved_white_glazed_terracotta,illustrated,
-chipped,4.0.2,block/white_glazed_terracotta/shrunken_white_glazed_terracotta,review,Needs a distinct variant drawing
+chipped,4.0.2,block/white_glazed_terracotta/shrunken_white_glazed_terracotta,illustrated,
 chipped,4.0.2,block/white_glazed_terracotta/starry_white_glazed_terracotta,illustrated,
 chipped,4.0.2,block/white_glazed_terracotta/waved_white_glazed_terracotta,illustrated,
 chipped,4.0.2,block/white_glazed_terracotta/white_glazed_terracotta_pillar_sides,illustrated,
@@ -11850,7 +11850,7 @@ chipped,4.0.2,block/white_wool/harsh_quilted_white_wool,illustrated,
 chipped,4.0.2,block/white_wool/knitted_white_wool,illustrated,
 chipped,4.0.2,block/white_wool/patched_white_wool,illustrated,
 chipped,4.0.2,block/white_wool/rectangle_white_wool,illustrated,
-chipped,4.0.2,block/white_wool/rectangle_white_wool_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/white_wool/rectangle_white_wool_ctm,illustrated,
 chipped,4.0.2,block/white_wool/ribbled_white_wool,illustrated,
 chipped,4.0.2,block/white_wool/scaled_white_wool,illustrated,
 chipped,4.0.2,block/white_wool/soft_white_wool,illustrated,
@@ -11918,7 +11918,7 @@ chipped,4.0.2,block/yellow_glazed_terracotta/decorated_yellow_glazed_terracotta,
 chipped,4.0.2,block/yellow_glazed_terracotta/hexagonical_yellow_glazed_terracotta,illustrated,
 chipped,4.0.2,block/yellow_glazed_terracotta/minimized_yellow_glazed_terracotta,illustrated,
 chipped,4.0.2,block/yellow_glazed_terracotta/paved_yellow_glazed_terracotta,illustrated,
-chipped,4.0.2,block/yellow_glazed_terracotta/shrunken_yellow_glazed_terracotta,review,Needs a distinct variant drawing
+chipped,4.0.2,block/yellow_glazed_terracotta/shrunken_yellow_glazed_terracotta,illustrated,
 chipped,4.0.2,block/yellow_glazed_terracotta/starry_yellow_glazed_terracotta,illustrated,
 chipped,4.0.2,block/yellow_glazed_terracotta/waved_yellow_glazed_terracotta,illustrated,
 chipped,4.0.2,block/yellow_glazed_terracotta/yellow_glazed_terracotta_pillar_sides,illustrated,
@@ -12029,7 +12029,7 @@ chipped,4.0.2,block/yellow_wool/harsh_quilted_yellow_wool,illustrated,
 chipped,4.0.2,block/yellow_wool/knitted_yellow_wool,illustrated,
 chipped,4.0.2,block/yellow_wool/patched_yellow_wool,illustrated,
 chipped,4.0.2,block/yellow_wool/rectangle_yellow_wool,illustrated,
-chipped,4.0.2,block/yellow_wool/rectangle_yellow_wool_ctm,review,Needs a distinct variant drawing
+chipped,4.0.2,block/yellow_wool/rectangle_yellow_wool_ctm,illustrated,
 chipped,4.0.2,block/yellow_wool/ribbled_yellow_wool,illustrated,
 chipped,4.0.2,block/yellow_wool/scaled_yellow_wool,illustrated,
 chipped,4.0.2,block/yellow_wool/soft_yellow_wool,illustrated,
@@ -12195,17 +12195,17 @@ chipped,4.0.2,item/jungle_door/tiled_jungle_door,illustrated,
 chipped,4.0.2,item/jungle_door/windowed_jungle_door,illustrated,
 chipped,4.0.2,item/lantern/blue_paper_lantern,illustrated,
 chipped,4.0.2,item/lantern/burning_coal_lantern,illustrated,
-chipped,4.0.2,item/lantern/checkered_iron_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,item/lantern/dark_blue_paper_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,item/lantern/ender_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,item/lantern/checkered_iron_lantern,illustrated,
+chipped,4.0.2,item/lantern/dark_blue_paper_lantern,illustrated,
+chipped,4.0.2,item/lantern/ender_lantern,illustrated,
 chipped,4.0.2,item/lantern/green_paper_lantern,illustrated,
-chipped,4.0.2,item/lantern/iron_bowl_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,item/lantern/iron_bowl_lantern,illustrated,
 chipped,4.0.2,item/lantern/purple_paper_lantern,illustrated,
 chipped,4.0.2,item/lantern/red_paper_lantern,illustrated,
-chipped,4.0.2,item/lantern/small_green_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,item/lantern/small_green_lantern,illustrated,
 chipped,4.0.2,item/lantern/white_paper_lantern,illustrated,
-chipped,4.0.2,item/lantern/wooden_cage_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,item/lantern/wrought_iron_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,item/lantern/wooden_cage_lantern,illustrated,
+chipped,4.0.2,item/lantern/wrought_iron_lantern,illustrated,
 chipped,4.0.2,item/lantern/yellow_tube_lantern,illustrated,
 chipped,4.0.2,item/mangrove_door/barred_mangrove_door,illustrated,
 chipped,4.0.2,item/mangrove_door/beach_mangrove_door,illustrated,
@@ -12224,7 +12224,7 @@ chipped,4.0.2,item/mangrove_door/pressed_mangrove_door,illustrated,
 chipped,4.0.2,item/mangrove_door/reinforced_mangrove_door,illustrated,
 chipped,4.0.2,item/mangrove_door/secret_mangrove_door,illustrated,
 chipped,4.0.2,item/mangrove_door/sliding_mangrove_door,illustrated,
-chipped,4.0.2,item/mangrove_door/supported_mangrove_door,review,Needs a distinct variant drawing
+chipped,4.0.2,item/mangrove_door/supported_mangrove_door,illustrated,
 chipped,4.0.2,item/mangrove_door/tile_windowed_mangrove_door,illustrated,
 chipped,4.0.2,item/mangrove_door/windowed_mangrove_door,illustrated,
 chipped,4.0.2,item/multimeter,illustrated,
@@ -12251,15 +12251,15 @@ chipped,4.0.2,item/oak_door/tiled_oak_door,illustrated,
 chipped,4.0.2,item/oak_door/windowed_oak_door,illustrated,
 chipped,4.0.2,item/saw,illustrated,
 chipped,4.0.2,item/soul_lantern/blue_paper_soul_lantern,illustrated,
-chipped,4.0.2,item/soul_lantern/blue_tube_soul_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,item/soul_lantern/blue_tube_soul_lantern,illustrated,
 chipped,4.0.2,item/soul_lantern/checkered_iron_soul_lantern,illustrated,
-chipped,4.0.2,item/soul_lantern/golden_paper_soul_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,item/soul_lantern/golden_paper_soul_lantern,illustrated,
 chipped,4.0.2,item/soul_lantern/gray_paper_soul_lantern,illustrated,
-chipped,4.0.2,item/soul_lantern/iron_bowl_soul_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,item/soul_lantern/iron_bowl_soul_lantern,illustrated,
 chipped,4.0.2,item/soul_lantern/lime_paper_soul_lantern,illustrated,
 chipped,4.0.2,item/soul_lantern/orange_paper_soul_lantern,illustrated,
 chipped,4.0.2,item/soul_lantern/small_red_soul_lantern,illustrated,
-chipped,4.0.2,item/soul_lantern/wooden_cage_soul_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,item/soul_lantern/wooden_cage_soul_lantern,illustrated,
 chipped,4.0.2,item/soul_lantern/yellow_paper_soul_lantern,illustrated,
 chipped,4.0.2,item/special_lantern/big_lantern,review,Check interface or custom model layout
 chipped,4.0.2,item/special_lantern/donut_lantern,review,Check interface or custom model layout

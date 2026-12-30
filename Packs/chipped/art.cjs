@@ -2,6 +2,8 @@
 module.exports=kit=>{
  const f=require('../../Workshop/fabric.cjs')(kit)
  const draw={}
+ const craft=require("./craft.cjs")(f)
+ const fixtures=new Set(require("./craft.json"))
  const harvest=require("./harvest.cjs")(f)
  const crops=new Set(require("./harvest.json"))
  const joinery=require('./joinery.cjs')(f)
@@ -256,6 +258,7 @@ module.exports=kit=>{
   if(crops.has(key))return harvest(material,name)
   const render=draw[material]
   if(!render)throw Error(key)
-  return render(material,style,side,type==='item',name)
+  const base=render(material,style,side,type==="item",name)
+  return fixtures.has(key)?craft(material,name,type==="item",base):base
  }
 }
