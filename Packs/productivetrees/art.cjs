@@ -5,17 +5,22 @@ module.exports=kit=>{
  const {l,h,q,b,s,a,j,w,y,d}=f.c
  const woods=require('./wood.json')
  const fruit=require('./fruit.cjs')(f)
- const blade=paint(l,[
+ const foliage=require('./foliage.json')
+ const leaflet=palette=>paint(palette,[
   [3,'M0 0L-17 -20 -13 -43 0 -60 14 -42 16 -19Z',3],
   [2,'M0 -2V-55L13 -41 14 -20 9 -14 3 -29Z'],[4,'M-4 -48L-11 -26 -6 -15 -14 -21 -11 -41Z'],
   [1,'M0 0L-2 -32 -9 -42 -2 -37 0 -52 2 -27 11 -36 1 -21Z']
  ])
+ const blade=leaflet(l)
  const canopy=(name,seed)=>{
+  // The fruit model draws the same leaf sprite without tint. Keep neutral masks for vanilla species.
+  const color=foliage[name]
+  const shape=color?leaflet(ramp(color)):neutral(blade)
   const narrow=/pine|cypress|fir|spruce|hemlock|larch/.test(name)
-  const leaf=group('scale('+(narrow?.48:.85+seed%8*.065)+' 1)',blade)
+  const leaf=group('scale('+(narrow?.48:.85+seed%8*.065)+' 1)',shape)
   const sprig=spin(narrow?9:5,at(64,65,leaf,1))
-  return neutral(at(-32,-32,repeat(16,i=>at(i%4*128/3,Math.floor(i/4)*128/3,
-   rot(((i%4%3+Math.floor(i/4)%3*3)*71+seed)%360,sprig,64),.5))))
+  return at(-32,-32,repeat(16,i=>at(i%4*128/3,Math.floor(i/4)*128/3,
+   rot(((i%4%3+Math.floor(i/4)%3*3)*71+seed)%360,sprig,64),.5)))
  }
  const sapling=name=>{
   const shift=name.startsWith('bush')?23:0
