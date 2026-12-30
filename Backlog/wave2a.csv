@@ -1,0 +1,198 @@
+namespace,version,path,treatment,note
+coasterssimulatedextratypes,1.2.0,block/track/bm_steel_center_beam,illustrated,
+coasterssimulatedextratypes,1.2.0,block/track/bm_steel_rail,illustrated,
+coasterssimulatedextratypes,1.2.0,block/track/bobseld_track_s,review,Check mesh UV layout
+coasterssimulatedextratypes,1.2.0,block/track/bobsled_track,review,Check mesh UV layout
+coasterssimulatedextratypes,1.2.0,block/track/standard_track_dyed,illustrated,
+coasterssimulatedextratypes,1.2.0,block/track/standard_track_dyed - Copy,native,Empty or diagnostic resource
+coasterssimulatedextratypes,1.2.0,block/track/standard_track_dyed_s,illustrated,
+coasterssimulatedextratypes,1.2.0,block/track/track_netting,illustrated,
+coasterssimulatedextratypes,1.2.0,block/track/white_planks,illustrated,
+coasterssimulatedextratypes,1.2.0,item/anchor_style_tool,illustrated,
+coasterssimulatedextratypes,1.2.0,item/coaster_style_tool,illustrated,
+coasterssimulatedextratypes,1.2.0,item/color1,native,"Technical data, mask or font"
+coasterssimulatedextratypes,1.2.0,item/color2,native,"Technical data, mask or font"
+coasterssimulatedextratypes,1.2.0,item/color_invisible,native,"Technical data, mask or font"
+coasterssimulatedextratypes,1.2.0,item/track_color1,native,"Technical data, mask or font"
+coasterssimulatedextratypes,1.2.0,item/track_color2,native,"Technical data, mask or font"
+coasterssimulatedextratypes,1.2.0,item/track_color3,native,"Technical data, mask or font"
+coasterssimulatedextratypes,1.2.0,item/track_color4,native,"Technical data, mask or font"
+constructionstick,1.5.0,item/copper_stick,illustrated,
+constructionstick,1.5.0,item/diamond_stick,illustrated,
+constructionstick,1.5.0,item/iron_stick,illustrated,
+constructionstick,1.5.0,item/netherite_stick,illustrated,
+constructionstick,1.5.0,item/overlay_angel,illustrated,
+constructionstick,1.5.0,item/overlay_battery,illustrated,
+constructionstick,1.5.0,item/overlay_destruction,illustrated,
+constructionstick,1.5.0,item/template_angel,illustrated,
+constructionstick,1.5.0,item/template_battery,illustrated,
+constructionstick,1.5.0,item/template_destruction,illustrated,
+constructionstick,1.5.0,item/template_replacement,illustrated,
+constructionstick,1.5.0,item/template_unbreakable,illustrated,
+constructionstick,1.5.0,item/wooden_stick,illustrated,
+create_abyss,unknown,block/burning_sand,illustrated,
+create_abyss,unknown,block/burning_wood_side,illustrated,
+create_abyss,unknown,block/burning_wood_top,illustrated,
+create_abyss,unknown,block/creepvine_seed,illustrated,
+create_abyss,unknown,block/crown_stone,illustrated,
+create_abyss,unknown,block/geothermal/foam_rock,review,Check original sprite metadata and geometry
+create_abyss,unknown,block/geothermal/geothermal_deepslate,review,Check original sprite metadata and geometry
+create_abyss,unknown,block/geothermal/geothermal_vent,review,Check original sprite metadata and geometry
+create_abyss,unknown,block/magma,review,Check original sprite metadata and geometry
+create_abyss,unknown,block/magma_glow,review,Check original sprite metadata and geometry
+create_abyss,unknown,block/volcanic_vent,review,Check original sprite metadata and geometry
+create_abyss,unknown,entity/abyssal_cuttlefish,review,Check mesh UV layout
+create_abyss,unknown,entity/abyssal_cuttlefish_glowing,review,Check mesh UV layout
+create_abyss,unknown,entity/amphistium,review,Check mesh UV layout
+create_abyss,unknown,entity/amphistium_glowing,review,Check mesh UV layout
+create_abyss,unknown,entity/cookiecutter_shark_texture,review,Check mesh UV layout
+create_abyss,unknown,entity/giant_isopod,review,Check mesh UV layout
+create_abyss,unknown,entity/magmatic_snail,review,Check mesh UV layout
+create_abyss,unknown,entity/pelican_eel,review,Check mesh UV layout
+create_abyss,unknown,gui/pda,review,Check GUI sheet offsets and states
+create_abyss,unknown,item/music_disc_seafoam,illustrated,
+create_abyss,unknown,item/music_disc_snells_window,illustrated,
+create_aquatic_ambitions,2.0.4,block/fake_active_conduit,illustrated,
+create_aquatic_ambitions,2.0.4,block/mechanical_conduit,illustrated,
+create_aquatic_ambitions,2.0.4,block/prismarine_alloy_block,illustrated,
+create_aquatic_ambitions,2.0.4,block/wind,illustrated,
+create_aquatic_ambitions,2.0.4,block/wind_vertical,illustrated,
+create_aquatic_ambitions,2.0.4,gui/icons,review,Check GUI sheet offsets and states
+create_aquatic_ambitions,2.0.4,item/calcium_rich_powder,illustrated,
+create_aquatic_ambitions,2.0.4,item/prismarine_alloy,illustrated,
+create_aquatic_ambitions,2.0.4,item/prismarine_alloy_rod,illustrated,
+create_aquatic_ambitions,2.0.4,item/spiky_shell,illustrated,
+create_aquatic_ambitions,2.0.4,item/suspicious_rock,illustrated,
+create_central_kitchen,2.6.2b,block/chef_hat,review,Check mesh UV layout
+create_central_kitchen,2.6.2b,block/chef_hat_small,review,Check mesh UV layout
+create_central_kitchen,2.6.2b,block/dungeon_blaze_active,review,Check mesh UV layout
+create_central_kitchen,2.6.2b,block/dungeon_blaze_burner_flame_scroll,review,Check mesh UV layout
+create_central_kitchen,2.6.2b,block/dungeon_blaze_burner_flame_super_heated_scroll,review,Check mesh UV layout
+create_central_kitchen,2.6.2b,block/dungeon_blaze_idle,review,Check mesh UV layout
+create_central_kitchen,2.6.2b,block/dungeon_blaze_inert,review,Check mesh UV layout
+create_central_kitchen,2.6.2b,block/dungeon_blaze_super,review,Check mesh UV layout
+create_central_kitchen,2.6.2b,block/dungeon_blaze_super_active,review,Check mesh UV layout
+create_central_kitchen,2.6.2b,block/dungeon_chef_hat,review,Check mesh UV layout
+create_central_kitchen,2.6.2b,block/dungeon_chef_hat_small,review,Check mesh UV layout
+create_central_kitchen,2.6.2b,block/fiery_chef_hat,review,Check mesh UV layout
+create_central_kitchen,2.6.2b,block/fiery_chef_hat_small,review,Check mesh UV layout
+create_central_kitchen,2.6.2b,block/pottery_chef_hat,review,Check mesh UV layout
+create_central_kitchen,2.6.2b,block/pottery_chef_hat_small,review,Check mesh UV layout
+create_central_kitchen,2.6.2b,particle/super_dungeon_flame,illustrated,
+create_dragons_plus,1.11.9,block/fluid_hatch,illustrated,
+create_dragons_plus,1.11.9,block/fluid_hatch_open,illustrated,
+create_dragons_plus,1.11.9,block/fragile_fluid_tank,illustrated,
+create_dragons_plus,1.11.9,block/fragile_fluid_tank_top,illustrated,
+create_dragons_plus,1.11.9,block/levitite_fragile_fluid_tank,illustrated,
+create_dragons_plus,1.11.9,block/levitite_fragile_fluid_tank_top,illustrated,
+create_dragons_plus,1.11.9,fluid/dragon_breath_flow,illustrated,
+create_dragons_plus,1.11.9,fluid/dragon_breath_still,illustrated,
+create_dragons_plus,1.11.9,fluid/dye_flow,illustrated,
+create_dragons_plus,1.11.9,fluid/dye_still,illustrated,
+create_dragons_plus,1.11.9,item/blaze_upgrade_smithing_template,illustrated,
+create_dragons_plus,1.11.9,item/dragon_breath_bucket,illustrated,
+create_dragons_plus,1.11.9,item/dye_bucket,illustrated,
+create_dragons_plus,1.11.9,item/dye_bucket_overlay,illustrated,
+create_dragons_plus,1.11.9,item/package/rare_blaze,illustrated,
+create_dragons_plus,1.11.9,item/package/rare_marble_gate,illustrated,
+createaddition,1.7.2,block/accumulator/accumulator_old,native,Preserve native behaviour
+createaddition,1.7.2,block/alternator/alternator_old,native,Preserve native behaviour
+createaddition,1.7.2,block/connector/bulb_old_lit,native,Preserve native behaviour
+createaddition,1.7.2,block/electric_motor/brass_electric_motor_old,native,Preserve native behaviour
+createaddition,1.7.2,block/electric_pump/block,illustrated,
+createaddition,1.7.2,block/modular_accumulator/block_connected_old,native,Preserve native behaviour
+createaddition,1.7.2,block/modular_accumulator/block_connected_old2,native,Preserve native behaviour
+createaddition,1.7.2,block/modular_accumulator/block_top_connected_old,native,Preserve native behaviour
+createaddition,1.7.2,block/servo_motor/block,illustrated,
+createaddition,1.7.2,block/tesla_coil/tesla_coil_old,native,Preserve native behaviour
+createaddition,1.7.2,entity/liquid_hat,review,Check mesh UV layout
+createaddition,1.7.2,entity/overcharged_hammer_old,native,Preserve native behaviour
+createaddition,1.7.2,entity/soda_can,review,Check mesh UV layout
+createaddition,1.7.2,entity/soda_can_old,native,Preserve native behaviour
+createaddition,1.7.2,item/chocolate_cake,illustrated,
+createaddition,1.7.2,item/connector,illustrated,
+createaddition,1.7.2,item/connector_gold,illustrated,
+createaddition,1.7.2,item/connector_old,native,Preserve native behaviour
+createaddition,1.7.2,item/honey_cake,illustrated,
+createaddition,1.7.2,item/large_connector,illustrated,
+createaddition,1.7.2,item/small_light_connector,illustrated,
+everythingcopper,1.21.1-2.4.5,block/copper_cauldron_bottom,illustrated,
+everythingcopper,1.21.1-2.4.5,block/copper_cauldron_inner,illustrated,
+everythingcopper,1.21.1-2.4.5,block/copper_cauldron_side,illustrated,
+everythingcopper,1.21.1-2.4.5,block/oxidised_copper_hopper_inside,illustrated,
+everythingcopper,1.21.1-2.4.5,item/copper_bucket,illustrated,
+everythingcopper,1.21.1-2.4.5,item/copper_cauldron,illustrated,
+everythingcopper,1.21.1-2.4.5,item/copper_hopper,illustrated,
+everythingcopper,1.21.1-2.4.5,item/copper_lantern,illustrated,
+everythingcopper,1.21.1-2.4.5,item/copper_lava_bucket,illustrated,
+everythingcopper,1.21.1-2.4.5,item/copper_soul_lantern,illustrated,
+everythingcopper,1.21.1-2.4.5,item/copper_water_bucket,illustrated,
+everythingcopper,1.21.1-2.4.5,item/exposed_copper_hopper,illustrated,
+everythingcopper,1.21.1-2.4.5,item/exposed_copper_lantern,illustrated,
+everythingcopper,1.21.1-2.4.5,item/exposed_copper_soul_lantern,illustrated,
+everythingcopper,1.21.1-2.4.5,item/oxidized_copper_hopper,illustrated,
+everythingcopper,1.21.1-2.4.5,item/oxidized_copper_lantern,illustrated,
+everythingcopper,1.21.1-2.4.5,item/oxidized_copper_soul_lantern,illustrated,
+everythingcopper,1.21.1-2.4.5,item/weathered_copper_hopper,illustrated,
+everythingcopper,1.21.1-2.4.5,item/weathered_copper_lantern,illustrated,
+everythingcopper,1.21.1-2.4.5,item/weathered_copper_soul_lantern,illustrated,
+mcwfurnitures,3.4.1,block/acacia_handle,illustrated,
+mcwfurnitures,3.4.1,block/birch_handle,illustrated,
+mcwfurnitures,3.4.1,block/cabinet,illustrated,
+mcwfurnitures,3.4.1,block/cherry_handle,illustrated,
+mcwfurnitures,3.4.1,block/crimson_handle,illustrated,
+mcwfurnitures,3.4.1,block/dark_oak_handle,illustrated,
+mcwfurnitures,3.4.1,block/jungle_handle,illustrated,
+mcwfurnitures,3.4.1,block/mangrove_handle,illustrated,
+mcwfurnitures,3.4.1,block/oak_handle,illustrated,
+mcwfurnitures,3.4.1,block/pale_oak_handle,illustrated,
+mcwfurnitures,3.4.1,block/spruce_handle,illustrated,
+mcwfurnitures,3.4.1,block/str_acacia_handle,illustrated,
+mcwfurnitures,3.4.1,block/str_crimson_handle,illustrated,
+mcwfurnitures,3.4.1,block/str_jungle_handle,illustrated,
+mcwfurnitures,3.4.1,block/str_warped_handle,illustrated,
+mcwfurnitures,3.4.1,block/warped_handle,illustrated,
+mcwfurnitures,3.4.1,block/water_still,illustrated,
+mcwfurnitures,3.4.1,gui/generic_27,review,Check GUI sheet offsets and states
+mcwfurnitures,3.4.1,item/cabinet_door,illustrated,
+mcwfurnitures,3.4.1,item/cabinet_drawer,illustrated,
+offroad,1.3.2,block/borehead_bearing_bottom,illustrated,
+offroad,1.3.2,block/borehead_bearing_gearbox,illustrated,
+offroad,1.3.2,block/borehead_bearing_side,illustrated,
+offroad,1.3.2,block/custom_break_particles/suspension_mount,illustrated,
+offroad,1.3.2,block/custom_break_particles/wheel,illustrated,
+offroad,1.3.2,block/rockcutting_base,illustrated,
+offroad,1.3.2,block/rockcutting_wheel,illustrated,
+offroad,1.3.2,block/suspension_0,illustrated,
+offroad,1.3.2,block/suspension_1,illustrated,
+offroad,1.3.2,block/tire/tire_0,illustrated,
+offroad,1.3.2,block/tire/tire_1,illustrated,
+offroad,1.3.2,gui/sprites/banner,native,Preserve branding or documentation
+sawmill,1.21-1.8.1,block/saw_blade,illustrated,
+sawmill,1.21-1.8.1,block/saw_bottom,illustrated,
+sawmill,1.21-1.8.1,block/saw_front,illustrated,
+sawmill,1.21-1.8.1,block/saw_middle,illustrated,
+sawmill,1.21-1.8.1,block/saw_side,illustrated,
+sawmill,1.21-1.8.1,block/saw_top,illustrated,
+sawmill,1.21-1.8.1,block/sawmill_bottom,illustrated,
+sawmill,1.21-1.8.1,block/sawmill_front,illustrated,
+sawmill,1.21-1.8.1,block/sawmill_middle,illustrated,
+sawmill,1.21-1.8.1,block/sawmill_side,illustrated,
+sawmill,1.21-1.8.1,block/sawmill_top,illustrated,
+sawmill,1.21-1.8.1,entity/villager/profession/carpenter,review,Check mesh UV layout
+sawmill,1.21-1.8.1,entity/zombie_villager/profession/carpenter,review,Check mesh UV layout
+sawmill,1.21-1.8.1,gui/container/sawmill,review,Check GUI sheet offsets and states
+sawmill,1.21-1.8.1,gui/container/sawmill_search,review,Check GUI sheet offsets and states
+sawmill,1.21-1.8.1,gui/container/sawmill_search_wide,review,Check GUI sheet offsets and states
+sawmill,1.21-1.8.1,gui/container/sawmill_wide,review,Check GUI sheet offsets and states
+treetap,1.21.1-0.4.6,block/bucket_bottom,illustrated,
+treetap,1.21.1-0.4.6,block/bucket_side,illustrated,
+treetap,1.21.1-0.4.6,block/bucket_top,illustrated,
+treetap,1.21.1-0.4.6,block/ceramic_bucket_bottom,illustrated,
+treetap,1.21.1-0.4.6,block/ceramic_bucket_side,illustrated,
+treetap,1.21.1-0.4.6,block/ceramic_bucket_top,illustrated,
+treetap,1.21.1-0.4.6,block/tap,illustrated,
+treetap,1.21.1-0.4.6,block/wooden_bucket_bottom,illustrated,
+treetap,1.21.1-0.4.6,block/wooden_bucket_side,illustrated,
+treetap,1.21.1-0.4.6,block/wooden_bucket_top,illustrated,
+treetap,1.21.1-0.4.6,gui/jei/tap_extract,review,Check GUI sheet offsets and states

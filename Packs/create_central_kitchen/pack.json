@@ -1,0 +1,22 @@
+{
+  "namespace": "create_central_kitchen",
+  "version": "2.6.2b",
+  "native": {},
+  "review": {
+    "block/chef_hat": "Check mesh UV layout",
+    "block/chef_hat_small": "Check mesh UV layout",
+    "block/dungeon_blaze_active": "Check mesh UV layout",
+    "block/dungeon_blaze_burner_flame_scroll": "Check mesh UV layout",
+    "block/dungeon_blaze_burner_flame_super_heated_scroll": "Check mesh UV layout",
+    "block/dungeon_blaze_idle": "Check mesh UV layout",
+    "block/dungeon_blaze_inert": "Check mesh UV layout",
+    "block/dungeon_blaze_super": "Check mesh UV layout",
+    "block/dungeon_blaze_super_active": "Check mesh UV layout",
+    "block/dungeon_chef_hat": "Check mesh UV layout",
+    "block/dungeon_chef_hat_small": "Check mesh UV layout",
+    "block/fiery_chef_hat": "Check mesh UV layout",
+    "block/fiery_chef_hat_small": "Check mesh UV layout",
+    "block/pottery_chef_hat": "Check mesh UV layout",
+    "block/pottery_chef_hat_small": "Check mesh UV layout"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "namespace": "createaddition",
+  "version": "1.7.2",
+  "native": {
+    "block/accumulator/accumulator_old": "Preserve native behaviour",
+    "block/alternator/alternator_old": "Preserve native behaviour",
+    "block/connector/bulb_old_lit": "Preserve native behaviour",
+    "block/electric_motor/brass_electric_motor_old": "Preserve native behaviour",
+    "block/modular_accumulator/block_connected_old": "Preserve native behaviour",
+    "block/modular_accumulator/block_connected_old2": "Preserve native behaviour",
+    "block/modular_accumulator/block_top_connected_old": "Preserve native behaviour",
+    "block/tesla_coil/tesla_coil_old": "Preserve native behaviour",
+    "entity/overcharged_hammer_old": "Preserve native behaviour",
+    "entity/soda_can_old": "Preserve native behaviour",
+    "item/connector_old": "Preserve native behaviour"
+  },
+  "review": {
+    "entity/liquid_hat": "Check mesh UV layout",
+    "entity/soda_can": "Check mesh UV layout"
+  }
+}

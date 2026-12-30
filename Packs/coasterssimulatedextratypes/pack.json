@@ -1,0 +1,18 @@
+{
+  "namespace": "coasterssimulatedextratypes",
+  "version": "1.2.0",
+  "native": {
+    "block/track/standard_track_dyed - Copy": "Empty or diagnostic resource",
+    "item/color1": "Technical data, mask or font",
+    "item/color2": "Technical data, mask or font",
+    "item/color_invisible": "Technical data, mask or font",
+    "item/track_color1": "Technical data, mask or font",
+    "item/track_color2": "Technical data, mask or font",
+    "item/track_color3": "Technical data, mask or font",
+    "item/track_color4": "Technical data, mask or font"
+  },
+  "review": {
+    "block/track/bobseld_track_s": "Check mesh UV layout",
+    "block/track/bobsled_track": "Check mesh UV layout"
+  }
+}

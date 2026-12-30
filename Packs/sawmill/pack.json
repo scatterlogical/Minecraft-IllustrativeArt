@@ -1,0 +1,13 @@
+{
+  "namespace": "sawmill",
+  "version": "1.21-1.8.1",
+  "native": {},
+  "review": {
+    "entity/villager/profession/carpenter": "Check mesh UV layout",
+    "entity/zombie_villager/profession/carpenter": "Check mesh UV layout",
+    "gui/container/sawmill": "Check GUI sheet offsets and states",
+    "gui/container/sawmill_search": "Check GUI sheet offsets and states",
+    "gui/container/sawmill_search_wide": "Check GUI sheet offsets and states",
+    "gui/container/sawmill_wide": "Check GUI sheet offsets and states"
+  }
+}

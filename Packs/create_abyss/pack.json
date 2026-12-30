@@ -1,0 +1,22 @@
+{
+  "namespace": "create_abyss",
+  "version": "unknown",
+  "native": {},
+  "review": {
+    "block/geothermal/foam_rock": "Check original sprite metadata and geometry",
+    "block/geothermal/geothermal_deepslate": "Check original sprite metadata and geometry",
+    "block/geothermal/geothermal_vent": "Check original sprite metadata and geometry",
+    "block/magma": "Check original sprite metadata and geometry",
+    "block/magma_glow": "Check original sprite metadata and geometry",
+    "block/volcanic_vent": "Check original sprite metadata and geometry",
+    "entity/abyssal_cuttlefish": "Check mesh UV layout",
+    "entity/abyssal_cuttlefish_glowing": "Check mesh UV layout",
+    "entity/amphistium": "Check mesh UV layout",
+    "entity/amphistium_glowing": "Check mesh UV layout",
+    "entity/cookiecutter_shark_texture": "Check mesh UV layout",
+    "entity/giant_isopod": "Check mesh UV layout",
+    "entity/magmatic_snail": "Check mesh UV layout",
+    "entity/pelican_eel": "Check mesh UV layout",
+    "gui/pda": "Check GUI sheet offsets and states"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "namespace": "offroad",
+  "version": "1.3.2",
+  "native": {
+    "gui/sprites/banner": "Preserve branding or documentation"
+  },
+  "review": {}
+}

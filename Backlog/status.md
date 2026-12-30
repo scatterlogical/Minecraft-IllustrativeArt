@@ -23,5 +23,13 @@ GUI scaling and equipped item rendering in the client. Recheck unknown versions 
 baseline against the installed versions. Use Workshop/inventory.py --mods to gather layout evidence.
 Keep unresolved paths native until their bindings are known.
 
-For the next batch, use the queued rows in inventory.csv and the regenerated gaps.csv. Group small Create
-addons and storage interfaces by shared parts. Continue to ship separate packs and test them individually.
+## Wave 2
+
+Each row links to the path decisions for one batch. Run Workshop/Run.cmd with the batch ID.
+Atlas counts compare frame count and aspect ratio against Full ObservedAtlas v1.7.
+Unobserved artwork needs client verification. Timing and UV alignment are unverified in game.
+The per-mod archives were checked against the combined build at both sizes.
+
+| Batch | Packs | Illustrated | Native | Review | Atlas matches | Unobserved |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [wave2a](wave2a.csv) | 12 | 134 | 20 | 43 | 132 | 2 |
