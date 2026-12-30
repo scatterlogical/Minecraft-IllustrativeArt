@@ -1,0 +1,14 @@
+{
+  "namespace": "framedblocks",
+  "version": "10.6.3",
+  "native": {
+    "item/error": "Keep technical helper texture"
+  },
+  "review": {
+    "gui/framing_saw_encoder": "Needs dedicated drawing or model verification",
+    "gui/sprites/button_encode": "Needs dedicated drawing or model verification",
+    "gui/sprites/button_encode_disabled": "Needs dedicated drawing or model verification",
+    "gui/sprites/button_encode_focused": "Needs dedicated drawing or model verification",
+    "overlay/copycat_style_symbols": "Needs dedicated drawing or model verification"
+  }
+}

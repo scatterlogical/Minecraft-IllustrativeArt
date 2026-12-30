@@ -1,0 +1,11 @@
+{
+  "namespace": "rechiseledcreate",
+  "version": "1.1.1",
+  "native": {
+    "block/template": "Keep technical helper texture",
+    "block/template-simple": "Keep technical helper texture",
+    "block/template_overlay": "Keep technical helper texture",
+    "block/template_overlay-simple": "Keep technical helper texture"
+  },
+  "review": {}
+}
