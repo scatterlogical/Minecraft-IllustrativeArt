@@ -42,7 +42,7 @@ module.exports=kit=>{
   if(has('ore_layer'))return repeat(5,i=>gem(e,24+21*i,38+i*39%64,1))
   if(has('_ore/'))return ashlar(has('deepslate')?d:s,0,0,128,128)
   if(has('utrem_jar'))return has('side')?f.glass(e):slab(has('top')?h:s)
-  if(has('chain'))return repeat(3,i=>ring(b,64,22+i*42,.65))+plate(b,60,21,8,86)
+  if(has('chain'))return repeat(3,i=>ring(b,64,25+i*39,.62))+plate(b,60,21,8,86)
   if(has('lantern'))return f.lantern(b,has('soul')?t:a)
   if(has('nuggety'))return f.canopy(b)+f.four(gem(a,45,22,1))
   if(has('log_face'))return rot(90,f.boards(c,7))+f.eye(b)
@@ -76,7 +76,7 @@ module.exports=kit=>{
    throw Error(key)
   }
   if(has('armor'))return f.mantle(c,name)
-  if(has('gavel'))return has('head')?plate(s,10,42,108,44):f.tool(c,'hammer')
+  if(has('gavel'))return has('head')?plate(s,10,42,108,44):small(f.tool(c,'hammer'),104)
   if(has('bucket'))return f.bucket(c,has('water')?u:has('milk')?q:has('snow')?e:has('lava')?a:null)
   if(has('arrow'))return rot(39,plate(h,59,21,10,111)+f.arrow(has('boom')?a:v,64,22,1,-90))
   if(has('scale'))return path(c,3,'M14 46L43 10H87L114 46 93 95 64 119 34 95Z',5)+path(c,5,'M23 48L48 17H73L36 62Z')

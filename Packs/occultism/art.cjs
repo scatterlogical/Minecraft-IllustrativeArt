@@ -25,7 +25,7 @@ module.exports=kit=>{
   if(key.includes('vitality_compass'))return ring(b,64,64,1.53)+(has('base')?'':
    rot(n*11.25,path(j,4,'M64 107L52 63 64 19 76 63Z',4)+path(q,4,'M64 23L55 63H73Z')+gem(t,64,64,.66)))
   if(key.includes('divination_rod')||key.includes('true_sight_staff')){
-   const tool=has('staff')?f.wand(b,f.eye(v)):rot(32,plate(h,56,37,16,90)+f.line(b,'M25 18L64 56 103 18'))
+   const tool=has('staff')?f.wand(b,f.eye(v)):rot(32,plate(h,56,37,16,90)+f.line(b,'M27 25L64 56 99 25'))
    return tool+place(51,7,64,rot(n*45,f.arrowAt(t)))
   }
   if(key.startsWith('mob_effect'))return rune(has('bat')?j:has('beaver')?l:b,effects[name])
@@ -34,7 +34,7 @@ module.exports=kit=>{
   if(has('chalice'))return plate(c,51,45,26,62)+plate(b,23,99,82,17)+
    path(has('celestial')?b:v,3,'M12 16H116L98 59 64 79 30 59Z',4)+gem(q,64,48)
   if(has('datura_stage')){const n=Number(name.at(-1));return place(46-n*8,92-n*18,36+n*18,f.sprig(l,n>=4?m:null))}
-  if(has('otherflower')||name==='datura')return f.sprig(has('otherflower')?v:l,q)
+  if(has('otherflower')||name==='datura')return has('otherflower')?f.sprig(v,q):f.small(f.sprig(l,q),115)
   if(has('lantern'))return f.lantern(d,t)
   if(has('otherworld')&&has('leaves')&&key.startsWith('item'))return place(21,22,86,f.canopy(v))
   if(key.startsWith('item/otherworld_')&&/log|sapling/.test(key))return f.draw('block/'+name,c,rock)
@@ -82,7 +82,7 @@ module.exports=kit=>{
   if(has('honey'))return has('heart')?f.heart(a):f.jar(b)
   if(has('frame'))return frame(rock)
   if(has('wormhole'))return rune(v,'portal')
-  if(has('ring'))return ring(b,64,64,1.39)+gem(v,64,23,1.14)
+  if(has('ring'))return ring(b,64,64,1.39)+gem(v,64,27,1.12)
   if(has('remote'))return f.seal(d,has('inert')?ring(s):f.mark(j,'no'))
   if(has('ritual'))return f.scroll(k,rune(b,has('summon')?'life':has('craft')?'gear':has('possess')?'eye':'star'))
   if(has('brush'))return rot(43,plate(h,56,37,16,85)+plate(q,45,9,38,47)+plate(b,42,45,44,14))

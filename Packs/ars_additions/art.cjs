@@ -10,7 +10,7 @@ module.exports=kit=>{
    f.rot(Number(name.slice(-2))*11.25,f.path(v,4,'M64 105L49 64 64 22 79 64Z',4)+
     f.path(q,4,'M64 27L53 64H75Z')+f.gem(b,64,64,.66)))
   if(has('lantern'))return f.lantern(c,has('soul')?t:has('magelight')?v:a)
-  if(has('chain'))return f.repeat(3,i=>f.ring(c,64,23+i*41,.66))+f.plate(c,59,20,10,88)
+  if(has('chain'))return f.repeat(3,i=>f.ring(c,64,26+i*38,.62))+f.plate(c,59,20,10,88)
   if(has('door'))return f.draw(key,c,c)
   if(has('charm'))return f.pendant(has('ender')?t:b,f.rune(has('night')?u:has('fire')?a:v,charms[name.split('_')[0]]))
   if(has('carpet'))return f.cushion(m)

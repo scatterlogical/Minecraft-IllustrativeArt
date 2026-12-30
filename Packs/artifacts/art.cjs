@@ -35,7 +35,7 @@ module.exports=kit=>{
   if(has('ring')||has('bracelet'))return ring(has('ring')?q:d,64,64,1.4)+gem(has('ring')?a:v,64,21,.91)
   if(has('heater'))return f.tool(s,'pickaxe')+place(57,33,54,f.fire(a))
   if(has('piston'))return plate(s,33,72,62,45)+plate(h,54,29,20,58)+plate(b,15,13,98,21)
-  if(has('spikes'))return f.boot(d)+place(15,80,59,f.rune(s,'spike'))
+  if(has('spikes'))return f.boot(d)+place(16,74,53,f.rune(s,'spike'))
   if(has('umbrella'))return rot(has('gui')?30:0,f.line(h,'M64 30V98Q51 125 35 102',7)+
    path(j,3,'M8 62Q57 -32 120 62L94 52 67 62 38 51Z',4)+path(j,5,'M28 43L55 20 41 40Z'))
   if(has('attractor')||has('magnet'))return f.line(has('magnet')?u:j,'M31 23V78Q64 137 97 78V23',22)+

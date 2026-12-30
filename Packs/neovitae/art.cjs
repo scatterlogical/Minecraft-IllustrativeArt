@@ -103,7 +103,7 @@ module.exports=kit=>{
   }
   if(has('parts'))return f.gear(c,64,64,1.18)+f.part(b,'nugget')
   if(has('reverter'))return f.seal(c,f.arrowAt(q,180))
-  if(has('bracelet'))return ring(h,64,64,1.41)+gem(j,64,23,1.19)
+  if(has('bracelet'))return ring(h,64,64,1.41)+gem(j,64,28,1.16)
   if(has('router'))return f.seal(s,rune(j,'rays'))
   if(has('gauge'))return f.aim(t)
   if(has('sigil'))return f.seal(d,'')
@@ -111,7 +111,7 @@ module.exports=kit=>{
   if(has('crystal')||has('gem'))return f.jewel(c)
   if(has('marrow'))return rot(42,plate(q,54,15,20,99)+repeat(4,i=>round(q,54+20*(i%2),19+90*(i>>1),.34)))
   if(has('fang'))return path(q,3,'M23 16L94 11Q106 85 32 117Q65 54 23 16Z',5)
-  if(has('gut'))return f.line(m,'M12 37Q89 2 55 64T112 88',18)
+  if(has('gut'))return f.line(m,'M19 37Q89 2 55 64T108 88',18)
   if(has('flesh')||has('morsel'))return round(has('flesh')?w:j,64,64,1.05)+gem(q,56,47)
   if(has('oil')||has('gland')||has('sweat'))return f.drop(has('oil')?b:has('gland')?l:j)
   if(has('residue'))return f.dust(t)

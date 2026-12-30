@@ -30,7 +30,7 @@ module.exports=kit=>{
   }
   if(blades[name])return f.tool(blades[name],has('rhong')?'spear':has('dagger')||has('ripper')?'dagger':'sword')
   if(has('bow'))return f.bow(d,has('standby')?0:n+1)
-  if(has('hammer'))return f.tool(s,'hammer')
+  if(has('hammer'))return f.small(f.tool(s,'hammer'),104)
   if(has('staff'))return f.wand(has('emrys')?v:has('spatial')?t:b,f.star(t))
   if(has('scroll'))return f.scroll(n?b:v,n?f.star(t):f.eye(j))
   if(has('powder'))return f.dust(has('eye')?l:has('ender')?t:has('quartz')?q:f.metal(name))
@@ -45,7 +45,7 @@ module.exports=kit=>{
   if(has('gauntlet')||has('glove'))return rot(38,plate(has('treasury')?b:s,34,32,61,78,13)+
    repeat(4,i=>plate(s,34+16*i,13,14,41))+plate(d,24,82,81,25)+gem(v,64,94,.86))
   if(has('commands'))return f.paper(has('first')?b:q)+repeat(n||4,i=>gem(j,64,30+20*i,.67))
-  if(has('red_key'))return repeat(has('keys')?3:1,i=>rot(31-i*24,plate(j,56,31,15,93)+ring(b,64,22,.69)))
+  if(has('red_key'))return repeat(has('keys')?3:1,i=>rot(31-i*24,plate(j,56,31,15,93)+ring(b,64,27,.64)))
   throw Error(key)
  }
 }

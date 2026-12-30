@@ -50,7 +50,8 @@ module.exports=kit=>{
  const scroll=(c,icon)=>rot(12,plate(q,26,11,76,103,8)+plate(c,17,10,93,15,6)+plate(c,17,99,93,16,6)+small(icon,65))
  const medallion=(c,icon)=>ring(b,64,64,1.58)+round(c,64,64,.98)+small(icon)+f.four(gem(c,64,13,.58))
  const pendant=(c,icon)=>line(b,'M21 10L64 57 107 10',6)+place(20,34,88,medallion(c,icon))
- const wand=(c,icon)=>rot(39,plate(h,56,21,16,112)+plate(b,53,39,22,15)+place(33,-18,62,medallion(c,icon)))
+ const wand=(c,icon)=>small(rot(39,
+  plate(h,56,21,16,112)+plate(b,53,39,22,15)+place(33,-18,62,medallion(c,icon))),107)
  const cap=c=>path(c,3,'M16 87L44 41 91 9 111 24 82 29 94 77 122 91 89 109 26 105 5 96Z',5)+
   path(c,5,'M27 79L47 46 77 21 52 54Z')+path(b,3,'M24 76L90 62 96 77 19 89Z',3)+gem(c,65,76,.91)
  const bag=(c,full)=>ring(h,64,29,.67)+plate(c,15,24,98,92,19)+plate(h,22,69,84,39,8)+
@@ -70,7 +71,7 @@ module.exports=kit=>{
  }
  const charm=(key,c)=>{
   const name=key.split('/').pop()
-  if(name.endsWith('bangle'))return ring(c,64,64,1.48)+round(d,64,64,.83)+gem(b,64,22,1.12)+gem(c,64,22,.72)
+  if(name.endsWith('bangle'))return ring(c,64,64,1.48)+round(d,64,64,.83)+gem(b,64,26,1.1)+gem(c,64,26,.72)
   if(name.endsWith('_focus')||name.endsWith('_essence'))return name.endsWith('essence')?
    f.drop(c)+spark(q,57,54,.68):small(medallion(c,f.jewel(c)),name.startsWith('lesser')?88:122)
   if(name.endsWith('tome'))return f.book(c)+gem(c,70,60,1.11)

@@ -121,3 +121,13 @@ The per-mod archives were checked against the combined build at both sizes.
 | [wave5d](wave5d.csv) | 5 | 155 | 0 | 690 | 146 | 9 |
 | [wave5e](wave5e.csv) | 1 | 723 | 0 | 202 | 704 | 19 |
 | [wave5f](wave5f.csv) | 1 | 634 | 1 | 430 | 633 | 1 |
+
+Wave 5 covers 5893 candidate paths across 26 mods. The 3397 illustrated paths include 3300 matches
+and 97 status effects absent from the atlas capture. The other 2494 review paths and two native
+paths keep their existing resources. This leaves 13309 queued candidates across 97 namespaces,
+excluding the review backlog. The full build contains 216 packs and 38470 PNG paths per resolution.
+
+Client checks for this wave include yellow archwood leaf tint, spell and equipment layers, rod and
+compass directions, Tempad charge placement, NeoVitae casings and Twilight Forest moon phases.
+The animated yellow archwood logs, most Relics equipment and the Waystones model sheets still
+use their original textures. The per-batch CSVs list the individual decisions.

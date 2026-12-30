@@ -7,7 +7,7 @@ module.exports=kit=>{
   const c=has('rare')?v:has('precious')?b:has('abundant')?h:s
   if(has('divination_rod')){
    const tier=has('amethyst')?v:has('_t1')?h:has('_t2')?s:has('_t3')?b:has('_t4')?t:c
-   return rot(28,plate(h,55,38,18,89)+f.line(tier,'M18 17L64 62 110 17',11))+
+   return rot(28,plate(h,55,38,18,89)+f.line(tier,'M25 27L64 62 98 27',11))+
     place(48,5,74,f.medallion(has('sulfur')?a:tier,rot(n*45,f.arrowAt(q))))
   }
   if(has('niters'))return f.dust(c)+place(42,8,48,has('gems')?f.jewel(t):has('metals')?f.ingot(b):f.part(h,'raw'))

@@ -12,7 +12,7 @@ module.exports=kit=>{
    if(/orchid|bloom|daisy/.test(key))return f.sprig(l,has('orchid')?a:has('daisy')?b:v)
    return f.ashlar(s,0,0,128,128)+f.small(f.rune(has('bottom')?d:has('brazier')?a:t,stones[name.split('_')[0]]),89)
   }
-  if(has('staff'))return has('glow')?f.spark(has('crystal')?t:l,92,29,has('1')?.63:1.03):
+  if(has('staff'))return has('glow')?f.spark(has('crystal')?t:l,91,31,has('1')?.53:.79):
    f.wand(h,f.jewel(has('crystal')?t:l))
   if(has('living'))return f.tool(l,key)
   if(has('mask'))return f.helm(h)+f.small(f.eye(l))
@@ -33,6 +33,6 @@ module.exports=kit=>{
   if(has('chalice'))return f.plate(h,54,41,20,66)+f.plate(b,31,97,66,17)+f.plate(l,16,19,96,51,19)
   if(has('imbuer'))return f.box(h)+f.drop(t)
   if(has('mana'))return f.book(t)
-  return f.sprig(l,has('nightshade')?v:has('infernal')?a:null)
+  return f.small(f.sprig(l,has('nightshade')?v:has('infernal')?a:null),115)
  }
 }

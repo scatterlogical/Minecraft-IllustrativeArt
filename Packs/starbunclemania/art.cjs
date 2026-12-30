@@ -23,7 +23,7 @@ module.exports=kit=>{
   if(has('spoon'))return f.plate(h,57,29,14,98)+f.round(h,64,30,.58)
   if(has('block/'))return f.slab(has('gold')?b:has('side')?d:s)+(has('top')?f.ring(d,64,64,1.4):
    has('mixer')?f.gear(v,64,64):'')
-  if(has('whirlisprig'))return f.sprig(has('fall')?a:l,b)
+  if(has('whirlisprig'))return f.small(f.sprig(has('fall')?a:l,b),116)
   return f.paw(has('drygmy')?h:has('alakarkinos')?u:b)
  }
 }
