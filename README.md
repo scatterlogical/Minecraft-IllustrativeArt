@@ -6,7 +6,13 @@ A small SVG workshop for faceted Minecraft textures and HD player skins.
 - [Aethernaut example](aethernaut.cjs)
 - [Player renderer](renderer.js)
 - [Silent Gear and Metalworks texture sources](SilentGear/)
-- [Seven standalone mod packs and their artwork generators](IllustratedSeven/)
+- [Modern Dynamics](ModernDynamics/)
+- [Sophisticated Storage](SophisticatedStorage/)
+- [Create Thrusters](CreateThrusters/)
+- [Create Enchantment Industry](CreateEnchantmentIndustry/)
+- [Oritech](Oritech/)
+- [Modern Industrialization](ModernIndustrialization/)
+- [Rechiseled](Rechiseled/)
 
 ## Generate the example
 

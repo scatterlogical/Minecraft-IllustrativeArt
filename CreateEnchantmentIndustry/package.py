@@ -1,15 +1,14 @@
-"""Package the seven illustrated Minecraft Java resource packs and the optional combined editions."""
+"""Package the current mod at both resolutions."""
 import csv
-import io
 import json
 from pathlib import Path
 import struct
-from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile, ZipInfo
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT / 'dist'
 OUTPUT.mkdir(exist_ok=True)
-PACKS = json.loads((ROOT / 'packs.json').read_text())
+PACK = json.loads((ROOT / 'pack.json').read_text())
 CATALOG = json.loads((ROOT / 'catalog.json').read_text())
 SIZES = (128, 64)
 LAYOUTS = {'pieced': (5, 1), 'full': (8, 6), 'simple': (4, 4), 'horizontal': (4, 1), 'vertical': (1, 4)}
@@ -79,7 +78,7 @@ def package(name, size, textures, icon):
 
 def report():
     keys = {asset(row) for row in CATALOG}
-    if len(keys) != len(CATALOG) or len(keys) != sum(info[2] for info in PACKS.values()):
+    if len(keys) != len(CATALOG) or len(keys) != PACK['count']:
         raise ValueError('Missing or duplicate inventory paths')
     with (ROOT / 'coverage.csv').open('w', encoding='ascii', newline='') as handle:
         table = csv.writer(handle)
@@ -98,42 +97,28 @@ def report():
 
 def build():
     report()
-    standalone = {}
+    namespace = PACK['namespace']
+    title = PACK['name']
+    icon = PACK['icon']
+    if any(row['ns'] != namespace for row in CATALOG):
+        raise ValueError('Unexpected namespace in catalog')
     for size in SIZES:
-        combined = {}
-        for namespace, (title, version, expected, icon) in PACKS.items():
-            rows = [row for row in CATALOG if row['ns'] == namespace]
-            if len(rows) != expected:
-                raise ValueError('Incomplete inventory for ' + namespace)
-            textures = {}
-            for row in rows:
-                if row.get('skip'):
-                    continue
-                key = asset(row) + '.png'
-                data = (ROOT / 'png' / str(size) / key).read_bytes()
-                validate_image(row, data, size)
-                if use_native(row):
-                    continue
-                textures[key] = data
-                if row.get('mcmeta'):
-                    textures[key + '.mcmeta'] = encode(row['mcmeta'])
-            picture = textures[f'assets/{namespace}/textures/{icon}.png']
-            name = f'{size}x/Illustrated-{title.replace(" ", "-")}-{size}x.zip'
-            package(name, size, textures, picture)
-            standalone[name] = (OUTPUT / name).read_bytes()
-            if combined.keys() & textures.keys():
-                raise ValueError('Colliding paths')
-            combined.update(textures)
-        picture = combined['assets/moderndynamics/textures/item/extractor.png']
-        package(f'Illustrated-Seven-{size}x.zip', size, combined, picture)
-        print(size, 'px edition:', sum(key.endswith('.png') for key in combined), 'textures,',
-              sum(key.endswith('.mcmeta') for key in combined), 'metadata records.')
-    write_zip(OUTPUT / 'Illustrated-Individual-Packs.zip', standalone, ZIP_STORED)
-    with ZipFile(OUTPUT / 'Illustrated-Individual-Packs.zip') as collection:
-        for name in collection.namelist():
-            with ZipFile(io.BytesIO(collection.read(name))) as single:
-                if single.testzip() or 'pack.mcmeta' not in single.namelist():
-                    raise ValueError(name)
+        textures = {}
+        for row in CATALOG:
+            if row.get('skip'):
+                continue
+            key = asset(row) + '.png'
+            data = (ROOT / 'png' / str(size) / key).read_bytes()
+            validate_image(row, data, size)
+            if use_native(row):
+                continue
+            textures[key] = data
+            if row.get('mcmeta'):
+                textures[key + '.mcmeta'] = encode(row['mcmeta'])
+        picture = textures[f'assets/{namespace}/textures/{icon}.png']
+        name = f'Illustrated-{title.replace(" ", "-")}-{size}x.zip'
+        package(name, size, textures, picture)
+        print('Verified', name)
 
 
 if __name__ == '__main__':

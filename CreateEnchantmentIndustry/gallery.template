@@ -25,9 +25,6 @@ button:disabled{opacity:.38;cursor:default}
 button:not(:disabled):hover,:focus-visible,select:hover{outline:2px solid var(--accent);outline-offset:2px}
 .line,.split,nav,.controls,.segments,.page{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .split{justify-content:space-between}
-#packs{margin:20px 0 14px}
-#packs button{font-size:13px}
-#packs span{margin-left:6px;font-size:11px;opacity:.8}
 .controls{padding-bottom:16px;border-bottom:1px solid var(--edge)}
 #query{flex:1 1 210px;min-width:0}
 .segments{gap:0}
@@ -63,8 +60,6 @@ dialog::backdrop{background:#131117bf}
  header{padding-top:14px}
  .controls{gap:6px}
  #query{flex-basis:100%}
- #packs{gap:6px}
- #packs button{font-size:12px;padding:6px 8px}
  button,input,select{font-size:13px;padding:7px 9px}
  #grid{grid-template-columns:repeat(auto-fill,minmax(min(42vw,calc(var(--tile) + 25px)),1fr));gap:14px 8px}
  dialog{padding:13px}
@@ -75,9 +70,8 @@ dialog::backdrop{background:#131117bf}
 <div class="split"><b>Illustrative Art &nbsp; / &nbsp; Resource packs</b><button id="theme">Dark mode</button></div>
 <h1>Illustrated textures</h1>
 <p id="subtitle">Loading embedded artwork&hellip;</p>
-<nav id="packs" aria-label="Filter by mod"></nav>
 <div class="controls">
-<input type="search" id="query" placeholder="Search by mod, material or texture name" aria-label="Search textures">
+<input type="search" id="query" placeholder="Search by material or texture name" aria-label="Search textures">
 <select id="type" aria-label="Texture type"></select>
 <div class="segments" role="group" aria-label="Grid resolution">
 <button data-size="64">64x Lite</button><button data-size="128">128x Full</button>
@@ -152,7 +146,7 @@ const perPage=48
 const dialog=el('detail')
 const gridMotion=[]
 let zoomMotion=null
-let mod='',size=128,page=0,filtered=[],current=0,sheet=false
+let size=128,page=0,filtered=[],current=0,sheet=false
 let paused=matchMedia('(prefers-reduced-motion: reduce)').matches
 function updateMotion(){
  for(const track of gridMotion)paused||dialog.open?track.pause():track.play()
@@ -287,7 +281,7 @@ function draw(){
   const well=create('span','well')
   well.append(picture(row,size,size))
   if(row.layout||row.animation)well.append(create('span','flag',row.layout?'CTM':'ANIM'))
-  const info=mod?labels[row.category]:row.name
+  const info=labels[row.category]
   tile.append(well,create('span','title',row.title),create('span','info',info))
   tile.title=row.ns+':'+row.key
   tile.onclick=()=>show(i)
@@ -298,25 +292,16 @@ function draw(){
 function filter(){
  const terms=clean(el('query').value.toLowerCase()).split(' ')
  const type=el('type').value
- filtered=entries.filter(r=>(!mod||r.ns===mod)&&match(r,type)&&terms.every(word=>r.terms.includes(word)))
+ filtered=entries.filter(r=>match(r,type)&&terms.every(word=>r.terms.includes(word)))
  page=0
- for(const b of el('packs').children)b.setAttribute('aria-pressed',b.dataset.mod===mod)
  draw()
 }
-function chooseMod(ns,name,count){
- const button=create('button',null,name)
- button.append(create('span',null,format(count)))
- button.dataset.mod=ns
- button.onclick=()=>{mod=ns;filter()}
- el('packs').append(button)
-}
-chooseMod('','All packs',entries.length)
-for(const [ns,{name,count}] of mods)chooseMod(ns,name,count)
 for(const [key,label] of Object.entries(labels)){
  if(entries.some(row=>match(row,key)))el('type').add(new Option(label,key))
 }
-el('subtitle').textContent=format(entries.length)+' textures across '+mods.size+
- ' packs. Select any texture to compare both exports.'
+document.title=entries[0].name+' | Illustrated textures'
+document.querySelector('h1').textContent=entries[0].name
+el('subtitle').textContent=format(entries.length)+' textures. Select any texture to compare both exports.'
 for(const b of document.querySelectorAll('[data-size]'))b.onclick=()=>{
  const next=Number(b.dataset.size)
  if(next===size)return
@@ -330,7 +315,7 @@ function theme(dark){
 }
 theme(matchMedia('(prefers-color-scheme: dark)').matches)
 el('theme').onclick=()=>theme(!document.body.classList.contains('dark'))
-el('reset').onclick=()=>{mod='';el('query').value='';el('type').value='all';filter()}
+el('reset').onclick=()=>{el('query').value='';el('type').value='all';filter()}
 el('query').oninput=filter
 el('type').onchange=filter
 el('motion').onclick=toggleMotion

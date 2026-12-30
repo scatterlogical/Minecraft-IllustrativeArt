@@ -1,8 +1,21 @@
+// Optional sample board. Render the seven featured packs first.
 const fs=require('node:fs')
 const {execFileSync}=require('node:child_process')
-const {svg,group}=require('./base.cjs')
+const {svg,group}=require('../ModernDynamics/base.cjs')
 process.chdir(__dirname)
-const records=new Map(require('./catalog.json').map(row=>[row.ns+'/'+row.key,row]))
+const folders={
+  "moderndynamics": "ModernDynamics",
+  "sophisticatedstorage": "SophisticatedStorage",
+  "createthrusters": "CreateThrusters",
+  "create_enchantment_industry": "CreateEnchantmentIndustry",
+  "oritech": "Oritech",
+  "modern_industrialization": "ModernIndustrialization",
+  "rechiseled": "Rechiseled"
+}
+const records=new Map()
+for(const [ns,folder] of Object.entries(folders)){
+ for(const row of require('../'+folder+'/catalog.json'))records.set(ns+'/'+row.key,row)
+}
 const bg='#f2eee5',ink='#222433',rust='#963d28',rule='#cfc8b8',apricot='#efb276'
 const storage='sophisticatedstorage',rc='rechiseled',gear='modern_industrialization',cei='create_enchantment_industry'
 const dyn='moderndynamics',ct='createthrusters',ori='oritech'
@@ -18,7 +31,8 @@ function tile(ns,k,x=0,y=0,s=128){
  if(!row)throw Error(key)
  const [cols,rows]=layouts[row.mcmeta?.fusion?.layout]||[1,row.height/row.width]
  if(!source[key]){
-  const data=fs.readFileSync('png/128/assets/'+ns+'/textures/'+k+'.png').toString('base64')
+  const data=fs.readFileSync('../'+folders[ns]+'/png/128/assets/'+ns+'/textures/'+k+'.png')
+    .toString('base64')
   const id='a'+Object.keys(source).length
   defs+='<image id="'+id+'" width="'+cols+'" height="'+rows+'" xlink:href="data:image/png;base64,'+data+'"/>'
   source[key]=id

@@ -12,7 +12,7 @@ catalog.sort((a,b)=>compare(a.name,b.name)||compare(a.key,b.key))
 
 // Data islands keep the image payload out of JavaScript source. Only visible images get decoded.
 const seen=new Map()
-const output=path.join(__dirname,'Illustrated-Gallery.html')
+const output=path.join(__dirname,'ModernDynamics-Gallery.html')
 const fd=fs.openSync(output,'w')
 const write=text=>fs.writeFileSync(fd,text)
 function insert({ns,key,width,height},resolution){
@@ -42,4 +42,4 @@ try{
 }finally{
   fs.closeSync(fd)
 }
-console.log('Illustrated-Gallery.html',catalog.length,'textures,',seen.size,'unique images')
+console.log('ModernDynamics-Gallery.html',catalog.length,'textures,',seen.size,'unique images')
