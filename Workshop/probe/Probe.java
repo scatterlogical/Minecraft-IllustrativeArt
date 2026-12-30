@@ -117,7 +117,7 @@ public final class Probe {
                 } catch (RuntimeException error) {
                     result = "inspect_error:" + error.getClass().getSimpleName();
                 }
-                rows.add("state\t" + state + "\t" + result + "\t-\t-\t-");
+                rows.add("state\t" + id + " " + state + "\t" + result + "\t-\t-\t-");
             }
         }
         for (var entry : BuiltInRegistries.ITEM.entrySet()) {

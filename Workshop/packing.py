@@ -19,6 +19,8 @@ def validate_image(row, data, size):
     if not data.startswith(b'\x89PNG\r\n\x1a\n'):
         raise ValueError(asset(row))
     width, height = struct.unpack('>II', data[16:24])
+    if row.get('fixedResolution'):
+        size = 128
     if (width, height) != (row['width'] * size // 128, row['height'] * size // 128):
         raise ValueError('Unexpected dimensions for ' + asset(row))
     metadata = row.get('mcmeta', {})

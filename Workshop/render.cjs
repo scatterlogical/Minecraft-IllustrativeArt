@@ -10,11 +10,12 @@ for(const item of all){
   const name='assets/'+item.ns+'/textures/'+item.key
   const source='svg/'+name+'.svg'
   const digest=createHash('sha256').update(fs.readFileSync(source)).digest('hex')
-  const id=digest+'_'+item.width+'_'+item.height
+  const id=digest+'_'+item.width+'_'+item.height+'_'+Boolean(item.fixedResolution)
   const output=[128,64].map(n=>{
     const file='png/'+n+'/'+name+'.png'
     fs.mkdirSync(path.dirname(file),{recursive:true})
-    return {file,width:n*item.width/128,height:n*item.height/128}
+    const scale=item.fixedResolution?1:n/128
+    return {file,width:scale*item.width,height:scale*item.height}
   })
   if(pending.has(id)){
     const original=pending.get(id)

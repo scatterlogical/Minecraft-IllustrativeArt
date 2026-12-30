@@ -66,7 +66,8 @@ def pack(out, batch, rows, jobs, size):
             key = asset(row) + '.png'
             data = (out / 'png' / str(size) / key).read_bytes()
             validate_image(row, data, size)
-            pixels += row['width'] * row['height'] * size ** 2 // 128 ** 2
+            scale = 128 if row.get('fixedResolution') else size
+            pixels += row['width'] * row['height'] * scale ** 2 // 128 ** 2
             resources[key] = data
             if row.get('mcmeta'):
                 resources[key + '.mcmeta'] = encode(row['mcmeta'])

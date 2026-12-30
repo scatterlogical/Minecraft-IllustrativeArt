@@ -15,10 +15,11 @@ const seen=new Map()
 const output=path.join(root,'Illustrated-Gallery.html')
 const fd=fs.openSync(output,'w')
 const write=text=>fs.writeFileSync(fd,text)
-function insert({ns,key,width,height},resolution){
+function insert({ns,key,width,height,fixedResolution},resolution){
   const png=fs.readFileSync(path.join(root,'png',String(resolution),'assets',ns,'textures',key+'.png'))
-  const expectedWidth=width*resolution/128
-  const expectedHeight=height*resolution/128
+  const scale=fixedResolution?1:resolution/128
+  const expectedWidth=width*scale
+  const expectedHeight=height*scale
   if(png.readUInt32BE(16)!==expectedWidth||png.readUInt32BE(20)!==expectedHeight){
     throw Error('Catalog size mismatch for '+resolution+'x '+ns+':'+key)
   }
@@ -36,7 +37,8 @@ try{
     const {ns,name,key,width,height,mcmeta}=row
     const animation=mcmeta?.animation
     const layout=mcmeta?.fusion?.layout
-    return {ns,name,key,width,height,animation,layout,64:insert(row,64),128:insert(row,128)}
+    return {ns,name,key,width,height,animation,layout,fixedResolution:row.fixedResolution,
+      64:insert(row,64),128:insert(row,128)}
   })
   write(after.replace('/*ART*/',()=>JSON.stringify(entries).replaceAll('<','\\u003c')))
 }finally{

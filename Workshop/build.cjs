@@ -39,7 +39,7 @@ for(const {ns,name,keys} of entries){
     const svg=kit.svg(body,w,h).replace('<svg ','<svg xmlns:xlink="http://www.w3.org/1999/xlink" ')
     fs.mkdirSync(path.dirname(file),{recursive:true})
     fs.writeFileSync(file,svg)
-    rows.push({ns,name,key,width:w,height:h,mcmeta})
+    rows.push({ns,name,key,width:w,height:h,mcmeta,fixedResolution:art.fixedResolution})
   }
 }
 fs.writeFileSync(path.join(out,'catalog.json'),JSON.stringify(rows,null,2)+'\n')

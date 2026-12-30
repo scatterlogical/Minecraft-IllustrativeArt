@@ -167,7 +167,8 @@ function clearZoom(){
  el('preview').replaceChildren()
 }
 function dimensions(row){
- const width=row.width*size/128,height=row.height*size/128
+ const scale=row.fixedResolution?1:size/128
+ const width=row.width*scale,height=row.height*scale
  let [cols,rows]=layouts[row.layout]||[1,1]
  const a=row.animation
  if(a){

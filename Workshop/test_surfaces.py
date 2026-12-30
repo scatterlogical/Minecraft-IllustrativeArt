@@ -2,6 +2,7 @@
 import csv
 import json
 import shutil
+import struct
 import subprocess
 import sys
 import tempfile
@@ -54,3 +55,10 @@ class Surfaces(unittest.TestCase):
                     expected = {f'assets/{mod}/textures/{key}.png' for mod, key in ledger}
                     self.assertCountEqual(expected, [name for name in archive.namelist() if name.endswith('.png')])
                     self.assertIsNone(archive.testzip())
+                    prefix = 'assets/twilightforest/textures/entity/'
+                    boats = [name for name in expected if name.startswith(prefix + 'chest_boat/')]
+                    self.assertEqual(len(boats), 8)
+                    for name in boats:
+                        self.assertEqual(struct.unpack('>II', archive.read(name)[16:24]), (128, 128))
+                        plain = name.replace('/chest_boat/', '/boat/')
+                        self.assertEqual(struct.unpack('>II', archive.read(plain)[16:24]), (size, size // 2))
