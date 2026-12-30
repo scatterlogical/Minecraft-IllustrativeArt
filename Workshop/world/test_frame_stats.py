@@ -6,7 +6,7 @@ import unittest
 
 import numpy as np
 
-from frame_stats import measure, observations, pixels
+from frame_stats import TANK_ROW, check_tanks, measure, observations, pixels, tank_changes
 from run_world import inventory_visible, platform_visible
 
 
@@ -44,11 +44,25 @@ class FrameStats(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "changed"):
                 pixels(folder, entry, "stock")
 
+    def test_tank_motion(self):
+        rows = [dict(size=size, subject=item, over_8=int("@" in item))
+                for item in TANK_ROW for size in ("stock", "64x", "128x")]
+        check_tanks(rows)
+        for index in [0, -1]:
+            changed = [dict(row) for row in rows]
+            changed[index]["over_8"] ^= 1
+            with self.assertRaisesRegex(ValueError, "tank motion"):
+                check_tanks(changed)
+        with self.assertRaisesRegex(ValueError, "tank motion"):
+            check_tanks(rows[1:])
+
     def test_empty_index(self):
         with tempfile.TemporaryDirectory() as temp:
             folder = Path(temp)
             (folder / "frames.json").write_text(json.dumps([]))
             self.assertEqual(list(observations(folder)), [])
+            with self.assertRaisesRegex(ValueError, "consecutive samples"):
+                list(tank_changes(folder))
 
 
 if __name__ == "__main__":

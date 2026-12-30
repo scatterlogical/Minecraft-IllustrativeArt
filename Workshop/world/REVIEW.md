@@ -88,6 +88,12 @@ frame on the same page. The 8 and 48 thresholds count pixels where any channel d
 specified value out of 255. Review unchanged views and large differences on the plates. Changes can also
 come from particles, lighting or moving actors. Pixel changes alone cannot establish which effect animated.
 
+For multiple samples of the standard fluids scene, append `--check-tanks out\tanks.tsv`. This checks
+a fixed 108 by 93 pixel area per subject on the standard 1024 by 512 framebuffer. Each tank must change
+by over eight in at least one channel somewhere across the samples. The adjacent capacitor bank must stay
+within that tolerance. Slow animations can require more samples. Inspect the plates to confirm that any
+differences are in the fluid and that the view stayed still.
+
 ## Interface changes after a capture
 
 By default the comparison requires matching archive hashes. For subsequent changes confined to interfaces,

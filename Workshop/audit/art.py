@@ -65,10 +65,10 @@ def validate(key, size, meta):
     return errors
 
 
-def source_pixels(data, flags):
+def source_pixels(data, flags, decode=None):
     """Retry the comparison without an invalid ancillary ICC profile. Never alter the archive."""
     try:
-        return pixels(data)
+        return (decode or pixels)(data)
     except OSError:
         if not data.startswith(b"\x89PNG\r\n\x1a\n"):
             raise
@@ -89,7 +89,7 @@ def source_pixels(data, flags):
             offset = end
         if not ignored or offset != len(data) or kind != b"IEND":
             raise
-        result = pixels(b"".join(parts))
+        result = (decode or pixels)(b"".join(parts))
         flags.add("source-bad-icc-crc")
         return result
 

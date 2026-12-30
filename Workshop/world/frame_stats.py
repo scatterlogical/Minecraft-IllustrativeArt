@@ -51,15 +51,56 @@ def observations(folder):
         previous = current
 
 
+TANK_ROW = [
+    "enderio:fluid_tank@modern_industrialization:steam",
+    "enderio:fluid_tank@modern_industrialization:acetylene",
+    "enderio:fluid_tank@minecraft:water",
+    "enderio:advanced_capacitor_bank",
+]
+
+
+def tank_changes(folder):
+    """Test motion inside each tank separately, with the neighbouring static block as a camera control."""
+    frames = [row for row in json.loads((folder / "frames.json").read_text()) if row["group"] == "fluids"]
+    if len(frames) < 2 or any(row["subjects"] != TANK_ROW or row["sample"] != i for i, row in enumerate(frames)):
+        raise ValueError("Expected consecutive samples of the standard fluids scene")
+    for size in ("stock", "64x", "128x"):
+        previous = None
+        for frame in frames:
+            current = pixels(folder, frame, size)
+            if current.shape != (512, 1024, 3):
+                raise ValueError("Tank checks require the standard 1024 by 512 framebuffer")
+            if previous is not None:
+                for subject, center in zip(TANK_ROW, (213, 402, 585, 760)):
+                    region = np.s_[229:322, center - 54:center + 54]
+                    yield dict(size=size, sample=frame["sample"], subject=subject,
+                               **measure(previous[region], current[region]))
+            previous = current
+
+
+def check_tanks(rows):
+    for size in ("stock", "64x", "128x"):
+        for subject in TANK_ROW:
+            matching = [r for r in rows if r["size"] == size and r["subject"] == subject]
+            if not matching or any(row["over_8"] > 0 for row in matching) != ("@" in subject):
+                raise ValueError("Unexpected or missing tank motion result for " + size + " " + subject)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("report", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--check-tanks", type=Path, metavar="TSV",
+                        help="Check for motion in each standard tank and a static control")
     args = parser.parse_args()
     rows = list(observations(args.report))
     if not rows:
         raise SystemExit("Empty frame index")
     write_rows(args.output, rows, list(rows[0]))
+    if args.check_tanks:
+        tanks = list(tank_changes(args.report))
+        write_rows(args.check_tanks, tanks, list(tanks[0]))
+        check_tanks(tanks)
     counts = Counter((row["reference"], row["size"]) for row in rows)
     changes = Counter((row["reference"], row["size"]) for row in rows if row["over_8"] > 0)
     for pair, total in sorted(counts.items()):
