@@ -84,7 +84,7 @@ def pack(out, batch, rows, jobs, size):
         file = out / 'dist' / filename
         write_zip(file, resources)
         collection[filename] = file.read_bytes()
-    if len(jobs) > 1:
+    if len(jobs) > 1 or batch.startswith('wave'):
         label = f'Illustrated | {batch} | {size}x | MC 1.21.1'
         full['pack.mcmeta'] = encode({'pack': {'pack_format': 34, 'description': label}})
         write_zip(out / f'Illustrated-{batch}-{size}x.zip', full)
@@ -133,7 +133,7 @@ def run(batch, audit=False):
         files, stats = pack(out, batch, rows, jobs, size)
         collection.update(files)
         memory.extend(stats)
-    if len(jobs) > 1:
+    if len(jobs) > 1 or batch.startswith('wave'):
         write_zip(out / f'Illustrated-{batch}-individual.zip', collection, ZIP_STORED)
     record(out / 'memory.csv', memory)
     print('Verified', len(collection), 'individual packs in', out)
