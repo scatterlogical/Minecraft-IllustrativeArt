@@ -1,4 +1,6 @@
-# Wave 1 test build
+# Production status
+
+## Wave 1 test build
 
 The [path ledger](wave1.csv) accounts for all 490 original candidates in 129 namespaces.
 
@@ -39,3 +41,18 @@ The per-mod archives were checked against the combined build at both sizes.
 | [wave2e](wave2e.csv) | 3 | 800 | 51 | 2 | 800 | 0 |
 | [wave2f](wave2f.csv) | 1 | 3635 | 0 | 0 | 3635 | 0 |
 | [wave2g](wave2g.csv) | 1 | 11432 | 0 | 879 | 11432 | 0 |
+| **Wave 2** | **37** | **18136** | **75** | **974** | **18106** | **30** |
+
+Run `Workshop\Run.cmd wave2` to reproduce the combined packs and the 74 individual ZIPs.
+The full build reproduced every individual archive from the seven batches byte for byte.
+Both resolutions were reviewed on thumbnail sheets. The gallery contains 15517 distinct PNGs per size.
+Raw RGBA totals 1148.69 MiB at 128x and 287.17 MiB at 64x, including all frames before mipmaps and compression.
+These numbers describe the new files only. They cannot predict a client's VRAM change.
+
+For an in-game check, disable overlapping remap packs. Compare Chisel connected glass, wood, masonry and
+random grids in groups and as single blocks. In Chipped check the bordered raw metals, CTM seams,
+door halves, trapdoor transparency and glass against day and night backgrounds. Also check storage
+tiers in EMI, light states and moving fluid surfaces. The atlas snapshot cannot verify these behaviours.
+
+The remaining queue after Wave 2 contains 35730 candidate paths in 174 namespaces. Prioritise the
+Productive Trees and furniture families next. Review-only paths stay on their original mod textures.

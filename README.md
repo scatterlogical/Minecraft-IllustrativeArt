@@ -7,7 +7,7 @@ A small SVG workshop for faceted Minecraft textures and HD player skins.
 - [Player renderer](renderer.js)
 - [Pack production and rebuild guide](Workshop/)
 - [Production inventory](Backlog/inventory.csv)
-- [Wave 1 results and remaining checks](Backlog/status.md)
+- [Wave results and remaining checks](Backlog/status.md)
 - [Per-mod sources](Packs/)
 
 ## Mod packs

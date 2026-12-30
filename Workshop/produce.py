@@ -8,7 +8,7 @@ from pathlib import Path
 from xml.etree import ElementTree
 from zipfile import ZIP_STORED
 from packing import encode, asset, validate_image, write_zip
-from inventory import record, table, ROOT, BACKLOG
+from inventory import assignments, record, table, ROOT, BACKLOG
 
 HERE = Path(__file__).resolve().parent
 INDEX = {row['namespace']: row for row in table(BACKLOG / 'inventory.csv')}
@@ -16,15 +16,11 @@ HEADER = ['namespace', 'version', 'path', 'treatment', 'note']
 
 
 def select(batch):
-    file = BACKLOG / (batch + '.json')
-    if file.is_file():
-        inventory = json.loads(file.read_text())
+    if re.fullmatch(r'wave[0-9]+[a-z]?', batch):
+        inventory = {ns: keys for ns, (name, keys) in assignments().items()
+                     if name == batch or re.fullmatch(batch + '[a-z]', name)}
     else:
-        inventory = {}
-        for path in sorted(BACKLOG.glob('wave*.json')):
-            data = json.loads(path.read_text())
-            if batch in data:
-                inventory[batch] = data[batch]
+        inventory = {ns: keys for ns, (_, keys) in assignments().items() if ns == batch}
     if not inventory or not isinstance(inventory, dict):
         raise ValueError('Unknown batch or pack')
     jobs, report = [], [HEADER]

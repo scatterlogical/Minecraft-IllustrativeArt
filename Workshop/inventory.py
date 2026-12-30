@@ -21,6 +21,16 @@ def record(path, rows):
         writer.writerows(rows)
 
 
+def assignments():
+    result = {}
+    for manifest in sorted(BACKLOG.glob('wave*.json')):
+        for namespace, keys in json.loads(manifest.read_text()).items():
+            if namespace in result:
+                raise ValueError('Duplicate namespace across batches: ' + namespace)
+            result[namespace] = (manifest.stem, keys)
+    return result
+
+
 def inventory(folder, log, output):
     mods = {}
     if log:
@@ -41,7 +51,8 @@ def inventory(folder, log, output):
         paths[ns].add(key.removesuffix('.png'))
     output.mkdir(parents=True, exist_ok=True)
     index = [['namespace', 'name', 'version', 'gaps', 'route']]
-    first = {}
+    assigned = assignments()
+    waves = {}
     prior = {'silentgear', 'sgearmetalworks'}
     for path in ROOT.glob('*/pack.json'):
         prior.add(json.loads(path.read_text())['namespace'])
@@ -51,17 +62,20 @@ def inventory(folder, log, output):
             raise ValueError(f'Incomplete inventory for {ns}')
         name, version = mods.get(ns, [ns.replace('_', ' ').title(), 'unknown'])
         route = 'existing' if ns in prior else 'direct' if not count else 'wave1' if count <= 10 else 'queued'
+        if ns in assigned and count:
+            route = assigned[ns][0]
         index.append([ns, name, version, count, route])
-        if route == 'wave1':
-            first[ns] = sorted(paths[ns])
+        if route.startswith('wave'):
+            waves.setdefault(route, {})[ns] = sorted(paths[ns])
     record(output / 'inventory.csv', index)
-    (output / 'wave1.json').write_text(json.dumps(first, indent=2) + '\n')
+    for batch, targets in waves.items():
+        (output / (batch + '.json')).write_text(json.dumps(targets, indent=2) + '\n')
     record(output / 'gaps.csv', [['namespace', 'path']] +
            [[ns, key] for ns in sorted(paths) for key in sorted(paths[ns])])
 
 
 def inspect(mods, output):
-    targets = json.loads((BACKLOG / 'wave1.json').read_text())
+    targets = {ns: keys for ns, (_, keys) in assignments().items()}
     live = {}
     for path in sorted(mods.glob('*.jar')):
         with zipfile.ZipFile(path) as archive:

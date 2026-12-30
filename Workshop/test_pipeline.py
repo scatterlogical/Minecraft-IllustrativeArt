@@ -18,7 +18,8 @@ class Pipeline(unittest.TestCase):
             backlog.mkdir()
             names = ['example_a', 'example_b']
             (backlog / 'inventory.csv').write_text('namespace,name,version\nexample_a,A,1\nexample_b,B,2\n')
-            (backlog / 'wave0.json').write_text(json.dumps({n: ['item/test'] for n in names}))
+            for suffix, name in zip('ab', names):
+                (backlog / f'wave0{suffix}.json').write_text(json.dumps({name: ['item/test']}))
             for name in names:
                 folder = root / 'Packs' / name
                 folder.mkdir(parents=True)
@@ -34,10 +35,18 @@ class Pipeline(unittest.TestCase):
                             key = f'assets/{name}/textures/item/test.png'
                             self.assertEqual(set(archive.namelist()), {'pack.mcmeta', key})
                             self.assertEqual(archive.read(key), all_files.read(key))
+            subprocess.run(command + ['wave0a'], check=True)
+            with zipfile.ZipFile(root / 'out/wave0a/Illustrated-wave0a-individual.zip') as archive:
+                self.assertEqual(len(archive.namelist()), 2)
+                self.assertTrue(all('example_a' in entry for entry in archive.namelist()))
             (folder / 'art.cjs').write_text('module.exports=f=>key=>\'<use href="#missing"/>\'')
             failure = subprocess.run(command + [name], capture_output=True, text=True)
             self.assertNotEqual(failure.returncode, 0)
             self.assertIn('Unresolved SVG reference', failure.stderr)
+            (backlog / 'wave1.json').write_text(json.dumps({names[0]: ['item/test']}))
+            duplicate = subprocess.run(command + ['wave0', '--audit'], capture_output=True, text=True)
+            self.assertNotEqual(duplicate.returncode, 0)
+            self.assertIn('Duplicate namespace', duplicate.stderr)
 
 
 if __name__ == '__main__':

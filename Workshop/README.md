@@ -8,7 +8,8 @@ of verified visual defects.
 ## Build
 
 Install Node.js 22.12+, Inkscape 1.4 and Python 3.10+. Run npm install at repository root for sharp.
-Use a short checkout path on Windows. From the root run Workshop\Run.cmd wave1 or pass one namespace instead.
+Use a short checkout path on Windows. From the root run `Workshop\Run.cmd wave2` for the entire second wave.
+Use `Workshop\Run.cmd wave2f` for a single batch or `Workshop\Run.cmd chisel` for one mod.
 Each pack with art has its own Packs/<namespace>/Rebuild.cmd. On Linux run python3 Workshop/produce.py wave1.
 Wave packs use Workshop and Backlog. The nine earlier packs have build instructions in their own directories.
 Silent Gear and Metalworks share the gear generator here. Each game ZIP is independent.
@@ -22,9 +23,10 @@ Install one resolution per namespace. Disable legacy model and atlas remaps that
    family. Use python3 Workshop/produce.py wave1 --audit to list pending work without exporting artwork.
 2. Refresh from a builder report with python3 Workshop/inventory.py --reports PATH --log LOGFILE.
    Compare out/inventory with the checked-in baseline. Review drift before replacing any active manifest.
-   Use --mods PATH to inventory dimensions, duplicates and metadata for Wave 1 from local jars.
+   Use --mods PATH to inventory dimensions, duplicates and metadata for every assigned batch from local jars.
 3. For a new wave, group the relevant rows from gaps.csv into a waveN.json mapping namespace to texture keys.
-   Each namespace belongs to one wave. Keep technical exclusions in native and unresolved layout work in review
+   Put each namespace in just one manifest. A wave can be split into wave2a.json, wave2b.json and so on.
+   The wave number selects all of its batches. Keep technical exclusions in native and unresolved layout work in review
    in its pack.json. Do not count those paths as finished artwork. Unknown versions require extra scrutiny.
 4. Supply art.cjs exporting a function of the toolkit that returns a drawing function of the texture key.
    Return SVG body text or an object with body, w, h and mcmeta. Draw every remaining key. Preserve native
