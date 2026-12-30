@@ -172,3 +172,4 @@ The per-mod archives were checked against the combined build at both sizes.
 | Batch | Packs | Illustrated | Native | Review | Atlas matches | Unobserved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [wave7a](wave7a.csv) | 1 | 312 | 1 | 71 | 312 | 0 |
+| [wave7b](wave7b.csv) | 1 | 712 | 0 | 478 | 709 | 3 |
