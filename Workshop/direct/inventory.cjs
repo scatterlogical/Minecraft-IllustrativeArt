@@ -1,6 +1,7 @@
 // A six-shade material and its accent can share a silhouette across metals, crops and dye sets.
 const {pigment}=require('../details/materials.cjs')
 const variants=require('./variants.cjs')
+const inlays=require('./inlays.cjs')
 const cache=new WeakMap()
 module.exports=(kit,ns,key,recipe,i,count,seed)=>{
  if(!cache.has(kit))cache.set(kit,require('../industry.cjs')(kit))
@@ -38,6 +39,9 @@ module.exports=(kit,ns,key,recipe,i,count,seed)=>{
   return has('empty')?f.heart(d):half
  }
  function metal(){
+  if(ns==='actuallyadditions'&&/^(palis|void)_crystal_shard$/.test(name))return inlays.fragment(f,m)
+  if(ns==='waystones'&&name==='crumbling_attuned_shard')return inlays.crumbling(f,m)
+  if(ns==='allthemodium'&&name==='unobtainium_allthemodium_alloy_dust')return inlays.alloyDust(f,m)
   if(alloy&&(part==='shard'||name.startsWith('dirty_')))return f.part(m,name)
   if(ns==='sophisticatedbackpacks'&&part==='upgrade')return variants.upgrade(f,name)
   if(part==='sign'&&(ns==='farmersdelight'||has('hanging')))return variants.sign(f,name,m)

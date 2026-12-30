@@ -30,6 +30,8 @@ module.exports=kit=>{
   if(has('bites'))return f.dust(q)
   if(has('hands'))return f.paw(h)
   if(has('bucket'))return f.bucket(s,c)
+  if(n==='sesame_seeds')return repeat(5,i=>rot(72*i,plate(l,52,14,21,37,8)+gem(l,68,25,.39)))
+  if(n==='sesame_seed')return repeat(7,i=>f.at(28+i*31%76,30+i*13%65,plate(c,-9,-16,18,32,8),1,i*39))
   if(has('seed'))return f.dust(c)
   if(has('book'))return f.book(nori)+gem(j,62,53,1.1)
   if(has('knife'))return rot(37,plate(h,48,55,17,73)+plate(s,42,6,56,77,8)+gem(d,84,21,.46))

@@ -79,7 +79,12 @@ module.exports=kit=>{
    if(has('boots'))return f.boot(c)+at(74,40,scale(accent),.93)
    return f.chest(c)+at(64,62,scale(accent),1.15)
   }
-  if(/sword|hoe|axe|shovel|dagger|spear|macuahuitl|slapper/.test(name))return f.tool(c,name)+
+  if(name==='hippocampus_slapper')return rot(42,plate(h,55,52,18,70)+plate(b,50,82,28,11)+
+   path(t,3,'M31 58L12 12 51 22 64 40 79 20 115 13 98 59 64 80Z',5)+
+   path(e,4,'M19 19L42 27 61 63Z M105 20L83 25 70 63Z')+gem(u,64,64,.72))
+  if(name==='dread_knight_sword')return f.tool(u,'sword')+place(25,62,39,skull(e,false))+f.spark(e,89,36,.6)
+  if(name==='dragon_debug_stick')return rot(41,plate(v,56,16,16,106)+ring(m,64,29,.73)+gem(t,64,29,.74))
+  if(/sword|hoe|axe|shovel|dagger|spear|macuahuitl/.test(name))return f.tool(c,name)+
    (has('dragonsteel')?f.spark(c,86,33,.48):'')
   if(has('egg'))return has('giant')?egg(c):place(11,11,106,egg(c))
   if(has('gorgon'))return f.spin(8,gem(l,64,29,1.23))+place(22,25,83,skull(l,false))
@@ -92,7 +97,8 @@ module.exports=kit=>{
    path(c,3,'M39 40L64 4 89 40 64 32Z M43 119L44 90 64 78 84 90V119L64 108Z',3))
   if(has('bow'))return f.bow(c,has('pulling')?Number(name.slice(-1))+1:0)
   if(has('heart'))return f.heart(c)
-  if(has('ambrosia'))return f.jar(b)
+  if(name==='ambrosia')return plate(h,13,49,102,50,22)+plate(m,8,32,112,38,16)+
+   repeat(5,i=>gem(i%2?q:b,24+i*20,46+i%2*9,.56))+f.spark(b,85,27,.61)
   if(has('venom')||has('blood')||has('tea'))return f.flask(c)
   if(has('jar'))return f.jar([q,e,l,m,v,b][Number(name.slice(-1))+1]||s)
   if(has('leather'))return path(c,3,'M21 7L53 26H77L109 8 118 33 96 57 115 103 85 96 59 118 36 94 9 101 27 53 8 27Z',4)
@@ -101,12 +107,16 @@ module.exports=kit=>{
   if(name.endsWith('_stick')||has('_stick_')||has('wand')||has('staff')||has('scepter'))return rot(41,
    plate(h,55,14,18,108)+
    ring(c,64,30,.66)+gem(has('queen')?m:c,64,30,.77))
+  if(name==='cooked_rice_with_ice_dragon_meat')return plate(h,15,49,98,60,22)+plate(e,8,32,112,37,16)+
+   repeat(8,i=>gem(q,22+i*12,40+i%3*7,.57))+rot(-28,plate(w,51,29,38,47,8)+plate(q,58,12,20,26,6))
   if(has('meal')||has('rice')||has('stew'))return plate(h,15,49,98,60,22)+plate(c,8,32,112,37,16)+
    repeat(5,i=>gem(has('sickly')?l:has('creative')?v:b,24+i*20,46+i%2*9,.66))
   if(has('meat'))return rot(28,plate(c,14,29,100,64,28)+round(q,83,62,.31))
   if(has('chain'))return has('link')?ring(s,64,64,1.44):f.link(has('sticky')?l:s)
   if(has('dust')||has('cream'))return f.dust(c)
   if(has('bone'))return rot(41,plate(c,56,23,16,82)+repeat(4,i=>round(c,54+20*(i%2),22+84*(i>>1),.33)))
+  if(name==='stymphalian_bird_feather_bundle')return rot(34,repeat(3,i=>rot(i*21-21,
+   path(c,3,'M64 113L44 42 64 7 85 42Z',4)+path(c,5,'M64 99L51 44 63 16Z'),64,108))+plate(h,41,85,48,19))
   if(has('feather')||has('fin'))return rot(33,
    path(c,3,'M57 119L55 96 34 68 38 20 74 6 95 37 83 58 92 52 83 77 64 97Z',4)+
    path(c,1,'M57 115L71 19 64 99Z'))

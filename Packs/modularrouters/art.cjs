@@ -23,7 +23,7 @@ module.exports=kit=>{
   }
   if(name==='manual')return f.book(t)
   const c=name.includes('augment')?v:name.includes('module')?t:name.includes('filter')?s:b
-  if(name.includes('layer'))return name.endsWith('0')?plate(c,14,14,100,100,8):f.four(gem(q,64,19,.52))
+  if(/_layer[01]$/.test(name))return name.endsWith('0')?plate(c,14,14,100,100,8):f.four(gem(q,64,19,.52))
   const id=Object.keys(symbols).find(k=>k==='mod'?name.startsWith('mod_'):name.includes(k))
   if(!id)throw Error(key)
   const overlay=name.includes('energy_distributor')?f.place(50,62,48,bolt(q)):''

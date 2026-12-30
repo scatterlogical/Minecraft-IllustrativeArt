@@ -6,10 +6,23 @@ module.exports=kit=>{
   const [type,kind,part]=key.split('/'),name=key.split('/').pop(),has=t=>key.includes(t)
   const c=f.metal(key),on=has('active')
   if(type==='item'){
+   if(name==='composted_manure_bucket')return f.bucket(s,d)+
+    path(l,3,'M61 64L26 39 26 18 54 27 68 48 78 26 100 15 97 42 74 55 69 72Z',3)
    if(has('bucket'))return f.bucket(s,has('water')?e:has('manure')?h:has('blazing')?a:has('honey')?b:
     has('acid')?l:has('chloride')?q:has('hydroxide')?u:v)
    if(has('nano')||has('nyano')){
     const tone=has('quantum_overlay')?e:has('overlay')?v:d
+    if(name==='nano_gravichestplate_overlay')return ring(v,64,59,.72)+gem(t,64,59,.8)
+    if(name==='nyano_helmet_overlay')return plate(v,40,55,49,8)+gem(v,30,33,.51)+gem(v,97,33,.51)
+    if(name==='nyano_quantum_helmet_quantum_overlay')return gem(e,30,28,.58)+gem(e,97,28,.58)
+    if(/^n(y?)ano_quantum_[a-z]+_overlay$/.test(name)){
+     if(has('boots'))return plate(e,58,40,35,23)+gem(v,76,52,.52)
+     if(has('leggings'))return plate(e,26,17,76,14)+gem(v,64,23,.84)
+     if(has('chestplate'))return path(e,3,'M30 32L64 57 98 32 89 56 64 77 39 56Z',3)+gem(v,64,57,.68)
+     if(has('saber'))return rot(39,plate(e,55,12,18,60)+plate(v,60,16,8,52))
+     if(has('helmet'))return path(e,3,'M25 59L85 42 105 55 93 64 40 72Z',2)+
+      (has('nyano')?gem(v,64,36,.56):'')
+    }
     if(has('overlay'))return has('saber')?rot(39,plate(tone,60,12,8,60)):
      has('helmet')?plate(tone,40,55,49,8):has('boots')?gem(tone,69,54,1):has('leggings')?
       gem(tone,64,21,.88):gem(tone,64,59,1.29)
@@ -21,6 +34,8 @@ module.exports=kit=>{
    }
    if(has('solar')||has('photovoltaic'))return place(12,12,104,f.solar(c))
    if(has('dust')||has('plate'))return f.part(c,key)
+   if(name==='ultimate_laser_drill')return rot(41,plate(d,46,53,36,69)+plate(v,38,38,52,41,9)+
+    plate(s,44,23,40,23)+plate(e,57,4,14,27)+gem(t,64,58,.77)+f.spark(q,64,14,.36))
    if(has('drill'))return has('overlay')?f.spark(t,86,28,.7):rot(41,plate(d,47,62,34,59)+
     path(s,3,'M64 6L92 68H36Z',5)+repeat(3,i=>plate(t,54-i*6,25+i*14,20+12*i,6)))
    if(has('chainsaw'))return rot(45,plate(s,43,7,42,85,15)+repeat(7,i=>plate(d,39,18+i*10,50,6))+

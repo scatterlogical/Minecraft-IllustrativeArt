@@ -52,6 +52,21 @@ module.exports=kit=>{
  }
  const draw=name=>{
   const m=tone(name,b),i=seed(name)
+  if(/^(caravane|chevre|feta|ricotta)$/.test(name))return plate(m,10,38,108,67,23)+
+   plate(m,10,17,108,59,24)+path(m,5,'M15 44L33 22H94L46 31Z')+round(m,42,87,.13)+round(m,88,80,.17)
+  if(/^(lemon|peach|plum|orange)_fruit_sapling$/.test(name))return place(5,4,118,plant(name))+
+   round(m,38,55,.35)+round(m,84,45,.28)
+  if(name==='rice'||name==='oats')return repeat(7,n=>at(26+n*37%81,23+n*53%80,plate(m,-8,-14,16,29,7),1,n*42))
+  if(name==='spiced_pears')return plate(h,10,58,108,53,22)+place(24,8,80,produce('pear'))+
+   rot(34,plate(h,75,20,14,71))+crumb(b,4)
+  if(name==='eggs_fried')return round(d,64,64,1.26)+plate(q,14,38,100,53,20)+round(a,42,65,.4)+round(a,85,65,.4)
+  if(name==='ranch')return f.jar(m)+repeat(5,n=>gem(l,35+13*n,37+n%2*22,.31))
+  if(name==='whipped_cream')return plate(h,12,56,104,53,17)+plate(q,8,48,112,27,13)+
+   plate(q,22,31,84,21,10)+path(q,4,'M36 31L56 24 71 6 85 15 94 31Z',3)
+  if(name==='chicken_dumplings')return soup(m,false,name)+repeat(3,n=>round(q,34+n*30,42-n%2*12,.39))
+  if(name==='chicken_rice')return soup(q,false,name)+repeat(7,n=>gem(m,28+n*12,30+n%3*10,.52))
+  if(name==='pea_soup_pot')return soup(l,true,name)+repeat(4,n=>round(l,28+n*23,39+n%2*12,.25))
+  if(name==='wellington')return steak(m)+repeat(3,n=>rot(-24,plate(b,29+n*23,37,11,49)))
   if(name.includes('sapling'))return place(5,4,118,plant(name))
   if(name.startsWith('bagel')||name.startsWith('biscuits')||name==='salami_rye')return bread(m,name)
   if(/sliced_|chips|crackers/.test(name))return repeat(3,k=>at(k*22+12,34+k*13,rot(36,plate(m,0,0,53,35,11),26,17)))

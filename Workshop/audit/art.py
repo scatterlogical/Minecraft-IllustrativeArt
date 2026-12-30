@@ -3,6 +3,8 @@ import hashlib
 import json
 from io import BytesIO
 from pathlib import Path
+from struct import unpack_from
+from zlib import crc32
 from zipfile import ZipFile
 
 from PIL import Image, ImageChops
@@ -63,6 +65,35 @@ def validate(key, size, meta):
     return errors
 
 
+def source_pixels(data, flags):
+    """Retry the comparison without an invalid ancillary ICC profile. Never alter the archive."""
+    try:
+        return pixels(data)
+    except OSError:
+        if not data.startswith(b"\x89PNG\r\n\x1a\n"):
+            raise
+        parts = [data[:8]]
+        offset = 8
+        ignored = False
+        while offset + 12 <= len(data):
+            length, kind = unpack_from(">I4s", data, offset)
+            end = offset + length + 12
+            if end > len(data):
+                raise
+            if crc32(data[offset + 4:end - 4]) != unpack_from(">I", data, end - 4)[0]:
+                if kind != b"iCCP":
+                    raise
+                ignored = True
+            else:
+                parts.append(data[offset:end])
+            offset = end
+        if not ignored or offset != len(data) or kind != b"IEND":
+            raise
+        result = pixels(b"".join(parts))
+        flags.add("source-bad-icc-crc")
+        return result
+
+
 def pixels(data):
     with Image.open(BytesIO(data)) as image:
         image = image.convert("RGBA")
@@ -108,7 +139,7 @@ def image_rows(packs, sources):
             if len(archives) > 1:
                 flags.add("multiple-providers")
             try:
-                original = pixels(archives[0].read(path))
+                original = source_pixels(archives[0].read(path), flags)
                 if meta_path in archives[0].NameToInfo:
                     meta = read_json(archives[0].read(meta_path))
                 try:
