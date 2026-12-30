@@ -5,6 +5,25 @@ const trace=(d,c,w,fill='none')=>'<path stroke-linejoin="round" stroke-linecap="
 const group=(t,b)=>'<g transform="'+t+'">'+b+'</g>'
 const box=(x,y,w,h,c,r=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+c+'"/>'
 const signs={
+ eye:'M2 12Q12-3 22 12Q12 27 2 12ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12',
+ mic:'M8 6A4 4 0 0 1 16 6V10A4 4 0 0 1 8 10ZM4 10A8 8 0 0 0 20 10M12 18V22M8 22H16',
+ headset:'M3 15V11A9 9 0 0 1 21 11V15M3 12H7V20H3ZM17 12H21V20H17Z',
+ disc:'M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M12 12v.1',
+ radio:'M4 8H20V20H4ZM5 8L18 3M8 12H16M8 16H11',priority:'M12 4V14M12 20v.2',
+ broadcast:'M6 5Q0 12 6 19M18 5Q24 12 18 19M9 9Q6 12 9 15M15 9Q18 12 15 15M12 12h.1',
+ key:'M10 13A5.5 5.5 0 1 1 13 10L21 18V21H17V18H14Z',
+ shield:'M3 6L12 3 21 6 19 16 12 21 5 16Z',slash:'M4 4L20 20',
+ ring:'M20 14A8 8 0 1 1 4 14A8 8 0 1 1 20 14M8 4L12 2 16 4 12 9Z',
+ arm:'M5 19L9 5 15 3 20 8 13 21ZM7 14L15 17',chest:'M3 6L8 3 12 7 16 3 21 6 18 13 17 21H7L6 13Z',
+ feet:'M4 5H13V13L21 16V21H3ZM4 10H13',head:'M3 6L12 3 21 6V19L16 21V13H8V21L3 19Z',
+ leg:'M4 3H20V21H14L12 11 10 21H4ZM5 8H19',anklet:'M8 3V14H17L21 19H4V3M3 10H14M12 12V14',
+ back:'M4 8H20V21H4ZM8 8V4H16V8M8 20V13H16V20',belt:'M3 8H21V16H3ZM9 6H15V18H9Z',
+ cape:'M7 4L17 4 21 21 15 18 11 21 3 19Z',charm:'M12 2L15 9 22 10 16 15 18 22 12 18 6 22 8 15 2 10 9 9Z',
+ cosmetic:'M4 20L17 7 20 10 7 22ZM5 4V10M2 7H8M14 2V4M20 17V19',
+ face:'M3 7H21V14L16 17 12 13 8 17 3 14ZM7 10H9M15 10H17',
+ hand:'M8 19L3 12 5 10 8 12V5H11V10 3H14V10 5H17V12 8H20V16L17 21H9Z',
+ hat:'M3 17H21M6 16L10 5H15L18 16M8 12H16',necklace:'M3 4L7 11 12 15 17 11 21 4M12 15L16 18 12 22 8 18Z',
+ socks:'M10 4H19V15L11 21H5L4 17 10 12ZM10 8H19',wrist:'M9 3H16L19 20H5ZM7 9H17M7 16H17',
  bookmark:'M5 3H19V21L12 16 5 21Z',calendar:'M3 6H21V21H3ZM8 3V8M16 3V8M3 11H21M8 16H12',
  controller:'M2 18L5 6H19L22 18L19 20L15 15H9L5 20ZM6 11H10M8 9V13M15 11h.1M18 9h.1',
  crop:'M2 6H18V22M6 2V18H22',external_link:'M10 5H4V20H19V15M13 3H21V11M21 3L11 13',
@@ -73,7 +92,7 @@ function control(name,state='normal',button=false,badge){
    ({check:'#6bffd2',cross:'#ff7866',alert:'#ffb346',delete:'#ff9880',info:'#81f4ff'})[name]||'#ffe6a5'
  const symbol=glyph(name,color)
  const art=badge?group('translate(1 1) scale(.77)',symbol)+
-   group('translate(12 12) scale(.49)',glyph(badge,'#7fffe9')):symbol
+   group('translate(12 12) scale(.49)',glyph(badge,badge==='cross'?'#ff7866':'#7fffe9')):symbol
  return (button?plate(state):'')+group(button?'translate(17 16) scale(3.92)':'translate(4 4) scale(5)',art)
 }
 function toggle(on,state){

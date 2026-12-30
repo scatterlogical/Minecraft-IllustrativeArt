@@ -1,0 +1,21 @@
+[
+  [
+    "gui/accessories_open_icon",
+    "gui/accessories_open_icon_hovered"
+  ],
+  [
+    "gui/sprites/8x8/button",
+    "gui/sprites/8x8/button_disabled",
+    "gui/sprites/8x8/button_highlighted"
+  ],
+  [
+    "gui/sprites/widget/12x12/button",
+    "gui/sprites/widget/12x12/button_disabled",
+    "gui/sprites/widget/12x12/button_highlighted"
+  ],
+  [
+    "gui/sprites/widget/8x8/button",
+    "gui/sprites/widget/8x8/button_disabled",
+    "gui/sprites/widget/8x8/button_highlighted"
+  ]
+]
