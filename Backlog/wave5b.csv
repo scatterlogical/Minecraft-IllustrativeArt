@@ -1,0 +1,1240 @@
+namespace,version,path,treatment,note
+forbidden_arcanus,2.6.2,block/arcane_crystal_block,illustrated,
+forbidden_arcanus,2.6.2,block/arcane_crystal_ore/arcane_crystal_ore,illustrated,
+forbidden_arcanus,2.6.2,block/arcane_crystal_ore/arcane_crystal_ore_layer,illustrated,
+forbidden_arcanus,2.6.2,block/arcane_crystal_ore/deepslate_arcane_crystal_ore,illustrated,
+forbidden_arcanus,2.6.2,block/arcane_crystal_ore/deepslate_arcane_crystal_ore_layer,illustrated,
+forbidden_arcanus,2.6.2,block/arcane_dragon_egg_side,illustrated,
+forbidden_arcanus,2.6.2,block/arcane_dragon_egg_top,illustrated,
+forbidden_arcanus,2.6.2,block/arcane_edelwood_door_bottom,illustrated,
+forbidden_arcanus,2.6.2,block/arcane_edelwood_door_top,illustrated,
+forbidden_arcanus,2.6.2,block/arcane_edelwood_planks,illustrated,
+forbidden_arcanus,2.6.2,block/arcane_edelwood_trapdoor,illustrated,
+forbidden_arcanus,2.6.2,block/arcane_polished_darkstone,illustrated,
+forbidden_arcanus,2.6.2,block/arcane_polished_darkstone_pillar,illustrated,
+forbidden_arcanus,2.6.2,block/arcane_polished_darkstone_pillar_side,illustrated,
+forbidden_arcanus,2.6.2,block/arcane_polished_darkstone_pillar_top,illustrated,
+forbidden_arcanus,2.6.2,block/arcane_polished_darkstone_rod_side,illustrated,
+forbidden_arcanus,2.6.2,block/arcane_polished_darkstone_rod_top,illustrated,
+forbidden_arcanus,2.6.2,block/aurum_door_bottom,illustrated,
+forbidden_arcanus,2.6.2,block/aurum_door_top,illustrated,
+forbidden_arcanus,2.6.2,block/aurum_leaves,illustrated,
+forbidden_arcanus,2.6.2,block/aurum_log,illustrated,
+forbidden_arcanus,2.6.2,block/aurum_log_top,illustrated,
+forbidden_arcanus,2.6.2,block/aurum_planks,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/aurum_sapling,illustrated,
+forbidden_arcanus,2.6.2,block/aurum_trapdoor,illustrated,
+forbidden_arcanus,2.6.2,block/black_hole,illustrated,
+forbidden_arcanus,2.6.2,block/black_hole_aura_0,illustrated,
+forbidden_arcanus,2.6.2,block/black_hole_aura_1,illustrated,
+forbidden_arcanus,2.6.2,block/black_hole_aura_2,illustrated,
+forbidden_arcanus,2.6.2,block/chiseled_arcane_polished_darkstone,illustrated,
+forbidden_arcanus,2.6.2,block/chiseled_polished_darkstone,illustrated,
+forbidden_arcanus,2.6.2,block/clibano/clibano_center_front_off,illustrated,
+forbidden_arcanus,2.6.2,block/clibano/clibano_center_side,illustrated,
+forbidden_arcanus,2.6.2,block/clibano/clibano_center_top,illustrated,
+forbidden_arcanus,2.6.2,block/clibano/clibano_corner,illustrated,
+forbidden_arcanus,2.6.2,block/clibano/clibano_side_off,illustrated,
+forbidden_arcanus,2.6.2,block/clibano/enchanted_fire/clibano_center_front,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/clibano/enchanted_fire/clibano_side,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/clibano/fire/clibano_center_front,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/clibano/fire/clibano_side,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/clibano/soul_fire/clibano_center_front,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/clibano/soul_fire/clibano_side,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/corrupted_arcane_crystal_block,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/cracked_polished_darkstone_bricks,illustrated,
+forbidden_arcanus,2.6.2,block/cut_soulless_sandstone_side,illustrated,
+forbidden_arcanus,2.6.2,block/cut_soulless_sandstone_top,illustrated,
+forbidden_arcanus,2.6.2,block/dark_rune_block,illustrated,
+forbidden_arcanus,2.6.2,block/dark_runic_glass,illustrated,
+forbidden_arcanus,2.6.2,block/dark_runic_glass_pane_top,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,block/darkstone,illustrated,
+forbidden_arcanus,2.6.2,block/deorum_block,illustrated,
+forbidden_arcanus,2.6.2,block/deorum_chain,illustrated,
+forbidden_arcanus,2.6.2,block/deorum_door_bottom,illustrated,
+forbidden_arcanus,2.6.2,block/deorum_door_top,illustrated,
+forbidden_arcanus,2.6.2,block/deorum_glass,illustrated,
+forbidden_arcanus,2.6.2,block/deorum_glass_pane_top,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,block/deorum_lantern,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/deorum_soul_lantern,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/deorum_trapdoor,illustrated,
+forbidden_arcanus,2.6.2,block/desk/desk_back,illustrated,
+forbidden_arcanus,2.6.2,block/desk/desk_bottom,illustrated,
+forbidden_arcanus,2.6.2,block/desk/desk_front,illustrated,
+forbidden_arcanus,2.6.2,block/desk/desk_inside,illustrated,
+forbidden_arcanus,2.6.2,block/desk/desk_side,illustrated,
+forbidden_arcanus,2.6.2,block/desk/desk_top,illustrated,
+forbidden_arcanus,2.6.2,block/desk/research_desk_back,illustrated,
+forbidden_arcanus,2.6.2,block/desk/research_desk_side,illustrated,
+forbidden_arcanus,2.6.2,block/edelwood_branch,illustrated,
+forbidden_arcanus,2.6.2,block/edelwood_door_bottom,illustrated,
+forbidden_arcanus,2.6.2,block/edelwood_door_top,illustrated,
+forbidden_arcanus,2.6.2,block/edelwood_ladder,illustrated,
+forbidden_arcanus,2.6.2,block/edelwood_log/edelwood_log,illustrated,
+forbidden_arcanus,2.6.2,block/edelwood_log/edelwood_log_face,illustrated,
+forbidden_arcanus,2.6.2,block/edelwood_log/edelwood_log_inside,illustrated,
+forbidden_arcanus,2.6.2,block/edelwood_log/edelwood_log_leaves,illustrated,
+forbidden_arcanus,2.6.2,block/edelwood_log/edelwood_log_oily,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/edelwood_log/edelwood_log_top,illustrated,
+forbidden_arcanus,2.6.2,block/edelwood_planks,illustrated,
+forbidden_arcanus,2.6.2,block/edelwood_trapdoor,illustrated,
+forbidden_arcanus,2.6.2,block/forbiddenomicon/forbiddenomicon_back,illustrated,
+forbidden_arcanus,2.6.2,block/forbiddenomicon/forbiddenomicon_front,illustrated,
+forbidden_arcanus,2.6.2,block/forbiddenomicon/forbiddenomicon_inside,illustrated,
+forbidden_arcanus,2.6.2,block/forbiddenomicon/forbiddenomicon_side,illustrated,
+forbidden_arcanus,2.6.2,block/fungyss,illustrated,
+forbidden_arcanus,2.6.2,block/fungyss_block,illustrated,
+forbidden_arcanus,2.6.2,block/fungyss_block_inside,illustrated,
+forbidden_arcanus,2.6.2,block/fungyss_door_bottom,illustrated,
+forbidden_arcanus,2.6.2,block/fungyss_door_top,illustrated,
+forbidden_arcanus,2.6.2,block/fungyss_planks,illustrated,
+forbidden_arcanus,2.6.2,block/fungyss_stem,illustrated,
+forbidden_arcanus,2.6.2,block/fungyss_stem_top,illustrated,
+forbidden_arcanus,2.6.2,block/fungyss_trapdoor,illustrated,
+forbidden_arcanus,2.6.2,block/gilded_chiseled_polished_darkstone,illustrated,
+forbidden_arcanus,2.6.2,block/gilded_darkstone,illustrated,
+forbidden_arcanus,2.6.2,block/golden_orchid_stage0,illustrated,
+forbidden_arcanus,2.6.2,block/golden_orchid_stage1,illustrated,
+forbidden_arcanus,2.6.2,block/golden_orchid_stage2,illustrated,
+forbidden_arcanus,2.6.2,block/golden_orchid_stage3,illustrated,
+forbidden_arcanus,2.6.2,block/golden_orchid_stage4,illustrated,
+forbidden_arcanus,2.6.2,block/golden_orchid_stage5,illustrated,
+forbidden_arcanus,2.6.2,block/golden_orchid_stage6,illustrated,
+forbidden_arcanus,2.6.2,block/growing_edelwood,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_1/bottom,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_1/cloth_side,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_1/side,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_1/side_layer,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_1/top,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_1/top_layer,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_2/bottom,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_2/cloth_side,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_2/side,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_2/side_layer,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_2/top,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_2/top_layer,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_3/bottom,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_3/cloth_side,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_3/side,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_3/side_layer,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_3/top,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_3/top_layer,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_4/bottom,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_4/cloth_side,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_4/side,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_4/side_layer,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_4/top,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_4/top_layer,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_5/bottom,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_5/cloth_side,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_5/side,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_5/side_layer,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_5/top,illustrated,
+forbidden_arcanus,2.6.2,block/hephaestus_forge/tier_5/top_layer,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/liquid/aureal_flow,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,block/liquid/aureal_overlay,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,block/liquid/aureal_still,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,block/liquid/blood_flow,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,block/liquid/blood_still,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,block/liquid/experience_flow,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,block/liquid/experience_still,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,block/magical_dirt,illustrated,
+forbidden_arcanus,2.6.2,block/magical_farmland,illustrated,
+forbidden_arcanus,2.6.2,block/magical_farmland_moist,illustrated,
+forbidden_arcanus,2.6.2,block/mortar,illustrated,
+forbidden_arcanus,2.6.2,block/nipa,illustrated,
+forbidden_arcanus,2.6.2,block/nuggety_aurum_leaves,illustrated,
+forbidden_arcanus,2.6.2,block/obelisk/arcane_crystal_obelisk_lower,illustrated,
+forbidden_arcanus,2.6.2,block/obelisk/arcane_crystal_obelisk_middle,illustrated,
+forbidden_arcanus,2.6.2,block/obelisk/arcane_crystal_obelisk_top,illustrated,
+forbidden_arcanus,2.6.2,block/obelisk/arcane_crystal_obelisk_upper,illustrated,
+forbidden_arcanus,2.6.2,block/obelisk/corrupted_arcane_crystal_obelisk_lower,illustrated,
+forbidden_arcanus,2.6.2,block/obelisk/corrupted_arcane_crystal_obelisk_middle,illustrated,
+forbidden_arcanus,2.6.2,block/obelisk/corrupted_arcane_crystal_obelisk_top,illustrated,
+forbidden_arcanus,2.6.2,block/obelisk/corrupted_arcane_crystal_obelisk_upper,illustrated,
+forbidden_arcanus,2.6.2,block/obelisk_base,illustrated,
+forbidden_arcanus,2.6.2,block/obelisk_lower,illustrated,
+forbidden_arcanus,2.6.2,block/obsidian_skull/aurealic_obsidian_skull,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/obsidian_skull/cracked_obsidian_skull,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/obsidian_skull/eternal_obsidian_skull,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/obsidian_skull/fading_obsidian_skull,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/obsidian_skull/fragmented_obsidian_skull,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/obsidian_skull/obsidian_skull,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/obsidiansteel_block,illustrated,
+forbidden_arcanus,2.6.2,block/pedestal/darkstone_pedestal,illustrated,
+forbidden_arcanus,2.6.2,block/pedestal/darkstone_pedestal_top,illustrated,
+forbidden_arcanus,2.6.2,block/pedestal/magnetized_darkstone_pedestal,illustrated,
+forbidden_arcanus,2.6.2,block/pedestal/magnetized_darkstone_pedestal_top,illustrated,
+forbidden_arcanus,2.6.2,block/pedestal/pedestal_bottom,illustrated,
+forbidden_arcanus,2.6.2,block/polished_darkstone,illustrated,
+forbidden_arcanus,2.6.2,block/polished_darkstone_bricks,illustrated,
+forbidden_arcanus,2.6.2,block/polished_soulless_sandstone,illustrated,
+forbidden_arcanus,2.6.2,block/quantum_core,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/quantum_injector,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/rune_block,illustrated,
+forbidden_arcanus,2.6.2,block/runic_glass,illustrated,
+forbidden_arcanus,2.6.2,block/runic_glass_pane_top,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,block/runic_stone/runic_darkstone,illustrated,
+forbidden_arcanus,2.6.2,block/runic_stone/runic_darkstone_layer,illustrated,
+forbidden_arcanus,2.6.2,block/runic_stone/runic_deepslate,illustrated,
+forbidden_arcanus,2.6.2,block/runic_stone/runic_deepslate_layer,illustrated,
+forbidden_arcanus,2.6.2,block/runic_stone/runic_stone,illustrated,
+forbidden_arcanus,2.6.2,block/runic_stone/runic_stone_layer,illustrated,
+forbidden_arcanus,2.6.2,block/soulless_sand,illustrated,
+forbidden_arcanus,2.6.2,block/soulless_sandstone,illustrated,
+forbidden_arcanus,2.6.2,block/stella_arcanum,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/stellarite_block,illustrated,
+forbidden_arcanus,2.6.2,block/stripped_aurum_log,illustrated,
+forbidden_arcanus,2.6.2,block/stripped_aurum_log_top,illustrated,
+forbidden_arcanus,2.6.2,block/tiled_polished_darkstone_bricks,illustrated,
+forbidden_arcanus,2.6.2,block/utrem_jar/utrem_jar_bottom,illustrated,
+forbidden_arcanus,2.6.2,block/utrem_jar/utrem_jar_side,illustrated,
+forbidden_arcanus,2.6.2,block/utrem_jar/utrem_jar_top,illustrated,
+forbidden_arcanus,2.6.2,block/whirlwind_side,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/whirlwind_top,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,block/yellow_orchid,illustrated,
+forbidden_arcanus,2.6.2,cosmetic/draco_aurum_head,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,cosmetic/draco_aurum_wings,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/energy_ball,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/inner/damnare,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/inner/invocation,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/inner/origin,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/inner/protection,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/inner/transmutation,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/inner/union,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/outer/absolute,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/outer/attract,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/outer/corrupt,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/outer/corrupt_0,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/outer/corrupt_1,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/outer/corrupt_interpolate,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/outer/hecate,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/outer/pactum,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/outer/pure,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/outer/repel,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/outer/summon,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/magic_circle/valid_ritual_indicator,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,effect/quantum_light_door,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/boat/aurum,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/boat/cherry,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/boat/edelwood,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/chest_boat/aurum,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/chest_boat/cherry,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/chest_boat/edelwood,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/corrupted_pixie,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/corrupted_pixie_eyes,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/dark_trader/brook,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/dark_trader/hohenheim,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/dark_trader/idril,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/forbiddenomicon,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/lost_soul/corrupt_lost_soul,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/lost_soul/enchanted_lost_soul,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/lost_soul/lost_soul,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/pixie,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/pixie_eyes,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/projectiles/aureal_missile,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/projectiles/boom_arrow,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/projectiles/draco_arcanus_arrow,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/projectiles/frozen_arrow,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/quantum_injector,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/quantum_injector_layer,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/signs/aurum,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/signs/cherry,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/signs/edelwood,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/signs/fungyss,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/container/clibano_combustion,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/container/creative_inventory/forbidden_arcanus_tabs,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/container/creative_inventory/tab_forbidden_arcanus,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/container/dark_beacon,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/container/hephaestus_forge,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/container/stats_potion_efect,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/flight_timer_overlay,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/forbiddenmicon,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/hud,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/jei/clibano_combustion,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/jei/hephaestus_forge/essences,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/jei/hephaestus_forge/forge_upgrading,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/jei/hephaestus_forge/smithing,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/obsidian_skull_overlay,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/background,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/background_stars,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/background_stellar_dust_0,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/background_stellar_dust_1,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/confirm_background,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/frame/bottom,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/frame/bottom_left_corner,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/frame/bottom_right_corner,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/frame/left,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/frame/right,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/frame/top,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/frame/top_center,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/frame/top_left_corner,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/frame/top_right_corner,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/icon/documentation,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/icon/feather,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/icon/magic_wand,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/icon/research,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/research/icon/spell_seal,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/hud/crosshair_wand_indicator_background,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/hud/crosshair_wand_indicator_full,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/hud/crosshair_wand_indicator_progress,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/icon/aureal,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/icon/blood,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/icon/experience,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/icon/souls,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/cancel,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/cancel_highlighted,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/confirm,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/confirm_highlighted,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/advanced,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/advanced_locked,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/advanced_locked_highlighted,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/default,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/default_locked,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/default_locked_highlighted,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/master,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/master_locked,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/master_locked_highlighted,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_0,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_1,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_2,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_3,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_4,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_5,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_6,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_7,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_8,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/info_box,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/purple_tab,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/purple_tab_selected,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/red_tab,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/red_tab_selected,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/title_box,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/tooltip/aquatic,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/tooltip/demolishing,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/tooltip/eternal,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/tooltip/fiery,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/tooltip/magnetized,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/tooltip/soulbound,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,item/apply_modifier_smithing_template,illustrated,
+forbidden_arcanus,2.6.2,item/aquatic_dragon_scale,illustrated,
+forbidden_arcanus,2.6.2,item/arcane_bone_meal,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/arcane_crystal,illustrated,
+forbidden_arcanus,2.6.2,item/arcane_crystal_dust,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/arcane_crystal_dust_speck,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/arcane_crystal_obelisk,illustrated,
+forbidden_arcanus,2.6.2,item/arcane_dragon_egg,illustrated,
+forbidden_arcanus,2.6.2,item/arcane_edelwood_door,illustrated,
+forbidden_arcanus,2.6.2,item/armor/draco_arcanus_boots,illustrated,
+forbidden_arcanus,2.6.2,item/armor/draco_arcanus_chestplate,illustrated,
+forbidden_arcanus,2.6.2,item/armor/draco_arcanus_helmet,illustrated,
+forbidden_arcanus,2.6.2,item/armor/draco_arcanus_leggings,illustrated,
+forbidden_arcanus,2.6.2,item/armor/mortem_boots,illustrated,
+forbidden_arcanus,2.6.2,item/armor/mortem_boots_overlay,illustrated,
+forbidden_arcanus,2.6.2,item/armor/mortem_chestplate,illustrated,
+forbidden_arcanus,2.6.2,item/armor/mortem_chestplate_overlay,illustrated,
+forbidden_arcanus,2.6.2,item/armor/mortem_helmet,illustrated,
+forbidden_arcanus,2.6.2,item/armor/mortem_helmet_overlay,illustrated,
+forbidden_arcanus,2.6.2,item/armor/mortem_leggings,illustrated,
+forbidden_arcanus,2.6.2,item/armor/mortem_leggings_overlay,illustrated,
+forbidden_arcanus,2.6.2,item/armor/tyr_boots,illustrated,
+forbidden_arcanus,2.6.2,item/armor/tyr_chestplate,illustrated,
+forbidden_arcanus,2.6.2,item/armor/tyr_helmet,illustrated,
+forbidden_arcanus,2.6.2,item/armor/tyr_leggings,illustrated,
+forbidden_arcanus,2.6.2,item/aureal_bottle,illustrated,
+forbidden_arcanus,2.6.2,item/aureal_tank/aureal_tank,illustrated,
+forbidden_arcanus,2.6.2,item/aureal_tank/aureal_tank_0,illustrated,
+forbidden_arcanus,2.6.2,item/aureal_tank/aureal_tank_1,illustrated,
+forbidden_arcanus,2.6.2,item/aureal_tank/aureal_tank_2,illustrated,
+forbidden_arcanus,2.6.2,item/aureal_tank/aureal_tank_3,illustrated,
+forbidden_arcanus,2.6.2,item/aureal_tank/aureal_tank_max,illustrated,
+forbidden_arcanus,2.6.2,item/aureal_tank/aureal_tank_max_0,illustrated,
+forbidden_arcanus,2.6.2,item/aureal_tank/aureal_tank_max_1,illustrated,
+forbidden_arcanus,2.6.2,item/aureal_tank/aureal_tank_max_2,illustrated,
+forbidden_arcanus,2.6.2,item/aureal_tank/aureal_tank_max_3,illustrated,
+forbidden_arcanus,2.6.2,item/aureal_wardstone,illustrated,
+forbidden_arcanus,2.6.2,item/aurum_boat,illustrated,
+forbidden_arcanus,2.6.2,item/aurum_chest_boat,illustrated,
+forbidden_arcanus,2.6.2,item/aurum_door,illustrated,
+forbidden_arcanus,2.6.2,item/aurum_sign,illustrated,
+forbidden_arcanus,2.6.2,item/bat_soup,illustrated,
+forbidden_arcanus,2.6.2,item/bat_wing,illustrated,
+forbidden_arcanus,2.6.2,item/blacksmith_gavel_head,illustrated,
+forbidden_arcanus,2.6.2,item/blood_test_tube/blood_test_tube,illustrated,
+forbidden_arcanus,2.6.2,item/blood_test_tube/blood_test_tube_0,illustrated,
+forbidden_arcanus,2.6.2,item/blood_test_tube/blood_test_tube_1,illustrated,
+forbidden_arcanus,2.6.2,item/blood_test_tube/blood_test_tube_2,illustrated,
+forbidden_arcanus,2.6.2,item/blood_test_tube/blood_test_tube_3,illustrated,
+forbidden_arcanus,2.6.2,item/blood_test_tube/blood_test_tube_4,illustrated,
+forbidden_arcanus,2.6.2,item/blood_test_tube/blood_test_tube_5,illustrated,
+forbidden_arcanus,2.6.2,item/boom_arrow,illustrated,
+forbidden_arcanus,2.6.2,item/cooked_tentacle,illustrated,
+forbidden_arcanus,2.6.2,item/corrupt_soul,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/corrupted_arcane_crystal,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/corrupted_arcane_crystal_obelisk,illustrated,
+forbidden_arcanus,2.6.2,item/corrupti_dust,illustrated,
+forbidden_arcanus,2.6.2,item/dark_matter,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/dark_nether_star,illustrated,
+forbidden_arcanus,2.6.2,item/dark_rune,illustrated,
+forbidden_arcanus,2.6.2,item/deorum_chain,illustrated,
+forbidden_arcanus,2.6.2,item/deorum_door,illustrated,
+forbidden_arcanus,2.6.2,item/deorum_ingot,illustrated,
+forbidden_arcanus,2.6.2,item/deorum_lantern,illustrated,
+forbidden_arcanus,2.6.2,item/deorum_nugget,illustrated,
+forbidden_arcanus,2.6.2,item/deorum_soul_lantern,illustrated,
+forbidden_arcanus,2.6.2,item/draco_arcanus_arrow,illustrated,
+forbidden_arcanus,2.6.2,item/dragon_scale,illustrated,
+forbidden_arcanus,2.6.2,item/edelwood_boat,illustrated,
+forbidden_arcanus,2.6.2,item/edelwood_bucket,illustrated,
+forbidden_arcanus,2.6.2,item/edelwood_chest_boat,illustrated,
+forbidden_arcanus,2.6.2,item/edelwood_door,illustrated,
+forbidden_arcanus,2.6.2,item/edelwood_lava_bucket,illustrated,
+forbidden_arcanus,2.6.2,item/edelwood_milk_bucket,illustrated,
+forbidden_arcanus,2.6.2,item/edelwood_oil,illustrated,
+forbidden_arcanus,2.6.2,item/edelwood_powder_snow_bucket,illustrated,
+forbidden_arcanus,2.6.2,item/edelwood_sign,illustrated,
+forbidden_arcanus,2.6.2,item/edelwood_stick,illustrated,
+forbidden_arcanus,2.6.2,item/edelwood_water_bucket,illustrated,
+forbidden_arcanus,2.6.2,item/enchanted_soul,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/ender_pearl_fragment,illustrated,
+forbidden_arcanus,2.6.2,item/enhancer/artisan_relic,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/enhancer/crescent_moon,illustrated,
+forbidden_arcanus,2.6.2,item/enhancer/crimson_stone,illustrated,
+forbidden_arcanus,2.6.2,item/enhancer/divine_pact,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/enhancer/elementarium,illustrated,
+forbidden_arcanus,2.6.2,item/enhancer/maledictus_pact,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/enhancer/soul_crimson_stone,illustrated,
+forbidden_arcanus,2.6.2,item/eternal_stella,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/ferrognetic_mixture,illustrated,
+forbidden_arcanus,2.6.2,item/fungyss_door,illustrated,
+forbidden_arcanus,2.6.2,item/fungyss_sign,illustrated,
+forbidden_arcanus,2.6.2,item/golden_dragon_scale,illustrated,
+forbidden_arcanus,2.6.2,item/golden_orchid_seeds,illustrated,
+forbidden_arcanus,2.6.2,item/lens_of_veritatis,illustrated,
+forbidden_arcanus,2.6.2,item/mundabitur_dust,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/nipa,illustrated,
+forbidden_arcanus,2.6.2,item/obsidiansteel_ingot,illustrated,
+forbidden_arcanus,2.6.2,item/omega_arcoin,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/black/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/black/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/blue/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/blue/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/boss_catcher/quantum_catcher_side,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/quantum_catcher/boss_catcher/quantum_catcher_top,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/quantum_catcher/brown/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/brown/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/cyan/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/cyan/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/gray/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/gray/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/green/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/green/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/light_blue/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/light_blue/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/light_gray/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/light_gray/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/lime/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/lime/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/magenta/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/magenta/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/orange/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/orange/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/pink/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/pink/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/purple/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/purple/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/quantum_catcher_inner,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/quantum_catcher/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/red/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/red/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/white/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/white/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/yellow/quantum_catcher_side,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher/yellow/quantum_catcher_top,illustrated,
+forbidden_arcanus,2.6.2,item/quantum_catcher_inner,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/rune,illustrated,
+forbidden_arcanus,2.6.2,item/sanity_meter,illustrated,
+forbidden_arcanus,2.6.2,item/sea_prism,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/silver_dragon_scale,illustrated,
+forbidden_arcanus,2.6.2,item/smelter_prism,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/soul,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/soul_binding_crystal,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/soul_extractor_side,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,item/soul_extractor_up,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,item/spawner_scrap,illustrated,
+forbidden_arcanus,2.6.2,item/spectral_eye_amulet,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/spectral_eye_amulet_deactivated,illustrated,
+forbidden_arcanus,2.6.2,item/splash_aureal_bottle,illustrated,
+forbidden_arcanus,2.6.2,item/stellarite_piece,illustrated,
+forbidden_arcanus,2.6.2,item/tentacle,illustrated,
+forbidden_arcanus,2.6.2,item/terrastomp_prism,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/test_tube,illustrated,
+forbidden_arcanus,2.6.2,item/tool/diamond_blacksmith_gavel,illustrated,
+forbidden_arcanus,2.6.2,item/tool/draco_arcanus_axe,illustrated,
+forbidden_arcanus,2.6.2,item/tool/draco_arcanus_hoe,illustrated,
+forbidden_arcanus,2.6.2,item/tool/draco_arcanus_pickaxe,illustrated,
+forbidden_arcanus,2.6.2,item/tool/draco_arcanus_scepter,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/tool/draco_arcanus_shovel,illustrated,
+forbidden_arcanus,2.6.2,item/tool/draco_arcanus_staff,illustrated,
+forbidden_arcanus,2.6.2,item/tool/draco_arcanus_sword,illustrated,
+forbidden_arcanus,2.6.2,item/tool/golden_blacksmith_gavel,illustrated,
+forbidden_arcanus,2.6.2,item/tool/iron_blacksmith_gavel,illustrated,
+forbidden_arcanus,2.6.2,item/tool/netherite_blacksmith_gavel,illustrated,
+forbidden_arcanus,2.6.2,item/tool/reinforced_deorum_axe,illustrated,
+forbidden_arcanus,2.6.2,item/tool/reinforced_deorum_blacksmith_gavel,illustrated,
+forbidden_arcanus,2.6.2,item/tool/reinforced_deorum_hoe,illustrated,
+forbidden_arcanus,2.6.2,item/tool/reinforced_deorum_pickaxe,illustrated,
+forbidden_arcanus,2.6.2,item/tool/reinforced_deorum_shovel,illustrated,
+forbidden_arcanus,2.6.2,item/tool/reinforced_deorum_sword,illustrated,
+forbidden_arcanus,2.6.2,item/tool/stone_blacksmith_gavel,illustrated,
+forbidden_arcanus,2.6.2,item/tool/wooden_blacksmith_gavel,illustrated,
+forbidden_arcanus,2.6.2,item/wand/pommel/arcane_crystal,illustrated,
+forbidden_arcanus,2.6.2,item/wand/wooden_magic_wand,illustrated,
+forbidden_arcanus,2.6.2,item/wax,illustrated,
+forbidden_arcanus,2.6.2,item/whirlwind_prism,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/xpetrified_orb,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,mob_effect/darkened,illustrated,
+forbidden_arcanus,2.6.2,mob_effect/frozen,illustrated,
+forbidden_arcanus,2.6.2,mob_effect/spectral_vision,illustrated,
+forbidden_arcanus,2.6.2,models/armor/draco_arcanus_layer_1,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,models/armor/draco_arcanus_layer_2,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,models/armor/mortem_layer_1,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,models/armor/mortem_layer_1_overlay,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,models/armor/mortem_layer_2,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,models/armor/mortem_layer_2_overlay,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,models/armor/tyr_layer_1,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,models/armor/tyr_layer_2,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/aureal_mote,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/aureal_0,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/aureal_1,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/aureal_2,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/aureal_3,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/aureal_4,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/aureal_5,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/aureal_6,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/blood_0,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/blood_1,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/blood_2,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/blood_3,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/blood_4,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/blood_5,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/blood_6,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/experience_0,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/experience_1,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/experience_2,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/experience_3,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/experience_4,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/experience_5,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/experience_6,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/souls_0,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/souls_1,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/souls_2,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/souls_3,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/souls_4,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/souls_5,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/drop/souls_6,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/magic_explosion_0,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/magic_explosion_1,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/magic_explosion_2,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/magic_explosion_3,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/magic_explosion_4,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/magic_glint_0,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/magic_glint_1,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/magic_glint_2,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/magic_glint_3,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/magic_glint_4,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/magic_hit_0,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/magic_hit_1,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/magic_hit_2,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/magnetic_glow,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/soul_0,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/soul_1,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/soul_10,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/soul_11,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/soul_12,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/soul_13,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/soul_14,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/soul_15,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/soul_2,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/soul_3,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/soul_4,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/soul_5,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/soul_6,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/soul_7,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/soul_8,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/soul_9,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/spell_explosion_0,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/spell_explosion_1,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/spell_explosion_2,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/spell_explosion_3,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/spell_explosion_4,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/spell_explosion_5,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/spell_explosion_6,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,particle/spell_explosion_7,review,Needs dedicated drawing or model verification
+naturesaura,41.10,block/ancient_bark,illustrated,
+naturesaura,41.10,block/ancient_bark_top,illustrated,
+naturesaura,41.10,block/ancient_leaves,illustrated,
+naturesaura,41.10,block/ancient_log,illustrated,
+naturesaura,41.10,block/ancient_log_top,illustrated,
+naturesaura,41.10,block/ancient_planks,illustrated,
+naturesaura,41.10,block/ancient_sapling,illustrated,
+naturesaura,41.10,block/animal_container_eye,illustrated,
+naturesaura,41.10,block/animal_generator,illustrated,
+naturesaura,41.10,block/animal_generator_bottom,illustrated,
+naturesaura,41.10,block/animal_generator_top,illustrated,
+naturesaura,41.10,block/animal_spawner,illustrated,
+naturesaura,41.10,block/animal_spawner_bottom,illustrated,
+naturesaura,41.10,block/animal_spawner_top,illustrated,
+naturesaura,41.10,block/aura_bloom,illustrated,
+naturesaura,41.10,block/aura_cactus,illustrated,
+naturesaura,41.10,block/aura_detector,illustrated,
+naturesaura,41.10,block/aura_mushroom,illustrated,
+naturesaura,41.10,block/aura_timer_base,illustrated,
+naturesaura,41.10,block/aura_timer_glass_top,illustrated,
+naturesaura,41.10,block/auto_crafter,illustrated,
+naturesaura,41.10,block/auto_crafter_bottom,illustrated,
+naturesaura,41.10,block/auto_crafter_top,illustrated,
+naturesaura,41.10,block/blast_furnace_booster_side,illustrated,
+naturesaura,41.10,block/blast_furnace_booster_top,illustrated,
+naturesaura,41.10,block/blast_furnace_booster_top_side,illustrated,
+naturesaura,41.10,block/chorus_generator,illustrated,
+naturesaura,41.10,block/chorus_generator_top,illustrated,
+naturesaura,41.10,block/chunk_loader,illustrated,
+naturesaura,41.10,block/conversion_catalyst,illustrated,
+naturesaura,41.10,block/conversion_catalyst_nether,illustrated,
+naturesaura,41.10,block/crimson_aura_mushroom,illustrated,
+naturesaura,41.10,block/crushing_catalyst,illustrated,
+naturesaura,41.10,block/crushing_catalyst_nether,illustrated,
+naturesaura,41.10,block/decayed_leaves,illustrated,
+naturesaura,41.10,block/depth_ingot_block,illustrated,
+naturesaura,41.10,block/dimension_rail_end,illustrated,
+naturesaura,41.10,block/dimension_rail_nether,illustrated,
+naturesaura,41.10,block/dimension_rail_overworld,illustrated,
+naturesaura,41.10,block/end_flower,illustrated,
+naturesaura,41.10,block/ender_crate,illustrated,
+naturesaura,41.10,block/ender_crate_bottom,illustrated,
+naturesaura,41.10,block/ender_crate_top,illustrated,
+naturesaura,41.10,block/field_creator,illustrated,
+naturesaura,41.10,block/field_creator_center,illustrated,
+naturesaura,41.10,block/firework_generator,illustrated,
+naturesaura,41.10,block/firework_generator_top,illustrated,
+naturesaura,41.10,block/flower_generator,illustrated,
+naturesaura,41.10,block/flower_generator_top,illustrated,
+naturesaura,41.10,block/furnace_heater,illustrated,
+naturesaura,41.10,block/generator_limit_remover,illustrated,
+naturesaura,41.10,block/generator_limit_remover_top,illustrated,
+naturesaura,41.10,block/gold_brick,illustrated,
+naturesaura,41.10,block/gold_nether_brick,illustrated,
+naturesaura,41.10,block/golden_leaves,illustrated,
+naturesaura,41.10,block/grated_chute_inside,illustrated,
+naturesaura,41.10,block/grated_chute_outside,illustrated,
+naturesaura,41.10,block/grated_chute_top,illustrated,
+naturesaura,41.10,block/hopper_upgrade,illustrated,
+naturesaura,41.10,block/infused_brick,illustrated,
+naturesaura,41.10,block/infused_iron_block,illustrated,
+naturesaura,41.10,block/infused_stone,illustrated,
+naturesaura,41.10,block/item_distributor,illustrated,
+naturesaura,41.10,block/item_distributor_bottom,illustrated,
+naturesaura,41.10,block/item_distributor_top,illustrated,
+naturesaura,41.10,block/light,illustrated,
+naturesaura,41.10,block/lower_limiter,illustrated,
+naturesaura,41.10,block/lower_limiter_top,illustrated,
+naturesaura,41.10,block/moss_generator,illustrated,
+naturesaura,41.10,block/moss_generator_top,illustrated,
+naturesaura,41.10,block/nature_altar,illustrated,
+naturesaura,41.10,block/nature_altar_top,illustrated,
+naturesaura,41.10,block/nether_grass,illustrated,
+naturesaura,41.10,block/nether_grass_top,illustrated,
+naturesaura,41.10,block/nether_wart_mushroom,illustrated,
+naturesaura,41.10,block/oak_generator,illustrated,
+naturesaura,41.10,block/oak_generator_bottom,illustrated,
+naturesaura,41.10,block/oak_generator_top,illustrated,
+naturesaura,41.10,block/pickup_stopper,illustrated,
+naturesaura,41.10,block/pickup_stopper_top,illustrated,
+naturesaura,41.10,block/placer,illustrated,
+naturesaura,41.10,block/placer_top,illustrated,
+naturesaura,41.10,block/potion_generator,illustrated,
+naturesaura,41.10,block/potion_generator_bottom,illustrated,
+naturesaura,41.10,block/potion_generator_top,illustrated,
+naturesaura,41.10,block/powder_placer,illustrated,
+naturesaura,41.10,block/powder_placer_top,illustrated,
+naturesaura,41.10,block/projectile_generator,illustrated,
+naturesaura,41.10,block/projectile_generator_top,illustrated,
+naturesaura,41.10,block/rf_converter,illustrated,
+naturesaura,41.10,block/sky_ingot_block,illustrated,
+naturesaura,41.10,block/slime_split_generator,illustrated,
+naturesaura,41.10,block/slime_split_generator_bottom,illustrated,
+naturesaura,41.10,block/slime_split_generator_top,illustrated,
+naturesaura,41.10,block/snow_creator,illustrated,
+naturesaura,41.10,block/snow_creator_top,illustrated,
+naturesaura,41.10,block/spawn_lamp,illustrated,
+naturesaura,41.10,block/spring,illustrated,
+naturesaura,41.10,block/spring_water,illustrated,
+naturesaura,41.10,block/stripped_oak_log,illustrated,
+naturesaura,41.10,block/stripped_oak_log_top,illustrated,
+naturesaura,41.10,block/tainted_gold_block,illustrated,
+naturesaura,41.10,block/time_changer,illustrated,
+naturesaura,41.10,block/time_changer_bottom,illustrated,
+naturesaura,41.10,block/time_changer_top,illustrated,
+naturesaura,41.10,block/warped_aura_mushroom,illustrated,
+naturesaura,41.10,block/weather_changer,illustrated,
+naturesaura,41.10,block/weather_changer_bottom,illustrated,
+naturesaura,41.10,block/weather_changer_top,illustrated,
+naturesaura,41.10,gui/book,review,Needs dedicated drawing or model verification
+naturesaura,41.10,gui/book_filler,review,Needs dedicated drawing or model verification
+naturesaura,41.10,gui/jei/altar,review,Needs dedicated drawing or model verification
+naturesaura,41.10,gui/jei/animal_spawner,review,Needs dedicated drawing or model verification
+naturesaura,41.10,gui/jei/offering,review,Needs dedicated drawing or model verification
+naturesaura,41.10,gui/jei/tree_ritual,review,Needs dedicated drawing or model verification
+naturesaura,41.10,gui/overlays,review,Needs dedicated drawing or model verification
+naturesaura,41.10,gui/patchouli/categories/creating,review,Needs dedicated drawing or model verification
+naturesaura,41.10,gui/patchouli/categories/devices,review,Needs dedicated drawing or model verification
+naturesaura,41.10,gui/patchouli/categories/effects,review,Needs dedicated drawing or model verification
+naturesaura,41.10,gui/patchouli/categories/intro,review,Needs dedicated drawing or model verification
+naturesaura,41.10,gui/patchouli/categories/items,review,Needs dedicated drawing or model verification
+naturesaura,41.10,gui/patchouli/categories/practices,review,Needs dedicated drawing or model verification
+naturesaura,41.10,gui/patchouli/categories/using,review,Needs dedicated drawing or model verification
+naturesaura,41.10,gui/patchouli/elements,review,Needs dedicated drawing or model verification
+naturesaura,41.10,gui/potions,review,Needs dedicated drawing or model verification
+naturesaura,41.10,item/ancient_stick,illustrated,
+naturesaura,41.10,item/aura_bottle,illustrated,
+naturesaura,41.10,item/aura_bottle_overlay,illustrated,
+naturesaura,41.10,item/aura_cache,illustrated,
+naturesaura,41.10,item/aura_trove,illustrated,
+naturesaura,41.10,item/birth_spirit,illustrated,
+naturesaura,41.10,item/book,illustrated,
+naturesaura,41.10,item/bottle_two_the_rebottling,illustrated,
+naturesaura,41.10,item/break_prevention,illustrated,
+naturesaura,41.10,item/calling_spirit,illustrated,
+naturesaura,41.10,item/cave_finder,illustrated,
+naturesaura,41.10,item/clock_hand,illustrated,
+naturesaura,41.10,item/color_changer,illustrated,
+naturesaura,41.10,item/color_changer_fill_mode,illustrated,
+naturesaura,41.10,item/color_changer_fill_mode_overlay,illustrated,
+naturesaura,41.10,item/color_changer_overlay,illustrated,
+naturesaura,41.10,item/crimson_meal,illustrated,
+naturesaura,41.10,item/death_ring,illustrated,
+naturesaura,41.10,item/depth_axe,illustrated,
+naturesaura,41.10,item/depth_axe_enabled,illustrated,
+naturesaura,41.10,item/depth_chest,illustrated,
+naturesaura,41.10,item/depth_helmet,illustrated,
+naturesaura,41.10,item/depth_hoe,illustrated,
+naturesaura,41.10,item/depth_ingot,illustrated,
+naturesaura,41.10,item/depth_pants,illustrated,
+naturesaura,41.10,item/depth_pickaxe,illustrated,
+naturesaura,41.10,item/depth_pickaxe_enabled,illustrated,
+naturesaura,41.10,item/depth_shoes,illustrated,
+naturesaura,41.10,item/depth_shovel,illustrated,
+naturesaura,41.10,item/depth_sword,illustrated,
+naturesaura,41.10,item/effect_powder,illustrated,
+naturesaura,41.10,item/end_city_finder,illustrated,
+naturesaura,41.10,item/ender_access,illustrated,
+naturesaura,41.10,item/eye,illustrated,
+naturesaura,41.10,item/eye_improved,illustrated,
+naturesaura,41.10,item/farming_stencil,illustrated,
+naturesaura,41.10,item/fortress_finder,illustrated,
+naturesaura,41.10,item/gold_fiber,illustrated,
+naturesaura,41.10,item/gold_leaf,illustrated,
+naturesaura,41.10,item/gold_powder,illustrated,
+naturesaura,41.10,item/infused_iron,illustrated,
+naturesaura,41.10,item/infused_iron_axe,illustrated,
+naturesaura,41.10,item/infused_iron_chest,illustrated,
+naturesaura,41.10,item/infused_iron_helmet,illustrated,
+naturesaura,41.10,item/infused_iron_hoe,illustrated,
+naturesaura,41.10,item/infused_iron_pants,illustrated,
+naturesaura,41.10,item/infused_iron_pickaxe,illustrated,
+naturesaura,41.10,item/infused_iron_shoes,illustrated,
+naturesaura,41.10,item/infused_iron_shovel,illustrated,
+naturesaura,41.10,item/infused_iron_sword,illustrated,
+naturesaura,41.10,item/light_staff,illustrated,
+naturesaura,41.10,item/loot_finder,illustrated,
+naturesaura,41.10,item/mover_cart,illustrated,
+naturesaura,41.10,item/multiblock_maker,illustrated,
+naturesaura,41.10,item/netherite_finder,illustrated,
+naturesaura,41.10,item/outpost_finder,illustrated,
+naturesaura,41.10,item/pet_reviver,illustrated,
+naturesaura,41.10,item/range_visualizer,illustrated,
+naturesaura,41.10,item/shockwave_creator,illustrated,
+naturesaura,41.10,item/shockwave_creator_player,illustrated,
+naturesaura,41.10,item/sky_axe,illustrated,
+naturesaura,41.10,item/sky_axe_enabled,illustrated,
+naturesaura,41.10,item/sky_chest,illustrated,
+naturesaura,41.10,item/sky_helmet,illustrated,
+naturesaura,41.10,item/sky_hoe,illustrated,
+naturesaura,41.10,item/sky_ingot,illustrated,
+naturesaura,41.10,item/sky_pants,illustrated,
+naturesaura,41.10,item/sky_pickaxe,illustrated,
+naturesaura,41.10,item/sky_shoes,illustrated,
+naturesaura,41.10,item/sky_shovel,illustrated,
+naturesaura,41.10,item/sky_sword,illustrated,
+naturesaura,41.10,item/tainted_gold,illustrated,
+naturesaura,41.10,item/token_anger,illustrated,
+naturesaura,41.10,item/token_euphoria,illustrated,
+naturesaura,41.10,item/token_fear,illustrated,
+naturesaura,41.10,item/token_grief,illustrated,
+naturesaura,41.10,item/token_joy,illustrated,
+naturesaura,41.10,item/token_rage,illustrated,
+naturesaura,41.10,item/token_sorrow,illustrated,
+naturesaura,41.10,item/token_terror,illustrated,
+naturesaura,41.10,item/vacuum_bottle,illustrated,
+naturesaura,41.10,mob_effect/breathless,illustrated,
+naturesaura,41.10,models/armor/depth_layer_1,review,Needs dedicated drawing or model verification
+naturesaura,41.10,models/armor/depth_layer_2,review,Needs dedicated drawing or model verification
+naturesaura,41.10,models/armor/infused_iron_layer_1,review,Needs dedicated drawing or model verification
+naturesaura,41.10,models/armor/infused_iron_layer_2,review,Needs dedicated drawing or model verification
+naturesaura,41.10,models/armor/sky_layer_1,review,Needs dedicated drawing or model verification
+naturesaura,41.10,models/armor/sky_layer_2,review,Needs dedicated drawing or model verification
+naturesaura,41.10,models/aura_timer_aura,review,Needs dedicated drawing or model verification
+naturesaura,41.10,models/generator_limit_remover_glint,review,Needs dedicated drawing or model verification
+naturesaura,41.10,models/lower_limiter_glint,review,Needs dedicated drawing or model verification
+naturesaura,41.10,models/mover_cart,review,Needs dedicated drawing or model verification
+naturesaura,41.10,models/projectile_generator_overlay,review,Needs dedicated drawing or model verification
+naturesaura,41.10,particles/magic_round,review,Needs dedicated drawing or model verification
+occultism,1.224.6,block/actuator_top,illustrated,
+occultism,1.224.6,block/actuator_top_dark,illustrated,
+occultism,1.224.6,block/actuator_top_iesnium,illustrated,
+occultism,1.224.6,block/actuator_top_iesnium_dark,illustrated,
+occultism,1.224.6,block/actuator_top_inert,illustrated,
+occultism,1.224.6,block/actuator_top_inert_dark,illustrated,
+occultism,1.224.6,block/celestial_chalice,illustrated,
+occultism,1.224.6,block/chalk_glyph/0,illustrated,
+occultism,1.224.6,block/chalk_glyph/1,illustrated,
+occultism,1.224.6,block/chalk_glyph/10,illustrated,
+occultism,1.224.6,block/chalk_glyph/11,illustrated,
+occultism,1.224.6,block/chalk_glyph/12,illustrated,
+occultism,1.224.6,block/chalk_glyph/13,illustrated,
+occultism,1.224.6,block/chalk_glyph/2,illustrated,
+occultism,1.224.6,block/chalk_glyph/3,illustrated,
+occultism,1.224.6,block/chalk_glyph/4,illustrated,
+occultism,1.224.6,block/chalk_glyph/5,illustrated,
+occultism,1.224.6,block/chalk_glyph/6,illustrated,
+occultism,1.224.6,block/chalk_glyph/7,illustrated,
+occultism,1.224.6,block/chalk_glyph/8,illustrated,
+occultism,1.224.6,block/chalk_glyph/9,illustrated,
+occultism,1.224.6,block/chiseled_otherrock_bricks,illustrated,
+occultism,1.224.6,block/chiseled_otherstone_bricks,illustrated,
+occultism,1.224.6,block/cracked_otherrock_bricks,illustrated,
+occultism,1.224.6,block/cracked_otherstone_bricks,illustrated,
+occultism,1.224.6,block/crop/datura_stage0,illustrated,
+occultism,1.224.6,block/crop/datura_stage1,illustrated,
+occultism,1.224.6,block/crop/datura_stage2,illustrated,
+occultism,1.224.6,block/crop/datura_stage3,illustrated,
+occultism,1.224.6,block/crop/datura_stage4,illustrated,
+occultism,1.224.6,block/crop/datura_stage5,illustrated,
+occultism,1.224.6,block/dark_sacrificial_bowl,illustrated,
+occultism,1.224.6,block/dark_sacrificial_bowl_copper,illustrated,
+occultism,1.224.6,block/dark_sacrificial_bowl_golden,illustrated,
+occultism,1.224.6,block/dark_sacrificial_bowl_iesnium,illustrated,
+occultism,1.224.6,block/dark_sacrificial_bowl_silver,illustrated,
+occultism,1.224.6,block/debug_block,review,Needs dedicated drawing or model verification
+occultism,1.224.6,block/dimensional_extractor,illustrated,
+occultism,1.224.6,block/dimensional_matrix,illustrated,
+occultism,1.224.6,block/dimensional_mineshaft_portal,review,Check aspect and frame timing
+occultism,1.224.6,block/dimensional_mineshaft_top,illustrated,
+occultism,1.224.6,block/eldritch_chalice,illustrated,
+occultism,1.224.6,block/entity_wormhole_frame,illustrated,
+occultism,1.224.6,block/entity_wormhole_frame_dark,illustrated,
+occultism,1.224.6,block/iesnium_anvil_base,illustrated,
+occultism,1.224.6,block/iesnium_anvil_top,illustrated,
+occultism,1.224.6,block/iesnium_block,illustrated,
+occultism,1.224.6,block/iesnium_ore,illustrated,
+occultism,1.224.6,block/lamp,illustrated,
+occultism,1.224.6,block/lamp_red,illustrated,
+occultism,1.224.6,block/large_candle,illustrated,
+occultism,1.224.6,block/large_candle_white,illustrated,
+occultism,1.224.6,block/ol,review,Needs dedicated drawing or model verification
+occultism,1.224.6,block/old_gold,illustrated,
+occultism,1.224.6,block/othercobblerock,illustrated,
+occultism,1.224.6,block/othercobblestone,illustrated,
+occultism,1.224.6,block/otherflower,illustrated,
+occultism,1.224.6,block/otherglass,illustrated,
+occultism,1.224.6,block/otherplanks,illustrated,
+occultism,1.224.6,block/otherplanks_door_bottom,illustrated,
+occultism,1.224.6,block/otherplanks_door_top,illustrated,
+occultism,1.224.6,block/otherplanks_trapdoor,illustrated,
+occultism,1.224.6,block/otherrock,illustrated,
+occultism,1.224.6,block/otherrock_bricks,illustrated,
+occultism,1.224.6,block/otherrock_copper,illustrated,
+occultism,1.224.6,block/otherrock_eldritch,illustrated,
+occultism,1.224.6,block/otherrock_gold,illustrated,
+occultism,1.224.6,block/otherrock_platinum,illustrated,
+occultism,1.224.6,block/otherrock_silver,illustrated,
+occultism,1.224.6,block/otherstone,illustrated,
+occultism,1.224.6,block/otherstone_16x16_seamless,illustrated,
+occultism,1.224.6,block/otherstone_bricks,illustrated,
+occultism,1.224.6,block/otherstone_copper,illustrated,
+occultism,1.224.6,block/otherstone_eldritch,illustrated,
+occultism,1.224.6,block/otherstone_gold,illustrated,
+occultism,1.224.6,block/otherstone_platinum,illustrated,
+occultism,1.224.6,block/otherstone_silver,illustrated,
+occultism,1.224.6,block/otherworld_leaves,illustrated,
+occultism,1.224.6,block/otherworld_log,illustrated,
+occultism,1.224.6,block/otherworld_log_top,illustrated,
+occultism,1.224.6,block/otherworld_sapling,illustrated,
+occultism,1.224.6,block/pedestal_base,illustrated,
+occultism,1.224.6,block/pedestal_base_dark,illustrated,
+occultism,1.224.6,block/polished_otherrock,illustrated,
+occultism,1.224.6,block/polished_otherstone,illustrated,
+occultism,1.224.6,block/raw_iesnium_block,illustrated,
+occultism,1.224.6,block/raw_silver_block,illustrated,
+occultism,1.224.6,block/sacrificial_bowl,illustrated,
+occultism,1.224.6,block/sacrificial_bowl_copper,illustrated,
+occultism,1.224.6,block/sacrificial_bowl_golden,illustrated,
+occultism,1.224.6,block/sacrificial_bowl_iesnium,illustrated,
+occultism,1.224.6,block/sacrificial_bowl_silver,illustrated,
+occultism,1.224.6,block/silver_block,illustrated,
+occultism,1.224.6,block/silver_ore,illustrated,
+occultism,1.224.6,block/silver_ore_deepslate,illustrated,
+occultism,1.224.6,block/skeleton_skull,review,Check aspect and frame timing
+occultism,1.224.6,block/spirit_attuned_crystal,illustrated,
+occultism,1.224.6,block/spirit_campfire_fire,review,Check aspect and frame timing
+occultism,1.224.6,block/spirit_campfire_log_lit,review,Check aspect and frame timing
+occultism,1.224.6,block/spirit_fire_0,review,Check aspect and frame timing
+occultism,1.224.6,block/spirit_fire_1,review,Check aspect and frame timing
+occultism,1.224.6,block/spirit_fire_2,review,Check aspect and frame timing
+occultism,1.224.6,block/spirit_fire_3,review,Check aspect and frame timing
+occultism,1.224.6,block/spirit_grindstone_faces,illustrated,
+occultism,1.224.6,block/spirit_grindstone_sides,illustrated,
+occultism,1.224.6,block/spirit_lantern,review,Check aspect and frame timing
+occultism,1.224.6,block/spirit_torch,review,Needs dedicated drawing or model verification
+occultism,1.224.6,block/stable_wormhole_center_unlinked,illustrated,
+occultism,1.224.6,block/stable_wormhole_frame,illustrated,
+occultism,1.224.6,block/stable_wormhole_frame_dark,illustrated,
+occultism,1.224.6,block/stripped_otherworld_log,illustrated,
+occultism,1.224.6,block/stripped_otherworld_log_top,illustrated,
+occultism,1.224.6,block/tallow_block,illustrated,
+occultism,1.224.6,block/wither_skeleton_skull,review,Check aspect and frame timing
+occultism,1.224.6,entity/afrit,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/afrit_glowmask,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/afrit_worker,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/afrit_worker_glowmask,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/bat_familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/beaver_familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/beholder_familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/beholder_familiar_sleep,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/blacksmith_familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/breeze_blaze_size,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/chimera_familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/cthulhu_familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/deer_familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/deer_familiar_red_nose,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/demonic_husband,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/demonic_wife,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/djinni,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/djinni_gambler,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/djinni_machine_manager,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/djinni_worker,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/dragon_familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/fairy_familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/fairy_familiar_sleep,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/familiar_devil,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/foliot,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/foliot_crusher,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/foliot_farmer,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/foliot_janitor,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/foliot_lumberjack,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/foliot_otherrock_trader,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/foliot_otherstone_trader,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/foliot_sapling_trader,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/foliot_transporter,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/foliot_worker,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/goat_familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/greedy_familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/greedy_familiar_chest,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/greedy_familiar_christmas,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/guardian_familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/guardian_familiar_christmas,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/guardian_familiar_overlay,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/guardian_familiar_tree,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/headless_familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/headless_familiar_christmas,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/headless_familiar_pumpkin,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/iesnium_golem,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/kapow,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/marid,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/marid_worker,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/mummy_familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/mummy_familiar_eyes,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/old_zombie_piglin,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/otherworld_bird,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/shub_niggurath_familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/shub_niggurath_spawn,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/shub_niggurath_spawn_blinking,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/signs/hanging/otherplanks,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/signs/otherplanks,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/wondering_trader,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/allay,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/arrow,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/autocrafting,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/bat_familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/book_purple,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/bowl_placement,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/cash,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/crafting_textures,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/datura_effect,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/demonic_partner,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/familiar,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/familiar_beaver,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/familiar_beholder,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/familiar_blacksmith,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/familiar_chimera,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/familiar_cthulhu,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/familiar_deer,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/familiar_devil,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/familiar_dragon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/familiar_fairy,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/familiar_greedy,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/familiar_guardian,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/familiar_headless_ratman,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/familiar_mummy,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/familiar_shub_niggurath,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/iesnium_golem,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/infusion,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/otherworld_bird,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/parrot,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/pentacle,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/pentagram_rose,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/possession,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/redstone_clone,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/robe,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/rod_far,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/rod_mid,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/rod_near,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/spiritfire_instructions,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/spirits,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/storage_stabilizer,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/summoning,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/unbound_spirits,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/wild_hunt,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/buttons,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/checklist,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/emi/widgets,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/empty_transparent,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/inventory_ritual_satchel,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/inventory_satchel,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/inventory_spirit,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/inventory_spirit_transporter,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/inventory_spirit_transporter_tagfilter,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/jei/arrow,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/jei/eye,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/jei/spirit_fire,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/otherworld_butcher,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/otherworld_miner,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/storage_controller,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/storage_controller_bottom,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/storage_controller_droparea,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/storage_controller_row,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/storage_controller_top,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/bat_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/beaver_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/beholder_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/blacksmith_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/chimera_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/cthulhu_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/deer_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/devil_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/dragon_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/fairy_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/greedy_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/guardian_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/hat_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/headless_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/mummy_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/shub_niggurath_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/advancement/shub_niggurath_spawn_icon,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/afrit_essence,illustrated,
+occultism,1.224.6,item/amethyst_dust,illustrated,
+occultism,1.224.6,item/armor/otherworld_goggles,illustrated,
+occultism,1.224.6,item/armor/otherworld_goggles_model,review,Check aspect and frame timing
+occultism,1.224.6,item/auto_chalk,illustrated,
+occultism,1.224.6,item/awakened_feather,review,Check aspect and frame timing
+occultism,1.224.6,item/beaver_nugget,illustrated,
+occultism,1.224.6,item/boo,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/book_of_binding_afrit,illustrated,
+occultism,1.224.6,item/book_of_binding_bound_afrit,review,Check aspect and frame timing
+occultism,1.224.6,item/book_of_binding_bound_djinni,review,Check aspect and frame timing
+occultism,1.224.6,item/book_of_binding_bound_foliot,review,Check aspect and frame timing
+occultism,1.224.6,item/book_of_binding_bound_marid,review,Check aspect and frame timing
+occultism,1.224.6,item/book_of_binding_djinni,illustrated,
+occultism,1.224.6,item/book_of_binding_empty,illustrated,
+occultism,1.224.6,item/book_of_binding_foliot,illustrated,
+occultism,1.224.6,item/book_of_binding_marid,illustrated,
+occultism,1.224.6,item/book_of_calling_cleaner,illustrated,
+occultism,1.224.6,item/book_of_calling_farmer,illustrated,
+occultism,1.224.6,item/book_of_calling_lumberjack,illustrated,
+occultism,1.224.6,item/book_of_calling_manage_machine,illustrated,
+occultism,1.224.6,item/book_of_calling_transport_items,illustrated,
+occultism,1.224.6,item/brush,illustrated,
+occultism,1.224.6,item/burnt_otherrock,illustrated,
+occultism,1.224.6,item/burnt_otherstone,illustrated,
+occultism,1.224.6,item/butcher_knife,illustrated,
+occultism,1.224.6,item/chalk_base,illustrated,
+occultism,1.224.6,item/chalk_base_impure,illustrated,
+occultism,1.224.6,item/chalk_rainbow,illustrated,
+occultism,1.224.6,item/chalk_void,illustrated,
+occultism,1.224.6,item/copper_dust,illustrated,
+occultism,1.224.6,item/copper_nugget,illustrated,
+occultism,1.224.6,item/cruelty_essence,illustrated,
+occultism,1.224.6,item/crushed_blackstone,illustrated,
+occultism,1.224.6,item/crushed_blue_ice,illustrated,
+occultism,1.224.6,item/crushed_calcite,illustrated,
+occultism,1.224.6,item/crushed_end_stone,illustrated,
+occultism,1.224.6,item/crushed_ice,illustrated,
+occultism,1.224.6,item/crushed_packed_ice,illustrated,
+occultism,1.224.6,item/cursed_honey,illustrated,
+occultism,1.224.6,item/datura,illustrated,
+occultism,1.224.6,item/datura_seeds,illustrated,
+occultism,1.224.6,item/debug_wand,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/demonic_meat,illustrated,
+occultism,1.224.6,item/demons_dream_essence,illustrated,
+occultism,1.224.6,item/dictionary_of_debug,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/dictionary_of_spirits,illustrated,
+occultism,1.224.6,item/divination_rod/divination_rod_0,illustrated,
+occultism,1.224.6,item/divination_rod/divination_rod_1,illustrated,
+occultism,1.224.6,item/divination_rod/divination_rod_2,illustrated,
+occultism,1.224.6,item/divination_rod/divination_rod_3,illustrated,
+occultism,1.224.6,item/divination_rod/divination_rod_4,illustrated,
+occultism,1.224.6,item/divination_rod/divination_rod_5,illustrated,
+occultism,1.224.6,item/divination_rod/divination_rod_6,illustrated,
+occultism,1.224.6,item/divination_rod/divination_rod_7,illustrated,
+occultism,1.224.6,item/divination_rod/divination_rod_animation,review,Check aspect and frame timing
+occultism,1.224.6,item/divination_rod/texture,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/dragonyst_dust,illustrated,
+occultism,1.224.6,item/echo_dust,illustrated,
+occultism,1.224.6,item/emerald_dust,illustrated,
+occultism,1.224.6,item/ender_satchel,illustrated,
+occultism,1.224.6,item/entity_wormhole_portal,illustrated,
+occultism,1.224.6,item/familiar_ring,illustrated,
+occultism,1.224.6,item/flame_of_automation,illustrated,
+occultism,1.224.6,item/fragile_soul_gem,review,Check aspect and frame timing
+occultism,1.224.6,item/fragile_soul_gem_empty,illustrated,
+occultism,1.224.6,item/full_pentacle_auto_chalk,illustrated,
+occultism,1.224.6,item/gk,review,Needs dedicated drawing or model verification
+occultism,1.224.6,item/gold_dust,illustrated,
+occultism,1.224.6,item/gray_paste,illustrated,
+occultism,1.224.6,item/iesnium_butcher_knife,illustrated,
+occultism,1.224.6,item/iesnium_dust,illustrated,
+occultism,1.224.6,item/iesnium_ingot,review,Check aspect and frame timing
+occultism,1.224.6,item/iesnium_nugget,illustrated,
+occultism,1.224.6,item/iesnium_pickaxe,illustrated,
+occultism,1.224.6,item/infused_lenses,illustrated,
+occultism,1.224.6,item/infused_pickaxe,illustrated,
+occultism,1.224.6,item/iron_dust,illustrated,
+occultism,1.224.6,item/knowledge_tablet,review,Check aspect and frame timing
+occultism,1.224.6,item/lapis_dust,illustrated,
+occultism,1.224.6,item/lens_frame,illustrated,
+occultism,1.224.6,item/lenses,illustrated,
+occultism,1.224.6,item/magic_lamp,illustrated,
+occultism,1.224.6,item/magic_lamp_empty,illustrated,
+occultism,1.224.6,item/marid_essence,illustrated,
+occultism,1.224.6,item/mining_dim_core,review,Check aspect and frame timing
+occultism,1.224.6,item/mysterious_egg_icon,review,Check aspect and frame timing
+occultism,1.224.6,item/nature_paste,illustrated,
+occultism,1.224.6,item/netherite_dust,illustrated,
+occultism,1.224.6,item/netherite_scrap_dust,illustrated,
+occultism,1.224.6,item/obsidian_dust,illustrated,
+occultism,1.224.6,item/otherplanks_door,illustrated,
+occultism,1.224.6,item/otherplanks_hanging_sign,illustrated,
+occultism,1.224.6,item/otherplanks_sign,illustrated,
+occultism,1.224.6,item/otherrock_frame,illustrated,
+occultism,1.224.6,item/otherstone_frame,illustrated,
+occultism,1.224.6,item/otherstone_tablet,illustrated,
+occultism,1.224.6,item/otherworld_ashes,illustrated,
+occultism,1.224.6,item/otherworld_essence,illustrated,
+occultism,1.224.6,item/otherworld_leaves,illustrated,
+occultism,1.224.6,item/otherworld_log,illustrated,
+occultism,1.224.6,item/otherworld_log_top,illustrated,
+occultism,1.224.6,item/otherworld_sapling,illustrated,
+occultism,1.224.6,item/pentacle,illustrated,
+occultism,1.224.6,item/purified_ink,illustrated,
+occultism,1.224.6,item/raw_iesnium,illustrated,
+occultism,1.224.6,item/raw_silver,illustrated,
+occultism,1.224.6,item/repair_icon,review,Check aspect and frame timing
+occultism,1.224.6,item/research_fragment_dust,illustrated,
+occultism,1.224.6,item/resurrect_icon,review,Check aspect and frame timing
+occultism,1.224.6,item/ritual_dummy_craft,illustrated,
+occultism,1.224.6,item/ritual_dummy_misc,illustrated,
+occultism,1.224.6,item/ritual_dummy_possess,illustrated,
+occultism,1.224.6,item/ritual_dummy_summon,illustrated,
+occultism,1.224.6,item/ritual_satchel_t1,illustrated,
+occultism,1.224.6,item/ritual_satchel_t2,illustrated,
+occultism,1.224.6,item/satchel,illustrated,
+occultism,1.224.6,item/silver_dust,illustrated,
+occultism,1.224.6,item/silver_ingot,illustrated,
+occultism,1.224.6,item/silver_nugget,illustrated,
+occultism,1.224.6,item/soul_gem,review,Check aspect and frame timing
+occultism,1.224.6,item/soul_gem_empty,illustrated,
+occultism,1.224.6,item/soul_shard,illustrated,
+occultism,1.224.6,item/soul_shattered,illustrated,
+occultism,1.224.6,item/spirit_attuned_gem,illustrated,
+occultism,1.224.6,item/spirit_attuned_pickaxe_head,illustrated,
+occultism,1.224.6,item/spirit_campfire,illustrated,
+occultism,1.224.6,item/spirit_lantern,illustrated,
+occultism,1.224.6,item/storage_remote,review,Check aspect and frame timing
+occultism,1.224.6,item/storage_remote_inert,illustrated,
+occultism,1.224.6,item/storage_remote_unlinked,illustrated,
+occultism,1.224.6,item/sweet_honey_heart,illustrated,
+occultism,1.224.6,item/taboo_book,illustrated,
+occultism,1.224.6,item/tallow,illustrated,
+occultism,1.224.6,item/trinity_gem,review,Check aspect and frame timing
+occultism,1.224.6,item/trinity_gem_empty,illustrated,
+occultism,1.224.6,item/true_sight_staff/true_sight_staff_0,illustrated,
+occultism,1.224.6,item/true_sight_staff/true_sight_staff_1,illustrated,
+occultism,1.224.6,item/true_sight_staff/true_sight_staff_2,illustrated,
+occultism,1.224.6,item/true_sight_staff/true_sight_staff_3,illustrated,
+occultism,1.224.6,item/true_sight_staff/true_sight_staff_4,illustrated,
+occultism,1.224.6,item/true_sight_staff/true_sight_staff_5,illustrated,
+occultism,1.224.6,item/true_sight_staff/true_sight_staff_6,illustrated,
+occultism,1.224.6,item/true_sight_staff/true_sight_staff_7,illustrated,
+occultism,1.224.6,item/true_sight_staff/true_sight_staff_animation,review,Check aspect and frame timing
+occultism,1.224.6,item/vitality_compass/compass_00,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_01,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_02,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_03,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_04,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_05,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_06,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_07,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_08,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_09,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_10,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_11,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_12,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_13,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_14,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_15,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_16,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_17,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_18,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_19,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_20,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_21,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_22,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_23,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_24,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_25,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_26,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_27,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_28,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_29,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_30,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_31,illustrated,
+occultism,1.224.6,item/vitality_compass/compass_base,illustrated,
+occultism,1.224.6,item/witherite_dust,illustrated,
+occultism,1.224.6,mob_effect/bat_lifesteal,illustrated,
+occultism,1.224.6,mob_effect/beaver_harvest,illustrated,
+occultism,1.224.6,mob_effect/double_jump,illustrated,
+occultism,1.224.6,mob_effect/dragon_greed,illustrated,
+occultism,1.224.6,mob_effect/mummy_dodge,illustrated,
+occultism,1.224.6,mob_effect/pumpkin_head,illustrated,
+occultism,1.224.6,mob_effect/step_blocked,illustrated,
+occultism,1.224.6,mob_effect/step_height,illustrated,
+occultism,1.224.6,mob_effect/third_eye,illustrated,
+occultism,1.224.6,overlay/third_eye,review,Needs dedicated drawing or model verification
+occultism,1.224.6,particle/black_marker,review,Needs dedicated drawing or model verification
+occultism,1.224.6,particle/red_fire_flame,review,Needs dedicated drawing or model verification
+occultism,1.224.6,particle/snowflake,review,Needs dedicated drawing or model verification
+occultism,1.224.6,particle/spirit_fire_flame,review,Needs dedicated drawing or model verification
+occultism,1.224.6,particle/stabilizer,review,Needs dedicated drawing or model verification

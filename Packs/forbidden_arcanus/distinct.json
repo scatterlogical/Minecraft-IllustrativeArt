@@ -1,0 +1,29 @@
+[
+  [
+    "block/golden_orchid_stage0",
+    "block/golden_orchid_stage1",
+    "block/golden_orchid_stage2",
+    "block/golden_orchid_stage3",
+    "block/golden_orchid_stage4",
+    "block/golden_orchid_stage5",
+    "block/golden_orchid_stage6"
+  ],
+  [
+    "item/aureal_tank/aureal_tank_0",
+    "item/aureal_tank/aureal_tank_1",
+    "item/aureal_tank/aureal_tank_2",
+    "item/aureal_tank/aureal_tank_3",
+    "item/aureal_tank/aureal_tank_max_0",
+    "item/aureal_tank/aureal_tank_max_1",
+    "item/aureal_tank/aureal_tank_max_2",
+    "item/aureal_tank/aureal_tank_max_3"
+  ],
+  [
+    "item/blood_test_tube/blood_test_tube_0",
+    "item/blood_test_tube/blood_test_tube_1",
+    "item/blood_test_tube/blood_test_tube_2",
+    "item/blood_test_tube/blood_test_tube_3",
+    "item/blood_test_tube/blood_test_tube_4",
+    "item/blood_test_tube/blood_test_tube_5"
+  ]
+]
