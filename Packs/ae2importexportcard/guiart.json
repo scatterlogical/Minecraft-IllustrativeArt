@@ -59,5 +59,61 @@
     "parts": [
       ["up", 3, 3, 10, 11]
     ]
+  },
+  "gui/upgrade_0": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 15, 0, 176, 163],
+      ["slots", 22, 28, 162, 36],
+      ["slots", 22, 78, 162, 54],
+      ["slots", 22, 136, 162, 18],
+      ["panel:light_gray", 0, 68, 20, 76],
+      ["slots", 1, 69, 18, 72],
+      ["panel:light_gray", 2, 55, 14, 14]
+    ]
+  },
+  "gui/upgrade_1": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 15, 0, 176, 181],
+      ["slots", 22, 28, 162, 54],
+      ["slots", 22, 96, 162, 54],
+      ["slots", 22, 154, 162, 18],
+      ["panel:light_gray", 0, 86, 20, 76],
+      ["slots", 1, 87, 18, 72],
+      ["panel:light_gray", 2, 73, 14, 14]
+    ]
+  },
+  "gui/upgrade_2": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 15, 0, 176, 199],
+      ["slots", 22, 28, 162, 72],
+      ["slots", 22, 114, 162, 54],
+      ["slots", 22, 172, 162, 18],
+      ["panel:light_gray", 0, 104, 20, 76],
+      ["slots", 1, 105, 18, 72],
+      ["panel:light_gray", 2, 91, 14, 14]
+    ]
+  },
+  "gui/upgrade_3": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 15, 0, 176, 217],
+      ["slots", 22, 28, 162, 90],
+      ["slots", 22, 132, 162, 54],
+      ["slots", 22, 190, 162, 18],
+      ["panel:light_gray", 0, 122, 20, 76],
+      ["slots", 1, 123, 18, 72],
+      ["panel:light_gray", 2, 109, 14, 14]
+    ]
   }
 }

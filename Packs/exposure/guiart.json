@@ -2,9 +2,20 @@
   "gui/album": {
     "w": 512,
     "h": 512,
-    "scale": 1,
+    "scale": 2,
     "parts": [
-      ["book", 0, 0, 474, 288]
+      ["panel:brown", 0, 0, 300, 188],
+      ["book", 3, 3, 294, 182],
+      ["panel:brown", 300, 0, 146, 188],
+      ["border:cork", 304, 4, 138, 180],
+      ["well:paper", 314, 65, 118, 33],
+      ["well:brown", 341, 107, 27, 26],
+      ["well:brown", 379, 107, 25, 26],
+      ["panel:brown", 446, 0, 28, 27],
+      ["panel:paper", 0, 188, 176, 100],
+      ["slots", 176, 188, 18, 18],
+      ["slots", 7, 205, 162, 54],
+      ["slots", 7, 263, 162, 18]
     ]
   },
   "gui/camera_attachments": {

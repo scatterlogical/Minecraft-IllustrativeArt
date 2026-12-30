@@ -17,7 +17,6 @@
   "block/mddyue/head": {"kind":"alloy","grid":[32,32,1,1],"dye":"g9","poses":["64b501b75b2b16"]},
   "block/mddyue/leg": {"kind":"alloy","grid":[16,16,1,1],"dye":"l70","poses":["417243be4db0ba"]},
   "block/mddyue/leg2": {"kind":"alloy","grid":[16,16,1,1],"dye":"l70","poses":["6178580a05de74"]},
-  "guis/nicons": {"kind":"alloy","grid":[64,64,1,1],"dye":"q70","poses":["9dcfff06954f9a"]},
   "part/active_formation_plane_on": {"kind":"shine","grid":[16,16,1,16],"dye":"p61","metadata":{"animation":{"interpolate":true,"frametime":3}},"poses":["ae623658edbc23"]},
   "part/smart_annihilation_plane_on": {"kind":"shine","grid":[16,16,1,16],"dye":"y20","metadata":{"animation":{"interpolate":true,"frametime":3}},"poses":["ab074d68f6d382"]}
 }

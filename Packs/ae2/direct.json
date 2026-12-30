@@ -882,7 +882,5 @@
 "opacity":0.63
 },
 "particle/matter_cannon":{"kind":"dust","grid":[16,16,1,1],"dye":"p71","opacity":1.0},
-"patchouli/patchouli_gui":{"kind":"alloy","grid":[512,256,1,1],"dye":"p80","poses":["2491d042328e28"]},
-"wtlib/guis/magnet":{"kind":"alloy","grid":[256,256,1,1],"dye":"g8","poses":["a97dc9d28578bf"]},
-"wtlib/guis/trash":{"kind":"alloy","grid":[256,256,1,1],"dye":"g8","poses":["0d373c5c66042c"]}
+"patchouli/patchouli_gui":{"kind":"alloy","grid":[512,256,1,1],"dye":"p80","poses":["2491d042328e28"]}
 }

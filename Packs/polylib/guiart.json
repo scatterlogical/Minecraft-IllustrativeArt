@@ -158,5 +158,22 @@
     "parts": [
       ["glass", 0, 0, 64, 128]
     ]
+  },
+  "gui_sheet": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 150, 150],
+      ["slots", 150, 0, 18, 18],
+      ["progress:right", 150, 18, 23, 16],
+      ["progress:rightHot", 174, 18, 23, 16],
+      ["panel:light", 150, 34, 18, 14],
+      ["well", 228, 18, 22, 56],
+      ["ticks:paper", 231, 20, 16, 52],
+      ["ticks:paper", 231, 74, 16, 50],
+      ["bar:dark", 0, 151, 13, 104],
+      ["bar:red", 13, 151, 13, 104]
+    ]
   }
 }

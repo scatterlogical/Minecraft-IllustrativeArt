@@ -1,0 +1,27 @@
+{
+  "guis/nicons": {
+    "w": 64,
+    "h": 64,
+    "scale": 4,
+    "parts": [
+      ["info:light", 1, 1, 14, 14],
+      ["pin:light", 17, 1, 14, 14],
+      ["bucket:blue", 33, 1, 14, 14],
+      ["bucket:light", 49, 1, 14, 14],
+      ["move:light", 2, 18, 12, 12],
+      ["well", 16, 16, 12, 12],
+      ["well:hot", 28, 16, 12, 12],
+      ["bar:blue", 28, 25, 12, 3],
+      ["well:hot", 40, 16, 12, 12],
+      ["bar:blue", 40, 16, 12, 2],
+      ["reverse:light", 2, 34, 13, 13],
+      ["bent:light", 18, 34, 13, 13],
+      ["stack:light", 34, 34, 12, 12],
+      ["well", 48, 32, 6, 11],
+      ["bar:light", 50, 34, 2, 6],
+      ["up:light", 3, 50, 6, 7],
+      ["down:light", 19, 50, 6, 7],
+      ["equal:light", 35, 50, 6, 7]
+    ]
+  }
+}

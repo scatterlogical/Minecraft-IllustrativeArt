@@ -1,0 +1,325 @@
+{
+  "guis/exp_pattern_provider": {
+    "w": 512,
+    "h": 512,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 176, 317],
+      ["slots", 7, 41, 162, 144],
+      ["slots", 7, 198, 162, 18],
+      ["slots", 7, 232, 162, 54],
+      ["slots", 7, 290, 162, 18]
+    ]
+  },
+  "guis/precise_storage_bus": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 176, 256],
+      ["well:light_gray", 7, 31, 162, 126],
+      ["slots", 7, 31, 162, 36],
+      ["slots", 7, 171, 162, 54],
+      ["slots", 7, 229, 162, 18]
+    ]
+  },
+  "guis/wireless_hub": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 176, 253],
+      ["slots", 36, 43, 18, 18],
+      ["slots", 36, 71, 18, 18],
+      ["slots", 36, 99, 18, 18],
+      ["slots", 36, 127, 18, 18],
+      ["slots", 119, 43, 18, 18],
+      ["slots", 119, 71, 18, 18],
+      ["slots", 119, 99, 18, 18],
+      ["slots", 119, 127, 18, 18],
+      ["delete:steel", 178, 3, 12, 10],
+      ["slots", 7, 168, 162, 54],
+      ["slots", 7, 226, 162, 18]
+    ]
+  },
+  "guis/assembler_matrix": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 176, 201],
+      ["panel:light_gray", 174, 0, 21, 111],
+      ["well", 7, 17, 64, 12],
+      ["slots", 7, 30, 162, 72],
+      ["well", 178, 30, 6, 72],
+      ["slots", 7, 116, 162, 54],
+      ["slots", 7, 174, 162, 18],
+      ["well", 0, 203, 160, 34]
+    ]
+  },
+  "guis/crystal_assembler": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 176, 183],
+      ["well", 23, 19, 58, 58],
+      ["slots", 25, 21, 54, 54],
+      ["slots", 80, 57, 18, 18],
+      ["progress:right", 80, 42, 41, 12],
+      ["well", 125, 35, 26, 26],
+      ["well:dark", 152, 39, 6, 18],
+      ["bar:purple", 176, 0, 6, 18],
+      ["slots", 7, 98, 162, 54],
+      ["slots", 7, 156, 162, 18]
+    ]
+  },
+  "guis/circuit_cutter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 176, 172],
+      ["well", 43, 34, 22, 22],
+      ["slots", 45, 36, 18, 18],
+      ["progress:right", 64, 39, 36, 12],
+      ["well", 104, 32, 26, 26],
+      ["well:dark", 131, 36, 6, 18],
+      ["bar:purple", 176, 0, 6, 18],
+      ["slots", 7, 87, 162, 54],
+      ["slots", 7, 145, 162, 18]
+    ]
+  },
+  "guis/csb_bridge": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 176, 186],
+      ["slots", 7, 101, 162, 54],
+      ["slots", 7, 159, 162, 18]
+    ]
+  },
+  "guis/exp_pattern": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 176, 251],
+      ["panel:light_gray", 174, 0, 21, 79],
+      ["well", 178, 17, 6, 54],
+      ["slots", 7, 17, 162, 54],
+      ["well", 7, 85, 131, 68],
+      ["slots", 146, 85, 18, 18],
+      ["bar:muted", 137, 137, 7, 8],
+      ["well", 143, 129, 24, 24],
+      ["slots", 7, 166, 162, 54],
+      ["slots", 7, 224, 162, 18]
+    ]
+  },
+  "guis/framing_saw_pattern": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 176, 66],
+      ["well", 31, 12, 58, 41],
+      ["slots", 51, 14, 18, 18],
+      ["slots", 33, 33, 54, 18],
+      ["progress:right", 89, 26, 30, 12],
+      ["slots", 123, 24, 18, 18]
+    ]
+  },
+  "guis/network_analyser": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 251, 168],
+      ["well", 47, 19, 58, 15],
+      ["!left:light", 37, 18, 10, 17],
+      ["!right:light", 105, 18, 10, 17],
+      ["well", 47, 47, 58, 15],
+      ["!left:light", 37, 46, 10, 17],
+      ["!right:light", 105, 46, 10, 17],
+      ["well", 197, 21, 27, 11],
+      ["well", 197, 42, 27, 11],
+      ["well", 197, 63, 27, 11],
+      ["well", 197, 84, 27, 11],
+      ["well", 197, 105, 27, 11],
+      ["well", 197, 126, 27, 11],
+      ["well", 145, 141, 67, 19]
+    ]
+  },
+  "guis/tick_analyser": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 207, 131],
+      ["well", 87, 21, 34, 11],
+      ["well:off", 82, 46, 6, 6],
+      ["well:off", 82, 75, 6, 6],
+      ["well:off", 179, 46, 6, 6],
+      ["well:off", 179, 75, 6, 6],
+      ["well", 15, 98, 56, 19],
+      ["well", 136, 98, 56, 19]
+    ]
+  },
+  "guis/output_direction": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 79, 78]
+    ]
+  },
+  "guis/quantum_armor_setting_config": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 99, 78]
+    ]
+  },
+  "guis/config_modifier": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 191, 60]
+    ]
+  },
+  "guis/set_output_sides": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 93, 92]
+    ]
+  },
+  "guis/void_cell": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 121, 60]
+    ]
+  },
+  "guis/pattern_config": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 176, 142],
+      ["well", 7, 19, 162, 113],
+      ["slots", 176, 0, 18, 18],
+      ["well:off", 11, 25, 5, 78],
+      ["bar:off", 11, 106, 154, 1]
+    ]
+  },
+  "guis/quantum_armor_style_config": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 126, 130],
+      ["slots", 102, 23, 18, 72]
+    ]
+  },
+  "wtlib/guis/crafting": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 176, 184],
+      ["panel:light_gray", 174, 0, 21, 95],
+      ["slots", 7, 14, 18, 72],
+      ["screen", 25, 14, 47, 72],
+      ["slots", 72, 68, 18, 18],
+      ["well", 89, 14, 99, 72],
+      ["slots", 95, 23, 54, 54],
+      ["progress:right", 152, 44, 10, 12],
+      ["slots", 164, 41, 18, 18],
+      ["slots", 7, 99, 162, 54],
+      ["slots", 7, 157, 162, 18]
+    ]
+  },
+  "wtlib/guis/icons": {
+    "w": 128,
+    "h": 128,
+    "scale": 4,
+    "parts": [
+      ["magnet:red", 2, 2, 12, 12],
+      ["grid:light", 2, 18, 12, 12],
+      ["delete:light", 2, 34, 12, 12],
+      ["stack:light", 18, 2, 12, 12],
+      ["stack+grid:light", 18, 18, 12, 12],
+      ["stack+delete:light", 18, 34, 12, 12],
+      ["cross", 34, 2, 12, 12],
+      ["check", 34, 18, 12, 12],
+      ["up:light", 34, 34, 12, 12],
+      ["down:light", 34, 50, 12, 12],
+      ["arrows:light", 34, 66, 12, 12],
+      ["well", 64, 0, 14, 17],
+      ["well:hot", 80, 0, 14, 17],
+      ["bar:blue", 80, 14, 14, 3],
+      ["well:hot", 96, 1, 14, 16],
+      ["bar:blue", 96, 1, 14, 2],
+      ["well", 112, 0, 16, 16],
+      ["head:steel", 114, 2, 12, 12],
+      ["well", 112, 16, 16, 16],
+      ["chest:steel", 114, 18, 12, 12],
+      ["well", 112, 32, 16, 16],
+      ["leg:steel", 114, 34, 12, 12],
+      ["well", 112, 48, 16, 16],
+      ["feet:steel", 114, 50, 12, 12],
+      ["well", 112, 64, 16, 16],
+      ["shield:steel", 114, 66, 12, 12],
+      ["panel:light_gray", 48, 62, 28, 66],
+      ["panel:light_gray", 77, 62, 23, 66],
+      ["slots", 48, 67, 18, 54],
+      ["slots", 77, 67, 18, 54],
+      ["well", 68, 67, 4, 54]
+    ]
+  },
+  "wtlib/guis/magnet": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 176, 256],
+      ["well", 5, 19, 166, 58],
+      ["slots", 7, 21, 162, 54],
+      ["well", 5, 100, 166, 58],
+      ["slots", 7, 102, 162, 54],
+      ["down:off", 49, 76, 6, 5],
+      ["up:off", 121, 96, 6, 5],
+      ["slots", 7, 171, 162, 54],
+      ["slots", 7, 229, 162, 18]
+    ]
+  },
+  "wtlib/guis/trash": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 176, 169],
+      ["slots", 7, 17, 162, 54],
+      ["slots", 7, 84, 162, 54],
+      ["slots", 7, 142, 162, 18]
+    ]
+  },
+  "xei/crystal_fixer": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:light_gray", 0, 0, 114, 63],
+      ["slots", 0, 18, 18, 18],
+      ["slots", 96, 18, 18, 18],
+      ["progress:right", 21, 23, 16, 8],
+      ["progress:right", 77, 23, 16, 8]
+    ]
+  }
+}

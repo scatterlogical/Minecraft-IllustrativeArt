@@ -12,8 +12,20 @@ module.exports=(kit,art)=>{
   const horizontal=(x,y,w)=>box(soot,0,x,y,w,2)+box(brass,3,x,y,w,1)
   const sheet=body=>fixed(body,256,256)
   function machinery(id){
-    if(id==='thruster_gui')return sheet(frame(40,50,200,195,copper)+grid(47,164)+horizontal(48,146,160)+
-      times(3,j=>slot(188,81+18*j,brass))+slot(216,120,copper)+tile(steel,48,76,127,61))
+    if(id==='thruster_gui'){
+      const overlay=tile(amber,128,23,38,9)+times(3,i=>tile([copper,coral,sky][i],13,51+7*i,15,5))+
+        times(14,i=>tile(coral,16,78+4*i,9,4))
+      const meters=tile(steel,53,71,52,70)+tile(soot,57,74,44,64)+
+        times(2,i=>box(coral,1,62+23*i,77,11,58)+times(14,j=>box(coral,2,63+23*i,78+4*j,9,3)))+
+        times(7,j=>box(steel,4,76,80+8*j,6,2))
+      const readings=tile(soot,114,68,66,75)+tile(copper,119,77,56,12)+tile(steel,124,71,46,25)+
+        box(soot,1,125,72,44,23)+times(2,i=>tile(brass,124,104+15*i,46,11)+box(soot,2,126,106+15*i,42,7))
+      const tank=tile(copper,215,53,19,57)+box(soot,0,217,55,15,53)+
+        times(3,i=>stroke('M221 '+(70+16*i)+'l3 -7',linen[4],1.4))
+      return sheet(overlay+frame(43,51,169,96)+meters+readings+
+        times(3,j=>slot(188,81+18*j,brass))+tank+slot(216,119,copper)+
+        plate(steel,41,147,174,98,3)+grid(48,164))
+    }
     if(id==='claw_gui')return sheet(frame(40,91,176,155)+slot(100,118,coral)+slot(118,118,sky)+
       grid(47,164)+horizontal(48,147,160))
     return sheet(frame(40,26,176,220,id.includes('gearshift')?steel:copper)+horizontal(48,146,160)+
