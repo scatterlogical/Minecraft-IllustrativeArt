@@ -371,3 +371,33 @@ across 306 packs. Previously shipped assets in rebuilt packs were byte-identical
 Run python -m unittest discover -s Workshop and node Workshop/test_connections.cjs for regression checks.
 Queued namespaces remain allthetweaks, atm, laserio, placebo and shiny. Individual pack review
 lists still include model-specific artwork, overlays and interface sheets.
+
+## Wave 11 - final queued namespaces and specialised artwork
+
+Six batches added 524 texture paths across 13 namespaces. All five remaining queued namespaces
+now have standalone packs. The queue is empty, but the review lists still contain 9872 entries
+across 213 namespaces. Review entries can include assets best left native.
+
+| Batch | Paths | Work |
+| --- | ---: | --- |
+| 11a | 28 | 17 Placebo wings, 10 ATM button sheets and the 11-frame AllTheTweaks Greg Star |
+| 11b | 42 | 36 Shiny entity skins and 6 LaserIO diagrams |
+| 11c | 154 | 96 Relics ability icons and 58 Integrated Dynamics aspects |
+| 11d | 239 | 134 FTB Library and 105 Quark portraits |
+| 11e | 30 | 9 FTB Quests shapes with three layers each and 3 interface icons |
+| 11f | 31 | 229 physical frames for Cataclysm, Ender IO and Theurgy items |
+
+Placebo covers all 17 inventoried paths. LaserIO keeps 11 instructional screenshots native.
+ATM has 1002 quest images in review and retains its logo. AllTheTweaks has 15 paths in review
+and 16 native. Shiny has 186 remaining paths in review. FTB Quests retains its invisible node.
+
+Both scales passed batch renders and visual review. Additional checks covered wing UV symmetry
+and unused space, distinct menu button states, neutral quest masks and animation timing.
+ObservedAtlas matched 32 paths with zero mismatches. The other 492 were absent from the capture.
+Check entity UVs, wing motion, menu labels and quest tinting in game. Added decoded RGBA totals
+are 46.96 MiB at 128x and 11.74 MiB at 64x before mipmaps, compression and atlas packing.
+Actual VRAM impact and in-game appearance remain untested.
+
+The incremental master build rebuilt 13 packs and reused 298 unchanged packs. Both combined
+archives passed CRC checks and matched all standalone assets and 922 atlas sources per scale.
+Each resolution contains 49318 PNG paths across 311 packs. Earlier artwork was byte-identical.
