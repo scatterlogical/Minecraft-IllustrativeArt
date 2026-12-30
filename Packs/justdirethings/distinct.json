@@ -121,5 +121,17 @@
     "block/raw_coal_t2_ore",
     "block/raw_coal_t3_ore",
     "block/raw_coal_t4_ore"
+  ],
+  [
+    "models/armor/blazegold_layer_1",
+    "models/armor/celestigem_layer_1",
+    "models/armor/eclipsealloy_layer_1",
+    "models/armor/ferricore_layer_1"
+  ],
+  [
+    "models/armor/blazegold_layer_2",
+    "models/armor/celestigem_layer_2",
+    "models/armor/eclipsealloy_layer_2",
+    "models/armor/ferricore_layer_2"
   ]
 ]

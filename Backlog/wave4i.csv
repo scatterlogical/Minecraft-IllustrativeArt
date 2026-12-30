@@ -254,10 +254,10 @@ deeperdarker,1.4.1,item/yellow_sculk_transmitter,illustrated,
 deeperdarker,1.4.1,item/yellow_sculk_transmitter_linked,illustrated,
 deeperdarker,1.4.1,mob_effect/sculk_affinity,illustrated,
 deeperdarker,1.4.1,mob_effect/sculk_omen,illustrated,
-deeperdarker,1.4.1,models/armor/resonarium_layer_1,review,Needs dedicated drawing or model verification
-deeperdarker,1.4.1,models/armor/resonarium_layer_2,review,Needs dedicated drawing or model verification
-deeperdarker,1.4.1,models/armor/warden_layer_1,review,Needs dedicated drawing or model verification
-deeperdarker,1.4.1,models/armor/warden_layer_2,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,models/armor/resonarium_layer_1,illustrated,
+deeperdarker,1.4.1,models/armor/resonarium_layer_2,illustrated,
+deeperdarker,1.4.1,models/armor/warden_layer_1,illustrated,
+deeperdarker,1.4.1,models/armor/warden_layer_2,illustrated,
 deeperdarker,1.4.1,models/armor/warden_layer_3,review,Needs dedicated drawing or model verification
 deeperdarker,1.4.1,painting/abstraction,review,Needs dedicated drawing or model verification
 deeperdarker,1.4.1,painting/adventure,review,Needs dedicated drawing or model verification
@@ -694,8 +694,8 @@ undergarden,0.9.6,mob_effect/virulence,illustrated,
 undergarden,0.9.6,mob_effect/virulent_resistance,illustrated,
 undergarden,0.9.6,models/armor/ancient_layer_1,review,Needs dedicated drawing or model verification
 undergarden,0.9.6,models/armor/ancient_layer_2,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,models/armor/cloggrum_layer_1,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,models/armor/cloggrum_layer_2,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,models/armor/cloggrum_layer_1,illustrated,
+undergarden,0.9.6,models/armor/cloggrum_layer_2,illustrated,
 undergarden,0.9.6,models/armor/denizen_mask,review,Needs dedicated drawing or model verification
 undergarden,0.9.6,models/armor/froststeel_layer_1,review,Needs dedicated drawing or model verification
 undergarden,0.9.6,models/armor/froststeel_layer_2,review,Needs dedicated drawing or model verification

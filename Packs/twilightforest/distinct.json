@@ -113,5 +113,17 @@
     "item/glass_sword_solid",
     "item/ice_sword_clear",
     "item/ice_sword_solid"
+  ],
+  [
+    "models/armor/ironwood_layer_1",
+    "models/armor/fiery_layer_1",
+    "models/armor/steeleaf_layer_1",
+    "models/armor/naga_scale_layer_1"
+  ],
+  [
+    "models/armor/ironwood_layer_2",
+    "models/armor/fiery_layer_2",
+    "models/armor/steeleaf_layer_2",
+    "models/armor/naga_scale_layer_2"
   ]
 ]

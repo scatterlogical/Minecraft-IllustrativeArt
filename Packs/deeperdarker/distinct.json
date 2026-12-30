@@ -32,5 +32,13 @@
     "item/ancient_compass_29",
     "item/ancient_compass_30",
     "item/ancient_compass_31"
+  ],
+  [
+    "models/armor/resonarium_layer_1",
+    "models/armor/warden_layer_1"
+  ],
+  [
+    "models/armor/resonarium_layer_2",
+    "models/armor/warden_layer_2"
   ]
 ]

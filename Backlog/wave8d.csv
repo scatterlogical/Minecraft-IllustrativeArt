@@ -734,8 +734,8 @@ pneumaticcraft,8.2.23,item/upgrades/chunkloader,illustrated,
 pneumaticcraft,8.2.23,item/upgrades/muffler,illustrated,
 pneumaticcraft,8.2.23,item/wheat_flour,illustrated,
 pneumaticcraft,8.2.23,item/wip,review,Needs dedicated drawing or model verification
-pneumaticcraft,8.2.23,models/armor/compressed_iron_layer_1,review,Check mapped mesh UVs
-pneumaticcraft,8.2.23,models/armor/compressed_iron_layer_2,review,Check mapped mesh UVs
+pneumaticcraft,8.2.23,models/armor/compressed_iron_layer_1,illustrated,
+pneumaticcraft,8.2.23,models/armor/compressed_iron_layer_2,illustrated,
 pneumaticcraft,8.2.23,models/armor/pneumatic_layer_1_eyepiece,review,Check mapped mesh UVs
 pneumaticcraft,8.2.23,models/armor/pneumatic_layer_1_primary,review,Check mapped mesh UVs
 pneumaticcraft,8.2.23,models/armor/pneumatic_layer_1_secondary,review,Check mapped mesh UVs

@@ -128,5 +128,13 @@
   [
     "gui/sprites/radio_tower/save",
     "gui/sprites/radio_tower/save_hovered"
+  ],
+  [
+    "models/armor/steel_layer_1",
+    "models/armor/faraday_layer_1"
+  ],
+  [
+    "models/armor/steel_layer_2",
+    "models/armor/faraday_layer_2"
   ]
 ]

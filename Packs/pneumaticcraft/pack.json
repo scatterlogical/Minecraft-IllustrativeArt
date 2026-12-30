@@ -85,8 +85,6 @@
     "gui/jei/gui_jei_yeast_crafting": "Check interface layout and sprite bounds",
     "gui/jei/thermometer": "Check interface layout and sprite bounds",
     "gui/widget_tray": "Check interface layout and sprite bounds",
-    "models/armor/compressed_iron_layer_1": "Check mapped mesh UVs",
-    "models/armor/compressed_iron_layer_2": "Check mapped mesh UVs",
     "models/armor/pneumatic_layer_1_eyepiece": "Check mapped mesh UVs",
     "models/armor/pneumatic_layer_1_primary": "Check mapped mesh UVs",
     "models/armor/pneumatic_layer_1_secondary": "Check mapped mesh UVs",

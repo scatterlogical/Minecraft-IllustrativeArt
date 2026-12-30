@@ -1,6 +1,6 @@
 // Faceted field armour. Author in tenths of a UV unit, with a single shared mirrored limb map.
 // The generic main fabrics include their own trim. They do not depend on an overlay being applied.
-module.exports = ({paint, group, steel, brass, grey, violet, leaf, wood, linen, pin, alpha, clip}) => {
+module.exports = ({paint, group, steel, brass, grey, violet, leaf, wood, linen, pin, alpha, clip}, custom) => {
   const maps = {}
   const root = 'silentgear/textures/models/armor/'
   const ramps = {
@@ -97,6 +97,7 @@ module.exports = ({paint, group, steel, brass, grey, violet, leaf, wood, linen, 
       [2,rect(160,303,240,12)]])+at(240,290,rivet(0,0,2))
     return [helm+torso+sleeves+boots,belt+at(40,160,cap(40))+at(0,200,wrap(thigh))]
   }
+  if(custom)return plates(custom.style,custom.palette).map(ten)
   for(const [name,colors] of Object.entries(ramps)){
     const [outer,inner]=plates(name,colors)
     patch(root+name+'_layer_1',outer)

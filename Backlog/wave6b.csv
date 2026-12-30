@@ -515,10 +515,10 @@ immersiveengineering,12.4.2-194,item/toolupgrade_skyhook_slope,illustrated,
 immersiveengineering,12.4.2-194,item/white,review,Needs dedicated drawing or model verification
 immersiveengineering,12.4.2-194,misc/rainbow,review,Needs dedicated drawing or model verification
 immersiveengineering,12.4.2-194,mob_effect/incognito,illustrated,
-immersiveengineering,12.4.2-194,models/armor/faraday_layer_1,review,Check mapped mesh UVs
-immersiveengineering,12.4.2-194,models/armor/faraday_layer_2,review,Check mapped mesh UVs
-immersiveengineering,12.4.2-194,models/armor/steel_layer_1,review,Check mapped mesh UVs
-immersiveengineering,12.4.2-194,models/armor/steel_layer_2,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/armor/faraday_layer_1,illustrated,
+immersiveengineering,12.4.2-194,models/armor/faraday_layer_2,illustrated,
+immersiveengineering,12.4.2-194,models/armor/steel_layer_1,illustrated,
+immersiveengineering,12.4.2-194,models/armor/steel_layer_2,illustrated,
 immersiveengineering,12.4.2-194,models/connector,review,Check mapped mesh UVs
 immersiveengineering,12.4.2-194,models/connector_hv,review,Check mapped mesh UVs
 immersiveengineering,12.4.2-194,models/connector_structural,review,Check mapped mesh UVs
