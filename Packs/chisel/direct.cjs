@@ -1,6 +1,6 @@
 // Ordinary models bind block/<design>/<stone> even if an Athena version also exists.
-module.exports=(f,swatches,face)=>{
- const {plate,path,fill,gem,repeat,at,rot,group,alpha,ring,boards,glass,four,pin,ashlar,pave,repeatGrid,
+module.exports=(f,swatches,face,glints)=>{
+ const {plate,path,fill,gem,repeat,at,rot,group,alpha,ring,boards,four,pin,ashlar,pave,repeatGrid,
   ramp,pulse,gear,arrow,panel,slot,grid,inventory}=f
  const {b,s,h}=f.c
  const gold=ramp('e8ae39'),ink=ramp('333146'),ivory=ramp('dcc89f')
@@ -34,7 +34,7 @@ module.exports=(f,swatches,face)=>{
    thick:()=>four(bar(0,0,128,13,s)),
    thin:()=>four(bar(0,0,128,3,m))
   }
-  return designs[style]?alpha(.55,glass(m))+designs[style]():face(style,'glass',0)
+  return designs[style]?glints(m)+designs[style]():face(style,'glass',0)
  }
  return key=>{
   if(key==='item/chisel')return chisel()

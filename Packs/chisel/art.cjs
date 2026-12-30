@@ -1,13 +1,15 @@
 // Preserve Athena's paths. Individual faces and overview sheets are generated from the same drawings.
 module.exports=kit=>{
  const f=require('../../Workshop/finishes.cjs')(kit)
- const {plate,path,paint,fill,gem,repeat,at,rot,mirror,group,frame,alpha,ring,boards,board,flange,glass,
+ const {plate,path,paint,fill,gem,repeat,at,rot,mirror,group,frame,alpha,ring,boards,board,flange,
   four,spin,pin,ashlar,pave,repeatGrid,slab,match,ramp,timber,dyes,rock,pulse,gear,place,neutral}=f
  const {d,b,s,h,q}=f.c
  const swatches={...rock,...timber,...dyes,iron_block:'adbcc5',gold_block:'f0ba3c',
   bricks:'a55849',nether_brick:'532935',coal_block:'383441',
   diamond_block:'5ee5e4',emerald_block:'32cd79',end_stone:'d7d794',glowstone:'ebbf6c',ice:'9dc3f0',
   lapis_block:'274cad',prismarine:'5aaf9c',purpur:'bf8dbc',redstone_block:'b82324',glass:'a7dfe9'}
+ // NeoForge uses the cutout layer here. A translucent wash on the whole pane blocks the view.
+ const glints=m=>path(m,5,'M8 39L39 8H46L8 46Z M22 42L43 21 39 31Z M92 113L116 89 112 99Z')
  function face(style,material,index){
   const m=f.color(swatches,material)
   const connected=index>0
@@ -26,18 +28,21 @@ module.exports=kit=>{
   const cross=rot(45,plate(m,-24,54,176,20,4))+rot(-45,plate(m,-24,54,176,20,4))
   const braid=repeatGrid(2,2,i=>rot(i===0||i===3?0:90,plate(m,0,6,64,22,4)+plate(m,0,36,64,22,4),32))
   if(material==='glass'){
-   const pane=alpha(.55,glass(m))
+   const bubble=i=>at(20+i*22,19+i*41%89,
+    '<circle r="15" fill="none" stroke="#73bdcc" stroke-width="4"/>'+
+    path(m,5,'M-13 1L-9 -10 -3 -13 -8 -7Z M8 9L11 2 13 6Z'),.48+i*.075)
    const ornaments={
-    bubble:()=>repeat(5,i=>alpha(.51,ring(m,20+i*22,19+i*41%89,.29+.05*i))),
+    bubble:()=>repeat(5,bubble),
     chrono:()=>flange(b,64,64,.78)+path(b,3,'M61 33H68V61L86 74 82 80 60 68Z',2),
     light:()=>four(path(q,4,'M16 22L35 8 25 25 13 33Z')),
     noborder:()=>'',
     ornatesteel:()=>four(path(s,3,'M8 8H50L33 15 16 33 9 55Z',3))+four(pin(17,17,1)),
-    shale:()=>alpha(.41,braid),
+    shale:()=>repeatGrid(2,2,i=>rot(i===0||i===3?0:90,plate(m,0,10,64,11,3)+plate(m,0,42,64,11,3),32)),
     steelframe:()=>plate(s,60,0,8,128,2)+plate(s,0,60,128,8,2),
     stone:()=>four(plate(h,40,2,48,8,2))
    }
-   return pane+ornaments[style]()+alpha(style==='noborder'?.18:.86,rails(6,style==='steelframe'?s:m))
+   const edging=style==='noborder'?'':rails(6,style==='steelframe'?s:m)
+   return glints(m)+ornaments[style]()+edging
   }
   const diagonal=repeat(7,i=>at(43*i-129,0,path(m,2,'M0 0H24L152 128H128Z',3)+path(m,4,'M4 0H9L134 128Z')))
   const mark=path(m,4,'M1 1H39L1 39Z')+path(m,1,'M127 127H89L127 89Z')
@@ -82,7 +87,7 @@ module.exports=kit=>{
   const art=styles[style]()
   return material==='ice'?alpha(.74,art):art
  }
- const direct=require('./direct.cjs')(f,swatches,face)
+ const direct=require('./direct.cjs')(f,swatches,face,glints)
  return key=>{
   if(!key.startsWith('block/ctm/'))return direct(key)
   const [,,style,material,id]=key.split('/')
