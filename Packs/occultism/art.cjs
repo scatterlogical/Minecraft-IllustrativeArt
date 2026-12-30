@@ -18,7 +18,10 @@ module.exports=kit=>{
  const bookSymbols={cleaner:'wind',farmer:'plant',lumberjack:'blade',machine:'gear',items:'earth'}
  const effects={bat_lifesteal:'heart',beaver_harvest:'plant',double_jump:'up',dragon_greed:'gem',mummy_dodge:'wind',
   pumpkin_head:'death',step_blocked:'no',step_height:'boot',third_eye:'eye'}
+ const cycles=require('./cycles.json')
+ const animated=require('../../Workshop/animated_items.cjs')(f)
  return key=>{
+  if(Object.hasOwn(cycles,key))return animated(key,cycles[key])
   const name=key.split('/').pop(),has=x=>name.includes(x),end=name.split('_').at(-1),n=Number(end)||0
   const rock=has('otherrock')?k:ramp('635f73'),c=f.match(materials,key)?f.color(materials,key):rock
   if(key.includes('/chalk_glyph/'))return f.stroke(glyphs[n],q[5],9)

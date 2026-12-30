@@ -1,0 +1,290 @@
+{
+  "item/arcane_bone_meal": [
+    14,
+    {
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "item/arcane_crystal_dust": [
+    14,
+    {
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "item/arcane_crystal_dust_speck": [
+    3,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 0,
+          "time": 30
+        },
+        {
+          "index": 1,
+          "time": 2
+        },
+        {
+          "index": 2,
+          "time": 2
+        },
+        {
+          "index": 1,
+          "time": 2
+        }
+      ]
+    }
+  ],
+  "item/corrupt_soul": [
+    5,
+    {
+      "frametime": 3,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        3,
+        2,
+        1
+      ]
+    }
+  ],
+  "item/corrupted_arcane_crystal": [
+    2,
+    {
+      "frametime": 8,
+      "interpolate": true,
+      "frames": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "item/dark_matter": [
+    6,
+    {
+      "frametime": 3
+    }
+  ],
+  "item/enchanted_soul": [
+    5,
+    {
+      "frametime": 3,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        3,
+        2,
+        1
+      ]
+    }
+  ],
+  "item/enhancer/artisan_relic": [
+    4,
+    {
+      "frametime": 8
+    }
+  ],
+  "item/enhancer/divine_pact": [
+    2,
+    {
+      "interpolate": true,
+      "frametime": 20
+    }
+  ],
+  "item/enhancer/maledictus_pact": [
+    2,
+    {
+      "interpolate": true,
+      "frametime": 20
+    }
+  ],
+  "item/eternal_stella": [
+    10,
+    {
+      "frametime": 2
+    }
+  ],
+  "item/mundabitur_dust": [
+    16,
+    {
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "item/sea_prism": [
+    9,
+    {
+      "frametime": 3
+    }
+  ],
+  "item/smelter_prism": [
+    7,
+    {
+      "frametime": 2
+    }
+  ],
+  "item/soul": [
+    5,
+    {
+      "frametime": 3,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        3,
+        2,
+        1
+      ]
+    }
+  ],
+  "item/soul_binding_crystal": [
+    3,
+    {
+      "frametime": 9,
+      "interpolate": true,
+      "frames": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        0
+      ]
+    }
+  ],
+  "item/spectral_eye_amulet": [
+    4,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 3,
+          "time": 100
+        },
+        {
+          "index": 3,
+          "time": 1
+        },
+        {
+          "index": 2,
+          "time": 5
+        },
+        {
+          "index": 1,
+          "time": 5
+        },
+        {
+          "index": 0,
+          "time": 10
+        },
+        {
+          "index": 1,
+          "time": 2
+        },
+        {
+          "index": 2,
+          "time": 1
+        }
+      ]
+    }
+  ],
+  "item/terrastomp_prism": [
+    4,
+    {
+      "frametime": 27
+    }
+  ],
+  "item/tool/draco_arcanus_scepter": [
+    9,
+    {
+      "frametime": 2
+    }
+  ],
+  "item/whirlwind_prism": [
+    5,
+    {
+      "frametime": 3
+    }
+  ],
+  "item/xpetrified_orb": [
+    6,
+    {
+      "frametime": 3
+    }
+  ]
+}

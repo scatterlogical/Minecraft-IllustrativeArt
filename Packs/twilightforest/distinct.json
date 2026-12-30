@@ -209,5 +209,15 @@
     "entity/chest_boat/time",
     "entity/chest_boat/transformation",
     "entity/chest_boat/twilight_oak"
+  ],
+  [
+    "item/essence_berry",
+    "item/fiery_boots",
+    "item/fiery_chestplate",
+    "item/fiery_helmet",
+    "item/fiery_ingot",
+    "item/fiery_leggings",
+    "item/fiery_pickaxe",
+    "item/fiery_sword"
   ]
 ]

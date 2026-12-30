@@ -6,7 +6,10 @@ module.exports=kit=>{
   arcane_edelwood:'81578f',arcane:'7ed3ee',corrupted:'bd4c58',darkstone:'483c55',arcane_polished_darkstone:'46627a',
   gilded:'d89e4b',soulless:'b7af95',stellarite:'d8708f',obsidiansteel:'43395c',draco:'784da8',mortem:'433541',
   tyr:'c48742',wooden:'a47a51',golden:'e2b348',stone:'938b84',silver:'c1c9d1',aquatic:'4dadbb'}
+ const cycles=require('./cycles.json')
+ const animated=require('../../Workshop/animated_items.cjs')(f)
  return key=>{
+  if(Object.hasOwn(cycles,key))return animated(key,cycles[key])
   const name=key.split('/').pop(),has=x=>key.includes(x),n=Number(name.at(-1))||0
   const c=f.match(materials,key)?f.color(materials,key):d
   if(has('orchid_stage'))return place(50-n*8,102-n*16,26+n*16,f.sprig(l,n>=5?b:null))

@@ -1,0 +1,524 @@
+{
+  "item/blazegold_axe_active": [
+    4,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 0,
+          "time": 10
+        },
+        {
+          "index": 1,
+          "time": 15
+        },
+        {
+          "index": 2,
+          "time": 10
+        },
+        {
+          "index": 3,
+          "time": 15
+        }
+      ]
+    }
+  ],
+  "item/blazegold_hoe_active": [
+    4,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 0,
+          "time": 10
+        },
+        {
+          "index": 1,
+          "time": 15
+        },
+        {
+          "index": 2,
+          "time": 10
+        },
+        {
+          "index": 3,
+          "time": 15
+        }
+      ]
+    }
+  ],
+  "item/blazegold_pickaxe_active": [
+    4,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 0,
+          "time": 10
+        },
+        {
+          "index": 1,
+          "time": 15
+        },
+        {
+          "index": 2,
+          "time": 10
+        },
+        {
+          "index": 3,
+          "time": 15
+        }
+      ]
+    }
+  ],
+  "item/blazegold_shovel_active": [
+    4,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 0,
+          "time": 10
+        },
+        {
+          "index": 1,
+          "time": 15
+        },
+        {
+          "index": 2,
+          "time": 10
+        },
+        {
+          "index": 3,
+          "time": 15
+        }
+      ]
+    }
+  ],
+  "item/blazegold_sword_active": [
+    4,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 0,
+          "time": 10
+        },
+        {
+          "index": 1,
+          "time": 15
+        },
+        {
+          "index": 2,
+          "time": 10
+        },
+        {
+          "index": 3,
+          "time": 15
+        }
+      ]
+    }
+  ],
+  "item/celestigem_axe_active": [
+    8,
+    {
+      "interpolate": true,
+      "frametime": 2,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        {
+          "index": 5,
+          "time": 2
+        },
+        {
+          "index": 6,
+          "time": 5
+        },
+        {
+          "index": 7,
+          "time": 25
+        }
+      ]
+    }
+  ],
+  "item/celestigem_hoe_active": [
+    8,
+    {
+      "interpolate": true,
+      "frametime": 2,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        {
+          "index": 5,
+          "time": 2
+        },
+        {
+          "index": 6,
+          "time": 5
+        },
+        {
+          "index": 7,
+          "time": 25
+        }
+      ]
+    }
+  ],
+  "item/celestigem_paxel_active": [
+    8,
+    {
+      "interpolate": true,
+      "frametime": 2,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        {
+          "index": 5,
+          "time": 2
+        },
+        {
+          "index": 6,
+          "time": 5
+        },
+        {
+          "index": 7,
+          "time": 25
+        }
+      ]
+    }
+  ],
+  "item/celestigem_pickaxe_active": [
+    8,
+    {
+      "interpolate": true,
+      "frametime": 2,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        {
+          "index": 5,
+          "time": 2
+        },
+        {
+          "index": 6,
+          "time": 5
+        },
+        {
+          "index": 7,
+          "time": 25
+        }
+      ]
+    }
+  ],
+  "item/celestigem_shovel_active": [
+    8,
+    {
+      "interpolate": true,
+      "frametime": 2,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        {
+          "index": 5,
+          "time": 2
+        },
+        {
+          "index": 6,
+          "time": 5
+        },
+        {
+          "index": 7,
+          "time": 25
+        }
+      ]
+    }
+  ],
+  "item/celestigem_sword_active": [
+    8,
+    {
+      "interpolate": true,
+      "frametime": 2,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        {
+          "index": 5,
+          "time": 2
+        },
+        {
+          "index": 6,
+          "time": 5
+        },
+        {
+          "index": 7,
+          "time": 25
+        }
+      ]
+    }
+  ],
+  "item/eclipsealloy_axe_active": [
+    8,
+    {
+      "interpolate": true,
+      "frametime": 2,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        {
+          "index": 6,
+          "time": 25
+        },
+        {
+          "index": 7,
+          "time": 25
+        }
+      ]
+    }
+  ],
+  "item/eclipsealloy_hoe_active": [
+    8,
+    {
+      "interpolate": true,
+      "frametime": 2,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        {
+          "index": 6,
+          "time": 25
+        },
+        {
+          "index": 7,
+          "time": 25
+        }
+      ]
+    }
+  ],
+  "item/eclipsealloy_paxel_active": [
+    8,
+    {
+      "interpolate": true,
+      "frametime": 2,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        {
+          "index": 6,
+          "time": 25
+        },
+        {
+          "index": 7,
+          "time": 25
+        }
+      ]
+    }
+  ],
+  "item/eclipsealloy_pickaxe_active": [
+    8,
+    {
+      "interpolate": true,
+      "frametime": 2,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        {
+          "index": 6,
+          "time": 25
+        },
+        {
+          "index": 7,
+          "time": 25
+        }
+      ]
+    }
+  ],
+  "item/eclipsealloy_shovel_active": [
+    8,
+    {
+      "interpolate": true,
+      "frametime": 2,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        {
+          "index": 6,
+          "time": 25
+        },
+        {
+          "index": 7,
+          "time": 25
+        }
+      ]
+    }
+  ],
+  "item/eclipsealloy_sword_active": [
+    8,
+    {
+      "interpolate": true,
+      "frametime": 2,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        {
+          "index": 6,
+          "time": 25
+        },
+        {
+          "index": 7,
+          "time": 25
+        }
+      ]
+    }
+  ],
+  "item/ferricore_axe_active": [
+    2,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 0,
+          "time": 5
+        },
+        {
+          "index": 1,
+          "time": 50
+        }
+      ]
+    }
+  ],
+  "item/ferricore_hoe_active": [
+    2,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 0,
+          "time": 5
+        },
+        {
+          "index": 1,
+          "time": 50
+        }
+      ]
+    }
+  ],
+  "item/ferricore_pickaxe_active": [
+    2,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 0,
+          "time": 5
+        },
+        {
+          "index": 1,
+          "time": 50
+        }
+      ]
+    }
+  ],
+  "item/ferricore_shovel_active": [
+    2,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 0,
+          "time": 5
+        },
+        {
+          "index": 1,
+          "time": 50
+        }
+      ]
+    }
+  ],
+  "item/ferricore_sword_active": [
+    2,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 0,
+          "time": 5
+        },
+        {
+          "index": 1,
+          "time": 50
+        }
+      ]
+    }
+  ],
+  "item/pocket_generator_active": [
+    4,
+    {
+      "interpolate": false,
+      "frametime": 5
+    }
+  ],
+  "item/pocket_generator_t2_active": [
+    4,
+    {
+      "interpolate": false,
+      "frametime": 5
+    }
+  ],
+  "item/pocket_generator_t3_active": [
+    4,
+    {
+      "interpolate": false,
+      "frametime": 5
+    }
+  ],
+  "item/pocket_generator_t4_active": [
+    4,
+    {
+      "interpolate": false,
+      "frametime": 5
+    }
+  ]
+}

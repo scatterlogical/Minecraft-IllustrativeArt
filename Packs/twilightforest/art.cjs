@@ -15,7 +15,10 @@ module.exports=kit=>{
   'waning_cresent']
  const music=['findings','home','maker','motion','radiance','steps','superstitious','thread','wayfarer']
  const meats=['beef','chicken','cod','fugu','meef','monster','mutton','pork','rabbit','salmon','tropical','venison']
+ const cycles=require('./cycles.json')
+ const animated=require('../../Workshop/animated_items.cjs')(f)
  return key=>{
+  if(Object.hasOwn(cycles,key))return animated(key,cycles[key])
   const name=key.split('/').pop(),has=x=>name.includes(x),n=Number(name.at(-1))||0
   const c=f.match(colors,name)?f.color(colors,name):s
   if(key.startsWith('block/'))return blocks(key,c)

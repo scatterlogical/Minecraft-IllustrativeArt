@@ -32,6 +32,13 @@ def check(batch, source):
             if width % frame_width or height % frame_height:
                 raise ValueError('Invalid sheet geometry for ' + key)
             frames = (width // frame_width) * (height // frame_height)
+            # ObservedAtlas counts playback steps, including repeated indices in an explicit sequence.
+            sequence = animation.get('frames') or []
+            for step in sequence:
+                index = step['index'] if isinstance(step, dict) else step
+                if not isinstance(index, int) or not 0 <= index < frames:
+                    raise ValueError('Frame out of bounds for ' + key)
+            frames = len(sequence) or frames
             width, height = frame_width, frame_height
         count, original_width, original_height = observed.get(key, ('', '', ''))
         if key not in observed:

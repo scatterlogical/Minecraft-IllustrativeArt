@@ -21,7 +21,10 @@ module.exports=kit=>{
   return i===0||i===3||i===6?plate(ink,36,i===0?8:i===3?107:58,56,13):
    plate(ink,i<=2?90:24,i===1||i===5?18:68,14,42)
  }).join('')
+ const cycles=require('./cycles.json')
+ const animated=require('../../Workshop/animated_items.cjs')(f)
  return key=>{
+  if(Object.hasOwn(cycles,key))return animated(key,cycles[key])
   const n=key.split('/').pop(),has=x=>n.includes(x),folder=x=>key.includes('/'+x+'/')
   const item=key.startsWith('item/'),index=Number(n.match(/[0-9]+$/)?.[0]||0)
   const c=material(n,h),top=has('top'),side=has('side'),bottom=has('bottom'),on=has('_on')

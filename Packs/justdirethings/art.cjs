@@ -17,7 +17,10 @@ module.exports=kit=>{
  const machines={blockbreaker:'spike',blockplacer:'earth',blockswapper:'twin',clicker:'aim',dropper:'down',
   fluidcollector:'water',fluidplacer:'wave',generatorfluid:'fire',generator:'bolt',paradoxmachine:'time',
   energytransmitter:'rays',experienceholder:'star',inventory_holder:'chest',itemcollector:'pull',playeraccessor:'life'}
+ const cycles=require('./cycles.json')
+ const animated=require('../../Workshop/animated_items.cjs')(f)
  return key=>{
+  if(Object.hasOwn(cycles,key))return animated(key,cycles[key])
   const n=key.split('/').pop(),has=x=>n.includes(x),tier=Number(n.match(/t(?:ier)?([1-4])/)?.[1]||1)
   const c=has('coal')?levels[tier-1]:color(n,levels[tier-1])
   if(key.includes('abilityupgrades')){

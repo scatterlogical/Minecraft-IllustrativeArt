@@ -143,5 +143,33 @@
     "particle/glitter_5",
     "particle/glitter_6",
     "particle/glitter_7"
+  ],
+  [
+    "item/blazegold_axe_active",
+    "item/blazegold_hoe_active",
+    "item/blazegold_pickaxe_active",
+    "item/blazegold_shovel_active",
+    "item/blazegold_sword_active",
+    "item/celestigem_axe_active",
+    "item/celestigem_hoe_active",
+    "item/celestigem_paxel_active",
+    "item/celestigem_pickaxe_active",
+    "item/celestigem_shovel_active",
+    "item/celestigem_sword_active",
+    "item/eclipsealloy_axe_active",
+    "item/eclipsealloy_hoe_active",
+    "item/eclipsealloy_paxel_active",
+    "item/eclipsealloy_pickaxe_active",
+    "item/eclipsealloy_shovel_active",
+    "item/eclipsealloy_sword_active",
+    "item/ferricore_axe_active",
+    "item/ferricore_hoe_active",
+    "item/ferricore_pickaxe_active",
+    "item/ferricore_shovel_active",
+    "item/ferricore_sword_active",
+    "item/pocket_generator_active",
+    "item/pocket_generator_t2_active",
+    "item/pocket_generator_t3_active",
+    "item/pocket_generator_t4_active"
   ]
 ]

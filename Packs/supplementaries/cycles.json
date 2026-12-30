@@ -1,0 +1,20 @@
+{
+  "item/bomb_blue_baby": [
+    3,
+    {
+      "frametime": 2
+    }
+  ],
+  "item/bomb_blue_projectile": [
+    3,
+    {
+      "frametime": 2
+    }
+  ],
+  "item/bomb_projectile": [
+    3,
+    {
+      "frametime": 2
+    }
+  ]
+}

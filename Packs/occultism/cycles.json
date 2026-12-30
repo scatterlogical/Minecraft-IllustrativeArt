@@ -1,0 +1,283 @@
+{
+  "item/awakened_feather": [
+    4,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 0,
+          "time": 10
+        },
+        {
+          "index": 1,
+          "time": 10
+        },
+        {
+          "index": 2,
+          "time": 10
+        },
+        {
+          "index": 3,
+          "time": 10
+        }
+      ]
+    }
+  ],
+  "item/book_of_binding_bound_afrit": [
+    4,
+    {
+      "frametime": 24,
+      "interpolate": true,
+      "frames": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ]
+    }
+  ],
+  "item/book_of_binding_bound_djinni": [
+    4,
+    {
+      "frametime": 24,
+      "interpolate": true,
+      "frames": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ]
+    }
+  ],
+  "item/book_of_binding_bound_foliot": [
+    4,
+    {
+      "frametime": 24,
+      "interpolate": true,
+      "frames": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ]
+    }
+  ],
+  "item/book_of_binding_bound_marid": [
+    4,
+    {
+      "frametime": 24,
+      "interpolate": true,
+      "frames": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ]
+    }
+  ],
+  "item/fragile_soul_gem": [
+    2,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 0,
+          "time": 50
+        },
+        {
+          "index": 1,
+          "time": 50
+        }
+      ]
+    }
+  ],
+  "item/iesnium_ingot": [
+    8,
+    {
+      "interpolate": true,
+      "frametime": 10
+    }
+  ],
+  "item/knowledge_tablet": [
+    2,
+    {
+      "frametime": 20,
+      "interpolate": true,
+      "frames": [
+        0,
+        1
+      ]
+    }
+  ],
+  "item/mining_dim_core": [
+    8,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 0,
+          "time": 8
+        },
+        {
+          "index": 1,
+          "time": 8
+        },
+        {
+          "index": 2,
+          "time": 8
+        },
+        {
+          "index": 3,
+          "time": 8
+        },
+        {
+          "index": 4,
+          "time": 8
+        },
+        {
+          "index": 5,
+          "time": 8
+        },
+        {
+          "index": 6,
+          "time": 8
+        },
+        {
+          "index": 7,
+          "time": 8
+        }
+      ]
+    }
+  ],
+  "item/mysterious_egg_icon": [
+    4,
+    {
+      "interpolate": false,
+      "frames": [
+        {
+          "index": 0,
+          "time": 5
+        },
+        {
+          "index": 1,
+          "time": 5
+        },
+        {
+          "index": 2,
+          "time": 5
+        },
+        {
+          "index": 3,
+          "time": 5
+        }
+      ]
+    }
+  ],
+  "item/repair_icon": [
+    4,
+    {
+      "interpolate": false,
+      "frames": [
+        {
+          "index": 0,
+          "time": 5
+        },
+        {
+          "index": 1,
+          "time": 5
+        },
+        {
+          "index": 2,
+          "time": 5
+        },
+        {
+          "index": 3,
+          "time": 5
+        }
+      ]
+    }
+  ],
+  "item/resurrect_icon": [
+    4,
+    {
+      "interpolate": false,
+      "frames": [
+        {
+          "index": 0,
+          "time": 5
+        },
+        {
+          "index": 1,
+          "time": 5
+        },
+        {
+          "index": 2,
+          "time": 5
+        },
+        {
+          "index": 3,
+          "time": 5
+        }
+      ]
+    }
+  ],
+  "item/soul_gem": [
+    2,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 0,
+          "time": 50
+        },
+        {
+          "index": 1,
+          "time": 50
+        }
+      ]
+    }
+  ],
+  "item/storage_remote": [
+    2,
+    {
+      "frametime": 20,
+      "interpolate": true,
+      "frames": [
+        0,
+        1
+      ]
+    }
+  ],
+  "item/trinity_gem": [
+    2,
+    {
+      "interpolate": true,
+      "frames": [
+        {
+          "index": 0,
+          "time": 50
+        },
+        {
+          "index": 1,
+          "time": 50
+        }
+      ]
+    }
+  ]
+}

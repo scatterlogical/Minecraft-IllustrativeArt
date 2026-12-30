@@ -122,5 +122,28 @@
     "particle/spell_explosion_5",
     "particle/spell_explosion_6",
     "particle/spell_explosion_7"
+  ],
+  [
+    "item/arcane_bone_meal",
+    "item/arcane_crystal_dust",
+    "item/arcane_crystal_dust_speck",
+    "item/corrupt_soul",
+    "item/corrupted_arcane_crystal",
+    "item/dark_matter",
+    "item/enchanted_soul",
+    "item/enhancer/artisan_relic",
+    "item/enhancer/divine_pact",
+    "item/enhancer/maledictus_pact",
+    "item/eternal_stella",
+    "item/mundabitur_dust",
+    "item/sea_prism",
+    "item/smelter_prism",
+    "item/soul",
+    "item/soul_binding_crystal",
+    "item/spectral_eye_amulet",
+    "item/terrastomp_prism",
+    "item/tool/draco_arcanus_scepter",
+    "item/whirlwind_prism",
+    "item/xpetrified_orb"
   ]
 ]

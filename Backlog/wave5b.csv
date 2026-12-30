@@ -318,10 +318,10 @@ forbidden_arcanus,2.6.2,gui/tooltip/magnetized,review,Needs dedicated drawing or
 forbidden_arcanus,2.6.2,gui/tooltip/soulbound,review,Needs dedicated drawing or model verification
 forbidden_arcanus,2.6.2,item/apply_modifier_smithing_template,illustrated,
 forbidden_arcanus,2.6.2,item/aquatic_dragon_scale,illustrated,
-forbidden_arcanus,2.6.2,item/arcane_bone_meal,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/arcane_bone_meal,illustrated,
 forbidden_arcanus,2.6.2,item/arcane_crystal,illustrated,
-forbidden_arcanus,2.6.2,item/arcane_crystal_dust,review,Check aspect and frame timing
-forbidden_arcanus,2.6.2,item/arcane_crystal_dust_speck,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/arcane_crystal_dust,illustrated,
+forbidden_arcanus,2.6.2,item/arcane_crystal_dust_speck,illustrated,
 forbidden_arcanus,2.6.2,item/arcane_crystal_obelisk,illustrated,
 forbidden_arcanus,2.6.2,item/arcane_dragon_egg,illustrated,
 forbidden_arcanus,2.6.2,item/arcane_edelwood_door,illustrated,
@@ -369,11 +369,11 @@ forbidden_arcanus,2.6.2,item/blood_test_tube/blood_test_tube_4,illustrated,
 forbidden_arcanus,2.6.2,item/blood_test_tube/blood_test_tube_5,illustrated,
 forbidden_arcanus,2.6.2,item/boom_arrow,illustrated,
 forbidden_arcanus,2.6.2,item/cooked_tentacle,illustrated,
-forbidden_arcanus,2.6.2,item/corrupt_soul,review,Check aspect and frame timing
-forbidden_arcanus,2.6.2,item/corrupted_arcane_crystal,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/corrupt_soul,illustrated,
+forbidden_arcanus,2.6.2,item/corrupted_arcane_crystal,illustrated,
 forbidden_arcanus,2.6.2,item/corrupted_arcane_crystal_obelisk,illustrated,
 forbidden_arcanus,2.6.2,item/corrupti_dust,illustrated,
-forbidden_arcanus,2.6.2,item/dark_matter,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/dark_matter,illustrated,
 forbidden_arcanus,2.6.2,item/dark_nether_star,illustrated,
 forbidden_arcanus,2.6.2,item/dark_rune,illustrated,
 forbidden_arcanus,2.6.2,item/deorum_chain,illustrated,
@@ -395,23 +395,23 @@ forbidden_arcanus,2.6.2,item/edelwood_powder_snow_bucket,illustrated,
 forbidden_arcanus,2.6.2,item/edelwood_sign,illustrated,
 forbidden_arcanus,2.6.2,item/edelwood_stick,illustrated,
 forbidden_arcanus,2.6.2,item/edelwood_water_bucket,illustrated,
-forbidden_arcanus,2.6.2,item/enchanted_soul,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/enchanted_soul,illustrated,
 forbidden_arcanus,2.6.2,item/ender_pearl_fragment,illustrated,
-forbidden_arcanus,2.6.2,item/enhancer/artisan_relic,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/enhancer/artisan_relic,illustrated,
 forbidden_arcanus,2.6.2,item/enhancer/crescent_moon,illustrated,
 forbidden_arcanus,2.6.2,item/enhancer/crimson_stone,illustrated,
-forbidden_arcanus,2.6.2,item/enhancer/divine_pact,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/enhancer/divine_pact,illustrated,
 forbidden_arcanus,2.6.2,item/enhancer/elementarium,illustrated,
-forbidden_arcanus,2.6.2,item/enhancer/maledictus_pact,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/enhancer/maledictus_pact,illustrated,
 forbidden_arcanus,2.6.2,item/enhancer/soul_crimson_stone,illustrated,
-forbidden_arcanus,2.6.2,item/eternal_stella,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/eternal_stella,illustrated,
 forbidden_arcanus,2.6.2,item/ferrognetic_mixture,illustrated,
 forbidden_arcanus,2.6.2,item/fungyss_door,illustrated,
 forbidden_arcanus,2.6.2,item/fungyss_sign,illustrated,
 forbidden_arcanus,2.6.2,item/golden_dragon_scale,illustrated,
 forbidden_arcanus,2.6.2,item/golden_orchid_seeds,illustrated,
 forbidden_arcanus,2.6.2,item/lens_of_veritatis,illustrated,
-forbidden_arcanus,2.6.2,item/mundabitur_dust,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/mundabitur_dust,illustrated,
 forbidden_arcanus,2.6.2,item/nipa,illustrated,
 forbidden_arcanus,2.6.2,item/obsidiansteel_ingot,illustrated,
 forbidden_arcanus,2.6.2,item/omega_arcoin,illustrated,
@@ -456,26 +456,26 @@ forbidden_arcanus,2.6.2,item/quantum_catcher/yellow/quantum_catcher_top,illustra
 forbidden_arcanus,2.6.2,item/quantum_catcher_inner,review,Check aspect and frame timing
 forbidden_arcanus,2.6.2,item/rune,illustrated,
 forbidden_arcanus,2.6.2,item/sanity_meter,illustrated,
-forbidden_arcanus,2.6.2,item/sea_prism,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/sea_prism,illustrated,
 forbidden_arcanus,2.6.2,item/silver_dragon_scale,illustrated,
-forbidden_arcanus,2.6.2,item/smelter_prism,review,Check aspect and frame timing
-forbidden_arcanus,2.6.2,item/soul,review,Check aspect and frame timing
-forbidden_arcanus,2.6.2,item/soul_binding_crystal,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/smelter_prism,illustrated,
+forbidden_arcanus,2.6.2,item/soul,illustrated,
+forbidden_arcanus,2.6.2,item/soul_binding_crystal,illustrated,
 forbidden_arcanus,2.6.2,item/soul_extractor_side,review,Needs dedicated drawing or model verification
 forbidden_arcanus,2.6.2,item/soul_extractor_up,review,Needs dedicated drawing or model verification
 forbidden_arcanus,2.6.2,item/spawner_scrap,illustrated,
-forbidden_arcanus,2.6.2,item/spectral_eye_amulet,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/spectral_eye_amulet,illustrated,
 forbidden_arcanus,2.6.2,item/spectral_eye_amulet_deactivated,illustrated,
 forbidden_arcanus,2.6.2,item/splash_aureal_bottle,illustrated,
 forbidden_arcanus,2.6.2,item/stellarite_piece,illustrated,
 forbidden_arcanus,2.6.2,item/tentacle,illustrated,
-forbidden_arcanus,2.6.2,item/terrastomp_prism,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/terrastomp_prism,illustrated,
 forbidden_arcanus,2.6.2,item/test_tube,illustrated,
 forbidden_arcanus,2.6.2,item/tool/diamond_blacksmith_gavel,illustrated,
 forbidden_arcanus,2.6.2,item/tool/draco_arcanus_axe,illustrated,
 forbidden_arcanus,2.6.2,item/tool/draco_arcanus_hoe,illustrated,
 forbidden_arcanus,2.6.2,item/tool/draco_arcanus_pickaxe,illustrated,
-forbidden_arcanus,2.6.2,item/tool/draco_arcanus_scepter,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/tool/draco_arcanus_scepter,illustrated,
 forbidden_arcanus,2.6.2,item/tool/draco_arcanus_shovel,illustrated,
 forbidden_arcanus,2.6.2,item/tool/draco_arcanus_staff,illustrated,
 forbidden_arcanus,2.6.2,item/tool/draco_arcanus_sword,illustrated,
@@ -493,8 +493,8 @@ forbidden_arcanus,2.6.2,item/tool/wooden_blacksmith_gavel,illustrated,
 forbidden_arcanus,2.6.2,item/wand/pommel/arcane_crystal,illustrated,
 forbidden_arcanus,2.6.2,item/wand/wooden_magic_wand,illustrated,
 forbidden_arcanus,2.6.2,item/wax,illustrated,
-forbidden_arcanus,2.6.2,item/whirlwind_prism,review,Check aspect and frame timing
-forbidden_arcanus,2.6.2,item/xpetrified_orb,review,Check aspect and frame timing
+forbidden_arcanus,2.6.2,item/whirlwind_prism,illustrated,
+forbidden_arcanus,2.6.2,item/xpetrified_orb,illustrated,
 forbidden_arcanus,2.6.2,mob_effect/darkened,illustrated,
 forbidden_arcanus,2.6.2,mob_effect/frozen,illustrated,
 forbidden_arcanus,2.6.2,mob_effect/spectral_vision,illustrated,
@@ -1049,14 +1049,14 @@ occultism,1.224.6,item/amethyst_dust,illustrated,
 occultism,1.224.6,item/armor/otherworld_goggles,illustrated,
 occultism,1.224.6,item/armor/otherworld_goggles_model,review,Check aspect and frame timing
 occultism,1.224.6,item/auto_chalk,illustrated,
-occultism,1.224.6,item/awakened_feather,review,Check aspect and frame timing
+occultism,1.224.6,item/awakened_feather,illustrated,
 occultism,1.224.6,item/beaver_nugget,illustrated,
 occultism,1.224.6,item/boo,review,Needs dedicated drawing or model verification
 occultism,1.224.6,item/book_of_binding_afrit,illustrated,
-occultism,1.224.6,item/book_of_binding_bound_afrit,review,Check aspect and frame timing
-occultism,1.224.6,item/book_of_binding_bound_djinni,review,Check aspect and frame timing
-occultism,1.224.6,item/book_of_binding_bound_foliot,review,Check aspect and frame timing
-occultism,1.224.6,item/book_of_binding_bound_marid,review,Check aspect and frame timing
+occultism,1.224.6,item/book_of_binding_bound_afrit,illustrated,
+occultism,1.224.6,item/book_of_binding_bound_djinni,illustrated,
+occultism,1.224.6,item/book_of_binding_bound_foliot,illustrated,
+occultism,1.224.6,item/book_of_binding_bound_marid,illustrated,
 occultism,1.224.6,item/book_of_binding_djinni,illustrated,
 occultism,1.224.6,item/book_of_binding_empty,illustrated,
 occultism,1.224.6,item/book_of_binding_foliot,illustrated,
@@ -1108,7 +1108,7 @@ occultism,1.224.6,item/ender_satchel,illustrated,
 occultism,1.224.6,item/entity_wormhole_portal,illustrated,
 occultism,1.224.6,item/familiar_ring,illustrated,
 occultism,1.224.6,item/flame_of_automation,illustrated,
-occultism,1.224.6,item/fragile_soul_gem,review,Check aspect and frame timing
+occultism,1.224.6,item/fragile_soul_gem,illustrated,
 occultism,1.224.6,item/fragile_soul_gem_empty,illustrated,
 occultism,1.224.6,item/full_pentacle_auto_chalk,illustrated,
 occultism,1.224.6,item/gk,review,Needs dedicated drawing or model verification
@@ -1116,21 +1116,21 @@ occultism,1.224.6,item/gold_dust,illustrated,
 occultism,1.224.6,item/gray_paste,illustrated,
 occultism,1.224.6,item/iesnium_butcher_knife,illustrated,
 occultism,1.224.6,item/iesnium_dust,illustrated,
-occultism,1.224.6,item/iesnium_ingot,review,Check aspect and frame timing
+occultism,1.224.6,item/iesnium_ingot,illustrated,
 occultism,1.224.6,item/iesnium_nugget,illustrated,
 occultism,1.224.6,item/iesnium_pickaxe,illustrated,
 occultism,1.224.6,item/infused_lenses,illustrated,
 occultism,1.224.6,item/infused_pickaxe,illustrated,
 occultism,1.224.6,item/iron_dust,illustrated,
-occultism,1.224.6,item/knowledge_tablet,review,Check aspect and frame timing
+occultism,1.224.6,item/knowledge_tablet,illustrated,
 occultism,1.224.6,item/lapis_dust,illustrated,
 occultism,1.224.6,item/lens_frame,illustrated,
 occultism,1.224.6,item/lenses,illustrated,
 occultism,1.224.6,item/magic_lamp,illustrated,
 occultism,1.224.6,item/magic_lamp_empty,illustrated,
 occultism,1.224.6,item/marid_essence,illustrated,
-occultism,1.224.6,item/mining_dim_core,review,Check aspect and frame timing
-occultism,1.224.6,item/mysterious_egg_icon,review,Check aspect and frame timing
+occultism,1.224.6,item/mining_dim_core,illustrated,
+occultism,1.224.6,item/mysterious_egg_icon,illustrated,
 occultism,1.224.6,item/nature_paste,illustrated,
 occultism,1.224.6,item/netherite_dust,illustrated,
 occultism,1.224.6,item/netherite_scrap_dust,illustrated,
@@ -1151,9 +1151,9 @@ occultism,1.224.6,item/pentacle,illustrated,
 occultism,1.224.6,item/purified_ink,illustrated,
 occultism,1.224.6,item/raw_iesnium,illustrated,
 occultism,1.224.6,item/raw_silver,illustrated,
-occultism,1.224.6,item/repair_icon,review,Check aspect and frame timing
+occultism,1.224.6,item/repair_icon,illustrated,
 occultism,1.224.6,item/research_fragment_dust,illustrated,
-occultism,1.224.6,item/resurrect_icon,review,Check aspect and frame timing
+occultism,1.224.6,item/resurrect_icon,illustrated,
 occultism,1.224.6,item/ritual_dummy_craft,illustrated,
 occultism,1.224.6,item/ritual_dummy_misc,illustrated,
 occultism,1.224.6,item/ritual_dummy_possess,illustrated,
@@ -1164,7 +1164,7 @@ occultism,1.224.6,item/satchel,illustrated,
 occultism,1.224.6,item/silver_dust,illustrated,
 occultism,1.224.6,item/silver_ingot,illustrated,
 occultism,1.224.6,item/silver_nugget,illustrated,
-occultism,1.224.6,item/soul_gem,review,Check aspect and frame timing
+occultism,1.224.6,item/soul_gem,illustrated,
 occultism,1.224.6,item/soul_gem_empty,illustrated,
 occultism,1.224.6,item/soul_shard,illustrated,
 occultism,1.224.6,item/soul_shattered,illustrated,
@@ -1172,13 +1172,13 @@ occultism,1.224.6,item/spirit_attuned_gem,illustrated,
 occultism,1.224.6,item/spirit_attuned_pickaxe_head,illustrated,
 occultism,1.224.6,item/spirit_campfire,illustrated,
 occultism,1.224.6,item/spirit_lantern,illustrated,
-occultism,1.224.6,item/storage_remote,review,Check aspect and frame timing
+occultism,1.224.6,item/storage_remote,illustrated,
 occultism,1.224.6,item/storage_remote_inert,illustrated,
 occultism,1.224.6,item/storage_remote_unlinked,illustrated,
 occultism,1.224.6,item/sweet_honey_heart,illustrated,
 occultism,1.224.6,item/taboo_book,illustrated,
 occultism,1.224.6,item/tallow,illustrated,
-occultism,1.224.6,item/trinity_gem,review,Check aspect and frame timing
+occultism,1.224.6,item/trinity_gem,illustrated,
 occultism,1.224.6,item/trinity_gem_empty,illustrated,
 occultism,1.224.6,item/true_sight_staff/true_sight_staff_0,illustrated,
 occultism,1.224.6,item/true_sight_staff/true_sight_staff_1,illustrated,

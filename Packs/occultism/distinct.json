@@ -81,5 +81,22 @@
   [
     "entity/signs/hanging/otherplanks",
     "entity/signs/otherplanks"
+  ],
+  [
+    "item/awakened_feather",
+    "item/book_of_binding_bound_afrit",
+    "item/book_of_binding_bound_djinni",
+    "item/book_of_binding_bound_foliot",
+    "item/book_of_binding_bound_marid",
+    "item/fragile_soul_gem",
+    "item/iesnium_ingot",
+    "item/knowledge_tablet",
+    "item/mining_dim_core",
+    "item/mysterious_egg_icon",
+    "item/repair_icon",
+    "item/resurrect_icon",
+    "item/soul_gem",
+    "item/storage_remote",
+    "item/trinity_gem"
   ]
 ]

@@ -406,5 +406,10 @@
     "particle/wind_stream_1",
     "particle/wind_stream_2",
     "particle/wind_stream_3"
+  ],
+  [
+    "item/bomb_blue_baby",
+    "item/bomb_blue_projectile",
+    "item/bomb_projectile"
   ]
 ]
