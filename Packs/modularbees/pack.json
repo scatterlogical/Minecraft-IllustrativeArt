@@ -1,0 +1,24 @@
+{
+  "namespace": "modularbees",
+  "version": "1.21.1-3.4-neoforge",
+  "native": {},
+  "review": {
+    "block/dragon_breath_flow": "Check aspect and frame timing",
+    "block/dragon_breath_still": "Check aspect and frame timing",
+    "gui/alveary": "Check interface layout and sprite bounds",
+    "gui/bee_extractor": "Check interface layout and sprite bounds",
+    "gui/dragon_hive": "Check interface layout and sprite bounds",
+    "gui/feeder": "Check interface layout and sprite bounds",
+    "gui/gearbox": "Check interface layout and sprite bounds",
+    "gui/heater": "Check interface layout and sprite bounds",
+    "gui/import": "Check interface layout and sprite bounds",
+    "gui/jei_overclocker": "Check interface layout and sprite bounds",
+    "gui/jei_treater": "Check interface layout and sprite bounds",
+    "gui/me_export": "Check interface layout and sprite bounds",
+    "gui/me_import": "Check interface layout and sprite bounds",
+    "gui/modular_beehive_core": "Check interface layout and sprite bounds",
+    "gui/modular_centrifuge_core": "Check interface layout and sprite bounds",
+    "gui/overclocker": "Check interface layout and sprite bounds",
+    "gui/treater": "Check interface layout and sprite bounds"
+  }
+}
