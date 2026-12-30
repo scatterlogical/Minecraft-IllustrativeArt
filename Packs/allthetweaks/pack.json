@@ -1,0 +1,39 @@
+{
+  "namespace": "allthetweaks",
+  "version": "2.12.1",
+  "native": {
+    "gui/title/mojangstudios": "Retain original branding or reference material",
+    "icons/icon_128x128": "Retain original branding or reference material",
+    "icons/icon_16x16": "Retain original branding or reference material",
+    "icons/icon_256x256": "Retain original branding or reference material",
+    "icons/icon_32x32": "Retain original branding or reference material",
+    "icons/icon_48x48": "Retain original branding or reference material",
+    "icons_grav/icon_16x16": "Retain original branding or reference material",
+    "icons_grav/icon_32x32": "Retain original branding or reference material",
+    "icons_magic/icon_16x16": "Retain original branding or reference material",
+    "icons_magic/icon_32x32": "Retain original branding or reference material",
+    "icons_sky/icon_16x16": "Retain original branding or reference material",
+    "icons_sky/icon_32x32": "Retain original branding or reference material",
+    "icons_sky/icon_48x48": "Retain original branding or reference material",
+    "icons_slop/icon_16x16": "Retain original branding or reference material",
+    "icons_slop/icon_32x32": "Retain original branding or reference material",
+    "icons_slop/icon_48x48": "Retain original branding or reference material"
+  },
+  "review": {
+    "gui/options_background.0": "Verify title and loading screen layout",
+    "gui/options_background.1": "Verify title and loading screen layout",
+    "gui/options_background.2": "Verify title and loading screen layout",
+    "gui/options_background.3": "Verify title and loading screen layout",
+    "gui/options_background.4": "Verify title and loading screen layout",
+    "gui/options_background.5": "Verify title and loading screen layout",
+    "gui/the_other": "Verify title and loading screen layout",
+    "gui/title/16x16": "Verify title and loading screen layout",
+    "gui/title/32x32": "Verify title and loading screen layout",
+    "gui/title/background.0": "Verify title and loading screen layout",
+    "gui/title/background.1": "Verify title and loading screen layout",
+    "gui/title/background.2": "Verify title and loading screen layout",
+    "gui/title/background.3": "Verify title and loading screen layout",
+    "gui/title/pie": "Verify title and loading screen layout",
+    "gui/title/pie-loading": "Verify title and loading screen layout"
+  }
+}
