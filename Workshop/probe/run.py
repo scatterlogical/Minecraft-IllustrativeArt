@@ -1,0 +1,161 @@
+"""Run independent Minecraft 1.21.1 / NeoForge 21.1.265 client probes in fresh game directories."""
+import argparse
+import json
+import os
+import platform
+import re
+import shutil
+import struct
+import subprocess
+from pathlib import Path
+from zipfile import ZipFile
+
+from review import review
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+
+
+def batches(release, size, limit):
+    """Pack by decoded area. Run any oversize pack alone."""
+    weights = []
+    for pack in sorted(release.glob(f"Illustrated-*-{size}x.zip")):
+        pixels = 0
+        with ZipFile(pack) as archive:
+            for name in archive.namelist():
+                if name.endswith(".png"):
+                    with archive.open(name) as stream:
+                        width, height = struct.unpack(">II", stream.read(24)[16:24])
+                    pixels += width * height
+        weights.append((pixels, pack.name[12:-len(f"-{size}x.zip")]))
+    if not weights:
+        raise FileNotFoundError(f"No {size}x standalone archives in {release}")
+    groups = []
+    for pixels, namespace in sorted(weights, reverse=True):
+        for group in groups:
+            if len(group["targets"]) < 72 and group["pixels"] + pixels <= limit * 262144:
+                break
+        else:
+            group = {"pixels": 0, "targets": [], "mods": []}
+            groups.append(group)
+        group["pixels"] += pixels
+        group["targets"].append(namespace)
+    return groups
+
+
+def libraries(home):
+    neo = json.loads((home / "version.json").read_text())
+    mc = json.loads((home / "mc.json").read_text())
+    if mc["id"] != "1.21.1" or "21.1.265" not in neo["arguments"]["game"]:
+        raise ValueError("Expected 1.21.1 with NeoForge 21.1.265")
+    jars = {}
+    system = {"Linux": "linux", "Windows": "windows"}[platform.system()]
+    for profile in (neo, mc):
+        for library in profile["libraries"]:
+            rules = library.get("rules", [])
+            if any(rule.get("os", {}).get("name", system) != system for rule in rules):
+                continue
+            artifact = library["downloads"]["artifact"]
+            parts = library["name"].split(":")
+            jars.setdefault(tuple(parts[:2] + parts[3:]), home / "lib" / artifact["path"])
+    for jar in jars.values():
+        if not jar.is_file():
+            raise FileNotFoundError(jar)
+    options = []
+    for arg in neo["arguments"]["jvm"]:
+        arg = arg.replace("${library_directory}", str(home / "lib")).replace("${classpath_separator}", os.pathsep)
+        options.append(arg.replace("${version_name}", mc["id"]))
+    return list(jars.values()), options, neo, mc["assetIndex"]["id"]
+
+
+def build(home, output, jars, compiler):
+    classes = output / "classes"
+    (classes / "META-INF").mkdir(parents=True)
+    shutil.copy(HERE / "neoforge.mods.toml", classes / "META-INF")
+    extra = list((home / "lib/net/neoforged/neoforge/21.1.265").glob("*.jar"))
+    extra += list((home / "lib/net/minecraft/client").glob("1.21.1-*/*-srg.jar"))
+    command = ["java", "-jar", compiler, "-21"] if compiler else ["javac", "--release", "21"]
+    subprocess.run(command + ["-proc:none", "-cp", os.pathsep.join(map(str, jars + extra)),
+                              "-d", classes, HERE / "Probe.java"], check=True)
+    with ZipFile(output / "probe.jar", "w") as archive:
+        for file in classes.rglob("*"):
+            if file.is_file():
+                archive.write(file, file.relative_to(classes))
+
+
+def run(args, folder, job, client):
+    jars, options, neo, index = client
+    names = job["targets"]
+    if not names or any(not re.fullmatch("[a-z0-9_.-]+", n) or n in (".", "..") for n in names):
+        raise ValueError("Invalid target list")
+    for name in ("mods", "config", "resourcepacks"):
+        (folder / name).mkdir(parents=True)
+    shutil.copy(args.output / "probe.jar", folder / "mods")
+    for mod in job["mods"]:
+        path = Path(mod)
+        if path.name != mod or path.suffix != ".jar" or mod == "probe.jar":
+            raise ValueError(mod)
+        shutil.copy(args.mods / path, folder / "mods")
+    packs = ["vanilla", "mod_resources"]
+    if not args.baseline:
+        for name in names:
+            shutil.copy(args.release / f"Illustrated-{name}-{args.size}x.zip", folder / f"resourcepacks/{name}.zip")
+            packs.append(f"file/{name}.zip")
+    (folder / "options.txt").write_text(
+        "version:3955\nguiScale:1\nrenderDistance:2\nmipmapLevels:0\n"
+        "onboardAccessibility:false\nenableVsync:false\nresourcePacks:" + json.dumps(packs) + "\n")
+    (folder / "config/fml.toml").write_text(
+        "earlyWindowControl=false\nversionCheck=false\ndisableConfigWatcher=true\n")
+    command = [
+        "java", "-Dillustrated.probe=true", "-Dillustrated.mods=" + ",".join(names),
+        "-Dillustrated.baseline=" + str(args.baseline).lower(), "-XX:ActiveProcessorCount=4",
+        "-Xmx2200m", "-XX:+UseSerialGC", "-Djava.awt.headless=true", *options,
+        "-cp", os.pathsep.join(map(str, jars)), neo["mainClass"], *neo["arguments"]["game"],
+        "--version", "1.21.1", "--gameDir", str(folder), "--assetsDir", str(args.home / "assets"),
+        "--assetIndex", index, "--accessToken", "0", "--username", "TextureTest", "--width", "1024", "--height", "768"
+    ]
+    with (folder / "client.log").open("wb") as log:
+        subprocess.run(command, cwd=folder, check=True, timeout=args.timeout, stdout=log, stderr=subprocess.STDOUT)
+    return review(folder)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("home", type=Path)
+    parser.add_argument("output", type=Path)
+    parser.add_argument("--size", type=int, choices=[64, 128], default=64)
+    parser.add_argument("--release", type=Path, default=ROOT / "out/all")
+    parser.add_argument("--limit", type=int, default=460)
+    parser.add_argument("--timeout", type=int, default=180)
+    parser.add_argument("--plan", type=Path)
+    parser.add_argument("--mods", type=Path)
+    parser.add_argument("--baseline", action="store_true")
+    parser.add_argument("--ecj", type=Path)
+    args = parser.parse_args()
+    if args.plan and not args.mods or args.baseline and not args.plan:
+        parser.error("Model runs need --plan and --mods")
+    args.home = args.home.resolve()
+    args.output = args.output.resolve()
+    args.release = args.release.resolve() / f"{args.size}x"
+    jobs = json.loads(args.plan.read_text()) if args.plan else batches(args.release, args.size, args.limit)
+    client = libraries(args.home)
+    args.output.mkdir(parents=True, exist_ok=False)
+    build(args.home, args.output, client[0], args.ecj)
+    (args.output / "plan.json").write_text(json.dumps(jobs, indent=2))
+    failures = []
+    for number, job in enumerate(jobs):
+        folder = args.output / f"batch-{number:03}"
+        try:
+            counts = run(args, folder, job, client)
+            print(folder.name, dict(counts), flush=True)
+            if counts["provider_error"]:
+                failures.append(folder.name)
+        except (OSError, subprocess.SubprocessError, ValueError, KeyError) as error:
+            print(folder.name, error, flush=True)
+            failures.append(folder.name)
+    if failures:
+        raise SystemExit("Inspect incomplete batches: " + ", ".join(failures))
+
+
+if __name__ == "__main__":
+    main()
