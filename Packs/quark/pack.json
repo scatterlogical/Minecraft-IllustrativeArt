@@ -3,7 +3,13 @@
   "version": "4.1-490",
   "native": {
     "models/armor/backpack_layer_1": "Native transparent pass. Every texel has zero alpha.",
-    "misc/dev_cape": "Project mark, contributor skin or commemorative cape."
+    "misc/dev_cape": "Project mark, contributor skin or commemorative cape.",
+    "misc/panorama/panorama_0": "Main menu world photography.",
+    "misc/panorama/panorama_1": "Main menu world photography.",
+    "misc/panorama/panorama_2": "Main menu world photography.",
+    "misc/panorama/panorama_3": "Main menu world photography.",
+    "misc/panorama/panorama_4": "Main menu world photography.",
+    "misc/panorama/panorama_5": "Main menu world photography."
   },
   "review": {}
 }

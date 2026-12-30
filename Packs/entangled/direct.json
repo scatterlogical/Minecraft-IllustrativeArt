@@ -1,0 +1,5 @@
+{
+"blocks/side":{"kind":"alloy","grid":[16,16,1,1],"dye":"y22","poses":["80298d1388dd08"]},
+"blocks/warning":{"kind":"alloy","grid":[16,16,1,1],"dye":"a33","poses":["4e9264a2367ba1"]},
+"items/binder":{"kind":"token","grid":[16,16,1,1],"dye":"d21","poses":["f17bc7ea0b398a"]}
+}

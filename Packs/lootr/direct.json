@@ -1,0 +1,14 @@
+{
+"block/barrel_bottom":{"kind":"join","grid":[16,16,1,1],"dye":"d32","poses":["d2246bca505a79"]},
+"block/barrel_side":{"kind":"join","grid":[16,16,1,1],"dye":"d33","poses":["5d1b7eb1e7845a"]},
+"block/barrel_top":{"kind":"join","grid":[16,16,1,1],"dye":"d32","poses":["2543f78eee1dad"]},
+"block/barrel_top_open":{"kind":"join","grid":[16,16,1,1],"dye":"d22","poses":["eaaf2b83a1fed8"]},
+"block/opened_barrel_bottom":{"kind":"join","grid":[16,16,1,1],"dye":"c21","poses":["403cda3fb96bd0"]},
+"block/opened_barrel_side":{"kind":"join","grid":[16,16,1,1],"dye":"c31","poses":["9d6bb3a82cd8c2"]},
+"block/opened_barrel_top":{"kind":"join","grid":[16,16,1,1],"dye":"c31","poses":["ab259bfcf32970"]},
+"block/opened_barrel_top_open":{"kind":"join","grid":[16,16,1,1],"dye":"c21","poses":["652c9e467e8505"]},
+"chest":{"kind":"join","grid":[64,64,1,1],"dye":"d33","poses":["1c58392330b0ff"]},
+"chest_opened":{"kind":"join","grid":[64,64,1,1],"dye":"c31","poses":["5da47de3d9cba3"]},
+"shulker":{"kind":"alloy","grid":[64,64,1,1],"dye":"x51","poses":["07fee910fc3f80"]},
+"shulker_opened":{"kind":"alloy","grid":[64,64,1,1],"dye":"v41","poses":["8375aed8372cfc"]}
+}

@@ -1,0 +1,9 @@
+{
+"block/copycat_base_0":{"kind":"alloy","grid":[16,16,1,1],"dye":"h50","poses":["99cc8e2b4fe11f"]},
+"block/copycat_base_1":{"kind":"alloy","grid":[16,16,1,1],"dye":"c52","poses":["ff34c702869608"]},
+"block/copycat_base_2":{"kind":"alloy","grid":[16,16,1,1],"dye":"b62","poses":["3fd0ec8761e501"]},
+"block/copycat_slope":{"kind":"alloy","grid":[512,512,1,1],"dye":"h40","poses":["efc14d0bf897a7"]},
+"block/copycat_slope_layer":{"kind":"alloy","grid":[512,512,1,1],"dye":"g4","poses":["393bb2a6168e42"]},
+"block/glass_fluid_pipe":{"kind":"pane","grid":[16,16,1,1],"dye":"o70","poses":["52bf1048867345"]},
+"block/large_cogwheel":{"kind":"alloy","grid":[32,32,1,1],"dye":"h40","poses":["0815a27529246e"]}
+}

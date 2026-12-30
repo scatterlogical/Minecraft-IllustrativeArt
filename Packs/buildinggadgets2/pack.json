@@ -50,7 +50,8 @@
     "book/images/ghost_render_exchange": "Guide reference screenshot of an actual interface or build.",
     "book/images/vertcolumn1": "Guide reference screenshot of an actual interface or build.",
     "book/images/horzwall2": "Guide reference screenshot of an actual interface or build.",
-    "book/images/surface3": "Guide reference screenshot of an actual interface or build."
+    "book/images/surface3": "Guide reference screenshot of an actual interface or build.",
+    "block/render_block": "Verified fully transparent renderer pass."
   },
   "review": {}
 }

@@ -1065,6 +1065,24 @@
     "icons_sky/icon_48x48",
     "icons_slop/icon_16x16",
     "icons_slop/icon_32x32",
-    "icons_slop/icon_48x48"
+    "icons_slop/icon_48x48",
+    "block/atm_star_block",
+    "block/ender_pearl_block",
+    "block/nether_star_block",
+    "block/trophy_atm",
+    "item/allthecatalystium",
+    "item/atm_star",
+    "item/atm_star_shard",
+    "item/dimensional_seed",
+    "item/dragon_soul",
+    "item/greg_star",
+    "item/improbable_probability_device",
+    "item/nexium_emitter",
+    "item/oblivion_shard",
+    "item/patrick_star",
+    "item/philosophers_fuel",
+    "item/pulsating_black_hole",
+    "item/pulsing_wither_compass",
+    "item/withers_compass"
   ]
 }

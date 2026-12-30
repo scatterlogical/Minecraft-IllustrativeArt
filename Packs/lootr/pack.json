@@ -1,6 +1,8 @@
 {
   "namespace": "lootr",
   "version": "1.21.1-1.11.38.127",
-  "native": {},
+  "native": {
+    "logo": "Project mark, contributor skin or commemorative cape."
+  },
   "review": {}
 }

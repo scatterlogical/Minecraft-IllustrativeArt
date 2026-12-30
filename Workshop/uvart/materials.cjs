@@ -18,7 +18,7 @@ function pigment(id){
 }
 function runs(code){
  const blocks=[]
- for(const row of tables[code]){
+ for(const row of Array.isArray(code)?code:tables[code]){
   for(let i=0;i<row.length;i+=4)blocks.push(row.slice(i,i+4))
  }
  return blocks

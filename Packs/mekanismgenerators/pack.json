@@ -1,0 +1,8 @@
+{
+  "namespace": "mekanismgenerators",
+  "version": "10.7.19",
+  "native": {
+    "colormap/gui_objects": "Sampling input for a postprocess, tint or distortion."
+  },
+  "review": {}
+}

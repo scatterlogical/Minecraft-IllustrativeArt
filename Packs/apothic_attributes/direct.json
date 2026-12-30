@@ -1,0 +1,9 @@
+{
+"mob_effect/bleeding":{"kind":"alloy","grid":[16,16,1,1],"dye":"a33","poses":["a757d394b4645c"]},
+"mob_effect/detonation":{"kind":"alloy","grid":[18,18,1,1],"dye":"d42","poses":["b6516a16af615a"]},
+"mob_effect/flying":{"kind":"alloy","grid":[18,18,1,1],"dye":"o70","poses":["d725a3ce9f4eb9"]},
+"mob_effect/grievous":{"kind":"alloy","grid":[18,18,1,1],"dye":"a42","poses":["d3b797a1c7f6ed"]},
+"mob_effect/knowledge":{"kind":"alloy","grid":[17,17,1,1],"dye":"f52","poses":["e4bc5657a95062"]},
+"mob_effect/sundering":{"kind":"alloy","grid":[18,18,1,1],"dye":"q40","poses":["520d4dd9c31ffe"]},
+"mob_effect/vitality":{"kind":"alloy","grid":[18,18,1,1],"dye":"a42","poses":["b4dab35b85ac7c"]}
+}

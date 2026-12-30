@@ -1,0 +1,4 @@
+{
+"item/shrinking_device":{"kind":"token","grid":[16,16,1,1],"dye":"m21","poses":["acc21d2e791830"]},
+"item/shrinking_device_no_power":{"kind":"token","grid":[16,16,1,1],"dye":"v20","poses":["e18bb54c0f0e58"]}
+}

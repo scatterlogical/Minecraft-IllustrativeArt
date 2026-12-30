@@ -4,7 +4,8 @@
   "native": {
     "block/invisible": "Verified fully transparent renderer pass.",
     "misc/devenv_skin": "Project mark, contributor skin or commemorative cape.",
-    "misc/dev_cape": "Project mark, contributor skin or commemorative cape."
+    "misc/dev_cape": "Project mark, contributor skin or commemorative cape.",
+    "block/track/tieless/standard_track_crossing_tieless": "Verified fully transparent renderer pass."
   },
   "review": {}
 }

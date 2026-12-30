@@ -1,0 +1,10 @@
+{
+"item/time_in_a_bottle":{
+"kind":"tool",
+"grid":[16,16,1,10],
+"dye":"g6",
+"metadata":{"animation":{"frametime":2,"interpolate":true}},
+"accent":"f51",
+"opacity":1.0
+}
+}

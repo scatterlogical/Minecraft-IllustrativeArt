@@ -1,0 +1,12 @@
+{
+"block/grass_block_top":{"kind":"garden","grid":[16,16,1,1],"dye":"h32","poses":["0818f704b86970"]},
+"block/layer_1":{"kind":"alloy","grid":[16,16,1,1],"dye":"q31","poses":["4dd0b7d9f008a4"]},
+"block/layer_2":{"kind":"alloy","grid":[16,16,1,1],"dye":"q31","poses":["931dd752abad04"]},
+"block/layer_3":{"kind":"alloy","grid":[16,16,1,1],"dye":"q30","poses":["96651f705683b5"]},
+"block/layer_4":{"kind":"alloy","grid":[16,16,1,1],"dye":"q31","poses":["f2be6743fe0ee9"]},
+"block/layer_5":{"kind":"alloy","grid":[16,16,1,1],"dye":"q31","poses":["5f6b58d8bd2dc5"]},
+"block/layer_6":{"kind":"alloy","grid":[16,16,1,1],"dye":"q30","poses":["df6ad823a30f46"]},
+"block/layer_7":{"kind":"alloy","grid":[16,16,1,1],"dye":"q31","poses":["1aadc1d1023fdb"]},
+"block/layer_8":{"kind":"alloy","grid":[16,16,1,1],"dye":"q31","poses":["182f512e63fcf8"]},
+"block/layer_9":{"kind":"alloy","grid":[16,16,1,1],"dye":"q30","poses":["6e68d8ef518f9a"]}
+}

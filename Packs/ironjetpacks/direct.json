@@ -1,0 +1,12 @@
+{
+"item/advanced_coil":{"kind":"tool","grid":[16,16,1,1],"dye":"c42","accent":"c53","opacity":1.0},
+"item/basic_coil":{"kind":"tool","grid":[16,16,1,1],"dye":"a51","accent":"a23","opacity":1.0},
+"item/capacitor":{"kind":"token","grid":[16,16,1,1],"dye":"g7","poses":["7edb7a4af26af2"]},
+"item/cell":{"kind":"token","grid":[16,16,1,1],"dye":"g6","poses":["e32d769e80ac8f"]},
+"item/elite_coil":{"kind":"tool","grid":[16,16,1,1],"dye":"m41","accent":"m51","opacity":1.0},
+"item/jetpack":{"kind":"token","grid":[16,16,1,1],"dye":"g6","poses":["26de5bd08ccf51"]},
+"item/jetpack_strap":{"kind":"token","grid":[16,16,1,1],"dye":"b13","poses":["6680cd6c952901"]},
+"item/strap":{"kind":"token","grid":[16,16,1,1],"dye":"b41","poses":["8cb6fc0e300d4c"]},
+"item/thruster":{"kind":"token","grid":[16,16,1,1],"dye":"g6","poses":["d0eb1307de9e0e"]},
+"item/ultimate_coil":{"kind":"tool","grid":[16,16,1,1],"dye":"i32","accent":"i42","opacity":1.0}
+}

@@ -1,0 +1,4 @@
+{
+"block/flax_seal":{"kind":"alloy","grid":[16,16,1,1],"dye":"t22","poses":["c88bd68083f6aa"]},
+"block/gold_trapdoor":{"kind":"join","grid":[16,16,1,1],"dye":"d62","poses":["49c1cd0066d055"]}
+}

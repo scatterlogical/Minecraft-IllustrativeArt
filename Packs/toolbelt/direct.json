@@ -1,0 +1,6 @@
+{
+"item/belt":{"kind":"token","grid":[16,16,1,1],"dye":"c13","poses":["9f4e3fd98c959a"]},
+"item/belt_buckle":{"kind":"token","grid":[16,16,1,1],"dye":"g2","poses":["e95bcdbbe5f378"]},
+"item/dyed_belt":{"kind":"token","grid":[16,16,1,1],"dye":"g5","poses":["e969abf2b5df19"]},
+"item/pouch":{"kind":"token","grid":[16,16,1,1],"dye":"c13","poses":["a446990531338c"]}
+}

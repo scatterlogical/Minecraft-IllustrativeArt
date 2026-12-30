@@ -1,0 +1,14 @@
+{
+"block/azure_seastone_ink_mural/cindaria":{"kind":"stone","grid":[16,16,1,1],"dye":"p50","poses":["4d4a40e03d93b0"]},
+"block/azure_seastone_ink_mural/clawdian":{"kind":"stone","grid":[16,16,1,1],"dye":"p50","poses":["e1eac6dbfa3fb9"]},
+"block/azure_seastone_ink_mural/harvest":{"kind":"stone","grid":[16,16,1,1],"dye":"o60","poses":["5b0da476ec4172"]},
+"block/azure_seastone_ink_mural/hippocamtus":{"kind":"stone","grid":[16,16,1,1],"dye":"o60","poses":["1d28ff3dddf671"]},
+"block/azure_seastone_ink_mural/sea":{"kind":"stone","grid":[16,16,1,1],"dye":"p60","poses":["b7af087014dd61"]},
+"block/azure_seastone_ink_mural/smithing":{"kind":"stone","grid":[16,16,1,1],"dye":"o60","poses":["8773b7a0f514c9"]},
+"block/azure_seastone_ink_mural/thunder":{"kind":"stone","grid":[16,16,1,1],"dye":"o60","poses":["66408fa2c0feac"]},
+"block/azure_seastone_ink_mural/underworld":{"kind":"stone","grid":[16,16,1,1],"dye":"o70","poses":["81d583479d1c23"]},
+"block/azure_seastone_ink_mural/urchinkin":{"kind":"stone","grid":[16,16,1,1],"dye":"p50","poses":["e18ffdff627c0a"]},
+"block/azure_seastone_ink_mural/wisdom":{"kind":"stone","grid":[16,16,1,1],"dye":"o60","poses":["99a882377d8b75"]},
+"block/chorus_trapdoor":{"kind":"join","grid":[16,16,1,1],"dye":"v31","poses":["881055a8490910"]},
+"block/void_crystal":{"kind":"alloy","grid":[16,16,1,1],"dye":"t53","poses":["5e342506cae777"]}
+}

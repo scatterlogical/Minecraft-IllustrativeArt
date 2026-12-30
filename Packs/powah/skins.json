@@ -1,0 +1,10 @@
+{
+"model/tile/reactor":["alloy",256,128,[["p00",255,"5cbb0fe33a"]]],
+"model/tile/reactor_block_basic":["alloy",64,32,[["g1",255,"7135787f38"]]],
+"model/tile/reactor_block_blazing":["alloy",64,32,[["d12",255,"7135787f38"]]],
+"model/tile/reactor_block_hardened":["alloy",64,32,[["c11",255,"7135787f38"]]],
+"model/tile/reactor_block_niotic":["alloy",64,32,[["n11",255,"7135787f38"]]],
+"model/tile/reactor_block_nitro":["alloy",64,32,[["a11",255,"7135787f38"]]],
+"model/tile/reactor_block_spirited":["alloy",64,32,[["h11",255,"7135787f38"]]],
+"model/tile/reactor_block_starter":["alloy",64,32,[["g1",255,"7135787f38"]]]
+}

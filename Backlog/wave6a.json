@@ -588,6 +588,25 @@
     "item/yeta_wrench",
     "item/z_logic_controller",
     "item/zombie_electrode",
-    "particle/white"
+    "particle/white",
+    "models/armor/dark_steel_layer_1",
+    "models/armor/dark_steel_layer_2",
+    "models/armor/dark_steel_shield_base",
+    "models/armor/dark_steel_shield_base_nopattern",
+    "models/armor/elytra",
+    "models/armor/end_steel_layer_1",
+    "models/armor/end_steel_layer_1_1",
+    "models/armor/end_steel_layer_1_2",
+    "models/armor/end_steel_layer_1_3",
+    "models/armor/end_steel_layer_1_4",
+    "models/armor/end_steel_layer_1_5",
+    "models/armor/end_steel_layer_2",
+    "models/armor/end_steel_layer_2_1",
+    "models/armor/end_steel_layer_2_2",
+    "models/armor/end_steel_layer_2_3",
+    "models/armor/end_steel_layer_2_4",
+    "models/armor/end_steel_layer_2_5",
+    "models/armor/end_steel_shield_base",
+    "models/armor/end_steel_shield_base_nopattern"
   ]
 }

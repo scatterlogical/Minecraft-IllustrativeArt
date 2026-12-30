@@ -1,0 +1,254 @@
+{
+"entity/fluid_loader/pipe_end":["alloy",16,16,[["g3",255,"0fe1423165"]]],
+"entity/fluid_loader/pipe_side":["alloy",16,16,[["g5",255,"0de4e97968"]]],
+"entity/fluid_manipulator/interior":["alloy",16,16,[["g1",255,"1190973afe"]]],
+"entity/locomotive/electric/lamp_off":["alloy",16,16,[["g4",255,"1190973afe"]]],
+"entity/locomotive/electric/lamp_on":["shine",16,16,[["d62",255,"1190973afe"]]],
+"entity/locomotive/electric/nocolor":["alloy",128,64,[["g2",255,"a46d34da95"]]],
+"entity/locomotive/electric/primary":["alloy",128,64,[["g9",255,"4f76f013b0"]]],
+"entity/locomotive/electric/secondary":["alloy",128,64,[["g7",255,"259871cedc"],["g6",255,"4365de327d"]]],
+"entity/locomotive/electric/snow":["alloy",128,64,[["g9",255,"cf138bfe14"]]],
+"entity/locomotive/steam/nocolor":["alloy",128,64,[["c23",255,"c053add7cc"],["d23",255,"8d80b2f381"]]],
+"entity/locomotive/steam/primary":["alloy",128,64,[["g7",255,"8a458e7a37"],["g6",255,"7bfa0e3e1e"]]],
+"entity/locomotive/steam/secondary":["alloy",128,64,[["g7",255,"432bc0d985"],["g6",255,"263ace7c70"]]],
+"entity/locomotive/steam/snow":["alloy",128,64,[["g9",255,"115a61afa4"]]],
+"entity/minecart/energy_minecart_flux_core":[
+"alloy",
+16,
+320,
+[["a33",255,"adf60fdb94"]],
+{
+  "animation": {
+    "frametime": 2,
+    "frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      18,
+      17,
+      16,
+      15,
+      14,
+      13,
+      12,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ]
+  }
+}
+],
+"entity/minecart/energy_minecart_flux_frame":["alloy",16,16,[["r41",255,"4d901431c4"],["r51",255,"02740bf140"]]],
+"entity/minecart/maintenance_lamp_disabled":["alloy",16,16,[["a13",255,"949156c673"]]],
+"entity/minecart/maintenance_lamp_off":["alloy",16,16,[["a23",255,"949156c673"]]],
+"entity/minecart/maintenance_lamp_on":["shine",16,16,[["a53",255,"949156c673"]]],
+"entity/minecart/tank":["alloy",64,32,[["a23",255,"353cfcff4a"],["a41",255,"02a4cd3402"],["a33",255,"6952f3e03d"]]],
+"entity/minecart/track_layer_contents":["alloy",64,64,[["d33",255,"03413819ae"],["g8",255,"f6587572c8"]]],
+"entity/minecart/track_relayer_contents":["alloy",64,64,[["d43",255,"03413819ae"],["g8",255,"f6587572c8"]]],
+"entity/minecart/track_remover_contents":["alloy",64,64,[["d43",255,"03413819ae"],["g8",255,"f6587572c8"]]],
+"entity/minecart/track_undercutter_contents":["alloy",64,64,[["d43",255,"03413819ae"],["g8",255,"f6587572c8"]]],
+"entity/signal_aspect/green":["shine",16,16,[["i53",255,"a68b74dde1"]]],
+"entity/signal_aspect/off":["shine",16,16,[["g2",255,"a68b74dde1"]]],
+"entity/signal_aspect/red":["shine",16,16,[["a43",255,"a68b74dde1"]]],
+"entity/signal_aspect/yellow":["shine",16,16,[["e53",255,"a68b74dde1"]]],
+"entity/signal_box/analog_signal_controller_box":["alloy",16,16,[["g5",255,"acec4b7082"]]],
+"entity/signal_box/bottom":["alloy",16,16,[["g5",255,"acec4b7082"]]],
+"entity/signal_box/connected_side":["alloy",16,16,[["g5",255,"f73da3b3c5"]]],
+"entity/signal_box/side":["alloy",16,16,[["g5",255,"093dd2f8c2"]]],
+"entity/signal_box/signal_block_relay_box":["alloy",16,16,[["g5",255,"acec4b7082"]]],
+"entity/signal_box/signal_capacitor_box":["alloy",16,16,[["g5",255,"acec4b7082"]]],
+"entity/signal_box/signal_controller_box":["alloy",16,16,[["g5",255,"acec4b7082"]]],
+"entity/signal_box/signal_interlock_box":["alloy",16,16,[["g5",255,"acec4b7082"]]],
+"entity/signal_box/signal_receiver_box":["alloy",16,16,[["g5",255,"acec4b7082"]]],
+"entity/signal_box/signal_sequencer_box":["alloy",16,16,[["g5",255,"acec4b7082"]]],
+"entity/signal_box/token_signal_box":["alloy",16,16,[["g5",255,"acec4b7082"]]],
+"entity/signal_box_aspect/green":["shine",16,16,[["i43",255,"d630e219ef"]]],
+"entity/signal_box_aspect/off":["shine",16,16,[["g2",255,"d630e219ef"]]],
+"entity/signal_box_aspect/red":["shine",16,16,[["a53",255,"d630e219ef"]]],
+"entity/signal_box_aspect/yellow":["shine",16,16,[["e53",255,"d630e219ef"]]],
+"entity/tunnel_bore/bronze_tunnel_bore":[
+"alloy",
+256,
+256,
+[
+["g3",255,"193cf9e3c5"],
+["p23",255,"91425ca827"],
+["g6",255,"4ab4f14430"],
+["p60",255,"dade1e453a"],
+["p51",255,"38704662e8"],
+["g8",255,"bb95c5ac75"],
+["g2",255,"8e60c378ea"],
+["p61",255,"d6355b0747"],
+["d70",255,"b4bed3f8d9"],
+["p32",255,"4af440e614"],
+["g7",255,"218844dd4e"]
+]
+],
+"entity/tunnel_bore/diamond_tunnel_bore":[
+"alloy",
+256,
+256,
+[
+["g3",255,"193cf9e3c5"],
+["p23",255,"91425ca827"],
+["g6",255,"4ab4f14430"],
+["p60",255,"dade1e453a"],
+["p51",255,"38704662e8"],
+["g8",255,"bb95c5ac75"],
+["g2",255,"8e60c378ea"],
+["p61",255,"d6355b0747"],
+["d70",255,"b4bed3f8d9"],
+["p33",255,"4af440e614"],
+["g7",255,"218844dd4e"]
+]
+],
+"entity/tunnel_bore/iron_tunnel_bore":[
+"alloy",
+256,
+256,
+[
+["g3",255,"193cf9e3c5"],
+["p23",255,"91425ca827"],
+["g6",255,"4ab4f14430"],
+["p60",255,"dade1e453a"],
+["p51",255,"38704662e8"],
+["g8",255,"bb95c5ac75"],
+["g2",255,"8e60c378ea"],
+["p61",255,"d6355b0747"],
+["d70",255,"b4bed3f8d9"],
+["p33",255,"4af440e614"],
+["g7",255,"218844dd4e"]
+]
+],
+"entity/tunnel_bore/steel_tunnel_bore":[
+"alloy",
+256,
+256,
+[
+["g3",255,"193cf9e3c5"],
+["p23",255,"91425ca827"],
+["g6",255,"4ab4f14430"],
+["p60",255,"dade1e453a"],
+["p51",255,"38704662e8"],
+["g8",255,"bb95c5ac75"],
+["g2",255,"8e60c378ea"],
+["p61",255,"d6355b0747"],
+["d70",255,"b4bed3f8d9"],
+["p33",255,"4af440e614"],
+["g7",255,"218844dd4e"]
+]
+],
+"entity/tunnel_bore/tunnel_bore":[
+"alloy",
+256,
+256,
+[
+["g3",255,"193cf9e3c5"],
+["p23",255,"91425ca827"],
+["g6",255,"4ab4f14430"],
+["p60",255,"dade1e453a"],
+["p51",255,"38704662e8"],
+["g8",255,"bb95c5ac75"],
+["g2",255,"8e60c378ea"],
+["p61",255,"d6355b0747"],
+["d70",255,"b4bed3f8d9"],
+["p33",255,"4af440e614"],
+["g7",255,"218844dd4e"]
+]
+],
+"entity/villager/profession/cartman":[
+"alloy",
+64,
+64,
+[
+["b51",255,"6d0be7dd56"],
+["b32",255,"eeafdaf406"],
+["b41",255,"885b96c19e"],
+["s30",255,"95023ced84"],
+["p21",255,"1736219708"],
+["b21",255,"04b36e34a0"],
+["r20",255,"84b2ec4321"],
+["p31",255,"37133827cf"]
+]
+],
+"entity/villager/profession/trackman":[
+"alloy",
+64,
+64,
+[
+["b51",255,"6d0be7dd56"],
+["b32",255,"eeafdaf406"],
+["b41",255,"885b96c19e"],
+["s30",255,"95023ced84"],
+["p21",255,"1736219708"],
+["b21",255,"04b36e34a0"],
+["r20",255,"84b2ec4321"],
+["p31",255,"37133827cf"]
+]
+],
+"entity/zombie_villager/profession/cartman":[
+"alloy",
+64,
+64,
+[
+["h32",255,"6d0be7dd56"],
+["f21",255,"906500aa89"],
+["n21",255,"95023ced84"],
+["p21",255,"1736219708"],
+["b21",255,"04b36e34a0"],
+["p20",255,"129c20e3ca"]
+]
+],
+"entity/zombie_villager/profession/trackman":[
+"alloy",
+64,
+64,
+[
+["h32",255,"6d0be7dd56"],
+["f21",255,"906500aa89"],
+["n21",255,"95023ced84"],
+["p21",255,"1736219708"],
+["b21",255,"04b36e34a0"],
+["p20",255,"129c20e3ca"]
+]
+],
+"models/armor/goggles_layer_1":[
+"plate",
+128,
+64,
+[
+["c30",255,"9f4a7326f4"],
+["g5",255,"ce3c6898f0"],
+["c21",255,"76c1a18134"],
+["g3",255,"7b610e38ab"]
+]
+],
+"models/armor/overalls_layer_2":["plate",64,32,[["p52",255,"a3de5921df"],["p42",255,"fb56900f41"]]],
+"models/armor/steel_layer_1":["plate",64,32,[["g4",255,"f5ff6a37ba"],["g3",255,"07bade6037"]]],
+"models/armor/steel_layer_2":["plate",64,32,[["g4",255,"143049c631"]]]
+}

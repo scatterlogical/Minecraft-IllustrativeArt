@@ -1,0 +1,13 @@
+{
+"slot/empty_back_slot":{"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["7704daf9669e53"]},
+"slot/empty_belt_slot":{"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["681c0e23a88d22"]},
+"slot/empty_body_slot":{"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["d6507ab4b927fe"]},
+"slot/empty_bracelet_slot":{"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["caa6e267f18fcd"]},
+"slot/empty_charm_slot":{"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["6843a309257b54"]},
+"slot/empty_cosmetic_slot":{"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["b502a18d110efc"]},
+"slot/empty_curio_slot":{"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["20dc495a66b0f3"]},
+"slot/empty_hands_slot":{"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["3e1fa85fbbcb41"]},
+"slot/empty_head_slot":{"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["aa41b57d43245a"]},
+"slot/empty_necklace_slot":{"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["60ba1c893a5427"]},
+"slot/empty_ring_slot":{"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["38358d0cf13e7a"]}
+}

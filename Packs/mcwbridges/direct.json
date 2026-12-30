@@ -1,0 +1,9 @@
+{
+"block/bridge_1":{"kind":"alloy","grid":[16,16,1,1],"dye":"g6","poses":["5cfa2a34e9865c"]},
+"block/bridge_2":{"kind":"alloy","grid":[16,16,1,1],"dye":"g6","poses":["387cd3d75848f6"]},
+"block/bridge_3":{"kind":"alloy","grid":[16,16,1,1],"dye":"g6","poses":["b7a967703ce6f7"]},
+"block/lead_knot":{"kind":"alloy","grid":[16,16,1,1],"dye":"c41","poses":["8b3c7c57e97789"]},
+"block/lead_knot_vert":{"kind":"alloy","grid":[16,16,1,1],"dye":"c41","poses":["94a83d28b78db4"]},
+"block/lead_knot_vert_stair":{"kind":"alloy","grid":[16,16,1,1],"dye":"c41","poses":["ec949cfb6b54ee"]},
+"item/pliers":{"kind":"token","grid":[16,16,1,1],"dye":"a51","poses":["f63d229881fec0"]}
+}

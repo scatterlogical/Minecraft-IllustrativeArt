@@ -1,0 +1,4 @@
+{
+"block/chaos_crystal":{"kind":"alloy","grid":[128,128,1,1],"dye":"g1","poses":["ce55dfd94ba639"]},
+"block/energy_core/stabilizer_sphere":{"kind":"shine","grid":[16,16,1,1],"dye":"g9","poses":["b38cc32bbe83be"]}
+}

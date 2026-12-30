@@ -1,0 +1,11 @@
+{
+"block/copper_block":{"kind":"alloy","grid":[16,16,1,1],"dye":"b52","poses":["06d72fdea14e26"]},
+"block/wireless_charger_bottom":{"kind":"shine","grid":[16,16,1,1],"dye":"g2","poses":["e5ec7cd66b9735"]},
+"block/wireless_charger_center":{"kind":"shine","grid":[16,16,1,1],"dye":"g7","poses":["da6d2b2ce24b28"]},
+"block/wireless_charger_inside":{"kind":"shine","grid":[16,16,1,1],"dye":"g2","poses":["4ebdb2f26ef2ac"]},
+"block/wireless_charger_side":{"kind":"shine","grid":[16,16,1,1],"dye":"g2","poses":["4c3847272df780"]},
+"block/wireless_charger_top":{"kind":"shine","grid":[16,16,1,1],"dye":"g2","poses":["e5ec7cd66b9735"]},
+"screen/energy_bars":{"kind":"shine","grid":[165,41,1,1],"dye":"x40","poses":["b2fbe4dadae292"]},
+"screen/highlight_area_buttons":{"kind":"shine","grid":[40,60,1,1],"dye":"c60","poses":["6ad0417c6201e5"]},
+"screen/redstone_mode_buttons":{"kind":"stone","grid":[51,51,1,1],"dye":"a60","poses":["a78f8d6f24df37"]}
+}

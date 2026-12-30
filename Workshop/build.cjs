@@ -9,10 +9,11 @@ for(const {ns,name,keys} of entries){
   const moduleFile=path.join(folder,'art.cjs')
   const render=fs.existsSync(moduleFile)?require(moduleFile)(kit):()=>null
   const additional=new Map()
-  for(const family of ['guiart','uvart','details','alignment','accents']){
+  const families=['guiart','uvart','details','alignment','accents','direct','skins','panels']
+  for(const family of families){
     const source=path.join(folder,family+'.json')
     if(!fs.existsSync(source))continue
-    const paint=require('./'+family+'/index.cjs')
+    const paint=require('./'+(family==='panels'?'guiart':family)+'/index.cjs')
     for(const [key,recipe] of Object.entries(require(source))){
       if(additional.has(key))throw Error('Repeated recipe '+ns+':'+key)
       additional.set(key,()=>paint(kit,ns,key,recipe))

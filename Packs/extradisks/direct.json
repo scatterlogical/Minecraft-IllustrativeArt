@@ -1,0 +1,9 @@
+{
+"block/advanced_machine_casing":{"kind":"alloy","grid":[16,16,1,1],"dye":"q51","poses":["25a5ea8b37779d"]},
+"block/infinite_fluid_storage_block":{"kind":"alloy","grid":[16,16,1,1],"dye":"g4","poses":["c7dc7fdca2e712"]},
+"item/advanced_storage_housing":{"kind":"token","grid":[16,16,1,1],"dye":"g2","poses":["b66bffd65cff2c"]},
+"item/infinite_fluid_storage_disk":{"kind":"token","grid":[16,16,1,1],"dye":"n21","poses":["b7419c3de22afd"]},
+"item/infinite_fluid_storage_part":{"kind":"token","grid":[16,16,1,1],"dye":"n20","poses":["f854af8814533b"]},
+"item/raw_withering_processor":{"kind":"tool","grid":[16,16,1,1],"dye":"g1","accent":"g1","opacity":1.0},
+"item/withering_processor":{"kind":"tool","grid":[16,16,1,1],"dye":"g4","accent":"g4","opacity":1.0}
+}

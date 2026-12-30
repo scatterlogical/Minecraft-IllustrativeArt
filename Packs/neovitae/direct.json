@@ -1,0 +1,8 @@
+{
+"block/crystal_cluster":{"kind":"alloy","grid":[16,16,1,1],"dye":"v41","poses":["e4dd2a9f259cbd"]},
+"block/raw_spiritus_crystal":{"kind":"alloy","grid":[16,16,1,1],"dye":"n71","poses":["2e63089709423e"]},
+"block/spiritus_invictus_spiritus_crystal":{"kind":"alloy","grid":[16,16,1,1],"dye":"r71","poses":["84e70fcfd720f3"]},
+"block/spiritus_nihilum_spiritus_crystal":{"kind":"alloy","grid":[16,16,1,1],"dye":"d71","poses":["11d369667754a3"]},
+"block/spiritus_ruina_spiritus_crystal":{"kind":"alloy","grid":[16,16,1,1],"dye":"h71","poses":["ac8e797a195790"]},
+"block/spiritus_vindicta_spiritus_crystal":{"kind":"alloy","grid":[16,16,1,1],"dye":"a71","poses":["925eafba4a3875"]}
+}

@@ -1,0 +1,5 @@
+{
+"block/crafting/light_base":{"kind":"shine","grid":[16,16,1,1],"dye":"u22","poses":["a1a27bb2ce047b"]},
+"block/crafting/ring_corner":{"kind":"alloy","grid":[16,16,1,1],"dye":"u30","poses":["7b7048ce32fced"]},
+"block/exp_pattern_provider_alternate_arrow":{"kind":"alloy","grid":[16,16,1,1],"dye":"g7","poses":["3723caea29131b"]}
+}

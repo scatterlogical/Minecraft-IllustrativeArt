@@ -1,6 +1,8 @@
 {
   "namespace": "bigreactors",
   "version": "1.21.1-2.4.28",
-  "native": {},
+  "native": {
+    "block/transparent": "Verified fully transparent renderer pass."
+  },
   "review": {}
 }

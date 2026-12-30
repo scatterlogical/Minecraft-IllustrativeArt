@@ -1,0 +1,4 @@
+{
+"item/wireless_crafting_grid/active":{"kind":"token","grid":[16,16,1,1],"dye":"g5","poses":["7a4d4af4d6dc06"]},
+"item/wireless_crafting_grid/inactive":{"kind":"token","grid":[16,16,1,1],"dye":"g5","poses":["45a68d28aec4d8"]}
+}

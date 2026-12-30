@@ -1,0 +1,11 @@
+{
+"item/anvil":{"kind":"token","grid":[16,16,1,1],"dye":"d30","poses":["44789ce0a709b0"]},
+"item/cartography_table":{"kind":"token","grid":[16,16,1,1],"dye":"b21","poses":["a4e5ee1341bedf"]},
+"item/chipped_anvil":{"kind":"token","grid":[16,16,1,1],"dye":"d30","poses":["44789ce0a709b0"]},
+"item/crafting_table":{"kind":"token","grid":[16,16,1,1],"dye":"c32","poses":["5a7a950df682ac"]},
+"item/damaged_anvil":{"kind":"token","grid":[16,16,1,1],"dye":"d30","poses":["44789ce0a709b0"]},
+"item/grindstone":{"kind":"token","grid":[16,16,1,1],"dye":"c40","poses":["8d73be81ba577d"]},
+"item/loom":{"kind":"token","grid":[16,16,1,1],"dye":"c41","poses":["b1cfdb0ff5b966"]},
+"item/smithing_table":{"kind":"token","grid":[16,16,1,1],"dye":"b21","poses":["e24d6add2683d7"]},
+"item/stonecutter":{"kind":"token","grid":[16,16,1,1],"dye":"c50","poses":["4abc59b8fd7f74"]}
+}

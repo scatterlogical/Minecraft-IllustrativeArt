@@ -1,0 +1,6 @@
+{
+"block/iron_bar":{"kind":"alloy","grid":[16,16,1,1],"dye":"g2","poses":["db218559d9ca51"]},
+"block/iron_bar_gate":{"kind":"alloy","grid":[16,16,1,1],"dye":"g2","poses":["7e06f836205e76"]},
+"block/panelled_fence_bottom":{"kind":"pane","grid":[16,16,1,1],"dye":"r20","poses":["1ee06f44e99a46"]},
+"block/wire_fence":{"kind":"join","grid":[16,16,1,1],"dye":"g5","poses":["6c75bc811efde3"]}
+}

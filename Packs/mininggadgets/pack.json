@@ -1,0 +1,9 @@
+{
+  "namespace": "mininggadgets",
+  "version": "1.18.8",
+  "native": {
+    "block/minerslight": "Verified fully transparent renderer pass.",
+    "block/renderblock": "Verified fully transparent renderer pass."
+  },
+  "review": {}
+}

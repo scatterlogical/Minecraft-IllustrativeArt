@@ -1,0 +1,7 @@
+{
+"item/magnet_card":{"kind":"token","grid":[16,16,1,1],"dye":"o50","poses":["1be2d9bc73d8fe"]},
+"item/quantum_bridge_card":{"kind":"token","grid":[16,16,1,1],"dye":"s50","poses":["452bb583f2c693"]},
+"item/wireless_pattern_access_terminal":{"kind":"token","grid":[16,16,1,1],"dye":"s61","poses":["8ebd8f9dd4b640"]},
+"item/wireless_pattern_encoding_terminal":{"kind":"token","grid":[16,16,1,1],"dye":"t61","poses":["14dc30fdb2ad2c"]},
+"item/wireless_universal_terminal":{"kind":"token","grid":[16,16,1,1],"dye":"s61","poses":["5f3f561b8a7bad"]}
+}

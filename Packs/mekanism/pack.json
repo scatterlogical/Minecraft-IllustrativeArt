@@ -1,0 +1,13 @@
+{
+  "namespace": "mekanism",
+  "version": "10.7.19",
+  "native": {
+    "colormap/gui_objects": "Sampling input for a postprocess, tint or distortion.",
+    "colormap/gui_text": "Sampling input for a postprocess, tint or distortion.",
+    "colormap/primary": "Sampling input for a postprocess, tint or distortion.",
+    "colormap/tiers": "Sampling input for a postprocess, tint or distortion.",
+    "item/empty": "Verified fully transparent renderer pass.",
+    "entity/armor/blank": "Empty renderer pass. Preserve the native UV placeholder."
+  },
+  "review": {}
+}

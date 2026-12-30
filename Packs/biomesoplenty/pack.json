@@ -1,6 +1,9 @@
 {
   "namespace": "biomesoplenty",
   "version": "21.1.0.14",
-  "native": {},
+  "native": {
+    "trims/color_palettes/glowworm_silk": "Colour lookup for the runtime renderer.",
+    "trims/color_palettes/rose_quartz": "Colour lookup for the runtime renderer."
+  },
   "review": {}
 }

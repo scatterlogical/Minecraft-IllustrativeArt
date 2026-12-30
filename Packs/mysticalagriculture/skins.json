@@ -1,0 +1,14 @@
+{
+"models/armor/awakened_supremium_layer_1":["plate",64,32,[["c33",255,"37b1b12cd1"],["c43",255,"3f2e634744"]]],
+"models/armor/awakened_supremium_layer_2":["plate",64,32,[["c33",255,"143049c631"]]],
+"models/armor/imperium_layer_1":["plate",64,32,[["p43",255,"437a022945"],["p33",255,"56e41f9c80"]]],
+"models/armor/imperium_layer_2":["plate",64,32,[["p33",255,"b97a25f1fc"],["p43",255,"6001c1e9ec"]]],
+"models/armor/inferium_layer_1":["plate",64,32,[["f33",255,"9c95d60f7c"],["f23",255,"74df6fa47d"]]],
+"models/armor/inferium_layer_2":["plate",64,32,[["f33",255,"143049c631"]]],
+"models/armor/prudentium_layer_1":["plate",64,32,[["j33",255,"8a4d0478c3"],["j23",255,"1d7bcfd499"]]],
+"models/armor/prudentium_layer_2":["plate",64,32,[["j33",255,"143049c631"]]],
+"models/armor/supremium_layer_1":["plate",64,32,[["a33",255,"37b1b12cd1"],["a43",255,"3f2e634744"]]],
+"models/armor/supremium_layer_2":["plate",64,32,[["a33",255,"143049c631"]]],
+"models/armor/tertium_layer_1":["plate",64,32,[["b43",255,"9a28d37836"],["b33",255,"5bafad66e2"]]],
+"models/armor/tertium_layer_2":["plate",64,32,[["b33",255,"143049c631"]]]
+}

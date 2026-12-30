@@ -1,0 +1,7 @@
+{
+"entity/counter_door":["alloy",64,16,[["b03",255,"9ed417fca0"],["g6",255,"2163ce4af1"]]],
+"entity/fridge_door":["alloy",64,16,[["g9",255,"9ed417fca0"],["g6",255,"2163ce4af1"]]],
+"entity/fridge_large_door":["alloy",64,32,[["g9",255,"add5ee7630"],["g6",255,"bacabcb3c2"]]],
+"entity/oven_door":["alloy",64,16,[["g7",255,"e090bc676c"],["g4",255,"766b8f022d"]]],
+"entity/oven_door_active":["alloy",64,16,[["g7",255,"e090bc676c"],["d51",255,"a35f671c62"],["g4",255,"225e340215"]]]
+}
