@@ -1,0 +1,10 @@
+{
+  "namespace": "allthearcanistgear",
+  "version": "1.21.1-21.3.2",
+  "native": {},
+  "review": {
+    "item/arcanist_armor/allthemodium": "Needs dedicated drawing or model verification",
+    "item/arcanist_armor/unobtainium": "Needs dedicated drawing or model verification",
+    "item/arcanist_armor/vibranium": "Needs dedicated drawing or model verification"
+  }
+}

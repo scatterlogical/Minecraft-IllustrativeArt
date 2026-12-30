@@ -1,0 +1,16 @@
+{
+  "namespace": "solargeneration",
+  "version": "7.0.3",
+  "native": {},
+  "review": {
+    "gui/advancements": "Needs dedicated drawing or model verification",
+    "gui/solar_panel": "Needs dedicated drawing or model verification",
+    "model/armor/solar_helmet_advanced": "Needs dedicated drawing or model verification",
+    "model/armor/solar_helmet_hardened": "Needs dedicated drawing or model verification",
+    "model/armor/solar_helmet_leadstone": "Needs dedicated drawing or model verification",
+    "model/armor/solar_helmet_redstone": "Needs dedicated drawing or model verification",
+    "model/armor/solar_helmet_resonant": "Needs dedicated drawing or model verification",
+    "model/armor/solar_helmet_signalum": "Needs dedicated drawing or model verification",
+    "model/armor/solar_helmet_ultimate": "Needs dedicated drawing or model verification"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "namespace": "allthemodium",
+  "version": "3.2.1",
+  "native": {},
+  "review": {
+    "entity/alloy_trident": "Needs dedicated drawing or model verification",
+    "entity/alloy_trident_alt": "Needs dedicated drawing or model verification",
+    "entity/piglich_glow": "Needs dedicated drawing or model verification",
+    "gui/sprites/conduit_icon/allthemodium_energy": "Needs dedicated drawing or model verification",
+    "gui/sprites/conduit_icon/allthemodium_fluid": "Needs dedicated drawing or model verification",
+    "gui/sprites/conduit_icon/allthemodium_item": "Needs dedicated drawing or model verification",
+    "item/unobtainium_grinding_ball": "Check aspect and frame timing",
+    "trims/color_palettes/allthemodium": "Needs dedicated drawing or model verification",
+    "trims/color_palettes/unobtainium": "Needs dedicated drawing or model verification",
+    "trims/color_palettes/vibranium": "Needs dedicated drawing or model verification",
+    "allthemods5": "Needs dedicated drawing or model verification"
+  }
+}
