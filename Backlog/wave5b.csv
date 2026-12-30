@@ -238,10 +238,10 @@ forbidden_arcanus,2.6.2,entity/projectiles/draco_arcanus_arrow,review,Needs dedi
 forbidden_arcanus,2.6.2,entity/projectiles/frozen_arrow,review,Needs dedicated drawing or model verification
 forbidden_arcanus,2.6.2,entity/quantum_injector,review,Needs dedicated drawing or model verification
 forbidden_arcanus,2.6.2,entity/quantum_injector_layer,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,entity/signs/aurum,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,entity/signs/cherry,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,entity/signs/edelwood,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,entity/signs/fungyss,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,entity/signs/aurum,illustrated,
+forbidden_arcanus,2.6.2,entity/signs/cherry,illustrated,
+forbidden_arcanus,2.6.2,entity/signs/edelwood,illustrated,
+forbidden_arcanus,2.6.2,entity/signs/fungyss,illustrated,
 forbidden_arcanus,2.6.2,gui/container/clibano_combustion,review,Needs dedicated drawing or model verification
 forbidden_arcanus,2.6.2,gui/container/creative_inventory/forbidden_arcanus_tabs,review,Needs dedicated drawing or model verification
 forbidden_arcanus,2.6.2,gui/container/creative_inventory/tab_forbidden_arcanus,review,Needs dedicated drawing or model verification
@@ -962,8 +962,8 @@ occultism,1.224.6,entity/otherworld_bird,review,Needs dedicated drawing or model
 occultism,1.224.6,entity/shub_niggurath_familiar,review,Needs dedicated drawing or model verification
 occultism,1.224.6,entity/shub_niggurath_spawn,review,Needs dedicated drawing or model verification
 occultism,1.224.6,entity/shub_niggurath_spawn_blinking,review,Needs dedicated drawing or model verification
-occultism,1.224.6,entity/signs/hanging/otherplanks,review,Needs dedicated drawing or model verification
-occultism,1.224.6,entity/signs/otherplanks,review,Needs dedicated drawing or model verification
+occultism,1.224.6,entity/signs/hanging/otherplanks,illustrated,
+occultism,1.224.6,entity/signs/otherplanks,illustrated,
 occultism,1.224.6,entity/wondering_trader,review,Needs dedicated drawing or model verification
 occultism,1.224.6,gui/book/allay,review,Needs dedicated drawing or model verification
 occultism,1.224.6,gui/book/arrow,review,Needs dedicated drawing or model verification

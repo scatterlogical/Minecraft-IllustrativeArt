@@ -496,14 +496,14 @@ undergarden,0.9.6,entity/rotwalker,review,Needs dedicated drawing or model verif
 undergarden,0.9.6,entity/rotwalker_eyes,review,Needs dedicated drawing or model verification
 undergarden,0.9.6,entity/scintling,review,Needs dedicated drawing or model verification
 undergarden,0.9.6,entity/scintling_glow,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,entity/signs/ancient_root,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,entity/signs/grongle,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,entity/signs/hanging/ancient_root,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,entity/signs/hanging/grongle,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,entity/signs/hanging/smogstem,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,entity/signs/hanging/wigglewood,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,entity/signs/smogstem,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,entity/signs/wigglewood,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/signs/ancient_root,illustrated,
+undergarden,0.9.6,entity/signs/grongle,illustrated,
+undergarden,0.9.6,entity/signs/hanging/ancient_root,illustrated,
+undergarden,0.9.6,entity/signs/hanging/grongle,illustrated,
+undergarden,0.9.6,entity/signs/hanging/smogstem,illustrated,
+undergarden,0.9.6,entity/signs/hanging/wigglewood,illustrated,
+undergarden,0.9.6,entity/signs/smogstem,illustrated,
+undergarden,0.9.6,entity/signs/wigglewood,illustrated,
 undergarden,0.9.6,entity/smog_mog,review,Needs dedicated drawing or model verification
 undergarden,0.9.6,entity/smog_mog_eyes,review,Needs dedicated drawing or model verification
 undergarden,0.9.6,entity/smog_mog_naked,review,Needs dedicated drawing or model verification

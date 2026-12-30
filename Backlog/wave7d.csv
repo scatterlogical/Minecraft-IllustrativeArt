@@ -141,15 +141,15 @@ securitycraft,1.10.2.1,block/username_logger_front,review,Check aspect and frame
 securitycraft,1.10.2.1,block/username_logger_side,illustrated,
 securitycraft,1.10.2.1,block/username_logger_top,review,Check aspect and frame timing
 securitycraft,1.10.2.1,entity/bullet,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/chest/active,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/chest/christmas,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/chest/christmas_left,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/chest/christmas_right,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/chest/inactive,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/chest/left_active,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/chest/left_inactive,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/chest/right_active,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/chest/right_inactive,review,Check mapped mesh UVs
+securitycraft,1.10.2.1,entity/chest/active,illustrated,
+securitycraft,1.10.2.1,entity/chest/christmas,illustrated,
+securitycraft,1.10.2.1,entity/chest/christmas_left,illustrated,
+securitycraft,1.10.2.1,entity/chest/christmas_right,illustrated,
+securitycraft,1.10.2.1,entity/chest/inactive,illustrated,
+securitycraft,1.10.2.1,entity/chest/left_active,illustrated,
+securitycraft,1.10.2.1,entity/chest/left_inactive,illustrated,
+securitycraft,1.10.2.1,entity/chest/right_active,illustrated,
+securitycraft,1.10.2.1,entity/chest/right_inactive,illustrated,
 securitycraft,1.10.2.1,entity/display_case,review,Check mapped mesh UVs
 securitycraft,1.10.2.1,entity/frame/camera_not_found,review,Check mapped mesh UVs
 securitycraft,1.10.2.1,entity/frame/inactive,review,Check mapped mesh UVs

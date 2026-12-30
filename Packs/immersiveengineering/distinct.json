@@ -136,5 +136,13 @@
   [
     "models/armor/steel_layer_2",
     "models/armor/faraday_layer_2"
+  ],
+  [
+    "entity/signs/aluminum",
+    "entity/signs/hanging/aluminum",
+    "entity/signs/hanging/steel",
+    "entity/signs/hanging/treated_wood",
+    "entity/signs/steel",
+    "entity/signs/treated_wood"
   ]
 ]

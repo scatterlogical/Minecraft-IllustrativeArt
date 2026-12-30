@@ -1,0 +1,11 @@
+{
+  "entity/chest/active": "case 788a97",
+  "entity/chest/christmas": "case b42932",
+  "entity/chest/christmas_left": "case b42932",
+  "entity/chest/christmas_right": "case b42932",
+  "entity/chest/inactive": "case 788a97",
+  "entity/chest/left_active": "case 788a97",
+  "entity/chest/left_inactive": "case 788a97",
+  "entity/chest/right_active": "case 788a97",
+  "entity/chest/right_inactive": "case 788a97"
+}

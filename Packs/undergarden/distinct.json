@@ -34,5 +34,15 @@
     "item/slingshot_pulling_utheric_gronglet_0",
     "item/slingshot_pulling_utheric_gronglet_1",
     "item/slingshot_pulling_utheric_gronglet_2"
+  ],
+  [
+    "entity/signs/ancient_root",
+    "entity/signs/grongle",
+    "entity/signs/hanging/ancient_root",
+    "entity/signs/hanging/grongle",
+    "entity/signs/hanging/smogstem",
+    "entity/signs/hanging/wigglewood",
+    "entity/signs/smogstem",
+    "entity/signs/wigglewood"
   ]
 ]

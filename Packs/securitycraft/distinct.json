@@ -136,5 +136,16 @@
   [
     "gui/sprites/sc_manual/view_activated",
     "gui/sprites/sc_manual/view_activated_highlighted"
+  ],
+  [
+    "entity/chest/active",
+    "entity/chest/christmas",
+    "entity/chest/christmas_left",
+    "entity/chest/christmas_right",
+    "entity/chest/inactive",
+    "entity/chest/left_active",
+    "entity/chest/left_inactive",
+    "entity/chest/right_active",
+    "entity/chest/right_inactive"
   ]
 ]

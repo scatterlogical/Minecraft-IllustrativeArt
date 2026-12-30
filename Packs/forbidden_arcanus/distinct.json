@@ -33,5 +33,11 @@
   [
     "gui/sprites/research/confirm",
     "gui/sprites/research/confirm_highlighted"
+  ],
+  [
+    "entity/signs/aurum",
+    "entity/signs/cherry",
+    "entity/signs/edelwood",
+    "entity/signs/fungyss"
   ]
 ]

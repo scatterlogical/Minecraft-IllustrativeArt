@@ -1,4 +1,12 @@
 {
   "models/armor/cloggrum_layer_1": "stud 876b55 cb9c67",
-  "models/armor/cloggrum_layer_2": "stud 876b55 cb9c67"
+  "models/armor/cloggrum_layer_2": "stud 876b55 cb9c67",
+  "entity/signs/ancient_root": "wood 786665",
+  "entity/signs/grongle": "wood 926b47",
+  "entity/signs/hanging/ancient_root": "wood 786665",
+  "entity/signs/hanging/grongle": "wood 926b47",
+  "entity/signs/hanging/smogstem": "wood 745574",
+  "entity/signs/hanging/wigglewood": "wood a688a7",
+  "entity/signs/smogstem": "wood 745574",
+  "entity/signs/wigglewood": "wood a688a7"
 }

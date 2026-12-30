@@ -426,5 +426,8 @@
     "block/yellow_strengthened_glass_side_center",
     "block/yellow_strengthened_glass_side_top",
     "block/yellow_strengthened_glass_top"
+  ],
+  [
+    "entity/chest/void_chest"
   ]
 ]

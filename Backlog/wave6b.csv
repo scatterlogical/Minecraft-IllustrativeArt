@@ -227,12 +227,12 @@ immersiveengineering,12.4.2-194,entity/shield/warning_warden,review,Check mapped
 immersiveengineering,12.4.2-194,entity/shield/wirecutter,review,Check mapped mesh UVs
 immersiveengineering,12.4.2-194,entity/shield/wirecutter_grip,review,Check mapped mesh UVs
 immersiveengineering,12.4.2-194,entity/shield/wirecutter_head,review,Check mapped mesh UVs
-immersiveengineering,12.4.2-194,entity/signs/aluminum,review,Check mapped mesh UVs
-immersiveengineering,12.4.2-194,entity/signs/hanging/aluminum,review,Check mapped mesh UVs
-immersiveengineering,12.4.2-194,entity/signs/hanging/steel,review,Check mapped mesh UVs
-immersiveengineering,12.4.2-194,entity/signs/hanging/treated_wood,review,Check mapped mesh UVs
-immersiveengineering,12.4.2-194,entity/signs/steel,review,Check mapped mesh UVs
-immersiveengineering,12.4.2-194,entity/signs/treated_wood,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/signs/aluminum,illustrated,
+immersiveengineering,12.4.2-194,entity/signs/hanging/aluminum,illustrated,
+immersiveengineering,12.4.2-194,entity/signs/hanging/steel,illustrated,
+immersiveengineering,12.4.2-194,entity/signs/hanging/treated_wood,illustrated,
+immersiveengineering,12.4.2-194,entity/signs/steel,illustrated,
+immersiveengineering,12.4.2-194,entity/signs/treated_wood,illustrated,
 immersiveengineering,12.4.2-194,entity/villager/profession/electrician,review,Check mapped mesh UVs
 immersiveengineering,12.4.2-194,entity/villager/profession/gunsmith,review,Check mapped mesh UVs
 immersiveengineering,12.4.2-194,entity/villager/profession/machinist,review,Check mapped mesh UVs
@@ -875,7 +875,7 @@ railcraft,1.2.16,block/zinc_carbon_battery_top_burned,illustrated,
 railcraft,1.2.16,block/zinc_silver_battery_side_a_burned,illustrated,
 railcraft,1.2.16,block/zinc_silver_battery_side_b_burned,illustrated,
 railcraft,1.2.16,block/zinc_silver_battery_top_burned,illustrated,
-railcraft,1.2.16,entity/chest/void_chest,review,Check mapped mesh UVs
+railcraft,1.2.16,entity/chest/void_chest,illustrated,
 railcraft,1.2.16,entity/tunnel_bore/netherite_tunnel_bore,review,Check mapped mesh UVs
 railcraft,1.2.16,gui/container/cargo_minecart,review,Check interface layout and sprite bounds
 railcraft,1.2.16,gui/container/dumping_track,review,Check interface layout and sprite bounds
