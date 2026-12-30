@@ -40,7 +40,7 @@ bits_n_bobs,2.3.5,block/chair/chair_red,illustrated,
 bits_n_bobs,2.3.5,block/chair/chair_white,illustrated,
 bits_n_bobs,2.3.5,block/chair/chair_yellow,illustrated,
 bits_n_bobs,2.3.5,block/chiseled_planks,illustrated,
-bits_n_bobs,2.3.5,block/chiseled_planks_connected,review,Needs dedicated drawing or model verification
+bits_n_bobs,2.3.5,block/chiseled_planks_connected,review,Check connected tile layout and joins
 bits_n_bobs,2.3.5,block/chiseled_planks_ct,review,Check aspect and frame timing
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/boiler_gauge_black,illustrated,
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/boiler_gauge_blue,illustrated,
@@ -58,54 +58,54 @@ bits_n_bobs,2.3.5,block/dyed_fluid_tank/boiler_gauge_purple,illustrated,
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/boiler_gauge_red,illustrated,
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/boiler_gauge_white,illustrated,
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/boiler_gauge_yellow,illustrated,
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_black,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_blue,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_brown,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_cyan,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_gray,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_green,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_light_blue,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_light_gray,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_lime,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_magenta,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_orange,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_pink,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_purple,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_red,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_white,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_yellow,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_black,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_blue,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_brown,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_cyan,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_gray,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_green,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_light_blue,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_light_gray,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_lime,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_magenta,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_orange,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_pink,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_purple,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_red,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_white,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_yellow,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_black,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_blue,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_brown,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_cyan,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_gray,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_green,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_light_blue,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_light_gray,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_lime,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_magenta,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_orange,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_pink,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_purple,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_red,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_white,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_yellow,review,Needs dedicated drawing or model verification
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_black,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_blue,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_brown,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_cyan,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_gray,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_green,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_light_blue,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_light_gray,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_lime,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_magenta,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_orange,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_pink,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_purple,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_red,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_white,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_yellow,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_black,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_blue,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_brown,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_cyan,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_gray,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_green,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_light_blue,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_light_gray,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_lime,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_magenta,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_orange,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_pink,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_purple,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_red,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_white,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_yellow,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_black,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_blue,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_brown,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_cyan,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_gray,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_green,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_light_blue,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_light_gray,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_lime,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_magenta,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_orange,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_pink,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_purple,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_red,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_white,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_yellow,review,Check connected tile layout and joins
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_window_black,illustrated,
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_window_blue,illustrated,
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_window_brown,illustrated,
@@ -157,22 +157,22 @@ bits_n_bobs,2.3.5,block/dyed_pipes/glass_fluid_pipe_yellow,illustrated,
 bits_n_bobs,2.3.5,block/dyed_pipes/pipes_black,illustrated,
 bits_n_bobs,2.3.5,block/dyed_pipes/pipes_blue,illustrated,
 bits_n_bobs,2.3.5,block/dyed_pipes/pipes_brown,illustrated,
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_black,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_blue,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_brown,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_cyan,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_gray,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_green,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_light_blue,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_light_gray,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_lime,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_magenta,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_orange,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_pink,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_purple,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_red,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_white,review,Needs dedicated drawing or model verification
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_yellow,review,Needs dedicated drawing or model verification
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_black,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_blue,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_brown,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_cyan,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_gray,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_green,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_light_blue,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_light_gray,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_lime,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_magenta,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_orange,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_pink,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_purple,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_red,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_white,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_yellow,review,Check connected tile layout and joins
 bits_n_bobs,2.3.5,block/dyed_pipes/pipes_cyan,illustrated,
 bits_n_bobs,2.3.5,block/dyed_pipes/pipes_gray,illustrated,
 bits_n_bobs,2.3.5,block/dyed_pipes/pipes_green,illustrated,
@@ -337,16 +337,16 @@ bits_n_bobs,2.3.5,block/headlight/headlight_on_red,illustrated,
 bits_n_bobs,2.3.5,block/headlight/headlight_on_white,illustrated,
 bits_n_bobs,2.3.5,block/headlight/headlight_on_yellow,illustrated,
 bits_n_bobs,2.3.5,block/industrial_grating,illustrated,
-bits_n_bobs,2.3.5,block/industrial_grating_connected,review,Needs dedicated drawing or model verification
+bits_n_bobs,2.3.5,block/industrial_grating_connected,review,Check connected tile layout and joins
 bits_n_bobs,2.3.5,block/industrial_grating_ct_source,review,Check aspect and frame timing
 bits_n_bobs,2.3.5,block/industrial_grating_cutout,illustrated,
-bits_n_bobs,2.3.5,block/industrial_grating_cutout_connected,review,Needs dedicated drawing or model verification
+bits_n_bobs,2.3.5,block/industrial_grating_cutout_connected,review,Check connected tile layout and joins
 bits_n_bobs,2.3.5,block/industrial_grating_panel_side,illustrated,
 bits_n_bobs,2.3.5,block/industrial_grating_pipe_cutout,illustrated,
-bits_n_bobs,2.3.5,block/industrial_grating_pipe_cutout_connected,review,Needs dedicated drawing or model verification
+bits_n_bobs,2.3.5,block/industrial_grating_pipe_cutout_connected,review,Check connected tile layout and joins
 bits_n_bobs,2.3.5,block/industrial_iron_block,illustrated,
 bits_n_bobs,2.3.5,block/industrial_iron_encased_cogwheel_side,illustrated,
-bits_n_bobs,2.3.5,block/industrial_iron_encased_cogwheel_side_connected,review,Needs dedicated drawing or model verification
+bits_n_bobs,2.3.5,block/industrial_iron_encased_cogwheel_side_connected,review,Check connected tile layout and joins
 bits_n_bobs,2.3.5,block/industrial_iron_gearbox,illustrated,
 bits_n_bobs,2.3.5,block/industrial_truss,illustrated,
 bits_n_bobs,2.3.5,block/industrial_truss_pipe_cutout,illustrated,
@@ -392,13 +392,13 @@ bits_n_bobs,2.3.5,block/weathered_girder,illustrated,
 bits_n_bobs,2.3.5,block/weathered_girder_attachment,illustrated,
 bits_n_bobs,2.3.5,block/weathered_girder_pole,illustrated,
 bits_n_bobs,2.3.5,block/weathered_girder_pole_side,illustrated,
-bits_n_bobs,2.3.5,block/weathered_girder_pole_side_connected,review,Needs dedicated drawing or model verification
+bits_n_bobs,2.3.5,block/weathered_girder_pole_side_connected,review,Check connected tile layout and joins
 bits_n_bobs,2.3.5,block/weathered_industrial_iron_block,illustrated,
 bits_n_bobs,2.3.5,block/weathered_industrial_iron_block_top,illustrated,
 bits_n_bobs,2.3.5,block/weathered_iron_block,illustrated,
 bits_n_bobs,2.3.5,block/weathered_iron_block_top,illustrated,
 bits_n_bobs,2.3.5,block/weathered_iron_encased_cogwheel_side,illustrated,
-bits_n_bobs,2.3.5,block/weathered_iron_encased_cogwheel_side_connected,review,Needs dedicated drawing or model verification
+bits_n_bobs,2.3.5,block/weathered_iron_encased_cogwheel_side_connected,review,Check connected tile layout and joins
 bits_n_bobs,2.3.5,block/weathered_iron_gearbox,illustrated,
 bits_n_bobs,2.3.5,block/wooden_girder,illustrated,
 bits_n_bobs,2.3.5,block/wooden_girder_strut_attachment,illustrated,
@@ -443,20 +443,20 @@ numismatics,1.1.0+neoforge-mc1.21.1,block/shop/vendor/creative_display_case_plat
 numismatics,1.1.0+neoforge-mc1.21.1,block/shop/vendor/display_case_front,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,block/shop/vendor/display_case_plate,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,block/shop/vendor/framed_glass_small,illustrated,
-numismatics,1.1.0+neoforge-mc1.21.1,entity/tophat,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,gui/advancements,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,gui/andesite_depositor,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,gui/bank_terminal,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,gui/bank_terminal_sub_account_list,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,gui/bank_terminal_sub_account_list_popup,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,gui/blaze_banker,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,gui/brass_depositor,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,gui/creative_vendor,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,gui/icons,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,gui/salepoint,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,gui/salepoint_config,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,gui/trust_list,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,gui/vendor,review,Needs dedicated drawing or model verification
+numismatics,1.1.0+neoforge-mc1.21.1,entity/tophat,review,Check mapped mesh UVs
+numismatics,1.1.0+neoforge-mc1.21.1,gui/advancements,review,Check interface layout and sprite bounds
+numismatics,1.1.0+neoforge-mc1.21.1,gui/andesite_depositor,review,Check interface layout and sprite bounds
+numismatics,1.1.0+neoforge-mc1.21.1,gui/bank_terminal,review,Check interface layout and sprite bounds
+numismatics,1.1.0+neoforge-mc1.21.1,gui/bank_terminal_sub_account_list,review,Check interface layout and sprite bounds
+numismatics,1.1.0+neoforge-mc1.21.1,gui/bank_terminal_sub_account_list_popup,review,Check interface layout and sprite bounds
+numismatics,1.1.0+neoforge-mc1.21.1,gui/blaze_banker,review,Check interface layout and sprite bounds
+numismatics,1.1.0+neoforge-mc1.21.1,gui/brass_depositor,review,Check interface layout and sprite bounds
+numismatics,1.1.0+neoforge-mc1.21.1,gui/creative_vendor,review,Check interface layout and sprite bounds
+numismatics,1.1.0+neoforge-mc1.21.1,gui/icons,review,Check interface layout and sprite bounds
+numismatics,1.1.0+neoforge-mc1.21.1,gui/salepoint,review,Check interface layout and sprite bounds
+numismatics,1.1.0+neoforge-mc1.21.1,gui/salepoint_config,review,Check interface layout and sprite bounds
+numismatics,1.1.0+neoforge-mc1.21.1,gui/trust_list,review,Check interface layout and sprite bounds
+numismatics,1.1.0+neoforge-mc1.21.1,gui/vendor,review,Check interface layout and sprite bounds
 numismatics,1.1.0+neoforge-mc1.21.1,item/any_card_outline,review,Check aspect and frame timing
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/black_authorized_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/blue_authorized_card,illustrated,
@@ -469,7 +469,7 @@ numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/light_gray_authorized_c
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/lime_authorized_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/magenta_authorized_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/orange_authorized_card,illustrated,
-numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/outline,review,Needs dedicated drawing or model verification
+numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/outline,review,Check shader or layer alignment and tint
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/pink_authorized_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/purple_authorized_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/red_authorized_card,illustrated,
@@ -487,7 +487,7 @@ numismatics,1.1.0+neoforge-mc1.21.1,item/card/light_gray_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/card/lime_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/card/magenta_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/card/orange_card,illustrated,
-numismatics,1.1.0+neoforge-mc1.21.1,item/card/outline,review,Needs dedicated drawing or model verification
+numismatics,1.1.0+neoforge-mc1.21.1,item/card/outline,review,Check shader or layer alignment and tint
 numismatics,1.1.0+neoforge-mc1.21.1,item/card/pink_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/card/purple_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/card/red_card,illustrated,
@@ -496,13 +496,13 @@ numismatics,1.1.0+neoforge-mc1.21.1,item/card/yellow_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/coin/bevel,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/coin/cog,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/coin/crown,illustrated,
-numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/animated,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/bevel,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/cog,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/crown,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/sprocket,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/spur,review,Needs dedicated drawing or model verification
-numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/sun,review,Needs dedicated drawing or model verification
+numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/animated,review,Check shader or layer alignment and tint
+numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/bevel,review,Check shader or layer alignment and tint
+numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/cog,review,Check shader or layer alignment and tint
+numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/crown,review,Check shader or layer alignment and tint
+numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/sprocket,review,Check shader or layer alignment and tint
+numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/spur,review,Check shader or layer alignment and tint
+numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/sun,review,Check shader or layer alignment and tint
 numismatics,1.1.0+neoforge-mc1.21.1,item/coin/sprocket,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/coin/spur,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/coin/sun,illustrated,
@@ -517,7 +517,7 @@ numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/light_gray_id_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/lime_id_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/magenta_id_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/orange_id_card,illustrated,
-numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/outline,review,Needs dedicated drawing or model verification
+numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/outline,review,Check shader or layer alignment and tint
 numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/pink_id_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/purple_id_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/red_id_card,illustrated,

@@ -40,12 +40,12 @@ aeronautics,1.3.2,block/envelope_block/gearbox_yellow,illustrated,
 aeronautics,1.3.2,block/gyroscopic_propeller_bearing,illustrated,
 aeronautics,1.3.2,block/gyroscopic_propeller_bearing_side,illustrated,
 aeronautics,1.3.2,block/levitite,illustrated,
-aeronautics,1.3.2,block/levitite_connected,review,Needs dedicated drawing or model verification
+aeronautics,1.3.2,block/levitite_connected,review,Check connected tile layout and joins
 aeronautics,1.3.2,block/metal_bearing_plate,illustrated,
 aeronautics,1.3.2,block/mounted_potato_cannon/mounted_potato_cannon_1,review,Needs dedicated drawing or model verification
 aeronautics,1.3.2,block/mounted_potato_cannon/mounted_potato_cannon_2,review,Needs dedicated drawing or model verification
 aeronautics,1.3.2,block/pearlescent_levitite,illustrated,
-aeronautics,1.3.2,block/pearlescent_levitite_connected,review,Needs dedicated drawing or model verification
+aeronautics,1.3.2,block/pearlescent_levitite_connected,review,Check connected tile layout and joins
 aeronautics,1.3.2,block/propeller,illustrated,
 aeronautics,1.3.2,block/propeller_bearing,illustrated,
 aeronautics,1.3.2,block/propeller_bearing_side,illustrated,
@@ -58,34 +58,34 @@ aeronautics,1.3.2,block/steam_vent/steam_vent_base,illustrated,
 aeronautics,1.3.2,block/steam_vent/steam_vent_head,illustrated,
 aeronautics,1.3.2,block/steam_vent/steam_vent_head_brass,illustrated,
 aeronautics,1.3.2,block/wooden_bearing_plate,illustrated,
-aeronautics,1.3.2,effects/fire_palette,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,fluid/levitite_blend_flow,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,fluid/levitite_blend_still,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,gui/advancement,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,gui/sprites/banner,review,Needs dedicated drawing or model verification
+aeronautics,1.3.2,effects/fire_palette,review,Check particle transparency and timing
+aeronautics,1.3.2,fluid/levitite_blend_flow,review,Check fluid frames and tint
+aeronautics,1.3.2,fluid/levitite_blend_still,review,Check fluid frames and tint
+aeronautics,1.3.2,gui/advancement,review,Check interface layout and sprite bounds
+aeronautics,1.3.2,gui/sprites/banner,review,Check interface layout and sprite bounds
 aeronautics,1.3.2,item/aviators_goggles,illustrated,
 aeronautics,1.3.2,item/end_stone_powder,illustrated,
 aeronautics,1.3.2,item/levitite_blend_bucket,illustrated,
 aeronautics,1.3.2,item/music_disc_cloud_skipper,illustrated,
-aeronautics,1.3.2,models/armor/aviators_goggles_layer_1,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,models/armor/aviators_goggles_layer_2,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,particle/gust_0,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,particle/gust_1,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,particle/gust_2,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,particle/hot_air_ember,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,particle/levitite1,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,particle/levitite2,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,particle/levitite3,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,particle/levitite4,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,particle/levitite5,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,particle/levitite6,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,particle/levitite7,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,particle/levitite8,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,particle/levitite_splash1,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,particle/levitite_splash2,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,particle/levitite_splash3,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,particle/levitite_splash4.,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,special/heat_overlay,review,Needs dedicated drawing or model verification
+aeronautics,1.3.2,models/armor/aviators_goggles_layer_1,review,Check mapped mesh UVs
+aeronautics,1.3.2,models/armor/aviators_goggles_layer_2,review,Check mapped mesh UVs
+aeronautics,1.3.2,particle/gust_0,review,Check particle transparency and timing
+aeronautics,1.3.2,particle/gust_1,review,Check particle transparency and timing
+aeronautics,1.3.2,particle/gust_2,review,Check particle transparency and timing
+aeronautics,1.3.2,particle/hot_air_ember,review,Check particle transparency and timing
+aeronautics,1.3.2,particle/levitite1,review,Check particle transparency and timing
+aeronautics,1.3.2,particle/levitite2,review,Check particle transparency and timing
+aeronautics,1.3.2,particle/levitite3,review,Check particle transparency and timing
+aeronautics,1.3.2,particle/levitite4,review,Check particle transparency and timing
+aeronautics,1.3.2,particle/levitite5,review,Check particle transparency and timing
+aeronautics,1.3.2,particle/levitite6,review,Check particle transparency and timing
+aeronautics,1.3.2,particle/levitite7,review,Check particle transparency and timing
+aeronautics,1.3.2,particle/levitite8,review,Check particle transparency and timing
+aeronautics,1.3.2,particle/levitite_splash1,review,Check particle transparency and timing
+aeronautics,1.3.2,particle/levitite_splash2,review,Check particle transparency and timing
+aeronautics,1.3.2,particle/levitite_splash3,review,Check particle transparency and timing
+aeronautics,1.3.2,particle/levitite_splash4.,review,Check particle transparency and timing
+aeronautics,1.3.2,special/heat_overlay,review,Check shader or layer alignment and tint
 aeronautics,1.3.2,special/lava_still,review,Needs dedicated drawing or model verification
 aeronautics,1.3.2,special/noise_composed,review,Needs dedicated drawing or model verification
 aeroworks,1.5.0,block/controls/button/button,illustrated,
@@ -151,15 +151,15 @@ aeroworks,1.5.0,block/mechanical_servo/mechanical_servo,illustrated,
 aeroworks,1.5.0,block/mechanical_servo/redstone_panel,illustrated,
 aeroworks,1.5.0,block/stepper_servo/redstone_panel,illustrated,
 aeroworks,1.5.0,block/stepper_servo/stepper_servo,illustrated,
-aeroworks,1.5.0,gui/controls/config,review,Needs dedicated drawing or model verification
-aeroworks,1.5.0,gui/controls/console,review,Needs dedicated drawing or model verification
-aeroworks,1.5.0,gui/controls/module,review,Needs dedicated drawing or model verification
-aeroworks,1.5.0,gui/dial_bar,review,Needs dedicated drawing or model verification
-aeroworks,1.5.0,gui/dial_bar_enabled,review,Needs dedicated drawing or model verification
-aeroworks,1.5.0,gui/icons/icons,review,Needs dedicated drawing or model verification
-aeroworks,1.5.0,gui/icons/keyboard,review,Needs dedicated drawing or model verification
-aeroworks,1.5.0,gui/icons/mouse,review,Needs dedicated drawing or model verification
-aeroworks,1.5.0,gui/mechanical_servo,review,Needs dedicated drawing or model verification
+aeroworks,1.5.0,gui/controls/config,review,Check interface layout and sprite bounds
+aeroworks,1.5.0,gui/controls/console,review,Check interface layout and sprite bounds
+aeroworks,1.5.0,gui/controls/module,review,Check interface layout and sprite bounds
+aeroworks,1.5.0,gui/dial_bar,review,Check interface layout and sprite bounds
+aeroworks,1.5.0,gui/dial_bar_enabled,review,Check interface layout and sprite bounds
+aeroworks,1.5.0,gui/icons/icons,review,Check interface layout and sprite bounds
+aeroworks,1.5.0,gui/icons/keyboard,review,Check interface layout and sprite bounds
+aeroworks,1.5.0,gui/icons/mouse,review,Check interface layout and sprite bounds
+aeroworks,1.5.0,gui/mechanical_servo,review,Check interface layout and sprite bounds
 create,6.0.10,block/fluid_chute_powered,illustrated,
 create,6.0.10,block/fluid_chute_unpowered,illustrated,
 create,6.0.10,block/palettes/weathered_iron_window_1_end,illustrated,
@@ -182,9 +182,9 @@ create,6.0.10,block/seat/top_teal,illustrated,
 create,6.0.10,block/seat/top_verdant,illustrated,
 create,6.0.10,block/smart_pipe_3,illustrated,
 create,6.0.10,block/table_cloth/price_tag,illustrated,
-create,6.0.10,gui/logo,review,Needs dedicated drawing or model verification
-create,6.0.10,gui/platform_icons/curseforge,review,Needs dedicated drawing or model verification
-create,6.0.10,gui/platform_icons/modrinth,review,Needs dedicated drawing or model verification
+create,6.0.10,gui/logo,review,Check interface layout and sprite bounds
+create,6.0.10,gui/platform_icons/curseforge,review,Check interface layout and sprite bounds
+create,6.0.10,gui/platform_icons/modrinth,review,Check interface layout and sprite bounds
 create,6.0.10,item/andesite_door,illustrated,
 create,6.0.10,item/brass_door,illustrated,
 create,6.0.10,item/cardboard_sword,illustrated,
@@ -195,15 +195,15 @@ create,6.0.10,item/incomplete_track,illustrated,
 create,6.0.10,item/track,illustrated,
 create,6.0.10,item/train_door,illustrated,
 create,6.0.10,item/wrench,illustrated,
-create,6.0.10,map/decorations/station,review,Needs dedicated drawing or model verification
+create,6.0.10,map/decorations/station,review,Check interface layout and sprite bounds
 create,6.0.10,misc/package_blur,review,Needs dedicated drawing or model verification
-create,6.0.10,particle/wifi_13,review,Needs dedicated drawing or model verification
-create,6.0.10,particle/wifi_14,review,Needs dedicated drawing or model verification
-create,6.0.10,particle/wifi_15,review,Needs dedicated drawing or model verification
-create,6.0.10,trims/models/armor/card_bolt,review,Needs dedicated drawing or model verification
-create,6.0.10,trims/models/armor/card_bolt_leggings,review,Needs dedicated drawing or model verification
-create,6.0.10,trims/models/armor/card_flow,review,Needs dedicated drawing or model verification
-create,6.0.10,trims/models/armor/card_flow_leggings,review,Needs dedicated drawing or model verification
+create,6.0.10,particle/wifi_13,review,Check particle transparency and timing
+create,6.0.10,particle/wifi_14,review,Check particle transparency and timing
+create,6.0.10,particle/wifi_15,review,Check particle transparency and timing
+create,6.0.10,trims/models/armor/card_bolt,review,Check mapped mesh UVs
+create,6.0.10,trims/models/armor/card_bolt_leggings,review,Check mapped mesh UVs
+create,6.0.10,trims/models/armor/card_flow,review,Check mapped mesh UVs
+create,6.0.10,trims/models/armor/card_flow_leggings,review,Check mapped mesh UVs
 create_high_seas,unknown,block/anchor/anchor,illustrated,
 create_high_seas,unknown,block/anchor/anchor_rope,illustrated,
 create_high_seas,unknown,block/boat_engine/boat_engine_powered,review,Needs dedicated drawing or model verification
@@ -230,13 +230,13 @@ create_high_seas,unknown,block/sail/side_white,illustrated,
 create_high_seas,unknown,block/sail/side_yellow,illustrated,
 create_high_seas,unknown,block/wind_vane/wind_vane_base,illustrated,
 create_high_seas,unknown,block/wind_vane/wind_vane_rotor_vanilla_chicken,review,Needs dedicated drawing or model verification
-create_high_seas,unknown,gui/boat_engine_gui,review,Needs dedicated drawing or model verification
-create_high_seas,unknown,gui/engine_off,review,Needs dedicated drawing or model verification
-create_high_seas,unknown,gui/engine_off_over,review,Needs dedicated drawing or model verification
-create_high_seas,unknown,gui/engine_on,review,Needs dedicated drawing or model verification
-create_high_seas,unknown,gui/engine_on_over,review,Needs dedicated drawing or model verification
-create_high_seas,unknown,gui/engine_throttle,review,Needs dedicated drawing or model verification
-create_high_seas,unknown,gui/sprites/banner,review,Needs dedicated drawing or model verification
+create_high_seas,unknown,gui/boat_engine_gui,review,Check interface layout and sprite bounds
+create_high_seas,unknown,gui/engine_off,review,Check interface layout and sprite bounds
+create_high_seas,unknown,gui/engine_off_over,review,Check interface layout and sprite bounds
+create_high_seas,unknown,gui/engine_on,review,Check interface layout and sprite bounds
+create_high_seas,unknown,gui/engine_on_over,review,Check interface layout and sprite bounds
+create_high_seas,unknown,gui/engine_throttle,review,Check interface layout and sprite bounds
+create_high_seas,unknown,gui/sprites/banner,review,Check interface layout and sprite bounds
 create_high_seas,unknown,item/music_disc_hidden_between_fluent_waters,illustrated,
 create_high_seas,unknown,item/seaglide/fan_blades,illustrated,
 create_high_seas,unknown,item/seaglide/iron_handle,illustrated,
@@ -246,11 +246,11 @@ create_high_seas,unknown,item/seaglide/water_thruster,illustrated,
 create_submarine,3.4.8,block/arresting_hook/arresting_hook_0,review,Needs dedicated drawing or model verification
 create_submarine,3.4.8,block/arresting_hook/arresting_hook_1,review,Needs dedicated drawing or model verification
 create_submarine,3.4.8,block/ballast/above,illustrated,
-create_submarine,3.4.8,block/ballast/above_connected,review,Needs dedicated drawing or model verification
+create_submarine,3.4.8,block/ballast/above_connected,review,Check connected tile layout and joins
 create_submarine,3.4.8,block/ballast/ballast_all,illustrated,
-create_submarine,3.4.8,block/ballast/ballast_all_connected,review,Needs dedicated drawing or model verification
+create_submarine,3.4.8,block/ballast/ballast_all_connected,review,Check connected tile layout and joins
 create_submarine,3.4.8,block/ballast/below,illustrated,
-create_submarine,3.4.8,block/ballast/below_connected,review,Needs dedicated drawing or model verification
+create_submarine,3.4.8,block/ballast/below_connected,review,Check connected tile layout and joins
 create_submarine,3.4.8,block/ballast_vent/gear,illustrated,
 create_submarine,3.4.8,block/barometer/barometer_details,review,Needs dedicated drawing or model verification
 create_submarine,3.4.8,block/barometer/barometer_frame,illustrated,
@@ -309,16 +309,16 @@ create_submarine,3.4.8,block/submarine_propeller/2x2_propeller,illustrated,
 create_submarine,3.4.8,block/submarine_propeller/3x3_base,illustrated,
 create_submarine,3.4.8,block/submarine_propeller/3x3_propeller,illustrated,
 create_submarine,3.4.8,block/water_thruster,illustrated,
-create_submarine,3.4.8,gui/electrolysator_gui,review,Needs dedicated drawing or model verification
-create_submarine,3.4.8,gui/industrial_alarm,review,Needs dedicated drawing or model verification
-create_submarine,3.4.8,gui/off,review,Needs dedicated drawing or model verification
-create_submarine,3.4.8,gui/off_over,review,Needs dedicated drawing or model verification
-create_submarine,3.4.8,gui/on,review,Needs dedicated drawing or model verification
-create_submarine,3.4.8,gui/on_over,review,Needs dedicated drawing or model verification
-create_submarine,3.4.8,gui/options/deep_seas,review,Needs dedicated drawing or model verification
-create_submarine,3.4.8,gui/options/high_seas,review,Needs dedicated drawing or model verification
-create_submarine,3.4.8,gui/options/vortex,review,Needs dedicated drawing or model verification
-create_submarine,3.4.8,gui/sprites/banner,review,Needs dedicated drawing or model verification
+create_submarine,3.4.8,gui/electrolysator_gui,review,Check interface layout and sprite bounds
+create_submarine,3.4.8,gui/industrial_alarm,review,Check interface layout and sprite bounds
+create_submarine,3.4.8,gui/off,review,Check interface layout and sprite bounds
+create_submarine,3.4.8,gui/off_over,review,Check interface layout and sprite bounds
+create_submarine,3.4.8,gui/on,review,Check interface layout and sprite bounds
+create_submarine,3.4.8,gui/on_over,review,Check interface layout and sprite bounds
+create_submarine,3.4.8,gui/options/deep_seas,review,Check interface layout and sprite bounds
+create_submarine,3.4.8,gui/options/high_seas,review,Check interface layout and sprite bounds
+create_submarine,3.4.8,gui/options/vortex,review,Check interface layout and sprite bounds
+create_submarine,3.4.8,gui/sprites/banner,review,Check interface layout and sprite bounds
 create_submarine,3.4.8,item/icon_copper_chestplate,illustrated,
 create_submarine,3.4.8,item/icon_copper_leggings,illustrated,
 create_submarine,3.4.8,item/oxygen_bucket,illustrated,
@@ -331,8 +331,8 @@ create_submarine,3.4.8,item/steel_cable,illustrated,
 create_submarine,3.4.8,item/submarine_staff/submarine_crystal_staff,illustrated,
 create_submarine,3.4.8,item/submarine_staff/submarine_main_staff,illustrated,
 create_submarine,3.4.8,mob_effect/suffocation,illustrated,
-create_submarine,3.4.8,models/armor/copper_diving_chestplate,review,Needs dedicated drawing or model verification
-create_submarine,3.4.8,models/armor/copper_diving_leggings,review,Needs dedicated drawing or model verification
+create_submarine,3.4.8,models/armor/copper_diving_chestplate,review,Check mapped mesh UVs
+create_submarine,3.4.8,models/armor/copper_diving_leggings,review,Check mapped mesh UVs
 createdeliveryrequired,1.0.2,block/contractor_back,illustrated,
 createdeliveryrequired,1.0.2,block/contractor_front,illustrated,
 createdeliveryrequired,1.0.2,block/contractor_side,illustrated,
@@ -359,7 +359,7 @@ createdeliveryrequired,1.0.2,block/price_creative_top,illustrated,
 createdeliveryrequired,1.0.2,item/delivery_marker,illustrated,
 createdeliveryrequired,1.0.2,item/numismatic_monocle,illustrated,
 createdeliveryrequired,1.0.2,item/numismatics_monocle,illustrated,
-createdeliveryrequired,1.0.2,models/armor/numismatics_monocle_layer_1,review,Needs dedicated drawing or model verification
+createdeliveryrequired,1.0.2,models/armor/numismatics_monocle_layer_1,review,Check mapped mesh UVs
 creategeoresonance,1.21.1-1.2.0,block/compat/new_age/magnetite_block,illustrated,
 creategeoresonance,1.21.1-1.2.0,block/compat/tfmg/bauxite,illustrated,
 creategeoresonance,1.21.1-1.2.0,block/compat/tfmg/galena,illustrated,
@@ -404,20 +404,20 @@ createpropulsion,1.1.5,block/creative_vector_thruster,illustrated,
 createpropulsion,1.1.5,block/deepslate_platinum_ore,illustrated,
 createpropulsion,1.1.5,block/fluid_container_window,illustrated,
 createpropulsion,1.1.5,block/fluid_tank,illustrated,
-createpropulsion,1.1.5,block/fluid_tank_connected,review,Needs dedicated drawing or model verification
+createpropulsion,1.1.5,block/fluid_tank_connected,review,Check connected tile layout and joins
 createpropulsion,1.1.5,block/fluid_tank_inner,illustrated,
-createpropulsion,1.1.5,block/fluid_tank_inner_connected,review,Needs dedicated drawing or model verification
+createpropulsion,1.1.5,block/fluid_tank_inner_connected,review,Check connected tile layout and joins
 createpropulsion,1.1.5,block/fluid_tank_top,illustrated,
-createpropulsion,1.1.5,block/fluid_tank_top_connected,review,Needs dedicated drawing or model verification
+createpropulsion,1.1.5,block/fluid_tank_top_connected,review,Check connected tile layout and joins
 createpropulsion,1.1.5,block/fluid_tank_window,illustrated,
 createpropulsion,1.1.5,block/fluid_tank_window_single,illustrated,
 createpropulsion,1.1.5,block/ion_thruster,illustrated,
 createpropulsion,1.1.5,block/liquid_burner,illustrated,
 createpropulsion,1.1.5,block/liquid_vector_thruster,illustrated,
-createpropulsion,1.1.5,block/lodestone_overlay,review,Needs dedicated drawing or model verification
+createpropulsion,1.1.5,block/lodestone_overlay,review,Check shader or layer alignment and tint
 createpropulsion,1.1.5,block/platinum_block,illustrated,
 createpropulsion,1.1.5,block/platinum_casing,illustrated,
-createpropulsion,1.1.5,block/platinum_casing_connected,review,Needs dedicated drawing or model verification
+createpropulsion,1.1.5,block/platinum_casing_connected,review,Check connected tile layout and joins
 createpropulsion,1.1.5,block/platinum_ore,illustrated,
 createpropulsion,1.1.5,block/propeller,illustrated,
 createpropulsion,1.1.5,block/raw_platinum_block,illustrated,
@@ -434,24 +434,24 @@ createpropulsion,1.1.5,block/stirling,illustrated,
 createpropulsion,1.1.5,block/stuff/2x2x2_ion_thruster,review,Needs dedicated drawing or model verification
 createpropulsion,1.1.5,block/stuff/3x3x3_ion_truster,review,Needs dedicated drawing or model verification
 createpropulsion,1.1.5,block/tempered_wing,illustrated,
-createpropulsion,1.1.5,block/tempered_wing_connected,review,Needs dedicated drawing or model verification
+createpropulsion,1.1.5,block/tempered_wing_connected,review,Check connected tile layout and joins
 createpropulsion,1.1.5,block/thruster,illustrated,
 createpropulsion,1.1.5,block/thruster_multiblock_2x2x2,review,Needs dedicated drawing or model verification
 createpropulsion,1.1.5,block/thruster_multiblock_3x3x3,review,Needs dedicated drawing or model verification
 createpropulsion,1.1.5,block/tilt_adapter,illustrated,
-createpropulsion,1.1.5,block/tilt_adapter_screw_overlay,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,block/tilt_adapter_side_overlay,review,Needs dedicated drawing or model verification
+createpropulsion,1.1.5,block/tilt_adapter_screw_overlay,review,Check shader or layer alignment and tint
+createpropulsion,1.1.5,block/tilt_adapter_side_overlay,review,Check shader or layer alignment and tint
 createpropulsion,1.1.5,block/transmission,illustrated,
-createpropulsion,1.1.5,block/transmission_overlays,review,Needs dedicated drawing or model verification
+createpropulsion,1.1.5,block/transmission_overlays,review,Check shader or layer alignment and tint
 createpropulsion,1.1.5,block/vector_thruster,illustrated,
 createpropulsion,1.1.5,block/wing,illustrated,
-createpropulsion,1.1.5,block/wing_connected,review,Needs dedicated drawing or model verification
+createpropulsion,1.1.5,block/wing_connected,review,Check connected tile layout and joins
 createpropulsion,1.1.5,block/wooden_blade,illustrated,
-createpropulsion,1.1.5,fluid/coral_flow,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,fluid/coral_still,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,gui/icons,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,gui/sprites/creative_casing_banner,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,gui/sprites/propulsion_banner,review,Needs dedicated drawing or model verification
+createpropulsion,1.1.5,fluid/coral_flow,review,Check fluid frames and tint
+createpropulsion,1.1.5,fluid/coral_still,review,Check fluid frames and tint
+createpropulsion,1.1.5,gui/icons,review,Check interface layout and sprite bounds
+createpropulsion,1.1.5,gui/sprites/creative_casing_banner,review,Check interface layout and sprite bounds
+createpropulsion,1.1.5,gui/sprites/propulsion_banner,review,Check interface layout and sprite bounds
 createpropulsion,1.1.5,item/assembler_stick,illustrated,
 createpropulsion,1.1.5,item/auto_glue,illustrated,
 createpropulsion,1.1.5,item/contraption_remover,illustrated,
@@ -465,43 +465,43 @@ createpropulsion,1.1.5,item/platinum_nugget,illustrated,
 createpropulsion,1.1.5,item/platinum_sheet,illustrated,
 createpropulsion,1.1.5,item/raw_platinum,illustrated,
 createpropulsion,1.1.5,item/turpentine_bucket,illustrated,
-createpropulsion,1.1.5,particle/plasma/plasma1,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plasma/plasma10,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plasma/plasma2,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plasma/plasma3,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plasma/plasma4,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plasma/plasma5,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plasma/plasma6,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plasma/plasma7,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plasma/plasma8,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plasma/plasma9,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plume/plume1,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plume/plume1_e,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plume/plume2,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plume/plume2_e,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plume/plume3,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plume/plume3_e,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plume/plume4,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plume/plume4_e,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plume/plume5,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plume/plume5_e,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plume/plume6,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/plume/plume6_e,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/smoke/big_smoke_10,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/smoke/big_smoke_11,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/smoke/big_smoke_2,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/smoke/big_smoke_3,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/smoke/big_smoke_4,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/smoke/big_smoke_5,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/smoke/big_smoke_6,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/smoke/big_smoke_7,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/smoke/big_smoke_8,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,particle/smoke/big_smoke_9,review,Needs dedicated drawing or model verification
+createpropulsion,1.1.5,particle/plasma/plasma1,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plasma/plasma10,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plasma/plasma2,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plasma/plasma3,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plasma/plasma4,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plasma/plasma5,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plasma/plasma6,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plasma/plasma7,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plasma/plasma8,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plasma/plasma9,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plume/plume1,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plume/plume1_e,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plume/plume2,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plume/plume2_e,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plume/plume3,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plume/plume3_e,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plume/plume4,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plume/plume4_e,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plume/plume5,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plume/plume5_e,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plume/plume6,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/plume/plume6_e,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/smoke/big_smoke_10,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/smoke/big_smoke_11,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/smoke/big_smoke_2,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/smoke/big_smoke_3,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/smoke/big_smoke_4,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/smoke/big_smoke_5,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/smoke/big_smoke_6,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/smoke/big_smoke_7,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/smoke/big_smoke_8,review,Check particle transparency and timing
+createpropulsion,1.1.5,particle/smoke/big_smoke_9,review,Check particle transparency and timing
 dashpanels,2.1,block/big_red_button,illustrated,
 dashpanels,2.1,block/cable,illustrated,
 dashpanels,2.1,block/ceiling_control_panel,illustrated,
 dashpanels,2.1,block/ceiling_nostromo,illustrated,
-dashpanels,2.1,block/ceiling_nostromo_tint,review,Needs dedicated drawing or model verification
+dashpanels,2.1,block/ceiling_nostromo_tint,review,Check shader or layer alignment and tint
 dashpanels,2.1,block/control_lever,illustrated,
 dashpanels,2.1,block/control_link,illustrated,
 dashpanels,2.1,block/control_panel,illustrated,
@@ -515,7 +515,7 @@ dashpanels,2.1,block/metal,illustrated,
 dashpanels,2.1,block/momentary_switch,illustrated,
 dashpanels,2.1,block/navball,illustrated,
 dashpanels,2.1,block/nostromo,illustrated,
-dashpanels,2.1,block/nostromo_tint,review,Needs dedicated drawing or model verification
+dashpanels,2.1,block/nostromo_tint,review,Check shader or layer alignment and tint
 dashpanels,2.1,block/panel,illustrated,
 dashpanels,2.1,block/push_button,illustrated,
 dashpanels,2.1,block/seven_segment,review,Needs dedicated drawing or model verification
@@ -525,35 +525,35 @@ dashpanels,2.1,block/switch,illustrated,
 dashpanels,2.1,block/wall_control_panel,illustrated,
 dashpanels,2.1,block/wall_control_panel_kipti,illustrated,
 dashpanels,2.1,block/wall_nostromo,illustrated,
-dashpanels,2.1,gui/container/blah,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/container/control_link,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/container/panel,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/container/stripped_cable_config,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/fancy_tab_section/dashpanels,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/hud/module_highlight,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/hud/module_indicator,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/module_config/module_config,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/paint_brush/paint_brush,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/paint_brush/paint_wheel,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/container/panel/backdrop,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/container/panel/exit,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/container/panel/exit_highlighted,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/container/panel/module_outline,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/container/panel/save,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/container/panel/save_highlighted,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/container/panel/write_name,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/container/panel/write_name_highlighted,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/icons/key_background,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/icons/mouse_left,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/icons/mouse_middle,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/icons/mouse_right,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/module/control_lever,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/module/joystick/crosshair,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/module/joystick/deadzone,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/module/joystick/indicator,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/module/knob,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/sprites/tooltip/background,review,Needs dedicated drawing or model verification
-dashpanels,2.1,gui/wiki/sprites,review,Needs dedicated drawing or model verification
+dashpanels,2.1,gui/container/blah,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/container/control_link,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/container/panel,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/container/stripped_cable_config,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/fancy_tab_section/dashpanels,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/hud/module_highlight,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/hud/module_indicator,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/module_config/module_config,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/paint_brush/paint_brush,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/paint_brush/paint_wheel,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/container/panel/backdrop,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/container/panel/exit,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/container/panel/exit_highlighted,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/container/panel/module_outline,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/container/panel/save,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/container/panel/save_highlighted,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/container/panel/write_name,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/container/panel/write_name_highlighted,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/icons/key_background,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/icons/mouse_left,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/icons/mouse_middle,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/icons/mouse_right,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/module/control_lever,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/module/joystick/crosshair,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/module/joystick/deadzone,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/module/joystick/indicator,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/module/knob,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/tooltip/background,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/wiki/sprites,review,Check interface layout and sprite bounds
 dashpanels,2.1,item/cable_stripper,illustrated,
 dashpanels,2.1,item/key,illustrated,
 dashpanels,2.1,item/paint_brush,illustrated,
@@ -568,27 +568,27 @@ let_it_walk,1.0.0,block/control_desk,illustrated,
 let_it_walk,1.0.0,block/cord_anchor,illustrated,
 let_it_walk,1.0.0,block/cord_connector,illustrated,
 let_it_walk,1.0.0,block/klaxium_casing,illustrated,
-let_it_walk,1.0.0,block/klaxium_casing_connected,review,Needs dedicated drawing or model verification
+let_it_walk,1.0.0,block/klaxium_casing_connected,review,Check connected tile layout and joins
 let_it_walk,1.0.0,block/redstone_plunger,illustrated,
 let_it_walk,1.0.0,block/redstone_plunger_activated,illustrated,
 let_it_walk,1.0.0,block/reinforced_spruce_log,illustrated,
 let_it_walk,1.0.0,block/signal_lever,illustrated,
-let_it_walk,1.0.0,block/walker/attach,review,Needs dedicated drawing or model verification
-let_it_walk,1.0.0,block/walker/claw_foot,review,Needs dedicated drawing or model verification
-let_it_walk,1.0.0,block/walker/claw_foot_multi3,review,Needs dedicated drawing or model verification
-let_it_walk,1.0.0,block/walker/claw_foot_multiblock,review,Needs dedicated drawing or model verification
-let_it_walk,1.0.0,block/walker/engine,review,Needs dedicated drawing or model verification
-let_it_walk,1.0.0,block/walker/hinge,review,Needs dedicated drawing or model verification
-let_it_walk,1.0.0,block/walker/jet_foot,review,Needs dedicated drawing or model verification
-let_it_walk,1.0.0,block/walker/leg_joint,review,Needs dedicated drawing or model verification
-let_it_walk,1.0.0,block/walker/spiked_foot,review,Needs dedicated drawing or model verification
-let_it_walk,1.0.0,gui/limb_icons,review,Needs dedicated drawing or model verification
-let_it_walk,1.0.0,gui/pilot_controls,review,Needs dedicated drawing or model verification
-let_it_walk,1.0.0,gui/sprites/hud/updated_hud_base,review,Needs dedicated drawing or model verification
-let_it_walk,1.0.0,gui/sprites/hud/updated_hud_empty,review,Needs dedicated drawing or model verification
-let_it_walk,1.0.0,gui/sprites/hud/updated_hud_full,review,Needs dedicated drawing or model verification
-let_it_walk,1.0.0,gui/sprites/hud/updated_hud_lava,review,Needs dedicated drawing or model verification
-let_it_walk,1.0.0,gui/tab_section,review,Needs dedicated drawing or model verification
+let_it_walk,1.0.0,block/walker/attach,review,Check mapped mesh UVs
+let_it_walk,1.0.0,block/walker/claw_foot,review,Check mapped mesh UVs
+let_it_walk,1.0.0,block/walker/claw_foot_multi3,review,Check mapped mesh UVs
+let_it_walk,1.0.0,block/walker/claw_foot_multiblock,review,Check mapped mesh UVs
+let_it_walk,1.0.0,block/walker/engine,review,Check mapped mesh UVs
+let_it_walk,1.0.0,block/walker/hinge,review,Check mapped mesh UVs
+let_it_walk,1.0.0,block/walker/jet_foot,review,Check mapped mesh UVs
+let_it_walk,1.0.0,block/walker/leg_joint,review,Check mapped mesh UVs
+let_it_walk,1.0.0,block/walker/spiked_foot,review,Check mapped mesh UVs
+let_it_walk,1.0.0,gui/limb_icons,review,Check interface layout and sprite bounds
+let_it_walk,1.0.0,gui/pilot_controls,review,Check interface layout and sprite bounds
+let_it_walk,1.0.0,gui/sprites/hud/updated_hud_base,review,Check interface layout and sprite bounds
+let_it_walk,1.0.0,gui/sprites/hud/updated_hud_empty,review,Check interface layout and sprite bounds
+let_it_walk,1.0.0,gui/sprites/hud/updated_hud_full,review,Check interface layout and sprite bounds
+let_it_walk,1.0.0,gui/sprites/hud/updated_hud_lava,review,Check interface layout and sprite bounds
+let_it_walk,1.0.0,gui/tab_section,review,Check interface layout and sprite bounds
 let_it_walk,1.0.0,item/amethyst_kammerton,illustrated,
 let_it_walk,1.0.0,item/amethyst_link,illustrated,
 let_it_walk,1.0.0,item/articulation_unit,illustrated,

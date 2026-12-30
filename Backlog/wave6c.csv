@@ -46,7 +46,7 @@ justdirethings,1.5.7,block/experienceholder,illustrated,
 justdirethings,1.5.7,block/experienceholder_animation,review,Check aspect and frame timing
 justdirethings,1.5.7,block/ferricore_block,illustrated,
 justdirethings,1.5.7,block/fluid_flowing,review,Check aspect and frame timing
-justdirethings,1.5.7,block/fluid_overlay,review,Needs dedicated drawing or model verification
+justdirethings,1.5.7,block/fluid_overlay,review,Check shader or layer alignment and tint
 justdirethings,1.5.7,block/fluid_source,review,Check aspect and frame timing
 justdirethings,1.5.7,block/fluidcollectort1_bottom,illustrated,
 justdirethings,1.5.7,block/fluidcollectort1_side,illustrated,
@@ -105,7 +105,7 @@ justdirethings,1.5.7,block/paradoxmachine_bottom,illustrated,
 justdirethings,1.5.7,block/paradoxmachine_side,illustrated,
 justdirethings,1.5.7,block/paradoxmachine_top,illustrated,
 justdirethings,1.5.7,block/playeraccessor,illustrated,
-justdirethings,1.5.7,block/portal_shader,review,Needs dedicated drawing or model verification
+justdirethings,1.5.7,block/portal_shader,review,Check shader or layer alignment and tint
 justdirethings,1.5.7,block/raw_blazegold_ore,illustrated,
 justdirethings,1.5.7,block/raw_celestigem_ore,illustrated,
 justdirethings,1.5.7,block/raw_coal_t1_ore,illustrated,
@@ -129,133 +129,133 @@ justdirethings,1.5.7,block/time_crystal_cluster,illustrated,
 justdirethings,1.5.7,block/time_crystal_cluster_large,illustrated,
 justdirethings,1.5.7,block/time_crystal_cluster_medium,illustrated,
 justdirethings,1.5.7,block/time_crystal_cluster_small,illustrated,
-justdirethings,1.5.7,entity/portal_projectile,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,entity/vortex1,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/blockbreakert1,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/active,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/add,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/airburst,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/allowlistfalse,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/allowlisttrue,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/area,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/blank,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/blankbutton,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/cauterizewounds,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/click-hold,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/click-left,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/click-right,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/click-sneak,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/deathprotection,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/debuffremover,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/decoy,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/direction-down,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/direction-east,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/direction-none,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/direction-north,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/direction-south,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/direction-up,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/direction-west,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/dropteleport,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/earthquake,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/eclipsegate,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/elytra,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/entity-all,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/entity-none,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/epicarrow,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/equals,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/extinguish,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/filter-air,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/filter-block,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/filter-item,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/flight,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/glowing,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/greaterthan,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/groundstomp,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/hammer3,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/hammer5,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/hammer7,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/homing,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/ignore,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/inactive,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/instabreak,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/inv-armor,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/inv-normal,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/inv-offhand,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/invulnerability,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/item,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/jumpboost,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/lavaimmunity,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/lavarepair,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/lawnmower,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/leafbreaker,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/lessthan,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/lingering,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/matchnbttrue,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/mindfog,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/mobscanner,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/negatefalldamage,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/nightvision,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/noai,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/notreequireequipped,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/oreminer,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/orescanner,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/orexray,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/passivemob,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/passivemob-adult,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/passivemob-child,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/phase,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/player,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/polymorph_random,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/polymorph_target,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/positionswap,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/potionarrow,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/pullfluids,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/pullitems,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/pushfluids,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/redstonehigh,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/redstoneignore,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/redstonelow,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/redstonepulse,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/remove,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/requireequipped,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/runspeed,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/senditems,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/showfakeplayer,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/skysweeper,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/smelter,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/smoker,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/splash,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/stepheight,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/stupefy,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/swapitems,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/swimspeed,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/target-both,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/timeprotection,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/treefeller,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/voidshift,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/walkspeed,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/buttons/waterbreathing,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/fluidbar,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/fuelcanister,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/itemcollector,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/justinv,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/justslot,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/overlay/cauterizewounds,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/overlay/deathprotection,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/overlay/debuffremover,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/overlay/decoy,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/overlay/earthquake,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/overlay/epicarrow,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/overlay/extinguish,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/overlay/groundstomp,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/overlay/invulnerability,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/overlay/noai,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/overlay/stupefy,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/paradoxbar,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/pocketgenerator,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/powerbar,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/settings,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,gui/sprites/background,review,Needs dedicated drawing or model verification
+justdirethings,1.5.7,entity/portal_projectile,review,Check mapped mesh UVs
+justdirethings,1.5.7,entity/vortex1,review,Check mapped mesh UVs
+justdirethings,1.5.7,gui/blockbreakert1,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/active,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/add,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/airburst,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/allowlistfalse,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/allowlisttrue,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/area,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/blank,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/blankbutton,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/cauterizewounds,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/click-hold,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/click-left,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/click-right,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/click-sneak,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/deathprotection,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/debuffremover,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/decoy,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/direction-down,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/direction-east,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/direction-none,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/direction-north,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/direction-south,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/direction-up,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/direction-west,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/dropteleport,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/earthquake,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/eclipsegate,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/elytra,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/entity-all,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/entity-none,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/epicarrow,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/equals,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/extinguish,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/filter-air,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/filter-block,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/filter-item,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/flight,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/glowing,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/greaterthan,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/groundstomp,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/hammer3,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/hammer5,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/hammer7,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/homing,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/ignore,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/inactive,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/instabreak,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/inv-armor,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/inv-normal,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/inv-offhand,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/invulnerability,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/item,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/jumpboost,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/lavaimmunity,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/lavarepair,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/lawnmower,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/leafbreaker,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/lessthan,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/lingering,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/matchnbttrue,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/mindfog,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/mobscanner,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/negatefalldamage,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/nightvision,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/noai,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/notreequireequipped,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/oreminer,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/orescanner,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/orexray,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/passivemob,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/passivemob-adult,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/passivemob-child,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/phase,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/player,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/polymorph_random,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/polymorph_target,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/positionswap,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/potionarrow,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/pullfluids,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/pullitems,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/pushfluids,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/redstonehigh,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/redstoneignore,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/redstonelow,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/redstonepulse,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/remove,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/requireequipped,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/runspeed,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/senditems,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/showfakeplayer,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/skysweeper,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/smelter,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/smoker,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/splash,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/stepheight,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/stupefy,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/swapitems,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/swimspeed,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/target-both,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/timeprotection,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/treefeller,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/voidshift,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/walkspeed,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/buttons/waterbreathing,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/fluidbar,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/fuelcanister,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/itemcollector,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/justinv,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/justslot,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/overlay/cauterizewounds,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/overlay/deathprotection,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/overlay/debuffremover,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/overlay/decoy,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/overlay/earthquake,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/overlay/epicarrow,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/overlay/extinguish,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/overlay/groundstomp,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/overlay/invulnerability,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/overlay/noai,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/overlay/stupefy,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/paradoxbar,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/pocketgenerator,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/powerbar,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/settings,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/sprites/background,review,Check interface layout and sprite bounds
 justdirethings,1.5.7,item/abilityupgrades/blank,illustrated,
 justdirethings,1.5.7,item/abilityupgrades/cauterizewounds,illustrated,
 justdirethings,1.5.7,item/abilityupgrades/deathprotection,illustrated,
@@ -450,23 +450,23 @@ justdirethings,1.5.7,misc/goorender6,review,Needs dedicated drawing or model ver
 justdirethings,1.5.7,misc/goorender7,review,Needs dedicated drawing or model verification
 justdirethings,1.5.7,misc/goorender8,review,Needs dedicated drawing or model verification
 justdirethings,1.5.7,misc/goorender9,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,models/armor/blazegold_layer_1,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,models/armor/blazegold_layer_2,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,models/armor/celestigem_layer_1,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,models/armor/celestigem_layer_2,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,models/armor/eclipsealloy_layer_1,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,models/armor/eclipsealloy_layer_2,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,models/armor/ferricore_layer_1,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,models/armor/ferricore_layer_2,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,particle/glitter_0,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,particle/glitter_1,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,particle/glitter_2,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,particle/glitter_3,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,particle/glitter_4,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,particle/glitter_5,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,particle/glitter_6,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,particle/glitter_7,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,particle/glow,review,Needs dedicated drawing or model verification
+justdirethings,1.5.7,models/armor/blazegold_layer_1,review,Check mapped mesh UVs
+justdirethings,1.5.7,models/armor/blazegold_layer_2,review,Check mapped mesh UVs
+justdirethings,1.5.7,models/armor/celestigem_layer_1,review,Check mapped mesh UVs
+justdirethings,1.5.7,models/armor/celestigem_layer_2,review,Check mapped mesh UVs
+justdirethings,1.5.7,models/armor/eclipsealloy_layer_1,review,Check mapped mesh UVs
+justdirethings,1.5.7,models/armor/eclipsealloy_layer_2,review,Check mapped mesh UVs
+justdirethings,1.5.7,models/armor/ferricore_layer_1,review,Check mapped mesh UVs
+justdirethings,1.5.7,models/armor/ferricore_layer_2,review,Check mapped mesh UVs
+justdirethings,1.5.7,particle/glitter_0,review,Check particle transparency and timing
+justdirethings,1.5.7,particle/glitter_1,review,Check particle transparency and timing
+justdirethings,1.5.7,particle/glitter_2,review,Check particle transparency and timing
+justdirethings,1.5.7,particle/glitter_3,review,Check particle transparency and timing
+justdirethings,1.5.7,particle/glitter_4,review,Check particle transparency and timing
+justdirethings,1.5.7,particle/glitter_5,review,Check particle transparency and timing
+justdirethings,1.5.7,particle/glitter_6,review,Check particle transparency and timing
+justdirethings,1.5.7,particle/glitter_7,review,Check particle transparency and timing
+justdirethings,1.5.7,particle/glow,review,Check particle transparency and timing
 xycraft_machines,0.7.53,block/adapter,illustrated,
 xycraft_machines,0.7.53,block/balloon,illustrated,
 xycraft_machines,0.7.53,block/basic_machine,illustrated,
@@ -485,44 +485,44 @@ xycraft_machines,0.7.53,block/collector_buffered,illustrated,
 xycraft_machines,0.7.53,block/collector_on,review,Check aspect and frame timing
 xycraft_machines,0.7.53,block/collector_redstone,illustrated,
 xycraft_machines,0.7.53,block/compressed_cobblestone,illustrated,
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_decuple,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_decuple_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_double,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_double_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_duodecuple,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_duodecuple_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_hextuple,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_hextuple_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_nonuple,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_nonuple_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_octuple,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_octuple_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quadruple,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quadruple_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quattuordecuple,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quattuordecuple_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quindecuple,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quindecuple_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quintuple,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quintuple_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_septuple,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_septuple_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_tredecuple,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_tredecuple_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_triple,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_triple_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_undecuple,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_undecuple_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/fluid_void,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/fluid_void_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/machine_base,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/machine_base_old,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/machine_base_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/machine_base_single_old,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/machine_infused,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/connected/machine_infused_single,review,Needs dedicated drawing or model verification
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_decuple,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_decuple_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_double,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_double_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_duodecuple,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_duodecuple_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_hextuple,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_hextuple_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_nonuple,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_nonuple_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_octuple,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_octuple_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quadruple,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quadruple_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quattuordecuple,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quattuordecuple_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quindecuple,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quindecuple_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quintuple,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quintuple_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_septuple,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_septuple_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_tredecuple,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_tredecuple_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_triple,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_triple_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_undecuple,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_undecuple_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/fluid_void,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/fluid_void_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/machine_base,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/machine_base_old,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/machine_base_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/machine_base_single_old,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/machine_infused,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/machine_infused_single,review,Check connected tile layout and joins
 xycraft_machines,0.7.53,block/energy_pipe,illustrated,
 xycraft_machines,0.7.53,block/energy_pipe_alt,illustrated,
 xycraft_machines,0.7.53,block/energy_pipe_encased,illustrated,
@@ -532,13 +532,13 @@ xycraft_machines,0.7.53,block/engineering_table_bottom,illustrated,
 xycraft_machines,0.7.53,block/engineering_table_side,illustrated,
 xycraft_machines,0.7.53,block/engineering_table_top,illustrated,
 xycraft_machines,0.7.53,block/extractor,illustrated,
-xycraft_machines,0.7.53,block/extractor/base,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/extractor/inner_tube,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/extractor/io,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/extractor/legs,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/extractor/mount,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/extractor/ring,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/extractor/tube,review,Needs dedicated drawing or model verification
+xycraft_machines,0.7.53,block/extractor/base,review,Check mapped mesh UVs
+xycraft_machines,0.7.53,block/extractor/inner_tube,review,Check mapped mesh UVs
+xycraft_machines,0.7.53,block/extractor/io,review,Check mapped mesh UVs
+xycraft_machines,0.7.53,block/extractor/legs,review,Check mapped mesh UVs
+xycraft_machines,0.7.53,block/extractor/mount,review,Check mapped mesh UVs
+xycraft_machines,0.7.53,block/extractor/ring,review,Check mapped mesh UVs
+xycraft_machines,0.7.53,block/extractor/tube,review,Check mapped mesh UVs
 xycraft_machines,0.7.53,block/extractor_base,illustrated,
 xycraft_machines,0.7.53,block/extractor_invalid,illustrated,
 xycraft_machines,0.7.53,block/extractor_rings,review,Check aspect and frame timing
@@ -550,68 +550,68 @@ xycraft_machines,0.7.53,block/fluid_adapter,illustrated,
 xycraft_machines,0.7.53,block/fluid_pipe,illustrated,
 xycraft_machines,0.7.53,block/fluid_pipe_alt,illustrated,
 xycraft_machines,0.7.53,block/fluid_pipe_solid,illustrated,
-xycraft_machines,0.7.53,block/fluids/batter,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/batter_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/bio_fuel,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/bio_fuel_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/cooking_oil,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/cooking_oil_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/coolant,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/coolant_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/crude_oil,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/crude_oil_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/cryo_coolant,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/cryo_coolant_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/fuel,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/fuel_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/heavy_oil_residue,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/heavy_oil_residue_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/liquid_dye,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/liquid_dye_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/liquid_nitrogen,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/liquid_nitrogen_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/nitrogen,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/nitrogen_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/ore_slurry,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/ore_slurry_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0000,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0001,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0002,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0003,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0004,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0005,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0006,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0007,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0008,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0009,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0010,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0011,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0012,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0013,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0014,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0015,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0016,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0017,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0018,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0019,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0020,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0021,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0022,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0023,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/resin,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/resin_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/salt_water,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/salt_water_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/shaken_milk,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/shaken_milk_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/steam,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/steam_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/sulfuric_acid,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/sulfuric_acid_flowing,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/super_heated_ore,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,block/fluids/super_heated_ore_flowing,review,Needs dedicated drawing or model verification
+xycraft_machines,0.7.53,block/fluids/batter,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/batter_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/bio_fuel,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/bio_fuel_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/cooking_oil,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/cooking_oil_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/coolant,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/coolant_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/crude_oil,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/crude_oil_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/cryo_coolant,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/cryo_coolant_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/fuel,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/fuel_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/heavy_oil_residue,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/heavy_oil_residue_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/liquid_dye,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/liquid_dye_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/liquid_nitrogen,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/liquid_nitrogen_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/nitrogen,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/nitrogen_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/ore_slurry,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/ore_slurry_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0000,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0001,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0002,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0003,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0004,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0005,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0006,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0007,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0008,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0009,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0010,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0011,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0012,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0013,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0014,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0015,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0016,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0017,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0018,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0019,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0020,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0021,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0022,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0023,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/resin,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/resin_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/salt_water,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/salt_water_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/shaken_milk,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/shaken_milk_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/steam,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/steam_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/sulfuric_acid,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/sulfuric_acid_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/super_heated_ore,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/super_heated_ore_flowing,review,Check fluid frames and tint
 xycraft_machines,0.7.53,block/gas_pipe_io,illustrated,
 xycraft_machines,0.7.53,block/hardened_gravel,illustrated,
 xycraft_machines,0.7.53,block/hardened_red_sand,illustrated,
@@ -637,7 +637,7 @@ xycraft_machines,0.7.53,block/item_io,illustrated,
 xycraft_machines,0.7.53,block/item_io_port,illustrated,
 xycraft_machines,0.7.53,block/item_pipe,illustrated,
 xycraft_machines,0.7.53,block/item_pipe_alt,illustrated,
-xycraft_machines,0.7.53,block/item_pipe_color_mask,review,Needs dedicated drawing or model verification
+xycraft_machines,0.7.53,block/item_pipe_color_mask,review,Check shader or layer alignment and tint
 xycraft_machines,0.7.53,block/item_pipe_colored,illustrated,
 xycraft_machines,0.7.53,block/item_pipe_colored_alt,illustrated,
 xycraft_machines,0.7.53,block/item_pipe_io,illustrated,
@@ -669,17 +669,17 @@ xycraft_machines,0.7.53,block/valve_side,illustrated,
 xycraft_machines,0.7.53,block/water_block_side,illustrated,
 xycraft_machines,0.7.53,block/xynergy_core,illustrated,
 xycraft_machines,0.7.53,block/xynergy_core_item,illustrated,
-xycraft_machines,0.7.53,gui/icons/arrow_full,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,gui/icons/arrow_glow,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,gui/icons/arrow_outline,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,gui/icons/bucket,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,gui/icons/buffer_flat,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,gui/icons/buffer_flat_single,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,gui/icons/buffer_parallel_far,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,gui/icons/buffer_parallel_near,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,gui/icons/buffer_square,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,gui/icons/generic_cube,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,gui/icons/liquid,review,Needs dedicated drawing or model verification
+xycraft_machines,0.7.53,gui/icons/arrow_full,review,Check interface layout and sprite bounds
+xycraft_machines,0.7.53,gui/icons/arrow_glow,review,Check interface layout and sprite bounds
+xycraft_machines,0.7.53,gui/icons/arrow_outline,review,Check interface layout and sprite bounds
+xycraft_machines,0.7.53,gui/icons/bucket,review,Check interface layout and sprite bounds
+xycraft_machines,0.7.53,gui/icons/buffer_flat,review,Check interface layout and sprite bounds
+xycraft_machines,0.7.53,gui/icons/buffer_flat_single,review,Check interface layout and sprite bounds
+xycraft_machines,0.7.53,gui/icons/buffer_parallel_far,review,Check interface layout and sprite bounds
+xycraft_machines,0.7.53,gui/icons/buffer_parallel_near,review,Check interface layout and sprite bounds
+xycraft_machines,0.7.53,gui/icons/buffer_square,review,Check interface layout and sprite bounds
+xycraft_machines,0.7.53,gui/icons/generic_cube,review,Check interface layout and sprite bounds
+xycraft_machines,0.7.53,gui/icons/liquid,review,Check interface layout and sprite bounds
 xycraft_machines,0.7.53,item/aluminum_sheet,illustrated,
 xycraft_machines,0.7.53,item/aluminum_wrench,illustrated,
 xycraft_machines,0.7.53,item/armor/hover_pack,illustrated,
@@ -699,7 +699,7 @@ xycraft_machines,0.7.53,item/durable_cell,illustrated,
 xycraft_machines,0.7.53,item/dye_palette,illustrated,
 xycraft_machines,0.7.53,item/flare_rod,illustrated,
 xycraft_machines,0.7.53,item/foil,illustrated,
-xycraft_machines,0.7.53,item/foil_mask,review,Needs dedicated drawing or model verification
+xycraft_machines,0.7.53,item/foil_mask,review,Check shader or layer alignment and tint
 xycraft_machines,0.7.53,item/gold_sheet,illustrated,
 xycraft_machines,0.7.53,item/incomplete_processor,illustrated,
 xycraft_machines,0.7.53,item/iron_sheet,illustrated,
@@ -712,12 +712,12 @@ xycraft_machines,0.7.53,item/upgrade_base,illustrated,
 xycraft_machines,0.7.53,item/upgrade_legendary,illustrated,
 xycraft_machines,0.7.53,item/upgrade_mythic,illustrated,
 xycraft_machines,0.7.53,item/upgrade_specialization,illustrated,
-xycraft_machines,0.7.53,models/armor/test,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,models/armor/test2,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,particles/soft,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,shaders/finite_laserr,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,shaders/laser_large,review,Needs dedicated drawing or model verification
-xycraft_machines,0.7.53,shaders/laser_noise,review,Needs dedicated drawing or model verification
+xycraft_machines,0.7.53,models/armor/test,review,Check mapped mesh UVs
+xycraft_machines,0.7.53,models/armor/test2,review,Check mapped mesh UVs
+xycraft_machines,0.7.53,particles/soft,review,Check particle transparency and timing
+xycraft_machines,0.7.53,shaders/finite_laserr,review,Check shader or layer alignment and tint
+xycraft_machines,0.7.53,shaders/laser_large,review,Check shader or layer alignment and tint
+xycraft_machines,0.7.53,shaders/laser_noise,review,Check shader or layer alignment and tint
 xycraft_override,0.7.53,block/bricks,illustrated,
 xycraft_override,0.7.53,block/chiseled_deepslate,illustrated,
 xycraft_override,0.7.53,block/chiseled_nether_bricks,illustrated,
@@ -730,56 +730,56 @@ xycraft_override,0.7.53,block/chiseled_tuff_bricks,illustrated,
 xycraft_override,0.7.53,block/chiseled_tuff_top,illustrated,
 xycraft_override,0.7.53,block/chiseled_wood_pillar_side,illustrated,
 xycraft_override,0.7.53,block/chiseled_wood_pillar_top,illustrated,
-xycraft_override,0.7.53,block/connected/black_stained_glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/black_stained_glass_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/blue_stained_glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/blue_stained_glass_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/brown_stained_glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/brown_stained_glass_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/copper_block,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/copper_block_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/cyan_stained_glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/cyan_stained_glass_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/diamond_block,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/diamond_block_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/glass_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/gold_block,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/gold_block_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/gray_stained_glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/gray_stained_glass_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/green_stained_glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/green_stained_glass_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/iron_block,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/iron_block_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/light_blue_stained_glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/light_blue_stained_glass_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/light_gray_stained_glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/light_gray_stained_glass_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/lime_stained_glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/lime_stained_glass_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/magenta_stained_glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/magenta_stained_glass_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/orange_stained_glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/orange_stained_glass_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/oxidized_copper,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/oxidized_copper_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/pink_stained_glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/pink_stained_glass_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/purple_stained_glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/purple_stained_glass_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/red_stained_glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/red_stained_glass_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/redstone_block,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/redstone_block_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/smooth_polished_tuff,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/smooth_polished_tuff_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/smooth_smooth_stone,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/smooth_smooth_stone_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/tinted_glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/tinted_glass_single,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/white_stained_glass,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,block/connected/white_stained_glass_single,review,Needs dedicated drawing or model verification
+xycraft_override,0.7.53,block/connected/black_stained_glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/black_stained_glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/blue_stained_glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/blue_stained_glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/brown_stained_glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/brown_stained_glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/copper_block,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/copper_block_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/cyan_stained_glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/cyan_stained_glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/diamond_block,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/diamond_block_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/gold_block,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/gold_block_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/gray_stained_glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/gray_stained_glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/green_stained_glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/green_stained_glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/iron_block,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/iron_block_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/light_blue_stained_glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/light_blue_stained_glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/light_gray_stained_glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/light_gray_stained_glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/lime_stained_glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/lime_stained_glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/magenta_stained_glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/magenta_stained_glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/orange_stained_glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/orange_stained_glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/oxidized_copper,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/oxidized_copper_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/pink_stained_glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/pink_stained_glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/purple_stained_glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/purple_stained_glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/red_stained_glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/red_stained_glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/redstone_block,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/redstone_block_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/smooth_polished_tuff,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/smooth_polished_tuff_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/smooth_smooth_stone,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/smooth_smooth_stone_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/tinted_glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/tinted_glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/white_stained_glass,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/white_stained_glass_single,review,Check connected tile layout and joins
 xycraft_override,0.7.53,block/crying_obsidian,illustrated,
 xycraft_override,0.7.53,block/deepslate_bricks,illustrated,
 xycraft_override,0.7.53,block/deepslate_tiles,illustrated,
@@ -801,7 +801,7 @@ xycraft_override,0.7.53,block/quartz_bricks,illustrated,
 xycraft_override,0.7.53,block/red_nether_bricks,illustrated,
 xycraft_override,0.7.53,block/stone_bricks,illustrated,
 xycraft_override,0.7.53,environment/rain,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,particle/rain,review,Needs dedicated drawing or model verification
+xycraft_override,0.7.53,particle/rain,review,Check particle transparency and timing
 xycraft_world,0.7.53,block/aluminum_bricks,illustrated,
 xycraft_world,0.7.53,block/aluminum_bricks_cloud,illustrated,
 xycraft_world,0.7.53,block/aluminum_ore_deepslate,illustrated,
@@ -812,59 +812,59 @@ xycraft_world,0.7.53,block/aluminum_pillar_top,illustrated,
 xycraft_world,0.7.53,block/aluminum_tiles,illustrated,
 xycraft_world,0.7.53,block/aluminum_tiles_cloud,illustrated,
 xycraft_world,0.7.53,block/aluminum_torch,illustrated,
-xycraft_world,0.7.53,block/connected/aluminum_storage,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/aluminum_storage_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/aluminum_trim,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/aluminum_trim_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/aurey_cloud,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/aurey_cloud_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_dark,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_dark_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_dire,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_dire_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_glowing,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_glowing_clear,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_glowing_clear_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_glowing_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_immortal,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_immortal_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_phantom,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_phantom_dark,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_phantom_dark_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_phantom_glowing,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_phantom_glowing_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_phantom_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_reinforced,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_reinforced_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_rgb,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_rgb_base,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_rgb_frost,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_rgb_frost_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_rgb_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_silicon,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_silicon_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/glass_viewer_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/immortal_aluminum,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/immortal_aluminum_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/immortal_stone,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/immortal_stone_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/iron_plate,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/iron_plate_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/kivi_rajan,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/kivi_rajan_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/kivi_trim,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/kivi_trim_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/kivi_trimmed,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/kivi_trimmed_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/lamp_rgb_glowing,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/lamp_rgb_glowing_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/light,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/light_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/smooth_kivi,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/smooth_kivi_single,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/xychorium_storage,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,block/connected/xychorium_storage_single,review,Needs dedicated drawing or model verification
+xycraft_world,0.7.53,block/connected/aluminum_storage,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/aluminum_storage_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/aluminum_trim,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/aluminum_trim_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/aurey_cloud,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/aurey_cloud_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_dark,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_dark_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_dire,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_dire_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_glowing,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_glowing_clear,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_glowing_clear_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_glowing_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_immortal,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_immortal_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_phantom,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_phantom_dark,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_phantom_dark_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_phantom_glowing,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_phantom_glowing_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_phantom_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_reinforced,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_reinforced_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_rgb,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_rgb_base,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_rgb_frost,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_rgb_frost_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_rgb_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_silicon,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_silicon_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/glass_viewer_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/immortal_aluminum,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/immortal_aluminum_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/immortal_stone,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/immortal_stone_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/iron_plate,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/iron_plate_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/kivi_rajan,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/kivi_rajan_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/kivi_trim,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/kivi_trim_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/kivi_trimmed,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/kivi_trimmed_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/lamp_rgb_glowing,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/lamp_rgb_glowing_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/light,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/light_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/smooth_kivi,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/smooth_kivi_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/xychorium_storage,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/xychorium_storage_single,review,Check connected tile layout and joins
 xycraft_world,0.7.53,block/copper_torch,illustrated,
 xycraft_world,0.7.53,block/geyser_chunks,illustrated,
 xycraft_world,0.7.53,block/geyser_side,illustrated,
@@ -916,5 +916,5 @@ xycraft_world,0.7.53,item/xychorium_gem_dark,illustrated,
 xycraft_world,0.7.53,item/xychorium_gem_green,illustrated,
 xycraft_world,0.7.53,item/xychorium_gem_light,illustrated,
 xycraft_world,0.7.53,item/xychorium_gem_red,illustrated,
-xycraft_world,0.7.53,particle/aluminum_flame,review,Needs dedicated drawing or model verification
-xycraft_world,0.7.53,particle/copper_flame,review,Needs dedicated drawing or model verification
+xycraft_world,0.7.53,particle/aluminum_flame,review,Check particle transparency and timing
+xycraft_world,0.7.53,particle/copper_flame,review,Check particle transparency and timing

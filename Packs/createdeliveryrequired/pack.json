@@ -3,6 +3,6 @@
   "version": "1.0.2",
   "native": {},
   "review": {
-    "models/armor/numismatics_monocle_layer_1": "Needs dedicated drawing or model verification"
+    "models/armor/numismatics_monocle_layer_1": "Check mapped mesh UVs"
   }
 }

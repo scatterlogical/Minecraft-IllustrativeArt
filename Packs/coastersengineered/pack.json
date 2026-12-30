@@ -3,17 +3,17 @@
   "version": "1.1.1",
   "native": {},
   "review": {
-    "particle/linear_motor_field_0": "Needs dedicated drawing or model verification",
-    "particle/linear_motor_field_1": "Needs dedicated drawing or model verification",
-    "particle/linear_motor_field_2": "Needs dedicated drawing or model verification",
-    "particle/linear_motor_field_3": "Needs dedicated drawing or model verification",
-    "particle/linear_motor_field_4": "Needs dedicated drawing or model verification",
-    "particle/splashdown_spray_0": "Needs dedicated drawing or model verification",
-    "particle/splashdown_spray_1": "Needs dedicated drawing or model verification",
-    "particle/splashdown_spray_2": "Needs dedicated drawing or model verification",
-    "particle/splashdown_spray_3": "Needs dedicated drawing or model verification",
-    "particle/splashdown_spray_4": "Needs dedicated drawing or model verification",
-    "block/coaster_casing_connected": "Needs dedicated drawing or model verification",
-    "block/coaster_casing_side_connected": "Needs dedicated drawing or model verification"
+    "particle/linear_motor_field_0": "Check particle transparency and timing",
+    "particle/linear_motor_field_1": "Check particle transparency and timing",
+    "particle/linear_motor_field_2": "Check particle transparency and timing",
+    "particle/linear_motor_field_3": "Check particle transparency and timing",
+    "particle/linear_motor_field_4": "Check particle transparency and timing",
+    "particle/splashdown_spray_0": "Check particle transparency and timing",
+    "particle/splashdown_spray_1": "Check particle transparency and timing",
+    "particle/splashdown_spray_2": "Check particle transparency and timing",
+    "particle/splashdown_spray_3": "Check particle transparency and timing",
+    "particle/splashdown_spray_4": "Check particle transparency and timing",
+    "block/coaster_casing_connected": "Check connected tile layout and joins",
+    "block/coaster_casing_side_connected": "Check connected tile layout and joins"
   }
 }

@@ -22,7 +22,7 @@ coasterfins,0.2.2,block/toutatis_cart_trim,review,Needs dedicated drawing or mod
 coasterfins,0.2.2,block/toutatis_front,review,Needs dedicated drawing or model verification
 coasterfins,0.2.2,block/toutatis_front_detail,review,Needs dedicated drawing or model verification
 coasterfins,0.2.2,block/toutatis_front_trim,review,Needs dedicated drawing or model verification
-coasterfins,0.2.2,gui/station,review,Needs dedicated drawing or model verification
+coasterfins,0.2.2,gui/station,review,Check interface layout and sprite bounds
 coasterfins,0.2.2,item/cart_painter,illustrated,
 coasterfins,0.2.2,item/cart_support_tool,illustrated,
 coasterfins,0.2.2,item/current_buoyancy,illustrated,
@@ -41,14 +41,14 @@ coasterfins,0.2.2,item/lift_path,illustrated,
 coasterfins,0.2.2,item/restraint_selector,illustrated,
 coasterfins,0.2.2,item/track_override,illustrated,
 coasterfins,0.2.2,item/track_smoother,illustrated,
-coasterfins,0.2.2,particle/water_drop_0,review,Needs dedicated drawing or model verification
-coasterfins,0.2.2,particle/water_drop_1,review,Needs dedicated drawing or model verification
-coasterfins,0.2.2,particle/water_drop_2,review,Needs dedicated drawing or model verification
-coasterfins,0.2.2,particle/water_drop_3,review,Needs dedicated drawing or model verification
+coasterfins,0.2.2,particle/water_drop_0,review,Check particle transparency and timing
+coasterfins,0.2.2,particle/water_drop_1,review,Check particle transparency and timing
+coasterfins,0.2.2,particle/water_drop_2,review,Check particle transparency and timing
+coasterfins,0.2.2,particle/water_drop_3,review,Check particle transparency and timing
 coastersengineered,1.1.1,block/coaster_casing,illustrated,
-coastersengineered,1.1.1,block/coaster_casing_connected,review,Needs dedicated drawing or model verification
+coastersengineered,1.1.1,block/coaster_casing_connected,review,Check connected tile layout and joins
 coastersengineered,1.1.1,block/coaster_casing_side,illustrated,
-coastersengineered,1.1.1,block/coaster_casing_side_connected,review,Needs dedicated drawing or model verification
+coastersengineered,1.1.1,block/coaster_casing_side_connected,review,Check connected tile layout and joins
 coastersengineered,1.1.1,block/coaster_observer,illustrated,
 coastersengineered,1.1.1,block/coaster_observer_bottom,illustrated,
 coastersengineered,1.1.1,block/coaster_observer_marker,illustrated,
@@ -66,16 +66,16 @@ coastersengineered,1.1.1,block/linear_motor_fin,illustrated,
 coastersengineered,1.1.1,block/linear_motor_fin_powered,illustrated,
 coastersengineered,1.1.1,block/splashdown_scoop,illustrated,
 coastersengineered,1.1.1,item/linear_motor,illustrated,
-coastersengineered,1.1.1,particle/linear_motor_field_0,review,Needs dedicated drawing or model verification
-coastersengineered,1.1.1,particle/linear_motor_field_1,review,Needs dedicated drawing or model verification
-coastersengineered,1.1.1,particle/linear_motor_field_2,review,Needs dedicated drawing or model verification
-coastersengineered,1.1.1,particle/linear_motor_field_3,review,Needs dedicated drawing or model verification
-coastersengineered,1.1.1,particle/linear_motor_field_4,review,Needs dedicated drawing or model verification
-coastersengineered,1.1.1,particle/splashdown_spray_0,review,Needs dedicated drawing or model verification
-coastersengineered,1.1.1,particle/splashdown_spray_1,review,Needs dedicated drawing or model verification
-coastersengineered,1.1.1,particle/splashdown_spray_2,review,Needs dedicated drawing or model verification
-coastersengineered,1.1.1,particle/splashdown_spray_3,review,Needs dedicated drawing or model verification
-coastersengineered,1.1.1,particle/splashdown_spray_4,review,Needs dedicated drawing or model verification
+coastersengineered,1.1.1,particle/linear_motor_field_0,review,Check particle transparency and timing
+coastersengineered,1.1.1,particle/linear_motor_field_1,review,Check particle transparency and timing
+coastersengineered,1.1.1,particle/linear_motor_field_2,review,Check particle transparency and timing
+coastersengineered,1.1.1,particle/linear_motor_field_3,review,Check particle transparency and timing
+coastersengineered,1.1.1,particle/linear_motor_field_4,review,Check particle transparency and timing
+coastersengineered,1.1.1,particle/splashdown_spray_0,review,Check particle transparency and timing
+coastersengineered,1.1.1,particle/splashdown_spray_1,review,Check particle transparency and timing
+coastersengineered,1.1.1,particle/splashdown_spray_2,review,Check particle transparency and timing
+coastersengineered,1.1.1,particle/splashdown_spray_3,review,Check particle transparency and timing
+coastersengineered,1.1.1,particle/splashdown_spray_4,review,Check particle transparency and timing
 simulated,1.3.2,block/absorber/absorber,illustrated,
 simulated,1.3.2,block/absorber/absorber_base,illustrated,
 simulated,1.3.2,block/absorber/absorber_base_powered,illustrated,
@@ -191,7 +191,7 @@ simulated,1.3.2,block/portable_engine/brown,illustrated,
 simulated,1.3.2,block/portable_engine/cyan,illustrated,
 simulated,1.3.2,block/portable_engine/gray,illustrated,
 simulated,1.3.2,block/portable_engine/green,illustrated,
-simulated,1.3.2,block/portable_engine/heated_overlay,review,Needs dedicated drawing or model verification
+simulated,1.3.2,block/portable_engine/heated_overlay,review,Check shader or layer alignment and tint
 simulated,1.3.2,block/portable_engine/light_blue,illustrated,
 simulated,1.3.2,block/portable_engine/light_gray,illustrated,
 simulated,1.3.2,block/portable_engine/lime,illustrated,
@@ -200,7 +200,7 @@ simulated,1.3.2,block/portable_engine/orange,illustrated,
 simulated,1.3.2,block/portable_engine/pink,illustrated,
 simulated,1.3.2,block/portable_engine/purple,illustrated,
 simulated,1.3.2,block/portable_engine/red,illustrated,
-simulated,1.3.2,block/portable_engine/superheated_overlay,review,Needs dedicated drawing or model verification
+simulated,1.3.2,block/portable_engine/superheated_overlay,review,Check shader or layer alignment and tint
 simulated,1.3.2,block/portable_engine/white,illustrated,
 simulated,1.3.2,block/portable_engine/yellow,illustrated,
 simulated,1.3.2,block/redstone_accumulator/block,illustrated,
@@ -252,34 +252,34 @@ simulated,1.3.2,block/torsion_spring,illustrated,
 simulated,1.3.2,block/torsion_spring_inside,illustrated,
 simulated,1.3.2,block/velocity_sensor/fan_blades,illustrated,
 simulated,1.3.2,block/velocity_sensor/velocity_sensor,illustrated,
-simulated,1.3.2,effects/cracks,review,Needs dedicated drawing or model verification
-simulated,1.3.2,effects/diagram_palette,review,Needs dedicated drawing or model verification
-simulated,1.3.2,effects/dither,review,Needs dedicated drawing or model verification
-simulated,1.3.2,effects/fire_palette,review,Needs dedicated drawing or model verification
-simulated,1.3.2,entity/diagram_large,review,Needs dedicated drawing or model verification
-simulated,1.3.2,entity/diagram_medium,review,Needs dedicated drawing or model verification
-simulated,1.3.2,entity/diagram_small,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/advancement,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/altitude_sensor,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/assembler,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/banner/aeronautics,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/banner/high_seas,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/banner/offroad,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/banner/simulated_,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/diagram,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/easter_egg_greeble,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/icons,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/linked_remote,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/linked_typewriter/linked_typewriter,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/linked_typewriter/linked_typewriter_keys,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/lock,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/math_greeble_1,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/math_greeble_2,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/modulating_linked_receiver,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/sprites/banner,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/sprites/default_banner,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/sprites/widgets/item_background,review,Needs dedicated drawing or model verification
-simulated,1.3.2,gui/steering_wheel,review,Needs dedicated drawing or model verification
+simulated,1.3.2,effects/cracks,review,Check particle transparency and timing
+simulated,1.3.2,effects/diagram_palette,review,Check particle transparency and timing
+simulated,1.3.2,effects/dither,review,Check particle transparency and timing
+simulated,1.3.2,effects/fire_palette,review,Check particle transparency and timing
+simulated,1.3.2,entity/diagram_large,review,Check mapped mesh UVs
+simulated,1.3.2,entity/diagram_medium,review,Check mapped mesh UVs
+simulated,1.3.2,entity/diagram_small,review,Check mapped mesh UVs
+simulated,1.3.2,gui/advancement,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/altitude_sensor,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/assembler,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/banner/aeronautics,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/banner/high_seas,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/banner/offroad,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/banner/simulated_,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/diagram,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/easter_egg_greeble,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/icons,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/linked_remote,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/linked_typewriter/linked_typewriter,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/linked_typewriter/linked_typewriter_keys,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/lock,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/math_greeble_1,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/math_greeble_2,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/modulating_linked_receiver,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/sprites/banner,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/sprites/default_banner,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/sprites/widgets/item_background,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/steering_wheel,review,Check interface layout and sprite bounds
 simulated,1.3.2,item/contraption_diagram,illustrated,
 simulated,1.3.2,item/engine_assembly,illustrated,
 simulated,1.3.2,item/gyroscopic_mechanism,illustrated,
@@ -290,17 +290,17 @@ simulated,1.3.2,item/plungerlauncher,illustrated,
 simulated,1.3.2,item/rope_coupling,illustrated,
 simulated,1.3.2,item/spring,illustrated,
 simulated,1.3.2,item/zapper_staff,illustrated,
-simulated,1.3.2,particle/magnet,review,Needs dedicated drawing or model verification
-simulated,1.3.2,particle/magnet01,review,Needs dedicated drawing or model verification
-simulated,1.3.2,particle/magnet02,review,Needs dedicated drawing or model verification
-simulated,1.3.2,particle/magnet03,review,Needs dedicated drawing or model verification
-simulated,1.3.2,particle/magnet04,review,Needs dedicated drawing or model verification
-simulated,1.3.2,particle/magnet05,review,Needs dedicated drawing or model verification
-simulated,1.3.2,particle/magnet1,review,Needs dedicated drawing or model verification
-simulated,1.3.2,particle/magnet2,review,Needs dedicated drawing or model verification
-simulated,1.3.2,particle/magnet3,review,Needs dedicated drawing or model verification
-simulated,1.3.2,particle/magnet4,review,Needs dedicated drawing or model verification
-simulated,1.3.2,particle/magnet5,review,Needs dedicated drawing or model verification
+simulated,1.3.2,particle/magnet,review,Check particle transparency and timing
+simulated,1.3.2,particle/magnet01,review,Check particle transparency and timing
+simulated,1.3.2,particle/magnet02,review,Check particle transparency and timing
+simulated,1.3.2,particle/magnet03,review,Check particle transparency and timing
+simulated,1.3.2,particle/magnet04,review,Check particle transparency and timing
+simulated,1.3.2,particle/magnet05,review,Check particle transparency and timing
+simulated,1.3.2,particle/magnet1,review,Check particle transparency and timing
+simulated,1.3.2,particle/magnet2,review,Check particle transparency and timing
+simulated,1.3.2,particle/magnet3,review,Check particle transparency and timing
+simulated,1.3.2,particle/magnet4,review,Check particle transparency and timing
+simulated,1.3.2,particle/magnet5,review,Check particle transparency and timing
 simulated,1.3.2,special/honey_glue,review,Needs dedicated drawing or model verification
 simulatedcoasters,0.1.6,block/balloon/red_balloon,illustrated,
 simulatedcoasters,0.1.6,block/chain_lift/chain,illustrated,
@@ -340,18 +340,18 @@ simulatedcoasters,0.1.6,item/red_balloon,illustrated,
 simulatedcoasters,0.1.6,item/rivet,illustrated,
 simulatedcoasters,0.1.6,item/tape_measure,illustrated,
 simulatedcoasters,0.1.6,item/tape_measure_alt,illustrated,
-simulatedcoasters,0.1.6,ui/bezier_handle,review,Needs dedicated drawing or model verification
-simulatedcoasters,0.1.6,ui/bezier_handle_drag,review,Needs dedicated drawing or model verification
-simulatedcoasters,0.1.6,ui/bezier_handle_hover,review,Needs dedicated drawing or model verification
-simulatedcoasters,0.1.6,ui/endpoint_handle,review,Needs dedicated drawing or model verification
-simulatedcoasters,0.1.6,ui/endpoint_handle_drag,review,Needs dedicated drawing or model verification
-simulatedcoasters,0.1.6,ui/endpoint_handle_hover,review,Needs dedicated drawing or model verification
-simulatedcoasters,0.1.6,ui/handle_arm,review,Needs dedicated drawing or model verification
-simulatedcoasters,0.1.6,ui/handle_arm_drag,review,Needs dedicated drawing or model verification
-simulatedcoasters,0.1.6,ui/handle_arm_hover,review,Needs dedicated drawing or model verification
-simulatedcoasters,0.1.6,ui/lift_handle,review,Needs dedicated drawing or model verification
-simulatedcoasters,0.1.6,ui/lift_handle_drag,review,Needs dedicated drawing or model verification
-simulatedcoasters,0.1.6,ui/lift_handle_hover,review,Needs dedicated drawing or model verification
-simulatedcoasters,0.1.6,ui/tilt_handle,review,Needs dedicated drawing or model verification
-simulatedcoasters,0.1.6,ui/tilt_handle_drag,review,Needs dedicated drawing or model verification
-simulatedcoasters,0.1.6,ui/tilt_handle_hover,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,ui/bezier_handle,review,Check interface layout and sprite bounds
+simulatedcoasters,0.1.6,ui/bezier_handle_drag,review,Check interface layout and sprite bounds
+simulatedcoasters,0.1.6,ui/bezier_handle_hover,review,Check interface layout and sprite bounds
+simulatedcoasters,0.1.6,ui/endpoint_handle,review,Check interface layout and sprite bounds
+simulatedcoasters,0.1.6,ui/endpoint_handle_drag,review,Check interface layout and sprite bounds
+simulatedcoasters,0.1.6,ui/endpoint_handle_hover,review,Check interface layout and sprite bounds
+simulatedcoasters,0.1.6,ui/handle_arm,review,Check interface layout and sprite bounds
+simulatedcoasters,0.1.6,ui/handle_arm_drag,review,Check interface layout and sprite bounds
+simulatedcoasters,0.1.6,ui/handle_arm_hover,review,Check interface layout and sprite bounds
+simulatedcoasters,0.1.6,ui/lift_handle,review,Check interface layout and sprite bounds
+simulatedcoasters,0.1.6,ui/lift_handle_drag,review,Check interface layout and sprite bounds
+simulatedcoasters,0.1.6,ui/lift_handle_hover,review,Check interface layout and sprite bounds
+simulatedcoasters,0.1.6,ui/tilt_handle,review,Check interface layout and sprite bounds
+simulatedcoasters,0.1.6,ui/tilt_handle_drag,review,Check interface layout and sprite bounds
+simulatedcoasters,0.1.6,ui/tilt_handle_hover,review,Check interface layout and sprite bounds

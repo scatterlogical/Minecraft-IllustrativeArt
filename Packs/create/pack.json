@@ -3,17 +3,17 @@
   "version": "6.0.10",
   "native": {},
   "review": {
-    "gui/logo": "Needs dedicated drawing or model verification",
-    "gui/platform_icons/curseforge": "Needs dedicated drawing or model verification",
-    "gui/platform_icons/modrinth": "Needs dedicated drawing or model verification",
+    "gui/logo": "Check interface layout and sprite bounds",
+    "gui/platform_icons/curseforge": "Check interface layout and sprite bounds",
+    "gui/platform_icons/modrinth": "Check interface layout and sprite bounds",
     "misc/package_blur": "Needs dedicated drawing or model verification",
-    "particle/wifi_13": "Needs dedicated drawing or model verification",
-    "particle/wifi_14": "Needs dedicated drawing or model verification",
-    "particle/wifi_15": "Needs dedicated drawing or model verification",
-    "trims/models/armor/card_bolt": "Needs dedicated drawing or model verification",
-    "trims/models/armor/card_bolt_leggings": "Needs dedicated drawing or model verification",
-    "trims/models/armor/card_flow": "Needs dedicated drawing or model verification",
-    "trims/models/armor/card_flow_leggings": "Needs dedicated drawing or model verification",
-    "map/decorations/station": "Needs dedicated drawing or model verification"
+    "particle/wifi_13": "Check particle transparency and timing",
+    "particle/wifi_14": "Check particle transparency and timing",
+    "particle/wifi_15": "Check particle transparency and timing",
+    "trims/models/armor/card_bolt": "Check mapped mesh UVs",
+    "trims/models/armor/card_bolt_leggings": "Check mapped mesh UVs",
+    "trims/models/armor/card_flow": "Check mapped mesh UVs",
+    "trims/models/armor/card_flow_leggings": "Check mapped mesh UVs",
+    "map/decorations/station": "Check interface layout and sprite bounds"
   }
 }

@@ -47,12 +47,12 @@ immersiveengineering,12.4.2-194,block/metal_device/hatch_front,illustrated,
 immersiveengineering,12.4.2-194,block/metal_device/pipe_valve_connector,illustrated,
 immersiveengineering,12.4.2-194,block/metal_device/pipe_valve_end,illustrated,
 immersiveengineering,12.4.2-194,block/metal_device/pipe_valve_side,illustrated,
-immersiveengineering,12.4.2-194,block/multiblocks/chunk_loader,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,block/multiblocks/chunk_loader_paper,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,block/multiblocks/radio_tower,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,block/multiblocks/shelf,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,block/multiblocks/shelf_crate,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,block/multiblocks/shelf_crate_reinforced,review,Needs dedicated drawing or model verification
+immersiveengineering,12.4.2-194,block/multiblocks/chunk_loader,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,block/multiblocks/chunk_loader_paper,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,block/multiblocks/radio_tower,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,block/multiblocks/shelf,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,block/multiblocks/shelf_crate,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,block/multiblocks/shelf_crate_reinforced,review,Check mapped mesh UVs
 immersiveengineering,12.4.2-194,block/panzerglass,illustrated,
 immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/clinker_brick0,illustrated,
 immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/clinker_brick1,illustrated,
@@ -81,12 +81,12 @@ immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/clinker_bri
 immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/clinker_brick_wall5,illustrated,
 immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/clinker_brick_wall6,illustrated,
 immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/clinker_brick_wall7,illustrated,
-immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/quoin_overlay,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/quoin_overlay_reversed,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/quoin_overlay_top_bl,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/quoin_overlay_top_br,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/quoin_overlay_top_tl,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/quoin_overlay_top_tr,review,Needs dedicated drawing or model verification
+immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/quoin_overlay,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/quoin_overlay_reversed,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/quoin_overlay_top_bl,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/quoin_overlay_top_br,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/quoin_overlay_top_tl,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,block/stone_decoration/clinker_brick/quoin_overlay_top_tr,review,Check shader or layer alignment and tint
 immersiveengineering,12.4.2-194,block/stone_decoration/concrete/concrete0,illustrated,
 immersiveengineering,12.4.2-194,block/stone_decoration/concrete/concrete1,illustrated,
 immersiveengineering,12.4.2-194,block/stone_decoration/concrete/concrete2,illustrated,
@@ -184,168 +184,168 @@ immersiveengineering,12.4.2-194,block/wooden_device/blueprint_roll,illustrated,
 immersiveengineering,12.4.2-194,block/wooden_device/machine_interface,illustrated,
 immersiveengineering,12.4.2-194,block/wooden_device/machine_interface_back,illustrated,
 immersiveengineering,12.4.2-194,block/wooden_device/machine_interface_front,illustrated,
-immersiveengineering,12.4.2-194,entity/banner/hammer_grip,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/hammer_head,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/screwdriver,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/screwdriver_grip,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/screwdriver_head,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/warning,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/warning_cat,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/warning_cold,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/warning_ear_defenders,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/warning_electric,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/warning_falling,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/warning_fire,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/warning_hot,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/warning_magnet,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/warning_sound,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/warning_turret,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/warning_warden,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/wirecutter,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/wirecutter_grip,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/banner/wirecutter_head,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/illager/bulwark,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/illager/commando,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/illager/fusilier,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/hammer_grip,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/hammer_head,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/screwdriver,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/screwdriver_grip,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/screwdriver_head,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/warning,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/warning_cat,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/warning_cold,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/warning_ear_defenders,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/warning_electric,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/warning_falling,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/warning_fire,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/warning_hot,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/warning_magnet,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/warning_sound,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/warning_turret,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/warning_warden,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/wirecutter,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/wirecutter_grip,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/shield/wirecutter_head,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/signs/aluminum,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/signs/hanging/aluminum,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/signs/hanging/steel,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/signs/hanging/treated_wood,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/signs/steel,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/signs/treated_wood,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/villager/profession/electrician,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/villager/profession/gunsmith,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/villager/profession/machinist,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/villager/profession/outfitter,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/wolf/robot,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/wolf/robot_angry,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/wolf/robot_tame,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/zombie_villager/profession/electrician,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/zombie_villager/profession/gunsmith,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/zombie_villager/profession/machinist,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/zombie_villager/profession/outfitter,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,entity/zombie_villager/profession/villager_engineer_zombie,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/chunk_loader,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/machine_interface,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/radio_tower,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/shelf,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/arc_furnace/distribute,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/arc_furnace/distribute_hover,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/arc_furnace/progress,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/assembler/clear,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/assembler/clear_hovered,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/assembler/no_recursive,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/assembler/recursive,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/assembler/tank_overlay,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/circuit_table/register_button,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/cloche/progress,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/cloche/tank_overlay,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/coke_oven/flame,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/coke_oven/tank_overlay,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/elements/checkbox,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/elements/circuit_button,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/elements/hud_elements,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/fermenter/tank_overlay,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/checkbox,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_fire_empty,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_full_empty,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_no_item,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_pointer,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_vertical,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_vertical_pointer,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_vertical_step,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_with_item,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/no_flame,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/railgun_base,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/scope,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/shield_flash_cooldown,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/shield_shock_cooldown,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/shield_upgrade_flash,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/shield_upgrade_shock,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/shield_upgrades_base,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/square_in,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/square_out,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/text_label,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/toast_manual,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/hud/with_flame,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/item_batcher/mode_all,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/item_batcher/mode_single,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/add_button,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/color_button,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/delete,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/delete_hovered,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/down,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/down_hovered,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/select_box,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/select_button,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/up,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/up_hovered,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/mixer/output_all,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/mixer/output_bottom,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/mixer/progress,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/mod_workbench/page_left,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/mod_workbench/page_right,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/radio_tower/save,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/radio_tower/save_color,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/radio_tower/save_hovered,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/color_false,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/color_true,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/input,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/output,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/refinery/tank_overlay,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/revolver/drum_extend,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/revolver/drum_second,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/revolver/drum_single,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/shelf/swap,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/center,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/left,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/right,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/slider,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/bottom,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/button_bottom,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/button_center,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/button_top,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/center,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/top,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/sorter/components,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/sorter/damage,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/sorter/no_components,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/sorter/no_damage,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/sorter/no_tags,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/sorter/tags,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/squeezer/tank_overlay,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/switchboard/empty,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/switchboard/ident,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/switchboard/invert,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/switchboard/plug,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/turret/burn,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/turret/button_add,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/turret/eject,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/turret/no_burn,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/turret/no_eject,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/turret/tank_background,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/sprites/turret/tank_overlay,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,gui/switchboard,review,Needs dedicated drawing or model verification
+immersiveengineering,12.4.2-194,entity/banner/hammer_grip,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/hammer_head,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/screwdriver,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/screwdriver_grip,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/screwdriver_head,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/warning,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/warning_cat,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/warning_cold,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/warning_ear_defenders,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/warning_electric,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/warning_falling,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/warning_fire,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/warning_hot,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/warning_magnet,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/warning_sound,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/warning_turret,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/warning_warden,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/wirecutter,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/wirecutter_grip,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/banner/wirecutter_head,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/illager/bulwark,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/illager/commando,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/illager/fusilier,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/hammer_grip,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/hammer_head,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/screwdriver,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/screwdriver_grip,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/screwdriver_head,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/warning,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/warning_cat,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/warning_cold,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/warning_ear_defenders,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/warning_electric,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/warning_falling,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/warning_fire,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/warning_hot,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/warning_magnet,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/warning_sound,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/warning_turret,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/warning_warden,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/wirecutter,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/wirecutter_grip,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/shield/wirecutter_head,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/signs/aluminum,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/signs/hanging/aluminum,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/signs/hanging/steel,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/signs/hanging/treated_wood,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/signs/steel,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/signs/treated_wood,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/villager/profession/electrician,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/villager/profession/gunsmith,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/villager/profession/machinist,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/villager/profession/outfitter,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/wolf/robot,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/wolf/robot_angry,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/wolf/robot_tame,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/zombie_villager/profession/electrician,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/zombie_villager/profession/gunsmith,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/zombie_villager/profession/machinist,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/zombie_villager/profession/outfitter,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,entity/zombie_villager/profession/villager_engineer_zombie,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,gui/chunk_loader,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/machine_interface,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/radio_tower,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/shelf,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/arc_furnace/distribute,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/arc_furnace/distribute_hover,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/arc_furnace/progress,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/assembler/clear,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/assembler/clear_hovered,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/assembler/no_recursive,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/assembler/recursive,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/assembler/tank_overlay,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/circuit_table/register_button,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/cloche/progress,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/cloche/tank_overlay,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/coke_oven/flame,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/coke_oven/tank_overlay,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/elements/checkbox,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/elements/circuit_button,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/elements/hud_elements,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/fermenter/tank_overlay,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/checkbox,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_fire_empty,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_full_empty,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_no_item,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_pointer,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_vertical,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_vertical_pointer,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_vertical_step,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_with_item,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/no_flame,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/railgun_base,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/scope,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/shield_flash_cooldown,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/shield_shock_cooldown,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/shield_upgrade_flash,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/shield_upgrade_shock,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/shield_upgrades_base,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/square_in,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/square_out,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/text_label,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/toast_manual,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/hud/with_flame,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/item_batcher/mode_all,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/item_batcher/mode_single,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/add_button,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/color_button,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/delete,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/delete_hovered,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/down,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/down_hovered,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/select_box,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/select_button,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/up,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/up_hovered,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/mixer/output_all,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/mixer/output_bottom,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/mixer/progress,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/mod_workbench/page_left,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/mod_workbench/page_right,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/radio_tower/save,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/radio_tower/save_color,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/radio_tower/save_hovered,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/color_false,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/color_true,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/input,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/output,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/refinery/tank_overlay,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/revolver/drum_extend,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/revolver/drum_second,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/revolver/drum_single,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/shelf/swap,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/center,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/left,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/right,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/slider,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/bottom,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/button_bottom,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/button_center,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/button_top,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/center,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/top,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/sorter/components,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/sorter/damage,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/sorter/no_components,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/sorter/no_damage,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/sorter/no_tags,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/sorter/tags,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/squeezer/tank_overlay,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/switchboard/empty,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/switchboard/ident,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/switchboard/invert,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/switchboard/plug,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/turret/burn,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/turret/button_add,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/turret/eject,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/turret/no_burn,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/turret/no_eject,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/turret/tank_background,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/turret/tank_overlay,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/switchboard,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,item/banner_pattern_bevels,illustrated,
 immersiveengineering,12.4.2-194,item/banner_pattern_hammer,illustrated,
 immersiveengineering,12.4.2-194,item/banner_pattern_ornate,illustrated,
@@ -375,129 +375,129 @@ immersiveengineering,12.4.2-194,item/material_plate_duroplast,illustrated,
 immersiveengineering,12.4.2-194,item/material_plate_hop_graphite,illustrated,
 immersiveengineering,12.4.2-194,item/material_stick_netherite,illustrated,
 immersiveengineering,12.4.2-194,item/metal_nugget_netherite,illustrated,
-immersiveengineering,12.4.2-194,item/revolvers/revolver,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_bee,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_dev,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_earthshaker,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_einhorn,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_fenrir,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_infinity,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_nerf,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_noname,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_oathkeeper,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_oblivion,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_patreonblu,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_patreonhazard,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_rose,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_sns,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_superchief,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_tesla,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/revolver_warlord,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_0,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_0,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_1,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_2,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_3,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_4,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_5,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_6,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_7,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_8,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_circuit,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_fusion,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_grip,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_metal,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_pipes,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_shark,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_sponsor,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_uncoloured,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_whitestripe,review,Needs dedicated drawing or model verification
+immersiveengineering,12.4.2-194,item/revolvers/revolver,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_bee,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_dev,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_earthshaker,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_einhorn,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_fenrir,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_infinity,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_nerf,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_noname,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_oathkeeper,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_oblivion,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_patreonblu,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_patreonhazard,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_rose,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_sns,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_superchief,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_tesla,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/revolver_warlord,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_0,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_0,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_1,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_2,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_3,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_4,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_5,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_6,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_7,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_1_8,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_circuit,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_fusion,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_grip,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_metal,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_pipes,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_shark,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_sponsor,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_uncoloured,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,item/revolvers/shaders/revolver_whitestripe,review,Check mapped mesh UVs
 immersiveengineering,12.4.2-194,item/robot_wolf,illustrated,
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_0,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_0,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_1,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_2,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_3,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_4,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_5,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_6,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_7,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_8,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_circuit,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_fusion,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_pipes,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_shark,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_sponsor,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_uncoloured,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_whitestripe,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_0,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_0,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_1,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_2,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_3,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_4,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_5,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_6,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_7,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_8,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_circuit,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_fusion,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_pipes,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_shark,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_sponsor,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_uncoloured,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/chemthrower_whitestripe,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_0,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_0,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_1,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_2,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_3,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_4,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_5,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_6,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_7,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_8,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_circuit,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_fusion,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_pipes,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_shark,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_sponsor,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_uncoloured,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/drill_diesel_whitestripe,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_0,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_1_0,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_1_1,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_1_2,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_1_3,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_1_4,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_1_5,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_1_6,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_1_7,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_1_8,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_circuit,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_fusion,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_pipes,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_shark,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_sponsor,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_uncoloured,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/railgun_whitestripe,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_0,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_1_0,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_1_1,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_1_2,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_1_3,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_1_4,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_1_5,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_1_6,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_1_7,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_1_8,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_circuit,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_fusion,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_pipes,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_shark,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_sponsor,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_uncoloured,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,item/shaders/shield_whitestripe,review,Needs dedicated drawing or model verification
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_0,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_0,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_1,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_2,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_3,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_4,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_5,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_6,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_7,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_1_8,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_circuit,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_fusion,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_pipes,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_shark,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_sponsor,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_uncoloured,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/buzzsaw_diesel_whitestripe,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_0,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_0,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_1,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_2,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_3,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_4,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_5,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_6,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_7,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_1_8,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_circuit,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_fusion,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_pipes,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_shark,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_sponsor,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_uncoloured,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/chemthrower_whitestripe,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_0,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_0,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_1,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_2,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_3,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_4,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_5,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_6,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_7,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_1_8,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_circuit,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_fusion,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_pipes,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_shark,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_sponsor,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_uncoloured,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/drill_diesel_whitestripe,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_0,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_1_0,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_1_1,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_1_2,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_1_3,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_1_4,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_1_5,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_1_6,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_1_7,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_1_8,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_circuit,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_fusion,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_pipes,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_shark,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_sponsor,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_uncoloured,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/railgun_whitestripe,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_0,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_1_0,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_1_1,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_1_2,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_1_3,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_1_4,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_1_5,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_1_6,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_1_7,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_1_8,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_circuit,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_fusion,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_pipes,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_shark,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_sponsor,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_uncoloured,review,Check shader or layer alignment and tint
+immersiveengineering,12.4.2-194,item/shaders/shield_whitestripe,review,Check shader or layer alignment and tint
 immersiveengineering,12.4.2-194,item/sign_aluminum,illustrated,
 immersiveengineering,12.4.2-194,item/sign_aluminum_hanging,illustrated,
 immersiveengineering,12.4.2-194,item/sign_steel,illustrated,
@@ -515,41 +515,41 @@ immersiveengineering,12.4.2-194,item/toolupgrade_skyhook_slope,illustrated,
 immersiveengineering,12.4.2-194,item/white,review,Needs dedicated drawing or model verification
 immersiveengineering,12.4.2-194,misc/rainbow,review,Needs dedicated drawing or model verification
 immersiveengineering,12.4.2-194,mob_effect/incognito,illustrated,
-immersiveengineering,12.4.2-194,models/armor/faraday_layer_1,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/armor/faraday_layer_2,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/armor/steel_layer_1,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/armor/steel_layer_2,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/connector,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/connector_hv,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/connector_structural,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/earmuffs,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/earmuffs_overlay,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/glider,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/hc_trolley,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/relay_hv,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_0,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_1_0,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_1_1,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_1_2,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_1_3,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_1_4,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_1_5,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_1_6,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_1_7,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_1_8,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_circuit,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_fusion,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_pipes,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_shark,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_sponsor,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_uncoloured,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/shaders/minecart_whitestripe,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/transformer,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/transformer_hv,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/wallmount_steel,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/wallmount_wood,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/watermill,review,Needs dedicated drawing or model verification
-immersiveengineering,12.4.2-194,models/white,review,Needs dedicated drawing or model verification
+immersiveengineering,12.4.2-194,models/armor/faraday_layer_1,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/armor/faraday_layer_2,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/armor/steel_layer_1,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/armor/steel_layer_2,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/connector,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/connector_hv,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/connector_structural,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/earmuffs,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/earmuffs_overlay,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/glider,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/hc_trolley,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/relay_hv,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_0,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_1_0,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_1_1,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_1_2,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_1_3,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_1_4,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_1_5,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_1_6,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_1_7,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_1_8,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_circuit,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_fusion,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_pipes,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_shark,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_sponsor,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_uncoloured,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/shaders/minecart_whitestripe,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/transformer,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/transformer_hv,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/wallmount_steel,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/wallmount_wood,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/watermill,review,Check mapped mesh UVs
+immersiveengineering,12.4.2-194,models/white,review,Check mapped mesh UVs
 railcraft,1.2.16,block/black_iron_tank_gauge_side_bottom,illustrated,
 railcraft,1.2.16,block/black_iron_tank_gauge_side_center,illustrated,
 railcraft,1.2.16,block/black_iron_tank_gauge_side_top,illustrated,
@@ -875,10 +875,10 @@ railcraft,1.2.16,block/zinc_carbon_battery_top_burned,illustrated,
 railcraft,1.2.16,block/zinc_silver_battery_side_a_burned,illustrated,
 railcraft,1.2.16,block/zinc_silver_battery_side_b_burned,illustrated,
 railcraft,1.2.16,block/zinc_silver_battery_top_burned,illustrated,
-railcraft,1.2.16,entity/chest/void_chest,review,Needs dedicated drawing or model verification
-railcraft,1.2.16,entity/tunnel_bore/netherite_tunnel_bore,review,Needs dedicated drawing or model verification
-railcraft,1.2.16,gui/container/cargo_minecart,review,Needs dedicated drawing or model verification
-railcraft,1.2.16,gui/container/dumping_track,review,Needs dedicated drawing or model verification
+railcraft,1.2.16,entity/chest/void_chest,review,Check mapped mesh UVs
+railcraft,1.2.16,entity/tunnel_bore/netherite_tunnel_bore,review,Check mapped mesh UVs
+railcraft,1.2.16,gui/container/cargo_minecart,review,Check interface layout and sprite bounds
+railcraft,1.2.16,gui/container/dumping_track,review,Check interface layout and sprite bounds
 railcraft,1.2.16,item/abandoned_activator_track,illustrated,
 railcraft,1.2.16,item/abandoned_booster_track,illustrated,
 railcraft,1.2.16,item/abandoned_buffer_stop_track,illustrated,
@@ -996,4 +996,4 @@ railcraft,1.2.16,item/track_undercutter,illustrated,
 railcraft,1.2.16,item/void_chest_minecart,illustrated,
 railcraft,1.2.16,item/void_dust,review,Check aspect and frame timing
 railcraft,1.2.16,item/world_spike_minecart,illustrated,
-railcraft,1.2.16,particle/steam,review,Needs dedicated drawing or model verification
+railcraft,1.2.16,particle/steam,review,Check particle transparency and timing
