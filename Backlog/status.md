@@ -204,3 +204,4 @@ The per-mod archives were checked against the combined build at both sizes.
 | [wave8b](wave8b.csv) | 7 | 185 | 0 | 458 | 185 | 0 |
 | [wave8c](wave8c.csv) | 5 | 232 | 0 | 201 | 232 | 0 |
 | [wave8d](wave8d.csv) | 4 | 265 | 0 | 678 | 265 | 0 |
+| [wave8e](wave8e.csv) | 6 | 216 | 0 | 116 | 216 | 0 |
