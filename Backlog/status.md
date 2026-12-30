@@ -38,3 +38,4 @@ The per-mod archives were checked against the combined build at both sizes.
 | [wave2d](wave2d.csv) | 3 | 1323 | 0 | 18 | 1323 | 0 |
 | [wave2e](wave2e.csv) | 3 | 800 | 51 | 2 | 800 | 0 |
 | [wave2f](wave2f.csv) | 1 | 3635 | 0 | 0 | 3635 | 0 |
+| [wave2g](wave2g.csv) | 1 | 11432 | 0 | 879 | 11432 | 0 |
