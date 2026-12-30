@@ -1,0 +1,10 @@
+/dist/
+/png/
+/svg/
+/catalog.json
+/coverage.csv
+/checks.json
+/overview.svg
+/Illustrated-Overview.png
+/Illustrated-Gallery.html
+__pycache__/
