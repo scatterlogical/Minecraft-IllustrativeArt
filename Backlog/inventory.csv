@@ -200,7 +200,7 @@ jearchaeology,Just Enough Archaeology,1.21.1-1.2.0,2,wave1
 jei,Jei,unknown,51,queued
 jei_mekanism_multiblocks,Just Enough Mekanism Multiblocks,7.23,2,wave1
 journeymap,Journeymap,1.21.1-6.0.9,90,queued
-justdirethings,Just Dire Things,1.5.7,468,queued
+justdirethings,Just Dire Things,1.5.7,468,wave6c
 kubejs,KubeJS,2101.7.2-build.368,137,queued
 laserbridges,Laser Bridges,6.2,6,wave1
 laserio,LaserIO,1.9.11,17,queued
@@ -371,9 +371,9 @@ wstweaks,Wither Skeleton Tweaks,10.1.1,1,wave1
 xnet,XNet,1.21-7.0.7,0,direct
 xtonesreworked,XTones Reworked,1.1.1-1.21.1,549,wave2e
 xycraft_core,XyCraft Core,0.7.53,31,queued
-xycraft_machines,XyCraft Machines,0.7.53,251,queued
-xycraft_override,XyCraft Override,0.7.53,84,queued
-xycraft_world,XyCraft World,0.7.53,116,queued
+xycraft_machines,XyCraft Machines,0.7.53,251,wave6c
+xycraft_override,XyCraft Override,0.7.53,84,wave6c
+xycraft_world,XyCraft World,0.7.53,116,wave6c
 yet_another_config_lib_v3,YetAnotherConfigLib,3.8.2+1.21.1-neoforge,3,wave1
 zerocore,Zero CORE 2,1.21.1-2.4.21,1,wave1
 zeta,Zeta,1.1-41,0,direct
