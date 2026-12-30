@@ -8,7 +8,10 @@ module.exports=kit=>{
   ring(metal,64,64,1.21)+round(ink,64,64,.72)+small(rune(q,energy?'bolt':'spark'),45)
  const emit=(ink,pull)=>gem(ink,106,64,.61)+repeat(2,i=>gem(ink,95,25+78*i,.51))+
   (pull?line(ink,'M'+(68-pull*17)+' 64H113',3):'')
+ const extra=require('./modules.cjs')(f)
+ const inlays=require('./inlays.json')
  return key=>{
+  if(Object.hasOwn(inlays,key))return extra(key)
   const n=key.split('/').pop(),has=x=>n.includes(x),folder=x=>key.includes('/'+x+'/')
   const item=key.startsWith('item/'),index=Number(n.match(/[0-9]+$/)?.[0]||0)
   const c=alloy(n,v),ink=has('chaot')||has('chaos')?j:has('draconic')||has('awakened')?a:has('wyvern')?m:e

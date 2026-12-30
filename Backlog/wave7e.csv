@@ -275,78 +275,78 @@ draconicevolution,3.1.4.633,item/tools/wyvern_sword,illustrated,
 draconicevolution,3.1.4.633,item/un_bound_dislocator,illustrated,
 draconicevolution,3.1.4.633,models/crystal_base,review,Check mapped mesh UVs
 draconicevolution,3.1.4.633,models/crystal_no_shader,review,Check mapped mesh UVs
-draconicevolution,3.1.4.633,module/chaotic_aoe,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/chaotic_damage,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/chaotic_energy,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/chaotic_energy_link,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/chaotic_flight,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/chaotic_jump,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/chaotic_large_shield_capacity,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/chaotic_proj_accuracy,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/chaotic_proj_damage,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/chaotic_proj_grav_comp,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/chaotic_proj_penetration,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/chaotic_proj_velocity,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/chaotic_shield_capacity,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/chaotic_shield_control,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/chaotic_shield_recovery,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/chaotic_speed,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_aoe,illustrated,
+draconicevolution,3.1.4.633,module/chaotic_damage,illustrated,
+draconicevolution,3.1.4.633,module/chaotic_energy,illustrated,
+draconicevolution,3.1.4.633,module/chaotic_energy_link,illustrated,
+draconicevolution,3.1.4.633,module/chaotic_flight,illustrated,
+draconicevolution,3.1.4.633,module/chaotic_jump,illustrated,
+draconicevolution,3.1.4.633,module/chaotic_large_shield_capacity,illustrated,
+draconicevolution,3.1.4.633,module/chaotic_proj_accuracy,illustrated,
+draconicevolution,3.1.4.633,module/chaotic_proj_damage,illustrated,
+draconicevolution,3.1.4.633,module/chaotic_proj_grav_comp,illustrated,
+draconicevolution,3.1.4.633,module/chaotic_proj_penetration,illustrated,
+draconicevolution,3.1.4.633,module/chaotic_proj_velocity,illustrated,
+draconicevolution,3.1.4.633,module/chaotic_shield_capacity,illustrated,
+draconicevolution,3.1.4.633,module/chaotic_shield_control,illustrated,
+draconicevolution,3.1.4.633,module/chaotic_shield_recovery,illustrated,
+draconicevolution,3.1.4.633,module/chaotic_speed,illustrated,
 draconicevolution,3.1.4.633,module/chaotic_tree_harvest,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/chaotic_undying,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_aoe,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_auto_feed,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_damage,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_ender_collection,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_energy,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_energy_link,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_flight,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_jump,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_large_shield_capacity,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_proj_accuracy,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_proj_anti_immune,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_proj_damage,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_proj_grav_comp,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_proj_penetration,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_proj_velocity,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_shield_capacity,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_shield_control,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_shield_recovery,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_speed,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_undying,illustrated,
+draconicevolution,3.1.4.633,module/draconic_aoe,illustrated,
+draconicevolution,3.1.4.633,module/draconic_auto_feed,illustrated,
+draconicevolution,3.1.4.633,module/draconic_damage,illustrated,
+draconicevolution,3.1.4.633,module/draconic_ender_collection,illustrated,
+draconicevolution,3.1.4.633,module/draconic_energy,illustrated,
+draconicevolution,3.1.4.633,module/draconic_energy_link,illustrated,
+draconicevolution,3.1.4.633,module/draconic_flight,illustrated,
+draconicevolution,3.1.4.633,module/draconic_jump,illustrated,
+draconicevolution,3.1.4.633,module/draconic_large_shield_capacity,illustrated,
+draconicevolution,3.1.4.633,module/draconic_proj_accuracy,illustrated,
+draconicevolution,3.1.4.633,module/draconic_proj_anti_immune,illustrated,
+draconicevolution,3.1.4.633,module/draconic_proj_damage,illustrated,
+draconicevolution,3.1.4.633,module/draconic_proj_grav_comp,illustrated,
+draconicevolution,3.1.4.633,module/draconic_proj_penetration,illustrated,
+draconicevolution,3.1.4.633,module/draconic_proj_velocity,illustrated,
+draconicevolution,3.1.4.633,module/draconic_shield_capacity,illustrated,
+draconicevolution,3.1.4.633,module/draconic_shield_control,illustrated,
+draconicevolution,3.1.4.633,module/draconic_shield_recovery,illustrated,
+draconicevolution,3.1.4.633,module/draconic_speed,illustrated,
 draconicevolution,3.1.4.633,module/draconic_tree_harvest,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconic_undying,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconium_aoe,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconium_auto_feed,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconium_damage,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconium_energy,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconium_jump,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/draconium_speed,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_aoe,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_aqua_adapt,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_auto_feed,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_auto_fire,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_cloaking,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_damage,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_ender_collection,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_energy,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_energy_link,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_flight,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_hill_step,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_jump,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_undying,illustrated,
+draconicevolution,3.1.4.633,module/draconium_aoe,illustrated,
+draconicevolution,3.1.4.633,module/draconium_auto_feed,illustrated,
+draconicevolution,3.1.4.633,module/draconium_damage,illustrated,
+draconicevolution,3.1.4.633,module/draconium_energy,illustrated,
+draconicevolution,3.1.4.633,module/draconium_jump,illustrated,
+draconicevolution,3.1.4.633,module/draconium_speed,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_aoe,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_aqua_adapt,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_auto_feed,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_auto_fire,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_cloaking,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_damage,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_ender_collection,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_energy,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_energy_link,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_flight,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_hill_step,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_jump,illustrated,
 draconicevolution,3.1.4.633,module/wyvern_junk_filter,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_large_shield_capacity,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_mining_stability,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_night_vision,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_proj_accuracy,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_proj_damage,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_proj_grav_comp,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_proj_penetration,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_proj_velocity,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_shield_capacity,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_shield_control,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_shield_recovery,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_speed,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_large_shield_capacity,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_mining_stability,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_night_vision,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_proj_accuracy,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_proj_damage,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_proj_grav_comp,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_proj_penetration,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_proj_velocity,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_shield_capacity,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_shield_control,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_shield_recovery,illustrated,
+draconicevolution,3.1.4.633,module/wyvern_speed,illustrated,
 draconicevolution,3.1.4.633,module/wyvern_tree_harvest,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,module/wyvern_undying,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_undying,illustrated,
 draconicevolution,3.1.4.633,particle/energy_0,illustrated,
 draconicevolution,3.1.4.633,particle/energy_1,illustrated,
 draconicevolution,3.1.4.633,particle/energy_2,illustrated,

@@ -665,103 +665,103 @@ ftblibrary,2101.1.37,gui/nord_button,review,Check interface layout and sprite bo
 ftblibrary,2101.1.37,gui/nord_button_disabled,review,Check interface layout and sprite bounds
 ftblibrary,2101.1.37,gui/nord_button_hovered,review,Check interface layout and sprite bounds
 ftblibrary,2101.1.37,gui/rgbcolorwheel,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/accept,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/accept_gray,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/add,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/add_gray,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/art,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/back,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/beacon,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/bin,review,Check interface layout and sprite bounds
+ftblibrary,2101.1.37,icons/accept,illustrated,
+ftblibrary,2101.1.37,icons/accept_gray,illustrated,
+ftblibrary,2101.1.37,icons/add,illustrated,
+ftblibrary,2101.1.37,icons/add_gray,illustrated,
+ftblibrary,2101.1.37,icons/art,illustrated,
+ftblibrary,2101.1.37,icons/back,illustrated,
+ftblibrary,2101.1.37,icons/beacon,illustrated,
+ftblibrary,2101.1.37,icons/bin,illustrated,
 ftblibrary,2101.1.37,icons/blank,review,Check interface layout and sprite bounds
 ftblibrary,2101.1.37,icons/blank_blue,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/blue_grid,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/bug,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/camera,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/cancel,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/chat,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/check,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/collapse,review,Check interface layout and sprite bounds
+ftblibrary,2101.1.37,icons/blue_grid,illustrated,
+ftblibrary,2101.1.37,icons/bug,illustrated,
+ftblibrary,2101.1.37,icons/camera,illustrated,
+ftblibrary,2101.1.37,icons/cancel,illustrated,
+ftblibrary,2101.1.37,icons/chat,illustrated,
+ftblibrary,2101.1.37,icons/check,illustrated,
+ftblibrary,2101.1.37,icons/collapse,illustrated,
 ftblibrary,2101.1.37,icons/color_blank,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/color_hsb,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/color_rgb,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/controller,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/dice,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/down,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/dropdown_in,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/dropdown_out,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/expand,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/friends,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/friends_group,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/globe,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/heart,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/info,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/info_gray,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/inv_in,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/inv_io,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/inv_none,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/inv_out,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/jacket,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/keyboard,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/left,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/lock,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/lock_open,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/map,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/map2,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/marker,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/money,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/money_bag,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/byte,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/byte_array,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/byte_array_closed,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/byte_array_open,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/double,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/float,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/int,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/int_array,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/int_array_closed,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/int_array_open,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/list,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/list_closed,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/list_open,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/long,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/map,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/map_closed,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/map_open,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/short,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/nbt/string,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/notes,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/offline,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/online,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/online_red,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/player,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/player_gray,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/redo,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/refresh,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/remove,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/remove_gray,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/right,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/rs_high,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/rs_low,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/rs_none,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/rs_pulse,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/security_friends,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/security_private,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/security_public,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/security_team,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/settings,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/settings_red,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/sort_az,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/star,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/time,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/toggle_day,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/toggle_gamemode,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/toggle_night,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/toggle_rain,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/undo,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/up,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/visibility_hide,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/visibility_show,review,Check interface layout and sprite bounds
+ftblibrary,2101.1.37,icons/color_hsb,illustrated,
+ftblibrary,2101.1.37,icons/color_rgb,illustrated,
+ftblibrary,2101.1.37,icons/controller,illustrated,
+ftblibrary,2101.1.37,icons/dice,illustrated,
+ftblibrary,2101.1.37,icons/down,illustrated,
+ftblibrary,2101.1.37,icons/dropdown_in,illustrated,
+ftblibrary,2101.1.37,icons/dropdown_out,illustrated,
+ftblibrary,2101.1.37,icons/expand,illustrated,
+ftblibrary,2101.1.37,icons/friends,illustrated,
+ftblibrary,2101.1.37,icons/friends_group,illustrated,
+ftblibrary,2101.1.37,icons/globe,illustrated,
+ftblibrary,2101.1.37,icons/heart,illustrated,
+ftblibrary,2101.1.37,icons/info,illustrated,
+ftblibrary,2101.1.37,icons/info_gray,illustrated,
+ftblibrary,2101.1.37,icons/inv_in,illustrated,
+ftblibrary,2101.1.37,icons/inv_io,illustrated,
+ftblibrary,2101.1.37,icons/inv_none,illustrated,
+ftblibrary,2101.1.37,icons/inv_out,illustrated,
+ftblibrary,2101.1.37,icons/jacket,illustrated,
+ftblibrary,2101.1.37,icons/keyboard,illustrated,
+ftblibrary,2101.1.37,icons/left,illustrated,
+ftblibrary,2101.1.37,icons/lock,illustrated,
+ftblibrary,2101.1.37,icons/lock_open,illustrated,
+ftblibrary,2101.1.37,icons/map,illustrated,
+ftblibrary,2101.1.37,icons/map2,illustrated,
+ftblibrary,2101.1.37,icons/marker,illustrated,
+ftblibrary,2101.1.37,icons/money,illustrated,
+ftblibrary,2101.1.37,icons/money_bag,illustrated,
+ftblibrary,2101.1.37,icons/nbt/byte,illustrated,
+ftblibrary,2101.1.37,icons/nbt/byte_array,illustrated,
+ftblibrary,2101.1.37,icons/nbt/byte_array_closed,illustrated,
+ftblibrary,2101.1.37,icons/nbt/byte_array_open,illustrated,
+ftblibrary,2101.1.37,icons/nbt/double,illustrated,
+ftblibrary,2101.1.37,icons/nbt/float,illustrated,
+ftblibrary,2101.1.37,icons/nbt/int,illustrated,
+ftblibrary,2101.1.37,icons/nbt/int_array,illustrated,
+ftblibrary,2101.1.37,icons/nbt/int_array_closed,illustrated,
+ftblibrary,2101.1.37,icons/nbt/int_array_open,illustrated,
+ftblibrary,2101.1.37,icons/nbt/list,illustrated,
+ftblibrary,2101.1.37,icons/nbt/list_closed,illustrated,
+ftblibrary,2101.1.37,icons/nbt/list_open,illustrated,
+ftblibrary,2101.1.37,icons/nbt/long,illustrated,
+ftblibrary,2101.1.37,icons/nbt/map,illustrated,
+ftblibrary,2101.1.37,icons/nbt/map_closed,illustrated,
+ftblibrary,2101.1.37,icons/nbt/map_open,illustrated,
+ftblibrary,2101.1.37,icons/nbt/short,illustrated,
+ftblibrary,2101.1.37,icons/nbt/string,illustrated,
+ftblibrary,2101.1.37,icons/notes,illustrated,
+ftblibrary,2101.1.37,icons/offline,illustrated,
+ftblibrary,2101.1.37,icons/online,illustrated,
+ftblibrary,2101.1.37,icons/online_red,illustrated,
+ftblibrary,2101.1.37,icons/player,illustrated,
+ftblibrary,2101.1.37,icons/player_gray,illustrated,
+ftblibrary,2101.1.37,icons/redo,illustrated,
+ftblibrary,2101.1.37,icons/refresh,illustrated,
+ftblibrary,2101.1.37,icons/remove,illustrated,
+ftblibrary,2101.1.37,icons/remove_gray,illustrated,
+ftblibrary,2101.1.37,icons/right,illustrated,
+ftblibrary,2101.1.37,icons/rs_high,illustrated,
+ftblibrary,2101.1.37,icons/rs_low,illustrated,
+ftblibrary,2101.1.37,icons/rs_none,illustrated,
+ftblibrary,2101.1.37,icons/rs_pulse,illustrated,
+ftblibrary,2101.1.37,icons/security_friends,illustrated,
+ftblibrary,2101.1.37,icons/security_private,illustrated,
+ftblibrary,2101.1.37,icons/security_public,illustrated,
+ftblibrary,2101.1.37,icons/security_team,illustrated,
+ftblibrary,2101.1.37,icons/settings,illustrated,
+ftblibrary,2101.1.37,icons/settings_red,illustrated,
+ftblibrary,2101.1.37,icons/sort_az,illustrated,
+ftblibrary,2101.1.37,icons/star,illustrated,
+ftblibrary,2101.1.37,icons/time,illustrated,
+ftblibrary,2101.1.37,icons/toggle_day,illustrated,
+ftblibrary,2101.1.37,icons/toggle_gamemode,illustrated,
+ftblibrary,2101.1.37,icons/toggle_night,illustrated,
+ftblibrary,2101.1.37,icons/toggle_rain,illustrated,
+ftblibrary,2101.1.37,icons/undo,illustrated,
+ftblibrary,2101.1.37,icons/up,illustrated,
+ftblibrary,2101.1.37,icons/visibility_hide,illustrated,
+ftblibrary,2101.1.37,icons/visibility_show,illustrated,
 ftblibrary,2101.1.37,item/fluid_container_base,illustrated,
 ftblibrary,2101.1.37,item/fluid_container_overlay,illustrated,
 ftblibrary,2101.1.37,item/icon_item,illustrated,
