@@ -305,3 +305,36 @@ Client checks remain for bee state changes, creature overlays, armour seams, pai
 hanging sign chains, boat oars and folded wings. At this pass 2868 candidates remained for review
 across entity, armour and trim directories in assigned packs plus the Shiny and Placebo queues.
 Custom layouts such as Ice and Fire dragon armour retain their original textures pending UV checks.
+
+## Wave 10 - remaining gaps and visual refinement, Chipped
+
+Rebuild with `python Workshop/produce.py chipped` or the master build. The original
+[wave2g inventory](wave2g.csv) still owns these paths. The four lists in Packs/chipped
+choose the new renderers without registering Chipped twice.
+
+| Source list | Additions | Scope |
+| --- | ---: | --- |
+| harvest.json | 278 | Crops, carvings, foliage, bone and ground materials |
+| craft.json | 403 | Joinery, masonry, ironwork, glazing, lighting and furnishings |
+| garden.json | 140 | 132 plants and eight special lantern item icons |
+| lights.json | 37 | Nine animated stems, 20 animated lanterns and eight special lantern sheets |
+
+All 858 additions matched the observed frame counts and aspect ratios. Both sizes were
+rendered and inspected in batches. No new sheet duplicated another Chipped sheet at either size.
+The [Chipped 4.0.2 resources](https://github.com/terrarium-earth/Chipped/tree/1.21.1/common/src/main/resources/assets/chipped)
+supplied lantern face coordinates and animation timing. Both exports matched all 29 animation
+metadata records. Stems interpolate at ten ticks per frame. Lanterns use eight ticks except
+the ordinary iron bowl lantern, which uses two. All drawings are generated from text.
+
+The full Chipped build includes 12301 of 12311 paths. The atlas report matched 12290 and had
+no observation for 11 older paths. No mismatches. Remaining review includes seven workbench
+sheets with model-specific cutouts, their GUI, flowered crimson roots and high nether sprouts.
+The last two were observed at 128 by 256. Verify their mapping before overriding them.
+
+The added sheets contain 934 frames, or 58.38 MiB at 128x and 14.59 MiB at 64x as decoded
+RGBA before compression or mipmaps. Client memory use is unmeasured. Check hanging and standing
+lanterns, tube transparency, doors, iron bars, vines and plant placement in game.
+
+The incremental master build reused 303 unchanged packs and rebuilt Chipped. Existing Chipped
+files matched the prior release byte for byte. The combined archives passed CRC checks, matched
+all individual assets and preserved 922 atlas entries with 46762 PNG paths per resolution.
