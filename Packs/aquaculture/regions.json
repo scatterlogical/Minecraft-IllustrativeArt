@@ -1,0 +1,81 @@
+{
+  "turtle": [
+    "head 24 0 2 2 2",
+    "body 0 0 5 2 6",
+    "belly 0 14 4 1 5",
+    "shell_top 0 8 4 1 5",
+    "right_hind_leg 16 3 1 2 1",
+    "left_hind_leg 16 0 1 2 1",
+    "right_front_leg 20 3 1 2 1",
+    "left_front_leg 20 0 1 2 1",
+    "tail 26 0 1 1 1"
+  ],
+  "small": [
+    "fin_right 2 16 2 2 0",
+    "fin_top 10 -5 0 3 6",
+    "tail 22 -6 0 3 6",
+    "fin_left 2 12 2 2 0",
+    "body 0 0 2 3 6",
+    "fin_bottom 10 5 0 3 6"
+  ],
+  "medium": [
+    "body 0 0 2 4 7",
+    "fin_top 20 -6 0 2 6",
+    "head 11 0 2 4 3",
+    "head_front 0 0 2 3 1",
+    "fin_right 26 4 2 0 2",
+    "fin_left 22 4 2 0 2",
+    "tail 22 3 0 4 4",
+    "bottom_fin 20 5 0 2 6"
+  ],
+  "large": [
+    "head 11 0 2 4 3",
+    "top_fin 18 -7 0 2 7",
+    "tail 21 2 0 5 5",
+    "left_fin 22 4 2 0 2",
+    "body 0 1 2 5 7",
+    "right_fin 26 4 2 0 2",
+    "head_front 0 0 2 3 1",
+    "bottom_fin 20 6 0 2 6"
+  ],
+  "longnose": [
+    "body_front 0 0 3 4 8",
+    "body_rear 0 13 3 4 8",
+    "nose 22 0 2 2 3",
+    "fin_right -4 0 2 0 2",
+    "fin_left 0 0 2 0 2",
+    "fin_top_front 2 1 0 2 3",
+    "fin_front_bottom 0 25 0 2 3",
+    "fin_rear_bottom 0 22 0 2 4",
+    "fin_top_rear 0 2 0 2 4",
+    "tail 20 10 0 4 6"
+  ],
+  "catfish": [
+    "head 11 0 4 3 3",
+    "head_front 0 0 2 3 1",
+    "body 0 0 2 4 7",
+    "top_fin 20 7 0 2 6",
+    "left_fin 26 2 2 0 2",
+    "right_fin 26 4 2 0 2",
+    "bottom_fin 20 5 0 2 6",
+    "tail 22 3 0 4 4",
+    "left_whisker 28 15 2 2 0",
+    "right_whisker 28 17 2 2 0"
+  ],
+  "jellyfish": [
+    "head 14 0 5 5 5",
+    "tentacles_main 0 0 0 6 14",
+    "tentacles_left 0 8 0 6 12",
+    "tentacles_right 0 14 0 6 12",
+    "frill 0 0 6 6 1",
+    "heart 34 0 3 3 3"
+  ],
+  "halibut": [
+    "body 0 20 2 6 6",
+    "tail 21 16 0 6 5",
+    "right_fin 2 16 2 2 0",
+    "left_fin 2 12 2 2 0",
+    "top_fin 20 11 0 4 6",
+    "bottom_fin 20 21 0 4 6"
+  ]
+}

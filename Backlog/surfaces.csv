@@ -834,3 +834,35 @@ undergarden,entity/signs/hanging/smogstem,wave4i,wood 745574
 undergarden,entity/signs/hanging/wigglewood,wave4i,wood a688a7
 undergarden,entity/signs/smogstem,wave4i,wood 745574
 undergarden,entity/signs/wigglewood,wave4i,wood a688a7
+aquaculture,entity/fish/atlantic_cod,wave8b,medium
+aquaculture,entity/fish/blackfish,wave8b,medium
+aquaculture,entity/fish/pacific_halibut,wave8b,halibut
+aquaculture,entity/fish/atlantic_halibut,wave8b,halibut
+aquaculture,entity/fish/atlantic_herring,wave8b,small
+aquaculture,entity/fish/pink_salmon,wave8b,medium
+aquaculture,entity/fish/pollock,wave8b,medium
+aquaculture,entity/fish/rainbow_trout,wave8b,medium
+aquaculture,entity/fish/bayad,wave8b,catfish
+aquaculture,entity/fish/boulti,wave8b,small
+aquaculture,entity/fish/capitaine,wave8b,medium
+aquaculture,entity/fish/synodontis,wave8b,small
+aquaculture,entity/fish/smallmouth_bass,wave8b,medium
+aquaculture,entity/fish/bluegill,wave8b,small
+aquaculture,entity/fish/brown_trout,wave8b,medium
+aquaculture,entity/fish/carp,wave8b,large
+aquaculture,entity/fish/catfish,wave8b,catfish
+aquaculture,entity/fish/gar,wave8b,longnose
+aquaculture,entity/fish/minnow,wave8b,small
+aquaculture,entity/fish/muskellunge,wave8b,longnose
+aquaculture,entity/fish/perch,wave8b,small
+aquaculture,entity/fish/arapaima,wave8b,longnose
+aquaculture,entity/fish/piranha,wave8b,small
+aquaculture,entity/fish/tambaqui,wave8b,large
+aquaculture,entity/fish/brown_shrooma,wave8b,small
+aquaculture,entity/fish/red_shrooma,wave8b,small
+aquaculture,entity/fish/jellyfish,wave8b,jellyfish
+aquaculture,entity/fish/red_grouper,wave8b,medium
+aquaculture,entity/fish/tuna,wave8b,large
+aquaculture,entity/turtle/arrau_turtle,wave8b,turtle
+aquaculture,entity/turtle/box_turtle,wave8b,turtle
+aquaculture,entity/turtle/starshell_turtle,wave8b,turtle

@@ -1,44 +1,44 @@
 namespace,version,path,treatment,note
 aquaculture,2.7.22,block/fish_trap,illustrated,
-aquaculture,2.7.22,entity/fish/arapaima,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/atlantic_cod,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/atlantic_halibut,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/atlantic_herring,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/bayad,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/blackfish,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/bluegill,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/boulti,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/brown_shrooma,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/brown_trout,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/capitaine,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/carp,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/catfish,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/gar,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/jellyfish,review,Check mapped mesh UVs
+aquaculture,2.7.22,entity/fish/arapaima,illustrated,
+aquaculture,2.7.22,entity/fish/atlantic_cod,illustrated,
+aquaculture,2.7.22,entity/fish/atlantic_halibut,illustrated,
+aquaculture,2.7.22,entity/fish/atlantic_herring,illustrated,
+aquaculture,2.7.22,entity/fish/bayad,illustrated,
+aquaculture,2.7.22,entity/fish/blackfish,illustrated,
+aquaculture,2.7.22,entity/fish/bluegill,illustrated,
+aquaculture,2.7.22,entity/fish/boulti,illustrated,
+aquaculture,2.7.22,entity/fish/brown_shrooma,illustrated,
+aquaculture,2.7.22,entity/fish/brown_trout,illustrated,
+aquaculture,2.7.22,entity/fish/capitaine,illustrated,
+aquaculture,2.7.22,entity/fish/carp,illustrated,
+aquaculture,2.7.22,entity/fish/catfish,illustrated,
+aquaculture,2.7.22,entity/fish/gar,illustrated,
+aquaculture,2.7.22,entity/fish/jellyfish,illustrated,
 aquaculture,2.7.22,entity/fish/largemouth_bass,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/minnow,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/muskellunge,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/pacific_halibut,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/perch,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/pink_salmon,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/piranha,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/pollock,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/rainbow_trout,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/red_grouper,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/red_shrooma,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/smallmouth_bass,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/synodontis,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/tambaqui,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/fish/tuna,review,Check mapped mesh UVs
+aquaculture,2.7.22,entity/fish/minnow,illustrated,
+aquaculture,2.7.22,entity/fish/muskellunge,illustrated,
+aquaculture,2.7.22,entity/fish/pacific_halibut,illustrated,
+aquaculture,2.7.22,entity/fish/perch,illustrated,
+aquaculture,2.7.22,entity/fish/pink_salmon,illustrated,
+aquaculture,2.7.22,entity/fish/piranha,illustrated,
+aquaculture,2.7.22,entity/fish/pollock,illustrated,
+aquaculture,2.7.22,entity/fish/rainbow_trout,illustrated,
+aquaculture,2.7.22,entity/fish/red_grouper,illustrated,
+aquaculture,2.7.22,entity/fish/red_shrooma,illustrated,
+aquaculture,2.7.22,entity/fish/smallmouth_bass,illustrated,
+aquaculture,2.7.22,entity/fish/synodontis,illustrated,
+aquaculture,2.7.22,entity/fish/tambaqui,illustrated,
+aquaculture,2.7.22,entity/fish/tuna,illustrated,
 aquaculture,2.7.22,entity/rod/hook/double_obsidian_hook,review,Check mapped mesh UVs
 aquaculture,2.7.22,entity/rod/hook/glowstone_hook,review,Check mapped mesh UVs
 aquaculture,2.7.22,entity/rod/hook/obsidian_hook,review,Check mapped mesh UVs
 aquaculture,2.7.22,entity/rod/hook/obsidian_note_hook,review,Check mapped mesh UVs
 aquaculture,2.7.22,entity/rod/hook/quartz_hook,review,Check mapped mesh UVs
 aquaculture,2.7.22,entity/rod/hook/soul_sand_hook,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/turtle/arrau_turtle,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/turtle/box_turtle,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/turtle/starshell_turtle,review,Check mapped mesh UVs
+aquaculture,2.7.22,entity/turtle/arrau_turtle,illustrated,
+aquaculture,2.7.22,entity/turtle/box_turtle,illustrated,
+aquaculture,2.7.22,entity/turtle/starshell_turtle,illustrated,
 aquaculture,2.7.22,gui/container/fish_trap,review,Check interface layout and sprite bounds
 aquaculture,2.7.22,gui/container/tackle_box,review,Check interface layout and sprite bounds
 aquaculture,2.7.22,item/bucket_content/arapaima,illustrated,
