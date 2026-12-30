@@ -1,0 +1,26 @@
+[
+  [
+    "item/gun_ammo_ap",
+    "item/gun_ammo_explosive",
+    "item/gun_ammo_freezing",
+    "item/gun_ammo_incendiary",
+    "item/gun_ammo_weighted"
+  ],
+  [
+    "item/network_components/diagnostic_subroutine",
+    "item/network_components/network_api",
+    "item/network_components/network_data_storage",
+    "item/network_components/network_io_port",
+    "item/network_components/network_node",
+    "item/network_components/network_registry",
+    "item/network_components/nuke_virus",
+    "item/network_components/stop_worm"
+  ],
+  [
+    "item/drill_bit",
+    "item/drill_bit_compressed_iron",
+    "item/drill_bit_diamond",
+    "item/drill_bit_iron",
+    "item/drill_bit_netherite"
+  ]
+]
