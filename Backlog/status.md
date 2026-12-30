@@ -54,5 +54,13 @@ random grids in groups and as single blocks. In Chipped check the bordered raw m
 door halves, trapdoor transparency and glass against day and night backgrounds. Also check storage
 tiers in EMI, light states and moving fluid surfaces. The atlas snapshot cannot verify these behaviours.
 
-The remaining queue after Wave 2 contains 35730 candidate paths in 174 namespaces. Prioritise the
-Productive Trees and furniture families next. Review-only paths stay on their original mod textures.
+## Wave 3
+
+Each row links to the path decisions for one batch. Run Workshop/Run.cmd with the batch ID.
+Atlas counts compare frame count and aspect ratio against Full ObservedAtlas v1.7.
+Unobserved artwork needs client verification. Timing and UV alignment are unverified in game.
+The per-mod archives were checked against the combined build at both sizes.
+
+| Batch | Packs | Illustrated | Native | Review | Atlas matches | Unobserved |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [wave3a](wave3a.csv) | 1 | 2755 | 1 | 636 | 2755 | 0 |
