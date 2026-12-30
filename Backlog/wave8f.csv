@@ -523,140 +523,140 @@ exposure,1.9.21,photograph/aged_photograph_album_overlay,review,Check shader or 
 exposure,1.9.21,photograph/aged_photograph_overlay,review,Check shader or layer alignment and tint
 exposure,1.9.21,photograph/photograph,review,Check renderer and layer alignment
 exposure,1.9.21,photograph/photograph_album,review,Check renderer and layer alignment
-ftblibrary,2101.1.37,faces/alexsmobs/cachalot_whale,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/capuchin_monkey,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/crocodile,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/crow,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/elephant,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/gazelle,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/gorilla,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/grizzly_bear,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/hammerhead_shark,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/hummingbird,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/mimicube,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/moose,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/orca,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/platypus,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/raccoon,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/rattlesnake,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/roadrunner,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/snow_leopard,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/spectre,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/alexsmobs/warped_toad,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/ars_nouveau/starbuncle,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/ars_nouveau/whirlisprig,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/autumnity/snail,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/autumnity/turkey,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/buzzier_bees/moobloom,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/caverns_and_chasms/deeper,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/caverns_and_chasms/mime,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/caverns_and_chasms/skeleton_cat,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/caverns_and_chasms/skeleton_wolf,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/caverns_and_chasms/zombie_cat,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/caverns_and_chasms/zombie_chicken,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/caverns_and_chasms/zombie_wolf,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/eidolon/necromancer,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/eidolon/wraith,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/eidolon/zombie_brute,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/endergetic/booflo,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/environmental/deer,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/environmental/duck,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/environmental/slabfish,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/environmental/yak,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/hostile,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/iceandfire/amphithere,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/iceandfire/cockatrice,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/iceandfire/cyclops,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/iceandfire/fire_dragon,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/iceandfire/ghost,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/iceandfire/gorgon,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/iceandfire/hippocampus,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/iceandfire/hippogryph,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/iceandfire/hydra,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/iceandfire/ice_dragon,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/iceandfire/lightning_dragon,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/iceandfire/pixie,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/iceandfire/sea_serpent,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/iceandfire/siren,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/iceandfire/stymphalian_bird,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/meetyourfight/bellringer,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/meetyourfight/dame_fortuna,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/meetyourfight/swampjaw,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/axolotl,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/bat,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/bogged,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/camel,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/cat,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/chicken,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/cod,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/dolphin,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/donkey,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/drowned,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/ender_dragon,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/enderman,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/endermite,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/fox,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/frog,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/glow_squid,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/goat,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/hoglin,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/horse,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/llama,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/mule,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/parrot,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/phantom,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/rabbit,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/salmon,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/shulker,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/silverfish,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/skeleton_horse,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/slime,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/sniffer,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/squid,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/tadpole,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/trader_llama,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/tropical_fish,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/turtle,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/wolf,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/zoglin,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/zombie_horse,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/minecraft/zombified_piglin,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/normal,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/pneumaticcraft/amadrone,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/pneumaticcraft/collector_drone,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/pneumaticcraft/drone,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/pneumaticcraft/guard_drone,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/pneumaticcraft/harvesting_drone,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/pneumaticcraft/logistics_drone,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/quark/crab,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/quark/forgotten,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/quark/foxhound,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/quark/frog,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/quark/stoneling,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/quark/toretoise,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/quark/wraith,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/quark/wrapped,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/thermal/basalz,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/thermal/blitz,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/thermal/blizz,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/undergarden/brute,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/undergarden/dweller,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/undergarden/forgotten_guardian,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/undergarden/gloomper,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/undergarden/masticator,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/undergarden/muncher,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/undergarden/nargoyle,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/undergarden/rotbeast,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/undergarden/rotdweller,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/undergarden/rotling,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/undergarden/rotwalker,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/undergarden/scintling,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/undergarden/sploogie,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/undergarden/stoneborn,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/upgrade_aquatic/great_thrasher,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/upgrade_aquatic/nautilus,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/upgrade_aquatic/thrasher,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,faces/waddles/adelie_penguin,review,Check interface layout and sprite bounds
+ftblibrary,2101.1.37,faces/alexsmobs/cachalot_whale,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/capuchin_monkey,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/crocodile,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/crow,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/elephant,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/gazelle,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/gorilla,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/grizzly_bear,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/hammerhead_shark,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/hummingbird,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/mimicube,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/moose,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/orca,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/platypus,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/raccoon,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/rattlesnake,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/roadrunner,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/snow_leopard,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/spectre,illustrated,
+ftblibrary,2101.1.37,faces/alexsmobs/warped_toad,illustrated,
+ftblibrary,2101.1.37,faces/ars_nouveau/starbuncle,illustrated,
+ftblibrary,2101.1.37,faces/ars_nouveau/whirlisprig,illustrated,
+ftblibrary,2101.1.37,faces/autumnity/snail,illustrated,
+ftblibrary,2101.1.37,faces/autumnity/turkey,illustrated,
+ftblibrary,2101.1.37,faces/buzzier_bees/moobloom,illustrated,
+ftblibrary,2101.1.37,faces/caverns_and_chasms/deeper,illustrated,
+ftblibrary,2101.1.37,faces/caverns_and_chasms/mime,illustrated,
+ftblibrary,2101.1.37,faces/caverns_and_chasms/skeleton_cat,illustrated,
+ftblibrary,2101.1.37,faces/caverns_and_chasms/skeleton_wolf,illustrated,
+ftblibrary,2101.1.37,faces/caverns_and_chasms/zombie_cat,illustrated,
+ftblibrary,2101.1.37,faces/caverns_and_chasms/zombie_chicken,illustrated,
+ftblibrary,2101.1.37,faces/caverns_and_chasms/zombie_wolf,illustrated,
+ftblibrary,2101.1.37,faces/eidolon/necromancer,illustrated,
+ftblibrary,2101.1.37,faces/eidolon/wraith,illustrated,
+ftblibrary,2101.1.37,faces/eidolon/zombie_brute,illustrated,
+ftblibrary,2101.1.37,faces/endergetic/booflo,illustrated,
+ftblibrary,2101.1.37,faces/environmental/deer,illustrated,
+ftblibrary,2101.1.37,faces/environmental/duck,illustrated,
+ftblibrary,2101.1.37,faces/environmental/slabfish,illustrated,
+ftblibrary,2101.1.37,faces/environmental/yak,illustrated,
+ftblibrary,2101.1.37,faces/hostile,illustrated,
+ftblibrary,2101.1.37,faces/iceandfire/amphithere,illustrated,
+ftblibrary,2101.1.37,faces/iceandfire/cockatrice,illustrated,
+ftblibrary,2101.1.37,faces/iceandfire/cyclops,illustrated,
+ftblibrary,2101.1.37,faces/iceandfire/fire_dragon,illustrated,
+ftblibrary,2101.1.37,faces/iceandfire/ghost,illustrated,
+ftblibrary,2101.1.37,faces/iceandfire/gorgon,illustrated,
+ftblibrary,2101.1.37,faces/iceandfire/hippocampus,illustrated,
+ftblibrary,2101.1.37,faces/iceandfire/hippogryph,illustrated,
+ftblibrary,2101.1.37,faces/iceandfire/hydra,illustrated,
+ftblibrary,2101.1.37,faces/iceandfire/ice_dragon,illustrated,
+ftblibrary,2101.1.37,faces/iceandfire/lightning_dragon,illustrated,
+ftblibrary,2101.1.37,faces/iceandfire/pixie,illustrated,
+ftblibrary,2101.1.37,faces/iceandfire/sea_serpent,illustrated,
+ftblibrary,2101.1.37,faces/iceandfire/siren,illustrated,
+ftblibrary,2101.1.37,faces/iceandfire/stymphalian_bird,illustrated,
+ftblibrary,2101.1.37,faces/meetyourfight/bellringer,illustrated,
+ftblibrary,2101.1.37,faces/meetyourfight/dame_fortuna,illustrated,
+ftblibrary,2101.1.37,faces/meetyourfight/swampjaw,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/axolotl,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/bat,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/bogged,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/camel,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/cat,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/chicken,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/cod,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/dolphin,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/donkey,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/drowned,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/ender_dragon,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/enderman,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/endermite,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/fox,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/frog,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/glow_squid,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/goat,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/hoglin,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/horse,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/llama,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/mule,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/parrot,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/phantom,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/rabbit,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/salmon,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/shulker,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/silverfish,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/skeleton_horse,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/slime,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/sniffer,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/squid,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/tadpole,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/trader_llama,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/tropical_fish,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/turtle,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/wolf,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/zoglin,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/zombie_horse,illustrated,
+ftblibrary,2101.1.37,faces/minecraft/zombified_piglin,illustrated,
+ftblibrary,2101.1.37,faces/normal,illustrated,
+ftblibrary,2101.1.37,faces/pneumaticcraft/amadrone,illustrated,
+ftblibrary,2101.1.37,faces/pneumaticcraft/collector_drone,illustrated,
+ftblibrary,2101.1.37,faces/pneumaticcraft/drone,illustrated,
+ftblibrary,2101.1.37,faces/pneumaticcraft/guard_drone,illustrated,
+ftblibrary,2101.1.37,faces/pneumaticcraft/harvesting_drone,illustrated,
+ftblibrary,2101.1.37,faces/pneumaticcraft/logistics_drone,illustrated,
+ftblibrary,2101.1.37,faces/quark/crab,illustrated,
+ftblibrary,2101.1.37,faces/quark/forgotten,illustrated,
+ftblibrary,2101.1.37,faces/quark/foxhound,illustrated,
+ftblibrary,2101.1.37,faces/quark/frog,illustrated,
+ftblibrary,2101.1.37,faces/quark/stoneling,illustrated,
+ftblibrary,2101.1.37,faces/quark/toretoise,illustrated,
+ftblibrary,2101.1.37,faces/quark/wraith,illustrated,
+ftblibrary,2101.1.37,faces/quark/wrapped,illustrated,
+ftblibrary,2101.1.37,faces/thermal/basalz,illustrated,
+ftblibrary,2101.1.37,faces/thermal/blitz,illustrated,
+ftblibrary,2101.1.37,faces/thermal/blizz,illustrated,
+ftblibrary,2101.1.37,faces/undergarden/brute,illustrated,
+ftblibrary,2101.1.37,faces/undergarden/dweller,illustrated,
+ftblibrary,2101.1.37,faces/undergarden/forgotten_guardian,illustrated,
+ftblibrary,2101.1.37,faces/undergarden/gloomper,illustrated,
+ftblibrary,2101.1.37,faces/undergarden/masticator,illustrated,
+ftblibrary,2101.1.37,faces/undergarden/muncher,illustrated,
+ftblibrary,2101.1.37,faces/undergarden/nargoyle,illustrated,
+ftblibrary,2101.1.37,faces/undergarden/rotbeast,illustrated,
+ftblibrary,2101.1.37,faces/undergarden/rotdweller,illustrated,
+ftblibrary,2101.1.37,faces/undergarden/rotling,illustrated,
+ftblibrary,2101.1.37,faces/undergarden/rotwalker,illustrated,
+ftblibrary,2101.1.37,faces/undergarden/scintling,illustrated,
+ftblibrary,2101.1.37,faces/undergarden/sploogie,illustrated,
+ftblibrary,2101.1.37,faces/undergarden/stoneborn,illustrated,
+ftblibrary,2101.1.37,faces/upgrade_aquatic/great_thrasher,illustrated,
+ftblibrary,2101.1.37,faces/upgrade_aquatic/nautilus,illustrated,
+ftblibrary,2101.1.37,faces/upgrade_aquatic/thrasher,illustrated,
+ftblibrary,2101.1.37,faces/waddles/adelie_penguin,illustrated,
 ftblibrary,2101.1.37,gui/background,review,Check interface layout and sprite bounds
 ftblibrary,2101.1.37,gui/background_squares,review,Check interface layout and sprite bounds
 ftblibrary,2101.1.37,gui/entity,review,Check interface layout and sprite bounds

@@ -5,6 +5,7 @@ module.exports=kit=>{
  const extra=require('./icons.cjs')(f)
  const inlays=require('./inlays.json')
  return key=>{
+  if(key.startsWith('faces/'))return require('./faces.cjs')(key)
   if(Object.hasOwn(inlays,key))return extra(key)
   const n=key.split('/').pop(),has=x=>n.includes(x),folder=x=>key.includes('/'+x+'/')
   const item=key.startsWith('item/'),index=Number(n.match(/[0-9]+$/)?.[0]||0)
