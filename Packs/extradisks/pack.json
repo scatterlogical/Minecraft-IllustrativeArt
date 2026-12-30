@@ -1,0 +1,8 @@
+{
+  "namespace": "extradisks",
+  "version": "1.21.1-4.0.15",
+  "native": {},
+  "review": {
+    "gui/advancements": "Needs dedicated drawing or model verification"
+  }
+}

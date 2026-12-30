@@ -1,0 +1,15 @@
+{
+  "namespace": "expandedae",
+  "version": "2.1.1",
+  "native": {},
+  "review": {
+    "block/crafting/exp_crafting_accelerator_1m": "Check aspect and frame timing",
+    "block/crafting/exp_crafting_accelerator_1m_light": "Check aspect and frame timing",
+    "gui/states": "Needs dedicated drawing or model verification",
+    "item/artificial_universe_cell": "Check aspect and frame timing",
+    "item/artificial_universe_cell_blank": "Check aspect and frame timing",
+    "item/unused/base_card": "Needs dedicated drawing or model verification",
+    "item/unused/greater_acceleration_card": "Needs dedicated drawing or model verification",
+    "item/unused/sticky_card_alternative": "Needs dedicated drawing or model verification"
+  }
+}

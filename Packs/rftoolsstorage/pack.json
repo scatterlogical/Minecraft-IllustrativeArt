@@ -1,0 +1,13 @@
+{
+  "namespace": "rftoolsstorage",
+  "version": "1.21-6.0.5",
+  "native": {},
+  "review": {
+    "gui/craftinggrid": "Needs dedicated drawing or model verification",
+    "gui/craftingmanager": "Needs dedicated drawing or model verification",
+    "gui/modularstorage": "Needs dedicated drawing or model verification",
+    "gui/modularstoragetop": "Needs dedicated drawing or model verification",
+    "gui/storagescanner": "Needs dedicated drawing or model verification",
+    "block/overlaynone": "Needs dedicated drawing or model verification"
+  }
+}

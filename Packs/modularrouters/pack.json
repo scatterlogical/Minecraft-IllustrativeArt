@@ -1,0 +1,26 @@
+{
+  "namespace": "modularrouters",
+  "version": "13.2.7",
+  "native": {
+    "block/template_frame": "Keep technical helper texture"
+  },
+  "review": {
+    "block/modular_router_front_active": "Check aspect and frame timing",
+    "gui/bulkitemfilter": "Needs dedicated drawing or model verification",
+    "gui/energy_widget": "Needs dedicated drawing or model verification",
+    "gui/inspectionfilter": "Needs dedicated drawing or model verification",
+    "gui/modfilter": "Needs dedicated drawing or model verification",
+    "gui/module": "Needs dedicated drawing or model verification",
+    "gui/regexfilter": "Needs dedicated drawing or model verification",
+    "gui/router": "Needs dedicated drawing or model verification",
+    "gui/sync_upgrade": "Needs dedicated drawing or model verification",
+    "gui/tagfilter": "Needs dedicated drawing or model verification",
+    "gui/widgets": "Needs dedicated drawing or model verification",
+    "misc/particleblob": "Needs dedicated drawing or model verification",
+    "patchouli/augments": "Needs dedicated drawing or model verification",
+    "patchouli/bulk_filter": "Needs dedicated drawing or model verification",
+    "patchouli/modular_router": "Needs dedicated drawing or model verification",
+    "patchouli/module_gui": "Needs dedicated drawing or model verification",
+    "patchouli/router_gui": "Needs dedicated drawing or model verification"
+  }
+}

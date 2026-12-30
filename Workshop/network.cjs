@@ -6,7 +6,7 @@ module.exports=kit=>{
  const grades=[s,o,t,b,u,r,v,g,m,q]
  const spectrum={energy:b,soul:g,source:v,fluid:u,chemical:l}
  const sigil=kind=>({energy:()=>bolt(b),soul:()=>fire(g),source:()=>jewel(v),fluid:()=>drop(u),
-  chemical:()=>flask(l)})[kind]()
+  chemical:()=>flask(l),item:()=>f.box(o)})[kind]()
  const meter=(tier,x,cy)=>at(x,cy,repeat(5,i=>plate(i<=tier%5?grades[tier]:d,i*15,0,13,tier>=5?13:9,2)))
  const drive=(kind,tier,shape)=>{
   const color=grades[tier],sign=sigil(kind)
