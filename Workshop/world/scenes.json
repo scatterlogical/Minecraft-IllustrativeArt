@@ -16,7 +16,8 @@
       "create_enchantment_industry"
     ],
     "blocks": [
-      "create_enchantment_industry:ender_woven_bag"
+      "create_enchantment_industry:ender_woven_bag",
+      "dndecor:diagonal_girder"
     ],
     "optional": [
       "dndecor:amber_velvet_block"
@@ -39,7 +40,9 @@
       "chipped:bordered_mud",
       "chipped:bordered_purpur_block",
       "chipped:bordered_red_sandstone",
-      "chipped:bordered_raw_iron_block"
+      "chipped:bordered_raw_iron_block",
+      "chipped:glass_acacia_door",
+      "chipped:glass_oak_door"
     ]
   },
   "chisel": {
@@ -103,7 +106,11 @@
       "pneumaticcraft:oil",
       "pneumaticcraft:kerosene",
       "pneumaticcraft:diesel",
-      "pneumaticcraft:lubricant"
+      "pneumaticcraft:lubricant",
+      "crystalix:bordered_crystalix_glass",
+      "securitycraft:reinforced_glass",
+      "railcraft:red_strengthened_glass",
+      "connectedglass:clear_glass"
     ]
   },
   "storage": {
@@ -164,7 +171,8 @@
       "bibliocraft:acacia_fancy_clock",
       "morered:and_2_gate",
       "morered:red_alloy_wire",
-      "mcwfurnitures:acacia_kitchen_sink"
+      "mcwfurnitures:acacia_kitchen_sink",
+      "bibliocraft:red_oak_display_case"
     ],
     "optional": [
       "ldlib2:test_2"
@@ -230,7 +238,10 @@
       "sawmill:sawmill",
       "supplementaries:cage",
       "enderio:fluid_tank",
-      "enderio:pressurized_fluid_tank"
+      "enderio:pressurized_fluid_tank",
+      "enderio:clear_glass",
+      "forbidden_arcanus:runic_glass",
+      "forbidden_arcanus:deorum_glass"
     ]
   },
   "magic": {
@@ -279,7 +290,8 @@
       "cataclysm:void_lantern_block",
       "theurgy:mercury_catalyst",
       "cataclysm:cursed_tombstone",
-      "occultism:otherplanks_hanging_sign"
+      "occultism:otherplanks_hanging_sign",
+      "occultism:otherglass_natural"
     ]
   },
   "machines": {
@@ -331,7 +343,8 @@
       "oritech:accelerator_controller",
       "refinedtypes:network_energizer",
       "advanced_ae:quantum_infusion_block",
-      "merequester:requester"
+      "merequester:requester",
+      "oritech:industrial_glass_block"
     ]
   },
   "tools": {
@@ -373,7 +386,9 @@
       "excessive_utilities:bedrockium_drum",
       "sgearmetalworks:uru_metal_block",
       "tempad:timedoor_projector",
-      "productivetrees:soul_tree_hanging_sign"
+      "productivetrees:soul_tree_hanging_sign",
+      "excessive_utilities:carved_glass",
+      "excessive_utilities:heart_glass"
     ]
   },
   "compression": {
@@ -496,7 +511,6 @@
   "railway": {
     "mods": [
       "CreateDragonsPlus-1.11.9.jar",
-      "Design-n-Decor-1.21.1-2.2b.jar",
       "create-1.21.1-6.0.10.jar",
       "create-enchantment-industry-2.5.4b.jar",
       "fusion-1.3.15a-neoforge-mc1.21.1.jar",
@@ -513,7 +527,6 @@
       "create",
       "create_dragons_plus",
       "create_enchantment_industry",
-      "dndecor",
       "hexcasting",
       "natures_spirit",
       "railways",
@@ -521,7 +534,6 @@
       "tfc"
     ],
     "blocks": [
-      "dndecor:diagonal_girder",
       "create_dragons_plus:dragon_breath",
       "create_enchantment_industry:super_experience_block",
       "rechiseledcreate:acacia_window_covered",

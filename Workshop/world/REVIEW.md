@@ -1,0 +1,84 @@
+# Matched in-world review
+
+Run the [world probe](README.md) with the same installed mods for an unmodified control and both pack sizes.
+Each run creates a separate game directory per group. The three commands below expect standalone pack archives
+in `out/all/64x` and `out/all/128x`, plus the JARs named by [scenes.json](scenes.json) in the client's pool.
+
+```bat
+python Workshop\world\run_world.py C:\ProbeClient out\stock --baseline --trace-layers --exercises
+python Workshop\world\run_world.py C:\ProbeClient out\small --size 64 --trace-layers --exercises
+python Workshop\world\run_world.py C:\ProbeClient out\large --size 128 --trace-layers --exercises
+python Workshop\world\compare_world.py out\qa out\all --stock out\stock --small out\small --large out\large --exercises
+node Workshop\world\review_world.cjs out\qa out\plates
+```
+
+Use fresh directories. For a shorter check add the same `--only` groups or `--samples` count to the four
+Python commands. To sample only selected groups multiple times, append
+`--samples 3 --sample-groups fluids glass layouts spells` to all four commands. The remaining pages
+will receive a single frame. The runner's `--compact` option uses three processors, serial garbage collection, limited
+tiered compilation and two Mesa software threads. The renderer still uses the normal game client. For large
+groups choose a Java heap with enough headroom for loading a world, including server shutdown. The timeout
+covers the entire client process. Inspect `client.log` on any launch or shutdown failure.
+
+## Additional scenes
+
+[exercises.json](exercises.json) appends pages of one to four subjects to the regular placement plan.
+The runner expands each equipment list to fully qualified registry IDs in `plan.json`. The resulting
+`world-probe/exercises.tsv` records the requested and observed values for every capture.
+
+* `single`, `corner`, `grid` and `notch` build isolated, L-shaped, solid 3 by 3 and U-shaped walls.
+  Check outer edges, inner corners, centre tiles and glass transparency. Chisel runs both with and
+  without Athena in the regular plan. The extra Chisel shapes use Athena.
+* `open` and `closed` set the door state on both halves. `lit` and `unlit` set the light state.
+  These comparisons exercise the state-dependent meshes and textures without simulating interactions.
+* `entity` spawns a persistent mob with AI and gravity disabled. `front` and `back` equip an armour stand
+  in head, chest, legs, feet, main hand and off hand order. A dash skips a slot. Items following the
+  first inherit its namespace unless supplied explicitly. The probe checks the actual client entity
+  and equipment IDs, including held items.
+
+These are stationary checks. They do not establish movement, attack, damage or player-specific behaviour.
+A visible model may use generated sprites, a special renderer, or a texture from another mod.
+
+## Reading the comparison
+
+Keep the plan, mods, archives, screenshots and trace files together. Pass additional retry directories after
+the first directory for a condition, such as `--small out\small out\retry`. The comparison selects the latest
+completed group matching the plan, active local packs and current archive hashes. The retained mod JARs
+must match the control. Rebuilds that change archive bytes require new captures of the affected groups.
+
+* `summary.json` counts groups, regular placements, extra subjects, frames and provider results.
+* `providers.tsv` associates each traced sprite or cached texture with its pack and lookup method.
+  The summary's `unique_world_selections` counts distinct selected textures seen in quads, fluid
+  handlers or new cache entries after title. Some renderer paths bypass these lookups.
+* `archives.tsv` identifies the run and SHA-256 for each tested release archive.
+* `findings.tsv` distinguishes missing default sprites and inspection failures also seen in stock
+  from new failures. Default models are queried with empty model data. Some custom renderers return
+  no quads or a missing sprite in that situation. Inspect placed results and screenshots separately.
+* `frames.json` links the source captures with SHA-256 digests and left-to-right subjects. The Node
+  tool uses Sharp and verifies each image before making review plates. Use `--full` for uncropped views.
+  The regular view crops the central horizontal strip with the objects at native pixel scale.
+
+Compare each stock, 64x and 128x triplet for shape, orientation, transparency, joins, texture placement,
+missing artwork and clipping. Matching IDs, atlas entries and absence of magenta alone cannot prove a
+correct appearance. The screenshot plates and local mod files belong in the review workspace.
+
+For an opacity check, correlate the same release's filled alpha candidates with its instrumented layers.
+
+```bat
+python Workshop\world\check_opacity.py C:\Mods out\all out\glass.tsv --size 128 --filled --filter "*glass*"
+python Workshop\world\check_layers.py out\layers.tsv out\large --filled out\glass.tsv
+```
+
+The filled screen uses alpha 26 out of 255. Near-solid coverage in a cutout layer can seal windows that
+were open in stock. A translucent layer can still be see-through with nonzero alpha across the whole image.
+
+## Comparing successive frames
+
+```bat
+python Workshop\world\frame_stats.py out\qa out\changes.tsv
+```
+
+This command verifies screenshot hashes and measures RGB changes across each triplet and from the previous
+frame on the same page. The 8 and 48 thresholds count pixels where any channel differs by more than the
+specified value out of 255. Review unchanged views and large differences on the plates. Changes can also
+come from particles, lighting or moving actors. Pixel changes alone cannot establish which effect animated.

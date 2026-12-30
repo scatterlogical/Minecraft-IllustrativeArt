@@ -34,6 +34,17 @@ def texture(path):
     return relative.removesuffix(".mcmeta").removesuffix(".png")
 
 
+def runtime_sprites(folder):
+    paths = defaultdict(set)
+    providers = folder / "world-probe/providers.tsv"
+    if providers.is_file():
+        with providers.open(encoding="utf8", newline="") as stream:
+            for row in csv.DictReader(stream, delimiter="\t"):
+                if row["sprite"] != "-":
+                    paths[row["sample"]].add(row["sprite"])
+    return paths
+
+
 def changes(root, release, references):
     plan = json.loads((root / "plan.json").read_text())
     for record in compare_archives([root], release):
@@ -55,12 +66,16 @@ def changes(root, release, references):
         before = index(source)
         after = index(current)
         paths = {texture(path) for path in before.keys() | after.keys() if before.get(path) != after.get(path)}
-        overlaps = [(block, name) for block in plan[group]["blocks"]
-                    for name in sorted(references[block.partition("@")[0]] & paths)]
+        observed = runtime_sprites(root / group)
+        overlaps = {(block, name) for block in plan[group]["blocks"]
+                    for name in references[block.partition("@")[0]] & paths}
+        runtime = {(sample, name) for sample, sprites in observed.items() for name in sprites & paths}
+        overlaps.update(runtime)
         if not overlaps:
             yield dict(**prefix, status="no_static_link", changed=len(paths))
-        for block, name in overlaps:
-            yield dict(**prefix, status="linked", changed=len(paths), block=block, texture=name)
+        for block, name in sorted(overlaps):
+            status = "observed" if (block, name) in runtime else "linked"
+            yield dict(**prefix, status=status, changed=len(paths), block=block, texture=name)
 
 
 def main():
@@ -76,6 +91,7 @@ def main():
     write_rows(args.output, rows, fields)
     print("Groups with changed packs", sorted({row["group"] for row in rows}))
     print("Groups with linked changes", sorted({row["group"] for row in rows if row["status"] == "linked"}))
+    print("Groups with observed changes", sorted({row["group"] for row in rows if row["status"] == "observed"}))
 
 
 if __name__ == "__main__":

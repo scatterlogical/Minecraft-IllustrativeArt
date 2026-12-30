@@ -5,18 +5,23 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
+import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Set;
 import java.util.UUID;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.Screenshot;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.TitleScreen;
+import net.minecraft.client.renderer.RenderType;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.inventory.InventoryMenu;
 import net.minecraft.world.Difficulty;
 import net.minecraft.world.level.GameRules;
 import net.minecraft.world.level.GameType;
@@ -28,12 +33,17 @@ import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 import net.minecraft.world.level.levelgen.WorldOptions;
 import net.minecraft.world.level.levelgen.presets.WorldPresets;
+import net.minecraft.world.level.material.Fluid;
+import net.minecraft.world.level.material.Fluids;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.client.event.RenderFrameEvent;
 import net.neoforged.neoforge.client.event.ScreenEvent;
+import net.neoforged.neoforge.client.extensions.common.IClientFluidTypeExtensions;
+import net.neoforged.neoforge.client.model.data.ModelData;
 import net.neoforged.neoforge.common.NeoForge;
+import net.neoforged.neoforge.common.extensions.IBlockGetterExtension;
 import net.neoforged.neoforge.common.extensions.ILevelExtension;
 import net.neoforged.neoforge.fluids.FluidStack;
 import net.neoforged.neoforge.fluids.capability.IFluidHandler;
@@ -43,8 +53,13 @@ public final class WorldProbe {
     private final Path output = Path.of("world-probe");
     private final String world = "Illustrated-" + UUID.randomUUID();
     private final List<String> evidence = new ArrayList<>();
+    private final Set<String> providers = new LinkedHashSet<>();
+    private final Set<ResourceLocation> uncached = new LinkedHashSet<>();
+    private final Set<String> layers = new LinkedHashSet<>();
     private final List<List<String>> pages = new ArrayList<>();
     private final int captures = Integer.getInteger("illustrated.samples", 1);
+    private final Exercises exercises = new Exercises();
+    private final List<String> exerciseResults = new ArrayList<>();
     private int page;
     private int captureIndex;
     private int frames;
@@ -73,6 +88,7 @@ public final class WorldProbe {
             Files.createDirectory(output);
             var selected = client.getResourcePackRepository().getSelectedIds();
             Files.write(output.resolve("packs.txt"), selected);
+            var targets = Set.copyOf(Files.readAllLines(Path.of("namespaces.txt")));
             for (String mod : Files.readAllLines(Path.of("required.txt"))) {
                 if (!selected.contains("file/" + mod + ".zip")) throw new IOException("Inactive pack " + mod);
             }
@@ -85,6 +101,12 @@ public final class WorldProbe {
             }
             if (pages.isEmpty() || pages.size() > 47) throw new IOException("Require 1 to 47 scenes per world");
             evidence.add("image\tslot\trequested\tobserved\tblock_entity\tfluid\tstate");
+            providers.add("sample\tsource\tsprite\tprovider\tstitched");
+            exerciseResults.add("image\tslot\trequest\tobserved");
+            uncached.addAll(client.getResourceManager().listResources("textures", id ->
+                targets.contains(id.getNamespace()) && id.getPath().endsWith(".png")).keySet());
+            cached(client, "title", "cached_title");
+            if (Boolean.getBoolean("illustrated.layers")) traceLayers(client, targets);
             client.tell(() -> create(client, screen));
         } catch (Exception error) {
             error.printStackTrace();
@@ -108,7 +130,14 @@ public final class WorldProbe {
     }
 
     private BlockPos position(int slot) {
-        return new BlockPos(3 + slot * 3, 80 + page * 5, 7);
+        int x = 3 + slot * 3;
+        if (pages.get(page).get(0).contains("=")) x = switch (slot) {
+            case 0 -> 2;
+            case 1 -> 5;
+            case 2 -> 8;
+            default -> 12;
+        };
+        return new BlockPos(x, 80 + page * 5, 7);
     }
 
     private BlockState sample(String id) {
@@ -132,6 +161,12 @@ public final class WorldProbe {
         return level.getCapability(Capabilities.FluidHandler.BLOCK, pos, null);
     }
 
+    private boolean wall(String id) {
+        return (id.contains("glass") && !id.endsWith("_door")) || id.contains("_planks_") || id.startsWith("chisel:")
+            || id.equals("twilightforest:blue_force_field")
+            || id.matches("chipped:(bordered|brick_bordered)_.*");
+    }
+
     private void place(MinecraftServer server, UUID playerId) {
         try {
             var level = server.overworld();
@@ -147,13 +182,15 @@ public final class WorldProbe {
             }
             for (int slot = 0; slot < ids.size(); slot++) {
                 var origin = position(slot);
+                if (ids.get(slot).contains("=")) {
+                    exercises.place(level, origin, ids.get(slot));
+                    continue;
+                }
                 String[] request = ids.get(slot).split("@");
                 String id = request[0];
                 var state = sample(id);
                 if (state.is(Blocks.AIR)) continue;
-                boolean wall = id.contains("glass") || id.contains("_planks_") || id.startsWith("chisel:")
-                    || id.equals("twilightforest:blue_force_field")
-                    || id.matches("chipped:(bordered|brick_bordered)_.*");
+                boolean wall = wall(id);
                 if (!state.getFluidState().isEmpty()) {
                     for (var direction : Direction.Plane.HORIZONTAL) {
                         level.setBlock(origin.relative(direction), Blocks.GLASS.defaultBlockState(), 2);
@@ -189,7 +226,9 @@ public final class WorldProbe {
                     }
                 }
             }
-            player.connection.teleport(8.5, position(0).getY() + 2.0, 12.1, 180.0f, 29.0f);
+            boolean exercise = ids.get(0).contains("=");
+            player.connection.teleport(8.5, position(0).getY() + 2.0, exercise ? 13.1 : 12.1, 180.0f,
+                exercise ? 22.0f : 29.0f);
             placed = true;
         } catch (Throwable error) {
             failed = error;
@@ -234,15 +273,118 @@ public final class WorldProbe {
         }
     }
 
+    private void cached(Minecraft client, String sample, String source) {
+        // The two-argument lookup returns its fallback without requesting a new texture.
+        var textures = client.getTextureManager();
+        uncached.removeIf(path -> {
+            if (textures.getTexture(path, null) == null) return false;
+            var provider = client.getResourceManager().getResource(path)
+                .map(resource -> resource.sourcePackId()).orElse("unresolved");
+            String relative = path.getPath().substring("textures/".length(), path.getPath().length() - 4);
+            providers.add(String.join("\t", sample, source, path.withPath(relative).toString(), provider, "-"));
+            return true;
+        });
+    }
+
+    private String layerName(RenderType layer) {
+        if (layer == RenderType.cutout()) return "cutout";
+        if (layer == RenderType.cutoutMipped()) return "cutout_mipped";
+        if (layer == RenderType.translucent()) return "translucent";
+        if (layer == RenderType.solid()) return "solid";
+        return "other";
+    }
+
+    private void traceLayers(Minecraft client, Set<String> targets) throws IOException {
+        layers.add("mode\tblock\tlayer\tsprite");
+        for (var entry : BuiltInRegistries.BLOCK.entrySet()) {
+            var id = entry.getKey().location();
+            if (!targets.contains(id.getNamespace())) continue;
+            try {
+                var state = entry.getValue().defaultBlockState();
+                var model = client.getBlockRenderer().getBlockModel(state);
+                var data = ModelData.EMPTY;
+                int count = 0;
+                for (var layer : model.getRenderTypes(state, RandomSource.create(42), data)) {
+                    for (int index = -1; index < 6; index++) {
+                        var direction = index < 0 ? null : Direction.values()[index];
+                        for (var quad : model.getQuads(state, direction, RandomSource.create(42), data, layer)) {
+                            var sprite = quad.getSprite().contents().name();
+                            layers.add("default\t" + id + "\t" + layerName(layer) + "\t" + sprite);
+                            count++;
+                        }
+                    }
+                }
+                if (count == 0) layers.add("default\t" + id + "\tno_quads\t-");
+            } catch (RuntimeException error) {
+                layers.add("default\t" + id + "\tinspect_error\t" + error.getClass().getSimpleName());
+            }
+        }
+        Files.write(output.resolve("layers.tsv"), layers);
+    }
+
+    private void sprite(Minecraft client, String sample, String source, ResourceLocation id) {
+        if (id == null) return;
+        var path = id.withPath("textures/" + id.getPath() + ".png");
+        var provider = client.getResourceManager().getResource(path)
+            .map(resource -> resource.sourcePackId()).orElse("unresolved");
+        var actual = client.getTextureAtlas(InventoryMenu.BLOCK_ATLAS).apply(id).contents().name();
+        providers.add(String.join("\t", sample, source, id.toString(), provider, Boolean.toString(actual.equals(id))));
+    }
+
+    private void inspect(Minecraft client, String sample, BlockPos pos, BlockState state, Fluid fluid) {
+        try {
+            var model = client.getBlockRenderer().getBlockModel(state);
+            var base = ((IBlockGetterExtension) client.level).getModelData(pos);
+            var data = model.getModelData(client.level, pos, state, base);
+            long seed = state.getSeed(pos);
+            Set<ResourceLocation> sprites = new LinkedHashSet<>();
+            for (var layer : model.getRenderTypes(state, RandomSource.create(seed), data)) {
+                for (int index = -1; index < 6; index++) {
+                    var direction = index < 0 ? null : Direction.values()[index];
+                    for (var quad : model.getQuads(state, direction, RandomSource.create(seed), data, layer)) {
+                        var sprite = quad.getSprite().contents().name();
+                        sprites.add(sprite);
+                        if (!layers.isEmpty()) {
+                            layers.add("placed\t" + sample + "\t" + layerName(layer) + "\t" + sprite);
+                        }
+                    }
+                }
+            }
+            for (var id : sprites) sprite(client, sample, "quad", id);
+            if (sprites.isEmpty()) providers.add(sample + "\tno_quads\t-\t-\t-");
+            if (fluid != Fluids.EMPTY) {
+                var textures = IClientFluidTypeExtensions.of(fluid);
+                var stack = new FluidStack(fluid, 1000);
+                sprite(client, sample, "still", textures.getStillTexture(stack));
+                sprite(client, sample, "flow", textures.getFlowingTexture(stack));
+                sprite(client, sample, "overlay", textures.getOverlayTexture(stack));
+            }
+        } catch (RuntimeException error) {
+            providers.add(sample + "\tinspect_error\t-\t" + error.getClass().getSimpleName() + "\t-");
+            System.err.println("World sprite inspection " + sample + " " + error);
+        }
+    }
+
     private void save(Minecraft client) throws IOException {
         String suffix = captureIndex == 0 ? "" : "-" + captureIndex;
         String filename = "scene-" + page + suffix + ".png";
         try (NativeImage image = Screenshot.takeScreenshot(client.getMainRenderTarget())) {
             image.writeToFile(output.resolve(filename));
         }
+        cached(client, filename, "cached_world");
         var ids = pages.get(page);
         for (int slot = 0; slot < ids.size(); slot++) {
             var pos = position(slot);
+            if (ids.get(slot).contains("=")) {
+                String sample = ids.get(slot);
+                List<BlockPos> locations = new ArrayList<>();
+                String result = exercises.verify(client, pos, sample, locations);
+                for (var location : locations) {
+                    inspect(client, sample, location, client.level.getBlockState(location), Fluids.EMPTY);
+                }
+                exerciseResults.add(String.join("\t", filename, Integer.toString(slot), sample, result));
+                continue;
+            }
             var state = client.level.getBlockState(pos);
             var entity = client.level.getBlockEntity(pos);
             var fluid = state.getFluidState().getType();
@@ -250,12 +392,29 @@ public final class WorldProbe {
                 var handler = tank((ILevelExtension) client.level, pos);
                 if (handler != null && handler.getTanks() > 0) fluid = handler.getFluidInTank(0).getFluid();
             }
+            if (!state.is(Blocks.AIR)) {
+                String sample = ids.get(slot);
+                inspect(client, sample, pos, state, fluid);
+                boolean wall = wall(sample.split("@")[0]);
+                int height = wall || state.hasProperty(BlockStateProperties.DOUBLE_BLOCK_HALF) ? 2 : 1;
+                for (int y = 0; y < height; y++) {
+                    for (int x = 0; x < (wall ? 2 : 1); x++) {
+                        if (x == 0 && y == 0) continue;
+                        var secondary = pos.offset(x, y, 0);
+                        var neighbour = client.level.getBlockState(secondary);
+                        if (neighbour.is(state.getBlock())) inspect(client, sample, secondary, neighbour, Fluids.EMPTY);
+                    }
+                }
+            }
             evidence.add(String.join("\t", filename, Integer.toString(slot), ids.get(slot),
                 BuiltInRegistries.BLOCK.getKey(state.getBlock()).toString(),
                 entity == null ? "-" : BuiltInRegistries.BLOCK_ENTITY_TYPE.getKey(entity.getType()).toString(),
                 BuiltInRegistries.FLUID.getKey(fluid).toString(), state.toString()));
         }
         Files.write(output.resolve("index.tsv"), evidence);
+        Files.write(output.resolve("exercises.tsv"), exerciseResults);
+        Files.write(output.resolve("providers.tsv"), providers);
+        if (!layers.isEmpty()) Files.write(output.resolve("layers.tsv"), layers);
         System.out.println("World capture " + filename + " " + ids);
     }
 }
