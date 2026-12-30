@@ -70,6 +70,21 @@ module.exports=function panelArt(name,state,c,w,h,key){
     return repeat(n+1,i=>path(arc(i),ink,2.05)+path(arc(i),'#89f1ee',1.14))
   }
   switch(name){
+    case 'inventoryChevron':{
+      // Keep the head three native pixels tall so both directions survive GUI scale one.
+      const side=fill('M0 .2H2.2L3.6 1.5L2.2 2.8H0L1.2 1.5Z','#e1c589')
+      const head=fill('M3.7 2.9L6.5 .1H7.5L10.3 2.9Z','#c78cef')+
+        fill('M4 2.7L6.6 .2H7.4L8.6 1.4H6.2Z','#f0c2ff')+
+        fill('M4.4 2.3H9.6L10.3 2.9H3.7Z','#9052b6')
+      const arrow=state==='down'?on(0,3,scale(1,-1,head)):head
+      return scale(w/14,h/3,side+on(14,0,scale(-1,1,side))+arrow)
+    }
+    case 'pageLeft':case 'pageRight':{
+      const shade=state==='off'?'#9e879b':'#f3d298'
+      const leaf=trace('M.6 .6L6 .9L4.6 2.4Q9.1 8.1 13.1 1.4Q13.1 10.8 3 4L1.3 5.6Z',ink,.6,shade)+
+        fill('M1.2 1.1L5.3 1.3L4.2 2.2L1.9 1.8L1.5 3.8Z',shine(shade,.55))
+      return scale(w/14,h/8,name==='pageLeft'?leaf:on(14,0,scale(-1,1,leaf)))
+    }
     case 'mountains':return mountains()
     case 'ritual':return full(w,h,ritual(state))
     case 'trainmap':return trainmap()

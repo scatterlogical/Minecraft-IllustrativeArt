@@ -39,7 +39,7 @@
     "h": 3,
     "scale": 8,
     "parts": [
-      ["up", 0, 0, 14, 3]
+      ["inventoryChevron:up", 0, 0, 14, 3]
     ]
   },
   "gui/craft_clear": {
@@ -218,7 +218,7 @@
     "h": 8,
     "scale": 8,
     "parts": [
-      ["revert:off", 0, 0, 14, 8]
+      ["pageLeft:off", 0, 0, 14, 8]
     ]
   },
   "gui/documentation/doc_button_next_page_left_hover": {
@@ -226,7 +226,7 @@
     "h": 8,
     "scale": 8,
     "parts": [
-      ["revert:paper", 0, 0, 14, 8]
+      ["pageLeft:paper", 0, 0, 14, 8]
     ]
   },
   "gui/documentation/doc_button_next_page_right": {
@@ -234,7 +234,7 @@
     "h": 8,
     "scale": 8,
     "parts": [
-      ["reset:off", 0, 0, 14, 8]
+      ["pageRight:off", 0, 0, 14, 8]
     ]
   },
   "gui/documentation/doc_button_next_page_right_hover": {
@@ -242,7 +242,7 @@
     "h": 8,
     "scale": 8,
     "parts": [
-      ["reset:paper", 0, 0, 14, 8]
+      ["pageRight:paper", 0, 0, 14, 8]
     ]
   },
   "gui/documentation/doc_button_section": {
@@ -642,7 +642,7 @@
     "h": 3,
     "scale": 8,
     "parts": [
-      ["down", 0, 0, 14, 3]
+      ["inventoryChevron:down", 0, 0, 14, 3]
     ]
   },
   "gui/familiar_tab": {
