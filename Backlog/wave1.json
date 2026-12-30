@@ -1,0 +1,750 @@
+{
+  "additional_lights": [
+    "block/allamp",
+    "block/fire_lit_l",
+    "block/fire_lit_s",
+    "block/glass",
+    "block/soul_fire_lit_l",
+    "block/soul_fire_lit_s",
+    "item/soul_wand"
+  ],
+  "addon_gancho": [
+    "gui/sprites/banner",
+    "item/conector",
+    "item/grapple_swing",
+    "item/plunger_launcher_test",
+    "item/plunger_tether",
+    "item/spool_joint",
+    "item/tether_spool",
+    "item/tube"
+  ],
+  "advanced_ae": [
+    "block/crafting/quantum_structure_formed_face",
+    "item/adv_pattern_encoder_curio",
+    "item/quantum_armor",
+    "item/quantum_armor_tint",
+    "item/quantum_armor_tint_glowmask"
+  ],
+  "ae2addonlib": [
+    "block/water_flowing",
+    "block/water_overlay",
+    "block/water_still",
+    "guis/states"
+  ],
+  "ae2netanalyser": [
+    "gui/color_configer",
+    "item/network_analyser",
+    "item/tick_analyser"
+  ],
+  "allthecompressed": [
+    "block/antimatter_block",
+    "block/blaze_rod_block",
+    "block/blaze_rod_block_end",
+    "block/flint_block"
+  ],
+  "almostunified": [
+    "ingot"
+  ],
+  "amendments": [
+    "block/music_discs/aeronautics/music_disc_cloud_skipper",
+    "block/music_discs/supplementaries/music_disc_heave_ho",
+    "block/music_discs/supplementaries/pancake",
+    "block/music_discs/supplementaries/pancake_disc"
+  ],
+  "apollib": [
+    "gui/sprites/background"
+  ],
+  "apothic_spawners": [
+    "advancements/bg/apoth"
+  ],
+  "ars_creo": [
+    "block/starbuncle_wheel"
+  ],
+  "ars_ocultas": [
+    "block/altar_side",
+    "block/altar_top",
+    "item/_glyph_template_augment",
+    "item/_glyph_template_component",
+    "item/_glyph_template_form",
+    "sounds/example_sound"
+  ],
+  "ars_polymorphia": [
+    "gui/sprites/current_output",
+    "gui/sprites/current_output_highlighted",
+    "gui/sprites/output_button",
+    "gui/sprites/output_button_highlighted",
+    "gui/sprites/selector_button",
+    "gui/sprites/selector_button_highlighted"
+  ],
+  "atmosphere": [
+    "special/local"
+  ],
+  "azimuth": [
+    "gui/microfont",
+    "item/ponder_coordinate"
+  ],
+  "bcc": [
+    "gui/icons"
+  ],
+  "bellsandwhistles": [
+    "item/folding_metro_door",
+    "item/sliding_metro_door"
+  ],
+  "betteradvancements": [
+    "gui/tabs",
+    "gui/widgets",
+    "gui/window"
+  ],
+  "bhc": [
+    "gui/vigor_bow",
+    "item/blue_heartpulse_belt",
+    "item/green_heartpulse_belt",
+    "item/red_heartpulse_belt",
+    "item/vigor_bow",
+    "item/vigor_bow_pulling_0",
+    "item/vigor_bow_pulling_1",
+    "item/vigor_bow_pulling_2",
+    "item/yellow_heartpulse_belt"
+  ],
+  "bigreactors": [
+    "block/energizer/powerportfe_active_assembled_input",
+    "block/energizer/powerportfe_active_assembled_input_connected",
+    "block/energizer/powerportfe_active_assembled_output",
+    "block/energizer/powerportfe_active_assembled_output_connected",
+    "block/energizer/powerportfe_active_input",
+    "gui/multiblock/charging"
+  ],
+  "blockui": [
+    "gui/blockui_sprites/button",
+    "gui/blockui_sprites/button_mini",
+    "gui/blockui_sprites/button_mini_disabled",
+    "gui/blockui_sprites/overlay_mini_check",
+    "gui/blockui_sprites/spritesheet_leaves",
+    "gui/test_cursor"
+  ],
+  "bridgingmod": [
+    "gui/config/bridging_outline",
+    "gui/config/non_bridging_outline",
+    "gui/config/outline_colour",
+    "gui/config/show_crosshair",
+    "gui/sprites/indicator/down",
+    "gui/sprites/indicator/horizontal",
+    "gui/sprites/indicator/up"
+  ],
+  "camol": [
+    "item/camo_item"
+  ],
+  "charginggadgets": [
+    "block/charging_station_bottom",
+    "block/charging_station_frontoff",
+    "block/charging_station_fronton",
+    "block/charging_station_side",
+    "block/charging_station_top",
+    "gui/charging_station"
+  ],
+  "cloth-config2": [
+    "gui/vertical_footer_separator",
+    "gui/vertical_header_separator"
+  ],
+  "compactmachines": [
+    "block/workbench/sides",
+    "block/workbench/top"
+  ],
+  "cookingforblockheads": [
+    "block/toaster_feet"
+  ],
+  "copycats": [
+    "block/identifiable_texture",
+    "entity/cat/copy_cat"
+  ],
+  "crafting_on_a_stick": [
+    "item/curios_on_a_stick"
+  ],
+  "crashutilities": [
+    "gui/cuscreen",
+    "gui/doubleinv",
+    "gui/invseetab",
+    "gui/listtab",
+    "gui/maptab",
+    "gui/tabs"
+  ],
+  "create_aeronautics_ftb_chunks": [
+    "block/contraption_claim_block"
+  ],
+  "create_aeronautics_toolgun": [
+    "item/aesub_gun",
+    "item/container",
+    "item/container2",
+    "item/creative_magnetic_gun",
+    "item/portable_structure_container",
+    "item/survival_structure_tool",
+    "item/text_gun"
+  ],
+  "create_sky_village": [
+    "main_logo",
+    "new_create_logo_background"
+  ],
+  "createoplenty": [
+    "item/black_sand_paper",
+    "item/orange_sand_paper",
+    "item/white_sand_paper"
+  ],
+  "createplenty": [
+    "item/rose_quartz_nugget",
+    "item/sulfur",
+    "item/sulfuric_acid",
+    "item/sulfuric_acid_bucket",
+    "item/sulfuric_bone_meal"
+  ],
+  "createstockbridge": [
+    "gui/remote_item"
+  ],
+  "createtransmission": [
+    "block/andesite_chain_casing",
+    "block/brass_chain_casing",
+    "block/chain",
+    "block/chain_scroll",
+    "block/transmission_chain",
+    "item/transmission_chain",
+    "item/transmission_chain_old"
+  ],
+  "cucumber": [
+    "gui/icons",
+    "gui/widgets"
+  ],
+  "cumulus_menus": [
+    "gui/menu_api/list"
+  ],
+  "curios": [
+    "slot/an_focus_slot",
+    "slot/bangle_slot",
+    "slot/empty_shoulders_slot"
+  ],
+  "cyclopscore": [
+    "block/empty",
+    "particle/blur"
+  ],
+  "disenchanting_table": [
+    "block/disenchanting_table_side",
+    "block/disenchanting_table_top",
+    "gui/container/disenchanting_table"
+  ],
+  "distanthorizons": [
+    "clouds",
+    "clouds-original",
+    "gui/button",
+    "gui/changelog",
+    "test-grid"
+  ],
+  "dummmmmmy": [
+    "entity/dummy",
+    "entity/dummy_1",
+    "entity/dummy_2",
+    "entity/dummy_2_h",
+    "entity/dummy_3",
+    "entity/dummy_3_h",
+    "entity/dummy_h",
+    "item/target_dummy",
+    "particle/straw_0",
+    "particle/straw_1"
+  ],
+  "dysoncubeproject": [
+    "block/em_railejector_controller",
+    "block/em_railejector_gun",
+    "block/particle",
+    "block/ray_receiver_base",
+    "block/ray_receiver_lens",
+    "block/ray_receiver_plate",
+    "item/beam",
+    "item/beam_package",
+    "item/solar_sail",
+    "item/solar_sail_package"
+  ],
+  "easy_villagers": [
+    "block/farm",
+    "gui/container/arrow_button",
+    "gui/container/auto_trader",
+    "gui/container/auto_trader_arrows",
+    "gui/container/input_output",
+    "gui/container/jei_input_output",
+    "gui/container/output",
+    "gui/container/villager_inventory"
+  ],
+  "emi": [
+    "gui/microfont"
+  ],
+  "emi_ores": [
+    "biome/missing",
+    "gui/distribution"
+  ],
+  "endercore": [
+    "gui/sprites/icon/checkmark"
+  ],
+  "enderrf": [
+    "ender_battery",
+    "ender_flask",
+    "hedronmap",
+    "pearl_chemical"
+  ],
+  "evilcraftcompat": [
+    "gui/blood_infuser_gui_jei",
+    "gui/environmental_accumulator_gui_jei",
+    "gui/sanguinary_environmental_accumulator_gui_jei",
+    "gui/spirit_furnace_gui_jei",
+    "gui/spirit_reanimator_gui_jei"
+  ],
+  "extremesoundmuffler": [
+    "gui/sm_gui",
+    "gui/sm_gui_dark"
+  ],
+  "ezactions": [
+    "gui/item_equip_slots/boots",
+    "gui/item_equip_slots/chestplate",
+    "gui/item_equip_slots/helmet",
+    "gui/item_equip_slots/leggings",
+    "gui/item_equip_slots/mainhand",
+    "gui/item_equip_slots/offhand"
+  ],
+  "fabric": [
+    "gui/creative_buttons"
+  ],
+  "fancytabsections": [
+    "gui/collapse_button/collapsed_button",
+    "gui/collapse_button/collapsed_button_highlight",
+    "gui/collapse_button/expanded_button",
+    "gui/collapse_button/expanded_button_highlight",
+    "gui/fancy_tab_section/decently_dirty_tools",
+    "gui/fancy_tab_section/dirt",
+    "gui/fancy_tab_section/pretty_things",
+    "gui/fancy_tab_section/shiny_things",
+    "gui/index_panel/toggle_collapsed",
+    "gui/index_panel/toggle_expanded"
+  ],
+  "fireproofboats": [
+    "item/crimson_boat",
+    "item/crimson_chest_boat",
+    "item/warped_boat",
+    "item/warped_chest_boat"
+  ],
+  "flywheel": [
+    "flywheel/noise/blue"
+  ],
+  "forgeendertech": [
+    "block/glass_broken",
+    "block/leather_dark",
+    "block/leather_light",
+    "empty",
+    "item/meter_indicators"
+  ],
+  "framework": [
+    "gui/sprites/widget/button/toggle_off",
+    "gui/sprites/widget/button/toggle_on",
+    "gui/sprites/widget/selection_list/background",
+    "gui/sprites/widget/selection_list/item_enabled_selected"
+  ],
+  "ftbfiltersystem": [
+    "gui/sprites/background",
+    "gui/sprites/edit",
+    "gui/sprites/edit_hi",
+    "gui/sprites/info",
+    "item/smart_filter"
+  ],
+  "ftbteams": [
+    "accept",
+    "add",
+    "cancel",
+    "chat",
+    "members",
+    "settings",
+    "teams"
+  ],
+  "functionalstorage": [
+    "block/indicator",
+    "block/machine_bottom",
+    "block/machine_divider",
+    "block/machine_side",
+    "block/machine_top",
+    "block/placeholder",
+    "item/dripping_upgrade",
+    "item/max_storage_upgrade",
+    "item/obsidian_upgrade",
+    "item/water_generator_upgrade"
+  ],
+  "fusion": [
+    "resourcepacks/fusion_icon",
+    "resourcepacks/fusion_icon_blurred"
+  ],
+  "gadgetsngizmos": [
+    "particle/metaball_billboard",
+    "particle/plume_streak",
+    "particle/soft_billboard"
+  ],
+  "gateways": [
+    "entity/gateway",
+    "item/gate_pearl_large",
+    "item/gate_pearl_med",
+    "item/gate_pearl_small",
+    "particle/glow"
+  ],
+  "gmut": [
+    "item/module_gravitational_modulating_additional_unit"
+  ],
+  "ichunutil": [
+    "gui/bns/vanilla/button",
+    "gui/bns/vanilla/button_disabled",
+    "gui/bns/vanilla/button_highlighted",
+    "gui/bns/vanilla/horse",
+    "gui/bns/vanilla/move_down",
+    "gui/bns/vanilla/move_up",
+    "gui/bns/vanilla/scroller",
+    "gui/bns/vanilla/tab_items"
+  ],
+  "idas": [
+    "item/disc_fragment_slither",
+    "item/music_disc_calidum",
+    "item/music_disc_slither",
+    "item/music_disc_slither_old"
+  ],
+  "immersivelanterns": [
+    "mod_logo"
+  ],
+  "industrialforegoing": [
+    "block/animal_independence_selector_front_back",
+    "block/animal_stock_increaser_front_back",
+    "block/pink_slime_block",
+    "block/simulated_hydroponic_bed_side",
+    "gui/donate",
+    "gui/patchouli",
+    "item/hydroponic_simulation_processor",
+    "item/machine_setting_copier",
+    "item/machine_setting_copier_stored"
+  ],
+  "industrialization_overdrive": [
+    "block/machines/multi_processing_array/overlay_front",
+    "block/machines/multi_processing_array/overlay_front_active",
+    "block/machines/pyrolyse_oven/overlay_front",
+    "block/machines/pyrolyse_oven/overlay_front_active",
+    "item/terminal_build",
+    "item/terminal_copy_paste",
+    "item/terminal_tear_down",
+    "item/upgrade_stacker",
+    "item/upgrade_stacker_filled",
+    "item/vajra"
+  ],
+  "integrateddynamicscompat": [
+    "gui/drying_basin_gui_jei",
+    "gui/mechanical_squeezer_gui_jei",
+    "gui/squeezer_gui_jei"
+  ],
+  "iris": [
+    "gui/config-icon",
+    "gui/config-icon-mono",
+    "gui/iris-logo",
+    "gui/widgets"
+  ],
+  "irisflw": [
+    "special/checkerboard"
+  ],
+  "itemcollectors": [
+    "advanced_collector",
+    "arrow_buttons",
+    "basic_collector",
+    "blacklist_button",
+    "durability_button",
+    "filter_screen",
+    "visualize_button"
+  ],
+  "jade": [
+    "gui/sprites/energy",
+    "gui/sprites/progress",
+    "gui/sprites/progress_base"
+  ],
+  "jearchaeology": [
+    "gui/emi/icon/brush",
+    "gui/emi/icon/sniff"
+  ],
+  "jei_mekanism_multiblocks": [
+    "gui/fission_layout",
+    "gui/widgets"
+  ],
+  "laserbridges": [
+    "block/laser_block_powered",
+    "block/laser_fence_source_block",
+    "block/laser_fence_source_block_powered",
+    "block/laser_source_base",
+    "block/laser_source_block",
+    "block/laser_source_block_powered"
+  ],
+  "lollipop": [
+    "gui/container/misc",
+    "misc/magic/rune_circle",
+    "misc/magic/sym",
+    "particles/glow_dens",
+    "particles/glow_mid",
+    "particles/glow_small"
+  ],
+  "mcjtylib": [
+    "gui/colorpicker"
+  ],
+  "mcwbridges": [
+    "block/red_stripped_wood",
+    "item/bridge_lantern",
+    "item/bridge_torch"
+  ],
+  "measurements": [
+    "item/tape_measure",
+    "item/tape_measure2"
+  ],
+  "mekanisticrouters": [
+    "item/module/chemical_module_mk1",
+    "item/module/chemical_module_mk2",
+    "item/module/chemical_refill_module",
+    "item/upgrade/chemical_upgrade"
+  ],
+  "moogs_structures": [
+    "gui/discord",
+    "gui/kofi",
+    "gui/sprites/discord",
+    "gui/sprites/kofi"
+  ],
+  "moreoverlays": [
+    "blank"
+  ],
+  "musicnotification": [
+    "gui/sprites/toast/cloud_skipper",
+    "gui/sprites/toast/create_aeronautics"
+  ],
+  "nameplates": [
+    "item/brass_nameplate",
+    "item/copper_nameplate",
+    "item/iron_nameplate",
+    "item/mini_brass_nameplate",
+    "item/mini_copper_nameplate",
+    "item/mini_iron_nameplate",
+    "item/mini_wood_nameplate",
+    "item/wood_nameplate"
+  ],
+  "netherportalfix": [
+    "logo"
+  ],
+  "patchouli": [
+    "item/book_blue",
+    "item/book_brown",
+    "item/book_cyan",
+    "item/book_gray",
+    "item/book_green",
+    "item/book_purple",
+    "item/book_red"
+  ],
+  "pocketstorage": [
+    "gui/buttons",
+    "gui/oldpsugui",
+    "gui/psugui",
+    "item/psu"
+  ],
+  "polyeng": [
+    "gui/sprites/current_output",
+    "gui/sprites/current_output_highlighted",
+    "gui/sprites/output_button",
+    "gui/sprites/output_button_highlighted",
+    "gui/sprites/selector_button",
+    "gui/sprites/selector_button_highlighted"
+  ],
+  "polymorph": [
+    "gui/sprites/current_output",
+    "gui/sprites/current_output_highlighted",
+    "gui/sprites/output_button",
+    "gui/sprites/output_button_highlighted",
+    "gui/sprites/selector_button",
+    "gui/sprites/selector_button_highlighted"
+  ],
+  "ponder": [
+    "gui/logo",
+    "gui/placement_indicator",
+    "gui/widgets",
+    "special/blank"
+  ],
+  "pylons": [
+    "gui/pylon",
+    "gui/pylon_energy",
+    "item/block_filter",
+    "item/lifeless_filter",
+    "item/mob_filter",
+    "item/player_filter",
+    "item/potion_filter"
+  ],
+  "rangedpumps": [
+    "block/pump_bottom",
+    "block/pump_side",
+    "block/pump_top"
+  ],
+  "redstone_computer": [
+    "block/redstone_computer"
+  ],
+  "refinedstorage_curios_integration": [
+    "slot/curios"
+  ],
+  "reliquary": [
+    "block/xp_flowing",
+    "block/xp_still",
+    "gui/xp_bar",
+    "item/empty_overlay",
+    "mob_effect/cure",
+    "mob_effect/pacification"
+  ],
+  "reliquified_artifacts": [
+    "item/mimi_dust"
+  ],
+  "renderscale": [
+    "gui/config-icon",
+    "gui/config-icon-mono"
+  ],
+  "restrictions": [
+    "block/attractor",
+    "block/onewayn",
+    "block/oneways",
+    "block/pusher",
+    "block/side",
+    "block/sideone",
+    "item/glassboots",
+    "item/textureboots"
+  ],
+  "rftoolsbase": [
+    "manual/image_ore"
+  ],
+  "rftoolspower": [
+    "manual/endergenic"
+  ],
+  "rftoolsutility": [
+    "block/effects/blueglow",
+    "block/effects/floatingsphere",
+    "block/effects/redglow",
+    "block/effects/yellowglow"
+  ],
+  "sable_kardanwelle": [
+    "block/cardan_connector"
+  ],
+  "sabletrees": [
+    "block/chopping_block_dirt_1",
+    "block/chopping_block_dirt_2",
+    "block/chopping_block_dirt_3",
+    "item/hook_handle",
+    "item/hook_head",
+    "item/log_hook"
+  ],
+  "shrink": [
+    "gui/shrinking_device"
+  ],
+  "signboards": [
+    "entity/white",
+    "font/emoji_0",
+    "item/signboard_1x1",
+    "item/signboard_1x2",
+    "item/signboard_2x1",
+    "item/signboard_2x2",
+    "item/signboard_4x4"
+  ],
+  "simple_weather": [
+    "particle/rain"
+  ],
+  "sliceanddice": [
+    "block/floor_sprinkler"
+  ],
+  "smartmovingreborn": [
+    "gui/icons"
+  ],
+  "sodium": [
+    "gui/coffee_cup",
+    "gui/config-icon",
+    "gui/reset_button",
+    "gui/tooltip_arrows"
+  ],
+  "sodium-extra": [
+    "icon",
+    "transparent"
+  ],
+  "sophisticatedcore": [
+    "item/empty_potion_slot",
+    "item/ender_linker_blank",
+    "item/ender_linker_bound"
+  ],
+  "sophisticateditemactions": [
+    "gui/controls",
+    "gui/emi_restock_button",
+    "gui/restock"
+  ],
+  "supermartijn642corelib": [
+    "gui/background",
+    "gui/buttons",
+    "gui/scrollbar_background",
+    "gui/scroller",
+    "gui/slot"
+  ],
+  "sussysniffers": [
+    "entity/sniffer/azalea",
+    "entity/sniffer/bedrock",
+    "entity/sniffer/cherry",
+    "entity/sniffer/dark",
+    "entity/sniffer/end",
+    "entity/sniffer/nether",
+    "entity/sniffer/purple",
+    "entity/sniffer/saddle",
+    "entity/sniffer/sculk"
+  ],
+  "tesseract_api": [
+    "block/cube_overlay"
+  ],
+  "toastcontrol": [
+    "gui/sprites/toast/translucent/advancement",
+    "gui/sprites/toast/translucent/recipe",
+    "gui/sprites/toast/translucent/system",
+    "gui/sprites/toast/translucent/tutorial",
+    "gui/sprites/toast/transparent"
+  ],
+  "toolbelt": [
+    "gui/belt_gui_preview"
+  ],
+  "torchmaster": [
+    "block/feral_flare_lantern",
+    "block/megatorch",
+    "block/megatorch_top",
+    "gui/panel",
+    "item/frozen_pearl"
+  ],
+  "trophymanager": [
+    "gui/trophy"
+  ],
+  "universalgrid": [
+    "gui/sprites/selected_tab",
+    "gui/sprites/selected_tab_bottom",
+    "gui/sprites/unselected_tab"
+  ],
+  "utilityvest": [
+    "item/diamond_utility_vest",
+    "item/gold_utility_vest",
+    "item/iron_utility_vest",
+    "item/leather_utility_vest",
+    "item/netherite_utility_vest"
+  ],
+  "veil": [
+    "gui/item_shadow",
+    "gui/logo",
+    "gui/troll",
+    "gui/white",
+    "shader/blue_noise",
+    "special/blank",
+    "special/flamestexture",
+    "special/image"
+  ],
+  "wstweaks": [
+    "items/immolation_blade"
+  ],
+  "yet_another_config_lib_v3": [
+    "gui/colorpicker-atlas",
+    "gui/sprites/controller/colorpicker",
+    "gui/sprites/controller/transparent"
+  ],
+  "zerocore": [
+    "empty"
+  ]
+}

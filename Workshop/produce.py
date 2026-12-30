@@ -1,0 +1,147 @@
+"""Build a named wave or one standalone pack. Run all generators before rendering either size."""
+import argparse
+import json
+import re
+import subprocess
+from collections import Counter
+from pathlib import Path
+from xml.etree import ElementTree
+from zipfile import ZIP_STORED
+from packing import encode, asset, validate_image, write_zip
+from inventory import record, table, ROOT, BACKLOG
+
+HERE = Path(__file__).resolve().parent
+INDEX = {row['namespace']: row for row in table(BACKLOG / 'inventory.csv')}
+HEADER = ['namespace', 'version', 'path', 'treatment', 'note']
+
+
+def select(batch):
+    file = BACKLOG / (batch + '.json')
+    if file.is_file():
+        inventory = json.loads(file.read_text())
+    else:
+        inventory = {}
+        for path in sorted(BACKLOG.glob('wave*.json')):
+            data = json.loads(path.read_text())
+            if batch in data:
+                inventory[batch] = data[batch]
+    if not inventory or not isinstance(inventory, dict):
+        raise ValueError('Unknown batch or pack')
+    jobs, report = [], [HEADER]
+    for ns, keys in sorted(inventory.items()):
+        if not re.fullmatch(r'[a-z0-9_-]+', ns) or len(set(keys)) != len(keys):
+            raise ValueError(ns)
+        info = INDEX[ns]
+        folder = ROOT / 'Packs' / ns
+        spec = folder / 'pack.json'
+        settings = json.loads(spec.read_text()) if spec.is_file() else {}
+        if settings.get('namespace', ns) != ns:
+            raise ValueError(ns)
+        pending = settings.get('review', {})
+        native = settings.get('native', {})
+        if set(pending) & set(native) or (pending.keys() | native.keys()) - set(keys):
+            raise ValueError('Invalid path dispositions for ' + ns)
+        draw = []
+        for key in keys:
+            if key in pending:
+                status, note = 'review', pending[key]
+            elif key in native:
+                status, note = 'native', native[key]
+            elif not spec.exists():
+                status, note = 'queued', ''
+            else:
+                status, note = 'illustrated', ''
+                draw.append(key)
+            report.append([ns, info['version'], key, status, note])
+        if draw:
+            jobs.append(dict(ns=ns, name=info['name'], keys=draw))
+    return jobs, report
+
+
+def pack(out, batch, rows, jobs, size):
+    full, collection, memory = {}, {}, []
+    for job in jobs:
+        ns = job['ns']
+        resources = {}
+        pixels = 0
+        for row in rows:
+            if row['ns'] != ns:
+                continue
+            key = asset(row) + '.png'
+            data = (out / 'png' / str(size) / key).read_bytes()
+            validate_image(row, data, size)
+            pixels += row['width'] * row['height'] * size ** 2 // 128 ** 2
+            resources[key] = data
+            if row.get('mcmeta'):
+                resources[key + '.mcmeta'] = encode(row['mcmeta'])
+        memory.append([ns, size, len(job['keys']), pixels, round(pixels / 262144, 3)])
+        if full.keys() & resources.keys():
+            raise ValueError('Duplicate pack entry')
+        full.update(resources)
+        label = f"Illustrated | {job['name']} | {size}x | MC 1.21.1"
+        resources['pack.mcmeta'] = encode({'pack': {'pack_format': 34, 'description': label}})
+        filename = f'Illustrated-{ns}-{size}x.zip'
+        file = out / 'dist' / filename
+        write_zip(file, resources)
+        collection[filename] = file.read_bytes()
+    if len(jobs) > 1:
+        label = f'Illustrated | {batch} | {size}x | MC 1.21.1'
+        full['pack.mcmeta'] = encode({'pack': {'pack_format': 34, 'description': label}})
+        write_zip(out / f'Illustrated-{batch}-{size}x.zip', full)
+    return collection, memory
+
+
+def run(batch, audit=False):
+    if not re.fullmatch('[a-z0-9_-]+', batch):
+        raise ValueError(batch)
+    out = ROOT / 'out' / batch
+    out.mkdir(parents=True, exist_ok=True)
+    jobs, report = select(batch)
+    record(out / 'coverage.csv', report)
+    print(batch, Counter(row[3] for row in report[1:]), flush=True)
+    if audit or not jobs:
+        return
+    (out / 'selection.json').write_bytes(encode(jobs))
+
+    def stage(name):
+        subprocess.run(['node', str(HERE / (name + '.cjs')), str(out)], check=True)
+
+    stage('build')
+    rows = json.loads((out / 'catalog.json').read_text())
+    targets = [(j['ns'], key) for j in jobs for key in j['keys']]
+    if targets != [(r['ns'], r['key']) for r in rows]:
+        raise ValueError('Inventory drift')
+    for row in rows:
+        source = out / 'svg' / (asset(row) + '.svg')
+        tree = ElementTree.parse(source)
+        ids = [node.get('id') for node in tree.iter() if node.get('id')]
+        if len(set(ids)) != len(ids):
+            raise ValueError('Duplicate SVG id in ' + str(source))
+        for node in tree.iter():
+            for name, value in node.attrib.items():
+                if name.endswith('href') and not (value.startswith('#') and value[1:] in ids):
+                    raise ValueError('Unresolved SVG reference in ' + str(source))
+                for ref in re.findall(r'url\((.*?)\)', value):
+                    if not ref.startswith('#') or ref[1:] not in ids:
+                        raise ValueError('Unresolved paint or clip in ' + str(source))
+    stage('render')
+    stage('verify')
+    stage('gallery')
+    collection = {}
+    memory = [['namespace', 'size', 'paths', 'pixels', 'raw_RGBA_MiB']]
+    for size in (128, 64):
+        files, stats = pack(out, batch, rows, jobs, size)
+        collection.update(files)
+        memory.extend(stats)
+    if len(jobs) > 1:
+        write_zip(out / f'Illustrated-{batch}-individual.zip', collection, ZIP_STORED)
+    record(out / 'memory.csv', memory)
+    print('Verified', len(collection), 'individual packs in', out)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('batch')
+    parser.add_argument('--audit', action='store_true')
+    args = parser.parse_args()
+    run(args.batch, args.audit)

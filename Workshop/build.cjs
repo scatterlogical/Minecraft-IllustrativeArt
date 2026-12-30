@@ -1,0 +1,24 @@
+const fs=require('node:fs')
+const path=require('node:path')
+const kit=require('./fittings.cjs')(require('./base.cjs'))
+const out=path.resolve(process.argv[2])
+const entries=JSON.parse(fs.readFileSync(path.join(out,'selection.json'),'utf8'))
+const rows=[]
+for(const {ns,name,keys} of entries){
+  const render=require('../Packs/'+ns+'/art.cjs')(kit)
+  for(const key of keys){
+    if(!/^[a-z0-9_./-]+$/.test(key)||key.includes('..')||key.startsWith('/'))throw Error(key)
+    const art=render(key)
+    if(!art)throw Error('Missing '+ns+':'+key)
+    const {body,w=128,h=w,mcmeta}=typeof art==='string'?{body:art}:art
+    if(!body||/NaN|undefined|Infinity|<script|<image/.test(body))throw Error(ns+' '+key)
+    if(w%2||h%2||w<=0||h<=0)throw Error('Invalid size '+ns+' '+key)
+    const file=path.join(out,'svg/assets',ns,'textures',key+'.svg')
+    const svg=kit.svg(body,w,h).replace('<svg ','<svg xmlns:xlink="http://www.w3.org/1999/xlink" ')
+    fs.mkdirSync(path.dirname(file),{recursive:true})
+    fs.writeFileSync(file,svg)
+    rows.push({ns,name,key,width:w,height:h,mcmeta})
+  }
+}
+fs.writeFileSync(path.join(out,'catalog.json'),JSON.stringify(rows,null,2)+'\n')
+console.log('Generated',rows.length,'SVGs')

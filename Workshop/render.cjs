@@ -1,0 +1,54 @@
+const fs=require('node:fs')
+const path=require('node:path')
+const {spawn}=require('node:child_process')
+const {availableParallelism}=require('node:os')
+const {createHash}=require('node:crypto')
+process.chdir(process.argv[2])
+const all=JSON.parse(fs.readFileSync('catalog.json','utf8')).filter(x=>!x.skip)
+const pending=new Map(),copies=[]
+for(const item of all){
+  const name='assets/'+item.ns+'/textures/'+item.key
+  const source='svg/'+name+'.svg'
+  const digest=createHash('sha256').update(fs.readFileSync(source)).digest('hex')
+  const id=digest+'_'+item.width+'_'+item.height
+  const output=[128,64].map(n=>{
+    const file='png/'+n+'/'+name+'.png'
+    fs.mkdirSync(path.dirname(file),{recursive:true})
+    return {file,width:n*item.width/128,height:n*item.height/128}
+  })
+  if(pending.has(id)){
+    const original=pending.get(id)
+    output.forEach((o,i)=>copies.push([original.output[i].file,o.file]))
+  }else pending.set(id,{source,output})
+}
+const workers=Math.min(6,availableParallelism())
+const jobs=[...pending.values()].sort((a,b)=>b.output[0].height-a.output[0].height)
+function worker(i){
+  const commands=[]
+  for(let j=i;j<jobs.length;j+=workers){
+    const {source,output}=jobs[j]
+    let cmd='file-open:'+source
+    for(const {file,width} of output){
+      fs.rmSync(file,{force:true})
+      cmd+=';export-filename:'+file+';export-width:'+width+';export-do'
+    }
+    commands.push(cmd+';file-close')
+  }
+  return new Promise((resolve,reject)=>{
+    const ink=spawn('inkscape',['--shell'],{stdio:['pipe','ignore','pipe']})
+    let log=''
+    ink.stderr.on('data',text=>{log=(log+text).slice(-3000)})
+    ink.stdin.on('error',reject)
+    ink.on('error',reject)
+    ink.on('close',code=>code?reject(Error('Inkscape exit '+code+' '+log)):resolve())
+    ink.stdin.end(commands.join('\n')+'\nquit\n')
+  })
+}
+Promise.all(Array.from({length:workers},(_,i)=>worker(i))).then(()=>{
+  for(const [src,dest] of copies)fs.copyFileSync(src,dest)
+  for(const {output} of jobs)for(const {file,width,height} of output){
+    const b=fs.readFileSync(file)
+    if(b.readUInt32BE(16)!==width||b.readUInt32BE(20)!==height)throw Error('Wrong export size '+file)
+  }
+  console.log('Exported both sizes for',all.length,'paths,',jobs.length,'distinct SVG inputs.')
+}).catch(err=>{console.error(err);process.exitCode=1})

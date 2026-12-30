@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Illustrated texture gallery</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{--ground:#f7f4ed;--ink:#26252a;--muted:#69645f;--edge:#d9d3c8;--well:#e8e3d9;--accent:#9e4121;
+--tile:128px;background:var(--ground);color:var(--ink);font:15px system-ui,sans-serif;margin:0}
+body.dark{--ground:#222127;--ink:#f6f2e9;--muted:#bcb6b0;--edge:#524d54;--well:#36343d;--accent:#ffb77e;
+color-scheme:dark}
+header,main{max-width:1590px;margin:auto;padding:0 4vw}
+header{padding-top:24px}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.042em;line-height:1.06;margin:0}
+h1{font-size:clamp(38px,5vw,60px);margin:8px 0 12px}
+h2{font-size:28px;overflow-wrap:anywhere;text-transform:capitalize}
+p{color:var(--muted);line-height:1.5;margin:0}
+b,small{font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+button,input,select{font:inherit;font-size:14px;padding:9px 12px;border:1px solid var(--edge);
+border-radius:7px;color:inherit;background:var(--ground)}
+button,select{cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--ground)}
+button:disabled{opacity:.38;cursor:default}
+button:not(:disabled):hover,:focus-visible,select:hover{outline:2px solid var(--accent);outline-offset:2px}
+.line,.split,nav,.controls,.segments,.page{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.split{justify-content:space-between}
+#packs{margin:20px 0 14px}
+#packs button{font-size:13px}
+#packs span{margin-left:6px;font-size:11px;opacity:.8}
+.controls{padding-bottom:16px;border-bottom:1px solid var(--edge)}
+#query{flex:1 1 210px;min-width:0}
+.segments{gap:0}
+.segments button{border-radius:0}
+.segments button:first-child{border-radius:7px 0 0 7px}
+.segments button:last-child{border-radius:0 7px 7px 0}
+.page{font-size:13px;font-variant-numeric:tabular-nums}
+.page button,.page select{font-size:13px;padding:6px 9px}
+#results{margin:16px 0}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(calc(var(--tile) + 44px),1fr));gap:19px 14px}
+.tile{padding:0;min-width:0;display:flex;flex-direction:column;text-align:left;background:none;border:none}
+.well{background:var(--well);border-radius:8px;width:100%;height:calc(var(--tile) + 32px);display:flex;
+align-items:center;justify-content:center;position:relative;overflow:hidden}
+.picture{display:block;position:relative;overflow:hidden;isolation:isolate;flex:none}
+.picture img{display:block;image-rendering:pixelated;max-width:none}
+.title{display:block;margin:7px 0 2px;font-size:13px;font-weight:600;overflow-wrap:anywhere;text-transform:capitalize}
+.info{font-size:11px;color:var(--muted);overflow-wrap:anywhere}
+.flag{background:var(--ground);color:var(--accent);font-size:10px;font-weight:700;line-height:1.1;
+position:absolute;bottom:3px;right:3px;border-radius:4px;padding:3px 5px}
+#bottom{display:flex;justify-content:center;gap:16px;margin:28px 0 46px;align-items:center}
+#empty{text-align:center;padding:62px 0}
+dialog{background:var(--ground);color:inherit;border:none;border-radius:14px;width:min(740px,96%);
+padding:20px;max-height:95dvh;overscroll-behavior:contain}
+dialog::backdrop{background:#131117bf}
+#preview{height:clamp(150px,49dvh,610px);margin:14px 0}
+#path{display:block;color:var(--muted);overflow-wrap:anywhere;margin:6px 0 14px;font-size:12px}
+#stats,#position,#hint{font-size:13px;font-variant-numeric:tabular-nums}
+#stats{font-weight:600}
+#hint{margin-top:10px}
+#name{margin-top:4px}
+#position{margin-left:4px}
+@media(max-width:650px){
+ header{padding-top:14px}
+ .controls{gap:6px}
+ #query{flex-basis:100%}
+ #packs{gap:6px}
+ #packs button{font-size:12px;padding:6px 8px}
+ button,input,select{font-size:13px;padding:7px 9px}
+ #grid{grid-template-columns:repeat(auto-fill,minmax(min(42vw,calc(var(--tile) + 25px)),1fr));gap:14px 8px}
+ dialog{padding:13px}
+ #preview{height:41dvh}
+}
+</style>
+<header>
+<div class="split"><b>Illustrative Art &nbsp; / &nbsp; Resource packs</b><button id="theme">Dark mode</button></div>
+<h1>Illustrated textures</h1>
+<p id="subtitle">Loading embedded artwork&hellip;</p>
+<nav id="packs" aria-label="Filter by mod"></nav>
+<div class="controls">
+<input type="search" id="query" placeholder="Search by mod, material or texture name" aria-label="Search textures">
+<select id="type" aria-label="Texture type"></select>
+<div class="segments" role="group" aria-label="Grid resolution">
+<button data-size="64">64x Lite</button><button data-size="128">128x Full</button>
+</div>
+<button id="motion">Pause animation</button>
+<button id="reset">Reset filters</button>
+</div>
+</header>
+<main>
+<div class="split" id="results">
+<small id="count" aria-live="polite"></small>
+<nav class="page" aria-label="Page selector"></nav>
+</div>
+<div id="grid"></div>
+<p id="empty" hidden>No matching textures. Clear the search or try another pack.</p>
+<div id="bottom"><nav class="page" aria-label="More results"></nav></div>
+</main>
+<dialog id="detail" aria-labelledby="name">
+<div class="split">
+<div class="line">
+<button id="prev" title="Left arrow">Previous</button><button id="next" title="Right arrow">Next</button>
+<span id="position"></span>
+</div>
+<button id="close" autofocus>Close</button>
+</div>
+<div id="preview" class="well"></div>
+<div class="split"><small id="group"></small><span id="stats"></span></div>
+<h2 id="name"></h2>
+<code id="path"></code>
+<div class="split">
+<div class="segments" role="group" aria-label="Detail resolution">
+<button data-size="64">64x Lite</button><button data-size="128">128x Full</button>
+</div>
+<div class="line">
+<button id="play">Pause</button>
+<button id="sheet">View sheet</button>
+</div>
+</div>
+<p id="hint"></p>
+</dialog>
+<!--PIXELS-->
+<script>
+'use strict'
+const entries=/*ART*/
+const el=id=>document.getElementById(id)
+const clean=s=>s.replace(/[_:/. -]+/g,' ').trim()
+const format=n=>n.toLocaleString('en')
+const create=(tag,className,text)=>{
+ const node=document.createElement(tag)
+ if(className)node.className=className
+ if(text!==undefined)node.textContent=text
+ return node
+}
+const labels={all:'All types',block:'Blocks',item:'Items',animated:'Animated',connecting:'Connecting',
+ gui:'Interfaces',fluid:'Fluids',entity:'Entities',models:'Models',pipe:'Pipes',particle:'Particles'}
+const types={screen:'gui',guidebook:'gui',base:'pipe',attachment:'pipe'}
+const layouts={full:[8,6],simple:[4,4],pieced:[5,1],horizontal:[4,1],vertical:[1,4]}
+const mods=new Map()
+for(const row of entries){
+ const folder=row.key.split('/')[0]
+ row.category=types[folder]||folder
+ if(row.key.includes('/fluid/'))row.category='fluid'
+ labels[row.category]??=clean(row.category)
+ row.terms=clean([row.name,row.ns,row.key].join(' ').toLowerCase())
+ row.title=clean(row.key.slice(row.key.indexOf('/')+1))
+ if(!mods.has(row.ns))mods.set(row.ns,{name:row.name,count:0})
+ mods.get(row.ns).count++
+}
+const match=(row,type)=>type==='all'||row.category===type||type==='animated'&&row.animation||
+ type==='connecting'&&row.layout
+const perPage=48
+const dialog=el('detail')
+const gridMotion=[]
+let zoomMotion=null
+let mod='',size=128,page=0,filtered=[],current=0,sheet=false
+let paused=matchMedia('(prefers-reduced-motion: reduce)').matches
+function updateMotion(){
+ for(const track of gridMotion)paused||dialog.open?track.pause():track.play()
+ if(zoomMotion)paused?zoomMotion.pause():zoomMotion.play()
+ el('motion').textContent=paused?'Play animation':'Pause animation'
+ el('play').textContent=paused?'Play':'Pause'
+}
+function toggleMotion(){paused=!paused;updateMotion()}
+function clearZoom(){
+ zoomMotion?.cancel()
+ zoomMotion=null
+ el('preview').replaceChildren()
+}
+function dimensions(row){
+ const width=row.width*size/128,height=row.height*size/128
+ let [cols,rows]=layouts[row.layout]||[1,1]
+ const a=row.animation
+ if(a){
+  const w=a.width||Math.min(row.width,row.height)
+  const h=a.height||Math.min(row.width,row.height)
+  if(row.width%w===0&&row.height%h===0){cols=row.width/w;rows=row.height/h}
+ }
+ return {width,height,cols,rows,count:cols*rows}
+}
+function picture(row,w,h,zoom=false){
+ const {width,height,cols,rows,count}=dimensions(row)
+ const whole=zoom&&sheet
+ const tileW=whole?width:width/cols,tileH=whole?height:height/rows
+ const factor=Math.min(w/tileW,h/tileH)
+ const box=create('span','picture')
+ box.style.width=Math.max(1,Math.round(tileW*factor))+'px'
+ box.style.height=Math.max(1,Math.round(tileH*factor))+'px'
+ const image=create('img')
+ image.alt=''
+ image.decoding='async'
+ image.loading=zoom?'eager':'lazy'
+ image.style.width=(whole?1:cols)*100+'%'
+ image.style.height=(whole?1:rows)*100+'%'
+ image.src='data:image/png;base64,'+el(row[size]).textContent
+ box.append(image)
+ const anim=row.animation
+ if(!whole&&anim&&count>1){
+  const order=anim.frames?.length?anim.frames:Array.from({length:count},(_,i)=>i)
+  const keys=[]
+  let ticks=0
+  for(const step of order){
+   const index=typeof step==='number'?step:step.index
+   if(!(index>=0&&index<count))continue
+   const transform='translate('+(-100*(index%cols)/cols)+'%,'+(-100*Math.floor(index/cols)/rows)+'%)'
+   keys.push({transform,offset:ticks,easing:'steps(1,end)'})
+   ticks+=Math.max(1,step.time||anim.frametime||1)
+  }
+  if(ticks){
+   image.style.transform=keys[0].transform
+   if(image.animate){
+    for(const key of keys)key.offset/=ticks
+    keys.push({...keys[0],offset:1})
+    const track=image.animate(keys,{duration:50*ticks,iterations:Infinity})
+    if(paused||(!zoom&&dialog.open)){track.pause();track.currentTime=0}
+    if(zoom)zoomMotion=track
+    else gridMotion.push(track)
+   }
+  }
+ }
+ return box
+}
+function detail(){
+ clearZoom()
+ const row=filtered[current]
+ const {width,height,cols,rows,count}=dimensions(row)
+ el('position').textContent=format(current+1)+' / '+format(filtered.length)
+ el('prev').disabled=el('next').disabled=filtered.length===1
+ el('group').textContent=row.name+' / '+labels[row.category]
+ el('name').textContent=row.title
+ el('path').textContent='assets/'+row.ns+'/textures/'+row.key+'.png'
+ el('play').hidden=!row.animation||sheet
+ el('sheet').hidden=count===1
+ el('sheet').textContent=sheet?(row.animation?'View animation':'View first tile'):'View sheet'
+ const tile=count>1?' / '+width/cols+' x '+height/rows+' px '+(row.animation?'frame':'tile'):''
+ el('stats').textContent=width+' x '+height+' px'+tile
+ el('hint').textContent=row.layout?'Fusion '+row.layout+' layout, '+cols+' columns by '+rows+' rows.':
+  row.animation?count+' frames. Playback uses pack timing without colour interpolation.':''
+ el('hint').hidden=!el('hint').textContent
+ if(!dialog.open)dialog.showModal()
+ const preview=el('preview')
+ preview.append(picture(row,preview.clientWidth-20,preview.clientHeight-20,true))
+ updateMotion()
+}
+function show(index){
+ current=(index+filtered.length)%filtered.length
+ sheet=false
+ detail()
+}
+function turn(next){
+ page=next
+ draw()
+ el('results').scrollIntoView({block:'start'})
+}
+function pagination(){
+ const total=Math.ceil(filtered.length/perPage)
+ for(const nav of document.querySelectorAll('.page')){
+  nav.hidden=total<2
+  if(nav.hidden)continue
+  const prev=create('button',null,'Previous')
+  const next=create('button',null,'Next')
+  const select=create('select')
+  select.setAttribute('aria-label','Jump to page')
+  for(let i=0;i<total;i++)select.add(new Option('Page '+(i+1)+' of '+total,i))
+  select.value=page
+  select.onchange=()=>turn(Number(select.value))
+  prev.disabled=page===0
+  next.disabled=page+1>=total
+  prev.onclick=()=>turn(page-1)
+  next.onclick=()=>turn(page+1)
+  nav.replaceChildren(prev,select,next)
+ }
+}
+function draw(){
+ document.body.style.setProperty('--tile',size+'px')
+ for(const b of document.querySelectorAll('[data-size]'))b.setAttribute('aria-pressed',Number(b.dataset.size)===size)
+ const start=page*perPage,end=Math.min(start+perPage,filtered.length)
+ el('count').textContent=filtered.length?format(start+1)+' to '+format(end)+' of '+format(filtered.length):'0 textures'
+ pagination()
+ for(const track of gridMotion)track.cancel()
+ gridMotion.length=0
+ el('grid').replaceChildren()
+ el('empty').hidden=!!filtered.length
+ const fragment=document.createDocumentFragment()
+ for(let i=start;i<end;i++){
+  const row=filtered[i]
+  const tile=create('button','tile')
+  const well=create('span','well')
+  well.append(picture(row,size,size))
+  if(row.layout||row.animation)well.append(create('span','flag',row.layout?'CTM':'ANIM'))
+  const info=mod?labels[row.category]:row.name
+  tile.append(well,create('span','title',row.title),create('span','info',info))
+  tile.title=row.ns+':'+row.key
+  tile.onclick=()=>show(i)
+  fragment.append(tile)
+ }
+ el('grid').append(fragment)
+}
+function filter(){
+ const terms=clean(el('query').value.toLowerCase()).split(' ')
+ const type=el('type').value
+ filtered=entries.filter(r=>(!mod||r.ns===mod)&&match(r,type)&&terms.every(word=>r.terms.includes(word)))
+ page=0
+ for(const b of el('packs').children)b.setAttribute('aria-pressed',b.dataset.mod===mod)
+ draw()
+}
+function chooseMod(ns,name,count){
+ const button=create('button',null,name)
+ button.append(create('span',null,format(count)))
+ button.dataset.mod=ns
+ button.onclick=()=>{mod=ns;filter()}
+ el('packs').append(button)
+}
+chooseMod('','All packs',entries.length)
+for(const [ns,{name,count}] of mods)chooseMod(ns,name,count)
+for(const [key,label] of Object.entries(labels)){
+ if(entries.some(row=>match(row,key)))el('type').add(new Option(label,key))
+}
+el('subtitle').textContent=format(entries.length)+' textures across '+mods.size+
+ ' packs. Select any texture to compare both exports.'
+for(const b of document.querySelectorAll('[data-size]'))b.onclick=()=>{
+ const next=Number(b.dataset.size)
+ if(next===size)return
+ size=next
+ draw()
+ if(dialog.open)detail()
+}
+function theme(dark){
+ document.body.classList.toggle('dark',dark)
+ el('theme').setAttribute('aria-pressed',dark)
+}
+theme(matchMedia('(prefers-color-scheme: dark)').matches)
+el('theme').onclick=()=>theme(!document.body.classList.contains('dark'))
+el('reset').onclick=()=>{mod='';el('query').value='';el('type').value='all';filter()}
+el('query').oninput=filter
+el('type').onchange=filter
+el('motion').onclick=toggleMotion
+el('play').onclick=toggleMotion
+el('sheet').onclick=()=>{sheet=!sheet;detail()}
+el('next').onclick=()=>show(current+1)
+el('prev').onclick=()=>show(current-1)
+el('close').onclick=()=>dialog.close()
+dialog.onclose=()=>{
+ clearZoom()
+ updateMotion()
+ const next=Math.floor(current/perPage)
+ if(next!==page){page=next;draw()}
+ el('grid').children[current%perPage]?.focus()
+}
+dialog.onkeydown=e=>{
+ if(e.key==='ArrowLeft')show(current-1)
+ if(e.key==='ArrowRight')show(current+1)
+}
+window.addEventListener('resize',()=>{if(dialog.open)detail()})
+updateMotion()
+filter()
+</script>
+</html>

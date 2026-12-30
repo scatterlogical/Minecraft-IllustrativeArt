@@ -13,6 +13,8 @@ A small SVG workshop for faceted Minecraft textures and HD player skins.
 - [Oritech](Oritech/)
 - [Modern Industrialization](ModernIndustrialization/)
 - [Rechiseled](Rechiseled/)
+- [Pack production and rebuild guide](Workshop/)
+- [Production inventory](Backlog/inventory.csv)
 
 ## Generate the example
 
