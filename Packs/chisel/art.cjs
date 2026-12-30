@@ -12,9 +12,11 @@ module.exports=kit=>{
  const glints=m=>path(m,5,'M8 39L39 8H46L8 46Z M22 42L43 21 39 31Z M92 113L116 89 112 99Z')
  function face(style,material,index){
   const m=f.color(swatches,material)
-  const connected=index>0
-  const horizontal=index===3||index===4,vertical=index===2||index===4
+  // Athena consumes 1 for four-way interiors and 4 for a missing diagonal inside a joint.
+  const horizontal=index===3,vertical=index===2
   const rails=(width=10,metal=m)=>{
+   if(index===1)return ''
+   if(index===4)return four(plate(metal,0,0,width,width,1))
    const top=plate(metal,0,0,128,width,2)
    const pair=top+rot(180,top)
    return (vertical?'':pair)+(horizontal?'':rot(90,pair))
