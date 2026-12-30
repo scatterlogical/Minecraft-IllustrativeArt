@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<g transform="translate(5 5) scale(0.921875)">
+<g transform="rotate(45 64 64)">
+<path fill="#afafaf" fill-rule="evenodd" stroke="#585858" stroke-width="3.8" stroke-linejoin="round" d="M64 -8 L83 35 69 31 69 40 59 40 59 31 45 35Z"/>
+<path fill="#dbdbdb" fill-rule="evenodd" d="M64 -4 L60 22 49 31Z"/>
+<path fill="#8e8e8e" fill-rule="evenodd" d="M65 -1 L80 32 67 27 64 31Z"/>
+<path fill="#717171" fill-rule="evenodd" d="M64 23 L67 28 78 31 68 29 68 37 60 38 60 28Z"/>
+<path fill="#c6c6c6" fill-rule="evenodd" d="M65 4 L76 25 68 20Z"/>
+</g>
+</g>
+</svg>

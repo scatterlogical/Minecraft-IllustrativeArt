@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<g transform="translate(14 114) rotate(45) translate(0 -65)">
+<defs><clipPath id="sickle-broken-dapple"><path d="M-90 -41 -34 -41 -31 -34 -28 -39 -18 -30 0 5 12 8 12 90 -90 90Z"/></clipPath></defs><g clip-path="url(#sickle-broken-dapple)"><defs><clipPath id="sickle-flakes"><path d="M-6 7 -26 -3 -39 -24 -37 -47 -24 -62 -3 -68 16 -63 30 -44 33 -27 20 -43 4 -50 -11 -44 -18 -28 -13 -16 9 -9Z"/></clipPath></defs><g clip-path="url(#sickle-flakes)"><path fill="#7e7e7e" fill-rule="evenodd" d="M-8 -17 L1 -29 6 -28 1 -21 3 -19 -6 -10Z M-32 -5 L-29 -14 -15 -11 -24 0Z"/>
+<path fill="#dbdbdb" fill-rule="evenodd" d="M-11 -22 L-7 -31 -2 -34 -2 -30Z M-4 -40 L-1 -48 4 -50 3 -47Z M21 3 L27 -7 30 -2Z"/>
+</g></g></g>
+</svg>

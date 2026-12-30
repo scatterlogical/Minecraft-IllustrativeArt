@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<path fill="#b76130" fill-rule="evenodd" stroke="#49242a" stroke-width="4" stroke-linejoin="round" d="M6 25 L19 10 105 7 121 20 123 101 110 118 21 121 6 108Z"/>
+<path fill="#df923c" fill-rule="evenodd" d="M8 25 L20 12 104 9 118 21 117 95 104 108 21 111 8 100Z"/>
+<path fill="#ffd56b" fill-rule="evenodd" d="M8 25 L20 12 104 9 116 20 100 16 24 20 13 31 8 98Z"/>
+<path fill="#fff3bd" fill-rule="evenodd" d="M9 26 L21 13 88 11 27 16 14 27 10 58Z"/>
+<path fill="#874329" fill-rule="evenodd" d="M8 101 L22 112 104 109 118 95 119 22 121 101 109 116 22 119 8 107Z"/>
+<path fill="#ffd56b" fill-rule="evenodd" d="M21 110 L103 105 116 93 104 109Z M105 111 L109 115 120 100 118 94Z"/>
+<path fill="#b76130" fill-rule="evenodd" d="M17 36 L24 24 71 20 27 27Z M88 100 L108 81 106 94Z M22 92 L28 98 21 96Z"/>
+<g transform="translate(0 3)">
+<g transform="translate(12 10) scale(0.8125)">
+<path fill="#ffdc79" fill-rule="evenodd" stroke="#ffdc79" stroke-width="4" stroke-linejoin="round" d="M13 53 L36 36 96 32 104 75 85 108 65 112 44 85 18 96Z"/>
+<path fill="#ffdc79" fill-rule="evenodd" d="M18 53 L103 48 68 85 17 72Z"/>
+<path fill="#ffdc79" fill-rule="evenodd" stroke="#ffdc79" stroke-width="4" stroke-linejoin="round" d="M10 53 L17 28 41 10 74 8 101 21 112 44 112 69 120 84 96 99 65 118 53 110 58 76 77 61 43 60 15 67Z"/>
+<path fill="#ffdc79" fill-rule="evenodd" d="M69 11 L97 23 110 44 109 71 117 83 96 96 66 115 67 82 92 50 84 28Z"/>
+<path fill="#ffdc79" fill-rule="evenodd" d="M92 58 L102 51 99 73 108 83 115 82 96 96 68 112 88 89Z"/>
+<path fill="#ffdc79" fill-rule="evenodd" d="M14 49 L20 29 42 13 67 11 38 26 32 36 34 27 25 44Z"/>
+<path fill="#ffdc79" fill-rule="evenodd" d="M18 36 L20 29 42 13 57 12 35 20Z"/>
+<path fill="#ffdc79" fill-rule="evenodd" d="M58 108 L61 77 79 63 66 81Z"/>
+<path fill="#ffdc79" fill-rule="evenodd" stroke="#ffdc79" stroke-width="3" stroke-linejoin="round" d="M11 48 L44 40 92 44 87 56 70 64 43 60 12 68 7 60Z"/>
+<path fill="#ffdc79" fill-rule="evenodd" d="M11 55 L13 49 44 42 84 46 46 49Z"/>
+<path fill="#ffdc79" fill-rule="evenodd" d="M44 49 L88 46 85 54 70 62 44 58 17 65Z"/>
+<path fill="#ffdc79" fill-rule="evenodd" stroke="#ffdc79" stroke-width="3" stroke-linejoin="round" d="M24 56 L36 54 32 78 23 90 19 75Z"/>
+<path fill="#ffdc79" fill-rule="evenodd" d="M24 60 L30 57 22 75Z"/>
+<path fill="#ffdc79" fill-rule="evenodd" d="M71 88 L87 75 84 82 71 94Z M72 98 L83 90 81 95 71 103Z"/>
+</g>
+</g>
+<g transform="translate(12 10) scale(0.8125)">
+<path fill="#592832" fill-rule="evenodd" stroke="#381d24" stroke-width="4" stroke-linejoin="round" d="M13 53 L36 36 96 32 104 75 85 108 65 112 44 85 18 96Z"/>
+<path fill="#381d24" fill-rule="evenodd" d="M18 53 L103 48 68 85 17 72Z"/>
+<path fill="#79382a" fill-rule="evenodd" stroke="#381d24" stroke-width="4" stroke-linejoin="round" d="M10 53 L17 28 41 10 74 8 101 21 112 44 112 69 120 84 96 99 65 118 53 110 58 76 77 61 43 60 15 67Z"/>
+<path fill="#693033" fill-rule="evenodd" d="M69 11 L97 23 110 44 109 71 117 83 96 96 66 115 67 82 92 50 84 28Z"/>
+<path fill="#592832" fill-rule="evenodd" d="M92 58 L102 51 99 73 108 83 115 82 96 96 68 112 88 89Z"/>
+<path fill="#8a4731" fill-rule="evenodd" d="M14 49 L20 29 42 13 67 11 38 26 32 36 34 27 25 44Z"/>
+<path fill="#9a5435" fill-rule="evenodd" d="M18 36 L20 29 42 13 57 12 35 20Z"/>
+<path fill="#8a4731" fill-rule="evenodd" d="M58 108 L61 77 79 63 66 81Z"/>
+<path fill="#79382a" fill-rule="evenodd" stroke="#381d24" stroke-width="3" stroke-linejoin="round" d="M11 48 L44 40 92 44 87 56 70 64 43 60 12 68 7 60Z"/>
+<path fill="#8a4731" fill-rule="evenodd" d="M11 55 L13 49 44 42 84 46 46 49Z"/>
+<path fill="#693033" fill-rule="evenodd" d="M44 49 L88 46 85 54 70 62 44 58 17 65Z"/>
+<path fill="#79382a" fill-rule="evenodd" stroke="#381d24" stroke-width="3" stroke-linejoin="round" d="M24 56 L36 54 32 78 23 90 19 75Z"/>
+<path fill="#9a5435" fill-rule="evenodd" d="M24 60 L30 57 22 75Z"/>
+<path fill="#592832" fill-rule="evenodd" d="M71 88 L87 75 84 82 71 94Z M72 98 L83 90 81 95 71 103Z"/>
+</g>
+</svg>

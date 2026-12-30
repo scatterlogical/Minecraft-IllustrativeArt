@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs><clipPath id="fracture-shears"><path d="M67 19L73 34 70 38 84 35 88 51 95 47 93 58 105 67L128 128 0 128 0 0Z"/></clipPath></defs>
+<g clip-path="url(#fracture-shears)"><g opacity="0.54"><path fill="#7e7e7e" fill-rule="evenodd" d="M75 29L88 19 83 28 76 34Z M86 52L92 48 98 49 84 58Z"/>
+</g></g>
+</svg>

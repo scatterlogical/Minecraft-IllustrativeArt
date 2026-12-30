@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<g transform="translate(14 114) rotate(45) translate(0 -78)">
+<defs><clipPath id="axe-flakes"><path d="M-48 -9 -43 -30 -20 -18 4 -14 20 -18 26 -3 21 9 0 8 -17 4 -26 22 -40 32 -49 14Z"/></clipPath></defs><g clip-path="url(#axe-flakes)"><path fill="#7e7e7e" fill-rule="evenodd" d="M-8 -17 L1 -29 6 -28 1 -21 3 -19 -6 -10Z M-32 -5 L-29 -14 -15 -11 -24 0Z"/>
+<path fill="#dbdbdb" fill-rule="evenodd" d="M-11 -22 L-7 -31 -2 -34 -2 -30Z M-4 -40 L-1 -48 4 -50 3 -47Z M21 3 L27 -7 30 -2Z"/>
+</g></g>
+</svg>

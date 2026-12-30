@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<g transform="translate(14 114) rotate(45) translate(0 -77)">
+<g transform="translate(0 7)">
+<path fill="#9d9d9d" fill-rule="evenodd" stroke="#2e2e2e" stroke-width="3.2" stroke-linejoin="round" d="M-11 0 L10 -1 12 6 8 12 -8 13 -12 8Z"/>
+<path fill="#525252" fill-rule="evenodd" d="M4 1 L9 0 10 6 7 11 -7 11 -10 8 4 7Z"/>
+<path fill="#d4d4d4" fill-rule="evenodd" d="M-9 1 L3 1 2 6 -9 7Z"/>
+<path fill="#f0f0f0" fill-rule="evenodd" d="M-9 1 L0 1 -6 4 -9 6Z"/>
+</g>
+</g>
+</svg>

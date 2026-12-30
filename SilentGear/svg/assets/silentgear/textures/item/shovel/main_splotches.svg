@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<g transform="translate(14 114) rotate(45) translate(0 -81)">
+<defs><clipPath id="shovel-flakes"><path d="M-11 7 -23 -10 -24 -31 -15 -45 1 -53 18 -42 25 -19 20 -7 9 8Z"/></clipPath></defs><g clip-path="url(#shovel-flakes)"><path fill="#7e7e7e" fill-rule="evenodd" d="M-8 -17 L1 -29 6 -28 1 -21 3 -19 -6 -10Z M-32 -5 L-29 -14 -15 -11 -24 0Z"/>
+<path fill="#dbdbdb" fill-rule="evenodd" d="M-11 -22 L-7 -31 -2 -34 -2 -30Z M-4 -40 L-1 -48 4 -50 3 -47Z M21 3 L27 -7 30 -2Z"/>
+</g></g>
+</svg>

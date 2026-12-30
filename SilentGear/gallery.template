@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silent Gear / Illustrated texture archive</title>
+<style>
+*{box-sizing:border-box}
+body{--bg:#f4f1ea;--ink:#29272a;--line:#d7d2c7;--well:#e4dfd4;--accent:#973f25;--size:128px;
+font:15px system-ui,sans-serif;background:var(--bg);color:var(--ink);margin:0}
+body.dark{--bg:#242228;--ink:#f4f1ea;--well:#3a383e;--line:#524e54;--accent:#ffb977;color-scheme:dark}
+main,header{max-width:1530px;margin:auto;padding:0 4%}
+header{padding-top:28px}
+h1{font:700 clamp(36px,5vw,58px) Georgia,serif;letter-spacing:-.05em;margin:7px 0}
+h2{font:700 26px Georgia,serif;text-transform:capitalize;margin:5px 0;overflow-wrap:anywhere}
+b,small{color:var(--accent);font-size:12px;font-weight:bold;letter-spacing:.13em;text-transform:uppercase}
+p{margin:6px 0 18px;line-height:1.5}
+.top,.bar,.row,.split,nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.split,.top{justify-content:space-between}
+button,input{padding:8px 12px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:inherit;
+font:inherit;font-size:14px}
+button{cursor:pointer}
+input{flex:1;min-width:min(225px,100%);padding:10px 14px}
+button[aria-pressed=true]{color:var(--bg);background:var(--ink);border-color:var(--ink)}
+button:hover,:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.bar{padding-bottom:16px;border-bottom:1px solid var(--line)}
+nav{margin:16px 0}
+nav button{font-size:13px;padding:7px 10px}
+#catalog{border-top:1px solid var(--line);padding:14px 0}
+#caption{font-size:13px;margin:0}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(calc(var(--size) + 36px),1fr));gap:18px 14px;
+padding-bottom:36px}
+.tile{border:0;display:flex;flex-direction:column;text-align:left;padding:0;background:none;min-width:0}
+.well{background:var(--well);display:flex;justify-content:center;align-items:center;position:relative;width:100%;
+height:calc(var(--size) + 32px);border-radius:8px}
+.picture{display:block;overflow:hidden;flex:none}
+.picture img{display:block;width:100%;image-rendering:pixelated}
+.title{font-size:13px;font-weight:550;margin:7px 0 0;text-transform:capitalize;overflow-wrap:anywhere;max-width:100%}
+dialog{background:var(--bg);color:inherit;width:min(640px,95%);border:none;border-radius:14px;padding:20px;
+max-height:95dvh;overscroll-behavior:contain}
+dialog::backdrop{background:#111b}
+#preview{height:clamp(165px,48dvh,490px);margin:16px 0}
+#path{overflow-wrap:anywhere;font-size:12px;display:block;margin:6px 0 14px}
+#stats{font-size:13px;font-variant-numeric:tabular-nums;font-weight:600}
+#position{margin-left:6px;font-size:13px}
+#play[hidden]{display:none}
+@media(max-width:550px){
+header{padding-top:14px}.bar input{flex-basis:100%}
+#grid{grid-template-columns:repeat(auto-fill,minmax(min(43vw,calc(var(--size) + 25px)),1fr));gap:14px 8px}
+nav{gap:5px}nav button{font-size:12px;padding:6px 8px}
+button{padding:8px;font-size:13px}dialog{padding:13px}
+}
+</style>
+<header>
+<div class="top"><b>Illustrative Art &nbsp; / &nbsp; 02</b><button id="bg" aria-pressed="false">Dark mode</button></div>
+<h1>Silent Gear</h1>
+<p>Explore the block faces, equipment and workshop illustrations. Select a texture to inspect both exports.</p>
+<div class="bar">
+<input type="search" id="query" placeholder="Search the whole archive" aria-label="Search the whole archive">
+<div class="row" role="group" aria-label="Texture pack resolution">
+<button data-size="64">64x Lite</button><button data-size="128">128x Full</button>
+</div>
+<button id="motion">Pause animation</button>
+</div>
+</header>
+<main>
+<nav id="buttons" aria-label="Categories"></nav>
+<div class="split" id="catalog">
+<small id="count" aria-live="polite"></small>
+<p id="caption"></p>
+</div>
+<div id="grid"></div>
+</main>
+<dialog id="detail" aria-labelledby="name">
+<div class="split">
+<div class="row"><button id="prev">Previous</button><button id="next">Next</button><span id="position"></span></div>
+<button id="close" autofocus>Close</button>
+</div>
+<div id="preview" class="well"></div>
+<small id="group"></small>
+<h2 id="name"></h2>
+<code id="path"></code>
+<div class="split">
+<div class="row" role="group" aria-label="Compare exports">
+<button data-size="64">64x Lite</button><button data-size="128">128x Full</button>
+<button id="play">Pause</button>
+</div>
+<span id="stats"></span>
+</div>
+</dialog>
+<script>
+const entries=/*ART*/
+const labels={blocks:'Blocks',animated:'Animated blocks',frames:'Frames',armour:'Armour',
+ gui:'GUI',entities:'Entities',
+world:'World studies',equipment:'Equipment',poses:'Variants',parts:'Parts',casts:'Casts',blueprints:'Blueprints',
+templates:'Templates',components:'Components',supplies:'Supplies',layers:'Layers',all:'All'}
+const hints={
+ blocks:'Static block textures include machine panels and individual model faces.',
+ animated:'Animation previews step through frames in pack order without colour interpolation.',
+ armour:'Flat armour maps wrap around the equipped model.',
+ gui:'Interface sheets include transparent margins and separate widgets.',
+ entities:'Entity textures are displayed in their unfolded layouts.',
+ world:'Illustration studies show how the individual textures fit together.',
+ layers:'These separate textures take material colours in the game.',
+ equipment:'Coloured assemblies show example finishes.'
+}
+const el=id=>document.getElementById(id)
+const clean=s=>s.replace(/[_/-]+/g,' ').trim()
+const activeMotion=new Set()
+const dialog=el('detail')
+let active='blocks',size=128,filtered=[],current=0
+let paused=matchMedia('(prefers-reduced-motion: reduce)').matches
+let zoomMotion=null
+function updateMotion(){
+ for(const track of activeMotion)paused?track.pause():track.play()
+ el('motion').textContent=paused?'Play animation':'Pause animation'
+ el('play').textContent=paused?'Play':'Pause'
+}
+function toggle(){paused=!paused;updateMotion()}
+function picture(container,row,maxWidth,maxHeight,zoom=false){
+ const {width,height,png}=row[size]
+ const anim=row.animation
+ const vertical=anim&&height>width&&height%width===0
+ const frames=vertical?height/width:1
+ const viewHeight=height/frames
+ const scale=Math.min(maxWidth/width,maxHeight/viewHeight)
+ const box=document.createElement('span')
+ box.className='picture'
+ box.style.width=width*scale+'px'
+ box.style.height=viewHeight*scale+'px'
+ const image=document.createElement('img')
+ image.alt=''
+ image.loading=zoom?'eager':'lazy'
+ image.src='data:image/png;base64,'+png
+ box.append(image)
+ container.replaceChildren(box)
+ if(frames>1&&image.animate){
+  const order=anim.frames?.length?anim.frames:Array.from({length:frames},(_,i)=>i)
+  let ticks=0
+  const keys=[]
+  for(const step of order){
+   const index=typeof step==='number'?step:step.index
+   if(!(index>=0&&index<frames))continue
+   keys.push({transform:'translateY('+(-100*index/frames)+'%)',offset:ticks,easing:'steps(1,end)'})
+   ticks+=Math.max(1,step.time||anim.frametime||1)
+  }
+  if(ticks){
+   for(const key of keys)key.offset/=ticks
+   keys.push({...keys[0],offset:1})
+   const track=image.animate(keys,{duration:50*ticks,iterations:Infinity})
+   if(paused){track.pause();track.currentTime=0}
+   activeMotion.add(track)
+   if(zoom)zoomMotion=track
+  }
+ }
+ return width+' x '+height+' px'+(frames>1?' / '+frames+' frames':'')
+}
+function clearZoom(){
+ if(zoomMotion){activeMotion.delete(zoomMotion);zoomMotion.cancel();zoomMotion=null}
+}
+function show(i){
+ current=(i+filtered.length)%filtered.length
+ const row=filtered[current]
+ clearZoom()
+ el('position').textContent=(current+1)+' / '+filtered.length
+ el('group').textContent=labels[row.group]+' / '+(size===64?'Lite':'Full')
+ el('name').textContent=clean(row.title)
+ el('path').textContent=row.key+'.png'
+ el('play').hidden=!row.animation
+ if(!dialog.open)dialog.showModal()
+ const box=el('preview')
+ el('stats').textContent=picture(box,row,box.clientWidth-24,box.clientHeight-24,true)
+}
+function draw(){
+ document.body.style.setProperty('--size',size+'px')
+ document.querySelectorAll('[data-size]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.size)===size))
+ for(const b of el('buttons').children)b.setAttribute('aria-pressed',active===b.id)
+ const term=clean(el('query').value.toLowerCase())
+ filtered=entries.filter(r=>(active==='all'||active===r.group)&&clean(r.key).toLowerCase().includes(term))
+ el('count').textContent=labels[active]+' / '+filtered.length+(filtered.length===1?' file':' files')
+ el('caption').textContent=hints[active]||''
+ for(const track of activeMotion)track.cancel()
+ activeMotion.clear()
+ el('grid').replaceChildren()
+ if(!filtered.length)el('grid').textContent='No matching files.'
+ filtered.forEach((row,i)=>{
+  const tile=document.createElement('button')
+  tile.className='tile'
+  tile.innerHTML='<span class="well"></span><span class="title"></span>'
+  picture(tile.firstChild,row,size,size)
+  tile.lastChild.textContent=clean(row.title)
+  tile.onclick=()=>show(i)
+  el('grid').append(tile)
+ })
+}
+for(const row of entries)labels[row.group]??=clean(row.group)
+for(const k in labels){
+ if(k!=='all'&&!entries.some(r=>r.group===k))continue
+ const button=document.createElement('button')
+ button.id=k
+ button.textContent=labels[k]
+ button.onclick=()=>{active=k;el('query').value='';draw()}
+ el('buttons').append(button)
+}
+document.querySelectorAll('[data-size]').forEach(b=>b.onclick=()=>{
+ const next=Number(b.dataset.size)
+ if(next===size)return
+ size=next
+ draw()
+ if(dialog.open)show(current)
+})
+el('bg').onclick=()=>el('bg').setAttribute('aria-pressed',document.body.classList.toggle('dark'))
+el('query').oninput=()=>{active='all';draw()}
+el('motion').onclick=toggle
+el('play').onclick=toggle
+el('next').onclick=()=>show(current+1)
+el('prev').onclick=()=>show(current-1)
+el('close').onclick=()=>dialog.close()
+dialog.onclose=clearZoom
+dialog.onkeydown=e=>{
+ if(e.key==='ArrowLeft')show(current-1)
+ if(e.key==='ArrowRight')show(current+1)
+}
+window.addEventListener('resize',()=>{if(dialog.open)show(current)})
+updateMotion()
+draw()
+</script>
+</html>

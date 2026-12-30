@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs><clipPath id="fracture-saw"><path d="M50 39L63 54 58 60 72 60 76 84L128 128 0 128 0 0Z"/></clipPath></defs>
+<g clip-path="url(#fracture-saw)"><path fill="#fcfcfc" fill-rule="evenodd" d="M56 80L65 86 64 91Z M69 70L77 74 76 79Z M79 57L87 61 87 67Z M91 44L98 48 98 55Z M101 31L110 37 109 43Z"/>
+</g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<g transform="translate(14 114) rotate(45) translate(0 -88)">
+<defs><clipPath id="paxel-edge"><path d="M-18 -95 -21 -10 -14 -13 -22 1 -17 3 -23 12 -19 14 -24 95 100 95 100 -95Z"/></clipPath></defs><g clip-path="url(#paxel-edge)"><path fill="#dbdbdb" fill-rule="evenodd" d="M-42 5 -39 -3 -20 -11 -16 -8 -34 -3 M-19 -13 -14 -25 2 -32 8 -26 -3 -25 M36 -15 45 -4 43 13 35 21 40 3Z"/>
+</g><defs><clipPath id="paxel-cut"><path d="M-18 -95 -21 -10 -14 -13 -22 1 -17 3 -23 12 -19 14 -24 95 100 95 100 -95Z"/></clipPath></defs><g clip-path="url(#paxel-cut)"><defs><clipPath id="paxel-damage-line"><path d="M-51 19 -40 -4 -22 -12 -15 -26 2 -34 17 -23 19 -11 36 -18 47 -5 45 14 34 24 28 8 10 4 -20 2 -35 6Z"/></clipPath></defs><g clip-path="url(#paxel-damage-line)"><path fill="#dbdbdb" fill-rule="evenodd" d="M-21 -9 -14 -13 -22 1 -17 3 -23 12 -19 14 -18 5 -13 2 -17 0 -8 -18Z"/>
+</g></g></g>
+</svg>

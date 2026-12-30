@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<g transform="translate(14 114) rotate(45) translate(0 -71)">
+<path fill="#bb5330" fill-rule="evenodd" stroke="#391e27" stroke-width="3.4" stroke-linejoin="round" d="M-6 -3 L6 -3 8 55 10 67 5 77 -5 77 -10 70 -7 55Z"/>
+<path fill="#602632" fill-rule="evenodd" d="M2 0 L5 0 6 53 8 67 4 75 -5 74 2 59Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M-4 6 L0 4 -2 49 -5 55Z"/>
+<path fill="#963a2e" fill-rule="evenodd" d="M-4 43 L2 27 -1 44Z"/>
+<g transform="translate(0 65) scale(.94)">
+<path fill="#df923c" fill-rule="evenodd" stroke="#49242a" stroke-width="3.2" stroke-linejoin="round" d="M-11 0 L10 -1 12 6 8 12 -8 13 -12 8Z"/>
+<path fill="#874329" fill-rule="evenodd" d="M4 1 L9 0 10 6 7 11 -7 11 -10 8 4 7Z"/>
+<path fill="#ffd56b" fill-rule="evenodd" d="M-9 1 L3 1 2 6 -9 7Z"/>
+<path fill="#fff3bd" fill-rule="evenodd" d="M-9 1 L0 1 -6 4 -9 6Z"/>
+</g>
+</g>
+<g transform="translate(14 114) rotate(45) translate(0 -71)">
+<g transform="translate(0 31)">
+<path fill="#a54235" fill-rule="evenodd" stroke="#351e29" stroke-width="2.9" stroke-linejoin="round" d="M-9 -1 L8 -6 10 2 8 7 10 13 8 18 10 25 9 30 -8 34 -10 27 -8 21 -10 15 -8 9Z"/>
+<path fill="#512332" fill-rule="evenodd" d="M5 -3 L9 2 7 8 9 13 7 18 9 27 8 29 -6 32 -8 29 1 26Z"/>
+<path fill="#512332" fill-rule="evenodd" d="M-8 8 L8 1 7 5Z M-8 18 L8 11 7 15Z M-8 28 L8 21 6 25Z"/>
+<path fill="#de7041" fill-rule="evenodd" d="M-8 0 L5 -4 -5 3 -7 7Z M-7 10 L3 7 -5 13 -7 17Z M-7 20 L4 17 -5 23 -7 27Z"/>
+</g>
+</g>
+<g transform="translate(14 114) rotate(45) translate(0 -71)">
+<defs><clipPath id="trident-break"><path d="M-90 -35 -18 -32 -10 -27 -3 -39 1 -29 11 -35 22 -29 90 -35 90 90 -90 90Z"/></clipPath></defs><g clip-path="url(#trident-break)"><path fill="#a9b8bd" fill-rule="evenodd" stroke="#252433" stroke-width="3.8" stroke-linejoin="round" d="M-11 4 -31 -10 -35 -46 -25 -35 -20 -17 -7 -12 -6 -43 -12 -40 0 -69 12 -40 6 -43 7 -12 20 -17 25 -35 35 -46 31 -10 11 4Z"/>
+<path fill="#71818c" fill-rule="evenodd" d="M-29 -12 -30 -28 -24 -13 0 -6 0 -64 9 -43 4 -46 4 -8 23 -15 32 -39 29 -11 10 2 -9 2Z"/>
+<path fill="#46505e" fill-rule="evenodd" d="M-26 -11 -8 -5 9 -6 27 -13 21 -7 8 -1 -9 -1 M2 -54 4 -44 2 -24Z"/>
+<path fill="#d3ded9" fill-rule="evenodd" d="M-33 -41 -27 -34 -26 -17 -30 -14 M-9 -44 0 -64 -4 -45 -4 -19 -6 -12 -5 -47 M23 -18 27 -34 32 -40Z"/>
+<path fill="#fffdf1" fill-rule="evenodd" d="M-32 -40 -27 -34 -27 -26 M-9 -44 0 -64 -5 -45 M27 -34 32 -40 26 -26Z"/>
+<defs><clipPath id="trident-damage-facet"><path d="M-11 4 -31 -10 -35 -46 -25 -35 -20 -17 -7 -12 -6 -43 -12 -40 0 -69 12 -40 6 -43 7 -12 20 -17 25 -35 35 -46 31 -10 11 4Z"/></clipPath></defs><g clip-path="url(#trident-damage-facet)"><path fill="#46505e" fill-rule="evenodd" d="M-18 -32 -10 -27 -3 -39 1 -29 11 -35 22 -29 12 -31 -2 -23 -3 -31 -9 -21Z"/>
+</g></g><path fill="#71818c" fill-rule="evenodd" stroke="#252433" stroke-width="3" stroke-linejoin="round" d="M-11 -10 L4 -14 12 -10 12 7 5 12 -9 9 -13 0Z"/>
+<path fill="#46505e" fill-rule="evenodd" d="M7 -10 L10 -8 10 6 5 10 -7 8 4 5Z"/>
+<path fill="#d3ded9" fill-rule="evenodd" d="M-11 -9 L3 -12 7 -10 -4 -6 -9 4Z"/>
+<path fill="#fffdf1" fill-rule="evenodd" d="M-11 -9 L2 -12 -6 -8 -10 -3Z"/>
+</g>
+<g transform="translate(14 114) rotate(45) translate(0 -71)">
+<g transform="translate(0 7)">
+<path fill="#df923c" fill-rule="evenodd" stroke="#49242a" stroke-width="3.2" stroke-linejoin="round" d="M-11 0 L10 -1 12 6 8 12 -8 13 -12 8Z"/>
+<path fill="#874329" fill-rule="evenodd" d="M4 1 L9 0 10 6 7 11 -7 11 -10 8 4 7Z"/>
+<path fill="#ffd56b" fill-rule="evenodd" d="M-9 1 L3 1 2 6 -9 7Z"/>
+<path fill="#fff3bd" fill-rule="evenodd" d="M-9 1 L0 1 -6 4 -9 6Z"/>
+</g>
+</g>
+<g transform="translate(14 114) rotate(45) translate(0 -71)">
+<defs><clipPath id="trident-glow"><path d="M-90 -35 -18 -32 -10 -27 -3 -39 1 -29 11 -35 22 -29 90 -35 90 90 -90 90Z"/></clipPath></defs><g clip-path="url(#trident-glow)"><defs><clipPath id="trident-damage-glint"><path d="M-11 4 -31 -10 -35 -46 -25 -35 -20 -17 -7 -12 -6 -43 -12 -40 0 -69 12 -40 6 -43 7 -12 20 -17 25 -35 35 -46 31 -10 11 4Z"/></clipPath></defs><g clip-path="url(#trident-damage-glint)"><path fill="#fffdf1" fill-rule="evenodd" d="M-32 -40 -27 -34 -27 -26 M-9 -44 0 -64 -5 -45 M27 -34 32 -40 26 -26Z"/>
+</g></g></g>
+<g transform="translate(14 114) rotate(45) translate(0 -71)">
+<g transform="translate(0 -1) scale(0.86)">
+<path fill="#df923c" fill-rule="evenodd" stroke="#49242a" stroke-width="1.8" stroke-linejoin="round" d="M-6 -2 L-2 -6 3 -5 6 -1 5 3 1 6 -4 5 -6 2Z"/>
+<path fill="#874329" fill-rule="evenodd" d="M-5 2 L0 3 4 1 5 -1 4 3 1 5 -3 4Z"/>
+<path fill="#ffd56b" fill-rule="evenodd" d="M-5 -2 L-2 -5 2 -4 4 -1 1 2 -4 1Z"/>
+<path fill="#fff3bd" fill-rule="evenodd" d="M-5 -2 L-2 -5 2 -4 -1 -3 -4 0Z"/>
+</g>
+</g>
+</svg>

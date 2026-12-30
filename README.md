@@ -5,6 +5,7 @@ A small SVG workshop for faceted Minecraft textures and HD player skins.
 - [Illustration and skin specification](STYLE.md)
 - [Aethernaut example](aethernaut.cjs)
 - [Player renderer](renderer.js)
+- [Silent Gear and Metalworks texture sources](SilentGear/)
 
 ## Generate the example
 

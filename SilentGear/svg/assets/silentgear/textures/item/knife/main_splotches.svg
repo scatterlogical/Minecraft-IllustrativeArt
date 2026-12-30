@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<g transform="translate(14 114) rotate(45) translate(0 -50)">
+<defs><clipPath id="knife-flakes"><path d="M-11 6 -15 -11 -12 -70 -18 -83 1 -74 14 -55 18 -31 11 -14 8 4Z"/></clipPath></defs><g clip-path="url(#knife-flakes)"><path fill="#7e7e7e" fill-rule="evenodd" d="M-8 -17 L1 -29 6 -28 1 -21 3 -19 -6 -10Z M-32 -5 L-29 -14 -15 -11 -24 0Z"/>
+<path fill="#dbdbdb" fill-rule="evenodd" d="M-11 -22 L-7 -31 -2 -34 -2 -30Z M-4 -40 L-1 -48 4 -50 3 -47Z M21 3 L27 -7 30 -2Z"/>
+</g></g>
+</svg>

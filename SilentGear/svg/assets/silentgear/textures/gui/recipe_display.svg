@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<path fill="#ebdcbb" fill-rule="evenodd" d="M0 0h72v38h-72Z"/>
+<g transform="translate(0 0) ">
+<path fill="#fff6d7" fill-rule="evenodd" d="M0 1.7L1.7 0H16.3L18 1.7V16.3L16.3 18H1.7L0 16.3Z"/>
+<path fill="#252433" fill-rule="evenodd" d="M0 1.2L1.2 0H16.2L17.4 1.2V16.2L16.2 17.4H1.2L0 16.2Z"/>
+<g transform="translate(1 1) ">
+<path fill="#71818c" fill-rule="evenodd" d="M0 1.2L1.2 0H14.8L16 1.2V14.8L14.8 16H1.2L0 14.8Z"/>
+</g>
+<g transform="translate(1 1) ">
+<path fill="#46505e" fill-rule="evenodd" d="M0 1.2L1.2 0H15L13 1.6H2L.8 3V14L0 15Z"/>
+</g>
+<g transform="translate(17 17) rotate(180)">
+<path fill="#a9b8bd" fill-rule="evenodd" d="M0 1.2L1.2 0H15L12 1H1V13L0 15Z"/>
+</g>
+</g>
+<g transform="translate(0 20) ">
+<path fill="#fff6d7" fill-rule="evenodd" d="M0 1.7L1.7 0H16.3L18 1.7V16.3L16.3 18H1.7L0 16.3Z"/>
+<path fill="#252433" fill-rule="evenodd" d="M0 1.2L1.2 0H16.2L17.4 1.2V16.2L16.2 17.4H1.2L0 16.2Z"/>
+<g transform="translate(1 1) ">
+<path fill="#71818c" fill-rule="evenodd" d="M0 1.2L1.2 0H14.8L16 1.2V14.8L14.8 16H1.2L0 14.8Z"/>
+</g>
+<g transform="translate(1 1) ">
+<path fill="#46505e" fill-rule="evenodd" d="M0 1.2L1.2 0H15L13 1.6H2L.8 3V14L0 15Z"/>
+</g>
+<g transform="translate(17 17) rotate(180)">
+<path fill="#a9b8bd" fill-rule="evenodd" d="M0 1.2L1.2 0H15L12 1H1V13L0 15Z"/>
+</g>
+</g>
+<g transform="translate(54 0) ">
+<path fill="#fff6d7" fill-rule="evenodd" d="M0 1.7L1.7 0H16.3L18 1.7V16.3L16.3 18H1.7L0 16.3Z"/>
+<path fill="#252433" fill-rule="evenodd" d="M0 1.2L1.2 0H16.2L17.4 1.2V16.2L16.2 17.4H1.2L0 16.2Z"/>
+<g transform="translate(1 1) ">
+<path fill="#71818c" fill-rule="evenodd" d="M0 1.2L1.2 0H14.8L16 1.2V14.8L14.8 16H1.2L0 14.8Z"/>
+</g>
+<g transform="translate(1 1) ">
+<path fill="#46505e" fill-rule="evenodd" d="M0 1.2L1.2 0H15L13 1.6H2L.8 3V14L0 15Z"/>
+</g>
+<g transform="translate(17 17) rotate(180)">
+<path fill="#a9b8bd" fill-rule="evenodd" d="M0 1.2L1.2 0H15L12 1H1V13L0 15Z"/>
+</g>
+</g>
+<g transform="translate(25 1) ">
+<path fill="#71818c" fill-rule="evenodd" stroke="#252433" stroke-width="0.85" stroke-linejoin="round" d="M.6 5.9H13.8L13 1L21.5 7.5 13 14.2 14 9.2H.6L2 7.5Z"/>
+<path fill="#d3ded9" fill-rule="evenodd" d="M2 6.3H15L14 2.6L20.7 7.5L15 5L15.7 7H3Z"/>
+<path fill="#46505e" fill-rule="evenodd" d="M1.7 8.3L16 8 15 12 20.7 7.5 13.8 13 14.6 9Z"/>
+</g>
+<g transform="translate(72 0) ">
+<g transform="translate(0 0) ">
+<path fill="#e88b1e" fill-rule="evenodd" stroke="#421c24" stroke-width="0.45" stroke-linejoin="round" d="M3 0Q0 3.5 2 7T1 13.5Q5.9 11 3.5 6T3 0Z"/>
+<path fill="#fffbc3" fill-rule="evenodd" d="M2 3Q6 10 2 12Q3.5 9 2 3Z"/>
+</g>
+<g transform="translate(4.6 0) ">
+<path fill="#e88b1e" fill-rule="evenodd" stroke="#421c24" stroke-width="0.45" stroke-linejoin="round" d="M3 0Q0 3.5 2 7T1 13.5Q5.9 11 3.5 6T3 0Z"/>
+<path fill="#fffbc3" fill-rule="evenodd" d="M2 3Q6 10 2 12Q3.5 9 2 3Z"/>
+</g>
+<g transform="translate(9.2 0) ">
+<path fill="#e88b1e" fill-rule="evenodd" stroke="#421c24" stroke-width="0.45" stroke-linejoin="round" d="M3 0Q0 3.5 2 7T1 13.5Q5.9 11 3.5 6T3 0Z"/>
+<path fill="#fffbc3" fill-rule="evenodd" d="M2 3Q6 10 2 12Q3.5 9 2 3Z"/>
+</g>
+</g>
+<g transform="translate(73 15) ">
+<path fill="#b85922" fill-rule="evenodd" stroke="#421c24" stroke-width="0.85" stroke-linejoin="round" d="M.6 5.9H13.8L13 1L21.5 7.5 13 14.2 14 9.2H.6L2 7.5Z"/>
+<path fill="#ffc043" fill-rule="evenodd" d="M2 6.3H15L14 2.6L20.7 7.5L15 5L15.7 7H3Z"/>
+<path fill="#813323" fill-rule="evenodd" d="M1.7 8.3L16 8 15 12 20.7 7.5 13.8 13 14.6 9Z"/>
+</g>
+</svg>

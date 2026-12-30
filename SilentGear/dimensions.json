@@ -1,0 +1,4812 @@
+{
+  "assets/sgearmetalworks/textures/item/casting_base": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/arrow_heads_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/axe_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/boot_plates_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/bow_limbs_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/bracelet_band_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/chestplate_plates_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/crossbow_limbs_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/dagger_blade_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/elytra_wings_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/excavator_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/fishing_reel_and_hook_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/hammer_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/helmet_plates_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/hoe_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/katana_blade_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/knife_blade_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/leggings_plates_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/mace_core_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/machete_blade_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/mattock_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/necklace_chain_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/paxel_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/pickaxe_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/prospector_hammer_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/ring_shank_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/saw_blade_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/shear_blades_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/shield_plate_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/shovel_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/sickle_blade_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/slingshot_limbs_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/spear_tip_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/sword_blade_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/tip_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/tool_rod_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/trident_prongs_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/uru_metal_ingot": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/uru_metal_nugget": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/advanced_upgrade_base": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/alloy_ingot": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/alloy_ingot_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/arrow/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/arrow/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/arrow/fletching_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/arrow/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/arrow/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/arrow/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/arrow/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/arrow/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/arrow/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/axe/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/axe/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/axe/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/axe/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/axe/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/axe/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/axe/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/axe/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/axe/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/axe/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/axe/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/axe/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/axe/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/axe/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/axe/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/axe/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/azure_electrum_dust": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/azure_electrum_ingot": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/azure_electrum_nugget": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/azure_repair_kit": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/azure_silver_chunks": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/azure_silver_dust": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/azure_silver_ingot": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/azure_silver_nugget": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blaze_gold_dust": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blaze_gold_ingot": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blaze_gold_nugget": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blazing_dust": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_arrow": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_axe": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_binding": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_book_cover": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_book_deco": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_book_pages": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_boots": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_bow": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_bracelet": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_chestplate": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_coating": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_cord": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_crossbow": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_dagger": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_elytra": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_excavator": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_fishing_rod": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_fletching": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_grip": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_hammer": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_helmet": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_hoe": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_katana": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_knife": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_leggings": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_lining": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_mace": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_machete": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_mattock": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_necklace": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_package": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_paper": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_paxel": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_pickaxe": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_prospector_hammer": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_ring": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_rod": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_saw": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_shears": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_shield": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_shovel": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_sickle": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_slingshot": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_spear": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_sword": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_tip": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/blueprint_trident": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/boots/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/boots/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/boots/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/boots/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/boots/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/boots/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/boots/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/boots/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/boots/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/boots/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/boots/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bort": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/_highlight_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/_highlight_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/_highlight_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/arrow": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/arrow_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/arrow_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/arrow_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/binding_generic_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/binding_generic_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/binding_generic_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/bowstring_string": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/bowstring_string_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/bowstring_string_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/bowstring_string_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/broken/arrow": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/broken/bowstring_string": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/grip_wool_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/grip_wool_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/grip_wool_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/main_generic_hc_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/main_generic_hc_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/main_generic_hc_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/main_generic_lc_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/main_generic_lc_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/main_generic_lc_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/main_splotches_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/main_splotches_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/main_splotches_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/rod_generic_hc_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/rod_generic_hc_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/rod_generic_hc_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/rod_generic_lc_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/rod_generic_lc_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/rod_generic_lc_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/tip_sharp_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/tip_sharp_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/tip_sharp_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/tip_smooth_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/tip_smooth_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bow/tip_smooth_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bracelet/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bracelet/adornment_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bracelet/adornment_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bracelet/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bracelet/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bracelet/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/bronze_ingot": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/chestplate/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/chestplate/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/chestplate/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/chestplate/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/chestplate/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/chestplate/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/chestplate/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/chestplate/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/chestplate/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/chestplate/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/chestplate/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/coating_smithing_template": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crimson_iron_chunks": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crimson_iron_dust": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crimson_iron_ingot": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crimson_iron_nugget": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crimson_repair_kit": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crimson_steel_dust": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crimson_steel_ingot": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crimson_steel_nugget": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/_highlight_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/_highlight_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/_highlight_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/arrow": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/arrow_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/arrow_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/arrow_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/binding_generic_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/binding_generic_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/binding_generic_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/bowstring_string": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/bowstring_string_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/bowstring_string_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/bowstring_string_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/broken/arrow": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/broken/bowstring_string": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/charged_arrow": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/charged_firework": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/grip_wool_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/grip_wool_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/grip_wool_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/main_generic_hc_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/main_generic_hc_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/main_generic_hc_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/main_generic_lc_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/main_generic_lc_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/main_generic_lc_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/main_splotches_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/main_splotches_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/main_splotches_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/rod_generic_hc_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/rod_generic_hc_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/rod_generic_hc_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/rod_generic_lc_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/rod_generic_lc_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/rod_generic_lc_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/rod_iron": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/sight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/tip_sharp_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/tip_sharp_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/tip_sharp_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/tip_smooth_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/tip_smooth_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crossbow/tip_smooth_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crude_alloy": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crude_alloy_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crude_hammer": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crude_knife": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crude_repair_kit": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crude_tool_parts": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/crushed_shulker_shell": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dagger/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dagger/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dagger/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dagger/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dagger/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dagger/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dagger/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dagger/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dagger/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dagger/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dagger/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dagger/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dagger/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dagger/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dagger/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dagger/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/diamond_shard": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/dried_sinew": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/elytra/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/elytra/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/elytra/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/elytra/broken/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/elytra/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/elytra/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/elytra/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/elytra/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/elytra/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/elytra/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/emerald_shard": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/road_maker": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/excavator/wide_plate": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fine_silk": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fine_silk_cloth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/arrow": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/bobber_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/bobber_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/bowstring_string": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/broken/arrow": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/broken/bowstring_string": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/cast/bowstring_string": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/cast/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/cast/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/cast/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/cast/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/cast/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/line": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fishing_rod/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/flax_bowstring": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/flax_fiber": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/flax_flowers": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/flax_seeds": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/flax_string": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fluffy_fabric": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fluffy_feather": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fluffy_puff": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fluffy_seeds": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fluffy_string": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fragment": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fragment/cloth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fragment/dust": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fragment/metal": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/fragment/wood": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/glittery_dust": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/glowing_dust": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/golden_nether_banana": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/guide_book": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/spoon": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hammer/wide_plate": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/helmet/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/helmet/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/helmet/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/helmet/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/helmet/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/helmet/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/helmet/broken/turtle": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/helmet/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/helmet/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/helmet/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/helmet/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/helmet/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/helmet/turtle": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hoe/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hoe/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hoe/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hoe/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hoe/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hoe/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hoe/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hoe/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hoe/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hoe/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hoe/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hoe/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hoe/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hoe/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hybrid_gem": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/hybrid_gem_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/iron_rod": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/jeweler_tools": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/katana/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/katana/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/katana/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/katana/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/katana/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/katana/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/katana/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/katana/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/katana/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/katana/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/katana/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/katana/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/katana/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/katana/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/katana/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/katana/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/knife/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/knife/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/knife/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/knife/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/knife/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/knife/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/knife/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/knife/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/knife/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/knife/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/knife/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/knife/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/knife/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/knife/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/knife/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/knife/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/leather_scrap": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/leggings/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/leggings/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/leggings/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/leggings/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/leggings/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/leggings/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/leggings/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/leggings/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/leggings/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/leggings/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/leggings/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mace/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mace/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mace/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mace/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mace/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mace/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mace/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mace/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mace/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mace/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mace/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mace/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mace/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mace/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mace/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/machete/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/machete/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/machete/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/machete/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/machete/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/machete/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/machete/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/machete/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/machete/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/machete/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/machete/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/machete/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/machete/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/machete/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/machete/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/machete/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/magnetic_upgrade": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/material_book": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mattock/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mattock/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mattock/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mattock/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mattock/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mattock/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mattock/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mattock/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mattock/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mattock/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mattock/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mattock/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mattock/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mattock/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mattock/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mattock/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mixed_fabric": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/mod_kit": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/necklace/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/necklace/adornment_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/necklace/adornment_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/necklace/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/necklace/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/necklace/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/nether_banana": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/nether_star_fragment": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/netherwood_charcoal": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/netherwood_door": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/netherwood_stick": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paint": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paint_bucket": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/armor/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/armor/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/armor/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/armor/turtle": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/binding": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/bowstring": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/coating_jar": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/coating_material": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/cord": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/fletching": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/grip": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/lining_cloth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/lining_slime": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/lining_slime_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/rod": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/setting": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/setting_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/tip": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/tip_base": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part/tip_shine": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/part_marker": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paxel/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paxel/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paxel/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paxel/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paxel/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paxel/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paxel/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paxel/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paxel/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paxel/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paxel/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paxel/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paxel/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paxel/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paxel/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/paxel/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pebble": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/phantom_light": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/main": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/rod": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/spoon": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/pickaxe/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/plain_bowstring": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/spoon": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/prospector_hammer/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/quiver": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/quiver_empty": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/raw_azure_silver": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/raw_crimson_iron": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/red_card_upgrade": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/ring/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/ring/adornment_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/ring/adornment_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/ring/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/ring/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/ring/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/road_maker_upgrade": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/rough_rod": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/saw/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/saw/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/saw/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/saw/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/saw/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/saw/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/saw/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/saw/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/saw/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/saw/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/saw/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/saw/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/saw/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/saw/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/saw/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/saw/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shears/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shears/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shears/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shears/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shears/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shears/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shears/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shears/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shears/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shears/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shears/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shears/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shears/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shears/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shears/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shears/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sheet_metal": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sheet_metal_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shield/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shield/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shield/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shield/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shovel/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shovel/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shovel/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shovel/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shovel/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shovel/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shovel/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shovel/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shovel/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shovel/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shovel/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shovel/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shovel/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shovel/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shovel/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/shovel/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sickle/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sickle/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sickle/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sickle/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sickle/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sickle/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sickle/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sickle/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sickle/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sickle/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sickle/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sickle/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sickle/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sickle/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sickle/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sickle/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sinew": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sinew_bowstring": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sinew_fiber": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/_highlight_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/_highlight_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/_highlight_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/arrow": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/arrow_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/arrow_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/arrow_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/binding_generic_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/binding_generic_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/binding_generic_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/bowstring_string": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/bowstring_string_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/bowstring_string_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/bowstring_string_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/broken/arrow": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/broken/bowstring_string": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/grip_wool_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/grip_wool_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/grip_wool_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/main_generic_hc_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/main_generic_hc_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/main_generic_hc_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/main_generic_lc_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/main_generic_lc_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/main_generic_lc_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/main_splotches_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/main_splotches_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/main_splotches_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/rod_generic_hc_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/rod_generic_hc_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/rod_generic_hc_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/rod_generic_lc_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/rod_generic_lc_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/rod_generic_lc_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/tip_sharp_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/tip_sharp_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/tip_sharp_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/tip_smooth_1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/tip_smooth_2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/slingshot/tip_smooth_3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/tip_iron": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spear/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/spoon_upgrade": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/starmetal_dust": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/stone_rod": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sturdy_repair_kit": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/super_alloy": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/super_alloy_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/guard_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/guard_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/sword/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/template": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/template_board": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/trident/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/trident/binding_generic": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/trident/broken/_highlight": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/trident/broken/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/trident/broken/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/trident/broken/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/trident/broken/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/trident/broken/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/trident/grip_wool": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/trident/main_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/trident/main_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/trident/main_splotches": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/trident/rod_generic_hc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/trident/rod_generic_lc": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/trident/tip_sharp": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/trident/tip_smooth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/tyrian_steel_dust": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/tyrian_steel_ingot": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/tyrian_steel_nugget": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/upgrade_base": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/very_crude_repair_kit": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/item/wide_plate_upgrade": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/axe": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/axe_head": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/axe-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/pickaxe": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/pickaxe_head": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/pickaxe-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/hammer": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/hammer_head": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/hammer-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/prospector_hammer": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/prospector_hammer_head": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/prospector_hammer-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/mattock": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/mattock_head": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/mattock-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/paxel": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/paxel_head": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/paxel-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/hoe": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/hoe_head": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/hoe-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/shovel": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/shovel_head": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/shovel-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/excavator": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/excavator_head": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/excavator-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/mace": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/mace_core": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/mace-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/sickle": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/sickle_blade": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/sickle-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/knife": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/knife_blade": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/knife-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/dagger": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/dagger_blade": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/dagger-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/sword": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/sword_blade": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/sword-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/katana": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/katana_blade": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/katana-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/machete": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/machete_blade": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/machete-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/spear": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/spear_tip": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/spear-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/trident": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/trident_prongs": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/trident-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/saw": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/saw_blade": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/saw-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/shears": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/shear_blades": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/shears-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/arrow": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/arrow_heads": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/bow": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/bow_limbs": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/bow-draw1": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/bow-draw2": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/bow-draw3": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/bow-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/crossbow": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/crossbow_limbs": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/crossbow-draw1": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/crossbow-draw2": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/crossbow-draw3": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/crossbow-rocket": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/crossbow-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/slingshot": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/slingshot_limbs": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/slingshot-draw1": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/slingshot-draw2": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/slingshot-draw3": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/slingshot-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/fishing_rod": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/fishing_reel_and_hook": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/fishing_rod-cast": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/fishing_rod-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/helmet": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/helmet_plates": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/helmet-turtle": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/helmet-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/chestplate": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/chestplate_plates": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/chestplate-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/leggings": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/leggings_plates": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/leggings-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/boots": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/boot_plates": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/boots-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/elytra": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/elytra_wings": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/elytra-broken": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/ring": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/ring_shank": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/bracelet": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/bracelet_band": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/necklace": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/necklace_chain": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/equipment/shield": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/parts/shield_plate": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/binding": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/binding": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/cord": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/cord": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/coating": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/coating": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/fletching": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/fletching": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/grip": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/grip": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/lining": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/lining": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/rod": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/rod": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/tip": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/tip": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/axe": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/axe": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/pickaxe": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/pickaxe": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/hammer": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/hammer": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/prospector_hammer": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/prospector_hammer": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/mattock": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/mattock": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/paxel": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/paxel": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/hoe": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/hoe": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/shovel": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/shovel": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/excavator": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/excavator": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/mace": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/mace": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/sickle": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/sickle": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/knife": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/knife": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/dagger": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/dagger": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/sword": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/sword": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/katana": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/katana": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/machete": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/machete": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/spear": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/spear": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/trident": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/trident": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/saw": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/saw": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/shears": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/shears": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/arrow": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/arrow": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/bow": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/bow": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/crossbow": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/crossbow": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/slingshot": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/slingshot": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/fishing_rod": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/fishing_rod": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/helmet": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/helmet": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/chestplate": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/chestplate": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/leggings": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/leggings": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/boots": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/boots": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/elytra": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/elytra": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/ring": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/ring": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/bracelet": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/bracelet": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/necklace": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/necklace": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/blueprints/shield": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/templates/shield": {
+    "width": 128,
+    "height": 128
+  },
+  "studies/poses/blueprint-book": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/azure_silver_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/azure_electrum_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/crimson_iron_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/bort_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/blaze_gold_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/crimson_steel_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/tyrian_steel_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/block/uru_metal_block": {
+    "width": 128,
+    "height": 1792,
+    "mcmeta": {
+      "animation": {
+        "frametime": 20,
+        "interpolate": true
+      }
+    }
+  },
+  "assets/silentgear/textures/block/raw_azure_silver_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/raw_crimson_iron_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/netherwood_charcoal_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/azure_silver_ore": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/crimson_iron_ore": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/blackstone_crimson_iron_ore": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/bort_ore": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/deepslate_bort_ore": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/white_fluffy_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/light_gray_fluffy_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/gray_fluffy_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/black_fluffy_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/brown_fluffy_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/orange_fluffy_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/purple_fluffy_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/red_fluffy_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/blue_fluffy_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/yellow_fluffy_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/pink_fluffy_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/magenta_fluffy_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/light_blue_fluffy_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/cyan_fluffy_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/green_fluffy_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/lime_fluffy_block": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/netherwood_log": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/netherwood_log_top": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/stripped_netherwood_log": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/stripped_netherwood_log_top": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/netherwood_planks": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/netherwood_door_top": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/netherwood_door_bottom": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/netherwood_trapdoor": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/netherwood_leaves": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/netherwood_sapling": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/flax_plant0": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/flax_plant1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/flax_plant2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/flax_plant3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/fluffy_plant0": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/fluffy_plant1": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/fluffy_plant2": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/fluffy_plant3": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/alloy_forge_front": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/alloy_forge_front_on": {
+    "width": 128,
+    "height": 256,
+    "mcmeta": {
+      "animation": {
+        "frametime": 10,
+        "interpolate": true
+      }
+    }
+  },
+  "assets/silentgear/textures/block/alloy_forge_side": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/alloy_forge_top": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/alloy_forge_bottom": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/alloyer_plate": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/alloy_smelter_pieces": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/alloy_smelter_heater": {
+    "width": 128,
+    "height": 512,
+    "mcmeta": {
+      "animation": {
+        "frametime": 10,
+        "interpolate": true
+      }
+    }
+  },
+  "assets/silentgear/textures/block/metal": {
+    "width": 128,
+    "height": 2560,
+    "mcmeta": {
+      "animation": {
+        "frametime": 2,
+        "interpolate": false,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      }
+    }
+  },
+  "assets/silentgear/textures/block/gear_smithing_table_side": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/gear_smithing_table_front": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/gear_smithing_table_top": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/gear_smithing_table_bottom": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/glass_pieces": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/glass_small": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/grader_lense": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/grader_lense_on": {
+    "width": 128,
+    "height": 768,
+    "mcmeta": {
+      "animation": {
+        "frametime": 20,
+        "interpolate": true
+      }
+    }
+  },
+  "assets/silentgear/textures/block/press_hammer_off": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/press_hammer_on": {
+    "width": 128,
+    "height": 640,
+    "mcmeta": {
+      "animation": {
+        "frametime": 4,
+        "interpolate": false
+      }
+    }
+  },
+  "assets/silentgear/textures/block/metal_press_side": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/metal_press_top": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/salvager_piston": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/salvager_pistons": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/salvager_pistons_on": {
+    "width": 128,
+    "height": 1024,
+    "mcmeta": {
+      "animation": {
+        "frametime": 3,
+        "interpolate": false
+      }
+    }
+  },
+  "assets/silentgear/textures/block/salvager_shredders": {
+    "width": 128,
+    "height": 512,
+    "mcmeta": {
+      "animation": {
+        "frametime": 2,
+        "interpolate": false
+      }
+    }
+  },
+  "assets/silentgear/textures/block/salvager_top": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/salvager_side": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/salvager": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/crystalizer_core": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/crystalizer_core_on": {
+    "width": 128,
+    "height": 512,
+    "mcmeta": {
+      "animation": {
+        "frametime": 20,
+        "interpolate": true
+      }
+    }
+  },
+  "assets/silentgear/textures/block/crystal": {
+    "width": 128,
+    "height": 1920,
+    "mcmeta": {
+      "animation": {
+        "frametime": 10,
+        "interpolate": true
+      }
+    }
+  },
+  "assets/silentgear/textures/block/recrystallizer_side": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/recrystallizer_top": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/recrystallizer_top_on": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/refabricator": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/belt": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/belt_on": {
+    "width": 128,
+    "height": 2048,
+    "mcmeta": {
+      "animation": {
+        "frametime": 2,
+        "interpolate": false
+      }
+    }
+  },
+  "assets/silentgear/textures/block/cloth": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/small": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/starlight_charger": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/paint_mixer": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/stone_anvil": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/block/stone_torch": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/models/armor/main_generic_hc_layer_1": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/main_generic_hc_layer_2": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/main_generic_lc_layer_1": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/main_generic_lc_layer_2": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/iron_layer_1": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/iron_layer_2": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/gold_layer_1": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/gold_layer_2": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/turtle_layer_1": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/terracotta_layer_1": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/terracotta_layer_2": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/wood_layer_1": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/wood_layer_2": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/crimson_iron_layer_1": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/crimson_iron_layer_2": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/crimson_steel_layer_1": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/crimson_steel_layer_2": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/diamond_layer_1": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/diamond_layer_2": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/emerald_layer_1": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/emerald_layer_2": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/flint_layer_1": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/flint_layer_2": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/netherrack_layer_1": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/netherrack_layer_2": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/obsidian_layer_1": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/obsidian_layer_2": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/stone_layer_1": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/stone_layer_2": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/all_layer_1_overlay": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/all_layer_2_overlay": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/main_generic_hc_layer_1_overlay": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/main_generic_hc_layer_2_overlay": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/main_generic_lc_layer_1_overlay": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/main_generic_lc_layer_2_overlay": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/models/armor/turtle_layer_1_overlay": {
+    "width": 512,
+    "height": 256
+  },
+  "assets/silentgear/textures/entity/elytra": {
+    "width": 512,
+    "height": 256
+  },
+  "studies/world/armour": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/silentgear/textures/entity/arrow": {
+    "width": 256,
+    "height": 256
+  },
+  "assets/silentgear/textures/item/trident/model": {
+    "width": 256,
+    "height": 256
+  },
+  "assets/silentgear/textures/entity/trident": {
+    "width": 256,
+    "height": 256
+  },
+  "assets/silentgear/textures/item/shield_base": {
+    "width": 512,
+    "height": 512
+  },
+  "assets/silentgear/textures/entity/villager/profession/gear_smith": {
+    "width": 512,
+    "height": 512
+  },
+  "assets/silentgear/textures/entity/zombie_villager/profession/gear_smith": {
+    "width": 512,
+    "height": 512
+  },
+  "assets/silentgear/textures/gui/alloy_forge": {
+    "width": 1024,
+    "height": 1024
+  },
+  "assets/silentgear/textures/gui/refabricator": {
+    "width": 1024,
+    "height": 1024
+  },
+  "assets/silentgear/textures/gui/recrystallizer": {
+    "width": 1024,
+    "height": 1024
+  },
+  "assets/silentgear/textures/gui/alloy_maker": {
+    "width": 1024,
+    "height": 1024
+  },
+  "assets/silentgear/textures/gui/crude_mixer": {
+    "width": 1024,
+    "height": 1024
+  },
+  "assets/silentgear/textures/gui/paint_mixer": {
+    "width": 1024,
+    "height": 1024
+  },
+  "assets/silentgear/textures/gui/super_mixer": {
+    "width": 1024,
+    "height": 1024
+  },
+  "assets/silentgear/textures/gui/charger": {
+    "width": 1024,
+    "height": 1024
+  },
+  "assets/silentgear/textures/gui/metal_press": {
+    "width": 1024,
+    "height": 1024
+  },
+  "assets/silentgear/textures/gui/grader": {
+    "width": 1024,
+    "height": 1024
+  },
+  "assets/silentgear/textures/gui/salvager": {
+    "width": 1024,
+    "height": 1024
+  },
+  "assets/silentgear/textures/gui/gear_crafting_jei": {
+    "width": 1024,
+    "height": 1024
+  },
+  "assets/silentgear/textures/gui/recipe_display": {
+    "width": 1024,
+    "height": 1024
+  },
+  "assets/silentgear/textures/gui/tool_action_jei": {
+    "width": 1024,
+    "height": 1024
+  },
+  "assets/silentgear/textures/gui/crafting_station": {
+    "width": 1024,
+    "height": 1024
+  },
+  "assets/silentgear/textures/gui/guide_book": {
+    "width": 2048,
+    "height": 2048
+  },
+  "assets/silentgear/textures/gui/sprites/widget/page_return": {
+    "width": 92,
+    "height": 52
+  },
+  "assets/silentgear/textures/gui/sprites/widget/page_return_highlighted": {
+    "width": 92,
+    "height": 52
+  },
+  "assets/silentgear/textures/gui/guide_book_gadgets": {
+    "width": 1024,
+    "height": 1024
+  }
+}

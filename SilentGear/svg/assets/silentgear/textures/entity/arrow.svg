@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+<g transform="scale(.1)">
+<path fill="#282828" fill-rule="evenodd" d="M0 18H130V32H0Z M130 12L145 10 160 25 144 40 130 38Z"/>
+<path fill="#bcbcbc" fill-rule="evenodd" d="M0 21H130V29H0Z M132 15L143 13 156 25 144 37 132 35Z"/>
+<path fill="#ffffff" fill-rule="evenodd" d="M0 21H128L84 24H0Z M132 15L143 13 156 25 144 20 133 24Z"/>
+<path fill="#525252" fill-rule="evenodd" d="M132 26L156 25 144 37 132 35Z M103 20L114 19 118 30 107 31Z"/>
+<path fill="#e3e3e3" fill-rule="evenodd" d="M108 21L111 20 114 29 111 29Z"/>
+<path fill="#282828" fill-rule="evenodd" d="M160 0H179L200 20V30L179 50H160L169 25Z"/>
+<path fill="#bcbcbc" fill-rule="evenodd" d="M164 3H178L198 22 175 20Z M164 47H178L198 28 175 30Z"/>
+<path fill="#ffffff" fill-rule="evenodd" d="M164 3H178L188 14 174 8Z M172 41L177 34 190 32Z"/>
+<path fill="#525252" fill-rule="evenodd" d="M20 50H30V70H50V80H30V100H20V80H0V70H20Z M50 50H60V60H50Z"/>
+<path fill="#e3e3e3" fill-rule="evenodd" d="M23 52H27V74H48V77H27V98H23V77H2V74H23Z M52 52H58V58H52Z"/>
+</g>
+</svg>

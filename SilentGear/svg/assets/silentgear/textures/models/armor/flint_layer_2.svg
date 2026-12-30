@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="32" viewBox="0 0 64 32">
+<g transform="scale(.1)">
+<path fill="#282635" fill-rule="evenodd" d="M160 272h240v48h-240Z"/>
+<path fill="#151828" fill-rule="evenodd" d="M160 272h240v5h-240Z"/>
+<path fill="#616172" fill-rule="evenodd" d="M160 280h240v19h-240Z"/>
+<path fill="#423948" fill-rule="evenodd" d="M160 303h240v12h-240Z"/>
+<g transform="translate(240 290)">
+<g transform="translate(0 0)">
+<g transform="scale(2)">
+<path fill="#49242a" fill-rule="evenodd" d="M-7 -3L-2 -7 5 -5 7 3 2 7 -6 5Z"/>
+<path fill="#df923c" fill-rule="evenodd" d="M-5 -2L-1 -5 4 -3 4 2 0 5 -4 3Z"/>
+<path fill="#fff3bd" fill-rule="evenodd" d="M-4 -1L-1 -5 3 -3 -2 0Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(40 160)">
+<path fill="#282635" fill-rule="evenodd" d="M0 0h40v40h-40Z"/>
+<path fill="#616172" fill-rule="evenodd" d="M3 3h34v34h-34Z"/>
+<path fill="#8c9194" fill-rule="evenodd" d="M3 34V3H36L12 12Z"/>
+<path fill="#423948" fill-rule="evenodd" d="M13 36L37 22V37Z"/>
+</g>
+<g transform="translate(0 200)">
+<g transform="translate(0 0)">
+<path fill="#151828" fill-rule="evenodd" d="M0 0h40v111h-40Z"/>
+<path fill="#423948" fill-rule="evenodd" d="M0 0h40v108h-40Z"/>
+<path fill="#616172" fill-rule="evenodd" d="M0 0H40V29L24 34 0 26Z M0 67L25 74 40 68 9 101Z"/>
+<path fill="#282635" fill-rule="evenodd" d="M0 23L25 31 40 26V48H0Z"/>
+<path fill="#8c9194" fill-rule="evenodd" d="M2 0H29L8 21Z"/>
+<path fill="#616172" fill-rule="evenodd" d="M0 40L23 31 40 43V61L19 71 0 60Z"/>
+<path fill="#8c9194" fill-rule="evenodd" d="M0 48L22 35 37 44 23 41Z"/>
+<path fill="#282635" fill-rule="evenodd" d="M0 54L22 62 40 52V61L20 72 0 60Z"/>
+<g transform="translate(20 51)">
+<path fill="#423948" fill-rule="evenodd" d="M-13 6L-7 -4 8 -7 1 -1Z M5 3L13 -4 10 3Z"/>
+</g>
+</g>
+<g transform="translate(40 0)">
+<path fill="#151828" fill-rule="evenodd" d="M0 0h40v111h-40Z"/>
+<path fill="#423948" fill-rule="evenodd" d="M0 0h40v108h-40Z"/>
+<path fill="#616172" fill-rule="evenodd" d="M0 0H40V29L24 34 0 26Z M0 67L25 74 40 68 9 101Z"/>
+<path fill="#282635" fill-rule="evenodd" d="M0 23L25 31 40 26V48H0Z"/>
+<path fill="#8c9194" fill-rule="evenodd" d="M2 0H29L8 21Z"/>
+<path fill="#616172" fill-rule="evenodd" d="M0 40L23 31 40 43V61L19 71 0 60Z"/>
+<path fill="#8c9194" fill-rule="evenodd" d="M0 48L22 35 37 44 23 41Z"/>
+<path fill="#282635" fill-rule="evenodd" d="M0 54L22 62 40 52V61L20 72 0 60Z"/>
+<g transform="translate(20 51)">
+<path fill="#423948" fill-rule="evenodd" d="M-13 6L-7 -4 8 -7 1 -1Z M5 3L13 -4 10 3Z"/>
+</g>
+</g>
+<g transform="translate(80 0)">
+<path fill="#151828" fill-rule="evenodd" d="M0 0h40v111h-40Z"/>
+<path fill="#423948" fill-rule="evenodd" d="M0 0h40v108h-40Z"/>
+<path fill="#616172" fill-rule="evenodd" d="M0 0H40V29L24 34 0 26Z M0 67L25 74 40 68 9 101Z"/>
+<path fill="#282635" fill-rule="evenodd" d="M0 23L25 31 40 26V48H0Z"/>
+<path fill="#8c9194" fill-rule="evenodd" d="M2 0H29L8 21Z"/>
+<path fill="#616172" fill-rule="evenodd" d="M0 40L23 31 40 43V61L19 71 0 60Z"/>
+<path fill="#8c9194" fill-rule="evenodd" d="M0 48L22 35 37 44 23 41Z"/>
+<path fill="#282635" fill-rule="evenodd" d="M0 54L22 62 40 52V61L20 72 0 60Z"/>
+<g transform="translate(20 51)">
+<path fill="#423948" fill-rule="evenodd" d="M-13 6L-7 -4 8 -7 1 -1Z M5 3L13 -4 10 3Z"/>
+</g>
+</g>
+<g transform="translate(120 0)">
+<path fill="#151828" fill-rule="evenodd" d="M0 0h40v111h-40Z"/>
+<path fill="#423948" fill-rule="evenodd" d="M0 0h40v108h-40Z"/>
+<path fill="#616172" fill-rule="evenodd" d="M0 0H40V29L24 34 0 26Z M0 67L25 74 40 68 9 101Z"/>
+<path fill="#282635" fill-rule="evenodd" d="M0 23L25 31 40 26V48H0Z"/>
+<path fill="#8c9194" fill-rule="evenodd" d="M2 0H29L8 21Z"/>
+<path fill="#616172" fill-rule="evenodd" d="M0 40L23 31 40 43V61L19 71 0 60Z"/>
+<path fill="#8c9194" fill-rule="evenodd" d="M0 48L22 35 37 44 23 41Z"/>
+<path fill="#282635" fill-rule="evenodd" d="M0 54L22 62 40 52V61L20 72 0 60Z"/>
+<g transform="translate(20 51)">
+<path fill="#423948" fill-rule="evenodd" d="M-13 6L-7 -4 8 -7 1 -1Z M5 3L13 -4 10 3Z"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

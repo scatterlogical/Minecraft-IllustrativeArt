@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<g transform="translate(14 114) rotate(45) translate(0 -53)">
+<defs><clipPath id="sword-edge"><path d="M-90 -35 -18 -32 -10 -27 -3 -39 1 -29 11 -35 22 -29 90 -35 90 90 -90 90Z"/></clipPath></defs><g clip-path="url(#sword-edge)"><path fill="#dbdbdb" fill-rule="evenodd" d="M-12 -64 0 -90 -3 -60 -10 -19Z"/>
+</g><defs><clipPath id="sword-cut"><path d="M-90 -35 -18 -32 -10 -27 -3 -39 1 -29 11 -35 22 -29 90 -35 90 90 -90 90Z"/></clipPath></defs><g clip-path="url(#sword-cut)"><defs><clipPath id="sword-damage-line"><path d="M-12 5 -17 -19 -12 -17 -14 -65 0 -95 14 -65 12 -18 17 -22 12 6Z"/></clipPath></defs><g clip-path="url(#sword-damage-line)"><path fill="#dbdbdb" fill-rule="evenodd" d="M-18 -32 -10 -27 -3 -39 1 -29 11 -35 22 -29 12 -31 -2 -23 -3 -31 -9 -21Z"/>
+</g></g></g>
+</svg>

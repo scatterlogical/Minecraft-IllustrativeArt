@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<g transform="translate(14 114) rotate(45) translate(0 -50)">
+<defs><clipPath id="knife-edge"><path d="M-90 -35 -18 -32 -10 -27 -3 -39 1 -29 11 -35 22 -29 90 -35 90 90 -90 90Z"/></clipPath></defs><g clip-path="url(#knife-edge)"><path fill="#dbdbdb" fill-rule="evenodd" d="M-14 -78 0 -72 12 -54 16 -30 8 -15 9 -38 5 -54Z"/>
+</g><defs><clipPath id="knife-cut"><path d="M-90 -35 -18 -32 -10 -27 -3 -39 1 -29 11 -35 22 -29 90 -35 90 90 -90 90Z"/></clipPath></defs><g clip-path="url(#knife-cut)"><defs><clipPath id="knife-damage-line"><path d="M-11 6 -15 -11 -12 -70 -18 -83 1 -74 14 -55 18 -31 11 -14 8 4Z"/></clipPath></defs><g clip-path="url(#knife-damage-line)"><path fill="#dbdbdb" fill-rule="evenodd" d="M-18 -32 -10 -27 -3 -39 1 -29 11 -35 22 -29 12 -31 -2 -23 -3 -31 -9 -21Z"/>
+</g></g></g>
+</svg>

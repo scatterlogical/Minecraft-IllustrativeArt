@@ -1,0 +1,882 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="2048" viewBox="0 0 128 2048">
+<g transform="translate(0 0)">
+<defs><clipPath id="belt_on0"><path d="M0 0H128V128H0Z"/></clipPath></defs>
+<g clip-path="url(#belt_on0)"><path fill="#602632" fill-rule="evenodd" d="M0 0h128v128h-128Z"/>
+<g transform="translate(0 -16)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 0)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 16)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 32)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 48)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 64)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 80)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 96)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 112)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 128)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 128)">
+<defs><clipPath id="belt_on1"><path d="M0 0H128V128H0Z"/></clipPath></defs>
+<g clip-path="url(#belt_on1)"><path fill="#602632" fill-rule="evenodd" d="M0 0h128v128h-128Z"/>
+<g transform="translate(0 -15)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 1)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 17)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 33)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 49)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 65)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 81)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 97)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 113)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 129)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 256)">
+<defs><clipPath id="belt_on2"><path d="M0 0H128V128H0Z"/></clipPath></defs>
+<g clip-path="url(#belt_on2)"><path fill="#602632" fill-rule="evenodd" d="M0 0h128v128h-128Z"/>
+<g transform="translate(0 -14)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 2)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 18)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 34)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 50)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 66)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 82)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 98)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 114)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 130)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 384)">
+<defs><clipPath id="belt_on3"><path d="M0 0H128V128H0Z"/></clipPath></defs>
+<g clip-path="url(#belt_on3)"><path fill="#602632" fill-rule="evenodd" d="M0 0h128v128h-128Z"/>
+<g transform="translate(0 -13)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 3)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 19)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 35)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 51)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 67)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 83)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 99)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 115)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 131)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 512)">
+<defs><clipPath id="belt_on4"><path d="M0 0H128V128H0Z"/></clipPath></defs>
+<g clip-path="url(#belt_on4)"><path fill="#602632" fill-rule="evenodd" d="M0 0h128v128h-128Z"/>
+<g transform="translate(0 -12)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 4)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 20)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 36)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 52)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 68)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 84)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 100)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 116)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 132)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 640)">
+<defs><clipPath id="belt_on5"><path d="M0 0H128V128H0Z"/></clipPath></defs>
+<g clip-path="url(#belt_on5)"><path fill="#602632" fill-rule="evenodd" d="M0 0h128v128h-128Z"/>
+<g transform="translate(0 -11)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 5)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 21)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 37)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 53)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 69)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 85)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 101)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 117)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 133)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 768)">
+<defs><clipPath id="belt_on6"><path d="M0 0H128V128H0Z"/></clipPath></defs>
+<g clip-path="url(#belt_on6)"><path fill="#602632" fill-rule="evenodd" d="M0 0h128v128h-128Z"/>
+<g transform="translate(0 -10)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 6)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 22)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 38)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 54)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 70)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 86)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 102)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 118)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 134)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 896)">
+<defs><clipPath id="belt_on7"><path d="M0 0H128V128H0Z"/></clipPath></defs>
+<g clip-path="url(#belt_on7)"><path fill="#602632" fill-rule="evenodd" d="M0 0h128v128h-128Z"/>
+<g transform="translate(0 -9)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 7)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 23)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 39)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 55)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 71)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 87)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 103)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 119)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 135)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 1024)">
+<defs><clipPath id="belt_on8"><path d="M0 0H128V128H0Z"/></clipPath></defs>
+<g clip-path="url(#belt_on8)"><path fill="#602632" fill-rule="evenodd" d="M0 0h128v128h-128Z"/>
+<g transform="translate(0 -8)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 8)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 24)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 40)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 56)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 72)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 88)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 104)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 120)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 136)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 1152)">
+<defs><clipPath id="belt_on9"><path d="M0 0H128V128H0Z"/></clipPath></defs>
+<g clip-path="url(#belt_on9)"><path fill="#602632" fill-rule="evenodd" d="M0 0h128v128h-128Z"/>
+<g transform="translate(0 -7)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 9)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 25)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 41)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 57)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 73)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 89)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 105)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 121)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 137)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 1280)">
+<defs><clipPath id="belt_on10"><path d="M0 0H128V128H0Z"/></clipPath></defs>
+<g clip-path="url(#belt_on10)"><path fill="#602632" fill-rule="evenodd" d="M0 0h128v128h-128Z"/>
+<g transform="translate(0 -6)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 10)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 26)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 42)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 58)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 74)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 90)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 106)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 122)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 138)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 1408)">
+<defs><clipPath id="belt_on11"><path d="M0 0H128V128H0Z"/></clipPath></defs>
+<g clip-path="url(#belt_on11)"><path fill="#602632" fill-rule="evenodd" d="M0 0h128v128h-128Z"/>
+<g transform="translate(0 -5)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 11)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 27)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 43)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 59)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 75)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 91)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 107)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 123)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 139)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 1536)">
+<defs><clipPath id="belt_on12"><path d="M0 0H128V128H0Z"/></clipPath></defs>
+<g clip-path="url(#belt_on12)"><path fill="#602632" fill-rule="evenodd" d="M0 0h128v128h-128Z"/>
+<g transform="translate(0 -4)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 12)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 28)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 44)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 60)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 76)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 92)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 108)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 124)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 140)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 1664)">
+<defs><clipPath id="belt_on13"><path d="M0 0H128V128H0Z"/></clipPath></defs>
+<g clip-path="url(#belt_on13)"><path fill="#602632" fill-rule="evenodd" d="M0 0h128v128h-128Z"/>
+<g transform="translate(0 -3)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 13)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 29)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 45)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 61)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 77)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 93)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 109)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 125)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 141)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 1792)">
+<defs><clipPath id="belt_on14"><path d="M0 0H128V128H0Z"/></clipPath></defs>
+<g clip-path="url(#belt_on14)"><path fill="#602632" fill-rule="evenodd" d="M0 0h128v128h-128Z"/>
+<g transform="translate(0 -2)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 14)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 30)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 46)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 62)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 78)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 94)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 110)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 126)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 142)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 1920)">
+<defs><clipPath id="belt_on15"><path d="M0 0H128V128H0Z"/></clipPath></defs>
+<g clip-path="url(#belt_on15)"><path fill="#602632" fill-rule="evenodd" d="M0 0h128v128h-128Z"/>
+<g transform="translate(0 -1)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 15)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 31)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 47)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 63)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 79)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 95)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 111)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 127)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+<g transform="translate(0 143)">
+<path fill="#963a2e" fill-rule="evenodd" d="M0 1H128V14H0Z"/>
+<path fill="#eb8c43" fill-rule="evenodd" d="M0 2H128V5H0Z"/>
+<path fill="#bb5330" fill-rule="evenodd" d="M0 5H128L0 12Z"/>
+</g>
+</g>
+</g>
+</svg>
