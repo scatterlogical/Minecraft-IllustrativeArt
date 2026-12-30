@@ -172,8 +172,8 @@ function dimensions(row){
  let [cols,rows]=layouts[row.layout]||[1,1]
  const a=row.animation
  if(a){
-  const w=a.width||Math.min(row.width,row.height)
-  const h=a.height||Math.min(row.width,row.height)
+  const w=a.width||(a.height?row.width:Math.min(row.width,row.height))
+  const h=a.height||(a.width?row.height:Math.min(row.width,row.height))
   if(row.width%w===0&&row.height%h===0){cols=row.width/w;rows=row.height/h}
  }
  return {width,height,cols,rows,count:cols*rows}

@@ -1,5 +1,6 @@
 """Compare exported sprite geometry with a builder ObservedAtlas CSV. Never infer matches for missing keys."""
 import argparse
+from packing import frame_size
 import json
 import re
 from pathlib import Path
@@ -27,10 +28,7 @@ def check(batch, source):
         animation = row.get('mcmeta', {}).get('animation')
         frames = 1
         if animation is not None:
-            frame_width = animation.get('width', width)
-            frame_height = animation.get('height', frame_width)
-            if width % frame_width or height % frame_height:
-                raise ValueError('Invalid sheet geometry for ' + key)
+            frame_width, frame_height = frame_size(width, height, animation)
             frames = (width // frame_width) * (height // frame_height)
             # ObservedAtlas counts playback steps, including repeated indices in an explicit sequence.
             sequence = animation.get('frames') or []

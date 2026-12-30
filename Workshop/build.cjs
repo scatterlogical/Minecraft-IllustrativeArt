@@ -5,7 +5,19 @@ const out=path.resolve(process.argv[2])
 const entries=JSON.parse(fs.readFileSync(path.join(out,'selection.json'),'utf8'))
 const rows=[]
 for(const {ns,name,keys} of entries){
-  const render=require('../Packs/'+ns+'/art.cjs')(kit)
+  const folder=path.join(__dirname,'..','Packs',ns)
+  const moduleFile=path.join(folder,'art.cjs')
+  const render=fs.existsSync(moduleFile)?require(moduleFile)(kit):()=>null
+  const additional=new Map()
+  for(const family of ['guiart','uvart','details']){
+    const source=path.join(folder,family+'.json')
+    if(!fs.existsSync(source))continue
+    const paint=require('./'+family+'/index.cjs')
+    for(const [key,recipe] of Object.entries(require(source))){
+      if(additional.has(key))throw Error('Repeated recipe '+ns+':'+key)
+      additional.set(key,()=>paint(kit,ns,key,recipe))
+    }
+  }
   const mapping=path.join(__dirname,'..','Packs',ns,'controls.json')
   const controls=fs.existsSync(mapping)?require(mapping):{}
   const surfaceFile=path.join(__dirname,'..','Packs',ns,'surfaces.cjs')
@@ -33,10 +45,16 @@ for(const {ns,name,keys} of entries){
   for(const key of Object.keys(controls)){
     if(!key.startsWith('gui/sprites/')||!available.has(key))throw Error('Unexpected GUI control '+ns+':'+key)
   }
+  for(const key of additional.keys()){
+    if(!available.has(key)||[controls,surfaces,particles].some(group=>Object.hasOwn(group,key))){
+      throw Error('Invalid additional recipe '+ns+':'+key)
+    }
+  }
   for(const key of keys){
     if(!/^[a-z0-9_./-]+$/.test(key)||key.includes('..')||key.startsWith('/'))throw Error(key)
     const rule=rules[key]
-    const base=Object.hasOwn(particles,key)?require('./particles.cjs')(key,particles[key]):
+    const base=additional.has(key)?additional.get(key)():
+      Object.hasOwn(particles,key)?require('./particles.cjs')(key,particles[key]):
       Object.hasOwn(controls,key)?require('./actions.cjs')(controls[key]):
       Object.hasOwn(surfaces,key)?surface(key,surfaces[key]):render(key,rule)
     const art=rule&&typeof rule!=='string'?

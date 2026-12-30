@@ -15,8 +15,12 @@ async function check(r,n){
  if(r.ns==='twilightforest'&&r.key.startsWith('entity/chest_boat/')&&(w<128||w%128||w!==h))throw Error(src)
  const animation=r.mcmeta?.animation
  const fusion=r.mcmeta?.fusion
- const [columns,rows]=r.companion?[2,2]:fusion?layouts[fusion.layout||'full']:[1,animation?h/w:1]
- if(!Number.isInteger(rows))warn.push([src,'rows',rows])
+ const side=Math.min(w,h)
+ const fw=animation?.width?animation.width*scale:animation?.height?w:side
+ const fh=animation?.height?animation.height*scale:animation?.width?h:side
+ const grid=animation?[w/fw,h/fh]:[1,1]
+ const [columns,rows]=r.companion?[2,2]:fusion?layouts[fusion.layout||'full']:grid
+ if(!Number.isInteger(rows)||!Number.isInteger(columns))throw Error('Invalid frame grid '+src)
  const hashes=new Set()
  const id=r.ns+'_'+n
  const key=results[id]??={total:0,pixels:0,unique:{},frames:0}
@@ -27,19 +31,21 @@ async function check(r,n){
  key.frames+=columns*rows
  if(animation){
   const steps=(animation.frames||[]).map(x=>x.index??x)
-  if(steps.some(i=>i<0||i>=rows))warn.push([src,'invalid steps',rows])
+  if(steps.some(i=>i<0||i>=rows*columns))warn.push([src,'invalid steps',rows*columns])
  }
  const bw=w/columns,bh=h/rows
  for(let y=0;y<rows;y++)for(let x=0;x<columns;x++){
   let count=0
+  const digest=animation&&crypto.createHash('sha256')
   for(let j=0;j<bh;j++){
    let start=4*(w*(j+y*bh)+x*bw)+3
+   if(digest)digest.update(data.subarray(start-3,start-3+4*bw))
    for(let a=start;a<start+4*bw;a+=4)if(data[a])count++
   }
   if(count===0)warn.push([src,'empty cell',x,y])
-  if(animation)hashes.add(crypto.createHash('sha256').update(data.subarray(y*w*bh*4,(y+1)*w*bh*4)).digest('hex'))
+  if(digest)hashes.add(digest.digest('hex'))
  }
- if(animation&&rows>1&&hashes.size===1)warn.push([src,'static animation',rows])
+ if(animation&&rows*columns>1&&hashes.size===1)warn.push([src,'static animation',rows])
 }
 ;(async()=>{
  await Promise.all(Array.from({length:5},async(_,j)=>{

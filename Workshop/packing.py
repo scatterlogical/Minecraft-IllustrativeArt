@@ -15,6 +15,29 @@ def asset(row):
 
 
 
+def scaled_metadata(row, size):
+    original = row.get('mcmeta', {})
+    if 'animation' not in original or row.get('fixedResolution') or size == 128:
+        return original
+    animation = original['animation'].copy()
+    for field in ('width', 'height'):
+        if field in animation:
+            value, remainder = divmod(animation[field] * size, 128)
+            if remainder or value <= 0:
+                raise ValueError('Non-integral frame dimension for ' + asset(row))
+            animation[field] = value
+    return dict(original, animation=animation)
+
+
+def frame_size(width, height, settings):
+    side = min(width, height)
+    x = settings.get('width', width if 'height' in settings else side)
+    y = settings.get('height', height if 'width' in settings else side)
+    if min(x, y) <= 0 or width % x or height % y:
+        raise ValueError('Invalid sheet geometry')
+    return x, y
+
+
 def validate_image(row, data, size):
     if not data.startswith(b'\x89PNG\r\n\x1a\n'):
         raise ValueError(asset(row))
@@ -23,7 +46,7 @@ def validate_image(row, data, size):
         size = 128
     if (width, height) != (row['width'] * size // 128, row['height'] * size // 128):
         raise ValueError('Unexpected dimensions for ' + asset(row))
-    metadata = row.get('mcmeta', {})
+    metadata = scaled_metadata(row, size)
     if 'fusion' in metadata:
         columns, rows = LAYOUTS[metadata['fusion'].get('layout', 'full')]
         if (width, height) != (size * columns, size * rows):
@@ -32,14 +55,15 @@ def validate_image(row, data, size):
         raise ValueError('Invalid CTM sheet for ' + asset(row))
     if 'animation' in metadata:
         values = metadata['animation']
-        if height % width or values.get('frametime', 1) <= 0:
+        x, y = frame_size(width, height, values)
+        if values.get('frametime', 1) <= 0:
             raise ValueError('Invalid animation for ' + asset(row))
         for index in values.get('frames', []):
             if isinstance(index, dict):
                 if index.get('time', 1) <= 0:
                     raise ValueError('Invalid frame duration for ' + asset(row))
                 index = index['index']
-            if not 0 <= index < height // width:
+            if not isinstance(index, int) or not 0 <= index < (width // x) * (height // y):
                 raise ValueError('Invalid frame for ' + asset(row))
 
 
