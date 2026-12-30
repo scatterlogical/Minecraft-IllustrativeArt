@@ -5,6 +5,22 @@ const trace=(d,c,w,fill='none')=>'<path stroke-linejoin="round" stroke-linecap="
 const group=(t,b)=>'<g transform="'+t+'">'+b+'</g>'
 const box=(x,y,w,h,c,r=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+c+'"/>'
 const signs={
+ bookmark:'M5 3H19V21L12 16 5 21Z',calendar:'M3 6H21V21H3ZM8 3V8M16 3V8M3 11H21M8 16H12',
+ controller:'M2 18L5 6H19L22 18L19 20L15 15H9L5 20ZM6 11H10M8 9V13M15 11h.1M18 9h.1',
+ crop:'M2 6H18V22M6 2V18H22',external_link:'M10 5H4V20H19V15M13 3H21V11M21 3L11 13',
+ grid:'M3 3H21V21H3ZM3 12H21M12 3V21',heart:'M12 21C-9 7 8-1 12 8C17-1 32 7 12 21Z',
+ layout:'M3 3H21V21H3ZM3 9H21M10 9V21',logout:'M10 4H3V20H10M9 12H21M16 7L21 12 16 17',
+ maximize:'M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15',minimize:'M3 9H9V3M15 3V9H21M21 15H15V21M9 21V15H3',
+ newspaper:'M3 4H18V19H3ZM18 9H22V18L18 19M7 8H13V11H7ZM7 15H13',
+ person:'M17 8A5 5 0 1 1 7 8A5 5 0 1 1 17 8M3 21Q4 14 12 14Q20 14 21 21Z',
+ speaker:'M3 9H8L14 4V20L8 15H3ZM18 8Q22 12 18 16',test_tube:'M11 3H21M13 4V10L5 18Q3 22 10 21L19 12V4M9 15H15',
+ thumbs_up:'M4 10H8L13 3Q17 2 15 10H21L19 20H4ZM8 10V20',tv:'M3 7H21V20H3ZM7 3L12 7 17 3M17 8V19',
+ fire:'M12 2Q20 9 15 13L20 9Q24 21 12 21Q2 21 4 10L8 13Z',
+ clock:'M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M12 6V12L16 15',
+ shuffle:'M3 6H7L17 18H21L18 21M3 18H7L17 6H21L18 3',
+ arrow:'M3 12H20M13 5L20 12 13 19',battery:'M3 6H19V18H3ZM21 10V14',
+ silent:'M3 9H8L14 4V20L8 15H3Z',low:'M3 9H8L12 4V20L8 15H3ZM16 10Q18 12 16 14',
+ loud:'M2 9H6L10 5V19L6 15H2ZM14 9Q17 12 14 15M18 5Q24 12 18 19',
  check:'M4 12L10 18 20 5',plus:'M4 12H20M12 4V20',minus:'M4 12H20',cross:'M5 5L19 19M5 19L19 5',
  alert:'M12 3L22 20H2ZM12 10V13M12 17v.1',info:'M12 5v.2M9 10h3v9M9 19h6',
  config:'M3 6H8M13 6H21M3 17H12M17 17H21M8 3v6h5V3ZM12 14v6h5v-6Z',
@@ -39,6 +55,7 @@ function glyph(name,color='#fff2b0'){
 }
 function plate(state,style){
  const [rim,face,shade]=({
+  paper:['#fff6ca','#cabca1','#8d7763'],note:['#b3c9ff','#495687','#34294b'],
   dark:['#777197','#38334f','#211f33'],danger:['#ffac75','#b13c4a','#74233d'],
   primary:['#94ffe4','#217985','#204158'],off:['#827d89','#575563','#403d4a'],
   hot:['#fff8a1','#cf8236','#884042'],pressed:['#966842','#664043','#40283b'],

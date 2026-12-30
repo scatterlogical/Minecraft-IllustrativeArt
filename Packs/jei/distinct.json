@@ -1,0 +1,19 @@
+[
+  [
+    "gui/sprites/button_disabled_v2",
+    "gui/sprites/button_enabled_v2",
+    "gui/sprites/button_pressed_v2"
+  ],
+  [
+    "gui/sprites/button_highlight_v2",
+    "gui/sprites/button_pressed_highlight_v2"
+  ],
+  [
+    "gui/sprites/icons/bookmark_button_disabled",
+    "gui/sprites/icons/bookmark_button_enabled"
+  ],
+  [
+    "gui/sprites/icons/history_button_disabled",
+    "gui/sprites/icons/history_button_enabled"
+  ]
+]

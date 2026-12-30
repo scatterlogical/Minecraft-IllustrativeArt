@@ -1,0 +1,10 @@
+{
+  "namespace": "oracle_index",
+  "version": "1.4.0",
+  "native": {
+    "oracle-index-icon": "Preserve original identity or technical resource"
+  },
+  "review": {
+    "arrow_empty": "Check source layout, scaling or renderer use"
+  }
+}
