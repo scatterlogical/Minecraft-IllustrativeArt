@@ -2,7 +2,5 @@
   "namespace": "fabric",
   "version": "unknown",
   "native": {},
-  "review": {
-    "gui/creative_buttons": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

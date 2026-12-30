@@ -1,0 +1,11 @@
+{
+  "gui/icons": {
+    "w": 32,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["ingredient:pink", 0, 0, 10, 9],
+      ["motes:pink", 10, 0, 8, 9]
+    ]
+  }
+}

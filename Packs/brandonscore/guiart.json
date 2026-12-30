@@ -1,0 +1,399 @@
+{
+  "gui/bars/energy_empty": {
+    "w": 64,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["meter:dark", 0, 0, 64, 128]
+    ]
+  },
+  "gui/bars/energy_full": {
+    "w": 64,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["meter:red", 0, 0, 64, 128]
+    ]
+  },
+  "gui/bars/food_empty": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["food:dark", 0, 0, 9, 9]
+    ]
+  },
+  "gui/bars/food_full": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["food", 1, 1, 7, 7]
+    ]
+  },
+  "gui/bars/food_half": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["food:half", 2, 1, 6, 7]
+    ]
+  },
+  "gui/color_picker": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["checker", 2, 0, 8, 2],
+      ["bar:red", 1, 3, 10, 3],
+      ["bar:green", 1, 6, 10, 3],
+      ["bar:blue", 1, 9, 10, 3]
+    ]
+  },
+  "gui/dark/background_dynamic": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 128, 128]
+    ]
+  },
+  "gui/dark/bg_dynamic_small": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 64, 64]
+    ]
+  },
+  "gui/dark/borderless_bg_dynamic_small": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["tile:dark", 0, 0, 64, 64]
+    ]
+  },
+  "gui/dark/button_borderless": {
+    "w": 63,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["slate", 0, 0, 63, 64]
+    ]
+  },
+  "gui/dark/button_borderless_invert": {
+    "w": 63,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["slate:light", 0, 0, 63, 64]
+    ]
+  },
+  "gui/dark/grid_large": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["grid4", 0, 0, 18, 18]
+    ]
+  },
+  "gui/dark/grid_small": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["grid3", 0, 0, 12, 12]
+    ]
+  },
+  "gui/dark/prog_arrow_right": {
+    "w": 22,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["progress:right", 0, 0, 22, 15]
+    ]
+  },
+  "gui/dark/prog_arrow_right_over": {
+    "w": 22,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["progress:rightHot", 0, 0, 22, 16]
+    ]
+  },
+  "gui/dark/prog_arrow_up": {
+    "w": 16,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["progress:up", 0, 0, 15, 22]
+    ]
+  },
+  "gui/dark/prog_arrow_up_over": {
+    "w": 16,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["progress:upHot", 0, 0, 16, 22]
+    ]
+  },
+  "gui/dark/prog_arrow_up_tall": {
+    "w": 16,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["progress:up", 0, 0, 15, 32]
+    ]
+  },
+  "gui/dark/prog_arrow_up_tall_over": {
+    "w": 16,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["progress:upHot", 0, 0, 16, 32]
+    ]
+  },
+  "gui/info_panel": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["info:blue", 4, 0, 4, 12]
+    ]
+  },
+  "gui/item_charge/btn_right_both": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["left+down", 1, 1, 14, 14]
+    ]
+  },
+  "gui/item_charge/btn_right_charge": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["down+left", 1, 1, 14, 14]
+    ]
+  },
+  "gui/item_charge/btn_right_disabled": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["left+down:off", 1, 1, 14, 14]
+    ]
+  },
+  "gui/item_charge/btn_right_discharge": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["left+down:mute", 1, 1, 14, 14]
+    ]
+  },
+  "gui/item_charge/btn_vertical_both": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["up+down", 2, 1, 8, 10]
+    ]
+  },
+  "gui/item_charge/btn_vertical_charge": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["down:red", 2, 1, 8, 10]
+    ]
+  },
+  "gui/item_charge/btn_vertical_disabled": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["up+down:off", 2, 1, 8, 10]
+    ]
+  },
+  "gui/item_charge/btn_vertical_discharge": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["up:blue", 2, 1, 8, 10]
+    ]
+  },
+  "gui/item_charge/horizontal_charge": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["arrow:red", 1, 3, 14, 10]
+    ]
+  },
+  "gui/item_charge/horizontal_discharge": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["reverse:blue", 1, 3, 14, 10]
+    ]
+  },
+  "gui/item_charge/right_charge": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bent:red", 3, 4, 12, 11]
+    ]
+  },
+  "gui/item_charge/right_discharge": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bentBack:blue", 1, 1, 11, 12]
+    ]
+  },
+  "gui/item_charge/vertical_charge": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["down:red", 2, 1, 8, 10]
+    ]
+  },
+  "gui/item_charge/vertical_discharge": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["up:blue", 2, 1, 8, 10]
+    ]
+  },
+  "gui/legacy": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["legacy", 2, 1, 8, 10]
+    ]
+  },
+  "gui/light/background_dynamic": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 128, 128]
+    ]
+  },
+  "gui/light/bg_dynamic_small": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 64, 64]
+    ]
+  },
+  "gui/light/borderless_bg_dynamic_small": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["tile:paper", 0, 0, 64, 64]
+    ]
+  },
+  "gui/light/button_borderless": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["slate", 0, 0, 64, 64]
+    ]
+  },
+  "gui/light/button_borderless_invert": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["slate:light", 0, 0, 64, 64]
+    ]
+  },
+  "gui/light/grid_large": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["grid4:dark", 0, 0, 18, 18]
+    ]
+  },
+  "gui/light/grid_small": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["grid3:dark", 0, 0, 12, 12]
+    ]
+  },
+  "gui/light/prog_arrow_right": {
+    "w": 22,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["progress:right", 0, 0, 22, 15]
+    ]
+  },
+  "gui/light/prog_arrow_right_over": {
+    "w": 22,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["progress:rightHot", 0, 0, 22, 16]
+    ]
+  },
+  "gui/light/prog_arrow_up": {
+    "w": 16,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["progress:up", 0, 0, 15, 22]
+    ]
+  },
+  "gui/light/prog_arrow_up_over": {
+    "w": 16,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["progress:upHot", 0, 0, 16, 22]
+    ]
+  },
+  "gui/light/prog_arrow_up_tall": {
+    "w": 16,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["progress:up", 0, 0, 15, 32]
+    ]
+  },
+  "gui/light/prog_arrow_up_tall_over": {
+    "w": 16,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["progress:upHot", 0, 0, 16, 32]
+    ]
+  },
+  "gui/modular_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["well", 0, 0, 18, 18],
+      ["progress:downGreen", 0, 18, 20, 24],
+      ["progress:downRed", 20, 18, 20, 24]
+    ]
+  }
+}

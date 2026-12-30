@@ -4,10 +4,5 @@
   "native": {
     "gui/infobook/scriptingnetwork": "Preserve branding or documentation"
   },
-  "review": {
-    "gui/dialog": "Check GUI sheet offsets and states",
-    "gui/icons": "Check GUI sheet offsets and states",
-    "gui/scripting_drive": "Check GUI sheet offsets and states",
-    "gui/scripting_terminal": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

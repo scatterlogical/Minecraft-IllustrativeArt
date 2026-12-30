@@ -73,39 +73,39 @@ bibliocraft,1.6.6,block/sword_pedestal_base,illustrated,
 bibliocraft,1.6.6,block/sword_pedestal_overlay,illustrated,
 bibliocraft,1.6.6,block/sword_pedestal_side,illustrated,
 bibliocraft,1.6.6,block/typewriter_paper,illustrated,
-bibliocraft,1.6.6,gui/big_book,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/bookcase,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/clipboard,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/clipboard_block,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/clock,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/clock_edit,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/clock_trigger,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/cookie_jar,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/disc_rack,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/fancy_armor_stand,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/fancy_crafter,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/fancy_sign,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/label,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/potion_shelf,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/printing_table,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/shelf,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/slotted_book,review,Needs dedicated drawing or model verification
+bibliocraft,1.6.6,gui/big_book,illustrated,
+bibliocraft,1.6.6,gui/bookcase,illustrated,
+bibliocraft,1.6.6,gui/clipboard,illustrated,
+bibliocraft,1.6.6,gui/clipboard_block,illustrated,
+bibliocraft,1.6.6,gui/clock,illustrated,
+bibliocraft,1.6.6,gui/clock_edit,illustrated,
+bibliocraft,1.6.6,gui/clock_trigger,illustrated,
+bibliocraft,1.6.6,gui/cookie_jar,illustrated,
+bibliocraft,1.6.6,gui/disc_rack,illustrated,
+bibliocraft,1.6.6,gui/fancy_armor_stand,illustrated,
+bibliocraft,1.6.6,gui/fancy_crafter,illustrated,
+bibliocraft,1.6.6,gui/fancy_sign,illustrated,
+bibliocraft,1.6.6,gui/label,illustrated,
+bibliocraft,1.6.6,gui/potion_shelf,illustrated,
+bibliocraft,1.6.6,gui/printing_table,illustrated,
+bibliocraft,1.6.6,gui/shelf,illustrated,
+bibliocraft,1.6.6,gui/slotted_book,illustrated,
 bibliocraft,1.6.6,gui/sprites/check,illustrated,
 bibliocraft,1.6.6,gui/sprites/delete,illustrated,
 bibliocraft,1.6.6,gui/sprites/delete_highlighted,illustrated,
 bibliocraft,1.6.6,gui/sprites/edit,illustrated,
 bibliocraft,1.6.6,gui/sprites/edit_highlighted,illustrated,
-bibliocraft,1.6.6,gui/sprites/experience_bar_background,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/sprites/experience_bar_progress,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/sprites/level,review,Needs dedicated drawing or model verification
+bibliocraft,1.6.6,gui/sprites/experience_bar_background,illustrated,
+bibliocraft,1.6.6,gui/sprites/experience_bar_progress,illustrated,
+bibliocraft,1.6.6,gui/sprites/level,illustrated,
 bibliocraft,1.6.6,gui/sprites/locate,illustrated,
 bibliocraft,1.6.6,gui/sprites/locate_highlighted,illustrated,
-bibliocraft,1.6.6,gui/sprites/printing_table_progress,review,Needs dedicated drawing or model verification
+bibliocraft,1.6.6,gui/sprites/printing_table_progress,illustrated,
 bibliocraft,1.6.6,gui/sprites/remove,illustrated,
 bibliocraft,1.6.6,gui/sprites/remove_highlighted,illustrated,
 bibliocraft,1.6.6,gui/sprites/x,illustrated,
-bibliocraft,1.6.6,gui/stockroom_catalog,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/typewriter_page,review,Needs dedicated drawing or model verification
+bibliocraft,1.6.6,gui/stockroom_catalog,illustrated,
+bibliocraft,1.6.6,gui/typewriter_page,illustrated,
 bibliocraft,1.6.6,item/big_book,illustrated,
 bibliocraft,1.6.6,item/clipboard,illustrated,
 bibliocraft,1.6.6,item/gold_chain,illustrated,
@@ -178,8 +178,8 @@ botanypots,21.1.44,block/white_terracotta_pot_top,illustrated,
 botanypots,21.1.44,block/yellow_concrete_pot_top,illustrated,
 botanypots,21.1.44,block/yellow_glazed_terracotta_pot_top,illustrated,
 botanypots,21.1.44,block/yellow_terracotta_pot_top,illustrated,
-botanypots,21.1.44,gui/container/botany_pot_gui,review,Needs dedicated drawing or model verification
-botanypots,21.1.44,gui/container/hopper_botany_pot_gui,review,Needs dedicated drawing or model verification
+botanypots,21.1.44,gui/container/botany_pot_gui,illustrated,
+botanypots,21.1.44,gui/container/hopper_botany_pot_gui,illustrated,
 botanypots,21.1.44,item/empty_slot_seed,illustrated,
 botanypots,21.1.44,item/empty_slot_soil,illustrated,
 cloudglass,1.1.0,block/black_cloud_glass,illustrated,
@@ -275,17 +275,17 @@ domum_ornamentum,1.0.236-snapshot,block/trapdoor/fancy/trapdoor_creeper_inner,il
 domum_ornamentum,1.0.236-snapshot,block/trapdoor/fancy/trapdoor_creeper_outer,illustrated,
 domum_ornamentum,1.0.236-snapshot,block/trapdoor/fancy/trapdoor_full_inner,illustrated,
 domum_ornamentum,1.0.236-snapshot,block/trapdoor/fancy/trapdoor_full_outer,illustrated,
-domum_ornamentum,1.0.236-snapshot,gui/container/architectscutter,review,Needs dedicated drawing or model verification
-domum_ornamentum,1.0.236-snapshot,gui/container/architectscutter2,review,Needs dedicated drawing or model verification
+domum_ornamentum,1.0.236-snapshot,gui/container/architectscutter,illustrated,
+domum_ornamentum,1.0.236-snapshot,gui/container/architectscutter2,illustrated,
 framedblocks,10.6.3,block/large_stone_button_frame_front,illustrated,
 framedblocks,10.6.3,block/large_stone_button_frame_side,illustrated,
 framedblocks,10.6.3,block/stone_button_frame_front,illustrated,
 framedblocks,10.6.3,block/stone_button_frame_narrow,illustrated,
 framedblocks,10.6.3,block/stone_button_frame_wide,illustrated,
-framedblocks,10.6.3,gui/framing_saw_encoder,review,Needs dedicated drawing or model verification
-framedblocks,10.6.3,gui/sprites/button_encode,review,Needs dedicated drawing or model verification
-framedblocks,10.6.3,gui/sprites/button_encode_disabled,review,Needs dedicated drawing or model verification
-framedblocks,10.6.3,gui/sprites/button_encode_focused,review,Needs dedicated drawing or model verification
+framedblocks,10.6.3,gui/framing_saw_encoder,illustrated,
+framedblocks,10.6.3,gui/sprites/button_encode,illustrated,
+framedblocks,10.6.3,gui/sprites/button_encode_disabled,illustrated,
+framedblocks,10.6.3,gui/sprites/button_encode_focused,illustrated,
 framedblocks,10.6.3,item/error,native,Keep technical helper texture
 framedblocks,10.6.3,item/framed_axe,illustrated,
 framedblocks,10.6.3,item/framed_chain,illustrated,
@@ -687,90 +687,90 @@ structurize,1.0.832-1.21.1,block/timberframe/spruce/blockplainframeside,illustra
 structurize,1.0.832-1.21.1,block/timberframe/spruce/blocksideframedside,illustrated,
 structurize,1.0.832-1.21.1,block/timberframe/spruce/blocktimberframetop,illustrated,
 structurize,1.0.832-1.21.1,block/timberframe/spruce/blocktimberframetopbottom,illustrated,
-structurize,1.0.832-1.21.1,gui/builderhut/builder_button_large,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_button_large_sewn,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_button_medium,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_button_medium_large,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_button_medium_sewn,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_button_mini,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_button_modular_left,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_button_modular_left_sewn,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_button_modular_middle,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_button_modular_right,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_button_modular_right_sewn,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_button_small,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_button_very_small,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_charcoal_chalk,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_papper,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_papper_sketch,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_arrow_left_a,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_arrow_left_b,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_arrow_left_c,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_arrow_left_d,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_arrow_right_a,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_arrow_right_b,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_arrow_right_c,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_arrow_right_d,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_center,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_left,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_right,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/button_x,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/checkbox_checked,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/checkbox_empty,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/turn_page_left,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/builderhut/turn_page_right,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/back_medium,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/blueprint_medium,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_back,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_creative,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_creative_variant,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_disabled,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_disabled_variant,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_selected,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_selected_creative,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_selected_creative_variant,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_selected_variant,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_variant,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/button_medium,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/button_medium_disabled,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/cancel,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/confirm,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/copy,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/cut,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/default,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/disabled_blueprint_medium,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/down,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/down_green,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/down_red,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/left,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/left_green,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/left_red,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/leveled_blueprint_medium,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/leveled_selected_blueprint_medium,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/minus,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/minus_green,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/minus_red,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/mirror,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/mirror_green,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/paste,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/plus,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/plus_green,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/plus_red,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/right,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/right_green,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/right_red,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/rotateleft,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/rotateleftsmall,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/rotateright,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/rotaterightsmall,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/selected_blueprint_medium,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/settings,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/undoredo,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/up,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/up_green,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/buildtool/up_red,review,Needs dedicated drawing or model verification
-structurize,1.0.832-1.21.1,gui/transparent,review,Needs dedicated drawing or model verification
+structurize,1.0.832-1.21.1,gui/builderhut/builder_button_large,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_button_large_sewn,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_button_medium,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_button_medium_large,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_button_medium_sewn,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_button_mini,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_button_modular_left,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_button_modular_left_sewn,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_button_modular_middle,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_button_modular_right,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_button_modular_right_sewn,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_button_small,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_button_very_small,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_charcoal_chalk,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_papper,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_papper_sketch,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_arrow_left_a,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_arrow_left_b,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_arrow_left_c,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_arrow_left_d,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_arrow_right_a,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_arrow_right_b,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_arrow_right_c,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_arrow_right_d,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_center,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_left,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/builder_sketch_right,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/button_x,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/checkbox_checked,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/checkbox_empty,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/turn_page_left,illustrated,
+structurize,1.0.832-1.21.1,gui/builderhut/turn_page_right,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/back_medium,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/blueprint_medium,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_back,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_creative,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_creative_variant,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_disabled,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_disabled_variant,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_selected,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_selected_creative,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_selected_creative_variant,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_selected_variant,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/button_blueprint_variant,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/button_medium,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/button_medium_disabled,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/cancel,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/confirm,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/copy,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/cut,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/default,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/disabled_blueprint_medium,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/down,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/down_green,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/down_red,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/left,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/left_green,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/left_red,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/leveled_blueprint_medium,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/leveled_selected_blueprint_medium,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/minus,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/minus_green,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/minus_red,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/mirror,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/mirror_green,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/paste,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/plus,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/plus_green,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/plus_red,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/right,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/right_green,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/right_red,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/rotateleft,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/rotateleftsmall,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/rotateright,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/rotaterightsmall,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/selected_blueprint_medium,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/settings,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/undoredo,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/up,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/up_green,illustrated,
+structurize,1.0.832-1.21.1,gui/buildtool/up_red,illustrated,
+structurize,1.0.832-1.21.1,gui/transparent,native,transparent_placeholder
 structurize,1.0.832-1.21.1,item/barreldeco_onside,review,Check aspect and frame timing
 structurize,1.0.832-1.21.1,item/barreldeco_standing,review,Check aspect and frame timing
 structurize,1.0.832-1.21.1,item/blockcactusdoor,illustrated,

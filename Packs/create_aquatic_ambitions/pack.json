@@ -2,7 +2,5 @@
   "namespace": "create_aquatic_ambitions",
   "version": "2.0.4",
   "native": {},
-  "review": {
-    "gui/icons": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

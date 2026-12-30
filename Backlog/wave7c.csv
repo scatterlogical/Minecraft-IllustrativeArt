@@ -400,41 +400,41 @@ cataclysm,3.33,entity/void_vortex/void_vortex_idle1,illustrated,
 cataclysm,3.33,entity/void_vortex/void_vortex_idle2,illustrated,
 cataclysm,3.33,entity/void_vortex/void_vortex_idle3,illustrated,
 cataclysm,3.33,entity/void_vortex/void_vortex_idle4,illustrated,
-cataclysm,3.33,gui/altar_of_amethyst_jei,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/ender_guardian_bar_base,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/ender_guardian_bar_overlay,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/harbinger_bar_base,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/harbinger_bar_overlay,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/ignis_bar_base,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/ignis_bar_overlay,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/ignis_soul_bar_base,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/ignis_soul_bar_overlay,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/leviathan_bar_base,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/leviathan_bar_overlay,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/leviathan_meltdown_bar_overlay,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/life_remain,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/life_remain_sans,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/life_remain_skull,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/maledictus_bar_base,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/maledictus_bar_overlay,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/maledictus_rage_bar_base,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/maledictus_rage_bar_overlay,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/monstrosity_bar_base,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/monstrosity_bar_overlay,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/remnant_bar_base,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/remnant_bar_overlay,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/remnant_rage_bar_base,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/remnant_rage_bar_overlay,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/scylla_bar_base,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/boss_bar/scylla_bar_overlay,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/effect_heart,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/flash_out,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/fusion,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/ministrosity,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/ministrosity2,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/sandstorm_icons,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/select_icon,review,Check interface layout and sprite bounds
-cataclysm,3.33,gui/unselect_icon,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/altar_of_amethyst_jei,illustrated,
+cataclysm,3.33,gui/boss_bar/ender_guardian_bar_base,illustrated,
+cataclysm,3.33,gui/boss_bar/ender_guardian_bar_overlay,illustrated,
+cataclysm,3.33,gui/boss_bar/harbinger_bar_base,illustrated,
+cataclysm,3.33,gui/boss_bar/harbinger_bar_overlay,illustrated,
+cataclysm,3.33,gui/boss_bar/ignis_bar_base,illustrated,
+cataclysm,3.33,gui/boss_bar/ignis_bar_overlay,illustrated,
+cataclysm,3.33,gui/boss_bar/ignis_soul_bar_base,illustrated,
+cataclysm,3.33,gui/boss_bar/ignis_soul_bar_overlay,illustrated,
+cataclysm,3.33,gui/boss_bar/leviathan_bar_base,illustrated,
+cataclysm,3.33,gui/boss_bar/leviathan_bar_overlay,illustrated,
+cataclysm,3.33,gui/boss_bar/leviathan_meltdown_bar_overlay,illustrated,
+cataclysm,3.33,gui/boss_bar/life_remain,illustrated,
+cataclysm,3.33,gui/boss_bar/life_remain_sans,illustrated,
+cataclysm,3.33,gui/boss_bar/life_remain_skull,illustrated,
+cataclysm,3.33,gui/boss_bar/maledictus_bar_base,illustrated,
+cataclysm,3.33,gui/boss_bar/maledictus_bar_overlay,illustrated,
+cataclysm,3.33,gui/boss_bar/maledictus_rage_bar_base,illustrated,
+cataclysm,3.33,gui/boss_bar/maledictus_rage_bar_overlay,illustrated,
+cataclysm,3.33,gui/boss_bar/monstrosity_bar_base,illustrated,
+cataclysm,3.33,gui/boss_bar/monstrosity_bar_overlay,illustrated,
+cataclysm,3.33,gui/boss_bar/remnant_bar_base,illustrated,
+cataclysm,3.33,gui/boss_bar/remnant_bar_overlay,illustrated,
+cataclysm,3.33,gui/boss_bar/remnant_rage_bar_base,illustrated,
+cataclysm,3.33,gui/boss_bar/remnant_rage_bar_overlay,illustrated,
+cataclysm,3.33,gui/boss_bar/scylla_bar_base,illustrated,
+cataclysm,3.33,gui/boss_bar/scylla_bar_overlay,illustrated,
+cataclysm,3.33,gui/effect_heart,illustrated,
+cataclysm,3.33,gui/flash_out,illustrated,
+cataclysm,3.33,gui/fusion,illustrated,
+cataclysm,3.33,gui/ministrosity,illustrated,
+cataclysm,3.33,gui/ministrosity2,illustrated,
+cataclysm,3.33,gui/sandstorm_icons,illustrated,
+cataclysm,3.33,gui/select_icon,illustrated,
+cataclysm,3.33,gui/unselect_icon,illustrated,
 cataclysm,3.33,item/abyss_eye,illustrated,
 cataclysm,3.33,item/abyssal_sacrifice,illustrated,
 cataclysm,3.33,item/amethyst_crab_meat,illustrated,

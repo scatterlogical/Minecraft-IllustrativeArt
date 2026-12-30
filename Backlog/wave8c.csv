@@ -31,11 +31,11 @@ energymeter,1.21.1-0.5.3,block/side_u,illustrated,
 energymeter,1.21.1-0.5.3,block/side_u_front,illustrated,
 energymeter,1.21.1-0.5.3,block/vertical,illustrated,
 energymeter,1.21.1-0.5.3,block/vertical_front,illustrated,
-energymeter,1.21.1-0.5.3,gui/button/io,review,Check interface layout and sprite bounds
-energymeter,1.21.1-0.5.3,gui/button/radio,review,Check interface layout and sprite bounds
-energymeter,1.21.1-0.5.3,gui/button/tab,review,Check interface layout and sprite bounds
-energymeter,1.21.1-0.5.3,gui/meter,review,Check interface layout and sprite bounds
-energymeter,1.21.1-0.5.3,gui/meter_screen,review,Check interface layout and sprite bounds
+energymeter,1.21.1-0.5.3,gui/button/io,illustrated,
+energymeter,1.21.1-0.5.3,gui/button/radio,illustrated,
+energymeter,1.21.1-0.5.3,gui/button/tab,illustrated,
+energymeter,1.21.1-0.5.3,gui/meter,illustrated,
+energymeter,1.21.1-0.5.3,gui/meter_screen,illustrated,
 little_big_redstone,1.9.13-1.21.1,block/microchip/bottom/black,review,Check aspect and frame timing
 little_big_redstone,1.9.13-1.21.1,block/microchip/bottom/blue,review,Check aspect and frame timing
 little_big_redstone,1.9.13-1.21.1,block/microchip/bottom/brown,review,Check aspect and frame timing
@@ -131,55 +131,55 @@ little_big_redstone,1.9.13-1.21.1,font/logic/xor_gate,review,Check interface lay
 little_big_redstone,1.9.13-1.21.1,font/sticky_note/bulletpoint,review,Check interface layout and sprite bounds
 little_big_redstone,1.9.13-1.21.1,font/sticky_note/checkbox_checked,review,Check interface layout and sprite bounds
 little_big_redstone,1.9.13-1.21.1,font/sticky_note/checkbox_unchecked,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/container/logic_array/inventory_background,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/container/logic_array/microchip_inventory_background,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/container/logic_config/background,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/container/logic_config/button,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/container/logic_config/button_scanline,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/container/logic_config/item_background,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/container/microchip/circuit_background,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/container/microchip/grid_snapping_overlay,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/container/microchip/inventory_background,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/container/microchip/thermometer,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/container/microchip/wire_off,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/container/microchip/wire_on,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/container/note_board/inventory_background,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/container/note_board/overlay_note,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/guide/buttons,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/slot_atlas,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/slot_background,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_black,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_blue,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_brown,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_cyan,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_gray,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_green,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_light_blue,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_light_gray,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_lime,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_magenta,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_orange,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_pink,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_purple,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_red,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_white,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_yellow,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_black,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_blue,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_brown,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_cyan,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_gray,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_green,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_light_blue,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_light_gray,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_lime,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_magenta,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_orange,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_pink,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_purple,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_red,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_white,review,Check interface layout and sprite bounds
-little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_yellow,review,Check interface layout and sprite bounds
+little_big_redstone,1.9.13-1.21.1,gui/container/logic_array/inventory_background,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/container/logic_array/microchip_inventory_background,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/container/logic_config/background,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/container/logic_config/button,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/container/logic_config/button_scanline,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/container/logic_config/item_background,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/container/microchip/circuit_background,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/container/microchip/grid_snapping_overlay,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/container/microchip/inventory_background,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/container/microchip/thermometer,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/container/microchip/wire_off,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/container/microchip/wire_on,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/container/note_board/inventory_background,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/container/note_board/overlay_note,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/guide/buttons,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/slot_atlas,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/slot_background,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_black,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_blue,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_brown,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_cyan,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_gray,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_green,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_light_blue,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_light_gray,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_lime,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_magenta,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_orange,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_pink,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_purple,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_red,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_white,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/background_yellow,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_black,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_blue,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_brown,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_cyan,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_gray,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_green,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_light_blue,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_light_gray,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_lime,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_magenta,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_orange,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_pink,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_purple,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_red,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_white,illustrated,
+little_big_redstone,1.9.13-1.21.1,gui/sticky_note/pin_yellow,illustrated,
 little_big_redstone,1.9.13-1.21.1,item/floppy_disk/black,illustrated,
 little_big_redstone,1.9.13-1.21.1,item/floppy_disk/blue,illustrated,
 little_big_redstone,1.9.13-1.21.1,item/floppy_disk/brown,illustrated,
@@ -395,7 +395,7 @@ redstonepen,1.11.42,block/track,illustrated,
 redstonepen,1.11.42,block/track_connection,illustrated,
 redstonepen,1.11.42,block/track_overlay,illustrated,
 redstonepen,1.11.42,block/track_particle,review,Needs dedicated drawing or model verification
-redstonepen,1.11.42,gui/control_box_gui,review,Check interface layout and sprite bounds
+redstonepen,1.11.42,gui/control_box_gui,illustrated,
 redstonepen,1.11.42,item/pen,illustrated,
 redstonepen,1.11.42,item/quill,illustrated,
 redstonepen,1.11.42,item/relay,illustrated,
@@ -424,8 +424,8 @@ sfm,4.34.0,block/tunnelled_manager_side,review,Check aspect and frame timing
 sfm,4.34.0,block/tunnelled_manager_top,illustrated,
 sfm,4.34.0,block/water_intake_active,illustrated,
 sfm,4.34.0,block/water_intake_inactive,illustrated,
-sfm,4.34.0,gui/container/manager,review,Check interface layout and sprite bounds
-sfm,4.34.0,gui/jei/printing_press,review,Check interface layout and sprite bounds
+sfm,4.34.0,gui/container/manager,illustrated,
+sfm,4.34.0,gui/jei/printing_press,illustrated,
 sfm,4.34.0,item/disk,illustrated,
 sfm,4.34.0,item/form,illustrated,
 sfm,4.34.0,item/labelgun,illustrated,

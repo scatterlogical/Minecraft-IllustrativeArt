@@ -1,0 +1,50 @@
+{
+  "gui/lunchbox/automatic": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["reset", 0, 0, 10, 10]
+    ]
+  },
+  "gui/lunchbox/manual": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["locked", 1, 0, 8, 10]
+    ]
+  },
+  "gui/lunchbox/match": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["link", 0, 0, 10, 10]
+    ]
+  },
+  "gui/lunchbox/off": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["minus", 1, 3, 8, 4]
+    ]
+  },
+  "gui/lunchbox/refill": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["box+reset", 0, 0, 10, 9]
+    ]
+  },
+  "gui/lunchbox/restock": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["box+down", 0, 0, 10, 10]
+    ]
+  }
+}

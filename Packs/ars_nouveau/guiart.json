@@ -1,0 +1,629 @@
+{
+  "gui/bookwyrm_storage_tabs": {
+    "w": 256,
+    "h": 13,
+    "scale": 2,
+    "parts": [
+      ["book", 0, 0, 18, 13],
+      ["box", 18, 0, 18, 13],
+      ["grid", 36, 0, 18, 13],
+      ["find", 54, 0, 18, 13],
+      ["copy", 72, 0, 18, 13],
+      ["gear", 90, 0, 18, 13],
+      ["delete", 108, 0, 18, 13],
+      ["reset", 126, 0, 18, 13],
+      ["right", 144, 0, 18, 13],
+      ["left", 162, 0, 18, 13],
+      ["house", 180, 0, 18, 13],
+      ["flag", 198, 0, 18, 13],
+      ["gear", 216, 0, 18, 13]
+    ]
+  },
+  "gui/clear_paper": {
+    "w": 47,
+    "h": 15,
+    "scale": 4,
+    "parts": [
+      ["paper", 0, 0, 47, 15]
+    ]
+  },
+  "gui/collapse": {
+    "w": 15,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["!minimize", 0, 0, 15, 10]
+    ]
+  },
+  "gui/collapsed_marker": {
+    "w": 3,
+    "h": 6,
+    "scale": 8,
+    "parts": [
+      ["right", 0, 0, 3, 6]
+    ]
+  },
+  "gui/color_icons/black_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["dye:black", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_icons/blue_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["dye:blue", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_icons/brown_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["dye:brown", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_icons/cyan_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["dye:cyan", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_icons/default_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["dye:default", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_icons/gray_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["dye:gray", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_icons/green_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["dye:green", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_icons/light_blue_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["dye:light_blue", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_icons/lime_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["dye:lime", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_icons/magenta_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["dye:magenta", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_icons/orange_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["dye:orange", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_icons/pink_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["dye:pink", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_icons/purple_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["dye:purple", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_icons/rainbow_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["rainbow", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_icons/red_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["dye:red", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_icons/white_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["dye:white", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_icons/yellow_color_icon": {
+    "w": 48,
+    "h": 11,
+    "scale": 4,
+    "parts": [
+      ["dye:yellow", 2, 2, 7, 7]
+    ]
+  },
+  "gui/color_wheel": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["rainbow", 1, 1, 14, 14]
+    ]
+  },
+  "gui/color_wheel_bookmark": {
+    "w": 23,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["!rainbow", 0, 0, 23, 20]
+    ]
+  },
+  "gui/doc_info": {
+    "w": 14,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["!info", 0, 0, 14, 12]
+    ]
+  },
+  "gui/doc_search_bar": {
+    "w": 110,
+    "h": 15,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 110, 15],
+      ["find", 2, 2, 11, 11]
+    ]
+  },
+  "gui/doc_spellcrafting_icon_augment": {
+    "w": 18,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!shuffle", 0, 0, 18, 16]
+    ]
+  },
+  "gui/doc_spellcrafting_icon_effect": {
+    "w": 18,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!motes", 0, 0, 18, 16]
+    ]
+  },
+  "gui/doc_spellcrafting_icon_filter": {
+    "w": 18,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!filter", 0, 0, 18, 16]
+    ]
+  },
+  "gui/doc_spellcrafting_icon_form": {
+    "w": 18,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!reset", 0, 0, 18, 16]
+    ]
+  },
+  "gui/doc_spellstyle_preview_color": {
+    "w": 106,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["frame", 0, 0, 106, 16]
+    ]
+  },
+  "gui/doc_spellstyle_rainbow": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["spectrum", 2, 2, 12, 12]
+    ]
+  },
+  "gui/documentation/doc_button_settings_off": {
+    "w": 32,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["!cross", 0, 0, 32, 16]
+    ]
+  },
+  "gui/documentation/doc_button_settings_on": {
+    "w": 32,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["!check", 0, 0, 32, 16]
+    ]
+  },
+  "gui/documentation/doc_chapter_header": {
+    "w": 118,
+    "h": 22,
+    "scale": 2,
+    "parts": [
+      ["frame", 0, 0, 118, 22]
+    ]
+  },
+  "gui/documentation/doc_detail_arrow_down": {
+    "w": 22,
+    "h": 14,
+    "scale": 4,
+    "parts": [
+      ["down", 0, 0, 22, 14]
+    ]
+  },
+  "gui/documentation/doc_detail_arrow_left": {
+    "w": 14,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["left", 0, 0, 14, 22]
+    ]
+  },
+  "gui/documentation/doc_icon_anima": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["heart", 0, 0, 10, 10]
+    ]
+  },
+  "gui/documentation/doc_icon_help": {
+    "w": 7,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["file", 0, 0, 7, 9]
+    ]
+  },
+  "gui/documentation/doc_icon_not_applicable": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["revert", 1, 1, 8, 8]
+    ]
+  },
+  "gui/documentation/doc_icon_settings_dynamiclights": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["energy", 4, 3, 8, 10]
+    ]
+  },
+  "gui/documentation/doc_icon_settings_lily": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["hat", 2, 3, 12, 11]
+    ]
+  },
+  "gui/documentation/doc_icon_settings_nook": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["person", 4, 4, 8, 9]
+    ]
+  },
+  "gui/documentation/doc_icon_settings_radialmenu": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["gear", 0, 0, 16, 16]
+    ]
+  },
+  "gui/documentation/doc_icon_shapeless_recipe": {
+    "w": 10,
+    "h": 11,
+    "scale": 8,
+    "parts": [
+      ["reset", 0, 0, 10, 11]
+    ]
+  },
+  "gui/documentation/doc_spellcrafting_icon_contingency": {
+    "w": 18,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!revert", 0, 0, 18, 16]
+    ]
+  },
+  "gui/documentation/doc_spellcrafting_icon_subform": {
+    "w": 18,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!reset", 0, 0, 18, 16]
+    ]
+  },
+  "gui/documentation/doc_spellstyle_button_down": {
+    "w": 15,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["!down", 0, 0, 15, 10]
+    ]
+  },
+  "gui/documentation/doc_spellstyle_button_down_hover": {
+    "w": 15,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["!down:hot", 0, 0, 15, 10]
+    ]
+  },
+  "gui/documentation/doc_spellstyle_button_up": {
+    "w": 15,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["!up", 0, 0, 15, 10]
+    ]
+  },
+  "gui/documentation/doc_spellstyle_button_up_hover": {
+    "w": 15,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["!up:hot", 0, 0, 15, 10]
+    ]
+  },
+  "gui/documentation/favorite_icon": {
+    "w": 7,
+    "h": 6,
+    "scale": 8,
+    "parts": [
+      ["heart", 0, 0, 7, 6]
+    ]
+  },
+  "gui/documentation/favorite_icon_hover": {
+    "w": 7,
+    "h": 6,
+    "scale": 8,
+    "parts": [
+      ["heart:outline", 0, 0, 7, 6]
+    ]
+  },
+  "gui/entries/arcanist_thread_diagram": {
+    "w": 534,
+    "h": 534,
+    "scale": 1,
+    "parts": [
+      ["thread", 0, 0, 534, 534]
+    ]
+  },
+  "gui/entries/battlemage_diagram": {
+    "w": 534,
+    "h": 534,
+    "scale": 1,
+    "parts": [
+      ["thread", 0, 0, 534, 534]
+    ]
+  },
+  "gui/entries/item_frame_enchanting_apparatus": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["border", 0, 0, 30, 28]
+    ]
+  },
+  "gui/entries/item_frame_imbuement_chamber": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["border", 0, 0, 30, 29]
+    ]
+  },
+  "gui/entries/sorcerer_diagram": {
+    "w": 534,
+    "h": 534,
+    "scale": 1,
+    "parts": [
+      ["thread", 0, 0, 534, 534]
+    ]
+  },
+  "gui/expand": {
+    "w": 15,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["!maximize", 0, 0, 15, 10]
+    ]
+  },
+  "gui/expanded_marker": {
+    "w": 6,
+    "h": 3,
+    "scale": 8,
+    "parts": [
+      ["down", 0, 0, 6, 3]
+    ]
+  },
+  "gui/manabar_gui_grayscale": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["hatch", 0, 0, 98, 256]
+    ]
+  },
+  "gui/schools/necromancy_tooltip": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["heart", 3, 3, 10, 10]
+    ]
+  },
+  "gui/settings_summon_nook": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!check", 0, 0, 16, 16]
+    ]
+  },
+  "gui/settings_unsummon_nook": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!cross", 0, 0, 16, 16]
+    ]
+  },
+  "gui/slider_gilding": {
+    "w": 112,
+    "h": 104,
+    "scale": 2,
+    "parts": [
+      ["corners", 0, 0, 24, 24],
+      ["corners", 0, 40, 24, 24],
+      ["corners", 0, 80, 24, 24],
+      ["corners", 88, 0, 24, 24],
+      ["corners", 88, 40, 24, 24],
+      ["corners", 88, 80, 24, 24]
+    ]
+  },
+  "gui/sort_tabs": {
+    "w": 256,
+    "h": 13,
+    "scale": 2,
+    "parts": [
+      ["list", 1, 0, 22, 13],
+      ["grid", 23, 0, 22, 13],
+      ["arrow", 45, 0, 22, 13],
+      ["reverse", 67, 0, 22, 13]
+    ]
+  },
+  "gui/sound_bar": {
+    "w": 100,
+    "h": 20,
+    "scale": 2,
+    "parts": [
+      ["bar", 0, 8, 100, 4]
+    ]
+  },
+  "gui/sound_bar_knob": {
+    "w": 8,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["knob:gold", 0, 3, 8, 14]
+    ]
+  },
+  "gui/sound_slider_gilding": {
+    "w": 112,
+    "h": 104,
+    "scale": 2,
+    "parts": [
+      ["corners", 0, 0, 24, 24],
+      ["corners", 0, 40, 24, 24],
+      ["corners", 88, 0, 24, 24],
+      ["corners", 88, 40, 24, 24],
+      ["border", 43, 80, 24, 24],
+      ["bar", 0, 91, 43, 2],
+      ["bar", 67, 91, 45, 2]
+    ]
+  },
+  "gui/sounds_tab": {
+    "w": 23,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["!speaker", 0, 0, 23, 20]
+    ]
+  },
+  "gui/starbuncle_plush": {
+    "w": 23,
+    "h": 18,
+    "scale": 4,
+    "parts": [
+      ["!house", 0, 0, 23, 18]
+    ]
+  },
+  "gui/storage_tab2": {
+    "w": 18,
+    "h": 13,
+    "scale": 8,
+    "parts": [
+      ["panel:purple", 0, 0, 18, 13]
+    ]
+  },
+  "gui/storage_tab2_selected": {
+    "w": 18,
+    "h": 13,
+    "scale": 8,
+    "parts": [
+      ["panel:pink", 0, 0, 18, 13]
+    ]
+  },
+  "gui/summon_circle_bookmark": {
+    "w": 23,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["!rainbow", 0, 0, 23, 20]
+    ]
+  },
+  "gui/test_icon": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["!test_tube", 2, 2, 8, 8]
+    ]
+  },
+  "gui/worn_book_bookmark": {
+    "w": 23,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["!book", 0, 0, 23, 20]
+    ]
+  }
+}

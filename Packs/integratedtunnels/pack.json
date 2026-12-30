@@ -1,13 +1,12 @@
 {
   "namespace": "integratedtunnels",
   "version": "1.13.0",
-  "native": {},
-  "review": {
-    "gui/infobook/allparts": "Infobook diagram layout",
-    "gui/infobook/complexnetwork": "Infobook diagram layout",
-    "gui/infobook/exporter": "Infobook diagram layout",
-    "gui/infobook/importer": "Infobook diagram layout",
-    "gui/infobook/importerexporter": "Infobook diagram layout",
-    "gui/part_interface_settings": "Infobook diagram layout"
-  }
+  "native": {
+    "gui/infobook/exporter": "instructional_screenshot",
+    "gui/infobook/complexnetwork": "instructional_screenshot",
+    "gui/infobook/importerexporter": "instructional_screenshot",
+    "gui/infobook/allparts": "instructional_screenshot",
+    "gui/infobook/importer": "instructional_screenshot"
+  },
+  "review": {}
 }

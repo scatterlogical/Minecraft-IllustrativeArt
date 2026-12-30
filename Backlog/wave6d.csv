@@ -61,8 +61,8 @@ aeronautics,1.3.2,block/wooden_bearing_plate,illustrated,
 aeronautics,1.3.2,effects/fire_palette,review,Check particle transparency and timing
 aeronautics,1.3.2,fluid/levitite_blend_flow,review,Check fluid frames and tint
 aeronautics,1.3.2,fluid/levitite_blend_still,review,Check fluid frames and tint
-aeronautics,1.3.2,gui/advancement,review,Check interface layout and sprite bounds
-aeronautics,1.3.2,gui/sprites/banner,review,Check interface layout and sprite bounds
+aeronautics,1.3.2,gui/advancement,illustrated,
+aeronautics,1.3.2,gui/sprites/banner,illustrated,
 aeronautics,1.3.2,item/aviators_goggles,illustrated,
 aeronautics,1.3.2,item/end_stone_powder,illustrated,
 aeronautics,1.3.2,item/levitite_blend_bucket,illustrated,
@@ -151,15 +151,15 @@ aeroworks,1.5.0,block/mechanical_servo/mechanical_servo,illustrated,
 aeroworks,1.5.0,block/mechanical_servo/redstone_panel,illustrated,
 aeroworks,1.5.0,block/stepper_servo/redstone_panel,illustrated,
 aeroworks,1.5.0,block/stepper_servo/stepper_servo,illustrated,
-aeroworks,1.5.0,gui/controls/config,review,Check interface layout and sprite bounds
-aeroworks,1.5.0,gui/controls/console,review,Check interface layout and sprite bounds
-aeroworks,1.5.0,gui/controls/module,review,Check interface layout and sprite bounds
-aeroworks,1.5.0,gui/dial_bar,review,Check interface layout and sprite bounds
-aeroworks,1.5.0,gui/dial_bar_enabled,review,Check interface layout and sprite bounds
-aeroworks,1.5.0,gui/icons/icons,review,Check interface layout and sprite bounds
-aeroworks,1.5.0,gui/icons/keyboard,review,Check interface layout and sprite bounds
-aeroworks,1.5.0,gui/icons/mouse,review,Check interface layout and sprite bounds
-aeroworks,1.5.0,gui/mechanical_servo,review,Check interface layout and sprite bounds
+aeroworks,1.5.0,gui/controls/config,illustrated,
+aeroworks,1.5.0,gui/controls/console,illustrated,
+aeroworks,1.5.0,gui/controls/module,illustrated,
+aeroworks,1.5.0,gui/dial_bar,illustrated,
+aeroworks,1.5.0,gui/dial_bar_enabled,illustrated,
+aeroworks,1.5.0,gui/icons/icons,illustrated,
+aeroworks,1.5.0,gui/icons/keyboard,illustrated,
+aeroworks,1.5.0,gui/icons/mouse,illustrated,
+aeroworks,1.5.0,gui/mechanical_servo,illustrated,
 create,6.0.10,block/fluid_chute_powered,illustrated,
 create,6.0.10,block/fluid_chute_unpowered,illustrated,
 create,6.0.10,block/palettes/weathered_iron_window_1_end,illustrated,
@@ -182,9 +182,9 @@ create,6.0.10,block/seat/top_teal,illustrated,
 create,6.0.10,block/seat/top_verdant,illustrated,
 create,6.0.10,block/smart_pipe_3,illustrated,
 create,6.0.10,block/table_cloth/price_tag,illustrated,
-create,6.0.10,gui/logo,review,Check interface layout and sprite bounds
-create,6.0.10,gui/platform_icons/curseforge,review,Check interface layout and sprite bounds
-create,6.0.10,gui/platform_icons/modrinth,review,Check interface layout and sprite bounds
+create,6.0.10,gui/logo,native,identity_mark
+create,6.0.10,gui/platform_icons/curseforge,native,identity_mark
+create,6.0.10,gui/platform_icons/modrinth,native,identity_mark
 create,6.0.10,item/andesite_door,illustrated,
 create,6.0.10,item/brass_door,illustrated,
 create,6.0.10,item/cardboard_sword,illustrated,
@@ -230,13 +230,13 @@ create_high_seas,unknown,block/sail/side_white,illustrated,
 create_high_seas,unknown,block/sail/side_yellow,illustrated,
 create_high_seas,unknown,block/wind_vane/wind_vane_base,illustrated,
 create_high_seas,unknown,block/wind_vane/wind_vane_rotor_vanilla_chicken,review,Needs dedicated drawing or model verification
-create_high_seas,unknown,gui/boat_engine_gui,review,Check interface layout and sprite bounds
-create_high_seas,unknown,gui/engine_off,review,Check interface layout and sprite bounds
-create_high_seas,unknown,gui/engine_off_over,review,Check interface layout and sprite bounds
-create_high_seas,unknown,gui/engine_on,review,Check interface layout and sprite bounds
-create_high_seas,unknown,gui/engine_on_over,review,Check interface layout and sprite bounds
-create_high_seas,unknown,gui/engine_throttle,review,Check interface layout and sprite bounds
-create_high_seas,unknown,gui/sprites/banner,review,Check interface layout and sprite bounds
+create_high_seas,unknown,gui/boat_engine_gui,illustrated,
+create_high_seas,unknown,gui/engine_off,illustrated,
+create_high_seas,unknown,gui/engine_off_over,illustrated,
+create_high_seas,unknown,gui/engine_on,illustrated,
+create_high_seas,unknown,gui/engine_on_over,illustrated,
+create_high_seas,unknown,gui/engine_throttle,illustrated,
+create_high_seas,unknown,gui/sprites/banner,illustrated,
 create_high_seas,unknown,item/music_disc_hidden_between_fluent_waters,illustrated,
 create_high_seas,unknown,item/seaglide/fan_blades,illustrated,
 create_high_seas,unknown,item/seaglide/iron_handle,illustrated,
@@ -309,16 +309,16 @@ create_submarine,3.4.8,block/submarine_propeller/2x2_propeller,illustrated,
 create_submarine,3.4.8,block/submarine_propeller/3x3_base,illustrated,
 create_submarine,3.4.8,block/submarine_propeller/3x3_propeller,illustrated,
 create_submarine,3.4.8,block/water_thruster,illustrated,
-create_submarine,3.4.8,gui/electrolysator_gui,review,Check interface layout and sprite bounds
-create_submarine,3.4.8,gui/industrial_alarm,review,Check interface layout and sprite bounds
-create_submarine,3.4.8,gui/off,review,Check interface layout and sprite bounds
-create_submarine,3.4.8,gui/off_over,review,Check interface layout and sprite bounds
-create_submarine,3.4.8,gui/on,review,Check interface layout and sprite bounds
-create_submarine,3.4.8,gui/on_over,review,Check interface layout and sprite bounds
-create_submarine,3.4.8,gui/options/deep_seas,review,Check interface layout and sprite bounds
-create_submarine,3.4.8,gui/options/high_seas,review,Check interface layout and sprite bounds
-create_submarine,3.4.8,gui/options/vortex,review,Check interface layout and sprite bounds
-create_submarine,3.4.8,gui/sprites/banner,review,Check interface layout and sprite bounds
+create_submarine,3.4.8,gui/electrolysator_gui,illustrated,
+create_submarine,3.4.8,gui/industrial_alarm,illustrated,
+create_submarine,3.4.8,gui/off,illustrated,
+create_submarine,3.4.8,gui/off_over,illustrated,
+create_submarine,3.4.8,gui/on,illustrated,
+create_submarine,3.4.8,gui/on_over,illustrated,
+create_submarine,3.4.8,gui/options/deep_seas,native,identity_mark
+create_submarine,3.4.8,gui/options/high_seas,native,identity_mark
+create_submarine,3.4.8,gui/options/vortex,native,identity_mark
+create_submarine,3.4.8,gui/sprites/banner,illustrated,
 create_submarine,3.4.8,item/icon_copper_chestplate,illustrated,
 create_submarine,3.4.8,item/icon_copper_leggings,illustrated,
 create_submarine,3.4.8,item/oxygen_bucket,illustrated,
@@ -449,9 +449,9 @@ createpropulsion,1.1.5,block/wing_connected,review,Check connected tile layout a
 createpropulsion,1.1.5,block/wooden_blade,illustrated,
 createpropulsion,1.1.5,fluid/coral_flow,review,Check fluid frames and tint
 createpropulsion,1.1.5,fluid/coral_still,review,Check fluid frames and tint
-createpropulsion,1.1.5,gui/icons,review,Check interface layout and sprite bounds
-createpropulsion,1.1.5,gui/sprites/creative_casing_banner,review,Check interface layout and sprite bounds
-createpropulsion,1.1.5,gui/sprites/propulsion_banner,review,Check interface layout and sprite bounds
+createpropulsion,1.1.5,gui/icons,illustrated,
+createpropulsion,1.1.5,gui/sprites/creative_casing_banner,illustrated,
+createpropulsion,1.1.5,gui/sprites/propulsion_banner,illustrated,
 createpropulsion,1.1.5,item/assembler_stick,illustrated,
 createpropulsion,1.1.5,item/auto_glue,illustrated,
 createpropulsion,1.1.5,item/contraption_remover,illustrated,
@@ -525,35 +525,35 @@ dashpanels,2.1,block/switch,illustrated,
 dashpanels,2.1,block/wall_control_panel,illustrated,
 dashpanels,2.1,block/wall_control_panel_kipti,illustrated,
 dashpanels,2.1,block/wall_nostromo,illustrated,
-dashpanels,2.1,gui/container/blah,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/container/control_link,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/container/panel,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/container/stripped_cable_config,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/fancy_tab_section/dashpanels,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/hud/module_highlight,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/hud/module_indicator,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/module_config/module_config,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/paint_brush/paint_brush,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/paint_brush/paint_wheel,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/sprites/container/panel/backdrop,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/container/blah,illustrated,
+dashpanels,2.1,gui/container/control_link,illustrated,
+dashpanels,2.1,gui/container/panel,illustrated,
+dashpanels,2.1,gui/container/stripped_cable_config,illustrated,
+dashpanels,2.1,gui/fancy_tab_section/dashpanels,illustrated,
+dashpanels,2.1,gui/hud/module_highlight,illustrated,
+dashpanels,2.1,gui/hud/module_indicator,illustrated,
+dashpanels,2.1,gui/module_config/module_config,illustrated,
+dashpanels,2.1,gui/paint_brush/paint_brush,illustrated,
+dashpanels,2.1,gui/paint_brush/paint_wheel,illustrated,
+dashpanels,2.1,gui/sprites/container/panel/backdrop,illustrated,
 dashpanels,2.1,gui/sprites/container/panel/exit,illustrated,
 dashpanels,2.1,gui/sprites/container/panel/exit_highlighted,illustrated,
-dashpanels,2.1,gui/sprites/container/panel/module_outline,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/container/panel/module_outline,illustrated,
 dashpanels,2.1,gui/sprites/container/panel/save,illustrated,
 dashpanels,2.1,gui/sprites/container/panel/save_highlighted,illustrated,
 dashpanels,2.1,gui/sprites/container/panel/write_name,illustrated,
 dashpanels,2.1,gui/sprites/container/panel/write_name_highlighted,illustrated,
-dashpanels,2.1,gui/sprites/icons/key_background,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/sprites/icons/mouse_left,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/sprites/icons/mouse_middle,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/sprites/icons/mouse_right,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/sprites/module/control_lever,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/sprites/module/joystick/crosshair,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/sprites/module/joystick/deadzone,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/sprites/module/joystick/indicator,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/sprites/module/knob,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/sprites/tooltip/background,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/wiki/sprites,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/icons/key_background,illustrated,
+dashpanels,2.1,gui/sprites/icons/mouse_left,illustrated,
+dashpanels,2.1,gui/sprites/icons/mouse_middle,illustrated,
+dashpanels,2.1,gui/sprites/icons/mouse_right,illustrated,
+dashpanels,2.1,gui/sprites/module/control_lever,illustrated,
+dashpanels,2.1,gui/sprites/module/joystick/crosshair,illustrated,
+dashpanels,2.1,gui/sprites/module/joystick/deadzone,illustrated,
+dashpanels,2.1,gui/sprites/module/joystick/indicator,illustrated,
+dashpanels,2.1,gui/sprites/module/knob,illustrated,
+dashpanels,2.1,gui/sprites/tooltip/background,illustrated,
+dashpanels,2.1,gui/wiki/sprites,illustrated,
 dashpanels,2.1,item/cable_stripper,illustrated,
 dashpanels,2.1,item/key,illustrated,
 dashpanels,2.1,item/paint_brush,illustrated,
@@ -582,13 +582,13 @@ let_it_walk,1.0.0,block/walker/hinge,review,Check mapped mesh UVs
 let_it_walk,1.0.0,block/walker/jet_foot,review,Check mapped mesh UVs
 let_it_walk,1.0.0,block/walker/leg_joint,review,Check mapped mesh UVs
 let_it_walk,1.0.0,block/walker/spiked_foot,review,Check mapped mesh UVs
-let_it_walk,1.0.0,gui/limb_icons,review,Check interface layout and sprite bounds
-let_it_walk,1.0.0,gui/pilot_controls,review,Check interface layout and sprite bounds
-let_it_walk,1.0.0,gui/sprites/hud/updated_hud_base,review,Check interface layout and sprite bounds
-let_it_walk,1.0.0,gui/sprites/hud/updated_hud_empty,review,Check interface layout and sprite bounds
-let_it_walk,1.0.0,gui/sprites/hud/updated_hud_full,review,Check interface layout and sprite bounds
-let_it_walk,1.0.0,gui/sprites/hud/updated_hud_lava,review,Check interface layout and sprite bounds
-let_it_walk,1.0.0,gui/tab_section,review,Check interface layout and sprite bounds
+let_it_walk,1.0.0,gui/limb_icons,illustrated,
+let_it_walk,1.0.0,gui/pilot_controls,illustrated,
+let_it_walk,1.0.0,gui/sprites/hud/updated_hud_base,illustrated,
+let_it_walk,1.0.0,gui/sprites/hud/updated_hud_empty,illustrated,
+let_it_walk,1.0.0,gui/sprites/hud/updated_hud_full,illustrated,
+let_it_walk,1.0.0,gui/sprites/hud/updated_hud_lava,illustrated,
+let_it_walk,1.0.0,gui/tab_section,illustrated,
 let_it_walk,1.0.0,item/amethyst_kammerton,illustrated,
 let_it_walk,1.0.0,item/amethyst_link,illustrated,
 let_it_walk,1.0.0,item/articulation_unit,illustrated,

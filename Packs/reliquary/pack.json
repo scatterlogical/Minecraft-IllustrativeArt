@@ -4,7 +4,5 @@
   "native": {
     "item/empty_overlay": "Empty or diagnostic resource"
   },
-  "review": {
-    "gui/xp_bar": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

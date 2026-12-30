@@ -2,9 +2,5 @@
   "namespace": "titanium",
   "version": "4.0.51",
   "native": {},
-  "review": {
-    "gui/background": "Check interface layout and sprite bounds",
-    "gui/background_alt": "Check interface layout and sprite bounds",
-    "gui/carpenter_dev": "Check interface layout and sprite bounds"
-  }
+  "review": {}
 }

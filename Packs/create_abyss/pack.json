@@ -8,7 +8,6 @@
     "block/geothermal/geothermal_vent": "Check original sprite metadata and geometry",
     "block/magma": "Check original sprite metadata and geometry",
     "block/magma_glow": "Check original sprite metadata and geometry",
-    "block/volcanic_vent": "Check original sprite metadata and geometry",
-    "gui/pda": "Check GUI sheet offsets and states"
+    "block/volcanic_vent": "Check original sprite metadata and geometry"
   }
 }

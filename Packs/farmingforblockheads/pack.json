@@ -2,8 +2,5 @@
   "namespace": "farmingforblockheads",
   "version": "21.1.14",
   "native": {},
-  "review": {
-    "gui/jei_market": "Check interface layout and sprite bounds",
-    "gui/market": "Check interface layout and sprite bounds"
-  }
+  "review": {}
 }

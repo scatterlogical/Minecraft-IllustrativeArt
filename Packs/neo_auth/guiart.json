@@ -1,0 +1,12 @@
+{
+  "gui/session_status": {
+    "w": 24,
+    "h": 8,
+    "scale": 4,
+    "parts": [
+      ["check:green", 0, 0, 8, 8],
+      ["cross:red", 8, 0, 8, 8],
+      ["dots:gold", 16, 0, 8, 8]
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "gui/fission_layout": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["well:dark", 0, 0, 13, 13],
+      ["slate:dark", 13, 0, 13, 13],
+      ["border", 26, 0, 13, 13]
+    ]
+  },
+  "gui/widgets": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["well:dark", 0, 16, 10, 10],
+      ["border", 10, 16, 10, 10],
+      ["!check:dark", 0, 26, 10, 10],
+      ["!check", 10, 26, 10, 10],
+      ["slate", 0, 36, 16, 16],
+      ["slate:light", 16, 36, 16, 16],
+      ["slate:dark", 0, 52, 20, 20],
+      ["slate", 20, 52, 20, 20],
+      ["slate:light", 40, 52, 20, 20]
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "gui/dialog": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 216, 71],
+      ["screen", 4, 4, 208, 12]
+    ]
+  },
+  "gui/icons": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["file", 0, 0, 12, 12],
+      ["file+code:gold", 12, 0, 12, 12]
+    ]
+  },
+  "gui/scripting_drive": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 128],
+      ["slots", 79, 15, 18, 18],
+      ["slots", 7, 45, 162, 54],
+      ["slots", 7, 103, 162, 18]
+    ]
+  },
+  "gui/scripting_terminal": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 256, 240],
+      ["slots", 231, 136, 18, 18],
+      ["slots", 87, 157, 162, 54],
+      ["slots", 87, 215, 162, 18]
+    ]
+  }
+}

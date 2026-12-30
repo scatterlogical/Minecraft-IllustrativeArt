@@ -1,0 +1,12 @@
+{
+  "gui/jei/entity_melting": {
+    "w": 165,
+    "h": 68,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 165, 68],
+      ["border", 111, 7, 44, 54],
+      ["screen", 10, 10, 48, 48]
+    ]
+  }
+}

@@ -1,0 +1,634 @@
+{
+  "gui/bestiary/bestiary": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["book", 0, 0, 512, 320]
+    ]
+  },
+  "gui/bestiary/drawings_0": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["dragon:red", 0, 0, 127, 62],
+      ["dragon:red", 127, 0, 319, 87],
+      ["egg:gold", 398, 11, 32, 31],
+      ["dragon:red", 1, 62, 98, 37],
+      ["dragon:red", 127, 62, 176, 62],
+      ["egg:orange", 303, 62, 71, 55],
+      ["dragon:red", 0, 99, 100, 41],
+      ["knight:orange", 364, 106, 63, 117],
+      ["knight:lime", 427, 106, 28, 45],
+      ["knight:gold", 425, 117, 66, 141],
+      ["dragon:gold", 303, 119, 96, 32],
+      ["dragon:orange", 127, 124, 176, 62],
+      ["dragon:blue", 61, 140, 24, 10],
+      ["dragon:blue", 57, 145, 14, 5],
+      ["dragon:red", 0, 146, 93, 37],
+      ["egg:gold", 303, 152, 61, 71],
+      ["egg:blue", 73, 172, 14, 13],
+      ["dragon:red", 0, 185, 89, 62],
+      ["dragon:red", 127, 186, 176, 62],
+      ["dragon:red", 84, 206, 30, 22],
+      ["dragon:blue", 1, 247, 111, 60],
+      ["dragon:blue", 127, 248, 71, 50],
+      ["dragon:blue", 214, 248, 71, 50],
+      ["dragon:blue", 300, 248, 71, 50],
+      ["egg:orange", 371, 258, 134, 133],
+      ["dragon:blue", 2, 308, 82, 30],
+      ["dragon:paper", 127, 310, 71, 50],
+      ["dragon:blue", 215, 310, 71, 50],
+      ["egg:blue", 303, 310, 64, 50],
+      ["egg:blue", 0, 321, 7, 7],
+      ["dragon:blue", 7, 347, 84, 32],
+      ["knight:blue", 5, 362, 4, 11],
+      ["dragon:blue", 303, 367, 96, 32],
+      ["dragon:light", 127, 372, 70, 50],
+      ["dragon:blue", 215, 372, 71, 50],
+      ["dragon:blue", 0, 394, 83, 30],
+      ["egg:blue", 69, 394, 6, 7],
+      ["dragon:blue", 58, 398, 9, 6],
+      ["dragon:blue", 56, 415, 9, 6],
+      ["dragon:blue", 67, 415, 10, 7],
+      ["dragon:blue", 1, 433, 71, 50],
+      ["dragon:blue", 126, 434, 71, 50],
+      ["dragon:blue", 215, 434, 71, 50],
+      ["dragon:teal", 71, 461, 34, 22],
+      ["dragon:pink", 303, 480, 96, 32]
+    ]
+  },
+  "gui/bestiary/drawings_1": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["knight:green", 0, 0, 26, 70],
+      ["knight:green", 25, 0, 27, 70],
+      ["knight:green", 50, 0, 28, 70],
+      ["dragon:orange", 114, 0, 79, 36],
+      ["dragon:orange", 202, 0, 58, 16],
+      ["dragon:teal", 278, 0, 58, 16],
+      ["egg:blue", 337, 0, 70, 83],
+      ["dragon:blue", 422, 0, 90, 64],
+      ["egg:orange", 202, 16, 76, 87],
+      ["knight:teal", 278, 16, 86, 132],
+      ["dragon:lime", 114, 36, 88, 36],
+      ["dragon:blue", 422, 64, 90, 64],
+      ["egg:blue", 0, 70, 57, 49],
+      ["dragon:red", 57, 70, 124, 66],
+      ["egg:lime", 0, 119, 57, 49],
+      ["egg:teal", 57, 119, 57, 49],
+      ["egg:orange", 127, 125, 11, 11],
+      ["dragon:teal", 422, 128, 90, 64],
+      ["egg:orange", 129, 132, 11, 11],
+      ["egg:orange", 114, 134, 11, 11],
+      ["knight:off", 188, 143, 47, 124],
+      ["knight:off", 114, 145, 24, 66],
+      ["dragon:teal", 257, 163, 136, 93],
+      ["egg:orange", 0, 168, 57, 49],
+      ["egg:orange", 57, 168, 57, 49],
+      ["dragon:pink", 422, 192, 90, 64],
+      ["egg:green", 148, 211, 120, 107],
+      ["knight:off", 181, 211, 25, 56],
+      ["dragon:gold", 0, 217, 133, 16],
+      ["dragon:paper", 0, 233, 133, 16],
+      ["dragon:red", 0, 249, 133, 16],
+      ["dragon:gold", 422, 256, 90, 64],
+      ["dragon:gold", 0, 265, 148, 44],
+      ["dragon:gold", 268, 267, 120, 51],
+      ["egg:gold", 37, 309, 30, 24],
+      ["egg:gold", 19, 313, 11, 11],
+      ["dragon:blue", 148, 318, 120, 51],
+      ["dragon:red", 422, 320, 90, 64],
+      ["egg:gold", 61, 323, 10, 11],
+      ["egg:gold", 25, 328, 10, 11],
+      ["knight:gold", 0, 338, 81, 133],
+      ["dragon:orange", 148, 369, 120, 51],
+      ["dragon:teal", 422, 384, 90, 64],
+      ["dragon:orange", 148, 420, 120, 51]
+    ]
+  },
+  "gui/bestiary/drawings_2": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["knight:teal", 0, 0, 36, 43],
+      ["knight:teal", 38, 0, 37, 60],
+      ["knight:teal", 87, 1, 42, 58],
+      ["knight:teal", 88, 60, 34, 40],
+      ["knight:teal", 122, 60, 34, 40],
+      ["knight:teal", 0, 95, 29, 37],
+      ["knight:teal", 29, 95, 29, 37],
+      ["knight:teal", 70, 110, 38, 50],
+      ["knight:teal", 0, 60, 22, 35],
+      ["knight:teal", 22, 60, 22, 35],
+      ["knight:teal", 44, 60, 22, 35],
+      ["knight:teal", 66, 60, 22, 35],
+      ["crystal:blue", 157, 0, 67, 68],
+      ["bucket:steel", 237, 15, 26, 30],
+      ["rain", 264, 0, 62, 95],
+      ["fire", 157, 69, 60, 68],
+      ["hook", 227, 85, 30, 32],
+      ["dragon:dark", 0, 133, 69, 28],
+      ["dragon:green", 0, 210, 115, 46],
+      ["dragon:green", 0, 257, 115, 46],
+      ["dragon:lime", 0, 161, 109, 49],
+      ["dragon:green", 109, 161, 109, 49],
+      ["dragon:crimson", 218, 161, 109, 49],
+      ["knight:paper", 115, 211, 21, 31],
+      ["knight:blue", 136, 211, 21, 31],
+      ["knight:green", 157, 211, 21, 31]
+    ]
+  },
+  "gui/bestiary/drawings_firedragon": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["egg:red", 480, 0, 32, 40],
+      ["dragon:red", 10, 16, 180, 70],
+      ["dragon:dark", 198, 33, 180, 70],
+      ["dragon:green", 9, 97, 180, 70],
+      ["dragon:orange", 9, 178, 180, 70],
+      ["dragon:red", 10, 266, 180, 70],
+      ["dragon:red", 197, 267, 180, 70],
+      ["dragon:red", 9, 346, 180, 70],
+      ["dragon:red", 198, 371, 180, 69],
+      ["dragon:red", 9, 431, 180, 70]
+    ]
+  },
+  "gui/bestiary/drawings_firedragon_attacks": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["egg:red", 179, 0, 31, 34],
+      ["dragon:red", 0, 7, 180, 74],
+      ["dragon:blue", 343, 22, 30, 6],
+      ["dragon:red", 332, 29, 112, 67],
+      ["dragon:red", 2, 106, 259, 74],
+      ["dragon:red", 294, 126, 182, 67],
+      ["knight:blue", 452, 144, 8, 11],
+      ["dragon:red", 15, 198, 180, 95],
+      ["knight:blue", 205, 214, 21, 63],
+      ["knight:blue", 458, 218, 11, 34],
+      ["dragon:red", 280, 220, 170, 66],
+      ["knight:blue", 453, 224, 7, 20],
+      ["knight:red", 181, 237, 28, 43]
+    ]
+  },
+  "gui/bestiary/drawings_icedragon": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["egg:red", 480, 0, 32, 40],
+      ["dragon:blue", 5, 12, 184, 74],
+      ["dragon:light", 199, 15, 184, 74],
+      ["dragon:blue", 4, 112, 184, 74],
+      ["dragon:blue", 197, 114, 184, 74],
+      ["dragon:blue", 192, 262, 184, 74],
+      ["dragon:blue", 6, 263, 184, 74],
+      ["dragon:blue", 4, 342, 184, 74],
+      ["dragon:blue", 193, 382, 184, 74],
+      ["dragon:blue", 4, 426, 184, 74]
+    ]
+  },
+  "gui/bestiary/drawings_icedragon_attacks": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["egg:blue", 187, 0, 6, 6],
+      ["dragon:blue", 0, 3, 180, 74],
+      ["egg:teal", 189, 7, 20, 17],
+      ["dragon:blue", 348, 18, 30, 6],
+      ["dragon:blue", 336, 19, 117, 70],
+      ["dragon:blue", 2, 102, 244, 74],
+      ["dragon:blue", 290, 124, 183, 61],
+      ["dragon:blue", 15, 194, 181, 95],
+      ["knight:blue", 210, 210, 21, 63],
+      ["knight:blue", 463, 214, 11, 34],
+      ["dragon:blue", 276, 215, 180, 63],
+      ["knight:blue", 458, 220, 7, 20],
+      ["knight:blue", 186, 233, 28, 43]
+    ]
+  },
+  "gui/bestiary/drawings_lightningdragon": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["dragon:purple", 7, 15, 184, 71],
+      ["dragon:dark", 195, 32, 184, 71],
+      ["dragon:purple", 13, 98, 184, 71],
+      ["dragon:orange", 14, 182, 184, 71],
+      ["dragon:purple", 7, 263, 184, 73],
+      ["dragon:purple", 194, 266, 184, 71],
+      ["dragon:purple", 6, 345, 184, 71],
+      ["dragon:purple", 194, 369, 184, 71],
+      ["dragon:purple", 6, 430, 184, 71]
+    ]
+  },
+  "gui/bestiary/drawings_lightningdragon_attacks": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["dragon:purple", 0, 2, 184, 73],
+      ["egg:purple", 185, 6, 31, 28],
+      ["egg:purple", 184, 12, 6, 7],
+      ["dragon:blue", 347, 16, 30, 6],
+      ["dragon:purple", 336, 20, 113, 70],
+      ["knight:purple", 210, 25, 5, 10],
+      ["dragon:purple", 3, 101, 270, 73],
+      ["dragon:purple", 292, 123, 189, 64],
+      ["knight:blue", 456, 138, 8, 11],
+      ["dragon:purple", 16, 192, 184, 95],
+      ["knight:blue", 209, 208, 21, 63],
+      ["knight:blue", 464, 213, 11, 34],
+      ["dragon:purple", 277, 214, 183, 66],
+      ["knight:blue", 459, 219, 7, 20],
+      ["knight:purple", 185, 231, 28, 43]
+    ]
+  },
+  "gui/bestiary/widgets": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 160, 32],
+      ["paper:off", 0, 32, 160, 32],
+      ["revert", 0, 64, 20, 14],
+      ["bent:orange", 20, 64, 20, 14],
+      ["revert", 0, 78, 20, 14],
+      ["bent:red", 20, 78, 20, 14],
+      ["revert", 0, 92, 20, 14],
+      ["bent:gold", 20, 92, 20, 14],
+      ["revert", 0, 106, 20, 14],
+      ["bent:lime", 20, 106, 20, 14],
+      ["revert", 0, 120, 20, 14],
+      ["bent:green", 20, 120, 20, 14]
+    ]
+  },
+  "gui/dragon": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 214],
+      ["border", 7, 7, 162, 124],
+      ["bar", 7, 185, 162, 4],
+      ["slots", 7, 17, 18, 54],
+      ["slots", 152, 17, 18, 36],
+      ["slots", 7, 131, 162, 54],
+      ["slots", 7, 189, 162, 18]
+    ]
+  },
+  "gui/dragonforge_fire": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 12, 23, 100, 38],
+      ["well", 143, 30, 26, 26],
+      ["panel:paper", 0, 166, 126, 38],
+      ["well:gold", 4, 170, 96, 30],
+      ["slots", 67, 33, 36, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["slots", 55, 176, 36, 18]
+    ]
+  },
+  "gui/dragonforge_ice": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 12, 23, 100, 38],
+      ["well", 143, 30, 26, 26],
+      ["panel:paper", 0, 166, 126, 38],
+      ["well", 4, 170, 96, 30],
+      ["slots", 67, 33, 36, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["slots", 55, 176, 36, 18]
+    ]
+  },
+  "gui/dragonforge_lightning": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 12, 23, 100, 38],
+      ["well", 143, 30, 26, 26],
+      ["panel:paper", 0, 166, 126, 38],
+      ["well:pink", 4, 170, 96, 30],
+      ["slots", 67, 33, 36, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["slots", 55, 176, 36, 18]
+    ]
+  },
+  "gui/hippogryph": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 25, 17, 144, 54],
+      ["panel:paper", 0, 166, 90, 54],
+      ["panel:paper", 0, 220, 18, 18],
+      ["slots", 7, 17, 18, 54],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["slots", 0, 166, 90, 54],
+      ["slots", 0, 220, 18, 18]
+    ]
+  },
+  "gui/lectern": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["well:orange", 58, 12, 111, 60],
+      ["panel:gold", 0, 166, 108, 57],
+      ["spark:paper", 2, 226, 11, 9],
+      ["spark:paper", 18, 226, 11, 9],
+      ["spark:paper", 34, 226, 11, 9],
+      ["spark:red", 2, 242, 11, 9],
+      ["spark:red", 18, 242, 11, 9],
+      ["spark:red", 34, 242, 11, 9],
+      ["slots", 14, 46, 18, 18],
+      ["slots", 34, 46, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/main_menu/bestiary_menu": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["book", 0, 100, 512, 320]
+    ]
+  },
+  "gui/main_menu/drawing_0": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["creature:0", 16, 92, 210, 81]
+    ]
+  },
+  "gui/main_menu/drawing_1": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["creature:1", 16, 66, 213, 105]
+    ]
+  },
+  "gui/main_menu/drawing_10": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:10", 25, 28, 88, 85]
+    ]
+  },
+  "gui/main_menu/drawing_11": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:11", 23, 36, 71, 62]
+    ]
+  },
+  "gui/main_menu/drawing_12": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:12", 7, 1, 95, 127]
+    ]
+  },
+  "gui/main_menu/drawing_13": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:13", 2, 5, 120, 93]
+    ]
+  },
+  "gui/main_menu/drawing_14": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:14", 17, 0, 79, 115]
+    ]
+  },
+  "gui/main_menu/drawing_15": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:15", 33, 54, 67, 36]
+    ]
+  },
+  "gui/main_menu/drawing_16": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:16", 23, 46, 88, 36]
+    ]
+  },
+  "gui/main_menu/drawing_17": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:17", 11, 16, 108, 96]
+    ]
+  },
+  "gui/main_menu/drawing_18": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:18", 26, 19, 70, 83]
+    ]
+  },
+  "gui/main_menu/drawing_19": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:19", 7, 39, 114, 48]
+    ]
+  },
+  "gui/main_menu/drawing_2": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["creature:2", 27, 116, 180, 70]
+    ]
+  },
+  "gui/main_menu/drawing_20": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:20", 12, 1, 94, 111]
+    ]
+  },
+  "gui/main_menu/drawing_21": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["creature:21", 18, 98, 216, 75]
+    ]
+  },
+  "gui/main_menu/drawing_22": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["creature:22", 37, 100, 184, 71]
+    ]
+  },
+  "gui/main_menu/drawing_3": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["creature:3", 36, 94, 184, 74]
+    ]
+  },
+  "gui/main_menu/drawing_4": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:4", 31, 40, 71, 56]
+    ]
+  },
+  "gui/main_menu/drawing_5": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:5", 29, 42, 64, 50]
+    ]
+  },
+  "gui/main_menu/drawing_6": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:6", 17, 28, 92, 70]
+    ]
+  },
+  "gui/main_menu/drawing_7": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:7", 32, 43, 61, 36]
+    ]
+  },
+  "gui/main_menu/drawing_8": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:8", 44, 0, 44, 114]
+    ]
+  },
+  "gui/main_menu/drawing_9": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["creature:9", 36, 14, 65, 94]
+    ]
+  },
+  "gui/main_menu/page_1": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["leafpage", 257, 84, 252, 353]
+    ]
+  },
+  "gui/main_menu/page_2": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["leafpage", 257, 86, 206, 342]
+    ]
+  },
+  "gui/main_menu/page_3": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["leafpage", 257, 84, 122, 343]
+    ]
+  },
+  "gui/main_menu/page_4": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["leafpage", 186, 68, 154, 374]
+    ]
+  },
+  "gui/main_menu/page_5": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["leafpage", 87, 81, 172, 385]
+    ]
+  },
+  "gui/main_menu/page_6": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["leafpage", 30, 92, 223, 330]
+    ]
+  },
+  "gui/main_menu/table": {
+    "w": 64,
+    "h": 32,
+    "scale": 2,
+    "parts": [
+      ["planks", 0, 0, 64, 32]
+    ]
+  },
+  "gui/podium": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 133],
+      ["slots", 79, 19, 18, 18],
+      ["slots", 7, 50, 162, 54],
+      ["slots", 7, 108, 162, 18]
+    ]
+  }
+}

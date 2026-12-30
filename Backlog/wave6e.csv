@@ -444,19 +444,19 @@ numismatics,1.1.0+neoforge-mc1.21.1,block/shop/vendor/display_case_front,illustr
 numismatics,1.1.0+neoforge-mc1.21.1,block/shop/vendor/display_case_plate,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,block/shop/vendor/framed_glass_small,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,entity/tophat,illustrated,
-numismatics,1.1.0+neoforge-mc1.21.1,gui/advancements,review,Check interface layout and sprite bounds
-numismatics,1.1.0+neoforge-mc1.21.1,gui/andesite_depositor,review,Check interface layout and sprite bounds
-numismatics,1.1.0+neoforge-mc1.21.1,gui/bank_terminal,review,Check interface layout and sprite bounds
-numismatics,1.1.0+neoforge-mc1.21.1,gui/bank_terminal_sub_account_list,review,Check interface layout and sprite bounds
-numismatics,1.1.0+neoforge-mc1.21.1,gui/bank_terminal_sub_account_list_popup,review,Check interface layout and sprite bounds
-numismatics,1.1.0+neoforge-mc1.21.1,gui/blaze_banker,review,Check interface layout and sprite bounds
-numismatics,1.1.0+neoforge-mc1.21.1,gui/brass_depositor,review,Check interface layout and sprite bounds
-numismatics,1.1.0+neoforge-mc1.21.1,gui/creative_vendor,review,Check interface layout and sprite bounds
-numismatics,1.1.0+neoforge-mc1.21.1,gui/icons,review,Check interface layout and sprite bounds
-numismatics,1.1.0+neoforge-mc1.21.1,gui/salepoint,review,Check interface layout and sprite bounds
-numismatics,1.1.0+neoforge-mc1.21.1,gui/salepoint_config,review,Check interface layout and sprite bounds
-numismatics,1.1.0+neoforge-mc1.21.1,gui/trust_list,review,Check interface layout and sprite bounds
-numismatics,1.1.0+neoforge-mc1.21.1,gui/vendor,review,Check interface layout and sprite bounds
+numismatics,1.1.0+neoforge-mc1.21.1,gui/advancements,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,gui/andesite_depositor,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,gui/bank_terminal,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,gui/bank_terminal_sub_account_list,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,gui/bank_terminal_sub_account_list_popup,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,gui/blaze_banker,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,gui/brass_depositor,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,gui/creative_vendor,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,gui/icons,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,gui/salepoint,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,gui/salepoint_config,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,gui/trust_list,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,gui/vendor,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/any_card_outline,review,Check aspect and frame timing
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/black_authorized_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/blue_authorized_card,illustrated,

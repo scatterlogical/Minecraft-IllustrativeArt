@@ -329,57 +329,57 @@ neovitae,1.1.48,entity/daemonium_voraxis_e,illustrated,
 neovitae,1.1.48,entity/meteor,illustrated,
 neovitae,1.1.48,entity/sentient_elytra,illustrated,
 neovitae,1.1.48,entity/slime_vitae,illustrated,
-neovitae,1.1.48,gui/alchemytable,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/book_content,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/book_frame,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/book_overview,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/container/athanor_gui,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/container/sentient_station,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/container/training_bracelet,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/container_1row,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/crafting_textures,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/experience_tome,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/hellfire_forge,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/jei/alchemy,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/jei/alchemytable,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/jei/altar,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/jei/athanor,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/jei/binding,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/jei/hellfire_forge,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/master_routing_node,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/masterroutingnode,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/alchemy_array_base,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/alchemy_array_layer_1,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/alchemy_array_layer_2,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/altar_base,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/altar_layer_1,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/altar_layer_2,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/base,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/dungeons_base,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/dungeons_layer_1,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/dungeons_layer_2,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/layer_1,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/layer_2,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/rituals_base,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/rituals_layer_1,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/rituals_layer_2,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/spiritus_base,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/spiritus_layer_1,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/spiritus_layer_2,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/tabula_vitae_base,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/tabula_vitae_layer_1,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/tabula_vitae_layer_2,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/utility_base,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/utility_layer_1,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/parallax/utility_layer_2,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/routing_node,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/routingfilter,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/routingnode,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/sanguine_crafter,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/sigil_holding,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/spirit_cache,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/sprites/container/athanor/gauge,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/sprites/container/athanor/progress,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/alchemytable,illustrated,
+neovitae,1.1.48,gui/book_content,illustrated,
+neovitae,1.1.48,gui/book_frame,illustrated,
+neovitae,1.1.48,gui/book_overview,illustrated,
+neovitae,1.1.48,gui/container/athanor_gui,illustrated,
+neovitae,1.1.48,gui/container/sentient_station,illustrated,
+neovitae,1.1.48,gui/container/training_bracelet,illustrated,
+neovitae,1.1.48,gui/container_1row,illustrated,
+neovitae,1.1.48,gui/crafting_textures,illustrated,
+neovitae,1.1.48,gui/experience_tome,illustrated,
+neovitae,1.1.48,gui/hellfire_forge,illustrated,
+neovitae,1.1.48,gui/jei/alchemy,illustrated,
+neovitae,1.1.48,gui/jei/alchemytable,illustrated,
+neovitae,1.1.48,gui/jei/altar,illustrated,
+neovitae,1.1.48,gui/jei/athanor,illustrated,
+neovitae,1.1.48,gui/jei/binding,illustrated,
+neovitae,1.1.48,gui/jei/hellfire_forge,illustrated,
+neovitae,1.1.48,gui/master_routing_node,illustrated,
+neovitae,1.1.48,gui/masterroutingnode,illustrated,
+neovitae,1.1.48,gui/parallax/alchemy_array_base,illustrated,
+neovitae,1.1.48,gui/parallax/alchemy_array_layer_1,illustrated,
+neovitae,1.1.48,gui/parallax/alchemy_array_layer_2,illustrated,
+neovitae,1.1.48,gui/parallax/altar_base,illustrated,
+neovitae,1.1.48,gui/parallax/altar_layer_1,illustrated,
+neovitae,1.1.48,gui/parallax/altar_layer_2,illustrated,
+neovitae,1.1.48,gui/parallax/base,illustrated,
+neovitae,1.1.48,gui/parallax/dungeons_base,illustrated,
+neovitae,1.1.48,gui/parallax/dungeons_layer_1,illustrated,
+neovitae,1.1.48,gui/parallax/dungeons_layer_2,illustrated,
+neovitae,1.1.48,gui/parallax/layer_1,illustrated,
+neovitae,1.1.48,gui/parallax/layer_2,illustrated,
+neovitae,1.1.48,gui/parallax/rituals_base,illustrated,
+neovitae,1.1.48,gui/parallax/rituals_layer_1,illustrated,
+neovitae,1.1.48,gui/parallax/rituals_layer_2,illustrated,
+neovitae,1.1.48,gui/parallax/spiritus_base,illustrated,
+neovitae,1.1.48,gui/parallax/spiritus_layer_1,illustrated,
+neovitae,1.1.48,gui/parallax/spiritus_layer_2,illustrated,
+neovitae,1.1.48,gui/parallax/tabula_vitae_base,illustrated,
+neovitae,1.1.48,gui/parallax/tabula_vitae_layer_1,illustrated,
+neovitae,1.1.48,gui/parallax/tabula_vitae_layer_2,illustrated,
+neovitae,1.1.48,gui/parallax/utility_base,illustrated,
+neovitae,1.1.48,gui/parallax/utility_layer_1,illustrated,
+neovitae,1.1.48,gui/parallax/utility_layer_2,illustrated,
+neovitae,1.1.48,gui/routing_node,illustrated,
+neovitae,1.1.48,gui/routingfilter,illustrated,
+neovitae,1.1.48,gui/routingnode,illustrated,
+neovitae,1.1.48,gui/sanguine_crafter,illustrated,
+neovitae,1.1.48,gui/sigil_holding,illustrated,
+neovitae,1.1.48,gui/spirit_cache,illustrated,
+neovitae,1.1.48,gui/sprites/container/athanor/gauge,illustrated,
+neovitae,1.1.48,gui/sprites/container/athanor/progress,illustrated,
 neovitae,1.1.48,gui/sprites/container/filter/blacklist,illustrated,
 neovitae,1.1.48,gui/sprites/container/filter/enchant,illustrated,
 neovitae,1.1.48,gui/sprites/container/filter/enchant_any,illustrated,
@@ -389,10 +389,10 @@ neovitae,1.1.48,gui/sprites/container/filter/enchant_level_exact,illustrated,
 neovitae,1.1.48,gui/sprites/container/filter/tag,illustrated,
 neovitae,1.1.48,gui/sprites/container/filter/tag_all,illustrated,
 neovitae,1.1.48,gui/sprites/container/filter/whitelist,illustrated,
-neovitae,1.1.48,gui/sprites/container/ghost_selected,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/ghost_selected,illustrated,
 neovitae,1.1.48,gui/sprites/container/trainer/allow_others,illustrated,
 neovitae,1.1.48,gui/sprites/container/trainer/deny_others,illustrated,
-neovitae,1.1.48,gui/teleposer,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/teleposer,illustrated,
 neovitae,1.1.48,hud/bars,review,Needs dedicated drawing or model verification
 neovitae,1.1.48,item/activation_crystal_awakened,illustrated,
 neovitae,1.1.48,item/activation_crystal_creative,illustrated,

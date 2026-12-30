@@ -1,0 +1,10 @@
+{
+  "gui/tooltip_arrows": {
+    "w": 10,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["left", 1, 1, 9, 7]
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "gui/advancements/root": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tile:navy", 0, 0, 16, 16]
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "gui/big_test_icon": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["book:purple", 0, 0, 16, 16],
+      ["book:gold", 16, 0, 16, 16],
+      ["book:blue", 0, 16, 16, 16],
+      ["book:red", 16, 16, 16, 16]
+    ]
+  },
+  "gui/book_content": {
+    "w": 512,
+    "h": 256,
+    "scale": 1,
+    "parts": [
+      ["book", 0, 0, 272, 180],
+      ["well:paper", 144, 183, 94, 10],
+      ["find", 140, 183, 13, 14],
+      ["border", 406, 150, 104, 104],
+      ["revert", 300, 0, 18, 10],
+      ["revert:gold", 318, 0, 18, 10],
+      ["reset", 300, 10, 18, 10],
+      ["reset:gold", 318, 10, 18, 10],
+      ["cross", 350, 0, 12, 12],
+      ["cross:gold", 362, 0, 12, 12],
+      ["eye", 350, 12, 12, 7],
+      ["eye:gold", 362, 12, 12, 7],
+      ["eye:green", 350, 19, 12, 7],
+      ["eye:purple", 362, 19, 12, 7],
+      ["left", 380, 0, 18, 12],
+      ["left:gold", 398, 0, 18, 12],
+      ["down", 380, 12, 9, 14],
+      ["down:gold", 389, 12, 9, 14],
+      ["clock", 398, 12, 14, 20],
+      ["clock:gold", 412, 12, 14, 20],
+      ["padlock", 500, 2, 9, 11]
+    ]
+  },
+  "gui/book_frame": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 140, 140]
+    ]
+  },
+  "gui/book_frame_bottom_overlay": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["woodedge", 92, 124, 72, 8]
+    ]
+  },
+  "gui/book_frame_left_overlay": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["woodedge", 125, 91, 7, 70]
+    ]
+  },
+  "gui/book_frame_right_overlay": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["woodedge", 124, 93, 8, 70]
+    ]
+  },
+  "gui/book_frame_top_overlay": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["woodedge", 92, 124, 72, 7]
+    ]
+  },
+  "gui/book_overview": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["!charm:red", 53, 12, 44, 20],
+      ["!charm:green", 53, 32, 44, 20],
+      ["!charm:blue", 53, 52, 44, 20],
+      ["paper", 0, 32, 44, 20],
+      ["!find", 0, 52, 44, 20]
+    ]
+  },
+  "gui/crafting_textures": {
+    "w": 128,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["frame", 0, 1, 63, 72],
+      ["frame", 77, 20, 24, 24],
+      ["arrow", 65, 27, 9, 9],
+      ["arrow", 4, 66, 7, 9],
+      ["frame", 11, 71, 24, 24],
+      ["frame", 83, 71, 24, 24],
+      ["arrow", 38, 79, 9, 9],
+      ["arrow", 71, 79, 9, 9],
+      ["frame", 21, 103, 24, 24],
+      ["arrow", 16, 111, 4, 8],
+      ["arrow", 46, 111, 4, 8],
+      ["arrow", 1, 112, 14, 6],
+      ["arrow", 51, 112, 14, 6],
+      ["frame", 11, 135, 24, 105],
+      ["frame", 83, 144, 24, 24],
+      ["arrow", 38, 152, 9, 9],
+      ["arrow", 71, 152, 9, 9],
+      ["frame", 83, 197, 24, 24],
+      ["arrow", 38, 205, 9, 9],
+      ["arrow", 71, 205, 9, 9]
+    ]
+  },
+  "gui/dark_slate_seamless": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["tile:dark", 0, 0, 512, 512]
+    ]
+  },
+  "gui/default_background": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["tile:purple", 0, 0, 512, 512]
+    ]
+  },
+  "gui/entry_textures": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["slate:gold", 0, 0, 25, 25],
+      ["slate:gold", 25, 0, 25, 25],
+      ["slate:gold", 50, 0, 25, 25],
+      ["panel", 0, 25, 25, 25],
+      ["panel", 25, 25, 25, 25],
+      ["panel", 50, 25, 25, 25],
+      ["turn", 11, 134, 8, 7],
+      ["turn", 62, 134, 47, 47],
+      ["turn", 135, 134, 47, 47],
+      ["turn", 53, 145, 7, 8],
+      ["turn", 197, 164, 4, 30],
+      ["turn", 30, 175, 7, 8],
+      ["turn", 11, 187, 8, 7],
+      ["turn", 0, 196, 17, 17],
+      ["turn", 43, 196, 17, 17],
+      ["turn", 62, 209, 47, 47],
+      ["turn", 135, 209, 47, 47],
+      ["turn", 0, 239, 17, 17],
+      ["turn", 43, 239, 17, 17],
+      ["turn", 184, 239, 30, 4]
+    ]
+  },
+  "gui/parallax/flow/1": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["sky", 0, 0, 512, 512]
+    ]
+  },
+  "gui/parallax/flow/2": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["stars", 0, 0, 512, 512]
+    ]
+  },
+  "gui/parallax/flow/base": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["sky:navy", 0, 0, 512, 512]
+    ]
+  },
+  "gui/parallax/nightsky/nightsky_0": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["tile:navy", 0, 0, 256, 256]
+    ]
+  },
+  "gui/parallax/nightsky/nightsky_1": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["stars", 11, 4, 245, 238]
+    ]
+  },
+  "gui/parallax/nightsky/nightsky_2": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["mist", 0, 0, 256, 256]
+    ]
+  },
+  "gui/parallax/nightsky/nightsky_3": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["stars", 0, 5, 256, 251]
+    ]
+  },
+  "gui/parallax/nightsky/nightsky_4": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["sky:purple", 0, 0, 256, 256],
+      ["mist:teal", 0, 0, 256, 256]
+    ]
+  },
+  "gui/single_page_entry": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 146, 180]
+    ]
+  }
+}

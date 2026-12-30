@@ -1,0 +1,26 @@
+{
+  "gui/container/cargo_minecart": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["well", 21, 31, 26, 26],
+      ["slots", 61, 17, 108, 54],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/dumping_track": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 97, 35, 54, 36],
+      ["slots", 24, 44, 54, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  }
+}

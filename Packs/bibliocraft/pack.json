@@ -4,29 +4,6 @@
   "native": {},
   "review": {
     "block/gold_lantern": "Check aspect and frame timing",
-    "block/gold_soul_lantern": "Check aspect and frame timing",
-    "gui/big_book": "Needs dedicated drawing or model verification",
-    "gui/bookcase": "Needs dedicated drawing or model verification",
-    "gui/clipboard": "Needs dedicated drawing or model verification",
-    "gui/clipboard_block": "Needs dedicated drawing or model verification",
-    "gui/clock": "Needs dedicated drawing or model verification",
-    "gui/clock_edit": "Needs dedicated drawing or model verification",
-    "gui/clock_trigger": "Needs dedicated drawing or model verification",
-    "gui/cookie_jar": "Needs dedicated drawing or model verification",
-    "gui/disc_rack": "Needs dedicated drawing or model verification",
-    "gui/fancy_armor_stand": "Needs dedicated drawing or model verification",
-    "gui/fancy_crafter": "Needs dedicated drawing or model verification",
-    "gui/fancy_sign": "Needs dedicated drawing or model verification",
-    "gui/label": "Needs dedicated drawing or model verification",
-    "gui/potion_shelf": "Needs dedicated drawing or model verification",
-    "gui/printing_table": "Needs dedicated drawing or model verification",
-    "gui/shelf": "Needs dedicated drawing or model verification",
-    "gui/slotted_book": "Needs dedicated drawing or model verification",
-    "gui/sprites/experience_bar_background": "Needs dedicated drawing or model verification",
-    "gui/sprites/experience_bar_progress": "Needs dedicated drawing or model verification",
-    "gui/sprites/level": "Needs dedicated drawing or model verification",
-    "gui/sprites/printing_table_progress": "Needs dedicated drawing or model verification",
-    "gui/stockroom_catalog": "Needs dedicated drawing or model verification",
-    "gui/typewriter_page": "Needs dedicated drawing or model verification"
+    "block/gold_soul_lantern": "Check aspect and frame timing"
   }
 }

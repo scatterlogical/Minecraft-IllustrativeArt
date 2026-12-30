@@ -1,0 +1,3980 @@
+{
+  "gui/description/ability/ability_mode_arrow_left": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["!left:red", 0, 0, 12, 12]
+    ]
+  },
+  "gui/description/ability/ability_mode_arrow_right": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["!right:red", 0, 0, 12, 12]
+    ]
+  },
+  "gui/description/ability/ability_mode_arrow_selection": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["border", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/ability/ability_mode_list": {
+    "w": 34,
+    "h": 10,
+    "scale": 4,
+    "parts": [
+      ["strip:gold", 0, 0, 34, 10]
+    ]
+  },
+  "gui/description/ability/ability_mode_point": {
+    "w": 2,
+    "h": 2,
+    "scale": 8,
+    "parts": [
+      ["stud:gold", 0, 0, 2, 2]
+    ]
+  },
+  "gui/description/ability/ability_mode_selection": {
+    "w": 4,
+    "h": 4,
+    "scale": 8,
+    "parts": [
+      ["border", 0, 0, 4, 4]
+    ]
+  },
+  "gui/description/ability/action_button_outline": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["border", 0, 0, 16, 16]
+    ]
+  },
+  "gui/description/ability/chains_active_0": {
+    "w": 38,
+    "h": 50,
+    "scale": 2,
+    "parts": [
+      ["chain", 0, 0, 38, 50]
+    ]
+  },
+  "gui/description/ability/chains_active_1": {
+    "w": 38,
+    "h": 50,
+    "scale": 2,
+    "parts": [
+      ["chain", 0, 0, 38, 50]
+    ]
+  },
+  "gui/description/ability/chains_active_2": {
+    "w": 38,
+    "h": 50,
+    "scale": 2,
+    "parts": [
+      ["chain", 0, 0, 38, 50]
+    ]
+  },
+  "gui/description/ability/chains_active_3": {
+    "w": 38,
+    "h": 50,
+    "scale": 2,
+    "parts": [
+      ["chain", 0, 0, 38, 50]
+    ]
+  },
+  "gui/description/ability/chains_active_4": {
+    "w": 38,
+    "h": 50,
+    "scale": 2,
+    "parts": [
+      ["chain", 0, 0, 38, 50]
+    ]
+  },
+  "gui/description/ability/chains_inactive": {
+    "w": 38,
+    "h": 50,
+    "scale": 2,
+    "parts": [
+      ["chain", 0, 0, 38, 50]
+    ]
+  },
+  "gui/description/ability/icons/lock_active_0": {
+    "w": 14,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["padlock", 0, 0, 14, 17]
+    ]
+  },
+  "gui/description/ability/icons/lock_active_1": {
+    "w": 14,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["padlock", 0, 0, 14, 17]
+    ]
+  },
+  "gui/description/ability/icons/lock_active_2": {
+    "w": 14,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["padlock", 0, 0, 14, 17]
+    ]
+  },
+  "gui/description/ability/icons/lock_active_3": {
+    "w": 14,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["padlock", 0, 0, 14, 17]
+    ]
+  },
+  "gui/description/ability/icons/lock_active_4": {
+    "w": 14,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["padlock", 0, 0, 14, 17]
+    ]
+  },
+  "gui/description/ability/icons/lock_inactive": {
+    "w": 14,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["padlock", 0, 0, 14, 17]
+    ]
+  },
+  "gui/description/ability/icons/research": {
+    "w": 16,
+    "h": 160,
+    "scale": 2,
+    "parts": [
+      ["beads", 0, 0, 16, 160]
+    ]
+  },
+  "gui/description/ability/icons/upgrade": {
+    "w": 20,
+    "h": 200,
+    "scale": 2,
+    "parts": [
+      ["beads", 0, 0, 20, 200]
+    ]
+  },
+  "gui/description/ability/page_arrow_down": {
+    "w": 12,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["down:gold", 0, 0, 12, 17]
+    ]
+  },
+  "gui/description/ability/page_arrow_up": {
+    "w": 12,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["up:gold", 0, 0, 12, 17]
+    ]
+  },
+  "gui/description/ability/page_counter": {
+    "w": 14,
+    "h": 13,
+    "scale": 8,
+    "parts": [
+      ["panel:brown", 0, 0, 14, 13]
+    ]
+  },
+  "gui/description/ability/reroll_button_active": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!reset:gold", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/ability/reroll_button_active_quick": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!reset:purple", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/ability/reroll_button_active_warning": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!reset:red", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/ability/reroll_button_inactive": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!reset:off", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/ability/research": {
+    "w": 11,
+    "h": 11,
+    "scale": 8,
+    "parts": [
+      ["find:gold", 0, 0, 11, 11]
+    ]
+  },
+  "gui/description/ability/research_selection": {
+    "w": 13,
+    "h": 13,
+    "scale": 8,
+    "parts": [
+      ["find:outline", 0, 0, 13, 13]
+    ]
+  },
+  "gui/description/ability/reset_button_active": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!revert:gold", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/ability/reset_button_active_quick": {
+    "w": 14,
+    "h": 13,
+    "scale": 8,
+    "parts": [
+      ["!revert:purple", 0, 0, 14, 13]
+    ]
+  },
+  "gui/description/ability/reset_button_active_warning": {
+    "w": 14,
+    "h": 13,
+    "scale": 8,
+    "parts": [
+      ["!revert:red", 0, 0, 14, 13]
+    ]
+  },
+  "gui/description/ability/reset_button_inactive": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!revert:off", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/ability/reset_button_quick": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!revert:purple", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/ability/reset_button_warning": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!revert:red", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/ability/small_card_filler": {
+    "w": 38,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["border:purple", 2, 3, 34, 46]
+    ]
+  },
+  "gui/description/ability/small_card_frame_active": {
+    "w": 38,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["border:gold", 0, 0, 38, 51]
+    ]
+  },
+  "gui/description/ability/small_card_frame_inactive": {
+    "w": 38,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["border:off", 0, 0, 38, 51]
+    ]
+  },
+  "gui/description/ability/small_card_frame_level_slug_active": {
+    "w": 38,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["bar:gold", 10, 2, 18, 5]
+    ]
+  },
+  "gui/description/ability/small_card_frame_level_slug_inactive": {
+    "w": 38,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["bar:off", 10, 2, 18, 5]
+    ]
+  },
+  "gui/description/ability/small_card_frame_progress_slug_active": {
+    "w": 38,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["border:gold", 0, 1, 38, 50]
+    ]
+  },
+  "gui/description/ability/small_card_frame_progress_slug_inactive": {
+    "w": 38,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["border:off", 0, 1, 38, 50]
+    ]
+  },
+  "gui/description/ability/small_card_frame_quality_slug_active": {
+    "w": 38,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["bar:gold", 6, 41, 26, 4]
+    ]
+  },
+  "gui/description/ability/small_card_frame_quality_slug_inactive": {
+    "w": 38,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["bar:off", 6, 41, 26, 4]
+    ]
+  },
+  "gui/description/ability/small_card_frame_selection": {
+    "w": 40,
+    "h": 53,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 40, 53]
+    ]
+  },
+  "gui/description/ability/small_card_lock_background": {
+    "w": 22,
+    "h": 31,
+    "scale": 4,
+    "parts": [
+      ["sky", 0, 0, 22, 31]
+    ]
+  },
+  "gui/description/ability/small_card_research_background": {
+    "w": 22,
+    "h": 31,
+    "scale": 4,
+    "parts": [
+      ["sky:purple", 0, 0, 22, 31]
+    ]
+  },
+  "gui/description/ability/upgrade_button_active": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!up:gold", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/ability/upgrade_button_active_quick": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!up:purple", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/ability/upgrade_button_inactive": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!up:off", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/ability/upgrade_button_warning": {
+    "w": 14,
+    "h": 13,
+    "scale": 8,
+    "parts": [
+      ["!flag:red", 0, 0, 14, 13]
+    ]
+  },
+  "gui/description/general/background": {
+    "w": 418,
+    "h": 4096,
+    "scale": 1,
+    "parts": [
+      ["beads:dark", 4, 14, 412, 4074]
+    ]
+  },
+  "gui/description/general/backgrounds/blue": {
+    "w": 34,
+    "h": 49,
+    "scale": 2,
+    "parts": [
+      ["nebula:blue", 0, 0, 34, 49]
+    ]
+  },
+  "gui/description/general/backgrounds/cyan": {
+    "w": 34,
+    "h": 49,
+    "scale": 2,
+    "parts": [
+      ["nebula:cyan", 0, 0, 34, 49]
+    ]
+  },
+  "gui/description/general/backgrounds/green": {
+    "w": 34,
+    "h": 49,
+    "scale": 2,
+    "parts": [
+      ["nebula:green", 0, 0, 34, 49]
+    ]
+  },
+  "gui/description/general/backgrounds/light_blue": {
+    "w": 34,
+    "h": 49,
+    "scale": 2,
+    "parts": [
+      ["nebula:light_blue", 0, 0, 34, 49]
+    ]
+  },
+  "gui/description/general/backgrounds/magenta": {
+    "w": 34,
+    "h": 49,
+    "scale": 2,
+    "parts": [
+      ["nebula:magenta", 0, 0, 34, 49]
+    ]
+  },
+  "gui/description/general/backgrounds/orange": {
+    "w": 34,
+    "h": 49,
+    "scale": 2,
+    "parts": [
+      ["nebula:orange", 0, 0, 34, 49]
+    ]
+  },
+  "gui/description/general/backgrounds/purple": {
+    "w": 34,
+    "h": 49,
+    "scale": 2,
+    "parts": [
+      ["nebula:purple", 0, 0, 34, 49]
+    ]
+  },
+  "gui/description/general/backgrounds/red": {
+    "w": 34,
+    "h": 49,
+    "scale": 2,
+    "parts": [
+      ["nebula:red", 0, 0, 34, 49]
+    ]
+  },
+  "gui/description/general/backgrounds/yellow": {
+    "w": 34,
+    "h": 49,
+    "scale": 2,
+    "parts": [
+      ["nebula:yellow", 0, 0, 34, 49]
+    ]
+  },
+  "gui/description/general/big_card_frame_active": {
+    "w": 50,
+    "h": 87,
+    "scale": 2,
+    "parts": [
+      ["border:gold", 0, 0, 50, 87]
+    ]
+  },
+  "gui/description/general/big_card_frame_inactive": {
+    "w": 50,
+    "h": 87,
+    "scale": 2,
+    "parts": [
+      ["border:off", 0, 0, 50, 87]
+    ]
+  },
+  "gui/description/general/big_card_frame_level_slug_active": {
+    "w": 50,
+    "h": 87,
+    "scale": 2,
+    "parts": [
+      ["bar:gold", 13, 2, 24, 9]
+    ]
+  },
+  "gui/description/general/big_card_frame_level_slug_inactive": {
+    "w": 50,
+    "h": 87,
+    "scale": 2,
+    "parts": [
+      ["bar:off", 13, 2, 24, 9]
+    ]
+  },
+  "gui/description/general/big_card_frame_outline": {
+    "w": 52,
+    "h": 89,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 52, 89]
+    ]
+  },
+  "gui/description/general/big_card_frame_outline_with_modes": {
+    "w": 58,
+    "h": 89,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 58, 89]
+    ]
+  },
+  "gui/description/general/big_star_active": {
+    "w": 8,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["spark:gold", 0, 0, 8, 7]
+    ]
+  },
+  "gui/description/general/big_star_hole": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["spark:dark", 0, 0, 8, 8]
+    ]
+  },
+  "gui/description/general/big_star_inactive": {
+    "w": 8,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["spark:off", 0, 0, 8, 7]
+    ]
+  },
+  "gui/description/general/bookmarks/ability": {
+    "w": 16,
+    "h": 336,
+    "scale": 2,
+    "parts": [
+      ["beads", 0, 0, 16, 336]
+    ]
+  },
+  "gui/description/general/bookmarks/ability_description": {
+    "w": 16,
+    "h": 336,
+    "scale": 2,
+    "parts": [
+      ["beads", 0, 0, 16, 336]
+    ]
+  },
+  "gui/description/general/bookmarks/ability_experience": {
+    "w": 16,
+    "h": 336,
+    "scale": 2,
+    "parts": [
+      ["beads", 0, 0, 16, 336]
+    ]
+  },
+  "gui/description/general/bookmarks/ability_statistic": {
+    "w": 16,
+    "h": 336,
+    "scale": 2,
+    "parts": [
+      ["beads", 0, 0, 16, 336]
+    ]
+  },
+  "gui/description/general/bookmarks/options": {
+    "w": 16,
+    "h": 315,
+    "scale": 2,
+    "parts": [
+      ["beads", 0, 0, 16, 315]
+    ]
+  },
+  "gui/description/general/bookmarks/page": {
+    "w": 16,
+    "h": 21,
+    "scale": 4,
+    "parts": [
+      ["tab:red", 0, 0, 16, 21]
+    ]
+  },
+  "gui/description/general/bookmarks/page_outline": {
+    "w": 18,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["border", 0, 0, 18, 22]
+    ]
+  },
+  "gui/description/general/bookmarks/relic": {
+    "w": 16,
+    "h": 336,
+    "scale": 2,
+    "parts": [
+      ["beads", 0, 0, 16, 336]
+    ]
+  },
+  "gui/description/general/bookmarks/relic_description": {
+    "w": 16,
+    "h": 336,
+    "scale": 2,
+    "parts": [
+      ["beads", 0, 0, 16, 336]
+    ]
+  },
+  "gui/description/general/bookmarks/relic_options": {
+    "w": 16,
+    "h": 315,
+    "scale": 2,
+    "parts": [
+      ["beads", 0, 0, 16, 315]
+    ]
+  },
+  "gui/description/general/bookmarks/relic_statistic": {
+    "w": 16,
+    "h": 336,
+    "scale": 2,
+    "parts": [
+      ["beads", 0, 0, 16, 336]
+    ]
+  },
+  "gui/description/general/bookmarks/synergy": {
+    "w": 16,
+    "h": 336,
+    "scale": 2,
+    "parts": [
+      ["beads", 0, 0, 16, 336]
+    ]
+  },
+  "gui/description/general/bookmarks/synergy_description": {
+    "w": 16,
+    "h": 336,
+    "scale": 2,
+    "parts": [
+      ["beads", 0, 0, 16, 336]
+    ]
+  },
+  "gui/description/general/bookmarks/tab": {
+    "w": 16,
+    "h": 21,
+    "scale": 4,
+    "parts": [
+      ["tab:red", 0, 0, 16, 21]
+    ]
+  },
+  "gui/description/general/bookmarks/tab_outline": {
+    "w": 18,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["border", 0, 0, 18, 22]
+    ]
+  },
+  "gui/description/general/bottom_background": {
+    "w": 247,
+    "h": 86,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 247, 86]
+    ]
+  },
+  "gui/description/general/bottom_scroll_bar": {
+    "w": 8,
+    "h": 71,
+    "scale": 2,
+    "parts": [
+      ["strip:red", 0, 0, 8, 71]
+    ]
+  },
+  "gui/description/general/discord_outline": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["border", 0, 2, 16, 13]
+    ]
+  },
+  "gui/description/general/documentation": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["book", 0, 2, 14, 11]
+    ]
+  },
+  "gui/description/general/documentation_outline": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["border", 0, 2, 16, 13]
+    ]
+  },
+  "gui/description/general/fix": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["alert:red", 0, 1, 16, 15]
+    ]
+  },
+  "gui/description/general/icons/leveling_point": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["up:gold", 4, 2, 8, 11]
+    ]
+  },
+  "gui/description/general/icons/player_experience": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["orb:green", 3, 2, 10, 10]
+    ]
+  },
+  "gui/description/general/icons/progress": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["trophy", 1, 2, 13, 10]
+    ]
+  },
+  "gui/description/general/icons/rank": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["gem:blue", 4, 2, 8, 11]
+    ]
+  },
+  "gui/description/general/options": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["gear", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/general/options_outline": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["circle", 0, 0, 16, 16]
+    ]
+  },
+  "gui/description/general/particles/pixel": {
+    "w": 1,
+    "h": 1,
+    "scale": 8,
+    "parts": [
+      ["tile:light", 0, 0, 1, 1]
+    ]
+  },
+  "gui/description/general/plate_background": {
+    "w": 55,
+    "h": 20,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 55, 20]
+    ]
+  },
+  "gui/description/general/plate_outline": {
+    "w": 57,
+    "h": 22,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 57, 22]
+    ]
+  },
+  "gui/description/general/plate_player_experience_background": {
+    "w": 52,
+    "h": 2,
+    "scale": 2,
+    "parts": [
+      ["bar:green", 0, 0, 52, 2]
+    ]
+  },
+  "gui/description/general/plate_player_experience_filler": {
+    "w": 52,
+    "h": 2,
+    "scale": 2,
+    "parts": [
+      ["bar:gold", 0, 0, 52, 2]
+    ]
+  },
+  "gui/description/general/rank_modifier_switch_knot_off": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["stud:dark", 0, 0, 5, 5]
+    ]
+  },
+  "gui/description/general/rank_modifier_switch_knot_on": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["stud:gold", 0, 0, 5, 5]
+    ]
+  },
+  "gui/description/general/rank_modifier_switch_outline": {
+    "w": 10,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["border", 0, 0, 10, 7]
+    ]
+  },
+  "gui/description/general/rank_modifier_switch_slider_off": {
+    "w": 8,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["bar:dark", 0, 0, 8, 5]
+    ]
+  },
+  "gui/description/general/rank_modifier_switch_slider_on": {
+    "w": 8,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["bar:brown", 0, 0, 8, 5]
+    ]
+  },
+  "gui/description/general/scroll_bar_slider": {
+    "w": 10,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["stud:gold", 0, 0, 10, 12]
+    ]
+  },
+  "gui/description/general/scroll_bar_slider_selection": {
+    "w": 12,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["circle", 0, 0, 12, 14]
+    ]
+  },
+  "gui/description/general/small_star_active": {
+    "w": 2,
+    "h": 2,
+    "scale": 8,
+    "parts": [
+      ["spark:gold", 0, 0, 2, 2]
+    ]
+  },
+  "gui/description/general/small_star_inactive": {
+    "w": 2,
+    "h": 2,
+    "scale": 8,
+    "parts": [
+      ["spark:off", 0, 0, 2, 2]
+    ]
+  },
+  "gui/description/general/tooltip": {
+    "w": 12,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["barrel", 0, 0, 12, 15]
+    ]
+  },
+  "gui/description/general/top_background": {
+    "w": 201,
+    "h": 92,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 201, 92]
+    ]
+  },
+  "gui/description/general/top_background_delimiter": {
+    "w": 143,
+    "h": 4,
+    "scale": 2,
+    "parts": [
+      ["bar", 0, 0, 143, 4]
+    ]
+  },
+  "gui/description/general/top_scroll_bar": {
+    "w": 8,
+    "h": 77,
+    "scale": 2,
+    "parts": [
+      ["strip:red", 0, 0, 8, 77]
+    ]
+  },
+  "gui/description/icons/arrow_quiver/arrow": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["dart", 0, 0, 16, 16]
+    ]
+  },
+  "gui/description/icons/arrow_quiver/target": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["target", 0, 0, 16, 16]
+    ]
+  },
+  "gui/description/icons/chorus_totem/past": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["orb:teal", 0, 0, 16, 16]
+    ]
+  },
+  "gui/description/icons/completed": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["check:green", 0, 2, 16, 13]
+    ]
+  },
+  "gui/description/icons/cowboy_hat/overlord": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["target:green", 0, 0, 16, 16]
+    ]
+  },
+  "gui/description/icons/elytra_booster/elytra": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["wings", 0, 1, 16, 14]
+    ]
+  },
+  "gui/description/icons/elytra_booster/fuel": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["fire", 0, 0, 16, 16]
+    ]
+  },
+  "gui/description/icons/enders_hand/target": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["target:teal", 0, 0, 16, 16]
+    ]
+  },
+  "gui/description/icons/holy_locket/blessing": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["charm:gold", 1, 0, 14, 16]
+    ]
+  },
+  "gui/description/icons/ice_breaker/falling": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["down:blue", 3, 0, 10, 16]
+    ]
+  },
+  "gui/description/icons/spore_sack/spore": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["orb:green", 0, 0, 16, 16]
+    ]
+  },
+  "gui/description/icons/warp_drive/teleport": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["orb:teal", 0, 0, 16, 16]
+    ]
+  },
+  "gui/description/relic/particle/chain": {
+    "w": 6,
+    "h": 6,
+    "scale": 8,
+    "parts": [
+      ["link", 0, 0, 6, 6]
+    ]
+  },
+  "gui/description/relic/particle/smoke": {
+    "w": 10,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["smoke", 0, 0, 10, 9]
+    ]
+  },
+  "gui/description/relic/rankup_button_active": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!up+gem:gold", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/relic/rankup_button_inactive": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!up+gem:purple", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/relic/rankup_button_quick": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!up+gem:red", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/relic/rankup_button_warning": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!up+gem:off", 0, 0, 14, 14]
+    ]
+  },
+  "gui/description/relic/relic_experience_background": {
+    "w": 141,
+    "h": 26,
+    "scale": 2,
+    "parts": [
+      ["bar", 0, 0, 141, 26]
+    ]
+  },
+  "gui/description/relic/relic_experience_filler": {
+    "w": 125,
+    "h": 11,
+    "scale": 2,
+    "parts": [
+      ["bar:purple", 0, 0, 125, 11]
+    ]
+  },
+  "gui/description/relic/relic_experience_outline": {
+    "w": 143,
+    "h": 23,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 143, 23]
+    ]
+  },
+  "gui/description/research/bulb": {
+    "w": 18,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["bulb", 0, 0, 18, 22]
+    ]
+  },
+  "gui/description/research/bulb_broken": {
+    "w": 18,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["bulb:broken", 0, 2, 18, 20]
+    ]
+  },
+  "gui/description/research/bulb_burning": {
+    "w": 18,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["beads", 0, 0, 18, 256]
+    ]
+  },
+  "gui/description/research/bulb_glowing": {
+    "w": 18,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["bulb:gold", 0, 0, 18, 22]
+    ]
+  },
+  "gui/description/research/dot": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:purple", 0, 0, 5, 5]
+    ]
+  },
+  "gui/description/research/hint_background": {
+    "w": 87,
+    "h": 31,
+    "scale": 2,
+    "parts": [
+      ["wood", 0, 0, 87, 31]
+    ]
+  },
+  "gui/description/research/hint_outline": {
+    "w": 89,
+    "h": 29,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 89, 29]
+    ]
+  },
+  "gui/description/research/line": {
+    "w": 6,
+    "h": 24,
+    "scale": 4,
+    "parts": [
+      ["beads:purple", 0, 0, 6, 24]
+    ]
+  },
+  "gui/description/research/research_background": {
+    "w": 246,
+    "h": 176,
+    "scale": 2,
+    "parts": [
+      ["border:gold", 0, 0, 123, 176],
+      ["paper", 123, 12, 106, 135],
+      ["strip:brown", 228, 0, 18, 159]
+    ]
+  },
+  "gui/description/research/research_fog": {
+    "w": 110,
+    "h": 155,
+    "scale": 2,
+    "parts": [
+      ["sky:purple", 0, 0, 110, 155]
+    ]
+  },
+  "gui/description/research/star": {
+    "w": 17,
+    "h": 136,
+    "scale": 2,
+    "parts": [
+      ["beads:pink", 0, 0, 17, 135]
+    ]
+  },
+  "gui/description/synergy/chains_active_0": {
+    "w": 40,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["chain", 0, 0, 40, 44]
+    ]
+  },
+  "gui/description/synergy/chains_active_1": {
+    "w": 42,
+    "h": 46,
+    "scale": 4,
+    "parts": [
+      ["chain", 0, 0, 42, 46]
+    ]
+  },
+  "gui/description/synergy/chains_active_2": {
+    "w": 42,
+    "h": 46,
+    "scale": 4,
+    "parts": [
+      ["chain", 0, 0, 42, 46]
+    ]
+  },
+  "gui/description/synergy/chains_active_3": {
+    "w": 42,
+    "h": 46,
+    "scale": 4,
+    "parts": [
+      ["chain", 0, 0, 42, 46]
+    ]
+  },
+  "gui/description/synergy/chains_active_4": {
+    "w": 42,
+    "h": 46,
+    "scale": 4,
+    "parts": [
+      ["chain", 0, 0, 42, 46]
+    ]
+  },
+  "gui/description/synergy/chains_inactive": {
+    "w": 40,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["chain", 0, 0, 40, 44]
+    ]
+  },
+  "gui/description/synergy/small_card_filler": {
+    "w": 38,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["border:purple", 2, 3, 34, 46]
+    ]
+  },
+  "gui/description/synergy/small_card_frame_active": {
+    "w": 38,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["border:gold", 0, 0, 38, 51]
+    ]
+  },
+  "gui/description/synergy/small_card_frame_inactive": {
+    "w": 38,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["border:off", 0, 0, 38, 51]
+    ]
+  },
+  "gui/description/synergy/small_card_frame_level_slug_active": {
+    "w": 38,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["bar:gold", 18, 2, 18, 5]
+    ]
+  },
+  "gui/description/synergy/small_card_frame_level_slug_inactive": {
+    "w": 38,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["bar:off", 18, 2, 18, 5]
+    ]
+  },
+  "gui/description/synergy/small_card_frame_progress_slug_active": {
+    "w": 38,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["border:gold", 0, 1, 38, 50]
+    ]
+  },
+  "gui/description/synergy/small_card_frame_progress_slug_inactive": {
+    "w": 38,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["border:off", 0, 1, 38, 50]
+    ]
+  },
+  "gui/description/synergy/small_card_frame_selection": {
+    "w": 40,
+    "h": 53,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 40, 53]
+    ]
+  },
+  "gui/item_state/research": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["find:gold", 0, 0, 9, 9]
+    ]
+  },
+  "gui/item_state/upgrade": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["up:gold", 0, 0, 9, 9]
+    ]
+  },
+  "gui/particle/pixel": {
+    "w": 1,
+    "h": 1,
+    "scale": 8,
+    "parts": [
+      ["tile:light", 0, 0, 1, 1]
+    ]
+  },
+  "gui/tooltip/arrow_quiver/empty_arrow": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["dart:outline", 1, 1, 15, 15]
+    ]
+  },
+  "gui/tooltip/cut_glass_boot/flask": {
+    "w": 168,
+    "h": 20,
+    "scale": 2,
+    "parts": [
+      ["tank", 0, 0, 168, 20]
+    ]
+  },
+  "gui/tooltip/frame/chef_hat/frame": {
+    "w": 160,
+    "h": 1728,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 30
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 2
+          },
+          {
+            "index": 16,
+            "time": 2
+          },
+          {
+            "index": 17,
+            "time": 2
+          },
+          {
+            "index": 18,
+            "time": 40
+          },
+          {
+            "index": 19,
+            "time": 2
+          },
+          {
+            "index": 20,
+            "time": 2
+          },
+          {
+            "index": 21,
+            "time": 2
+          },
+          {
+            "index": 22,
+            "time": 2
+          },
+          {
+            "index": 23,
+            "time": 2
+          },
+          {
+            "index": 24,
+            "time": 2
+          },
+          {
+            "index": 25,
+            "time": 2
+          },
+          {
+            "index": 26,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:orange", 0, 0, 160, 1728]
+    ]
+  },
+  "gui/tooltip/frame/chef_hat/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:paper", 1, 1, 3, 4]
+    ]
+  },
+  "gui/tooltip/frame/chorus_staff/frame": {
+    "w": 160,
+    "h": 1408,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 8
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 2
+          },
+          {
+            "index": 16,
+            "time": 2
+          },
+          {
+            "index": 17,
+            "time": 2
+          },
+          {
+            "index": 18,
+            "time": 2
+          },
+          {
+            "index": 19,
+            "time": 2
+          },
+          {
+            "index": 20,
+            "time": 2
+          },
+          {
+            "index": 21,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:pink", 0, 0, 160, 1408]
+    ]
+  },
+  "gui/tooltip/frame/chorus_staff/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:teal", 0, 0, 5, 5]
+    ]
+  },
+  "gui/tooltip/frame/clot_of_time/frame": {
+    "w": 160,
+    "h": 640,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 2
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:purple", 0, 0, 160, 640]
+    ]
+  },
+  "gui/tooltip/frame/clot_of_time/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:purple", 0, 0, 5, 5]
+    ]
+  },
+  "gui/tooltip/frame/cut_glass_boot/frame": {
+    "w": 160,
+    "h": 1920,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 3
+          },
+          {
+            "index": 1,
+            "time": 3
+          },
+          {
+            "index": 2,
+            "time": 3
+          },
+          {
+            "index": 3,
+            "time": 3
+          },
+          {
+            "index": 4,
+            "time": 3
+          },
+          {
+            "index": 5,
+            "time": 3
+          },
+          {
+            "index": 6,
+            "time": 3
+          },
+          {
+            "index": 7,
+            "time": 3
+          },
+          {
+            "index": 8,
+            "time": 3
+          },
+          {
+            "index": 9,
+            "time": 3
+          },
+          {
+            "index": 10,
+            "time": 3
+          },
+          {
+            "index": 11,
+            "time": 3
+          },
+          {
+            "index": 12,
+            "time": 3
+          },
+          {
+            "index": 13,
+            "time": 3
+          },
+          {
+            "index": 14,
+            "time": 3
+          },
+          {
+            "index": 15,
+            "time": 3
+          },
+          {
+            "index": 16,
+            "time": 3
+          },
+          {
+            "index": 17,
+            "time": 3
+          },
+          {
+            "index": 18,
+            "time": 3
+          },
+          {
+            "index": 19,
+            "time": 3
+          },
+          {
+            "index": 20,
+            "time": 3
+          },
+          {
+            "index": 21,
+            "time": 3
+          },
+          {
+            "index": 22,
+            "time": 3
+          },
+          {
+            "index": 23,
+            "time": 3
+          },
+          {
+            "index": 24,
+            "time": 3
+          },
+          {
+            "index": 25,
+            "time": 3
+          },
+          {
+            "index": 26,
+            "time": 3
+          },
+          {
+            "index": 27,
+            "time": 3
+          },
+          {
+            "index": 28,
+            "time": 3
+          },
+          {
+            "index": 29,
+            "time": 3
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:teal", 0, 0, 160, 1920]
+    ]
+  },
+  "gui/tooltip/frame/cut_glass_boot/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:red", 0, 2, 5, 3]
+    ]
+  },
+  "gui/tooltip/frame/experience_disperser/frame": {
+    "w": 160,
+    "h": 1344,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 2
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 2
+          },
+          {
+            "index": 16,
+            "time": 2
+          },
+          {
+            "index": 17,
+            "time": 2
+          },
+          {
+            "index": 18,
+            "time": 2
+          },
+          {
+            "index": 19,
+            "time": 2
+          },
+          {
+            "index": 20,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:pink", 0, 0, 160, 1344]
+    ]
+  },
+  "gui/tooltip/frame/experience_disperser/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:teal", 1, 1, 3, 3]
+    ]
+  },
+  "gui/tooltip/frame/ghostly_mantle/frame": {
+    "w": 160,
+    "h": 3456,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 2
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 2
+          },
+          {
+            "index": 16,
+            "time": 2
+          },
+          {
+            "index": 17,
+            "time": 2
+          },
+          {
+            "index": 18,
+            "time": 2
+          },
+          {
+            "index": 19,
+            "time": 2
+          },
+          {
+            "index": 20,
+            "time": 2
+          },
+          {
+            "index": 21,
+            "time": 2
+          },
+          {
+            "index": 22,
+            "time": 2
+          },
+          {
+            "index": 23,
+            "time": 2
+          },
+          {
+            "index": 24,
+            "time": 2
+          },
+          {
+            "index": 25,
+            "time": 2
+          },
+          {
+            "index": 26,
+            "time": 2
+          },
+          {
+            "index": 27,
+            "time": 2
+          },
+          {
+            "index": 28,
+            "time": 2
+          },
+          {
+            "index": 29,
+            "time": 2
+          },
+          {
+            "index": 30,
+            "time": 2
+          },
+          {
+            "index": 31,
+            "time": 2
+          },
+          {
+            "index": 32,
+            "time": 2
+          },
+          {
+            "index": 33,
+            "time": 2
+          },
+          {
+            "index": 34,
+            "time": 2
+          },
+          {
+            "index": 35,
+            "time": 2
+          },
+          {
+            "index": 36,
+            "time": 2
+          },
+          {
+            "index": 37,
+            "time": 2
+          },
+          {
+            "index": 38,
+            "time": 2
+          },
+          {
+            "index": 39,
+            "time": 2
+          },
+          {
+            "index": 40,
+            "time": 2
+          },
+          {
+            "index": 41,
+            "time": 2
+          },
+          {
+            "index": 42,
+            "time": 2
+          },
+          {
+            "index": 43,
+            "time": 2
+          },
+          {
+            "index": 44,
+            "time": 2
+          },
+          {
+            "index": 45,
+            "time": 2
+          },
+          {
+            "index": 46,
+            "time": 2
+          },
+          {
+            "index": 47,
+            "time": 2
+          },
+          {
+            "index": 48,
+            "time": 2
+          },
+          {
+            "index": 49,
+            "time": 2
+          },
+          {
+            "index": 50,
+            "time": 2
+          },
+          {
+            "index": 51,
+            "time": 2
+          },
+          {
+            "index": 52,
+            "time": 2
+          },
+          {
+            "index": 53,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:purple", 0, 0, 160, 3456]
+    ]
+  },
+  "gui/tooltip/frame/ghostly_mantle/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:red", 0, 0, 5, 5]
+    ]
+  },
+  "gui/tooltip/frame/glitchy_mantle/frame": {
+    "w": 160,
+    "h": 1792,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 40
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 2
+          },
+          {
+            "index": 16,
+            "time": 2
+          },
+          {
+            "index": 17,
+            "time": 2
+          },
+          {
+            "index": 18,
+            "time": 2
+          },
+          {
+            "index": 19,
+            "time": 2
+          },
+          {
+            "index": 20,
+            "time": 2
+          },
+          {
+            "index": 21,
+            "time": 2
+          },
+          {
+            "index": 22,
+            "time": 2
+          },
+          {
+            "index": 23,
+            "time": 2
+          },
+          {
+            "index": 24,
+            "time": 2
+          },
+          {
+            "index": 25,
+            "time": 60
+          },
+          {
+            "index": 26,
+            "time": 2
+          },
+          {
+            "index": 27,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:off", 0, 0, 160, 1792]
+    ]
+  },
+  "gui/tooltip/frame/glitchy_mantle/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:orange", 0, 2, 4, 1]
+    ]
+  },
+  "gui/tooltip/frame/hunting_belt/frame": {
+    "w": 160,
+    "h": 1408,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 30
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 2
+          },
+          {
+            "index": 16,
+            "time": 2
+          },
+          {
+            "index": 17,
+            "time": 2
+          },
+          {
+            "index": 18,
+            "time": 2
+          },
+          {
+            "index": 19,
+            "time": 2
+          },
+          {
+            "index": 20,
+            "time": 2
+          },
+          {
+            "index": 21,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:red", 0, 0, 160, 1408]
+    ]
+  },
+  "gui/tooltip/frame/hunting_belt/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:red", 0, 0, 5, 5]
+    ]
+  },
+  "gui/tooltip/frame/jellyfish_necklace/frame": {
+    "w": 160,
+    "h": 1984,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 2
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 2
+          },
+          {
+            "index": 16,
+            "time": 2
+          },
+          {
+            "index": 17,
+            "time": 2
+          },
+          {
+            "index": 18,
+            "time": 2
+          },
+          {
+            "index": 19,
+            "time": 2
+          },
+          {
+            "index": 20,
+            "time": 2
+          },
+          {
+            "index": 21,
+            "time": 2
+          },
+          {
+            "index": 22,
+            "time": 2
+          },
+          {
+            "index": 23,
+            "time": 2
+          },
+          {
+            "index": 24,
+            "time": 2
+          },
+          {
+            "index": 25,
+            "time": 2
+          },
+          {
+            "index": 26,
+            "time": 2
+          },
+          {
+            "index": 27,
+            "time": 2
+          },
+          {
+            "index": 28,
+            "time": 2
+          },
+          {
+            "index": 29,
+            "time": 2
+          },
+          {
+            "index": 30,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:blue", 0, 0, 160, 1984]
+    ]
+  },
+  "gui/tooltip/frame/jellyfish_necklace/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:purple", 0, 0, 5, 5]
+    ]
+  },
+  "gui/tooltip/frame/kinetic_belt/frame": {
+    "w": 160,
+    "h": 2304,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 2
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 2
+          },
+          {
+            "index": 16,
+            "time": 2
+          },
+          {
+            "index": 17,
+            "time": 2
+          },
+          {
+            "index": 18,
+            "time": 2
+          },
+          {
+            "index": 19,
+            "time": 2
+          },
+          {
+            "index": 20,
+            "time": 2
+          },
+          {
+            "index": 21,
+            "time": 2
+          },
+          {
+            "index": 22,
+            "time": 2
+          },
+          {
+            "index": 23,
+            "time": 2
+          },
+          {
+            "index": 24,
+            "time": 2
+          },
+          {
+            "index": 25,
+            "time": 2
+          },
+          {
+            "index": 26,
+            "time": 2
+          },
+          {
+            "index": 27,
+            "time": 2
+          },
+          {
+            "index": 28,
+            "time": 2
+          },
+          {
+            "index": 29,
+            "time": 2
+          },
+          {
+            "index": 30,
+            "time": 2
+          },
+          {
+            "index": 31,
+            "time": 2
+          },
+          {
+            "index": 32,
+            "time": 2
+          },
+          {
+            "index": 33,
+            "time": 2
+          },
+          {
+            "index": 34,
+            "time": 2
+          },
+          {
+            "index": 35,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:red", 0, 0, 160, 2304]
+    ]
+  },
+  "gui/tooltip/frame/kinetic_belt/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:pink", 0, 0, 5, 5]
+    ]
+  },
+  "gui/tooltip/frame/leafy_mantle/frame": {
+    "w": 160,
+    "h": 1344,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 2
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 2
+          },
+          {
+            "index": 16,
+            "time": 2
+          },
+          {
+            "index": 17,
+            "time": 2
+          },
+          {
+            "index": 18,
+            "time": 2
+          },
+          {
+            "index": 19,
+            "time": 2
+          },
+          {
+            "index": 20,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:green", 0, 0, 160, 1344]
+    ]
+  },
+  "gui/tooltip/frame/leafy_mantle/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:purple", 0, 0, 5, 5]
+    ]
+  },
+  "gui/tooltip/frame/midnight_mantle/frame": {
+    "w": 160,
+    "h": 2304,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 2
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 2
+          },
+          {
+            "index": 16,
+            "time": 2
+          },
+          {
+            "index": 17,
+            "time": 2
+          },
+          {
+            "index": 18,
+            "time": 2
+          },
+          {
+            "index": 19,
+            "time": 2
+          },
+          {
+            "index": 20,
+            "time": 2
+          },
+          {
+            "index": 21,
+            "time": 2
+          },
+          {
+            "index": 22,
+            "time": 2
+          },
+          {
+            "index": 23,
+            "time": 2
+          },
+          {
+            "index": 24,
+            "time": 2
+          },
+          {
+            "index": 25,
+            "time": 2
+          },
+          {
+            "index": 26,
+            "time": 2
+          },
+          {
+            "index": 27,
+            "time": 2
+          },
+          {
+            "index": 28,
+            "time": 2
+          },
+          {
+            "index": 29,
+            "time": 2
+          },
+          {
+            "index": 30,
+            "time": 2
+          },
+          {
+            "index": 31,
+            "time": 2
+          },
+          {
+            "index": 32,
+            "time": 2
+          },
+          {
+            "index": 33,
+            "time": 2
+          },
+          {
+            "index": 34,
+            "time": 2
+          },
+          {
+            "index": 35,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:purple", 0, 0, 160, 2304]
+    ]
+  },
+  "gui/tooltip/frame/midnight_mantle/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:purple", 0, 0, 5, 5]
+    ]
+  },
+  "gui/tooltip/frame/piglin_mask/frame": {
+    "w": 160,
+    "h": 2048,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 2
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 2
+          },
+          {
+            "index": 16,
+            "time": 2
+          },
+          {
+            "index": 17,
+            "time": 2
+          },
+          {
+            "index": 18,
+            "time": 2
+          },
+          {
+            "index": 19,
+            "time": 2
+          },
+          {
+            "index": 20,
+            "time": 2
+          },
+          {
+            "index": 21,
+            "time": 2
+          },
+          {
+            "index": 22,
+            "time": 2
+          },
+          {
+            "index": 23,
+            "time": 2
+          },
+          {
+            "index": 24,
+            "time": 2
+          },
+          {
+            "index": 25,
+            "time": 2
+          },
+          {
+            "index": 26,
+            "time": 2
+          },
+          {
+            "index": 27,
+            "time": 2
+          },
+          {
+            "index": 28,
+            "time": 2
+          },
+          {
+            "index": 29,
+            "time": 2
+          },
+          {
+            "index": 30,
+            "time": 2
+          },
+          {
+            "index": 31,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:red", 0, 0, 160, 2048]
+    ]
+  },
+  "gui/tooltip/frame/piglin_mask/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:orange", 1, 1, 3, 4]
+    ]
+  },
+  "gui/tooltip/frame/reflective_necklace/frame": {
+    "w": 160,
+    "h": 1088,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 30
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 2
+          },
+          {
+            "index": 16,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:blue", 0, 0, 160, 1088]
+    ]
+  },
+  "gui/tooltip/frame/reflective_necklace/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:blue", 0, 0, 5, 5]
+    ]
+  },
+  "gui/tooltip/frame/rider_flute/frame": {
+    "w": 160,
+    "h": 448,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 2
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:orange", 0, 0, 160, 448]
+    ]
+  },
+  "gui/tooltip/frame/rider_flute/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:blue", 0, 0, 5, 5]
+    ]
+  },
+  "gui/tooltip/frame/ring_of_the_seven_deadly_sins/frame": {
+    "w": 160,
+    "h": 1920,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 30
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 30
+          },
+          {
+            "index": 16,
+            "time": 2
+          },
+          {
+            "index": 17,
+            "time": 2
+          },
+          {
+            "index": 18,
+            "time": 2
+          },
+          {
+            "index": 19,
+            "time": 2
+          },
+          {
+            "index": 20,
+            "time": 2
+          },
+          {
+            "index": 21,
+            "time": 2
+          },
+          {
+            "index": 22,
+            "time": 2
+          },
+          {
+            "index": 23,
+            "time": 2
+          },
+          {
+            "index": 24,
+            "time": 2
+          },
+          {
+            "index": 25,
+            "time": 2
+          },
+          {
+            "index": 26,
+            "time": 2
+          },
+          {
+            "index": 27,
+            "time": 2
+          },
+          {
+            "index": 28,
+            "time": 2
+          },
+          {
+            "index": 29,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:red", 0, 0, 160, 1920]
+    ]
+  },
+  "gui/tooltip/frame/ring_of_the_seven_deadly_sins/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:red", 0, 0, 5, 5]
+    ]
+  },
+  "gui/tooltip/frame/roller_skate/frame": {
+    "w": 160,
+    "h": 2048,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 2
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 2
+          },
+          {
+            "index": 16,
+            "time": 2
+          },
+          {
+            "index": 17,
+            "time": 2
+          },
+          {
+            "index": 18,
+            "time": 2
+          },
+          {
+            "index": 19,
+            "time": 2
+          },
+          {
+            "index": 20,
+            "time": 2
+          },
+          {
+            "index": 21,
+            "time": 2
+          },
+          {
+            "index": 22,
+            "time": 2
+          },
+          {
+            "index": 23,
+            "time": 2
+          },
+          {
+            "index": 24,
+            "time": 2
+          },
+          {
+            "index": 25,
+            "time": 2
+          },
+          {
+            "index": 26,
+            "time": 2
+          },
+          {
+            "index": 27,
+            "time": 2
+          },
+          {
+            "index": 28,
+            "time": 2
+          },
+          {
+            "index": 29,
+            "time": 2
+          },
+          {
+            "index": 30,
+            "time": 2
+          },
+          {
+            "index": 31,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:red", 0, 0, 160, 2048]
+    ]
+  },
+  "gui/tooltip/frame/roller_skate/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:green", 0, 0, 5, 5]
+    ]
+  },
+  "gui/tooltip/frame/shield_of_retaliation/frame": {
+    "w": 160,
+    "h": 1408,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 2
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 2
+          },
+          {
+            "index": 16,
+            "time": 2
+          },
+          {
+            "index": 17,
+            "time": 2
+          },
+          {
+            "index": 18,
+            "time": 2
+          },
+          {
+            "index": 19,
+            "time": 2
+          },
+          {
+            "index": 20,
+            "time": 2
+          },
+          {
+            "index": 21,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:pink", 0, 0, 160, 1408]
+    ]
+  },
+  "gui/tooltip/frame/shield_of_retaliation/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:red", 0, 0, 5, 5]
+    ]
+  },
+  "gui/tooltip/frame/sphere_of_self_sacrifice/frame": {
+    "w": 160,
+    "h": 1280,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 2
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 2
+          },
+          {
+            "index": 16,
+            "time": 2
+          },
+          {
+            "index": 17,
+            "time": 2
+          },
+          {
+            "index": 18,
+            "time": 2
+          },
+          {
+            "index": 19,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:purple", 0, 0, 160, 1280]
+    ]
+  },
+  "gui/tooltip/frame/sphere_of_self_sacrifice/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:red", 0, 0, 5, 5]
+    ]
+  },
+  "gui/tooltip/frame/springy_boot/frame": {
+    "w": 160,
+    "h": 2688,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frames": [
+          {
+            "index": 0,
+            "time": 2
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 8,
+            "time": 2
+          },
+          {
+            "index": 9,
+            "time": 2
+          },
+          {
+            "index": 10,
+            "time": 2
+          },
+          {
+            "index": 11,
+            "time": 2
+          },
+          {
+            "index": 12,
+            "time": 2
+          },
+          {
+            "index": 13,
+            "time": 2
+          },
+          {
+            "index": 14,
+            "time": 2
+          },
+          {
+            "index": 15,
+            "time": 2
+          },
+          {
+            "index": 16,
+            "time": 2
+          },
+          {
+            "index": 17,
+            "time": 2
+          },
+          {
+            "index": 18,
+            "time": 2
+          },
+          {
+            "index": 19,
+            "time": 2
+          },
+          {
+            "index": 20,
+            "time": 2
+          },
+          {
+            "index": 21,
+            "time": 2
+          },
+          {
+            "index": 22,
+            "time": 2
+          },
+          {
+            "index": 23,
+            "time": 2
+          },
+          {
+            "index": 24,
+            "time": 2
+          },
+          {
+            "index": 25,
+            "time": 2
+          },
+          {
+            "index": 26,
+            "time": 2
+          },
+          {
+            "index": 27,
+            "time": 2
+          },
+          {
+            "index": 28,
+            "time": 2
+          },
+          {
+            "index": 29,
+            "time": 2
+          },
+          {
+            "index": 30,
+            "time": 2
+          },
+          {
+            "index": 31,
+            "time": 2
+          },
+          {
+            "index": 32,
+            "time": 2
+          },
+          {
+            "index": 33,
+            "time": 2
+          },
+          {
+            "index": 34,
+            "time": 2
+          },
+          {
+            "index": 35,
+            "time": 2
+          },
+          {
+            "index": 36,
+            "time": 2
+          },
+          {
+            "index": 37,
+            "time": 2
+          },
+          {
+            "index": 38,
+            "time": 2
+          },
+          {
+            "index": 39,
+            "time": 2
+          },
+          {
+            "index": 40,
+            "time": 2
+          },
+          {
+            "index": 41,
+            "time": 2
+          }
+        ],
+        "width": 320,
+        "height": 128
+      }
+    },
+    "parts": [
+      ["trim:lime", 0, 0, 160, 2688]
+    ]
+  },
+  "gui/tooltip/frame/springy_boot/star": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["spark:red", 0, 0, 5, 5]
+    ]
+  }
+}

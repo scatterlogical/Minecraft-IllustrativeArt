@@ -1,0 +1,25 @@
+{
+  "gui/advancement": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tile:teal", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/banner": {
+    "w": 162,
+    "h": 270,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frametime": 6,
+        "height": 36,
+        "width": 324
+      }
+    },
+    "parts": [
+      ["banner:blue", 0, 0, 162, 270]
+    ]
+  }
+}

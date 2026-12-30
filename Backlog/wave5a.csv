@@ -373,8 +373,8 @@ ars_elemental,0.7.10.4,entity/slime/slime_water,illustrated,
 ars_elemental,0.7.10.4,entity/spike,illustrated,
 ars_elemental,0.7.10.4,entity/vhex,illustrated,
 ars_elemental,0.7.10.4,entity/water_mage,illustrated,
-ars_elemental,0.7.10.4,gui/curio_bag,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,gui/curio_bag_2,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,gui/curio_bag,illustrated,
+ars_elemental,0.7.10.4,gui/curio_bag_2,illustrated,
 ars_elemental,0.7.10.4,item/_glyph_template_augment,review,Needs dedicated drawing or model verification
 ars_elemental,0.7.10.4,item/_glyph_template_component,review,Needs dedicated drawing or model verification
 ars_elemental,0.7.10.4,item/_glyph_template_form,review,Needs dedicated drawing or model verification
@@ -542,82 +542,82 @@ ars_nouveau,5.13.3,entity/starbuncle_racoon,illustrated,
 ars_nouveau,5.13.3,entity/xacris,illustrated,
 ars_nouveau,5.13.3,entity/zieg,illustrated,
 ars_nouveau,5.13.3,entity/zombie_villager/profession/shady_wizard,illustrated,
-ars_nouveau,5.13.3,gui/bookwyrm_storage_tabs,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/clear_paper,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/collapse,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/collapsed_marker,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/black_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/blue_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/brown_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/cyan_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/default_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/gray_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/green_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/light_blue_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/lime_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/magenta_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/orange_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/pink_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/purple_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/rainbow_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/red_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/white_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_icons/yellow_color_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_wheel,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/color_wheel_bookmark,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/doc_info,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/doc_search_bar,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/doc_spellcrafting_icon_augment,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/doc_spellcrafting_icon_effect,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/doc_spellcrafting_icon_filter,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/doc_spellcrafting_icon_form,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/doc_spellstyle_preview_color,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/doc_spellstyle_rainbow,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_button_settings_off,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_button_settings_on,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_chapter_header,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_detail_arrow_down,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_detail_arrow_left,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_icon_anima,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_icon_help,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_icon_not_applicable,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_icon_settings_dynamiclights,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_icon_settings_lily,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_icon_settings_nook,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_icon_settings_radialmenu,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_icon_shapeless_recipe,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_spellcrafting_icon_contingency,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_spellcrafting_icon_subform,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_spellstyle_button_down,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_spellstyle_button_down_hover,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_spellstyle_button_test,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_spellstyle_button_up,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/doc_spellstyle_button_up_hover,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/favorite_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/documentation/favorite_icon_hover,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/entries/arcanist_thread_diagram,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/entries/battlemage_diagram,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/entries/item_frame_enchanting_apparatus,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/entries/item_frame_imbuement_chamber,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/entries/sorcerer_diagram,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/expand,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/expanded_marker,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/manabar_gui_grayscale,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/schools/necromancy_tooltip,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/settings_summon_nook,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/settings_unsummon_nook,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/slider_gilding,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/sort_tabs,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/sound_bar,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/sound_bar_knob,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/sound_slider_gilding,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/sounds_tab,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/starbuncle_plush,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/storage_tab2,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/storage_tab2_selected,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/summon_circle_bookmark,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/test_icon,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,gui/worn_book_bookmark,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/bookwyrm_storage_tabs,illustrated,
+ars_nouveau,5.13.3,gui/clear_paper,illustrated,
+ars_nouveau,5.13.3,gui/collapse,illustrated,
+ars_nouveau,5.13.3,gui/collapsed_marker,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/black_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/blue_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/brown_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/cyan_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/default_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/gray_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/green_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/light_blue_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/lime_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/magenta_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/orange_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/pink_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/purple_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/rainbow_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/red_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/white_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_icons/yellow_color_icon,illustrated,
+ars_nouveau,5.13.3,gui/color_wheel,illustrated,
+ars_nouveau,5.13.3,gui/color_wheel_bookmark,illustrated,
+ars_nouveau,5.13.3,gui/doc_info,illustrated,
+ars_nouveau,5.13.3,gui/doc_search_bar,illustrated,
+ars_nouveau,5.13.3,gui/doc_spellcrafting_icon_augment,illustrated,
+ars_nouveau,5.13.3,gui/doc_spellcrafting_icon_effect,illustrated,
+ars_nouveau,5.13.3,gui/doc_spellcrafting_icon_filter,illustrated,
+ars_nouveau,5.13.3,gui/doc_spellcrafting_icon_form,illustrated,
+ars_nouveau,5.13.3,gui/doc_spellstyle_preview_color,illustrated,
+ars_nouveau,5.13.3,gui/doc_spellstyle_rainbow,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_button_settings_off,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_button_settings_on,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_chapter_header,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_detail_arrow_down,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_detail_arrow_left,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_icon_anima,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_icon_help,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_icon_not_applicable,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_icon_settings_dynamiclights,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_icon_settings_lily,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_icon_settings_nook,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_icon_settings_radialmenu,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_icon_shapeless_recipe,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_spellcrafting_icon_contingency,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_spellcrafting_icon_subform,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_spellstyle_button_down,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_spellstyle_button_down_hover,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_spellstyle_button_test,native,transparent_placeholder
+ars_nouveau,5.13.3,gui/documentation/doc_spellstyle_button_up,illustrated,
+ars_nouveau,5.13.3,gui/documentation/doc_spellstyle_button_up_hover,illustrated,
+ars_nouveau,5.13.3,gui/documentation/favorite_icon,illustrated,
+ars_nouveau,5.13.3,gui/documentation/favorite_icon_hover,illustrated,
+ars_nouveau,5.13.3,gui/entries/arcanist_thread_diagram,illustrated,
+ars_nouveau,5.13.3,gui/entries/battlemage_diagram,illustrated,
+ars_nouveau,5.13.3,gui/entries/item_frame_enchanting_apparatus,illustrated,
+ars_nouveau,5.13.3,gui/entries/item_frame_imbuement_chamber,illustrated,
+ars_nouveau,5.13.3,gui/entries/sorcerer_diagram,illustrated,
+ars_nouveau,5.13.3,gui/expand,illustrated,
+ars_nouveau,5.13.3,gui/expanded_marker,illustrated,
+ars_nouveau,5.13.3,gui/manabar_gui_grayscale,illustrated,
+ars_nouveau,5.13.3,gui/schools/necromancy_tooltip,illustrated,
+ars_nouveau,5.13.3,gui/settings_summon_nook,illustrated,
+ars_nouveau,5.13.3,gui/settings_unsummon_nook,illustrated,
+ars_nouveau,5.13.3,gui/slider_gilding,illustrated,
+ars_nouveau,5.13.3,gui/sort_tabs,illustrated,
+ars_nouveau,5.13.3,gui/sound_bar,illustrated,
+ars_nouveau,5.13.3,gui/sound_bar_knob,illustrated,
+ars_nouveau,5.13.3,gui/sound_slider_gilding,illustrated,
+ars_nouveau,5.13.3,gui/sounds_tab,illustrated,
+ars_nouveau,5.13.3,gui/starbuncle_plush,illustrated,
+ars_nouveau,5.13.3,gui/storage_tab2,illustrated,
+ars_nouveau,5.13.3,gui/storage_tab2_selected,illustrated,
+ars_nouveau,5.13.3,gui/summon_circle_bookmark,illustrated,
+ars_nouveau,5.13.3,gui/test_icon,illustrated,
+ars_nouveau,5.13.3,gui/worn_book_bookmark,illustrated,
 ars_nouveau,5.13.3,item/_glyph_template_component,review,Needs dedicated drawing or model verification
 ars_nouveau,5.13.3,item/aerial,illustrated,
 ars_nouveau,5.13.3,item/aquatic_f,illustrated,
@@ -835,8 +835,8 @@ ars_technica,2.7.6,entity/whirl_blast,illustrated,
 ars_technica,2.7.6,entity/whirl_haunt,illustrated,
 ars_technica,2.7.6,entity/whirl_smoke,illustrated,
 ars_technica,2.7.6,entity/whirl_wash,illustrated,
-ars_technica,2.7.6,gui/abstract/composite_effect,review,Needs dedicated drawing or model verification
-ars_technica,2.7.6,gui/source_motor_screen,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,gui/abstract/composite_effect,illustrated,
+ars_technica,2.7.6,gui/source_motor_screen,illustrated,
 ars_technica,2.7.6,item/_glyph_template_augment,review,Needs dedicated drawing or model verification
 ars_technica,2.7.6,item/_glyph_template_component,review,Needs dedicated drawing or model verification
 ars_technica,2.7.6,item/_glyph_template_form,review,Needs dedicated drawing or model verification

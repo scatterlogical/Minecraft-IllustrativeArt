@@ -1,0 +1,24 @@
+{
+  "gui/control_box_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:steel", 12, 0, 224, 206],
+      ["strip:gold", 15, 213, 12, 12],
+      ["strip:steel", 28, 213, 12, 12],
+      ["strip:steel", 41, 213, 12, 12],
+      ["strip:steel", 54, 213, 12, 12],
+      ["spark:off", 78, 215, 3, 6],
+      ["spark:off", 84, 215, 3, 6],
+      ["spark:dark", 90, 215, 7, 7],
+      ["spark:red", 103, 215, 6, 6],
+      ["spark:blue", 115, 215, 6, 6],
+      ["spark:gold", 127, 215, 6, 6],
+      ["spark:green", 139, 215, 6, 6],
+      ["spark:blue", 151, 215, 6, 6],
+      ["spark:off", 163, 215, 6, 6],
+      ["slots", 27, 182, 162, 18]
+    ]
+  }
+}

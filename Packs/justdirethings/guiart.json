@@ -1,0 +1,1046 @@
+{
+  "gui/blockbreakert1": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["spark:off", 0, 168, 20, 11],
+      ["slots", 79, 34, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/buttons/active": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["stud:green", 3, 3, 10, 10]
+    ]
+  },
+  "gui/buttons/add": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!plus:green", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/airburst": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!cloud", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/allowlistfalse": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+cross", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/allowlisttrue": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+check", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/area": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!maximize:green", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/blank": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["slate", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/blankbutton": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["slate", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/cauterizewounds": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!heart:red", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/click-hold": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!mouse+priority", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/click-left": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!mouse:left", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/click-right": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!mouse:right", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/click-sneak": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!mouse+down", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/deathprotection": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!shield+charm", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/debuffremover": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!apple:gold", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/decoy": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!face", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/direction-down": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!south", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/direction-east": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!east", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/direction-none": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!cross:red", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/direction-north": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!north", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/direction-south": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!southward", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/direction-up": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!upward", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/direction-west": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!west", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/dropteleport": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!orb:teal", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/earthquake": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!quake", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/eclipsegate": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!orb:purple", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/elytra": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!wings", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/entity-all": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!choice_list", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/entity-none": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!cross:red", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/epicarrow": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!dart:orange", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/equals": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!equal", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/extinguish": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!spray", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/filter-air": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!frame", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/filter-block": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/filter-item": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!carrot", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/flight": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!feather", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/glowing": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!sun", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/greaterthan": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!right", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/groundstomp": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!quake+down", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/hammer3": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!hammer", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/hammer5": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!hammer:teal", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/hammer7": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!hammer:dark", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/homing": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!target:red", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/ignore": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!cross:red", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/inactive": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["stud:red", 3, 3, 10, 10]
+    ]
+  },
+  "gui/buttons/instabreak": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!hammer:gold", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/inv-armor": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!chest:teal", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/inv-normal": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!frame", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/inv-offhand": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!shield:brown", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/invulnerability": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!shield", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/item": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!carrot", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/jumpboost": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!up:blue", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/lavaimmunity": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!shield+fire", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/lavarepair": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!fire", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/lawnmower": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!grass", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/leafbreaker": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!ingredient", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/lessthan": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!left", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/lingering": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!test_tube:green", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/matchnbttrue": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!tag", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/mindfog": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!brain", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/mobscanner": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!face:green", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/negatefalldamage": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!feather", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/nightvision": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!eye", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/noai": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!frown", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/notreequireequipped": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!frame", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/oreminer": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!pick:teal", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/orescanner": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!gem:gold", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/orexray": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!gem:blue", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/passivemob": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!pig", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/passivemob-adult": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!bird", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/passivemob-child": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!bird+minus", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/phase": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!face:gold", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/player": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!person", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/polymorph_random": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!pig+bird", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/polymorph_target": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!pig+target", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/positionswap": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!shuffle", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/potionarrow": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!dart:green", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/pullfluids": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!fluid+down", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/pullitems": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+down", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/pushfluids": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!fluid+up", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/redstonehigh": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!torch:red", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/redstoneignore": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!cross:red", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/redstonelow": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!torch:off", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/redstonepulse": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!pulse:red", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/remove": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!minus:red", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/requireequipped": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!chest:teal", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/runspeed": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!feet+right", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/senditems": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+up", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/showfakeplayer": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!face", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/skysweeper": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!move+box", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/smelter": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!fire", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/smoker": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!fire+broadcast", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/splash": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!test_tube:green", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/stepheight": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!up+feet", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/stupefy": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!face+question", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/swapitems": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+shuffle", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/swimspeed": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!fluid+right", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/target-both": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+pig", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/timeprotection": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!gem:green", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/treefeller": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!hammer:teal", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/voidshift": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!orb:teal", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/walkspeed": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!feet", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/waterbreathing": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!bubbles", 1, 1, 14, 14]
+    ]
+  },
+  "gui/fluidbar": {
+    "w": 36,
+    "h": 72,
+    "scale": 2,
+    "parts": [
+      ["tank", 0, 0, 36, 72]
+    ]
+  },
+  "gui/fuelcanister": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["spark:off", 0, 168, 20, 11],
+      ["slots", 79, 34, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/itemcollector": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["spark:off", 0, 168, 20, 11],
+      ["slots", 7, 62, 162, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/justinv": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 91],
+      ["spark:off", 0, 168, 20, 11],
+      ["slots", 7, 8, 162, 54],
+      ["slots", 7, 66, 162, 18]
+    ]
+  },
+  "gui/justslot": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["well", 0, 0, 18, 18],
+      ["!pick", 18, 0, 18, 18],
+      ["!box", 36, 0, 18, 18],
+      ["!hand", 54, 0, 18, 18],
+      ["fire:off", 0, 18, 18, 18],
+      ["fire", 18, 18, 18, 18]
+    ]
+  },
+  "gui/overlay/cauterizewounds": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["heart:red", 0, 1, 9, 8]
+    ]
+  },
+  "gui/overlay/deathprotection": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["shield:gold", 0, 0, 9, 9]
+    ]
+  },
+  "gui/overlay/debuffremover": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["spray:blue", 0, 0, 9, 9]
+    ]
+  },
+  "gui/overlay/decoy": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["face", 1, 1, 7, 7]
+    ]
+  },
+  "gui/overlay/earthquake": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["quake", 0, 0, 9, 9]
+    ]
+  },
+  "gui/overlay/epicarrow": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["shuffle", 1, 1, 8, 8]
+    ]
+  },
+  "gui/overlay/extinguish": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["spray:red", 0, 0, 9, 9]
+    ]
+  },
+  "gui/overlay/groundstomp": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["frown", 0, 1, 9, 7]
+    ]
+  },
+  "gui/overlay/invulnerability": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["shield", 0, 0, 9, 9]
+    ]
+  },
+  "gui/overlay/noai": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["face:gold", 0, 0, 9, 9]
+    ]
+  },
+  "gui/overlay/stupefy": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["face:blue", 0, 0, 9, 9]
+    ]
+  },
+  "gui/paradoxbar": {
+    "w": 34,
+    "h": 72,
+    "scale": 2,
+    "parts": [
+      ["dual:steel", 0, 0, 34, 72]
+    ]
+  },
+  "gui/pocketgenerator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 192, 166],
+      ["meter:red", 173, 4, 15, 158],
+      ["meter:dark", 7, 7, 18, 72],
+      ["bar", 81, 18, 3, 13],
+      ["bar", 86, 20, 3, 11],
+      ["spark:off", 0, 168, 20, 11],
+      ["slots", 175, 14, 18, 54],
+      ["slots", 79, 34, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/powerbar": {
+    "w": 34,
+    "h": 72,
+    "scale": 2,
+    "parts": [
+      ["dual:red", 0, 0, 34, 72]
+    ]
+  },
+  "gui/settings": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["spark:off", 0, 168, 20, 11],
+      ["slots", 43, 65, 90, 72],
+      ["slots", 7, 83, 36, 54],
+      ["slots", 133, 83, 36, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/sprites/background": {
+    "w": 236,
+    "h": 34,
+    "scale": 2,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 236,
+          "height": 34,
+          "border": 8
+        }
+      }
+    },
+    "parts": [
+      ["panel", 0, 0, 236, 34]
+    ]
+  }
+}

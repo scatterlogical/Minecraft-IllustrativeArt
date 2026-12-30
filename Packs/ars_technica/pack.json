@@ -3,8 +3,6 @@
   "version": "2.7.6",
   "native": {},
   "review": {
-    "gui/abstract/composite_effect": "Needs dedicated drawing or model verification",
-    "gui/source_motor_screen": "Needs dedicated drawing or model verification",
     "item/glyph_fuse": "Check aspect and frame timing",
     "item/glyph_obliterate": "Check aspect and frame timing",
     "item/glyph_pack": "Check aspect and frame timing",

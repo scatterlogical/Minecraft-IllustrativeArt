@@ -62,7 +62,7 @@ artifacts,13.2.5,entity/wearable/warp_drive/warp_drive_overlay3,illustrated,
 artifacts,13.2.5,entity/wearable/whoopee_cushion,illustrated,
 artifacts,13.2.5,entity/wearable/withered_bracelet/withered_bracelet_slim,illustrated,
 artifacts,13.2.5,entity/wearable/withered_bracelet/withered_bracelet_wide,illustrated,
-artifacts,13.2.5,gui/icons,review,Needs dedicated drawing or model verification
+artifacts,13.2.5,gui/icons,illustrated,
 artifacts,13.2.5,item/anglers_hat,illustrated,
 artifacts,13.2.5,item/antidote_vessel,illustrated,
 artifacts,13.2.5,item/aqua_dashers,illustrated,
@@ -259,220 +259,220 @@ relics,0.12.11,entities/reflective_orb_flawless,illustrated,
 relics,0.12.11,entities/shadow_glaive,illustrated,
 relics,0.12.11,entities/solid_snowball,illustrated,
 relics,0.12.11,entities/spore,illustrated,
-relics,0.12.11,gui/description/ability/ability_mode_arrow_left,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/ability_mode_arrow_right,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/ability_mode_arrow_selection,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/ability_mode_list,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/ability_mode_point,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/ability_mode_selection,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/action_button_outline,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/chains_active_0,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/chains_active_1,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/chains_active_2,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/chains_active_3,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/chains_active_4,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/chains_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/icons/lock_active_0,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/icons/lock_active_1,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/icons/lock_active_2,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/icons/lock_active_3,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/icons/lock_active_4,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/icons/lock_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/icons/research,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/icons/upgrade,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/page_arrow_down,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/page_arrow_up,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/page_counter,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/reroll_button_active,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/reroll_button_active_quick,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/reroll_button_active_warning,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/reroll_button_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/research,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/research_selection,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/reset_button_active,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/reset_button_active_quick,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/reset_button_active_warning,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/reset_button_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/reset_button_quick,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/reset_button_warning,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/small_card_filler,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/small_card_frame_active,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/small_card_frame_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/small_card_frame_level_slug_active,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/small_card_frame_level_slug_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/small_card_frame_progress_slug_active,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/small_card_frame_progress_slug_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/small_card_frame_quality_slug_active,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/small_card_frame_quality_slug_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/small_card_frame_selection,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/small_card_lock_background,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/small_card_research_background,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/upgrade_button_active,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/upgrade_button_active_quick,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/upgrade_button_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/ability/upgrade_button_warning,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/background,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/backgrounds/blue,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/backgrounds/cyan,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/backgrounds/green,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/backgrounds/light_blue,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/backgrounds/magenta,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/backgrounds/orange,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/backgrounds/purple,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/backgrounds/red,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/backgrounds/yellow,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/big_card_frame_active,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/big_card_frame_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/big_card_frame_level_slug_active,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/big_card_frame_level_slug_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/big_card_frame_outline,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/big_card_frame_outline_with_modes,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/big_star_active,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/big_star_hole,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/big_star_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bookmarks/ability,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bookmarks/ability_description,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bookmarks/ability_experience,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bookmarks/ability_statistic,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bookmarks/options,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bookmarks/page,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bookmarks/page_outline,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bookmarks/relic,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bookmarks/relic_description,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bookmarks/relic_options,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bookmarks/relic_statistic,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bookmarks/synergy,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bookmarks/synergy_description,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bookmarks/tab,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bookmarks/tab_outline,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bottom_background,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/bottom_scroll_bar,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/discord,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/discord_outline,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/documentation,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/documentation_outline,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/fix,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/icons/leveling_point,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/icons/player_experience,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/icons/progress,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/icons/rank,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/logo,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/options,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/options_outline,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/particles/pixel,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/plate_background,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/plate_outline,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/plate_player_experience_background,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/plate_player_experience_filler,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/rank_modifier_switch_knot_off,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/rank_modifier_switch_knot_on,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/rank_modifier_switch_outline,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/rank_modifier_switch_slider_off,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/rank_modifier_switch_slider_on,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/scroll_bar_slider,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/scroll_bar_slider_selection,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/small_star_active,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/small_star_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/tooltip,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/top_background,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/top_background_delimiter,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/general/top_scroll_bar,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/icons/arrow_quiver/arrow,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/icons/arrow_quiver/target,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/icons/chorus_totem/past,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/icons/completed,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/icons/cowboy_hat/overlord,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/icons/elytra_booster/elytra,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/icons/elytra_booster/fuel,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/icons/enders_hand/target,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/icons/holy_locket/blessing,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/icons/ice_breaker/falling,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/icons/spore_sack/spore,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/icons/warp_drive/teleport,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/relic/particle/chain,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/relic/particle/smoke,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/relic/rankup_button_active,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/relic/rankup_button_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/relic/rankup_button_quick,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/relic/rankup_button_warning,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/relic/relic_experience_background,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/relic/relic_experience_filler,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/relic/relic_experience_outline,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/research/bulb,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/research/bulb_broken,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/research/bulb_burning,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/research/bulb_glowing,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/research/dot,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/research/hint_background,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/research/hint_outline,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/research/line,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/research/research_background,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/research/research_fog,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/research/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/synergy/chains_active_0,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/synergy/chains_active_1,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/synergy/chains_active_2,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/synergy/chains_active_3,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/synergy/chains_active_4,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/synergy/chains_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/synergy/small_card_filler,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/synergy/small_card_frame_active,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/synergy/small_card_frame_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/synergy/small_card_frame_level_slug_active,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/synergy/small_card_frame_level_slug_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/synergy/small_card_frame_progress_slug_active,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/synergy/small_card_frame_progress_slug_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/description/synergy/small_card_frame_selection,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/item_state/research,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/item_state/upgrade,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/particle/logo_air,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/particle/logo_part_1,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/particle/logo_part_2,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/particle/logo_part_3,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/particle/logo_part_4,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/particle/pixel,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/arrow_quiver/empty_arrow,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/cut_glass_boot/flask,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/chef_hat/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/chef_hat/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/chorus_staff/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/chorus_staff/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/clot_of_time/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/clot_of_time/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/cut_glass_boot/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/cut_glass_boot/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/experience_disperser/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/experience_disperser/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/ghostly_mantle/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/ghostly_mantle/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/glitchy_mantle/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/glitchy_mantle/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/hunting_belt/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/hunting_belt/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/jellyfish_necklace/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/jellyfish_necklace/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/kinetic_belt/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/kinetic_belt/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/leafy_mantle/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/leafy_mantle/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/midnight_mantle/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/midnight_mantle/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/piglin_mask/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/piglin_mask/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/reflective_necklace/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/reflective_necklace/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/rider_flute/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/rider_flute/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/ring_of_the_seven_deadly_sins/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/ring_of_the_seven_deadly_sins/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/roller_skate/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/roller_skate/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/shield_of_retaliation/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/shield_of_retaliation/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/sphere_of_self_sacrifice/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/sphere_of_self_sacrifice/star,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/springy_boot/frame,review,Needs dedicated drawing or model verification
-relics,0.12.11,gui/tooltip/frame/springy_boot/star,review,Needs dedicated drawing or model verification
+relics,0.12.11,gui/description/ability/ability_mode_arrow_left,illustrated,
+relics,0.12.11,gui/description/ability/ability_mode_arrow_right,illustrated,
+relics,0.12.11,gui/description/ability/ability_mode_arrow_selection,illustrated,
+relics,0.12.11,gui/description/ability/ability_mode_list,illustrated,
+relics,0.12.11,gui/description/ability/ability_mode_point,illustrated,
+relics,0.12.11,gui/description/ability/ability_mode_selection,illustrated,
+relics,0.12.11,gui/description/ability/action_button_outline,illustrated,
+relics,0.12.11,gui/description/ability/chains_active_0,illustrated,
+relics,0.12.11,gui/description/ability/chains_active_1,illustrated,
+relics,0.12.11,gui/description/ability/chains_active_2,illustrated,
+relics,0.12.11,gui/description/ability/chains_active_3,illustrated,
+relics,0.12.11,gui/description/ability/chains_active_4,illustrated,
+relics,0.12.11,gui/description/ability/chains_inactive,illustrated,
+relics,0.12.11,gui/description/ability/icons/lock_active_0,illustrated,
+relics,0.12.11,gui/description/ability/icons/lock_active_1,illustrated,
+relics,0.12.11,gui/description/ability/icons/lock_active_2,illustrated,
+relics,0.12.11,gui/description/ability/icons/lock_active_3,illustrated,
+relics,0.12.11,gui/description/ability/icons/lock_active_4,illustrated,
+relics,0.12.11,gui/description/ability/icons/lock_inactive,illustrated,
+relics,0.12.11,gui/description/ability/icons/research,illustrated,
+relics,0.12.11,gui/description/ability/icons/upgrade,illustrated,
+relics,0.12.11,gui/description/ability/page_arrow_down,illustrated,
+relics,0.12.11,gui/description/ability/page_arrow_up,illustrated,
+relics,0.12.11,gui/description/ability/page_counter,illustrated,
+relics,0.12.11,gui/description/ability/reroll_button_active,illustrated,
+relics,0.12.11,gui/description/ability/reroll_button_active_quick,illustrated,
+relics,0.12.11,gui/description/ability/reroll_button_active_warning,illustrated,
+relics,0.12.11,gui/description/ability/reroll_button_inactive,illustrated,
+relics,0.12.11,gui/description/ability/research,illustrated,
+relics,0.12.11,gui/description/ability/research_selection,illustrated,
+relics,0.12.11,gui/description/ability/reset_button_active,illustrated,
+relics,0.12.11,gui/description/ability/reset_button_active_quick,illustrated,
+relics,0.12.11,gui/description/ability/reset_button_active_warning,illustrated,
+relics,0.12.11,gui/description/ability/reset_button_inactive,illustrated,
+relics,0.12.11,gui/description/ability/reset_button_quick,illustrated,
+relics,0.12.11,gui/description/ability/reset_button_warning,illustrated,
+relics,0.12.11,gui/description/ability/small_card_filler,illustrated,
+relics,0.12.11,gui/description/ability/small_card_frame_active,illustrated,
+relics,0.12.11,gui/description/ability/small_card_frame_inactive,illustrated,
+relics,0.12.11,gui/description/ability/small_card_frame_level_slug_active,illustrated,
+relics,0.12.11,gui/description/ability/small_card_frame_level_slug_inactive,illustrated,
+relics,0.12.11,gui/description/ability/small_card_frame_progress_slug_active,illustrated,
+relics,0.12.11,gui/description/ability/small_card_frame_progress_slug_inactive,illustrated,
+relics,0.12.11,gui/description/ability/small_card_frame_quality_slug_active,illustrated,
+relics,0.12.11,gui/description/ability/small_card_frame_quality_slug_inactive,illustrated,
+relics,0.12.11,gui/description/ability/small_card_frame_selection,illustrated,
+relics,0.12.11,gui/description/ability/small_card_lock_background,illustrated,
+relics,0.12.11,gui/description/ability/small_card_research_background,illustrated,
+relics,0.12.11,gui/description/ability/upgrade_button_active,illustrated,
+relics,0.12.11,gui/description/ability/upgrade_button_active_quick,illustrated,
+relics,0.12.11,gui/description/ability/upgrade_button_inactive,illustrated,
+relics,0.12.11,gui/description/ability/upgrade_button_warning,illustrated,
+relics,0.12.11,gui/description/general/background,illustrated,
+relics,0.12.11,gui/description/general/backgrounds/blue,illustrated,
+relics,0.12.11,gui/description/general/backgrounds/cyan,illustrated,
+relics,0.12.11,gui/description/general/backgrounds/green,illustrated,
+relics,0.12.11,gui/description/general/backgrounds/light_blue,illustrated,
+relics,0.12.11,gui/description/general/backgrounds/magenta,illustrated,
+relics,0.12.11,gui/description/general/backgrounds/orange,illustrated,
+relics,0.12.11,gui/description/general/backgrounds/purple,illustrated,
+relics,0.12.11,gui/description/general/backgrounds/red,illustrated,
+relics,0.12.11,gui/description/general/backgrounds/yellow,illustrated,
+relics,0.12.11,gui/description/general/big_card_frame_active,illustrated,
+relics,0.12.11,gui/description/general/big_card_frame_inactive,illustrated,
+relics,0.12.11,gui/description/general/big_card_frame_level_slug_active,illustrated,
+relics,0.12.11,gui/description/general/big_card_frame_level_slug_inactive,illustrated,
+relics,0.12.11,gui/description/general/big_card_frame_outline,illustrated,
+relics,0.12.11,gui/description/general/big_card_frame_outline_with_modes,illustrated,
+relics,0.12.11,gui/description/general/big_star_active,illustrated,
+relics,0.12.11,gui/description/general/big_star_hole,illustrated,
+relics,0.12.11,gui/description/general/big_star_inactive,illustrated,
+relics,0.12.11,gui/description/general/bookmarks/ability,illustrated,
+relics,0.12.11,gui/description/general/bookmarks/ability_description,illustrated,
+relics,0.12.11,gui/description/general/bookmarks/ability_experience,illustrated,
+relics,0.12.11,gui/description/general/bookmarks/ability_statistic,illustrated,
+relics,0.12.11,gui/description/general/bookmarks/options,illustrated,
+relics,0.12.11,gui/description/general/bookmarks/page,illustrated,
+relics,0.12.11,gui/description/general/bookmarks/page_outline,illustrated,
+relics,0.12.11,gui/description/general/bookmarks/relic,illustrated,
+relics,0.12.11,gui/description/general/bookmarks/relic_description,illustrated,
+relics,0.12.11,gui/description/general/bookmarks/relic_options,illustrated,
+relics,0.12.11,gui/description/general/bookmarks/relic_statistic,illustrated,
+relics,0.12.11,gui/description/general/bookmarks/synergy,illustrated,
+relics,0.12.11,gui/description/general/bookmarks/synergy_description,illustrated,
+relics,0.12.11,gui/description/general/bookmarks/tab,illustrated,
+relics,0.12.11,gui/description/general/bookmarks/tab_outline,illustrated,
+relics,0.12.11,gui/description/general/bottom_background,illustrated,
+relics,0.12.11,gui/description/general/bottom_scroll_bar,illustrated,
+relics,0.12.11,gui/description/general/discord,native,identity_mark
+relics,0.12.11,gui/description/general/discord_outline,illustrated,
+relics,0.12.11,gui/description/general/documentation,illustrated,
+relics,0.12.11,gui/description/general/documentation_outline,illustrated,
+relics,0.12.11,gui/description/general/fix,illustrated,
+relics,0.12.11,gui/description/general/icons/leveling_point,illustrated,
+relics,0.12.11,gui/description/general/icons/player_experience,illustrated,
+relics,0.12.11,gui/description/general/icons/progress,illustrated,
+relics,0.12.11,gui/description/general/icons/rank,illustrated,
+relics,0.12.11,gui/description/general/logo,native,identity_mark
+relics,0.12.11,gui/description/general/options,illustrated,
+relics,0.12.11,gui/description/general/options_outline,illustrated,
+relics,0.12.11,gui/description/general/particles/pixel,illustrated,
+relics,0.12.11,gui/description/general/plate_background,illustrated,
+relics,0.12.11,gui/description/general/plate_outline,illustrated,
+relics,0.12.11,gui/description/general/plate_player_experience_background,illustrated,
+relics,0.12.11,gui/description/general/plate_player_experience_filler,illustrated,
+relics,0.12.11,gui/description/general/rank_modifier_switch_knot_off,illustrated,
+relics,0.12.11,gui/description/general/rank_modifier_switch_knot_on,illustrated,
+relics,0.12.11,gui/description/general/rank_modifier_switch_outline,illustrated,
+relics,0.12.11,gui/description/general/rank_modifier_switch_slider_off,illustrated,
+relics,0.12.11,gui/description/general/rank_modifier_switch_slider_on,illustrated,
+relics,0.12.11,gui/description/general/scroll_bar_slider,illustrated,
+relics,0.12.11,gui/description/general/scroll_bar_slider_selection,illustrated,
+relics,0.12.11,gui/description/general/small_star_active,illustrated,
+relics,0.12.11,gui/description/general/small_star_inactive,illustrated,
+relics,0.12.11,gui/description/general/tooltip,illustrated,
+relics,0.12.11,gui/description/general/top_background,illustrated,
+relics,0.12.11,gui/description/general/top_background_delimiter,illustrated,
+relics,0.12.11,gui/description/general/top_scroll_bar,illustrated,
+relics,0.12.11,gui/description/icons/arrow_quiver/arrow,illustrated,
+relics,0.12.11,gui/description/icons/arrow_quiver/target,illustrated,
+relics,0.12.11,gui/description/icons/chorus_totem/past,illustrated,
+relics,0.12.11,gui/description/icons/completed,illustrated,
+relics,0.12.11,gui/description/icons/cowboy_hat/overlord,illustrated,
+relics,0.12.11,gui/description/icons/elytra_booster/elytra,illustrated,
+relics,0.12.11,gui/description/icons/elytra_booster/fuel,illustrated,
+relics,0.12.11,gui/description/icons/enders_hand/target,illustrated,
+relics,0.12.11,gui/description/icons/holy_locket/blessing,illustrated,
+relics,0.12.11,gui/description/icons/ice_breaker/falling,illustrated,
+relics,0.12.11,gui/description/icons/spore_sack/spore,illustrated,
+relics,0.12.11,gui/description/icons/warp_drive/teleport,illustrated,
+relics,0.12.11,gui/description/relic/particle/chain,illustrated,
+relics,0.12.11,gui/description/relic/particle/smoke,illustrated,
+relics,0.12.11,gui/description/relic/rankup_button_active,illustrated,
+relics,0.12.11,gui/description/relic/rankup_button_inactive,illustrated,
+relics,0.12.11,gui/description/relic/rankup_button_quick,illustrated,
+relics,0.12.11,gui/description/relic/rankup_button_warning,illustrated,
+relics,0.12.11,gui/description/relic/relic_experience_background,illustrated,
+relics,0.12.11,gui/description/relic/relic_experience_filler,illustrated,
+relics,0.12.11,gui/description/relic/relic_experience_outline,illustrated,
+relics,0.12.11,gui/description/research/bulb,illustrated,
+relics,0.12.11,gui/description/research/bulb_broken,illustrated,
+relics,0.12.11,gui/description/research/bulb_burning,illustrated,
+relics,0.12.11,gui/description/research/bulb_glowing,illustrated,
+relics,0.12.11,gui/description/research/dot,illustrated,
+relics,0.12.11,gui/description/research/hint_background,illustrated,
+relics,0.12.11,gui/description/research/hint_outline,illustrated,
+relics,0.12.11,gui/description/research/line,illustrated,
+relics,0.12.11,gui/description/research/research_background,illustrated,
+relics,0.12.11,gui/description/research/research_fog,illustrated,
+relics,0.12.11,gui/description/research/star,illustrated,
+relics,0.12.11,gui/description/synergy/chains_active_0,illustrated,
+relics,0.12.11,gui/description/synergy/chains_active_1,illustrated,
+relics,0.12.11,gui/description/synergy/chains_active_2,illustrated,
+relics,0.12.11,gui/description/synergy/chains_active_3,illustrated,
+relics,0.12.11,gui/description/synergy/chains_active_4,illustrated,
+relics,0.12.11,gui/description/synergy/chains_inactive,illustrated,
+relics,0.12.11,gui/description/synergy/small_card_filler,illustrated,
+relics,0.12.11,gui/description/synergy/small_card_frame_active,illustrated,
+relics,0.12.11,gui/description/synergy/small_card_frame_inactive,illustrated,
+relics,0.12.11,gui/description/synergy/small_card_frame_level_slug_active,illustrated,
+relics,0.12.11,gui/description/synergy/small_card_frame_level_slug_inactive,illustrated,
+relics,0.12.11,gui/description/synergy/small_card_frame_progress_slug_active,illustrated,
+relics,0.12.11,gui/description/synergy/small_card_frame_progress_slug_inactive,illustrated,
+relics,0.12.11,gui/description/synergy/small_card_frame_selection,illustrated,
+relics,0.12.11,gui/item_state/research,illustrated,
+relics,0.12.11,gui/item_state/upgrade,illustrated,
+relics,0.12.11,gui/particle/logo_air,native,identity_mark
+relics,0.12.11,gui/particle/logo_part_1,native,identity_mark
+relics,0.12.11,gui/particle/logo_part_2,native,identity_mark
+relics,0.12.11,gui/particle/logo_part_3,native,identity_mark
+relics,0.12.11,gui/particle/logo_part_4,native,identity_mark
+relics,0.12.11,gui/particle/pixel,illustrated,
+relics,0.12.11,gui/tooltip/arrow_quiver/empty_arrow,illustrated,
+relics,0.12.11,gui/tooltip/cut_glass_boot/flask,illustrated,
+relics,0.12.11,gui/tooltip/frame/chef_hat/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/chef_hat/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/chorus_staff/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/chorus_staff/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/clot_of_time/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/clot_of_time/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/cut_glass_boot/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/cut_glass_boot/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/experience_disperser/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/experience_disperser/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/ghostly_mantle/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/ghostly_mantle/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/glitchy_mantle/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/glitchy_mantle/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/hunting_belt/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/hunting_belt/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/jellyfish_necklace/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/jellyfish_necklace/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/kinetic_belt/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/kinetic_belt/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/leafy_mantle/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/leafy_mantle/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/midnight_mantle/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/midnight_mantle/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/piglin_mask/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/piglin_mask/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/reflective_necklace/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/reflective_necklace/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/rider_flute/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/rider_flute/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/ring_of_the_seven_deadly_sins/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/ring_of_the_seven_deadly_sins/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/roller_skate/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/roller_skate/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/shield_of_retaliation/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/shield_of_retaliation/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/sphere_of_self_sacrifice/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/sphere_of_self_sacrifice/star,illustrated,
+relics,0.12.11,gui/tooltip/frame/springy_boot/frame,illustrated,
+relics,0.12.11,gui/tooltip/frame/springy_boot/star,illustrated,
 relics,0.12.11,hud/abilities/arrow_left,review,Needs dedicated drawing or model verification
 relics,0.12.11,hud/abilities/arrow_left_outline,review,Needs dedicated drawing or model verification
 relics,0.12.11,hud/abilities/arrow_right,review,Needs dedicated drawing or model verification
@@ -685,8 +685,8 @@ tempad,3.0.4,gui/sprites/button/teleport/normal,illustrated,
 tempad,3.0.4,gui/sprites/element/disabled,illustrated,
 tempad,3.0.4,gui/sprites/element/hover,illustrated,
 tempad,3.0.4,gui/sprites/element/normal,illustrated,
-tempad,3.0.4,gui/sprites/guide/images/tva,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/icons/alphabetical,review,Needs dedicated drawing or model verification
+tempad,3.0.4,gui/sprites/guide/images/tva,native,identity_mark
+tempad,3.0.4,gui/sprites/icons/alphabetical,illustrated,
 tempad,3.0.4,gui/sprites/icons/dimension,illustrated,
 tempad,3.0.4,gui/sprites/icons/mini/lock,illustrated,
 tempad,3.0.4,gui/sprites/icons/mini/pin,illustrated,
@@ -698,29 +698,29 @@ tempad,3.0.4,gui/sprites/list/entry/hover,illustrated,
 tempad,3.0.4,gui/sprites/list/entry/normal,illustrated,
 tempad,3.0.4,gui/sprites/list/modal,illustrated,
 tempad,3.0.4,gui/sprites/list/scrollbar_bg,illustrated,
-tempad,3.0.4,gui/sprites/marker/death,review,Needs dedicated drawing or model verification
+tempad,3.0.4,gui/sprites/marker/death,illustrated,
 tempad,3.0.4,gui/sprites/marker/dimension_enter,illustrated,
 tempad,3.0.4,gui/sprites/marker/dimension_exit,illustrated,
 tempad,3.0.4,gui/sprites/marker/respawn,illustrated,
-tempad,3.0.4,gui/sprites/misc/bar,review,Needs dedicated drawing or model verification
+tempad,3.0.4,gui/sprites/misc/bar,illustrated,
 tempad,3.0.4,gui/sprites/misc/chevron_down/disabled,illustrated,
 tempad,3.0.4,gui/sprites/misc/chevron_down/hover,illustrated,
 tempad,3.0.4,gui/sprites/misc/chevron_down/normal,illustrated,
 tempad,3.0.4,gui/sprites/misc/chevron_up/disabled,illustrated,
 tempad,3.0.4,gui/sprites/misc/chevron_up/hover,illustrated,
 tempad,3.0.4,gui/sprites/misc/chevron_up/normal,illustrated,
-tempad,3.0.4,gui/sprites/power/background,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/power/overlay,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/power/overlay_vertical,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/screen/metronome,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/screen/new_location,review,Check original screen layout
-tempad,3.0.4,gui/sprites/screen/spatial_anchor,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/screen/teleport,review,Check original screen layout
-tempad,3.0.4,gui/sprites/screen/tempad,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/screen/timeline,review,Check original screen layout
-tempad,3.0.4,gui/sprites/screen/tp_to,review,Check original screen layout
-tempad,3.0.4,gui/sprites/screen/wallet,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/screen/wallet_slot,review,Needs dedicated drawing or model verification
+tempad,3.0.4,gui/sprites/power/background,illustrated,
+tempad,3.0.4,gui/sprites/power/overlay,illustrated,
+tempad,3.0.4,gui/sprites/power/overlay_vertical,illustrated,
+tempad,3.0.4,gui/sprites/screen/metronome,illustrated,
+tempad,3.0.4,gui/sprites/screen/new_location,native,transparent_placeholder
+tempad,3.0.4,gui/sprites/screen/spatial_anchor,illustrated,
+tempad,3.0.4,gui/sprites/screen/teleport,illustrated,
+tempad,3.0.4,gui/sprites/screen/tempad,illustrated,
+tempad,3.0.4,gui/sprites/screen/timeline,illustrated,
+tempad,3.0.4,gui/sprites/screen/tp_to,illustrated,
+tempad,3.0.4,gui/sprites/screen/wallet,illustrated,
+tempad,3.0.4,gui/sprites/screen/wallet_slot,illustrated,
 tempad,3.0.4,gui/sprites/toggle/disabled/disabled,illustrated,
 tempad,3.0.4,gui/sprites/toggle/disabled/hover,illustrated,
 tempad,3.0.4,gui/sprites/toggle/disabled/normal,illustrated,
@@ -803,21 +803,21 @@ waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_team_button,il
 waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_team_button_highlighted,illustrated,
 waystones,21.1.46,gui/sprites/groups/community_hubs,illustrated,
 waystones,21.1.46,gui/sprites/groups/dimension,illustrated,
-waystones,21.1.46,gui/sprites/groups/dimension/minecraft/overworld,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/groups/dimension/minecraft/the_end,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/groups/dimension/minecraft/the_nether,review,Needs dedicated drawing or model verification
+waystones,21.1.46,gui/sprites/groups/dimension/minecraft/overworld,illustrated,
+waystones,21.1.46,gui/sprites/groups/dimension/minecraft/the_end,illustrated,
+waystones,21.1.46,gui/sprites/groups/dimension/minecraft/the_nether,illustrated,
 waystones,21.1.46,gui/sprites/groups/dungeons,illustrated,
 waystones,21.1.46,gui/sprites/groups/favorites,illustrated,
 waystones,21.1.46,gui/sprites/groups/global,illustrated,
 waystones,21.1.46,gui/sprites/groups/player_homes,illustrated,
 waystones,21.1.46,gui/sprites/groups/players,illustrated,
 waystones,21.1.46,gui/sprites/groups/resource_sites,illustrated,
-waystones,21.1.46,gui/sprites/groups/sable,review,Needs dedicated drawing or model verification
+waystones,21.1.46,gui/sprites/groups/sable,illustrated,
 waystones,21.1.46,gui/sprites/groups/teams,illustrated,
 waystones,21.1.46,gui/sprites/groups/villages,illustrated,
 waystones,21.1.46,gui/sprites/inventory/inventory_button,illustrated,
-waystones,21.1.46,gui/sprites/waystone_selection/dimension/minecraft/the_end,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/waystone_selection/dimension/minecraft/the_nether,review,Needs dedicated drawing or model verification
+waystones,21.1.46,gui/sprites/waystone_selection/dimension/minecraft/the_end,illustrated,
+waystones,21.1.46,gui/sprites/waystone_selection/dimension/minecraft/the_nether,illustrated,
 waystones,21.1.46,gui/sprites/waystone_selection/manage_groups,illustrated,
 waystones,21.1.46,gui/sprites/waystone_selection/manage_waystones,illustrated,
 waystones,21.1.46,gui/sprites/waystone_selection/sort_distance,illustrated,

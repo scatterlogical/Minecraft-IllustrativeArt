@@ -1,0 +1,70 @@
+{
+  "gui/electrolysator_gui": {
+    "w": 192,
+    "h": 123,
+    "scale": 2,
+    "parts": [
+      ["panel:blue", 0, 0, 192, 123],
+      ["well:blue", 7, 7, 178, 109]
+    ]
+  },
+  "gui/industrial_alarm": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 0, 0, 200, 158],
+      ["slots", 7, 36, 108, 18],
+      ["slots", 3, 61, 108, 18],
+      ["slots", 3, 83, 108, 18],
+      ["slots", 3, 105, 108, 18]
+    ]
+  },
+  "gui/off": {
+    "w": 14,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["!disc:hot", 0, 0, 14, 15]
+    ]
+  },
+  "gui/off_over": {
+    "w": 14,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["!disc", 0, 0, 14, 15]
+    ]
+  },
+  "gui/on": {
+    "w": 14,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["!priority:hot", 0, 0, 14, 15]
+    ]
+  },
+  "gui/on_over": {
+    "w": 14,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["!priority", 0, 0, 14, 15]
+    ]
+  },
+  "gui/sprites/banner": {
+    "w": 162,
+    "h": 270,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frametime": 6,
+        "height": 36,
+        "width": 324
+      }
+    },
+    "parts": [
+      ["banner:navy", 0, 0, 162, 270]
+    ]
+  }
+}

@@ -1,0 +1,573 @@
+{
+  "gui/container/alarm": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 256, 246]
+    ]
+  },
+  "gui/container/alarm_options": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 226, 113]
+    ]
+  },
+  "gui/container/blank": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166]
+    ]
+  },
+  "gui/container/block_change_detector": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 200, 256],
+      ["slots", 174, 43, 18, 18],
+      ["slots", 7, 173, 162, 54],
+      ["slots", 7, 231, 162, 18]
+    ]
+  },
+  "gui/container/block_pocket_manager": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 194]
+    ]
+  },
+  "gui/container/block_pocket_manager_confirm": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 226, 60],
+      ["bar:off", 137, 112, 87, 1]
+    ]
+  },
+  "gui/container/block_pocket_manager_storage": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 256, 240],
+      ["slots", 123, 7, 126, 144],
+      ["slots", 7, 157, 162, 54],
+      ["slots", 7, 215, 162, 18]
+    ]
+  },
+  "gui/container/briefcase_inventory": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 52, 16, 72, 54],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/check_passcode": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 186]
+    ]
+  },
+  "gui/container/color_chooser": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 145, 109],
+      ["well", 4, 4, 80, 79],
+      ["well", 4, 85, 80, 20],
+      ["spectrum", 6, 87, 76, 16]
+    ]
+  },
+  "gui/container/customize0": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/customize1": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 79, 19, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/customize2": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 69, 19, 36, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/customize3": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 61, 19, 54, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/customize4": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 51, 19, 72, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/customize5": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 33, 19, 90, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/customize6": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 15, 19, 108, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/edit_module": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 247, 211]
+    ]
+  },
+  "gui/container/inventory_scanner_enhanced_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 246, 196],
+      ["slots", 5, 19, 180, 18],
+      ["slots", 187, 28, 54, 162],
+      ["slots", 158, 88, 18, 18],
+      ["slots", 14, 114, 162, 54],
+      ["slots", 14, 172, 162, 18]
+    ]
+  },
+  "gui/container/inventory_scanner_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 190, 196],
+      ["slots", 5, 19, 180, 18],
+      ["slots", 158, 88, 18, 18],
+      ["slots", 14, 114, 162, 54],
+      ["slots", 14, 172, 162, 18]
+    ]
+  },
+  "gui/container/keycard_holder": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 133],
+      ["slots", 43, 19, 90, 18],
+      ["slots", 7, 50, 162, 54],
+      ["slots", 7, 108, 162, 18]
+    ]
+  },
+  "gui/container/keycard_reader": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 249],
+      ["slots", 34, 85, 18, 18],
+      ["slots", 7, 166, 162, 54],
+      ["slots", 7, 224, 162, 18]
+    ]
+  },
+  "gui/container/laser_block": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 256],
+      ["slots", 14, 26, 18, 18],
+      ["slots", 14, 48, 18, 18],
+      ["slots", 14, 70, 18, 18],
+      ["slots", 14, 92, 18, 18],
+      ["slots", 14, 114, 18, 18],
+      ["slots", 14, 136, 18, 18],
+      ["slots", 7, 173, 162, 54],
+      ["slots", 7, 231, 162, 18]
+    ]
+  },
+  "gui/container/mrat": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 256, 184]
+    ]
+  },
+  "gui/container/projector": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 235],
+      ["slots", 79, 22, 18, 18],
+      ["slots", 7, 152, 162, 54],
+      ["slots", 7, 210, 162, 18]
+    ]
+  },
+  "gui/container/secure_redstone_interface": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 189]
+    ]
+  },
+  "gui/container/secure_trading_station": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 184],
+      ["slots", 12, 41, 90, 18],
+      ["slots", 7, 101, 162, 54],
+      ["slots", 7, 159, 162, 18]
+    ]
+  },
+  "gui/container/secure_trading_station_owner": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 184],
+      ["slots", 66, 19, 36, 18],
+      ["slots", 12, 41, 90, 18],
+      ["slots", 7, 101, 162, 54],
+      ["slots", 7, 159, 162, 18]
+    ]
+  },
+  "gui/container/secure_trading_station_owner_storage": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 249],
+      ["slots", 66, 19, 36, 18],
+      ["slots", 12, 41, 90, 18],
+      ["slots", 110, 91, 36, 18],
+      ["slots", 12, 114, 72, 36],
+      ["slots", 92, 114, 72, 36],
+      ["slots", 7, 166, 162, 54],
+      ["slots", 7, 224, 162, 18]
+    ]
+  },
+  "gui/container/secure_trading_station_storage": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 208],
+      ["slots", 12, 41, 90, 18],
+      ["slots", 7, 125, 162, 54],
+      ["slots", 7, 183, 162, 18]
+    ]
+  },
+  "gui/container/single_lens": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 79, 19, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/sonic_security_system": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["panel:paper", 0, 0, 300, 166]
+    ]
+  },
+  "gui/container/srat": {
+    "w": 512,
+    "h": 256,
+    "scale": 1,
+    "parts": [
+      ["panel:paper", 0, 0, 440, 215]
+    ]
+  },
+  "gui/container/state_selector": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 193, 150]
+    ]
+  },
+  "gui/container/trophy_system": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 249],
+      ["slots", 153, 5, 18, 18],
+      ["slots", 7, 166, 162, 54],
+      ["slots", 7, 224, 162, 18]
+    ]
+  },
+  "gui/container/universal_block_reinforcer": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 186],
+      ["slots", 25, 19, 18, 18],
+      ["slots", 133, 19, 18, 18],
+      ["slots", 7, 103, 162, 54],
+      ["slots", 7, 161, 162, 18]
+    ]
+  },
+  "gui/info_book_texture": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["book", 0, 0, 256, 209],
+      ["border", 21, 105, 214, 32],
+      ["slots", 100, 139, 18, 18],
+      ["slots", 119, 139, 18, 18],
+      ["slots", 138, 139, 18, 18],
+      ["slots", 100, 158, 18, 18],
+      ["slots", 119, 158, 18, 18],
+      ["slots", 138, 158, 18, 18],
+      ["slots", 100, 177, 18, 18],
+      ["slots", 119, 177, 18, 18],
+      ["slots", 138, 177, 18, 18]
+    ]
+  },
+  "gui/info_book_texture_special": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["book", 0, 0, 256, 209],
+      ["border", 21, 105, 214, 32],
+      ["note", 105, 138, 50, 58]
+    ]
+  },
+  "gui/info_book_title_page": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["book", 0, 0, 256, 209],
+      ["shield:umber", 27, 37, 86, 98]
+    ]
+  },
+  "gui/sprites/hud/camera/background": {
+    "w": 90,
+    "h": 20,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 90, 20]
+    ]
+  },
+  "gui/sprites/hud/camera/live": {
+    "w": 65,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["live", 0, 0, 65, 16]
+    ]
+  },
+  "gui/sprites/hud/camera/night_vision_inactive": {
+    "w": 16,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["eye:off", 0, 0, 16, 9]
+    ]
+  },
+  "gui/sprites/hud/camera/redstone_module_not_present": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["dust+cross", 0, 0, 12, 12]
+    ]
+  },
+  "gui/sprites/hud/camera/redstone_module_present": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["dust", 0, 1, 12, 11]
+    ]
+  },
+  "gui/sprites/sentry/aggressive": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["target+torch", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/sentry/attack_hostile": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["target+face", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/sentry/attack_hostile_and_players": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["target+team", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/sentry/attack_players": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["target+person", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/sentry/camouflage": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["target+box", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/sentry/idle": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["target+cross", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/slot/lens": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["lens", 3, 3, 10, 10]
+    ]
+  },
+  "gui/sprites/widget/color_chooser/field_selector": {
+    "w": 3,
+    "h": 3,
+    "scale": 8,
+    "parts": [
+      ["frame", 0, 0, 3, 3]
+    ]
+  },
+  "gui/sprites/widget/color_chooser/field_selector_highlighted": {
+    "w": 3,
+    "h": 3,
+    "scale": 8,
+    "parts": [
+      ["frame:hot", 0, 0, 3, 3]
+    ]
+  },
+  "gui/sprites/widget/color_chooser/hue_slider": {
+    "w": 6,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["border", 0, 0, 6, 20]
+    ]
+  },
+  "gui/sprites/widget/color_chooser/hue_slider_highlighted": {
+    "w": 6,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["border:hot", 0, 0, 6, 20]
+    ]
+  },
+  "gui/sprites/widget/random_inactive": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["shuffle:off", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/widget/reset_inactive": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["reset:off", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/widget/return_inactive": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["revert:off", 1, 1, 12, 13]
+    ]
+  },
+  "gui/sprites/widget/save_inactive": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["save:off", 1, 1, 16, 16]
+    ]
+  }
+}

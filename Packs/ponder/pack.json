@@ -5,7 +5,5 @@
     "gui/logo": "Preserve branding or documentation",
     "special/blank": "Empty or diagnostic resource"
   },
-  "review": {
-    "gui/widgets": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

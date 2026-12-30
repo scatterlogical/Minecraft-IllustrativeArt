@@ -7,27 +7,6 @@
     "font/ascii": "Check interface layout and sprite bounds",
     "font/ascii_sga": "Check interface layout and sprite bounds",
     "font/asciillager": "Check interface layout and sprite bounds",
-    "font/nonlatin_european": "Check interface layout and sprite bounds",
-    "gui/big_test_icon": "Check interface layout and sprite bounds",
-    "gui/book_content": "Check interface layout and sprite bounds",
-    "gui/book_frame": "Check interface layout and sprite bounds",
-    "gui/book_frame_bottom_overlay": "Check interface layout and sprite bounds",
-    "gui/book_frame_left_overlay": "Check interface layout and sprite bounds",
-    "gui/book_frame_right_overlay": "Check interface layout and sprite bounds",
-    "gui/book_frame_top_overlay": "Check interface layout and sprite bounds",
-    "gui/book_overview": "Check interface layout and sprite bounds",
-    "gui/crafting_textures": "Check interface layout and sprite bounds",
-    "gui/dark_slate_seamless": "Check interface layout and sprite bounds",
-    "gui/default_background": "Check interface layout and sprite bounds",
-    "gui/entry_textures": "Check interface layout and sprite bounds",
-    "gui/parallax/flow/1": "Check interface layout and sprite bounds",
-    "gui/parallax/flow/2": "Check interface layout and sprite bounds",
-    "gui/parallax/flow/base": "Check interface layout and sprite bounds",
-    "gui/parallax/nightsky/nightsky_0": "Check interface layout and sprite bounds",
-    "gui/parallax/nightsky/nightsky_1": "Check interface layout and sprite bounds",
-    "gui/parallax/nightsky/nightsky_2": "Check interface layout and sprite bounds",
-    "gui/parallax/nightsky/nightsky_3": "Check interface layout and sprite bounds",
-    "gui/parallax/nightsky/nightsky_4": "Check interface layout and sprite bounds",
-    "gui/single_page_entry": "Check interface layout and sprite bounds"
+    "font/nonlatin_european": "Check interface layout and sprite bounds"
   }
 }

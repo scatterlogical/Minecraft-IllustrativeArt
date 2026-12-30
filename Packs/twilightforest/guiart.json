@@ -1,0 +1,186 @@
+{
+  "gui/big_slot": {
+    "w": 34,
+    "h": 34,
+    "scale": 4,
+    "parts": [
+      ["well", 0, 0, 34, 34]
+    ]
+  },
+  "gui/big_slot_dark": {
+    "w": 34,
+    "h": 34,
+    "scale": 4,
+    "parts": [
+      ["well:dark", 0, 0, 34, 34]
+    ]
+  },
+  "gui/glow_overlay": {
+    "w": 640,
+    "h": 400,
+    "scale": 1,
+    "parts": [
+      ["vines", 0, 0, 640, 400]
+    ]
+  },
+  "gui/guigoblintinkering": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["well", 8, 30, 26, 26],
+      ["well", 142, 30, 26, 26],
+      ["strip:paper", 176, 18, 36, 12],
+      ["bar:blue", 192, 22, 16, 4],
+      ["strip:blue", 176, 5, 28, 8],
+      ["strip:dark", 176, 44, 16, 6],
+      ["slots", 61, 16, 54, 54],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/hanging_signs/canopy": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/dark": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/mangrove": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/mining": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/sorting": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/time": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/transformation": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/twilight_oak": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/moon": {
+    "w": 32,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["disc", 0, 0, 8, 8],
+      ["orb", 8, 0, 8, 8],
+      ["theme", 16, 0, 8, 8],
+      ["theme:off", 24, 0, 8, 8],
+      ["disc:dark", 0, 8, 8, 8],
+      ["orb:dark", 8, 8, 8, 8],
+      ["theme:off", 16, 8, 8, 8],
+      ["theme", 24, 8, 8, 8]
+    ]
+  },
+  "gui/sprites/flask_bar_border": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 12,
+          "height": 12,
+          "border": 2
+        }
+      }
+    },
+    "parts": [
+      ["border", 0, 0, 12, 12]
+    ]
+  },
+  "gui/sprites/flask_dose_bar": {
+    "w": 1,
+    "h": 13,
+    "scale": 8,
+    "parts": [
+      ["bar", 0, 0, 1, 13]
+    ]
+  },
+  "gui/sprites/fortification_shield": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["shield:gold", 0, 0, 9, 9]
+    ]
+  },
+  "gui/time": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["dawn", 0, 0, 8, 8],
+      ["sun", 8, 0, 8, 8],
+      ["dusk", 0, 8, 8, 8],
+      ["stars", 8, 8, 8, 8]
+    ]
+  },
+  "gui/transformation_arrow": {
+    "w": 23,
+    "h": 30,
+    "scale": 4,
+    "parts": [
+      ["progress:right", 0, 15, 23, 14],
+      ["dust:brown", 4, 0, 10, 10],
+      ["spark:teal", 12, 3, 6, 5],
+      ["spark:hot", 14, 9, 7, 7]
+    ]
+  },
+  "gui/transformation_double_arrow": {
+    "w": 23,
+    "h": 30,
+    "scale": 4,
+    "parts": [
+      ["dust+shuffle", 0, 0, 23, 29]
+    ]
+  }
+}

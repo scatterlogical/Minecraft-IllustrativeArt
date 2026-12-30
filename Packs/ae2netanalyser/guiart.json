@@ -1,0 +1,15 @@
+{
+  "gui/color_configer": {
+    "w": 200,
+    "h": 200,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 114, 95],
+      ["well", 7, 7, 100, 81],
+      ["well:red", 8, 10, 93, 5],
+      ["well:green", 8, 25, 93, 5],
+      ["well:blue", 8, 40, 93, 5],
+      ["well", 8, 55, 93, 5]
+    ]
+  }
+}

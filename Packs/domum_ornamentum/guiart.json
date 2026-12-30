@@ -1,0 +1,41 @@
+{
+  "gui/container/architectscutter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 1, 242, 201],
+      ["well:orange", 56, 16, 162, 20],
+      ["well", 219, 16, 14, 20],
+      ["panel:orange", 0, 202, 84, 18],
+      ["well:orange", 4, 206, 11, 10],
+      ["strip:paper", 0, 220, 24, 15],
+      ["spark", 4, 224, 9, 7],
+      ["slots", 39, 119, 162, 54],
+      ["slots", 39, 177, 162, 18],
+      ["slots", 15, 202, 18, 18],
+      ["slots", 48, 202, 36, 18]
+    ]
+  },
+  "gui/container/architectscutter2": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 1, 242, 201],
+      ["well:orange", 56, 16, 162, 20],
+      ["well", 219, 16, 14, 20],
+      ["well:orange", 56, 39, 162, 20],
+      ["well", 219, 39, 14, 20],
+      ["well", 181, 75, 20, 20],
+      ["panel:gold", 0, 202, 66, 18],
+      ["well:orange", 4, 206, 11, 10],
+      ["strip:paper", 0, 220, 24, 15],
+      ["spark", 4, 224, 9, 7],
+      ["slots", 39, 119, 162, 54],
+      ["slots", 39, 177, 162, 18],
+      ["slots", 15, 202, 18, 18],
+      ["slots", 48, 202, 18, 18]
+    ]
+  }
+}

@@ -245,107 +245,107 @@ immersiveengineering,12.4.2-194,entity/zombie_villager/profession/gunsmith,illus
 immersiveengineering,12.4.2-194,entity/zombie_villager/profession/machinist,illustrated,
 immersiveengineering,12.4.2-194,entity/zombie_villager/profession/outfitter,illustrated,
 immersiveengineering,12.4.2-194,entity/zombie_villager/profession/villager_engineer_zombie,illustrated,
-immersiveengineering,12.4.2-194,gui/chunk_loader,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/machine_interface,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/radio_tower,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/shelf,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/chunk_loader,illustrated,
+immersiveengineering,12.4.2-194,gui/machine_interface,illustrated,
+immersiveengineering,12.4.2-194,gui/radio_tower,illustrated,
+immersiveengineering,12.4.2-194,gui/shelf,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/arc_furnace/distribute,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/arc_furnace/distribute_hover,illustrated,
-immersiveengineering,12.4.2-194,gui/sprites/arc_furnace/progress,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/arc_furnace/progress,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/assembler/clear,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/assembler/clear_hovered,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/assembler/no_recursive,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/assembler/recursive,illustrated,
-immersiveengineering,12.4.2-194,gui/sprites/assembler/tank_overlay,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/circuit_table/register_button,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/cloche/progress,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/cloche/tank_overlay,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/coke_oven/flame,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/coke_oven/tank_overlay,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/elements/checkbox,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/elements/circuit_button,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/elements/hud_elements,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/fermenter/tank_overlay,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/checkbox,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_fire_empty,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_full_empty,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_no_item,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_pointer,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_vertical,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_vertical_pointer,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_vertical_step,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_with_item,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/no_flame,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/railgun_base,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/scope,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/shield_flash_cooldown,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/shield_shock_cooldown,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/shield_upgrade_flash,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/shield_upgrade_shock,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/shield_upgrades_base,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/square_in,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/square_out,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/text_label,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/toast_manual,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/hud/with_flame,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/item_batcher/mode_all,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/item_batcher/mode_single,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/assembler/tank_overlay,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/circuit_table/register_button,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/cloche/progress,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/cloche/tank_overlay,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/coke_oven/flame,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/coke_oven/tank_overlay,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/elements/checkbox,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/elements/circuit_button,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/elements/hud_elements,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/fermenter/tank_overlay,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/checkbox,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_fire_empty,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_full_empty,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_no_item,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_pointer,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_vertical,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_vertical_pointer,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_vertical_step,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/gauge_with_item,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/no_flame,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/railgun_base,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/scope,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/shield_flash_cooldown,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/shield_shock_cooldown,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/shield_upgrade_flash,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/shield_upgrade_shock,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/shield_upgrades_base,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/square_in,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/square_out,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/text_label,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/toast_manual,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/hud/with_flame,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/item_batcher/mode_all,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/item_batcher/mode_single,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/machine_interface/add_button,illustrated,
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/color_button,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/color_button,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/machine_interface/delete,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/machine_interface/delete_hovered,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/machine_interface/down,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/machine_interface/down_hovered,illustrated,
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/select_box,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/select_button,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/select_box,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/select_button,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/machine_interface/up,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/machine_interface/up_hovered,illustrated,
-immersiveengineering,12.4.2-194,gui/sprites/mixer/output_all,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/mixer/output_bottom,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/mixer/progress,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/mixer/output_all,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/mixer/output_bottom,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/mixer/progress,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/mod_workbench/page_left,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/mod_workbench/page_right,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/radio_tower/save,illustrated,
-immersiveengineering,12.4.2-194,gui/sprites/radio_tower/save_color,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/radio_tower/save_color,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/radio_tower/save_hovered,illustrated,
-immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/color_false,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/color_true,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/color_false,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/color_true,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/input,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/output,illustrated,
-immersiveengineering,12.4.2-194,gui/sprites/refinery/tank_overlay,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/revolver/drum_extend,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/revolver/drum_second,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/revolver/drum_single,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/refinery/tank_overlay,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/revolver/drum_extend,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/revolver/drum_second,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/revolver/drum_single,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/shelf/swap,illustrated,
-immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/center,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/left,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/right,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/slider,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/bottom,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/button_bottom,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/button_center,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/button_top,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/center,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/top,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/center,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/left,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/right,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/slider,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/bottom,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/button_bottom,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/button_center,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/button_top,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/center,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/top,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/sorter/components,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/sorter/damage,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/sorter/no_components,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/sorter/no_damage,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/sorter/no_tags,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/sorter/tags,illustrated,
-immersiveengineering,12.4.2-194,gui/sprites/squeezer/tank_overlay,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/switchboard/empty,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/switchboard/ident,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/switchboard/invert,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/switchboard/plug,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/turret/burn,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/turret/button_add,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/turret/eject,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/turret/no_burn,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/turret/no_eject,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/turret/tank_background,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/turret/tank_overlay,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/switchboard,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/squeezer/tank_overlay,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/switchboard/empty,native,transparent_placeholder
+immersiveengineering,12.4.2-194,gui/sprites/switchboard/ident,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/switchboard/invert,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/switchboard/plug,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/turret/burn,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/turret/button_add,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/turret/eject,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/turret/no_burn,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/turret/no_eject,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/turret/tank_background,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/turret/tank_overlay,illustrated,
+immersiveengineering,12.4.2-194,gui/switchboard,illustrated,
 immersiveengineering,12.4.2-194,item/banner_pattern_bevels,illustrated,
 immersiveengineering,12.4.2-194,item/banner_pattern_hammer,illustrated,
 immersiveengineering,12.4.2-194,item/banner_pattern_ornate,illustrated,
@@ -877,8 +877,8 @@ railcraft,1.2.16,block/zinc_silver_battery_side_b_burned,illustrated,
 railcraft,1.2.16,block/zinc_silver_battery_top_burned,illustrated,
 railcraft,1.2.16,entity/chest/void_chest,illustrated,
 railcraft,1.2.16,entity/tunnel_bore/netherite_tunnel_bore,illustrated,
-railcraft,1.2.16,gui/container/cargo_minecart,review,Check interface layout and sprite bounds
-railcraft,1.2.16,gui/container/dumping_track,review,Check interface layout and sprite bounds
+railcraft,1.2.16,gui/container/cargo_minecart,illustrated,
+railcraft,1.2.16,gui/container/dumping_track,illustrated,
 railcraft,1.2.16,item/abandoned_activator_track,illustrated,
 railcraft,1.2.16,item/abandoned_booster_track,illustrated,
 railcraft,1.2.16,item/abandoned_buffer_stop_track,illustrated,

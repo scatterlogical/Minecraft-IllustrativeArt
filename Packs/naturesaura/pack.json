@@ -3,22 +3,6 @@
   "version": "41.10",
   "native": {},
   "review": {
-    "gui/book": "Needs dedicated drawing or model verification",
-    "gui/book_filler": "Needs dedicated drawing or model verification",
-    "gui/jei/altar": "Needs dedicated drawing or model verification",
-    "gui/jei/animal_spawner": "Needs dedicated drawing or model verification",
-    "gui/jei/offering": "Needs dedicated drawing or model verification",
-    "gui/jei/tree_ritual": "Needs dedicated drawing or model verification",
-    "gui/overlays": "Needs dedicated drawing or model verification",
-    "gui/patchouli/categories/creating": "Needs dedicated drawing or model verification",
-    "gui/patchouli/categories/devices": "Needs dedicated drawing or model verification",
-    "gui/patchouli/categories/effects": "Needs dedicated drawing or model verification",
-    "gui/patchouli/categories/intro": "Needs dedicated drawing or model verification",
-    "gui/patchouli/categories/items": "Needs dedicated drawing or model verification",
-    "gui/patchouli/categories/practices": "Needs dedicated drawing or model verification",
-    "gui/patchouli/categories/using": "Needs dedicated drawing or model verification",
-    "gui/patchouli/elements": "Needs dedicated drawing or model verification",
-    "gui/potions": "Needs dedicated drawing or model verification",
     "particles/magic_round": "Needs dedicated drawing or model verification"
   }
 }

@@ -1,0 +1,83 @@
+{
+  "gui/container/arrow_button": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["revert", 0, 0, 18, 28]
+    ]
+  },
+  "gui/container/auto_trader": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 202],
+      ["well", 115, 17, 26, 26],
+      ["panel:paper", 176, 0, 28, 21],
+      ["spark:red", 180, 4, 20, 13],
+      ["slots", 35, 20, 18, 18],
+      ["slots", 61, 20, 18, 18],
+      ["slots", 52, 56, 72, 18],
+      ["slots", 52, 87, 72, 18],
+      ["slots", 7, 119, 162, 54],
+      ["slots", 7, 177, 162, 18]
+    ]
+  },
+  "gui/container/auto_trader_arrows": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["!left", 0, 0, 16, 20],
+      ["!right", 16, 0, 16, 20],
+      ["!left:hot", 0, 20, 16, 20],
+      ["!right:hot", 16, 20, 16, 20]
+    ]
+  },
+  "gui/container/input_output": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 164],
+      ["slots", 51, 19, 72, 18],
+      ["slots", 51, 50, 72, 18],
+      ["slots", 7, 81, 162, 54],
+      ["slots", 7, 139, 162, 18]
+    ]
+  },
+  "gui/container/jei_input_output": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 72, 49],
+      ["slots", 0, 0, 72, 18],
+      ["slots", 0, 31, 72, 18]
+    ]
+  },
+  "gui/container/output": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 133],
+      ["slots", 51, 19, 72, 18],
+      ["slots", 7, 50, 162, 54],
+      ["slots", 7, 108, 162, 18]
+    ]
+  },
+  "gui/container/villager_inventory": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 182],
+      ["slots", 51, 19, 72, 36],
+      ["slots", 51, 68, 72, 18],
+      ["slots", 7, 99, 162, 54],
+      ["slots", 7, 157, 162, 18]
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "gui/container/beacon_remaining_time_bar": {
+    "w": 102,
+    "h": 6,
+    "scale": 2,
+    "parts": [
+      ["strip:green", 0, 0, 102, 6]
+    ]
+  },
+  "gui/container/slot_atlas": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 72, 18],
+      ["slots", 0, 0, 72, 18]
+    ]
+  },
+  "gui/container/solar_state": {
+    "w": 16,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["sun", 0, 0, 8, 8],
+      ["moonrise", 8, 0, 8, 8]
+    ]
+  },
+  "gui/container/tesla_network_bar": {
+    "w": 126,
+    "h": 18,
+    "scale": 2,
+    "parts": [
+      ["broadcast:off", 0, 0, 18, 18],
+      ["broadcast:blue", 18, 0, 18, 18],
+      ["broadcast:blue", 36, 0, 18, 18],
+      ["broadcast:blue", 54, 0, 18, 18],
+      ["broadcast:blue", 72, 0, 18, 18],
+      ["broadcast:blue", 90, 0, 18, 18],
+      ["music", 108, 0, 18, 18]
+    ]
+  },
+  "gui/container/universal_transformer_direction": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["energy:dark", 4, 1, 8, 14]
+    ]
+  }
+}

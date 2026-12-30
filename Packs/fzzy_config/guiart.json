@@ -1,0 +1,102 @@
+{
+  "gui/sprites/widget/dashed": {
+    "w": 22,
+    "h": 22,
+    "scale": 4,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 22,
+          "height": 22,
+          "border": 1
+        }
+      }
+    },
+    "parts": [
+      ["dashed", 0, 0, 22, 22]
+    ]
+  },
+  "gui/sprites/widget/popup/divider": {
+    "w": 64,
+    "h": 7,
+    "scale": 2,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 64,
+          "height": 7,
+          "border": 3
+        }
+      }
+    },
+    "parts": [
+      ["bar", 0, 3, 64, 1]
+    ]
+  },
+  "gui/sprites/widget/preset_frame": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["border", 0, 0, 12, 12]
+    ]
+  },
+  "gui/sprites/widget/preset_frame_hovered": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["border:hot", 0, 0, 12, 12]
+    ]
+  },
+  "gui/sprites/widget/scroll/creative/scroller_overlay": {
+    "w": 8,
+    "h": 11,
+    "scale": 8,
+    "parts": [
+      ["hatch", 0, 0, 8, 11]
+    ]
+  },
+  "gui/sprites/widget/scroll/creative/scroller_overlay_highlighted": {
+    "w": 8,
+    "h": 11,
+    "scale": 8,
+    "parts": [
+      ["hatch:blue", 0, 0, 8, 11]
+    ]
+  },
+  "gui/sprites/widget/validation/color/hsl_border": {
+    "w": 60,
+    "h": 68,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 60, 68]
+    ]
+  },
+  "gui/sprites/widget/validation/color/hsl_border_highlighted": {
+    "w": 60,
+    "h": 68,
+    "scale": 2,
+    "parts": [
+      ["border:hot", 0, 0, 60, 68]
+    ]
+  },
+  "gui/sprites/widget/validation/color/hsl_crosshair": {
+    "w": 5,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["crosshair", 0, 0, 5, 5]
+    ]
+  },
+  "gui/sprites/widget/validation/ingredient/frame": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["border", 0, 0, 20, 20]
+    ]
+  }
+}

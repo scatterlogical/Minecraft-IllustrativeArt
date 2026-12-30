@@ -1,0 +1,31 @@
+{
+  "gui/icons": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["cross:red", 0, 0, 12, 13],
+      ["frame", 12, 0, 12, 13],
+      ["check:green", 0, 13, 12, 13],
+      ["progress:rightdark", 24, 0, 29, 15],
+      ["progress:leftdark", 53, 0, 29, 15],
+      ["progress:rightpaper", 24, 15, 29, 15],
+      ["progress:leftpaper", 53, 15, 29, 15],
+      ["progress:rightblue", 24, 30, 29, 15],
+      ["progress:leftblue", 53, 30, 29, 15]
+    ]
+  },
+  "gui/widgets": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["meter:dark", 0, 0, 14, 78],
+      ["meter:red", 14, 0, 14, 78],
+      ["fire:off", 30, 0, 14, 14],
+      ["fire", 44, 0, 14, 14],
+      ["progress:right", 30, 16, 24, 16],
+      ["progress:rightHot", 30, 32, 24, 16]
+    ]
+  }
+}

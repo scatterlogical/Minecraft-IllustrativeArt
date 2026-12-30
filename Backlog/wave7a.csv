@@ -199,19 +199,19 @@ merrymaking,1.21.1-17,block/wreath/wreath_white,illustrated,
 merrymaking,1.21.1-17,entity/christmas_creeper,illustrated,
 merrymaking,1.21.1-17,entity/christmas_creeper_glowmask,illustrated,
 merrymaking,1.21.1-17,entity/christmas_creeper_lightning,illustrated,
-merrymaking,1.21.1-17,gui/change,review,Check interface layout and sprite bounds
-merrymaking,1.21.1-17,gui/door,review,Check interface layout and sprite bounds
-merrymaking,1.21.1-17,gui/fence,review,Check interface layout and sprite bounds
-merrymaking,1.21.1-17,gui/green_book_gui,review,Check interface layout and sprite bounds
-merrymaking,1.21.1-17,gui/kinara,review,Check interface layout and sprite bounds
-merrymaking,1.21.1-17,gui/lamp,review,Check interface layout and sprite bounds
-merrymaking,1.21.1-17,gui/menorah,review,Check interface layout and sprite bounds
-merrymaking,1.21.1-17,gui/small_spruce,review,Check interface layout and sprite bounds
-merrymaking,1.21.1-17,gui/stairs,review,Check interface layout and sprite bounds
-merrymaking,1.21.1-17,gui/tree_with_presents,review,Check interface layout and sprite bounds
-merrymaking,1.21.1-17,gui/trees_stands,review,Check interface layout and sprite bounds
-merrymaking,1.21.1-17,gui/ugly_armor,review,Check interface layout and sprite bounds
-merrymaking,1.21.1-17,gui/zombie_sweater,review,Check interface layout and sprite bounds
+merrymaking,1.21.1-17,gui/change,native,instructional_screenshot
+merrymaking,1.21.1-17,gui/door,native,instructional_screenshot
+merrymaking,1.21.1-17,gui/fence,native,instructional_screenshot
+merrymaking,1.21.1-17,gui/green_book_gui,illustrated,
+merrymaking,1.21.1-17,gui/kinara,native,instructional_screenshot
+merrymaking,1.21.1-17,gui/lamp,native,instructional_screenshot
+merrymaking,1.21.1-17,gui/menorah,native,instructional_screenshot
+merrymaking,1.21.1-17,gui/small_spruce,native,instructional_screenshot
+merrymaking,1.21.1-17,gui/stairs,native,instructional_screenshot
+merrymaking,1.21.1-17,gui/tree_with_presents,native,instructional_screenshot
+merrymaking,1.21.1-17,gui/trees_stands,native,instructional_screenshot
+merrymaking,1.21.1-17,gui/ugly_armor,native,instructional_screenshot
+merrymaking,1.21.1-17,gui/zombie_sweater,native,instructional_screenshot
 merrymaking,1.21.1-17,item/acacia_mantel,illustrated,
 merrymaking,1.21.1-17,item/acacia_wreath_door,illustrated,
 merrymaking,1.21.1-17,item/acacia_wreath_lights_multi_door,illustrated,

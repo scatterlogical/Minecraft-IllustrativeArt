@@ -4,7 +4,6 @@
   "native": {},
   "review": {
     "block/high_powered_heating_coil_side_on": "Check aspect and frame timing",
-    "block/high_powered_heating_coil_top_on": "Check aspect and frame timing",
-    "gui/jei/entity_melting": "Needs dedicated drawing or model verification"
+    "block/high_powered_heating_coil_top_on": "Check aspect and frame timing"
   }
 }

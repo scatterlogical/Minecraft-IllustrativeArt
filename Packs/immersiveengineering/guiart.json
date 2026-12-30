@@ -1,0 +1,775 @@
+{
+  "gui/chunk_loader": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:orange", 0, 75, 176, 166],
+      ["well", 7, 82, 162, 77],
+      ["bar:orange", 7, 173, 18, 2],
+      ["bar:orange", 151, 173, 18, 2],
+      ["bar:orange", 7, 193, 18, 2],
+      ["bar:orange", 151, 193, 18, 2],
+      ["bar:orange", 7, 213, 162, 4],
+      ["panel:paper", 6, 0, 100, 75],
+      ["well", 10, 4, 92, 67],
+      ["strip:paper", 2, 29, 4, 13],
+      ["strip:paper", 106, 29, 4, 13],
+      ["strip:blue", 176, 75, 2, 16],
+      ["slots", 7, 155, 18, 18],
+      ["slots", 151, 155, 18, 18],
+      ["slots", 25, 159, 126, 54],
+      ["slots", 7, 175, 18, 18],
+      ["slots", 151, 175, 18, 18],
+      ["slots", 7, 195, 18, 18],
+      ["slots", 151, 195, 18, 18],
+      ["slots", 7, 215, 36, 18],
+      ["slots", 61, 215, 108, 18],
+      ["slots", 43, 217, 18, 18]
+    ]
+  },
+  "gui/machine_interface": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:orange", 0, 0, 23, 186],
+      ["panel:orange", 25, 0, 16, 186],
+      ["panel:orange", 43, 0, 41, 186],
+      ["spark:off", 136, 18, 8, 16],
+      ["bar:off", 145, 18, 2, 16],
+      ["spark:off", 148, 18, 8, 16],
+      ["panel:steel", 182, 18, 26, 16],
+      ["bar:off", 136, 35, 8, 2],
+      ["spark:orange", 173, 43, 8, 16],
+      ["bar:light", 182, 43, 2, 16],
+      ["spark:orange", 185, 43, 8, 16],
+      ["panel:orange", 112, 80, 144, 106],
+      ["spark:orange", 88, 186, 8, 16],
+      ["bar:light", 97, 186, 2, 16],
+      ["spark:orange", 100, 186, 8, 16],
+      ["slots", 6, 0, 36, 18],
+      ["slots", 6, 20, 36, 18],
+      ["slots", 6, 40, 36, 18],
+      ["slots", 6, 60, 36, 18],
+      ["slots", 6, 80, 36, 18],
+      ["slots", 6, 100, 36, 18],
+      ["slots", 6, 120, 36, 18],
+      ["slots", 6, 140, 36, 18],
+      ["slots", 24, 160, 18, 18]
+    ]
+  },
+  "gui/radio_tower": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:steel", 0, 0, 240, 182],
+      ["panel:paper", 70, 182, 64, 16],
+      ["well", 74, 186, 56, 8],
+      ["bar:light", 2, 200, 200, 28],
+      ["strip:paper", 233, 220, 10, 2],
+      ["stud:light", 218, 228, 11, 11],
+      ["stud:light", 234, 228, 11, 11],
+      ["panel:orange", 0, 240, 92, 16],
+      ["strip:paper", 56, 238, 36, 2],
+      ["strip:orange", 226, 254, 10, 2],
+      ["spark:light", 149, 249, 6, 3],
+      ["slots", 56, 237, 36, 18]
+    ]
+  },
+  "gui/shelf": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:orange", 0, 0, 176, 232],
+      ["slots", 7, 8, 18, 18],
+      ["slots", 151, 8, 18, 18],
+      ["slots", 25, 12, 126, 54],
+      ["slots", 7, 28, 18, 18],
+      ["slots", 151, 28, 18, 18],
+      ["slots", 7, 48, 18, 18],
+      ["slots", 151, 48, 18, 18],
+      ["slots", 7, 68, 36, 18],
+      ["slots", 61, 68, 108, 18],
+      ["slots", 43, 70, 18, 18],
+      ["slots", 43, 101, 18, 18],
+      ["slots", 7, 105, 36, 18],
+      ["slots", 61, 105, 108, 18],
+      ["slots", 7, 124, 162, 36],
+      ["slots", 7, 175, 162, 54]
+    ]
+  },
+  "gui/sprites/arc_furnace/progress": {
+    "w": 3,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["gauge", 0, 0, 3, 16]
+    ]
+  },
+  "gui/sprites/assembler/tank_overlay": {
+    "w": 20,
+    "h": 50,
+    "scale": 2,
+    "parts": [
+      ["tank", 0, 0, 20, 50]
+    ]
+  },
+  "gui/sprites/circuit_table/register_button": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["well", 0, 0, 18, 18]
+    ]
+  },
+  "gui/sprites/cloche/progress": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["progress:right", 0, 0, 12, 12]
+    ]
+  },
+  "gui/sprites/cloche/tank_overlay": {
+    "w": 20,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["tank", 0, 0, 20, 51]
+    ]
+  },
+  "gui/sprites/coke_oven/flame": {
+    "w": 9,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["fire", 0, 0, 9, 12]
+    ]
+  },
+  "gui/sprites/coke_oven/tank_overlay": {
+    "w": 20,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["tank", 0, 0, 20, 51]
+    ]
+  },
+  "gui/sprites/elements/checkbox": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["border", 0, 0, 8, 8]
+    ]
+  },
+  "gui/sprites/elements/circuit_button": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["well", 0, 0, 18, 18]
+    ]
+  },
+  "gui/sprites/elements/hud_elements": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["dial", 0, 4, 106, 70],
+      ["dial:empty", 108, 4, 62, 70],
+      ["dial:fire", 172, 4, 42, 70],
+      ["dial:full", 214, 4, 42, 70],
+      ["paper", 0, 76, 60, 16],
+      ["needle", 90, 76, 32, 8],
+      ["machineFace", 0, 92, 63, 102],
+      ["dial:vertical", 66, 92, 24, 128],
+      ["crosshair", 126, 186, 130, 66]
+    ]
+  },
+  "gui/sprites/fermenter/tank_overlay": {
+    "w": 20,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["tank", 0, 0, 20, 51]
+    ]
+  },
+  "gui/sprites/hud/checkbox": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["border", 0, 0, 8, 8]
+    ]
+  },
+  "gui/sprites/hud/gauge_fire_empty": {
+    "w": 31,
+    "h": 62,
+    "scale": 2,
+    "parts": [
+      ["dial:fire", 0, 0, 31, 62]
+    ]
+  },
+  "gui/sprites/hud/gauge_full_empty": {
+    "w": 31,
+    "h": 62,
+    "scale": 2,
+    "parts": [
+      ["dial", 0, 0, 31, 62]
+    ]
+  },
+  "gui/sprites/hud/gauge_no_item": {
+    "w": 53,
+    "h": 72,
+    "scale": 2,
+    "parts": [
+      ["dial:empty", 0, 0, 53, 72]
+    ]
+  },
+  "gui/sprites/hud/gauge_pointer": {
+    "w": 32,
+    "h": 7,
+    "scale": 4,
+    "parts": [
+      ["needle", 0, 0, 32, 7]
+    ]
+  },
+  "gui/sprites/hud/gauge_vertical": {
+    "w": 24,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["dial:vertical", 0, 0, 24, 128]
+    ]
+  },
+  "gui/sprites/hud/gauge_vertical_pointer": {
+    "w": 14,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["needle:vertical", 4, 0, 10, 7]
+    ]
+  },
+  "gui/sprites/hud/gauge_vertical_step": {
+    "w": 14,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["bar", 0, 0, 7, 7]
+    ]
+  },
+  "gui/sprites/hud/gauge_with_item": {
+    "w": 66,
+    "h": 72,
+    "scale": 2,
+    "parts": [
+      ["dial:full", 0, 0, 66, 72]
+    ]
+  },
+  "gui/sprites/hud/no_flame": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["!fire:off", 0, 0, 12, 12]
+    ]
+  },
+  "gui/sprites/hud/railgun_base": {
+    "w": 64,
+    "h": 32,
+    "scale": 2,
+    "parts": [
+      ["panel:steel", 0, 8, 64, 24],
+      ["strip:orange", 19, 0, 45, 8]
+    ]
+  },
+  "gui/sprites/hud/scope": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["scope", 0, 0, 256, 256]
+    ]
+  },
+  "gui/sprites/hud/shield_flash_cooldown": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["circle:dark", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/hud/shield_shock_cooldown": {
+    "w": 12,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["shield:dark", 0, 0, 12, 16]
+    ]
+  },
+  "gui/sprites/hud/shield_upgrade_flash": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["shield", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/hud/shield_upgrade_shock": {
+    "w": 12,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["shield:brown", 0, 0, 12, 16]
+    ]
+  },
+  "gui/sprites/hud/shield_upgrades_base": {
+    "w": 64,
+    "h": 22,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 0, 0, 64, 22]
+    ]
+  },
+  "gui/sprites/hud/square_in": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["well", 0, 0, 18, 18]
+    ]
+  },
+  "gui/sprites/hud/square_out": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["panel", 0, 0, 18, 18]
+    ]
+  },
+  "gui/sprites/hud/text_label": {
+    "w": 64,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 64, 16]
+    ]
+  },
+  "gui/sprites/hud/toast_manual": {
+    "w": 160,
+    "h": 48,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 160, 48]
+    ]
+  },
+  "gui/sprites/hud/with_flame": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["!fire", 0, 0, 12, 12]
+    ]
+  },
+  "gui/sprites/item_batcher/mode_all": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["!down", 0, 0, 18, 18]
+    ]
+  },
+  "gui/sprites/item_batcher/mode_single": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["!down+down", 0, 0, 18, 18]
+    ]
+  },
+  "gui/sprites/machine_interface/color_button": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["slate", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/machine_interface/select_box": {
+    "w": 14,
+    "h": 16,
+    "scale": 8,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 14,
+          "height": 16,
+          "border": 5
+        }
+      }
+    },
+    "parts": [
+      ["panel", 0, 0, 14, 16]
+    ]
+  },
+  "gui/sprites/machine_interface/select_button": {
+    "w": 10,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!down", 0, 0, 10, 16]
+    ]
+  },
+  "gui/sprites/mixer/output_all": {
+    "w": 30,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["!arrow+fluid", 0, 0, 30, 16]
+    ]
+  },
+  "gui/sprites/mixer/output_bottom": {
+    "w": 30,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["!arrow", 0, 0, 30, 16]
+    ]
+  },
+  "gui/sprites/mixer/progress": {
+    "w": 3,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["gauge", 0, 0, 3, 16]
+    ]
+  },
+  "gui/sprites/radio_tower/save_color": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["panel", 5, 10, 7, 4]
+    ]
+  },
+  "gui/sprites/redstone_configuration/color_false": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["slate", 0, 0, 12, 12]
+    ]
+  },
+  "gui/sprites/redstone_configuration/color_true": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["slate:light", 0, 0, 12, 12]
+    ]
+  },
+  "gui/sprites/refinery/tank_overlay": {
+    "w": 20,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["tank", 0, 0, 20, 51]
+    ]
+  },
+  "gui/sprites/revolver/drum_extend": {
+    "w": 79,
+    "h": 39,
+    "scale": 2,
+    "parts": [
+      ["cylinder:extended", 0, 0, 79, 39]
+    ]
+  },
+  "gui/sprites/revolver/drum_second": {
+    "w": 103,
+    "h": 74,
+    "scale": 2,
+    "parts": [
+      ["slots", 0, 1, 18, 18],
+      ["slots", 19, 1, 18, 18],
+      ["slots", 38, 1, 18, 18],
+      ["slots", 57, 1, 18, 18],
+      ["slots", 76, 9, 18, 18],
+      ["slots", 84, 28, 18, 18],
+      ["slots", 76, 47, 18, 18],
+      ["slots", 57, 55, 18, 18],
+      ["slots", 38, 47, 18, 18],
+      ["slots", 38, 28, 18, 18],
+      ["slots", 19, 28, 18, 18],
+      ["slots", 0, 28, 18, 18],
+      ["well:dark", 60, 32, 12, 11]
+    ]
+  },
+  "gui/sprites/revolver/drum_single": {
+    "w": 74,
+    "h": 74,
+    "scale": 2,
+    "parts": [
+      ["cylinder", 0, 0, 74, 74]
+    ]
+  },
+  "gui/sprites/slider_horizontal/center": {
+    "w": 2,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["slate:dark", 0, 0, 2, 8]
+    ]
+  },
+  "gui/sprites/slider_horizontal/left": {
+    "w": 5,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["slate:dark", 0, 0, 5, 8]
+    ]
+  },
+  "gui/sprites/slider_horizontal/right": {
+    "w": 4,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["slate:dark", 0, 0, 4, 8]
+    ]
+  },
+  "gui/sprites/slider_horizontal/slider": {
+    "w": 4,
+    "h": 6,
+    "scale": 8,
+    "parts": [
+      ["slate:dark", 0, 0, 4, 6]
+    ]
+  },
+  "gui/sprites/slider_vertical/bottom": {
+    "w": 6,
+    "h": 4,
+    "scale": 8,
+    "parts": [
+      ["slate:dark", 0, 0, 6, 4]
+    ]
+  },
+  "gui/sprites/slider_vertical/button_bottom": {
+    "w": 4,
+    "h": 2,
+    "scale": 8,
+    "parts": [
+      ["slate:dark", 0, 0, 4, 2]
+    ]
+  },
+  "gui/sprites/slider_vertical/button_center": {
+    "w": 4,
+    "h": 2,
+    "scale": 8,
+    "parts": [
+      ["slate:dark", 0, 0, 4, 2]
+    ]
+  },
+  "gui/sprites/slider_vertical/button_top": {
+    "w": 4,
+    "h": 2,
+    "scale": 8,
+    "parts": [
+      ["slate:dark", 0, 0, 4, 2]
+    ]
+  },
+  "gui/sprites/slider_vertical/center": {
+    "w": 6,
+    "h": 2,
+    "scale": 8,
+    "parts": [
+      ["slate:dark", 0, 0, 6, 2]
+    ]
+  },
+  "gui/sprites/slider_vertical/top": {
+    "w": 6,
+    "h": 4,
+    "scale": 8,
+    "parts": [
+      ["slate:dark", 0, 0, 6, 4]
+    ]
+  },
+  "gui/sprites/squeezer/tank_overlay": {
+    "w": 20,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["tank", 0, 0, 20, 51]
+    ]
+  },
+  "gui/sprites/switchboard/ident": {
+    "w": 12,
+    "h": 11,
+    "scale": 8,
+    "parts": [
+      ["!revert", 0, 0, 12, 11]
+    ]
+  },
+  "gui/sprites/switchboard/invert": {
+    "w": 12,
+    "h": 11,
+    "scale": 8,
+    "parts": [
+      ["!revert:red", 0, 0, 12, 11]
+    ]
+  },
+  "gui/sprites/switchboard/plug": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["plug", 4, 1, 12, 15]
+    ]
+  },
+  "gui/sprites/turret/burn": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!fire", 0, 0, 14, 14]
+    ]
+  },
+  "gui/sprites/turret/button_add": {
+    "w": 24,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["slate", 0, 0, 24, 16]
+    ]
+  },
+  "gui/sprites/turret/eject": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!down", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/turret/no_burn": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!fire:off", 0, 0, 14, 14]
+    ]
+  },
+  "gui/sprites/turret/no_eject": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!down:off", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/turret/tank_background": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:orange", 0, 0, 176, 190],
+      ["well", 7, 7, 162, 101],
+      ["bar:orange", 7, 122, 18, 2],
+      ["bar:orange", 151, 122, 18, 2],
+      ["bar:orange", 7, 142, 18, 2],
+      ["bar:orange", 151, 142, 18, 2],
+      ["bar:orange", 7, 162, 162, 4],
+      ["slots", 7, 104, 18, 18],
+      ["slots", 151, 104, 18, 18],
+      ["slots", 25, 108, 126, 54],
+      ["slots", 7, 124, 18, 18],
+      ["slots", 151, 124, 18, 18],
+      ["slots", 7, 144, 18, 18],
+      ["slots", 151, 144, 18, 18],
+      ["slots", 7, 164, 36, 18],
+      ["slots", 61, 164, 108, 18],
+      ["slots", 43, 166, 18, 18]
+    ]
+  },
+  "gui/sprites/turret/tank_overlay": {
+    "w": 20,
+    "h": 51,
+    "scale": 2,
+    "parts": [
+      ["tank", 0, 0, 20, 51]
+    ]
+  },
+  "gui/switchboard": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["planks", 0, 0, 240, 138],
+      ["slate:orange", 1, 5, 13, 14],
+      ["dial", 1, 20, 13, 14],
+      ["slate:orange", 1, 84, 13, 14],
+      ["dial", 1, 99, 13, 14],
+      ["slate:orange", 16, 5, 13, 14],
+      ["dial", 16, 20, 13, 14],
+      ["slate:off", 16, 84, 13, 14],
+      ["dial", 16, 99, 13, 14],
+      ["slate:orange", 31, 5, 13, 14],
+      ["dial", 31, 20, 13, 14],
+      ["slate:off", 31, 84, 13, 14],
+      ["dial", 31, 99, 13, 14],
+      ["slate:orange", 46, 5, 13, 14],
+      ["dial", 46, 20, 13, 14],
+      ["slate:off", 46, 84, 13, 14],
+      ["dial", 46, 99, 13, 14],
+      ["slate:orange", 61, 5, 13, 14],
+      ["dial", 61, 20, 13, 14],
+      ["slate:off", 61, 84, 13, 14],
+      ["dial", 61, 99, 13, 14],
+      ["slate:orange", 76, 5, 13, 14],
+      ["dial", 76, 20, 13, 14],
+      ["slate:off", 76, 84, 13, 14],
+      ["dial", 76, 99, 13, 14],
+      ["slate:orange", 91, 5, 13, 14],
+      ["dial", 91, 20, 13, 14],
+      ["slate:off", 91, 84, 13, 14],
+      ["dial", 91, 99, 13, 14],
+      ["slate:orange", 106, 5, 13, 14],
+      ["dial", 106, 20, 13, 14],
+      ["slate:off", 106, 84, 13, 14],
+      ["dial", 106, 99, 13, 14],
+      ["slate:orange", 121, 5, 13, 14],
+      ["dial", 121, 20, 13, 14],
+      ["slate:off", 121, 84, 13, 14],
+      ["dial", 121, 99, 13, 14],
+      ["slate:orange", 136, 5, 13, 14],
+      ["dial", 136, 20, 13, 14],
+      ["slate:off", 136, 84, 13, 14],
+      ["dial", 136, 99, 13, 14],
+      ["slate:orange", 151, 5, 13, 14],
+      ["dial", 151, 20, 13, 14],
+      ["slate:off", 151, 84, 13, 14],
+      ["dial", 151, 99, 13, 14],
+      ["slate:orange", 166, 5, 13, 14],
+      ["dial", 166, 20, 13, 14],
+      ["slate:off", 166, 84, 13, 14],
+      ["dial", 166, 99, 13, 14],
+      ["slate:orange", 181, 5, 13, 14],
+      ["dial", 181, 20, 13, 14],
+      ["slate:off", 181, 84, 13, 14],
+      ["dial", 181, 99, 13, 14],
+      ["slate:orange", 196, 5, 13, 14],
+      ["dial", 196, 20, 13, 14],
+      ["slate:off", 196, 84, 13, 14],
+      ["dial", 196, 99, 13, 14],
+      ["slate:orange", 211, 5, 13, 14],
+      ["dial", 211, 20, 13, 14],
+      ["slate:off", 211, 84, 13, 14],
+      ["dial", 211, 99, 13, 14],
+      ["slate:orange", 226, 5, 13, 14],
+      ["dial", 226, 20, 13, 14],
+      ["slate:orange", 226, 84, 13, 14],
+      ["dial", 226, 99, 13, 14]
+    ]
+  }
+}

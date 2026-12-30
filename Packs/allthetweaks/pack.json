@@ -17,23 +17,12 @@
     "icons_sky/icon_48x48": "Retain original branding or reference material",
     "icons_slop/icon_16x16": "Retain original branding or reference material",
     "icons_slop/icon_32x32": "Retain original branding or reference material",
-    "icons_slop/icon_48x48": "Retain original branding or reference material"
+    "icons_slop/icon_48x48": "Retain original branding or reference material",
+    "gui/title/background.3": "instructional_screenshot",
+    "gui/title/background.2": "instructional_screenshot",
+    "gui/title/background.1": "instructional_screenshot",
+    "gui/title/background.0": "instructional_screenshot",
+    "gui/the_other": "identity_mark"
   },
-  "review": {
-    "gui/options_background.0": "Verify title and loading screen layout",
-    "gui/options_background.1": "Verify title and loading screen layout",
-    "gui/options_background.2": "Verify title and loading screen layout",
-    "gui/options_background.3": "Verify title and loading screen layout",
-    "gui/options_background.4": "Verify title and loading screen layout",
-    "gui/options_background.5": "Verify title and loading screen layout",
-    "gui/the_other": "Verify title and loading screen layout",
-    "gui/title/16x16": "Verify title and loading screen layout",
-    "gui/title/32x32": "Verify title and loading screen layout",
-    "gui/title/background.0": "Verify title and loading screen layout",
-    "gui/title/background.1": "Verify title and loading screen layout",
-    "gui/title/background.2": "Verify title and loading screen layout",
-    "gui/title/background.3": "Verify title and loading screen layout",
-    "gui/title/pie": "Verify title and loading screen layout",
-    "gui/title/pie-loading": "Verify title and loading screen layout"
-  }
+  "review": {}
 }

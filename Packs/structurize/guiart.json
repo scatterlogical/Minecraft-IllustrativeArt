@@ -1,0 +1,666 @@
+{
+  "gui/builderhut/builder_button_large": {
+    "w": 171,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 171, 16]
+    ]
+  },
+  "gui/builderhut/builder_button_large_sewn": {
+    "w": 171,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 171, 16]
+    ]
+  },
+  "gui/builderhut/builder_button_medium": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 86, 16]
+    ]
+  },
+  "gui/builderhut/builder_button_medium_large": {
+    "w": 129,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 129, 16]
+    ]
+  },
+  "gui/builderhut/builder_button_medium_sewn": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 86, 16]
+    ]
+  },
+  "gui/builderhut/builder_button_mini": {
+    "w": 14,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["paper", 0, 0, 14, 15]
+    ]
+  },
+  "gui/builderhut/builder_button_modular_left": {
+    "w": 7,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["paper", 0, 0, 7, 16]
+    ]
+  },
+  "gui/builderhut/builder_button_modular_left_sewn": {
+    "w": 7,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["paper", 0, 0, 7, 16]
+    ]
+  },
+  "gui/builderhut/builder_button_modular_middle": {
+    "w": 151,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 151, 16]
+    ]
+  },
+  "gui/builderhut/builder_button_modular_right": {
+    "w": 7,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["paper", 0, 0, 7, 16]
+    ]
+  },
+  "gui/builderhut/builder_button_modular_right_sewn": {
+    "w": 7,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["paper", 0, 0, 7, 16]
+    ]
+  },
+  "gui/builderhut/builder_button_small": {
+    "w": 64,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 64, 16]
+    ]
+  },
+  "gui/builderhut/builder_button_very_small": {
+    "w": 29,
+    "h": 15,
+    "scale": 4,
+    "parts": [
+      ["paper", 0, 0, 29, 15]
+    ]
+  },
+  "gui/builderhut/builder_charcoal_chalk": {
+    "w": 19,
+    "h": 59,
+    "scale": 2,
+    "parts": [
+      ["chalk", 0, 1, 19, 58]
+    ]
+  },
+  "gui/builderhut/builder_papper": {
+    "w": 190,
+    "h": 244,
+    "scale": 2,
+    "parts": [
+      ["paper", 6, 7, 178, 237]
+    ]
+  },
+  "gui/builderhut/builder_papper_sketch": {
+    "w": 190,
+    "h": 244,
+    "scale": 2,
+    "parts": [
+      ["sketch", 6, 7, 178, 233]
+    ]
+  },
+  "gui/builderhut/builder_sketch_arrow_left_a": {
+    "w": 26,
+    "h": 8,
+    "scale": 4,
+    "parts": [
+      ["turn", 0, 0, 26, 8]
+    ]
+  },
+  "gui/builderhut/builder_sketch_arrow_left_b": {
+    "w": 26,
+    "h": 8,
+    "scale": 4,
+    "parts": [
+      ["turn", 0, 0, 26, 8]
+    ]
+  },
+  "gui/builderhut/builder_sketch_arrow_left_c": {
+    "w": 26,
+    "h": 8,
+    "scale": 4,
+    "parts": [
+      ["turn", 0, 0, 26, 7]
+    ]
+  },
+  "gui/builderhut/builder_sketch_arrow_left_d": {
+    "w": 26,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["turn", 0, 0, 26, 15]
+    ]
+  },
+  "gui/builderhut/builder_sketch_arrow_right_a": {
+    "w": 26,
+    "h": 8,
+    "scale": 4,
+    "parts": [
+      ["turn", 0, 0, 26, 8]
+    ]
+  },
+  "gui/builderhut/builder_sketch_arrow_right_b": {
+    "w": 26,
+    "h": 8,
+    "scale": 4,
+    "parts": [
+      ["turn", 0, 0, 26, 8]
+    ]
+  },
+  "gui/builderhut/builder_sketch_arrow_right_c": {
+    "w": 26,
+    "h": 8,
+    "scale": 4,
+    "parts": [
+      ["turn", 0, 0, 26, 7]
+    ]
+  },
+  "gui/builderhut/builder_sketch_arrow_right_d": {
+    "w": 26,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["turn", 0, 0, 26, 15]
+    ]
+  },
+  "gui/builderhut/builder_sketch_center": {
+    "w": 154,
+    "h": 15,
+    "scale": 2,
+    "parts": [
+      ["bar", 0, 0, 154, 15]
+    ]
+  },
+  "gui/builderhut/builder_sketch_left": {
+    "w": 6,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["brace", 0, 0, 6, 15]
+    ]
+  },
+  "gui/builderhut/builder_sketch_right": {
+    "w": 6,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["brace", 0, 0, 6, 15]
+    ]
+  },
+  "gui/builderhut/button_x": {
+    "w": 14,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["!cross:red", 0, 0, 14, 15]
+    ]
+  },
+  "gui/builderhut/checkbox_checked": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!check:green", 1, 0, 14, 15]
+    ]
+  },
+  "gui/builderhut/checkbox_empty": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["border", 1, 0, 14, 15]
+    ]
+  },
+  "gui/builderhut/turn_page_left": {
+    "w": 18,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["bentBack:blue", 0, 0, 18, 10]
+    ]
+  },
+  "gui/builderhut/turn_page_right": {
+    "w": 18,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["bent:blue", 0, 0, 18, 10]
+    ]
+  },
+  "gui/buildtool/back_medium": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["!revert", 0, 0, 86, 16]
+    ]
+  },
+  "gui/buildtool/blueprint_medium": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:blue", 0, 0, 86, 16]
+    ]
+  },
+  "gui/buildtool/button_blueprint": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:blue", 0, 0, 86, 16]
+    ]
+  },
+  "gui/buildtool/button_blueprint_back": {
+    "w": 20,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["ribbon:blue", 0, 0, 20, 16]
+    ]
+  },
+  "gui/buildtool/button_blueprint_creative": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:blue", 0, 0, 86, 16]
+    ]
+  },
+  "gui/buildtool/button_blueprint_creative_variant": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:blue", 0, 0, 86, 16]
+    ]
+  },
+  "gui/buildtool/button_blueprint_disabled": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:blue", 0, 0, 86, 16]
+    ]
+  },
+  "gui/buildtool/button_blueprint_disabled_variant": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:blue", 0, 0, 86, 16]
+    ]
+  },
+  "gui/buildtool/button_blueprint_selected": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:orange", 0, 0, 86, 17]
+    ]
+  },
+  "gui/buildtool/button_blueprint_selected_creative": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:orange", 0, 0, 86, 17]
+    ]
+  },
+  "gui/buildtool/button_blueprint_selected_creative_variant": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:orange", 0, 0, 86, 17]
+    ]
+  },
+  "gui/buildtool/button_blueprint_selected_variant": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:orange", 0, 0, 86, 17]
+    ]
+  },
+  "gui/buildtool/button_blueprint_variant": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:blue", 0, 0, 86, 16]
+    ]
+  },
+  "gui/buildtool/button_medium": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:light", 0, 0, 86, 16]
+    ]
+  },
+  "gui/buildtool/button_medium_disabled": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:gold", 0, 0, 86, 16]
+    ]
+  },
+  "gui/buildtool/cancel": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["!cross:red", 4, 4, 24, 25]
+    ]
+  },
+  "gui/buildtool/confirm": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["!check:green", 4, 4, 24, 25]
+    ]
+  },
+  "gui/buildtool/copy": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["copy", 6, 4, 20, 25]
+    ]
+  },
+  "gui/buildtool/cut": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["cut", 5, 6, 22, 21]
+    ]
+  },
+  "gui/buildtool/default": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["house", 0, 0, 20, 20]
+    ]
+  },
+  "gui/buildtool/disabled_blueprint_medium": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:blue", 0, 0, 86, 16]
+    ]
+  },
+  "gui/buildtool/down": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["down:blue", 7, 2, 19, 29]
+    ]
+  },
+  "gui/buildtool/down_green": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["down:green", 7, 2, 19, 29]
+    ]
+  },
+  "gui/buildtool/down_red": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["down:red", 7, 2, 19, 29]
+    ]
+  },
+  "gui/buildtool/left": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["left:blue", 2, 6, 28, 20]
+    ]
+  },
+  "gui/buildtool/left_green": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["left:green", 2, 6, 28, 20]
+    ]
+  },
+  "gui/buildtool/left_red": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["left:red", 2, 6, 28, 20]
+    ]
+  },
+  "gui/buildtool/leveled_blueprint_medium": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:blue", 0, 0, 86, 15]
+    ]
+  },
+  "gui/buildtool/leveled_selected_blueprint_medium": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:green", 0, 0, 86, 15]
+    ]
+  },
+  "gui/buildtool/minus": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["minus:gold", 4, 13, 24, 6]
+    ]
+  },
+  "gui/buildtool/minus_green": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["minus:green", 4, 13, 24, 6]
+    ]
+  },
+  "gui/buildtool/minus_red": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["minus:red", 4, 13, 24, 6]
+    ]
+  },
+  "gui/buildtool/mirror": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["mirror", 1, 1, 30, 31]
+    ]
+  },
+  "gui/buildtool/mirror_green": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["mirror:green", 1, 1, 30, 30]
+    ]
+  },
+  "gui/buildtool/paste": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["clipboard:blue", 6, 2, 20, 28]
+    ]
+  },
+  "gui/buildtool/plus": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["plus:gold", 4, 4, 24, 25]
+    ]
+  },
+  "gui/buildtool/plus_green": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["plus:green", 4, 4, 24, 25]
+    ]
+  },
+  "gui/buildtool/plus_red": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["plus:red", 4, 4, 24, 25]
+    ]
+  },
+  "gui/buildtool/right": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["arrow:blue", 2, 6, 28, 20]
+    ]
+  },
+  "gui/buildtool/right_green": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["arrow:green", 2, 6, 28, 20]
+    ]
+  },
+  "gui/buildtool/right_red": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["arrow:red", 2, 6, 28, 20]
+    ]
+  },
+  "gui/buildtool/rotateleft": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["bentBack:gold", 2, 10, 28, 13]
+    ]
+  },
+  "gui/buildtool/rotateleftsmall": {
+    "w": 32,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["bentBack:gold", 2, 1, 28, 13]
+    ]
+  },
+  "gui/buildtool/rotateright": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["bent:gold", 2, 10, 28, 13]
+    ]
+  },
+  "gui/buildtool/rotaterightsmall": {
+    "w": 32,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["bent:gold", 2, 1, 28, 13]
+    ]
+  },
+  "gui/buildtool/selected_blueprint_medium": {
+    "w": 86,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["ribbon:green", 0, 0, 86, 15]
+    ]
+  },
+  "gui/buildtool/settings": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["gear", 2, 2, 16, 16]
+    ]
+  },
+  "gui/buildtool/undoredo": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["reset:gold", 2, 2, 28, 28]
+    ]
+  },
+  "gui/buildtool/up": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["up:blue", 7, 2, 19, 29]
+    ]
+  },
+  "gui/buildtool/up_green": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["up:green", 7, 2, 19, 29]
+    ]
+  },
+  "gui/buildtool/up_red": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["up:red", 7, 2, 19, 29]
+    ]
+  }
+}

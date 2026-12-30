@@ -3,13 +3,6 @@
   "version": "1.0.0",
   "native": {},
   "review": {
-    "gui/limb_icons": "Check interface layout and sprite bounds",
-    "gui/pilot_controls": "Check interface layout and sprite bounds",
-    "gui/sprites/hud/updated_hud_base": "Check interface layout and sprite bounds",
-    "gui/sprites/hud/updated_hud_empty": "Check interface layout and sprite bounds",
-    "gui/sprites/hud/updated_hud_full": "Check interface layout and sprite bounds",
-    "gui/sprites/hud/updated_hud_lava": "Check interface layout and sprite bounds",
-    "gui/tab_section": "Check interface layout and sprite bounds",
     "block/klaxium_casing_connected": "Check connected tile layout and joins",
     "block/walker/attach": "Check mapped mesh UVs",
     "block/walker/claw_foot": "Check mapped mesh UVs",

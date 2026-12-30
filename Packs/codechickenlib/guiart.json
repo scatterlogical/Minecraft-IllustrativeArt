@@ -1,0 +1,154 @@
+{
+  "gui/cursors/drag": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["move", 0, 0, 32, 32]
+    ]
+  },
+  "gui/cursors/resize_diag_tlbr": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["slash", 3, 3, 26, 26]
+    ]
+  },
+  "gui/cursors/resize_diag_trbl": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["backslash", 3, 3, 26, 26]
+    ]
+  },
+  "gui/cursors/resize_h": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["horizontal", 0, 9, 32, 14]
+    ]
+  },
+  "gui/cursors/resize_v": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["vertical", 9, 0, 14, 32]
+    ]
+  },
+  "gui/dynamic/button_borderless": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["slate", 0, 0, 64, 64]
+    ]
+  },
+  "gui/dynamic/button_borderless_pressed": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["slate:pressed", 0, 0, 64, 64]
+    ]
+  },
+  "gui/dynamic/button_highlight": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["slate:hot", 0, 0, 64, 64]
+    ]
+  },
+  "gui/dynamic/button_highlight_borderless": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["slate:hot", 0, 0, 64, 64]
+    ]
+  },
+  "gui/dynamic/button_highlight_pressed": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["slate:blue", 0, 0, 64, 64]
+    ]
+  },
+  "gui/dynamic/button_pressed": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["slate:pressed", 0, 0, 64, 64]
+    ]
+  },
+  "gui/dynamic/button_vanilla": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["slate", 0, 0, 64, 64]
+    ]
+  },
+  "gui/dynamic/button_vanilla_disabled": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["slate:off", 0, 0, 64, 64]
+    ]
+  },
+  "gui/dynamic/gui_borderless": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["tile:paper", 0, 0, 64, 64]
+    ]
+  },
+  "gui/dynamic/gui_vanilla": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 64, 64]
+    ]
+  },
+  "gui/widgets/energy_empty": {
+    "w": 64,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["meter:dark", 0, 0, 64, 128]
+    ]
+  },
+  "gui/widgets/energy_full": {
+    "w": 64,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["meter:red", 0, 0, 64, 128]
+    ]
+  },
+  "gui/widgets/progress_arrow_empty": {
+    "w": 22,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["progress:right", 0, 0, 22, 15]
+    ]
+  },
+  "gui/widgets/progress_arrow_full": {
+    "w": 22,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["progress:rightHot", 0, 0, 22, 16]
+    ]
+  }
+}

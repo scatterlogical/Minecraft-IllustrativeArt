@@ -1,0 +1,42 @@
+{
+  "gui/drying_basin_gui_jei": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 105, 54],
+      ["spark", 94, 13, 5, 9],
+      ["spark:orange", 4, 28, 14, 16],
+      ["spark:orange", 76, 28, 16, 16],
+      ["slots", 1, 7, 18, 18],
+      ["slots", 75, 7, 18, 18]
+    ]
+  },
+  "gui/mechanical_squeezer_gui_jei": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 120, 54],
+      ["well:gold", 39, 18, 16, 16],
+      ["slots", 75, 7, 18, 18],
+      ["slots", 97, 7, 18, 18],
+      ["slots", 1, 17, 18, 18],
+      ["slots", 75, 29, 18, 18],
+      ["slots", 97, 29, 18, 18]
+    ]
+  },
+  "gui/squeezer_gui_jei": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 116, 54],
+      ["slots", 75, 7, 18, 18],
+      ["slots", 97, 7, 18, 18],
+      ["slots", 1, 17, 18, 18],
+      ["slots", 75, 29, 18, 18],
+      ["slots", 97, 29, 18, 18]
+    ]
+  }
+}

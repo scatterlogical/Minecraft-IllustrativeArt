@@ -3,7 +3,6 @@
   "version": "13.2.5",
   "native": {},
   "review": {
-    "gui/icons": "Needs dedicated drawing or model verification",
     "slot/feet": "Needs dedicated drawing or model verification"
   }
 }

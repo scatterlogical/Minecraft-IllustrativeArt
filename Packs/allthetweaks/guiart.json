@@ -1,0 +1,82 @@
+{
+  "gui/options_background.0": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tile:green", 0, 0, 16, 16]
+    ]
+  },
+  "gui/options_background.1": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tile:blue", 0, 0, 16, 16]
+    ]
+  },
+  "gui/options_background.2": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tile:blue", 0, 0, 16, 16]
+    ]
+  },
+  "gui/options_background.3": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tile:pink", 0, 0, 16, 16]
+    ]
+  },
+  "gui/options_background.4": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tile:red", 0, 0, 16, 16]
+    ]
+  },
+  "gui/options_background.5": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tile:orange", 0, 0, 16, 16]
+    ]
+  },
+  "gui/title/16x16": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["pie", 1, 1, 14, 14]
+    ]
+  },
+  "gui/title/32x32": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["pie", 2, 3, 28, 27]
+    ]
+  },
+  "gui/title/pie": {
+    "w": 2048,
+    "h": 2048,
+    "scale": 1,
+    "parts": [
+      ["pie", 138, 185, 1753, 1737]
+    ]
+  },
+  "gui/title/pie-loading": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["pie", 1, 1, 14, 15]
+    ]
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "gui/jei/compat": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["tile:paper", 0, 0, 100, 100]
+    ]
+  },
+  "gui/manabar": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["ingredient:dark", 0, 0, 16, 16],
+      ["ingredient:dark", 16, 0, 16, 16],
+      ["ingredient:dark", 32, 0, 16, 16],
+      ["ingredient:dark", 48, 0, 16, 16],
+      ["ingredient:green", 0, 16, 16, 16],
+      ["ingredient:half", 16, 16, 16, 16],
+      ["ingredient:off", 32, 16, 16, 16],
+      ["ingredient:dark", 48, 16, 16, 16],
+      ["ingredient:green", 0, 32, 16, 16],
+      ["ingredient:green", 16, 32, 16, 16],
+      ["ingredient:half", 32, 32, 16, 16],
+      ["ingredient:off", 48, 32, 16, 16]
+    ]
+  },
+  "gui/sprites/hud/mana/almost_empty": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["ingredient:dark", 1, 5, 4, 3]
+    ]
+  },
+  "gui/sprites/hud/mana/almost_full": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["ingredient:green", 1, 2, 7, 6]
+    ]
+  },
+  "gui/sprites/hud/mana/container": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["ingredient:off", 0, 0, 9, 9]
+    ]
+  },
+  "gui/sprites/hud/mana/full": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["ingredient:green", 1, 1, 7, 7]
+    ]
+  },
+  "gui/sprites/hud/mana/half": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["ingredient:half", 1, 2, 6, 6]
+    ]
+  },
+  "gui/tabletaltar": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 192, 256],
+      ["spark", 4, 4, 15, 9],
+      ["border", 21, 4, 167, 24],
+      ["spark", 85, 29, 22, 22],
+      ["spark", 61, 53, 22, 22],
+      ["spark", 85, 53, 22, 22],
+      ["spark", 109, 53, 22, 22],
+      ["spark", 49, 85, 22, 22],
+      ["border", 73, 85, 70, 22],
+      ["screen", 50, 118, 93, 93],
+      ["bar", 185, 121, 3, 16],
+      ["spark", 179, 223, 9, 11],
+      ["well", 4, 227, 27, 25],
+      ["strip:paper", 192, 4, 64, 8],
+      ["strip:steel", 192, 40, 7, 5],
+      ["strip:steel", 192, 53, 7, 10],
+      ["strip:paper", 192, 20, 64, 8],
+      ["strip:steel", 192, 64, 7, 15],
+      ["slots", 51, 119, 18, 18],
+      ["slots", 85, 119, 18, 18],
+      ["slots", 117, 119, 18, 18]
+    ]
+  },
+  "gui/tabletcrafting": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 192, 256],
+      ["spark", 4, 4, 15, 9],
+      ["border", 21, 4, 167, 24],
+      ["spark", 29, 29, 22, 22],
+      ["spark", 53, 29, 22, 22],
+      ["spark", 77, 29, 22, 22],
+      ["spark", 29, 53, 22, 22],
+      ["spark", 53, 53, 22, 22],
+      ["spark", 77, 53, 22, 22],
+      ["border", 101, 53, 38, 22],
+      ["spark", 141, 53, 22, 22],
+      ["spark", 29, 77, 22, 22],
+      ["spark", 53, 77, 22, 22],
+      ["spark", 77, 77, 22, 22],
+      ["bar", 185, 121, 3, 16],
+      ["spark", 179, 223, 9, 11],
+      ["well", 4, 227, 27, 25],
+      ["strip:paper", 192, 4, 64, 8],
+      ["strip:paper", 192, 20, 64, 8]
+    ]
+  },
+  "gui/tabletdisplay": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 192, 256],
+      ["spark", 4, 4, 15, 9],
+      ["border", 21, 4, 167, 24],
+      ["well", 81, 41, 30, 30],
+      ["bar", 185, 121, 3, 16],
+      ["spark", 179, 223, 9, 11],
+      ["well", 4, 227, 27, 25],
+      ["strip:paper", 192, 4, 64, 8],
+      ["strip:paper", 192, 20, 64, 8]
+    ]
+  },
+  "gui/tabletgui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["strip:paper", 0, 1, 40, 15],
+      ["well", 16, 5, 20, 7],
+      ["strip:paper", 16, 16, 24, 7],
+      ["panel:paper", 64, 0, 192, 256],
+      ["spark", 68, 4, 15, 9],
+      ["border", 85, 4, 167, 24],
+      ["bar", 249, 121, 3, 16],
+      ["spark", 243, 223, 9, 11],
+      ["well", 68, 227, 27, 25],
+      ["strip:paper", 0, 68, 64, 8],
+      ["strip:paper", 0, 84, 64, 8],
+      ["panel:green", 0, 96, 64, 64],
+      ["panel:green", 0, 48, 48, 16],
+      ["strip:paper", 0, 1, 40, 15],
+      ["well", 16, 5, 20, 7],
+      ["strip:paper", 16, 16, 24, 7],
+      ["strip:paper", 32, 38, 16, 4],
+      ["strip:green", 17, 32, 14, 4],
+      ["strip:green", 38, 33, 4, 5],
+      ["strip:paper", 2, 42, 10, 2],
+      ["strip:green", 38, 42, 4, 5],
+      ["strip:green", 9, 38, 6, 4],
+      ["stud:green", 17, 32, 14, 15],
+      ["spark:green", 2, 33, 4, 4],
+      ["stud:green", 1, 34, 14, 12]
+    ]
+  },
+  "gui/tabletmortar": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 192, 256],
+      ["spark", 4, 4, 15, 9],
+      ["border", 21, 4, 167, 24],
+      ["spark", 48, 30, 16, 21],
+      ["border", 21, 53, 70, 22],
+      ["border", 97, 53, 38, 22],
+      ["spark", 141, 53, 22, 22],
+      ["bar", 185, 121, 3, 16],
+      ["spark", 179, 223, 9, 11],
+      ["well", 4, 227, 27, 25],
+      ["strip:paper", 192, 4, 64, 8],
+      ["strip:paper", 192, 20, 64, 8]
+    ]
+  },
+  "gui/tabletsmelting": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 192, 256],
+      ["spark", 4, 4, 15, 9],
+      ["border", 21, 4, 167, 24],
+      ["spark", 53, 37, 22, 22],
+      ["border", 81, 53, 38, 22],
+      ["spark", 125, 53, 22, 22],
+      ["spark", 53, 69, 22, 22],
+      ["bar", 185, 121, 3, 16],
+      ["spark", 179, 223, 9, 11],
+      ["well", 4, 227, 27, 25],
+      ["strip:paper", 192, 4, 64, 8],
+      ["strip:paper", 192, 20, 64, 8]
+    ]
+  }
+}

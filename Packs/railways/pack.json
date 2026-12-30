@@ -3,7 +3,6 @@
   "version": "0.2.1+neoforge-mc1.21.1",
   "native": {},
   "review": {
-    "gui/journeymap_train": "Check sprite layout",
     "item/dev_caps/crown": "Needs dedicated drawing or model verification",
     "item/dev_caps/ithundxr": "Needs dedicated drawing or model verification",
     "misc/dev_cape": "Check sprite layout",

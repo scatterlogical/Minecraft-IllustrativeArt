@@ -1,0 +1,38 @@
+{
+  "gui/sprites/accent": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 256,
+          "height": 256,
+          "border": 2
+        }
+      }
+    },
+    "parts": [
+      ["panel:dark", 0, 0, 256, 256]
+    ]
+  },
+  "gui/sprites/header": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 256,
+          "height": 256,
+          "border": 2
+        }
+      }
+    },
+    "parts": [
+      ["strip:dark", 0, 0, 256, 256]
+    ]
+  }
+}

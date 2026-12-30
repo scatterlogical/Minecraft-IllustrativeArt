@@ -8,8 +8,6 @@
     "block/steam_vent/steam_anim": "Check aspect and frame timing",
     "fluid/levitite_blend_flow": "Check fluid frames and tint",
     "fluid/levitite_blend_still": "Check fluid frames and tint",
-    "gui/advancement": "Check interface layout and sprite bounds",
-    "gui/sprites/banner": "Check interface layout and sprite bounds",
     "particle/levitite_splash1": "Check particle transparency and timing",
     "particle/levitite_splash2": "Check particle transparency and timing",
     "particle/levitite_splash3": "Check particle transparency and timing",

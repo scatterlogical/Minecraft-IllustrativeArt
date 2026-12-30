@@ -2,9 +2,5 @@
   "namespace": "betteradvancements",
   "version": "0.4.3.21",
   "native": {},
-  "review": {
-    "gui/tabs": "Check GUI sheet offsets and states",
-    "gui/widgets": "Check GUI sheet offsets and states",
-    "gui/window": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

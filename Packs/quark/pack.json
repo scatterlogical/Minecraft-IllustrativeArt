@@ -5,9 +5,6 @@
     "models/armor/backpack_layer_1": "Native transparent pass. Every texel has zero alpha."
   },
   "review": {
-    "gui/container/feeding_trough": "Check interface layout and sprite bounds",
-    "gui/reacharound_overlay_horizontal": "Check interface layout and sprite bounds",
-    "gui/reacharound_overlay_vertical": "Check interface layout and sprite bounds",
     "misc/dev_cape": "Needs dedicated drawing or model verification",
     "emote/cheer": "Check interface layout and sprite bounds",
     "emote/clap": "Check interface layout and sprite bounds",

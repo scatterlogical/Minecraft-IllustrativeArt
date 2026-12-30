@@ -2,8 +2,5 @@
   "namespace": "solargeneration",
   "version": "7.0.3",
   "native": {},
-  "review": {
-    "gui/advancements": "Needs dedicated drawing or model verification",
-    "gui/solar_panel": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

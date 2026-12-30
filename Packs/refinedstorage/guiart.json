@@ -1,0 +1,19 @@
+{
+  "gui/sprites/grid/tenth_anniversary_ribbon": {
+    "w": 82,
+    "h": 15,
+    "scale": 2,
+    "parts": [
+      ["strip:teal", 0, 0, 82, 15]
+    ]
+  },
+  "gui/tenth_anniversary": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 172, 92],
+      ["strip:teal", 0, 93, 176, 14]
+    ]
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "gui/big_book": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 221, 256]
+    ]
+  },
+  "gui/bookcase": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 16, 16, 144, 18],
+      ["slots", 16, 41, 144, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/clipboard": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["ledger", 20, 1, 146, 180]
+    ]
+  },
+  "gui/clipboard_block": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["ledger", 0, 0, 128, 148]
+    ]
+  },
+  "gui/clock": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 176, 166],
+      ["panel", 0, 0, 176, 35],
+      ["strip", 0, 159, 176, 7],
+      ["strip", 0, 33, 7, 128],
+      ["strip", 169, 33, 7, 128]
+    ]
+  },
+  "gui/clock_edit": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 144, 71]
+    ]
+  },
+  "gui/clock_trigger": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 160, 40]
+    ]
+  },
+  "gui/cookie_jar": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 31, 21, 18, 18],
+      ["slots", 63, 21, 18, 18],
+      ["slots", 95, 21, 18, 18],
+      ["slots", 127, 21, 18, 18],
+      ["slots", 31, 50, 18, 18],
+      ["slots", 63, 50, 18, 18],
+      ["slots", 95, 50, 18, 18],
+      ["slots", 127, 50, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/disc_rack": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 7, 33, 162, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/fancy_armor_stand": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 79, 7, 18, 72],
+      ["slots", 125, 7, 18, 72],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/fancy_crafter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 192],
+      ["well", 119, 30, 26, 26],
+      ["slots", 29, 16, 54, 54],
+      ["slots", 16, 77, 144, 18],
+      ["slots", 7, 109, 162, 54],
+      ["slots", 7, 167, 162, 18],
+      ["progress:right", 90, 35, 22, 15],
+      ["well", 119, 30, 26, 26]
+    ]
+  },
+  "gui/fancy_sign": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 148, 88]
+    ]
+  },
+  "gui/label": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 34, 25, 18, 18],
+      ["slots", 124, 25, 18, 18],
+      ["slots", 79, 44, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/potion_shelf": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 52, 14, 72, 18],
+      ["slots", 52, 33, 72, 18],
+      ["slots", 52, 52, 72, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/printing_table": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["well", 137, 30, 26, 26],
+      ["slots", 16, 16, 54, 54],
+      ["slots", 89, 34, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/shelf": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 52, 14, 18, 18],
+      ["slots", 106, 14, 18, 18],
+      ["slots", 52, 52, 18, 18],
+      ["slots", 106, 52, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/slotted_book": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["paper", 15, 0, 146, 126],
+      ["slots", 79, 33, 18, 18],
+      ["panel", 0, 126, 176, 97],
+      ["slots", 7, 140, 162, 54],
+      ["slots", 7, 198, 162, 18]
+    ]
+  },
+  "gui/sprites/experience_bar_background": {
+    "w": 82,
+    "h": 5,
+    "scale": 2,
+    "parts": [
+      ["bar:dark", 0, 0, 82, 5]
+    ]
+  },
+  "gui/sprites/experience_bar_progress": {
+    "w": 82,
+    "h": 5,
+    "scale": 2,
+    "parts": [
+      ["bar:green", 0, 0, 82, 5]
+    ]
+  },
+  "gui/sprites/level": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["gem", 0, 0, 9, 9]
+    ]
+  },
+  "gui/sprites/printing_table_progress": {
+    "w": 24,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["progress:right", 0, 0, 24, 16]
+    ]
+  },
+  "gui/stockroom_catalog": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["ledger", 0, 0, 220, 256]
+    ]
+  },
+  "gui/typewriter_page": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 100, 144]
+    ]
+  }
+}

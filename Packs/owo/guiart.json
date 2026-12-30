@@ -1,0 +1,58 @@
+{
+  "gui/buttons": {
+    "w": 64,
+    "h": 192,
+    "scale": 2,
+    "parts": [
+      ["stacked3", 0, 0, 64, 192]
+    ]
+  },
+  "gui/dropdown_icons": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["frame", 0, 0, 16, 12],
+      ["check", 16, 0, 16, 12],
+      ["right", 1, 12, 10, 10]
+    ]
+  },
+  "gui/scrollbar": {
+    "w": 64,
+    "h": 32,
+    "scale": 2,
+    "parts": [
+      ["hatch", 0, 0, 12, 16],
+      ["hatch:dark", 0, 16, 12, 16],
+      ["hatch", 13, 0, 12, 16],
+      ["hatch:dark", 13, 16, 12, 16],
+      ["bar", 26, 0, 6, 32],
+      ["well", 33, 0, 16, 32]
+    ]
+  },
+  "gui/slim_slider": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["slider", 0, 0, 16, 10]
+    ]
+  },
+  "gui/smol_checkbox": {
+    "w": 32,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["well", 0, 0, 13, 13],
+      ["cross", 13, 0, 13, 13]
+    ]
+  },
+  "gui/tabs": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["tabs4", 0, 0, 56, 48]
+    ]
+  }
+}

@@ -2,7 +2,5 @@
   "namespace": "not_enough_glyphs",
   "version": "4.6.2",
   "native": {},
-  "review": {
-    "gui/spell_binder": "Check interface layout and sprite bounds"
-  }
+  "review": {}
 }

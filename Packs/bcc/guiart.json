@@ -1,0 +1,11 @@
+{
+  "gui/icons": {
+    "w": 16,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["check:green", 0, 0, 16, 16],
+      ["cross:red", 0, 16, 16, 16]
+    ]
+  }
+}

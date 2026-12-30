@@ -9,25 +9,25 @@ actuallyadditions,1.3.26,block/oil_generator_top_animation,review,Check aspect a
 actuallyadditions,1.3.26,block/powered_furnace_front_animation,review,Check aspect and frame timing
 actuallyadditions,1.3.26,block/ranged_collector_glow,review,Check aspect and frame timing
 actuallyadditions,1.3.26,block/vertical_digger_top_animation,review,Check aspect and frame timing
-actuallyadditions,1.3.26,gui/booklet/page_atomic_reconstructor,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_coffee_machine,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_empowerer,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_engineer_house,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_farmer_cactus,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_farmer_crops,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_farmer_enderlilly,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_farmer_melons,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_farmer_redorchid,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_farmer_reeds,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_farmer_wart,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_fur_balls,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_jam_house,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_laser_relay,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_lava_factory,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_lush_caves,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_patreon,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_treasure_chest,review,Check interface layout and sprite bounds
-actuallyadditions,1.3.26,gui/booklet/page_worms,review,Check interface layout and sprite bounds
+actuallyadditions,1.3.26,gui/booklet/page_atomic_reconstructor,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_coffee_machine,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_empowerer,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_engineer_house,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_farmer_cactus,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_farmer_crops,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_farmer_enderlilly,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_farmer_melons,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_farmer_redorchid,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_farmer_reeds,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_farmer_wart,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_fur_balls,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_jam_house,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_laser_relay,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_lava_factory,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_lush_caves,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_patreon,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_treasure_chest,native,instructional_screenshot
+actuallyadditions,1.3.26,gui/booklet/page_worms,native,instructional_screenshot
 actuallyadditions,1.3.26,item/youtube,native,"Keep native branding, noise or technical helper"
 actuallyadditions,1.3.26,logo,review,Needs dedicated drawing or model verification
 aether,1.5.10,blur/inebriation_vignette,review,Check renderer and layer alignment
@@ -117,7 +117,7 @@ aether,1.5.10,entity/mobs/moa/skins/valkyrie_moa/valkyrie_moa_saddle,illustrated
 aether,1.5.10,entity/mobs/zephyr/zephyr_classic,illustrated,
 aether,1.5.10,entity/projectile/crystals/electric_ball,illustrated,
 aether,1.5.10,font/logomarks,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/menu_api/menu_icon_aether,review,Check interface layout and sprite bounds
+aether,1.5.10,gui/menu_api/menu_icon_aether,illustrated,
 aether,1.5.10,gui/sprites/boss_bar/slider,illustrated,
 aether,1.5.10,gui/sprites/boss_bar/slider_background,illustrated,
 aether,1.5.10,gui/sprites/boss_bar/sun_spirit,illustrated,
@@ -238,8 +238,8 @@ aether,1.5.10,gui/sprites/skins/temporary,illustrated,
 aether,1.5.10,gui/sprites/skins/temporary_highlighted,illustrated,
 aether,1.5.10,gui/sprites/title/button,illustrated,
 aether,1.5.10,gui/sprites/title/button_highlighted,illustrated,
-aether,1.5.10,gui/sprites/title/button_highlighted_small,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/title/aether,review,Check interface layout and sprite bounds
+aether,1.5.10,gui/sprites/title/button_highlighted_small,illustrated,
+aether,1.5.10,gui/title/aether,native,identity_mark
 aether,1.5.10,item/miscellaneous/skyroot_chest_boat,illustrated,
 aether,1.5.10,item/miscellaneous/skyroot_door,illustrated,
 aether,1.5.10,item/miscellaneous/skyroot_hanging_sign,illustrated,
@@ -306,10 +306,10 @@ buildinggadgets2,1.3.9,book/images/vertwall1,review,Check book page and illustra
 buildinggadgets2,1.3.9,book/images/vertwall2,review,Check book page and illustration layout
 buildinggadgets2,1.3.9,book/images/vertwall3,review,Check book page and illustration layout
 buildinggadgets2,1.3.9,book/images/vertwall4,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,gui/setting/affecttiles,review,Check interface layout and sprite bounds
-buildinggadgets2,1.3.9,gui/setting/affecttiles_selected,review,Check interface layout and sprite bounds
-buildinggadgets2,1.3.9,gui/setting/paste_replace,review,Check interface layout and sprite bounds
-buildinggadgets2,1.3.9,gui/setting/paste_replace_selected,review,Check interface layout and sprite bounds
+buildinggadgets2,1.3.9,gui/setting/affecttiles,illustrated,
+buildinggadgets2,1.3.9,gui/setting/affecttiles_selected,illustrated,
+buildinggadgets2,1.3.9,gui/setting/paste_replace,illustrated,
+buildinggadgets2,1.3.9,gui/setting/paste_replace_selected,illustrated,
 buildinggadgets2,1.3.9,item/redprint,illustrated,
 exposure,1.9.21,block/camera_stand,illustrated,
 exposure,1.9.21,block/flash,illustrated,
@@ -368,40 +368,40 @@ exposure,1.9.21,exposure/village/village_1,review,Check renderer and layer align
 exposure,1.9.21,exposure/village/village_2,review,Check renderer and layer alignment
 exposure,1.9.21,exposure/village/village_3,review,Check renderer and layer alignment
 exposure,1.9.21,exposure/village/village_4,review,Check renderer and layer alignment
-exposure,1.9.21,gui/album,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/camera_attachments,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/film_frame_inspect,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/filter/broken_interplanar_projector,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/filter/glass,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/filter/interplanar_projector,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/filter/stained_glass,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/item_list,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/item_rename,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/jei/photograph_printing,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/jei/photograph_stacking,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/lightroom,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/lightroom_film_overlays,review,Check interface layout and sprite bounds
+exposure,1.9.21,gui/album,illustrated,
+exposure,1.9.21,gui/camera_attachments,illustrated,
+exposure,1.9.21,gui/film_frame_inspect,illustrated,
+exposure,1.9.21,gui/filter/broken_interplanar_projector,illustrated,
+exposure,1.9.21,gui/filter/glass,illustrated,
+exposure,1.9.21,gui/filter/interplanar_projector,illustrated,
+exposure,1.9.21,gui/filter/stained_glass,illustrated,
+exposure,1.9.21,gui/item_list,illustrated,
+exposure,1.9.21,gui/item_rename,illustrated,
+exposure,1.9.21,gui/jei/photograph_printing,illustrated,
+exposure,1.9.21,gui/jei/photograph_stacking,illustrated,
+exposure,1.9.21,gui/lightroom,illustrated,
+exposure,1.9.21,gui/lightroom_film_overlays,illustrated,
 exposure,1.9.21,gui/sprites/album/cancel,illustrated,
 exposure,1.9.21,gui/sprites/album/cancel_disabled,illustrated,
 exposure,1.9.21,gui/sprites/album/cancel_highlighted,illustrated,
 exposure,1.9.21,gui/sprites/album/next_page,illustrated,
 exposure,1.9.21,gui/sprites/album/next_page_highlighted,illustrated,
-exposure,1.9.21,gui/sprites/album/photograph_slot,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/album/photograph_slot_empty,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/album/photograph_slot_empty_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/album/photograph_slot_highlighted,review,Check interface layout and sprite bounds
+exposure,1.9.21,gui/sprites/album/photograph_slot,illustrated,
+exposure,1.9.21,gui/sprites/album/photograph_slot_empty,native,transparent_placeholder
+exposure,1.9.21,gui/sprites/album/photograph_slot_empty_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/album/photograph_slot_highlighted,illustrated,
 exposure,1.9.21,gui/sprites/album/previous_page,illustrated,
 exposure,1.9.21,gui/sprites/album/previous_page_highlighted,illustrated,
 exposure,1.9.21,gui/sprites/album/sign,illustrated,
 exposure,1.9.21,gui/sprites/album/sign_disabled,illustrated,
 exposure,1.9.21,gui/sprites/album/sign_highlighted,illustrated,
-exposure,1.9.21,gui/sprites/camera_attachments/gold,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_attachments/gold_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_attachments/gold_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_attachments/regular,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_attachments/regular_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_attachments/regular_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/button_separator,review,Check interface layout and sprite bounds
+exposure,1.9.21,gui/sprites/camera_attachments/gold,illustrated,
+exposure,1.9.21,gui/sprites/camera_attachments/gold_disabled,illustrated,
+exposure,1.9.21,gui/sprites/camera_attachments/gold_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/camera_attachments/regular,illustrated,
+exposure,1.9.21,gui/sprites/camera_attachments/regular_disabled,illustrated,
+exposure,1.9.21,gui/sprites/camera_attachments/regular_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/button_separator,illustrated,
 exposure,1.9.21,gui/sprites/camera_controls/composition_guide/crosshair,illustrated,
 exposure,1.9.21,gui/sprites/camera_controls/composition_guide/crosshair_disabled,illustrated,
 exposure,1.9.21,gui/sprites/camera_controls/composition_guide/crosshair_highlighted,illustrated,
@@ -423,12 +423,12 @@ exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_off_highlighted,ill
 exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_on,illustrated,
 exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_on_disabled,illustrated,
 exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_on_highlighted,illustrated,
-exposure,1.9.21,gui/sprites/camera_controls/focal_length,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/focal_length_disalbed,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/focal_length_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/frame_counter,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/frame_counter_disalbed,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/frame_counter_highlighted,review,Check interface layout and sprite bounds
+exposure,1.9.21,gui/sprites/camera_controls/focal_length,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/focal_length_disalbed,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/focal_length_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/frame_counter,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/frame_counter_disalbed,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/frame_counter_highlighted,illustrated,
 exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_five,illustrated,
 exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_five_disabled,illustrated,
 exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_five_highlighted,illustrated,
@@ -444,22 +444,22 @@ exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_ten_highlighted,ill
 exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_two,illustrated,
 exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_two_disabled,illustrated,
 exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_two_highlighted,illustrated,
-exposure,1.9.21,gui/sprites/camera_controls/shutter_speed_dial,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/shutter_speed_dial_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/shutter_speed_dial_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/empty,review,Check interface layout and sprite bounds
+exposure,1.9.21,gui/sprites/camera_controls/shutter_speed_dial,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/shutter_speed_dial_disabled,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/shutter_speed_dial_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/empty,native,transparent_placeholder
 exposure,1.9.21,gui/sprites/lightroom/print_button,illustrated,
 exposure,1.9.21,gui/sprites/lightroom/print_button_disabled,illustrated,
 exposure,1.9.21,gui/sprites/lightroom/print_button_highlighted,illustrated,
-exposure,1.9.21,gui/sprites/lightroom/printing_mode_chromatic,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/lightroom/printing_mode_chromatic_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/lightroom/printing_mode_chromatic_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/lightroom/printing_mode_regular,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/lightroom/printing_mode_regular_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/lightroom/printing_mode_regular_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/toast/f1,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/toast/heads_up,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/toast/hover,review,Check interface layout and sprite bounds
+exposure,1.9.21,gui/sprites/lightroom/printing_mode_chromatic,illustrated,
+exposure,1.9.21,gui/sprites/lightroom/printing_mode_chromatic_disabled,illustrated,
+exposure,1.9.21,gui/sprites/lightroom/printing_mode_chromatic_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/lightroom/printing_mode_regular,illustrated,
+exposure,1.9.21,gui/sprites/lightroom/printing_mode_regular_disabled,illustrated,
+exposure,1.9.21,gui/sprites/lightroom/printing_mode_regular_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/toast/f1,illustrated,
+exposure,1.9.21,gui/sprites/toast/heads_up,illustrated,
+exposure,1.9.21,gui/sprites/toast/hover,illustrated,
 exposure,1.9.21,gui/sprites/widgets/cancel_button,illustrated,
 exposure,1.9.21,gui/sprites/widgets/cancel_button_disabled,illustrated,
 exposure,1.9.21,gui/sprites/widgets/cancel_button_highlighted,illustrated,
@@ -472,15 +472,15 @@ exposure,1.9.21,gui/sprites/widgets/next_button_highlighted,illustrated,
 exposure,1.9.21,gui/sprites/widgets/previous_button,illustrated,
 exposure,1.9.21,gui/sprites/widgets/previous_button_disabled,illustrated,
 exposure,1.9.21,gui/sprites/widgets/previous_button_highlighted,illustrated,
-exposure,1.9.21,gui/viewfinder/bsod_qr_code,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/viewfinder/bsod_sad_face,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/viewfinder/composition_guide/crosshair,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/viewfinder/composition_guide/none,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/viewfinder/composition_guide/quads,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/viewfinder/composition_guide/rule_of_thirds,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/viewfinder/no_film,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/viewfinder/remaining_frames,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/viewfinder/viewfinder,review,Check interface layout and sprite bounds
+exposure,1.9.21,gui/viewfinder/bsod_qr_code,native,functional_code
+exposure,1.9.21,gui/viewfinder/bsod_sad_face,illustrated,
+exposure,1.9.21,gui/viewfinder/composition_guide/crosshair,illustrated,
+exposure,1.9.21,gui/viewfinder/composition_guide/none,native,transparent_placeholder
+exposure,1.9.21,gui/viewfinder/composition_guide/quads,illustrated,
+exposure,1.9.21,gui/viewfinder/composition_guide/rule_of_thirds,illustrated,
+exposure,1.9.21,gui/viewfinder/no_film,illustrated,
+exposure,1.9.21,gui/viewfinder/remaining_frames,illustrated,
+exposure,1.9.21,gui/viewfinder/viewfinder,illustrated,
 exposure,1.9.21,item/aged_photograph,illustrated,
 exposure,1.9.21,item/album,illustrated,
 exposure,1.9.21,item/album_one,illustrated,
@@ -657,14 +657,14 @@ ftblibrary,2101.1.37,faces/upgrade_aquatic/great_thrasher,illustrated,
 ftblibrary,2101.1.37,faces/upgrade_aquatic/nautilus,illustrated,
 ftblibrary,2101.1.37,faces/upgrade_aquatic/thrasher,illustrated,
 ftblibrary,2101.1.37,faces/waddles/adelie_penguin,illustrated,
-ftblibrary,2101.1.37,gui/background,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,gui/background_squares,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,gui/entity,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,gui/missing_image,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,gui/nord_button,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,gui/nord_button_disabled,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,gui/nord_button_hovered,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,gui/rgbcolorwheel,review,Check interface layout and sprite bounds
+ftblibrary,2101.1.37,gui/background,illustrated,
+ftblibrary,2101.1.37,gui/background_squares,illustrated,
+ftblibrary,2101.1.37,gui/entity,illustrated,
+ftblibrary,2101.1.37,gui/missing_image,illustrated,
+ftblibrary,2101.1.37,gui/nord_button,illustrated,
+ftblibrary,2101.1.37,gui/nord_button_disabled,illustrated,
+ftblibrary,2101.1.37,gui/nord_button_hovered,illustrated,
+ftblibrary,2101.1.37,gui/rgbcolorwheel,native,calibration_reference
 ftblibrary,2101.1.37,icons/accept,illustrated,
 ftblibrary,2101.1.37,icons/accept_gray,illustrated,
 ftblibrary,2101.1.37,icons/add,illustrated,
@@ -856,12 +856,12 @@ gatezero,1.1.0,toast_ticket,review,Needs dedicated drawing or model verification
 gatezero,1.1.0,trail,review,Needs dedicated drawing or model verification
 gatezero,1.1.0,undo,review,Needs dedicated drawing or model verification
 guideme,21.1.19,block/noise,native,"Keep native branding, noise or technical helper"
-guideme,21.1.19,gui/sprites/background,review,Check interface layout and sprite bounds
+guideme,21.1.19,gui/sprites/background,illustrated,
 guideme,21.1.19,gui/sprites/large_slot,illustrated,
-guideme,21.1.19,gui/sprites/recipe_arrow,review,Check interface layout and sprite bounds
-guideme,21.1.19,gui/sprites/recipe_arrow_filled,review,Check interface layout and sprite bounds
+guideme,21.1.19,gui/sprites/recipe_arrow,illustrated,
+guideme,21.1.19,gui/sprites/recipe_arrow_filled,illustrated,
 guideme,21.1.19,gui/sprites/slot,illustrated,
-guideme,21.1.19,gui/sprites/slot_cross,review,Check interface layout and sprite bounds
+guideme,21.1.19,gui/sprites/slot_cross,illustrated,
 guideme,21.1.19,gui/sprites/window,illustrated,
 guideme,21.1.19,gui/sprites/window_darkmode,illustrated,
 guideme,21.1.19,gui/sprites/window_inner,illustrated,
@@ -873,153 +873,153 @@ ldlib2,2.2.44,block/machine_coil_cupronickel,illustrated,
 ldlib2,2.2.44,block/machine_coil_cupronickel_bloom,illustrated,
 ldlib2,2.2.44,block/machine_coil_cupronickel_bloom_ctm,illustrated,
 ldlib2,2.2.44,block/machine_coil_cupronickel_ctm,illustrated,
-ldlib2,2.2.44,gui/background,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/background_inverse,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/bordered_background,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/bordered_background_blue,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/button,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/button_common,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/darkened_slot,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/down,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/flex,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/fluid_slot,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/gdp_styles,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/grid_bg,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/add,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/add_file,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/alert,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/bool,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/camera,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/check,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/checkbox_blank,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/checkbox_marked,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/circle,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/circle_check,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/close,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/collapse_horizontal,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/collapse_vertical,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/color,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/copy,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/css,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/cursor,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/curve,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/cut,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/delete,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/edit_file,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/edit_off,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/edit_on,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/editing,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/expand_horizontal,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/expand_vertical,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/export,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/eye,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/eye_off,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/file,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/filter,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/filter_check,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/float,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/folder,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/gdp_icons,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/global,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/gradient,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/grid,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/help,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/history,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/image,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/import,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/information,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/int,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/json,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/left_click,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/link,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/local,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/long,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/magnet,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/material,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/mesh,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/model,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/move,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/node,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/non_editing,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/nowrap,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/open_file,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/page_fit,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/palette,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/paste,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/picture,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/play,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/play_empty,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/play_fill,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/play_pause,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/project,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/radiobox_blank,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/radiobox_marked,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/remove,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/remove_file,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/replay,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/resize_bottom_right,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/resource,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/resource_setting,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/right_click,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/rotation,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/save,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/screen,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/settings,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/sort,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/stop,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/string,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/transform_rotate,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/transform_scale,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/transform_translate,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/translate,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/widget_basic,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/widget_container,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/widget_custom,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/widget_group,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/widget_setting,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/window_close,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/window_maximize,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/window_minimize,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/window_restore,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/wrap,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/wrap_reverse,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/icon/xml,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/left,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/mc_styles,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/ore_styles,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/particles,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/right,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/selected,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/slot,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/tabs_left,review,Check interface layout and sprite bounds
-ldlib2,2.2.44,gui/up,review,Check interface layout and sprite bounds
+ldlib2,2.2.44,gui/background,illustrated,
+ldlib2,2.2.44,gui/background_inverse,illustrated,
+ldlib2,2.2.44,gui/bordered_background,illustrated,
+ldlib2,2.2.44,gui/bordered_background_blue,illustrated,
+ldlib2,2.2.44,gui/button,illustrated,
+ldlib2,2.2.44,gui/button_common,illustrated,
+ldlib2,2.2.44,gui/darkened_slot,illustrated,
+ldlib2,2.2.44,gui/down,illustrated,
+ldlib2,2.2.44,gui/flex,illustrated,
+ldlib2,2.2.44,gui/fluid_slot,illustrated,
+ldlib2,2.2.44,gui/gdp_styles,illustrated,
+ldlib2,2.2.44,gui/grid_bg,illustrated,
+ldlib2,2.2.44,gui/icon,native,identity_mark
+ldlib2,2.2.44,gui/icon/add,illustrated,
+ldlib2,2.2.44,gui/icon/add_file,illustrated,
+ldlib2,2.2.44,gui/icon/alert,illustrated,
+ldlib2,2.2.44,gui/icon/bool,illustrated,
+ldlib2,2.2.44,gui/icon/camera,illustrated,
+ldlib2,2.2.44,gui/icon/check,illustrated,
+ldlib2,2.2.44,gui/icon/checkbox_blank,illustrated,
+ldlib2,2.2.44,gui/icon/checkbox_marked,illustrated,
+ldlib2,2.2.44,gui/icon/circle,illustrated,
+ldlib2,2.2.44,gui/icon/circle_check,illustrated,
+ldlib2,2.2.44,gui/icon/close,illustrated,
+ldlib2,2.2.44,gui/icon/collapse_horizontal,illustrated,
+ldlib2,2.2.44,gui/icon/collapse_vertical,illustrated,
+ldlib2,2.2.44,gui/icon/color,illustrated,
+ldlib2,2.2.44,gui/icon/copy,illustrated,
+ldlib2,2.2.44,gui/icon/css,illustrated,
+ldlib2,2.2.44,gui/icon/cursor,illustrated,
+ldlib2,2.2.44,gui/icon/curve,illustrated,
+ldlib2,2.2.44,gui/icon/cut,illustrated,
+ldlib2,2.2.44,gui/icon/delete,illustrated,
+ldlib2,2.2.44,gui/icon/edit_file,illustrated,
+ldlib2,2.2.44,gui/icon/edit_off,illustrated,
+ldlib2,2.2.44,gui/icon/edit_on,illustrated,
+ldlib2,2.2.44,gui/icon/editing,illustrated,
+ldlib2,2.2.44,gui/icon/expand_horizontal,illustrated,
+ldlib2,2.2.44,gui/icon/expand_vertical,illustrated,
+ldlib2,2.2.44,gui/icon/export,illustrated,
+ldlib2,2.2.44,gui/icon/eye,illustrated,
+ldlib2,2.2.44,gui/icon/eye_off,illustrated,
+ldlib2,2.2.44,gui/icon/file,illustrated,
+ldlib2,2.2.44,gui/icon/filter,illustrated,
+ldlib2,2.2.44,gui/icon/filter_check,illustrated,
+ldlib2,2.2.44,gui/icon/float,illustrated,
+ldlib2,2.2.44,gui/icon/folder,illustrated,
+ldlib2,2.2.44,gui/icon/gdp_icons,illustrated,
+ldlib2,2.2.44,gui/icon/global,illustrated,
+ldlib2,2.2.44,gui/icon/gradient,illustrated,
+ldlib2,2.2.44,gui/icon/grid,illustrated,
+ldlib2,2.2.44,gui/icon/help,illustrated,
+ldlib2,2.2.44,gui/icon/history,illustrated,
+ldlib2,2.2.44,gui/icon/image,illustrated,
+ldlib2,2.2.44,gui/icon/import,illustrated,
+ldlib2,2.2.44,gui/icon/information,illustrated,
+ldlib2,2.2.44,gui/icon/int,illustrated,
+ldlib2,2.2.44,gui/icon/json,illustrated,
+ldlib2,2.2.44,gui/icon/left_click,illustrated,
+ldlib2,2.2.44,gui/icon/link,illustrated,
+ldlib2,2.2.44,gui/icon/local,illustrated,
+ldlib2,2.2.44,gui/icon/long,illustrated,
+ldlib2,2.2.44,gui/icon/magnet,illustrated,
+ldlib2,2.2.44,gui/icon/material,illustrated,
+ldlib2,2.2.44,gui/icon/mesh,illustrated,
+ldlib2,2.2.44,gui/icon/model,illustrated,
+ldlib2,2.2.44,gui/icon/move,illustrated,
+ldlib2,2.2.44,gui/icon/node,illustrated,
+ldlib2,2.2.44,gui/icon/non_editing,illustrated,
+ldlib2,2.2.44,gui/icon/nowrap,illustrated,
+ldlib2,2.2.44,gui/icon/open_file,illustrated,
+ldlib2,2.2.44,gui/icon/page_fit,illustrated,
+ldlib2,2.2.44,gui/icon/palette,illustrated,
+ldlib2,2.2.44,gui/icon/paste,illustrated,
+ldlib2,2.2.44,gui/icon/picture,illustrated,
+ldlib2,2.2.44,gui/icon/play,illustrated,
+ldlib2,2.2.44,gui/icon/play_empty,illustrated,
+ldlib2,2.2.44,gui/icon/play_fill,illustrated,
+ldlib2,2.2.44,gui/icon/play_pause,illustrated,
+ldlib2,2.2.44,gui/icon/project,illustrated,
+ldlib2,2.2.44,gui/icon/radiobox_blank,illustrated,
+ldlib2,2.2.44,gui/icon/radiobox_marked,illustrated,
+ldlib2,2.2.44,gui/icon/remove,illustrated,
+ldlib2,2.2.44,gui/icon/remove_file,illustrated,
+ldlib2,2.2.44,gui/icon/replay,illustrated,
+ldlib2,2.2.44,gui/icon/resize_bottom_right,illustrated,
+ldlib2,2.2.44,gui/icon/resource,illustrated,
+ldlib2,2.2.44,gui/icon/resource_setting,illustrated,
+ldlib2,2.2.44,gui/icon/right_click,illustrated,
+ldlib2,2.2.44,gui/icon/rotation,illustrated,
+ldlib2,2.2.44,gui/icon/save,illustrated,
+ldlib2,2.2.44,gui/icon/screen,illustrated,
+ldlib2,2.2.44,gui/icon/settings,illustrated,
+ldlib2,2.2.44,gui/icon/sort,illustrated,
+ldlib2,2.2.44,gui/icon/stop,illustrated,
+ldlib2,2.2.44,gui/icon/string,illustrated,
+ldlib2,2.2.44,gui/icon/transform_rotate,illustrated,
+ldlib2,2.2.44,gui/icon/transform_scale,illustrated,
+ldlib2,2.2.44,gui/icon/transform_translate,illustrated,
+ldlib2,2.2.44,gui/icon/translate,illustrated,
+ldlib2,2.2.44,gui/icon/widget_basic,illustrated,
+ldlib2,2.2.44,gui/icon/widget_container,illustrated,
+ldlib2,2.2.44,gui/icon/widget_custom,illustrated,
+ldlib2,2.2.44,gui/icon/widget_group,illustrated,
+ldlib2,2.2.44,gui/icon/widget_setting,illustrated,
+ldlib2,2.2.44,gui/icon/window_close,illustrated,
+ldlib2,2.2.44,gui/icon/window_maximize,illustrated,
+ldlib2,2.2.44,gui/icon/window_minimize,illustrated,
+ldlib2,2.2.44,gui/icon/window_restore,illustrated,
+ldlib2,2.2.44,gui/icon/wrap,illustrated,
+ldlib2,2.2.44,gui/icon/wrap_reverse,illustrated,
+ldlib2,2.2.44,gui/icon/xml,illustrated,
+ldlib2,2.2.44,gui/left,illustrated,
+ldlib2,2.2.44,gui/mc_styles,illustrated,
+ldlib2,2.2.44,gui/ore_styles,illustrated,
+ldlib2,2.2.44,gui/particles,illustrated,
+ldlib2,2.2.44,gui/right,illustrated,
+ldlib2,2.2.44,gui/selected,illustrated,
+ldlib2,2.2.44,gui/slot,illustrated,
+ldlib2,2.2.44,gui/tabs_left,illustrated,
+ldlib2,2.2.44,gui/up,illustrated,
 modonomicon,1.121.0,font/accented,review,Check interface layout and sprite bounds
 modonomicon,1.121.0,font/ascii,review,Check interface layout and sprite bounds
 modonomicon,1.121.0,font/ascii_sga,review,Check interface layout and sprite bounds
 modonomicon,1.121.0,font/asciillager,review,Check interface layout and sprite bounds
 modonomicon,1.121.0,font/nonlatin_european,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/big_test_icon,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/book_content,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/book_frame,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/book_frame_bottom_overlay,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/book_frame_left_overlay,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/book_frame_right_overlay,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/book_frame_top_overlay,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/book_overview,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/crafting_textures,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/dark_slate_seamless,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/default_background,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/entry_textures,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/parallax/flow/1,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/parallax/flow/2,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/parallax/flow/base,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/parallax/nightsky/nightsky_0,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/parallax/nightsky/nightsky_1,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/parallax/nightsky/nightsky_2,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/parallax/nightsky/nightsky_3,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/parallax/nightsky/nightsky_4,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,gui/single_page_entry,review,Check interface layout and sprite bounds
+modonomicon,1.121.0,gui/big_test_icon,illustrated,
+modonomicon,1.121.0,gui/book_content,illustrated,
+modonomicon,1.121.0,gui/book_frame,illustrated,
+modonomicon,1.121.0,gui/book_frame_bottom_overlay,illustrated,
+modonomicon,1.121.0,gui/book_frame_left_overlay,illustrated,
+modonomicon,1.121.0,gui/book_frame_right_overlay,illustrated,
+modonomicon,1.121.0,gui/book_frame_top_overlay,illustrated,
+modonomicon,1.121.0,gui/book_overview,illustrated,
+modonomicon,1.121.0,gui/crafting_textures,illustrated,
+modonomicon,1.121.0,gui/dark_slate_seamless,illustrated,
+modonomicon,1.121.0,gui/default_background,illustrated,
+modonomicon,1.121.0,gui/entry_textures,illustrated,
+modonomicon,1.121.0,gui/parallax/flow/1,illustrated,
+modonomicon,1.121.0,gui/parallax/flow/2,illustrated,
+modonomicon,1.121.0,gui/parallax/flow/base,illustrated,
+modonomicon,1.121.0,gui/parallax/nightsky/nightsky_0,illustrated,
+modonomicon,1.121.0,gui/parallax/nightsky/nightsky_1,illustrated,
+modonomicon,1.121.0,gui/parallax/nightsky/nightsky_2,illustrated,
+modonomicon,1.121.0,gui/parallax/nightsky/nightsky_3,illustrated,
+modonomicon,1.121.0,gui/parallax/nightsky/nightsky_4,illustrated,
+modonomicon,1.121.0,gui/single_page_entry,illustrated,
 modonomicon,1.121.0,item/leaflet,illustrated,
 modonomicon,1.121.0,item/modonomicon_blue,illustrated,
 modonomicon,1.121.0,item/modonomicon_green,illustrated,
@@ -1051,19 +1051,19 @@ moonlight,1.21.1-3.7.2,gui/sprites/edit,illustrated,
 moonlight,1.21.1-3.7.2,gui/sprites/folder,illustrated,
 moonlight,1.21.1-3.7.2,gui/sprites/game_restart,illustrated,
 moonlight,1.21.1-3.7.2,gui/sprites/heart,illustrated,
-moonlight,1.21.1-3.7.2,gui/sprites/media/akliz,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/media/bisect_hosting,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/media/curseforge,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/media/discord,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/media/generic_server,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/media/github,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/media/ko_fi,review,Check interface layout and sprite bounds
+moonlight,1.21.1-3.7.2,gui/sprites/media/akliz,native,identity_mark
+moonlight,1.21.1-3.7.2,gui/sprites/media/bisect_hosting,native,identity_mark
+moonlight,1.21.1-3.7.2,gui/sprites/media/curseforge,native,identity_mark
+moonlight,1.21.1-3.7.2,gui/sprites/media/discord,native,identity_mark
+moonlight,1.21.1-3.7.2,gui/sprites/media/generic_server,native,identity_mark
+moonlight,1.21.1-3.7.2,gui/sprites/media/github,native,identity_mark
+moonlight,1.21.1-3.7.2,gui/sprites/media/ko_fi,native,identity_mark
 moonlight,1.21.1-3.7.2,gui/sprites/media/link,illustrated,
-moonlight,1.21.1-3.7.2,gui/sprites/media/marketplace,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/media/modrinth,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/media/patreon,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/media/twitter,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/media/youtube,review,Check interface layout and sprite bounds
+moonlight,1.21.1-3.7.2,gui/sprites/media/marketplace,native,identity_mark
+moonlight,1.21.1-3.7.2,gui/sprites/media/modrinth,native,identity_mark
+moonlight,1.21.1-3.7.2,gui/sprites/media/patreon,native,identity_mark
+moonlight,1.21.1-3.7.2,gui/sprites/media/twitter,native,identity_mark
+moonlight,1.21.1-3.7.2,gui/sprites/media/youtube,native,identity_mark
 moonlight,1.21.1-3.7.2,gui/sprites/no,illustrated,
 moonlight,1.21.1-3.7.2,gui/sprites/reset,illustrated,
 moonlight,1.21.1-3.7.2,gui/sprites/reset_off,illustrated,
@@ -1071,12 +1071,12 @@ moonlight,1.21.1-3.7.2,gui/sprites/save,illustrated,
 moonlight,1.21.1-3.7.2,gui/sprites/search,illustrated,
 moonlight,1.21.1-3.7.2,gui/sprites/sort_ascending,illustrated,
 moonlight,1.21.1-3.7.2,gui/sprites/sort_descending,illustrated,
-moonlight,1.21.1-3.7.2,gui/sprites/star,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/star_empty,review,Check interface layout and sprite bounds
+moonlight,1.21.1-3.7.2,gui/sprites/star,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/star_empty,illustrated,
 moonlight,1.21.1-3.7.2,gui/sprites/warning,illustrated,
-moonlight,1.21.1-3.7.2,gui/sprites/widget/chat_bubble_body,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/widget/chat_bubble_tail,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/widget/clock_face,review,Check interface layout and sprite bounds
+moonlight,1.21.1-3.7.2,gui/sprites/widget/chat_bubble_body,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/widget/chat_bubble_tail,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/widget/clock_face,illustrated,
 moonlight,1.21.1-3.7.2,gui/sprites/widget/section_collapsed,illustrated,
 moonlight,1.21.1-3.7.2,gui/sprites/widget/section_expanded,illustrated,
 moonlight,1.21.1-3.7.2,gui/sprites/world_reload,illustrated,
@@ -1088,7 +1088,7 @@ moonlight,1.21.1-3.7.2,item/gui_slots/empty_slot_paper,illustrated,
 moonlight,1.21.1-3.7.2,map/decorations/dummy1,review,Check interface layout and sprite bounds
 moonlight,1.21.1-3.7.2,map/decorations/dummy2,review,Check interface layout and sprite bounds
 moonlight,1.21.1-3.7.2,map/decorations/generic_structure,review,Check interface layout and sprite bounds
-not_enough_glyphs,4.6.2,gui/spell_binder,review,Check interface layout and sprite bounds
+not_enough_glyphs,4.6.2,gui/spell_binder,illustrated,
 not_enough_glyphs,4.6.2,item/spell_binder,illustrated,
 not_enough_glyphs,4.6.2,item/spell_binder_black,illustrated,
 not_enough_glyphs,4.6.2,item/spell_binder_blue,illustrated,
@@ -1112,17 +1112,17 @@ not_enough_glyphs,4.6.2,mob_effect/shrink,illustrated,
 not_enough_glyphs,4.6.2,mob_effect/stuffed,illustrated,
 rearm,2.6.1,entity/netherite_shield_base,illustrated,
 rearm,2.6.1,entity/netherite_shield_base_nopattern,illustrated,
-rearm,2.6.1,gui/sprites/hud/heart/bleeding_full,review,Check interface layout and sprite bounds
-rearm,2.6.1,gui/sprites/hud/heart/bleeding_full_blinking,review,Check interface layout and sprite bounds
-rearm,2.6.1,gui/sprites/hud/heart/bleeding_half,review,Check interface layout and sprite bounds
-rearm,2.6.1,gui/sprites/hud/heart/bleeding_half_blinking,review,Check interface layout and sprite bounds
-rearm,2.6.1,gui/sprites/hud/heart/bleeding_hardcore_full,review,Check interface layout and sprite bounds
-rearm,2.6.1,gui/sprites/hud/heart/bleeding_hardcore_full_blinking,review,Check interface layout and sprite bounds
-rearm,2.6.1,gui/sprites/hud/heart/bleeding_hardcore_half,review,Check interface layout and sprite bounds
-rearm,2.6.1,gui/sprites/hud/heart/bleeding_hardcore_half_blinking,review,Check interface layout and sprite bounds
-rearm,2.6.1,gui/sprites/hud/item_progress_bar_background,review,Check interface layout and sprite bounds
-rearm,2.6.1,gui/sprites/hud/item_progress_bar_charged,review,Check interface layout and sprite bounds
-rearm,2.6.1,gui/sprites/hud/item_progress_bar_progress,review,Check interface layout and sprite bounds
+rearm,2.6.1,gui/sprites/hud/heart/bleeding_full,illustrated,
+rearm,2.6.1,gui/sprites/hud/heart/bleeding_full_blinking,illustrated,
+rearm,2.6.1,gui/sprites/hud/heart/bleeding_half,illustrated,
+rearm,2.6.1,gui/sprites/hud/heart/bleeding_half_blinking,illustrated,
+rearm,2.6.1,gui/sprites/hud/heart/bleeding_hardcore_full,illustrated,
+rearm,2.6.1,gui/sprites/hud/heart/bleeding_hardcore_full_blinking,illustrated,
+rearm,2.6.1,gui/sprites/hud/heart/bleeding_hardcore_half,illustrated,
+rearm,2.6.1,gui/sprites/hud/heart/bleeding_hardcore_half_blinking,illustrated,
+rearm,2.6.1,gui/sprites/hud/item_progress_bar_background,illustrated,
+rearm,2.6.1,gui/sprites/hud/item_progress_bar_charged,illustrated,
+rearm,2.6.1,gui/sprites/hud/item_progress_bar_progress,illustrated,
 rearm,2.6.1,item/netherite_bow,illustrated,
 rearm,2.6.1,item/netherite_bow_pulling_0,illustrated,
 rearm,2.6.1,item/netherite_bow_pulling_1,illustrated,
@@ -1174,30 +1174,30 @@ xycraft_core,0.7.53,block/empty,native,"Keep native branding, noise or technical
 xycraft_core,0.7.53,block/fluids/errored,native,"Keep native branding, noise or technical helper"
 xycraft_core,0.7.53,block/fluids/errored_flowing,native,"Keep native branding, noise or technical helper"
 xycraft_core,0.7.53,block/temp_model,native,"Keep native branding, noise or technical helper"
-xycraft_core,0.7.53,gui/always_on,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/arrow,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/button_active,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/button_base,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/button_hover,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/hex6,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/high_signal,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/icons/xynergy,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/icons/xynergy_glow,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/lock,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/pulse,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/redstone,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/sliced/border,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/sliced/border_thin,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/sliced/chat_circle,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/sliced/dark_alphaed,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/sliced/default,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/sliced/inner_window,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/sliced/slot,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/sliced/slot_highlight,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/sliced/slot_higlight,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/sliced/tank,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/sliced/tank_new,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/soft_dot,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/tab,review,Check interface layout and sprite bounds
-xycraft_core,0.7.53,gui/tank_markers,review,Check interface layout and sprite bounds
+xycraft_core,0.7.53,gui/always_on,illustrated,
+xycraft_core,0.7.53,gui/arrow,illustrated,
+xycraft_core,0.7.53,gui/button_active,illustrated,
+xycraft_core,0.7.53,gui/button_base,illustrated,
+xycraft_core,0.7.53,gui/button_hover,illustrated,
+xycraft_core,0.7.53,gui/hex6,illustrated,
+xycraft_core,0.7.53,gui/high_signal,illustrated,
+xycraft_core,0.7.53,gui/icons/xynergy,illustrated,
+xycraft_core,0.7.53,gui/icons/xynergy_glow,illustrated,
+xycraft_core,0.7.53,gui/lock,illustrated,
+xycraft_core,0.7.53,gui/pulse,illustrated,
+xycraft_core,0.7.53,gui/redstone,illustrated,
+xycraft_core,0.7.53,gui/sliced/border,illustrated,
+xycraft_core,0.7.53,gui/sliced/border_thin,illustrated,
+xycraft_core,0.7.53,gui/sliced/chat_circle,illustrated,
+xycraft_core,0.7.53,gui/sliced/dark_alphaed,illustrated,
+xycraft_core,0.7.53,gui/sliced/default,illustrated,
+xycraft_core,0.7.53,gui/sliced/inner_window,illustrated,
+xycraft_core,0.7.53,gui/sliced/slot,illustrated,
+xycraft_core,0.7.53,gui/sliced/slot_highlight,illustrated,
+xycraft_core,0.7.53,gui/sliced/slot_higlight,illustrated,
+xycraft_core,0.7.53,gui/sliced/tank,illustrated,
+xycraft_core,0.7.53,gui/sliced/tank_new,illustrated,
+xycraft_core,0.7.53,gui/soft_dot,illustrated,
+xycraft_core,0.7.53,gui/tab,illustrated,
+xycraft_core,0.7.53,gui/tank_markers,illustrated,
 xycraft_core,0.7.53,item/temp,native,"Keep native branding, noise or technical helper"

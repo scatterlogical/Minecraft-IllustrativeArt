@@ -12,7 +12,6 @@
     "font/icons/crafting": "Check interface layout and sprite bounds",
     "font/icons/kube": "Check interface layout and sprite bounds",
     "font/icons/vscode": "Check interface layout and sprite bounds",
-    "gui/container/generic_background": "Check interface layout and sprite bounds",
     "item/superthermal_transference_coil": "Check aspect and frame timing",
     "misc/wildcard": "Needs dedicated drawing or model verification",
     "kubejs_logo": "Needs dedicated drawing or model verification",

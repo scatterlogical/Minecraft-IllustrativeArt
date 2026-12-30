@@ -2,7 +2,5 @@
   "namespace": "bhc",
   "version": "1.21.1-1.5.0",
   "native": {},
-  "review": {
-    "gui/vigor_bow": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

@@ -1,0 +1,18 @@
+{
+  "gui/menu_api/menu_icon_aether": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["cloud", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sprites/title/button_highlighted_small": {
+    "w": 1200,
+    "h": 120,
+    "scale": 1,
+    "parts": [
+      ["wave", 0, 0, 572, 120]
+    ]
+  }
+}

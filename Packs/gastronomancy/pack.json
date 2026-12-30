@@ -3,12 +3,6 @@
   "version": "0.1.0-alpha.38",
   "native": {},
   "review": {
-    "gui/lunchbox/automatic": "Check interface layout and sprite bounds",
-    "gui/lunchbox/manual": "Check interface layout and sprite bounds",
-    "gui/lunchbox/match": "Check interface layout and sprite bounds",
-    "gui/lunchbox/off": "Check interface layout and sprite bounds",
-    "gui/lunchbox/refill": "Check interface layout and sprite bounds",
-    "gui/lunchbox/restock": "Check interface layout and sprite bounds",
     "block/packer_sheet": "Needs dedicated drawing or model verification"
   }
 }

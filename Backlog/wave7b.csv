@@ -792,26 +792,26 @@ supplementaries,1.21.1-4.0.2,entity/vampire_bat,illustrated,
 supplementaries,1.21.1-4.0.2,font/antiquable,review,Needs dedicated drawing or model verification
 supplementaries,1.21.1-4.0.2,font/antiquable_accented,review,Needs dedicated drawing or model verification
 supplementaries,1.21.1-4.0.2,font/antiquable_cyrillic,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,gui/blackboard,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/cannon_gui,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/cannon_overlay,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/config_background,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/config_background_old,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/credist_background,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/hearts_bleeding,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/lunch_basket_gui,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/notice_board_gui,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/present_empty_gui,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/present_gui,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/pulley_block_gui,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/red_merchant,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sack_gui,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/slime_overlay,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/slots/key,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/slots/quiver,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/blackboard/dye_button,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/blackboard/dye_outline,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/blackboard/outline,review,Check interface layout and sprite bounds
+supplementaries,1.21.1-4.0.2,gui/blackboard,illustrated,
+supplementaries,1.21.1-4.0.2,gui/cannon_gui,illustrated,
+supplementaries,1.21.1-4.0.2,gui/cannon_overlay,illustrated,
+supplementaries,1.21.1-4.0.2,gui/config_background,illustrated,
+supplementaries,1.21.1-4.0.2,gui/config_background_old,illustrated,
+supplementaries,1.21.1-4.0.2,gui/credist_background,illustrated,
+supplementaries,1.21.1-4.0.2,gui/hearts_bleeding,illustrated,
+supplementaries,1.21.1-4.0.2,gui/lunch_basket_gui,illustrated,
+supplementaries,1.21.1-4.0.2,gui/notice_board_gui,illustrated,
+supplementaries,1.21.1-4.0.2,gui/present_empty_gui,illustrated,
+supplementaries,1.21.1-4.0.2,gui/present_gui,illustrated,
+supplementaries,1.21.1-4.0.2,gui/pulley_block_gui,illustrated,
+supplementaries,1.21.1-4.0.2,gui/red_merchant,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sack_gui,illustrated,
+supplementaries,1.21.1-4.0.2,gui/slime_overlay,illustrated,
+supplementaries,1.21.1-4.0.2,gui/slots/key,illustrated,
+supplementaries,1.21.1-4.0.2,gui/slots/quiver,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/blackboard/dye_button,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/blackboard/dye_outline,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/blackboard/outline,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/book/page_backward,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/book/page_backward_highlighted,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/book/page_forward,illustrated,
@@ -839,19 +839,19 @@ supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_trajectory_hidden,illustrate
 supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_trajectory_shown,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/hud/selectable_item_bar,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/hud/selectable_item_overlay,illustrated,
-supplementaries,1.21.1-4.0.2,gui/sprites/notice_board/paper,review,Check interface layout and sprite bounds
+supplementaries,1.21.1-4.0.2,gui/sprites/notice_board/paper,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/present/button,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/present/button_disabled,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/present/button_highlighted,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/present/button_selected,illustrated,
-supplementaries,1.21.1-4.0.2,gui/sprites/present/overlay,review,Check interface layout and sprite bounds
+supplementaries,1.21.1-4.0.2,gui/sprites/present/overlay,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/slot,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/trapped_present/button,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/trapped_present/button_disabled,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/trapped_present/button_highlighted,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/trapped_present/button_selected,illustrated,
-supplementaries,1.21.1-4.0.2,gui/tattered_book,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/trapped_present_gui,review,Check interface layout and sprite bounds
+supplementaries,1.21.1-4.0.2,gui/tattered_book,illustrated,
+supplementaries,1.21.1-4.0.2,gui/trapped_present_gui,illustrated,
 supplementaries,1.21.1-4.0.2,item/altimeter/altimeter,illustrated,
 supplementaries,1.21.1-4.0.2,item/altimeter/minecraft_overworld,review,Check aspect and frame timing
 supplementaries,1.21.1-4.0.2,item/altimeter/minecraft_the_end,review,Check aspect and frame timing

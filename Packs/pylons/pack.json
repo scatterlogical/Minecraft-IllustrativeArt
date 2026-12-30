@@ -2,8 +2,5 @@
   "namespace": "pylons",
   "version": "5.4.2",
   "native": {},
-  "review": {
-    "gui/pylon": "Check GUI sheet offsets and states",
-    "gui/pylon_energy": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

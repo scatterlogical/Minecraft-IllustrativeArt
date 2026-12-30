@@ -7,7 +7,6 @@
     "particles/glow_small": "Native particle or shader"
   },
   "review": {
-    "gui/container/misc": "Check GUI sheet offsets and states",
     "misc/magic/sym": "Check original sprite metadata and geometry"
   }
 }

@@ -242,39 +242,39 @@ forbidden_arcanus,2.6.2,entity/signs/aurum,illustrated,
 forbidden_arcanus,2.6.2,entity/signs/cherry,illustrated,
 forbidden_arcanus,2.6.2,entity/signs/edelwood,illustrated,
 forbidden_arcanus,2.6.2,entity/signs/fungyss,illustrated,
-forbidden_arcanus,2.6.2,gui/container/clibano_combustion,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/container/creative_inventory/forbidden_arcanus_tabs,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/container/creative_inventory/tab_forbidden_arcanus,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/container/dark_beacon,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/container/hephaestus_forge,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/container/stats_potion_efect,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/flight_timer_overlay,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/forbiddenmicon,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/hud,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/jei/clibano_combustion,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/jei/hephaestus_forge/essences,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/jei/hephaestus_forge/forge_upgrading,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/jei/hephaestus_forge/smithing,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/obsidian_skull_overlay,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/background,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/background_stars,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/background_stellar_dust_0,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/background_stellar_dust_1,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/confirm_background,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/frame/bottom,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/frame/bottom_left_corner,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/frame/bottom_right_corner,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/frame/left,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/frame/right,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/frame/top,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/frame/top_center,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/frame/top_left_corner,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/frame/top_right_corner,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/icon/documentation,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/icon/feather,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/icon/magic_wand,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/icon/research,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/research/icon/spell_seal,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/container/clibano_combustion,illustrated,
+forbidden_arcanus,2.6.2,gui/container/creative_inventory/forbidden_arcanus_tabs,illustrated,
+forbidden_arcanus,2.6.2,gui/container/creative_inventory/tab_forbidden_arcanus,illustrated,
+forbidden_arcanus,2.6.2,gui/container/dark_beacon,illustrated,
+forbidden_arcanus,2.6.2,gui/container/hephaestus_forge,illustrated,
+forbidden_arcanus,2.6.2,gui/container/stats_potion_efect,illustrated,
+forbidden_arcanus,2.6.2,gui/flight_timer_overlay,illustrated,
+forbidden_arcanus,2.6.2,gui/forbiddenmicon,illustrated,
+forbidden_arcanus,2.6.2,gui/hud,illustrated,
+forbidden_arcanus,2.6.2,gui/jei/clibano_combustion,illustrated,
+forbidden_arcanus,2.6.2,gui/jei/hephaestus_forge/essences,illustrated,
+forbidden_arcanus,2.6.2,gui/jei/hephaestus_forge/forge_upgrading,illustrated,
+forbidden_arcanus,2.6.2,gui/jei/hephaestus_forge/smithing,illustrated,
+forbidden_arcanus,2.6.2,gui/obsidian_skull_overlay,illustrated,
+forbidden_arcanus,2.6.2,gui/research/background,illustrated,
+forbidden_arcanus,2.6.2,gui/research/background_stars,illustrated,
+forbidden_arcanus,2.6.2,gui/research/background_stellar_dust_0,illustrated,
+forbidden_arcanus,2.6.2,gui/research/background_stellar_dust_1,illustrated,
+forbidden_arcanus,2.6.2,gui/research/confirm_background,illustrated,
+forbidden_arcanus,2.6.2,gui/research/frame/bottom,illustrated,
+forbidden_arcanus,2.6.2,gui/research/frame/bottom_left_corner,illustrated,
+forbidden_arcanus,2.6.2,gui/research/frame/bottom_right_corner,illustrated,
+forbidden_arcanus,2.6.2,gui/research/frame/left,illustrated,
+forbidden_arcanus,2.6.2,gui/research/frame/right,illustrated,
+forbidden_arcanus,2.6.2,gui/research/frame/top,illustrated,
+forbidden_arcanus,2.6.2,gui/research/frame/top_center,illustrated,
+forbidden_arcanus,2.6.2,gui/research/frame/top_left_corner,illustrated,
+forbidden_arcanus,2.6.2,gui/research/frame/top_right_corner,illustrated,
+forbidden_arcanus,2.6.2,gui/research/icon/documentation,illustrated,
+forbidden_arcanus,2.6.2,gui/research/icon/feather,illustrated,
+forbidden_arcanus,2.6.2,gui/research/icon/magic_wand,illustrated,
+forbidden_arcanus,2.6.2,gui/research/icon/research,illustrated,
+forbidden_arcanus,2.6.2,gui/research/icon/spell_seal,illustrated,
 forbidden_arcanus,2.6.2,gui/sprites/hud/crosshair_wand_indicator_background,illustrated,
 forbidden_arcanus,2.6.2,gui/sprites/hud/crosshair_wand_indicator_full,illustrated,
 forbidden_arcanus,2.6.2,gui/sprites/hud/crosshair_wand_indicator_progress,illustrated,
@@ -304,18 +304,18 @@ forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_5,illustrated,
 forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_6,illustrated,
 forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_7,illustrated,
 forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_8,illustrated,
-forbidden_arcanus,2.6.2,gui/sprites/research/info_box,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/purple_tab,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/purple_tab_selected,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/red_tab,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/red_tab_selected,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/title_box,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/tooltip/aquatic,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/tooltip/demolishing,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/tooltip/eternal,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/tooltip/fiery,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/tooltip/magnetized,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/tooltip/soulbound,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/info_box,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/purple_tab,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/purple_tab_selected,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/red_tab,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/red_tab_selected,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/title_box,illustrated,
+forbidden_arcanus,2.6.2,gui/tooltip/aquatic,illustrated,
+forbidden_arcanus,2.6.2,gui/tooltip/demolishing,illustrated,
+forbidden_arcanus,2.6.2,gui/tooltip/eternal,illustrated,
+forbidden_arcanus,2.6.2,gui/tooltip/fiery,illustrated,
+forbidden_arcanus,2.6.2,gui/tooltip/magnetized,illustrated,
+forbidden_arcanus,2.6.2,gui/tooltip/soulbound,illustrated,
 forbidden_arcanus,2.6.2,item/apply_modifier_smithing_template,illustrated,
 forbidden_arcanus,2.6.2,item/aquatic_dragon_scale,illustrated,
 forbidden_arcanus,2.6.2,item/arcane_bone_meal,illustrated,
@@ -682,22 +682,22 @@ naturesaura,41.10,block/warped_aura_mushroom,illustrated,
 naturesaura,41.10,block/weather_changer,illustrated,
 naturesaura,41.10,block/weather_changer_bottom,illustrated,
 naturesaura,41.10,block/weather_changer_top,illustrated,
-naturesaura,41.10,gui/book,review,Needs dedicated drawing or model verification
-naturesaura,41.10,gui/book_filler,review,Needs dedicated drawing or model verification
-naturesaura,41.10,gui/jei/altar,review,Needs dedicated drawing or model verification
-naturesaura,41.10,gui/jei/animal_spawner,review,Needs dedicated drawing or model verification
-naturesaura,41.10,gui/jei/offering,review,Needs dedicated drawing or model verification
-naturesaura,41.10,gui/jei/tree_ritual,review,Needs dedicated drawing or model verification
-naturesaura,41.10,gui/overlays,review,Needs dedicated drawing or model verification
-naturesaura,41.10,gui/patchouli/categories/creating,review,Needs dedicated drawing or model verification
-naturesaura,41.10,gui/patchouli/categories/devices,review,Needs dedicated drawing or model verification
-naturesaura,41.10,gui/patchouli/categories/effects,review,Needs dedicated drawing or model verification
-naturesaura,41.10,gui/patchouli/categories/intro,review,Needs dedicated drawing or model verification
-naturesaura,41.10,gui/patchouli/categories/items,review,Needs dedicated drawing or model verification
-naturesaura,41.10,gui/patchouli/categories/practices,review,Needs dedicated drawing or model verification
-naturesaura,41.10,gui/patchouli/categories/using,review,Needs dedicated drawing or model verification
-naturesaura,41.10,gui/patchouli/elements,review,Needs dedicated drawing or model verification
-naturesaura,41.10,gui/potions,review,Needs dedicated drawing or model verification
+naturesaura,41.10,gui/book,illustrated,
+naturesaura,41.10,gui/book_filler,illustrated,
+naturesaura,41.10,gui/jei/altar,illustrated,
+naturesaura,41.10,gui/jei/animal_spawner,illustrated,
+naturesaura,41.10,gui/jei/offering,illustrated,
+naturesaura,41.10,gui/jei/tree_ritual,illustrated,
+naturesaura,41.10,gui/overlays,illustrated,
+naturesaura,41.10,gui/patchouli/categories/creating,illustrated,
+naturesaura,41.10,gui/patchouli/categories/devices,illustrated,
+naturesaura,41.10,gui/patchouli/categories/effects,illustrated,
+naturesaura,41.10,gui/patchouli/categories/intro,illustrated,
+naturesaura,41.10,gui/patchouli/categories/items,illustrated,
+naturesaura,41.10,gui/patchouli/categories/practices,illustrated,
+naturesaura,41.10,gui/patchouli/categories/using,illustrated,
+naturesaura,41.10,gui/patchouli/elements,illustrated,
+naturesaura,41.10,gui/potions,illustrated,
 naturesaura,41.10,item/ancient_stick,illustrated,
 naturesaura,41.10,item/aura_bottle,illustrated,
 naturesaura,41.10,item/aura_bottle_overlay,illustrated,
@@ -965,68 +965,68 @@ occultism,1.224.6,entity/shub_niggurath_spawn_blinking,illustrated,
 occultism,1.224.6,entity/signs/hanging/otherplanks,illustrated,
 occultism,1.224.6,entity/signs/otherplanks,illustrated,
 occultism,1.224.6,entity/wondering_trader,illustrated,
-occultism,1.224.6,gui/book/allay,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/arrow,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/autocrafting,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/bat_familiar,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/book_purple,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/bowl_placement,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/cash,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/crafting_textures,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/datura_effect,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/demonic_partner,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/familiar,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/familiar_beaver,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/familiar_beholder,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/familiar_blacksmith,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/familiar_chimera,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/familiar_cthulhu,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/familiar_deer,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/familiar_devil,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/familiar_dragon,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/familiar_fairy,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/familiar_greedy,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/familiar_guardian,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/familiar_headless_ratman,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/familiar_mummy,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/familiar_shub_niggurath,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/iesnium_golem,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/infusion,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/otherworld_bird,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/parrot,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/pentacle,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/pentagram_rose,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/possession,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/redstone_clone,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/robe,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/rod_far,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/rod_mid,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/rod_near,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/spiritfire_instructions,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/spirits,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/storage_stabilizer,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/summoning,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/unbound_spirits,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/book/wild_hunt,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/buttons,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/checklist,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/emi/widgets,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/empty_transparent,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/inventory_ritual_satchel,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/inventory_satchel,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/inventory_spirit,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/inventory_spirit_transporter,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/inventory_spirit_transporter_tagfilter,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/jei/arrow,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/jei/eye,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/jei/spirit_fire,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/otherworld_butcher,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/otherworld_miner,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/storage_controller,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/storage_controller_bottom,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/storage_controller_droparea,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/storage_controller_row,review,Needs dedicated drawing or model verification
-occultism,1.224.6,gui/storage_controller_top,review,Needs dedicated drawing or model verification
+occultism,1.224.6,gui/book/allay,illustrated,
+occultism,1.224.6,gui/book/arrow,illustrated,
+occultism,1.224.6,gui/book/autocrafting,illustrated,
+occultism,1.224.6,gui/book/bat_familiar,illustrated,
+occultism,1.224.6,gui/book/book_purple,illustrated,
+occultism,1.224.6,gui/book/bowl_placement,native,instructional_screenshot
+occultism,1.224.6,gui/book/cash,illustrated,
+occultism,1.224.6,gui/book/crafting_textures,illustrated,
+occultism,1.224.6,gui/book/datura_effect,native,instructional_screenshot
+occultism,1.224.6,gui/book/demonic_partner,native,instructional_screenshot
+occultism,1.224.6,gui/book/familiar,illustrated,
+occultism,1.224.6,gui/book/familiar_beaver,illustrated,
+occultism,1.224.6,gui/book/familiar_beholder,illustrated,
+occultism,1.224.6,gui/book/familiar_blacksmith,illustrated,
+occultism,1.224.6,gui/book/familiar_chimera,illustrated,
+occultism,1.224.6,gui/book/familiar_cthulhu,illustrated,
+occultism,1.224.6,gui/book/familiar_deer,illustrated,
+occultism,1.224.6,gui/book/familiar_devil,illustrated,
+occultism,1.224.6,gui/book/familiar_dragon,illustrated,
+occultism,1.224.6,gui/book/familiar_fairy,illustrated,
+occultism,1.224.6,gui/book/familiar_greedy,illustrated,
+occultism,1.224.6,gui/book/familiar_guardian,illustrated,
+occultism,1.224.6,gui/book/familiar_headless_ratman,illustrated,
+occultism,1.224.6,gui/book/familiar_mummy,illustrated,
+occultism,1.224.6,gui/book/familiar_shub_niggurath,illustrated,
+occultism,1.224.6,gui/book/iesnium_golem,illustrated,
+occultism,1.224.6,gui/book/infusion,illustrated,
+occultism,1.224.6,gui/book/otherworld_bird,illustrated,
+occultism,1.224.6,gui/book/parrot,illustrated,
+occultism,1.224.6,gui/book/pentacle,illustrated,
+occultism,1.224.6,gui/book/pentagram_rose,illustrated,
+occultism,1.224.6,gui/book/possession,illustrated,
+occultism,1.224.6,gui/book/redstone_clone,native,instructional_screenshot
+occultism,1.224.6,gui/book/robe,illustrated,
+occultism,1.224.6,gui/book/rod_far,native,instructional_screenshot
+occultism,1.224.6,gui/book/rod_mid,native,instructional_screenshot
+occultism,1.224.6,gui/book/rod_near,native,instructional_screenshot
+occultism,1.224.6,gui/book/spiritfire_instructions,native,instructional_screenshot
+occultism,1.224.6,gui/book/spirits,illustrated,
+occultism,1.224.6,gui/book/storage_stabilizer,native,instructional_screenshot
+occultism,1.224.6,gui/book/summoning,illustrated,
+occultism,1.224.6,gui/book/unbound_spirits,illustrated,
+occultism,1.224.6,gui/book/wild_hunt,illustrated,
+occultism,1.224.6,gui/buttons,illustrated,
+occultism,1.224.6,gui/checklist,illustrated,
+occultism,1.224.6,gui/emi/widgets,illustrated,
+occultism,1.224.6,gui/empty_transparent,native,transparent_placeholder
+occultism,1.224.6,gui/inventory_ritual_satchel,illustrated,
+occultism,1.224.6,gui/inventory_satchel,illustrated,
+occultism,1.224.6,gui/inventory_spirit,illustrated,
+occultism,1.224.6,gui/inventory_spirit_transporter,illustrated,
+occultism,1.224.6,gui/inventory_spirit_transporter_tagfilter,illustrated,
+occultism,1.224.6,gui/jei/arrow,illustrated,
+occultism,1.224.6,gui/jei/eye,illustrated,
+occultism,1.224.6,gui/jei/spirit_fire,illustrated,
+occultism,1.224.6,gui/otherworld_butcher,illustrated,
+occultism,1.224.6,gui/otherworld_miner,illustrated,
+occultism,1.224.6,gui/storage_controller,illustrated,
+occultism,1.224.6,gui/storage_controller_bottom,illustrated,
+occultism,1.224.6,gui/storage_controller_droparea,illustrated,
+occultism,1.224.6,gui/storage_controller_row,illustrated,
+occultism,1.224.6,gui/storage_controller_top,illustrated,
 occultism,1.224.6,item/advancement/bat_icon,review,Needs dedicated drawing or model verification
 occultism,1.224.6,item/advancement/beaver_icon,review,Needs dedicated drawing or model verification
 occultism,1.224.6,item/advancement/beholder_icon,review,Needs dedicated drawing or model verification

@@ -1,0 +1,10 @@
+{
+  "gui/belt_gui_preview": {
+    "w": 255,
+    "h": 255,
+    "scale": 2,
+    "parts": [
+      ["toolbelt", 0, 0, 255, 255]
+    ]
+  }
+}

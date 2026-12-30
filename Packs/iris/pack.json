@@ -4,7 +4,5 @@
   "native": {
     "gui/iris-logo": "Preserve branding or documentation"
   },
-  "review": {
-    "gui/widgets": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

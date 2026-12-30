@@ -2,7 +2,5 @@
   "namespace": "bcc",
   "version": "21.1.8",
   "native": {},
-  "review": {
-    "gui/icons": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

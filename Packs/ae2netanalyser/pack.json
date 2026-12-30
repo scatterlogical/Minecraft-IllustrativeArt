@@ -2,7 +2,5 @@
   "namespace": "ae2netanalyser",
   "version": "1.21-2.1.5-neoforge",
   "native": {},
-  "review": {
-    "gui/color_configer": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

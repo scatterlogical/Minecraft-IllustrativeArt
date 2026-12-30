@@ -1,24 +1,24 @@
 {
   "namespace": "powah",
   "version": "6.2.10",
-  "native": {},
+  "native": {
+    "gui/book/images/energy_cable": "instructional_screenshot",
+    "gui/book/images/energy_hopper": "instructional_screenshot",
+    "gui/book/images/ender_gate": "instructional_screenshot",
+    "gui/book/images/energizing": "instructional_screenshot",
+    "gui/book/images/thermo_generator": "instructional_screenshot",
+    "gui/book/images/player_transmitter": "instructional_screenshot",
+    "gui/book/images/ender_cell": "instructional_screenshot",
+    "gui/book/images/dry_ice": "instructional_screenshot",
+    "gui/book/images/energy_discharger": "instructional_screenshot",
+    "gui/book/images/furnator": "instructional_screenshot",
+    "gui/book/images/solar_panel": "instructional_screenshot",
+    "gui/book/images/energy_cell": "instructional_screenshot",
+    "gui/book/images/reactor": "instructional_screenshot",
+    "gui/book/images/uraninite": "instructional_screenshot",
+    "gui/book/images/magmator": "instructional_screenshot"
+  },
   "review": {
-    "gui/book/images/dry_ice": "Check interface layout and sprite bounds",
-    "gui/book/images/ender_cell": "Check interface layout and sprite bounds",
-    "gui/book/images/ender_gate": "Check interface layout and sprite bounds",
-    "gui/book/images/energizing": "Check interface layout and sprite bounds",
-    "gui/book/images/energy_cable": "Check interface layout and sprite bounds",
-    "gui/book/images/energy_cell": "Check interface layout and sprite bounds",
-    "gui/book/images/energy_discharger": "Check interface layout and sprite bounds",
-    "gui/book/images/energy_hopper": "Check interface layout and sprite bounds",
-    "gui/book/images/furnator": "Check interface layout and sprite bounds",
-    "gui/book/images/magmator": "Check interface layout and sprite bounds",
-    "gui/book/images/player_transmitter": "Check interface layout and sprite bounds",
-    "gui/book/images/reactor": "Check interface layout and sprite bounds",
-    "gui/book/images/reactor_gui": "Check interface layout and sprite bounds",
-    "gui/book/images/solar_panel": "Check interface layout and sprite bounds",
-    "gui/book/images/thermo_generator": "Check interface layout and sprite bounds",
-    "gui/book/images/uraninite": "Check interface layout and sprite bounds",
     "misc/reactor_ov": "Needs dedicated drawing or model verification"
   }
 }

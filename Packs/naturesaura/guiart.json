@@ -1,0 +1,199 @@
+{
+  "gui/book": {
+    "w": 512,
+    "h": 256,
+    "scale": 1,
+    "parts": [
+      ["book", 0, 0, 272, 180],
+      ["well:paper", 144, 183, 94, 10],
+      ["find", 140, 183, 13, 14],
+      ["border", 406, 150, 104, 104],
+      ["revert", 272, 0, 18, 10],
+      ["revert:gold", 290, 0, 18, 10],
+      ["left", 308, 0, 18, 10],
+      ["left:gold", 326, 0, 18, 10],
+      ["reset", 272, 10, 18, 10],
+      ["reset:gold", 290, 10, 18, 10],
+      ["cross", 308, 20, 11, 12],
+      ["cross:gold", 319, 20, 11, 12],
+      ["eye", 308, 32, 11, 8],
+      ["eye:gold", 319, 32, 11, 8],
+      ["down", 272, 20, 5, 14],
+      ["down:gold", 277, 20, 5, 14],
+      ["clock", 330, 20, 11, 22],
+      ["clock:gold", 341, 20, 11, 22],
+      ["edit", 308, 10, 11, 10],
+      ["edit:gold", 319, 10, 11, 10],
+      ["up", 330, 10, 11, 10],
+      ["up:gold", 341, 10, 11, 10],
+      ["padlock", 256, 183, 7, 11],
+      ["stud:red", 140, 197, 8, 8],
+      ["stud:gold", 148, 197, 8, 8],
+      ["stud:green", 156, 197, 8, 8],
+      ["strip:green", 0, 180, 140, 24],
+      ["strip:green", 272, 160, 13, 10],
+      ["strip:green", 285, 160, 13, 10],
+      ["!plus", 272, 170, 13, 10],
+      ["!plus", 285, 170, 13, 10],
+      ["rainbow", 424, 0, 44, 25],
+      ["spark", 469, 0, 43, 43],
+      ["edit", 466, 47, 12, 12],
+      ["edit:gold", 482, 47, 12, 12],
+      ["strip:green", 496, 44, 16, 18]
+    ]
+  },
+  "gui/book_filler": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["stars", 16, 16, 96, 96]
+    ]
+  },
+  "gui/jei/altar": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 102, 57],
+      ["well", 76, 14, 22, 26],
+      ["slots", 0, 18, 18, 18]
+    ]
+  },
+  "gui/jei/animal_spawner": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 72, 86],
+      ["bar", 4, 66, 64, 2],
+      ["slots", 0, 68, 72, 18]
+    ]
+  },
+  "gui/jei/offering": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 87, 36],
+      ["well", 61, 10, 22, 22],
+      ["slots", 27, 0, 18, 18],
+      ["slots", 0, 14, 18, 18]
+    ]
+  },
+  "gui/jei/tree_ritual": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 146, 86],
+      ["well", 120, 30, 22, 26],
+      ["slots", 34, 0, 18, 18],
+      ["slots", 11, 11, 18, 18],
+      ["slots", 57, 11, 18, 18],
+      ["slots", 0, 34, 18, 18],
+      ["slots", 34, 34, 18, 18],
+      ["slots", 68, 34, 18, 18],
+      ["slots", 11, 57, 18, 18],
+      ["slots", 57, 57, 18, 18],
+      ["slots", 34, 68, 18, 18]
+    ]
+  },
+  "gui/overlays": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["bar", 0, 0, 80, 9],
+      ["meter", 0, 12, 12, 50],
+      ["meter:off", 12, 12, 12, 50],
+      ["check:green", 216, 0, 18, 18],
+      ["cross:red", 234, 0, 18, 18]
+    ]
+  },
+  "gui/patchouli/categories/creating": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tree", 0, 0, 16, 16]
+    ]
+  },
+  "gui/patchouli/categories/devices": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["gear", 1, 5, 15, 7]
+    ]
+  },
+  "gui/patchouli/categories/effects": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["grass", 0, 1, 16, 15]
+    ]
+  },
+  "gui/patchouli/categories/intro": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["ingredient", 0, 0, 16, 16]
+    ]
+  },
+  "gui/patchouli/categories/items": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["person", 0, 0, 14, 16]
+    ]
+  },
+  "gui/patchouli/categories/practices": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["person+ingredient", 0, 0, 15, 16]
+    ]
+  },
+  "gui/patchouli/categories/using": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["reset+ingredient", 0, 1, 16, 13]
+    ]
+  },
+  "gui/patchouli/elements": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["arrow", 11, 0, 40, 11],
+      ["frame", 117, 0, 34, 30],
+      ["frame", 0, 9, 24, 24],
+      ["frame", 68, 9, 24, 24],
+      ["frame", 92, 14, 24, 24],
+      ["frame", 152, 14, 24, 24],
+      ["arrow", 45, 33, 39, 11],
+      ["frame", 3, 45, 86, 86],
+      ["frame", 98, 76, 24, 24],
+      ["arrow", 90, 83, 8, 9],
+      ["frame", 0, 131, 96, 110]
+    ]
+  },
+  "gui/potions": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 166, 120, 34],
+      ["well", 140, 166, 24, 24],
+      ["well:blue", 164, 166, 24, 24],
+      ["cross:red", 0, 200, 16, 16]
+    ]
+  }
+}

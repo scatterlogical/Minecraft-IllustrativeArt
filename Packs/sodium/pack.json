@@ -2,7 +2,5 @@
   "namespace": "sodium",
   "version": "0.8.13+mc1.21.1",
   "native": {},
-  "review": {
-    "gui/tooltip_arrows": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

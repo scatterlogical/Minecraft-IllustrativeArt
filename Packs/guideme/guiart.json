@@ -1,0 +1,43 @@
+{
+  "gui/sprites/background": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "tile",
+          "width": 16,
+          "height": 16
+        }
+      }
+    },
+    "parts": [
+      ["tile:dark", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/recipe_arrow": {
+    "w": 24,
+    "h": 17,
+    "scale": 4,
+    "parts": [
+      ["progress:right", 1, 1, 22, 15]
+    ]
+  },
+  "gui/sprites/recipe_arrow_filled": {
+    "w": 24,
+    "h": 17,
+    "scale": 4,
+    "parts": [
+      ["progress:rightHot", 1, 0, 22, 16]
+    ]
+  },
+  "gui/sprites/slot_cross": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["cross:orange", 0, 0, 16, 16]
+    ]
+  }
+}

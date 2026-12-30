@@ -1,0 +1,10 @@
+{
+  "gui/jei/tap_extract": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 126, 70]
+    ]
+  }
+}

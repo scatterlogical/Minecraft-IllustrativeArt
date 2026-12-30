@@ -1,0 +1,108 @@
+{
+  "gui/book/question_mark": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["question", 0, 0, 16, 16]
+    ]
+  },
+  "gui/enchanting_info": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 240, 170],
+      ["well:umber", 88, 17, 130, 145],
+      ["well", 219, 17, 14, 145],
+      ["well", 44, 34, 26, 26],
+      ["well:umber", 7, 17, 20, 20],
+      ["well:umber", 7, 36, 20, 20],
+      ["well:umber", 7, 56, 20, 20],
+      ["strip:sand", 96, 173, 128, 13],
+      ["strip:pink", 96, 186, 128, 13],
+      ["strip:umber", 96, 199, 128, 13],
+      ["well:sand", 224, 199, 18, 19],
+      ["well:umber", 224, 218, 18, 19],
+      ["well:pink", 224, 237, 18, 19],
+      ["hatch", 244, 173, 12, 15],
+      ["hatch:off", 244, 188, 12, 15],
+      ["one:lime", 3, 225, 12, 11],
+      ["two:lime", 18, 225, 12, 11],
+      ["thirds:lime", 33, 225, 12, 11],
+      ["one:off", 3, 241, 12, 11],
+      ["two:off", 18, 241, 12, 11],
+      ["thirds:off", 33, 241, 12, 11]
+    ]
+  },
+  "gui/enchanting_jei": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 170, 56],
+      ["well:orange", 56, 4, 110, 20],
+      ["spark:green", 5, 26, 7, 7],
+      ["well:green", 56, 27, 110, 5],
+      ["spark:red", 5, 36, 7, 7],
+      ["well:red", 56, 37, 110, 5],
+      ["well:pink", 5, 46, 7, 6],
+      ["well:pink", 56, 47, 110, 5],
+      ["panel:red", 0, 56, 108, 49],
+      ["well:red", 4, 60, 100, 12],
+      ["spark:orange", 4, 74, 12, 11],
+      ["well:gold", 4, 89, 100, 12],
+      ["slots", 5, 5, 18, 18],
+      ["slots", 36, 5, 18, 18]
+    ]
+  },
+  "gui/enchanting_table": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 197],
+      ["well:orange", 59, 13, 110, 59],
+      ["spark:green", 8, 74, 7, 7],
+      ["well:green", 59, 75, 110, 5],
+      ["spark:red", 8, 84, 7, 7],
+      ["well:red", 59, 85, 110, 5],
+      ["spark:pink", 8, 94, 7, 7],
+      ["well:pink", 59, 95, 110, 5],
+      ["panel:red", 0, 197, 110, 20],
+      ["panel:orange", 148, 199, 55, 19],
+      ["strip:paper", 176, 1, 27, 14],
+      ["strip:pink", 176, 16, 27, 14],
+      ["strip:green", 122, 198, 4, 5],
+      ["strip:red", 122, 205, 4, 5],
+      ["strip:pink", 122, 212, 4, 5],
+      ["panel:orange", 148, 199, 108, 57],
+      ["well:orange", 152, 217, 100, 35],
+      ["stud:green", 19, 225, 12, 11],
+      ["stud:green", 34, 225, 13, 11],
+      ["spark:lime", 3, 226, 12, 9],
+      ["spark:orange", 4, 242, 11, 9],
+      ["spark:orange", 20, 242, 11, 9],
+      ["spark:orange", 35, 242, 12, 9],
+      ["slots", 14, 46, 18, 18],
+      ["slots", 34, 46, 18, 18],
+      ["slots", 7, 114, 162, 54],
+      ["slots", 7, 172, 162, 18]
+    ]
+  },
+  "gui/library": {
+    "w": 307,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:orange", 0, 0, 178, 230],
+      ["panel:orange", 194, 0, 113, 40],
+      ["strip:green", 198, 42, 83, 3],
+      ["strip:orange", 303, 41, 4, 10],
+      ["strip:orange", 303, 53, 4, 10],
+      ["bar:green", 197, 42, 85, 3],
+      ["slots", 7, 147, 162, 54],
+      ["slots", 7, 205, 162, 18]
+    ]
+  }
+}

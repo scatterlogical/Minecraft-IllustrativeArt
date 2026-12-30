@@ -1,0 +1,11 @@
+{
+  "gui/menu_api/list": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 141, 168],
+      ["border", 7, 7, 127, 154]
+    ]
+  }
+}

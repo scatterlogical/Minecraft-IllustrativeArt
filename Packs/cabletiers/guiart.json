@@ -1,0 +1,40 @@
+{
+  "gui/elite_interface": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 218],
+      ["panel:paper", 180, 0, 30, 28],
+      ["slots", 186, 5, 18, 18],
+      ["slots", 7, 19, 162, 36],
+      ["slots", 7, 83, 162, 36],
+      ["slots", 7, 135, 162, 54],
+      ["slots", 7, 193, 162, 18]
+    ]
+  },
+  "gui/sided_input": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 140, 100],
+      ["meter", 123, 7, 10, 86]
+    ]
+  },
+  "gui/ultra_mega_creative_interface": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 236],
+      ["spark", 84, 74, 7, 8],
+      ["panel:paper", 180, 0, 30, 28],
+      ["slots", 186, 5, 18, 18],
+      ["slots", 7, 19, 162, 54],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 153, 162, 54],
+      ["slots", 7, 211, 162, 18]
+    ]
+  }
+}

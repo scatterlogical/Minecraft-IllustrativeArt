@@ -1,0 +1,50 @@
+{
+  "gui/sprites/groups/dimension/minecraft/overworld": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["soil", 1, 0, 14, 16]
+    ]
+  },
+  "gui/sprites/groups/dimension/minecraft/the_end": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["endstone", 1, 1, 14, 14]
+    ]
+  },
+  "gui/sprites/groups/dimension/minecraft/the_nether": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["nether", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/groups/sable": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["gem", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/waystone_selection/dimension/minecraft/the_end": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["endstone", 8, 1, 11, 18]
+    ]
+  },
+  "gui/sprites/waystone_selection/dimension/minecraft/the_nether": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["nether", 5, 1, 14, 18]
+    ]
+  }
+}

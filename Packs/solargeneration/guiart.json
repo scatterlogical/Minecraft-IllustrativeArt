@@ -1,0 +1,20 @@
+{
+  "gui/advancements": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["tile:navy", 0, 0, 32, 32]
+    ]
+  },
+  "gui/solar_panel": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 192, 90],
+      ["meter:red", 173, 4, 15, 82],
+      ["meter", 8, 10, 20, 64]
+    ]
+  }
+}

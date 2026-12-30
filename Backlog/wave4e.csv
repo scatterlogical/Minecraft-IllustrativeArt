@@ -35,9 +35,9 @@ allthemodium,3.2.1,block/suspicious_soul_sand_open,illustrated,
 allthemodium,3.2.1,entity/alloy_trident,illustrated,
 allthemodium,3.2.1,entity/alloy_trident_alt,illustrated,
 allthemodium,3.2.1,entity/piglich_glow,illustrated,
-allthemodium,3.2.1,gui/sprites/conduit_icon/allthemodium_energy,review,Needs dedicated drawing or model verification
-allthemodium,3.2.1,gui/sprites/conduit_icon/allthemodium_fluid,review,Needs dedicated drawing or model verification
-allthemodium,3.2.1,gui/sprites/conduit_icon/allthemodium_item,review,Needs dedicated drawing or model verification
+allthemodium,3.2.1,gui/sprites/conduit_icon/allthemodium_energy,illustrated,
+allthemodium,3.2.1,gui/sprites/conduit_icon/allthemodium_fluid,illustrated,
+allthemodium,3.2.1,gui/sprites/conduit_icon/allthemodium_item,illustrated,
 allthemodium,3.2.1,item/alloy_trident_alt,illustrated,
 allthemodium,3.2.1,item/alloy_trident_item,illustrated,
 allthemodium,3.2.1,item/allthemodium_brush,illustrated,
@@ -111,8 +111,8 @@ cobblegengalore,1.21.1-0.2.9,block/netherite_top,illustrated,
 cobblegengalore,1.21.1-0.2.9,block/stone_bottom,illustrated,
 cobblegengalore,1.21.1-0.2.9,block/stone_side,illustrated,
 cobblegengalore,1.21.1-0.2.9,block/stone_top,illustrated,
-cobblegengalore,1.21.1-0.2.9,gui/jei/block_generator,review,Needs dedicated drawing or model verification
-cobblegengalore,1.21.1-0.2.9,gui/jei/consume_indicator,review,Needs dedicated drawing or model verification
+cobblegengalore,1.21.1-0.2.9,gui/jei/block_generator,illustrated,
+cobblegengalore,1.21.1-0.2.9,gui/jei/consume_indicator,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/aluminum_tesla_winding_end,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/aluminum_tesla_winding_side,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/annealed_copper_tesla_winding_end,illustrated,
@@ -210,11 +210,11 @@ extended_industrialization,1.16.4-1.21.1,fluid/npk_fertilizer_still,review,Needs
 extended_industrialization,1.16.4-1.21.1,fluid/phosphoric_acid_still,review,Needs dedicated drawing or model verification
 extended_industrialization,1.16.4-1.21.1,fluid/potassium_chloride_still,review,Needs dedicated drawing or model verification
 extended_industrialization,1.16.4-1.21.1,fluid/potassium_hydroxide_still,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,gui/container/beacon_remaining_time_bar,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,gui/container/slot_atlas,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,gui/container/solar_state,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,gui/container/tesla_network_bar,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,gui/container/universal_transformer_direction,review,Needs dedicated drawing or model verification
+extended_industrialization,1.16.4-1.21.1,gui/container/beacon_remaining_time_bar,illustrated,
+extended_industrialization,1.16.4-1.21.1,gui/container/slot_atlas,illustrated,
+extended_industrialization,1.16.4-1.21.1,gui/container/solar_state,illustrated,
+extended_industrialization,1.16.4-1.21.1,gui/container/tesla_network_bar,illustrated,
+extended_industrialization,1.16.4-1.21.1,gui/container/universal_transformer_direction,illustrated,
 extended_industrialization,1.16.4-1.21.1,item/blazing_essence_bucket,illustrated,
 extended_industrialization,1.16.4-1.21.1,item/canned_food,illustrated,
 extended_industrialization,1.16.4-1.21.1,item/composted_manure_bucket,illustrated,
@@ -561,7 +561,7 @@ productivemetalworks,1.21.1-1.15.1,block/purple_foundry_capacitor_front,illustra
 productivemetalworks,1.21.1-1.15.1,block/red_foundry_capacitor_front,illustrated,
 productivemetalworks,1.21.1-1.15.1,block/white_foundry_capacitor_front,illustrated,
 productivemetalworks,1.21.1-1.15.1,block/yellow_foundry_capacitor_front,illustrated,
-productivemetalworks,1.21.1-1.15.1,gui/jei/entity_melting,review,Needs dedicated drawing or model verification
+productivemetalworks,1.21.1-1.15.1,gui/jei/entity_melting,illustrated,
 solargeneration,7.0.3,block/advanced,illustrated,
 solargeneration,7.0.3,block/hardened,illustrated,
 solargeneration,7.0.3,block/leadstone,illustrated,
@@ -576,8 +576,8 @@ solargeneration,7.0.3,block/redstone,illustrated,
 solargeneration,7.0.3,block/resonant,illustrated,
 solargeneration,7.0.3,block/signalum,illustrated,
 solargeneration,7.0.3,block/ultimate,illustrated,
-solargeneration,7.0.3,gui/advancements,review,Needs dedicated drawing or model verification
-solargeneration,7.0.3,gui/solar_panel,review,Needs dedicated drawing or model verification
+solargeneration,7.0.3,gui/advancements,illustrated,
+solargeneration,7.0.3,gui/solar_panel,illustrated,
 solargeneration,7.0.3,item/lapis_shard,illustrated,
 solargeneration,7.0.3,item/photovoltaic_cell,illustrated,
 solargeneration,7.0.3,item/solar_core_advanced,illustrated,

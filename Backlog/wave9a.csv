@@ -49,7 +49,7 @@ fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/context/revert,illustrat
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/context/revert_disabled,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/context/save,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/context/save_disabled,illustrated,
-fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/dashed,review,"Check source layout, scaling or renderer use"
+fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/dashed,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/decoration/alert,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/decoration/book,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/decoration/choice_list,illustrated,
@@ -79,9 +79,9 @@ fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/popup/background,illustr
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/popup/background_right_click,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/popup/button_right_click,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/popup/button_right_click_highlighted,illustrated,
-fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/popup/divider,review,"Check source layout, scaling or renderer use"
-fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/preset_frame,review,"Check source layout, scaling or renderer use"
-fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/preset_frame_hovered,review,"Check source layout, scaling or renderer use"
+fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/popup/divider,illustrated,
+fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/preset_frame,illustrated,
+fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/preset_frame_hovered,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/creative/scroll_down,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/creative/scroll_down_highlighted,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/creative/scroll_up,illustrated,
@@ -89,8 +89,8 @@ fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/creative/scroll_u
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/creative/scroller,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/creative/scroller_background,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/creative/scroller_highlighted,illustrated,
-fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/creative/scroller_overlay,review,"Check source layout, scaling or renderer use"
-fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/creative/scroller_overlay_highlighted,review,"Check source layout, scaling or renderer use"
+fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/creative/scroller_overlay,illustrated,
+fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/creative/scroller_overlay_highlighted,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/increment_down,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/increment_down_disabled,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/increment_down_highlighted,illustrated,
@@ -104,12 +104,12 @@ fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/vanilla/scroll_up
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/vanilla/scroller,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/vanilla/scroller_background,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/scroll/vanilla/scroller_highlighted,illustrated,
-fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/validation/color/hsl_border,review,"Check source layout, scaling or renderer use"
-fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/validation/color/hsl_border_highlighted,review,"Check source layout, scaling or renderer use"
-fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/validation/color/hsl_center,review,"Check source layout, scaling or renderer use"
-fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/validation/color/hsl_center_desat,review,"Check source layout, scaling or renderer use"
-fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/validation/color/hsl_crosshair,review,"Check source layout, scaling or renderer use"
-fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/validation/ingredient/frame,review,"Check source layout, scaling or renderer use"
+fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/validation/color/hsl_border,illustrated,
+fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/validation/color/hsl_border_highlighted,illustrated,
+fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/validation/color/hsl_center,native,calibration_reference
+fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/validation/color/hsl_center_desat,native,calibration_reference
+fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/validation/color/hsl_crosshair,illustrated,
+fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/validation/ingredient/frame,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/validation/ingredient/list,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/validation/ingredient/tag,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/validation/keybind/keybind_add,illustrated,
@@ -122,7 +122,7 @@ fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/vertical_slider,illustra
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/vertical_slider_handle,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/vertical_slider_handle_highlighted,illustrated,
 fzzy_config,0.7.7+fix1+1.21+neoforge,gui/sprites/widget/vertical_slider_highlighted,illustrated,
-neo_auth,1.0.1,gui/session_status,review,"Check source layout, scaling or renderer use"
+neo_auth,1.0.1,gui/session_status,illustrated,
 neo_auth,1.0.1,gui/sprites/widget/blank_button,illustrated,
 neo_auth,1.0.1,gui/sprites/widget/blank_button_disabled,illustrated,
 neo_auth,1.0.1,gui/sprites/widget/blank_button_focused,illustrated,
@@ -135,7 +135,7 @@ neo_auth,1.0.1,gui/sprites/widget/microsoft_button_focused,native,Preserve origi
 neo_auth,1.0.1,gui/sprites/widget/mojang_button,native,Preserve original identity or technical resource
 neo_auth,1.0.1,gui/sprites/widget/mojang_button_disabled,native,Preserve original identity or technical resource
 neo_auth,1.0.1,gui/sprites/widget/mojang_button_focused,native,Preserve original identity or technical resource
-resourcefulconfig,3.0.11,gui/sprites/accent,review,"Check source layout, scaling or renderer use"
+resourcefulconfig,3.0.11,gui/sprites/accent,illustrated,
 resourcefulconfig,3.0.11,gui/sprites/button,illustrated,
 resourcefulconfig,3.0.11,gui/sprites/button_hover,illustrated,
 resourcefulconfig,3.0.11,gui/sprites/check,illustrated,
@@ -148,7 +148,7 @@ resourcefulconfig,3.0.11,gui/sprites/delete,illustrated,
 resourcefulconfig,3.0.11,gui/sprites/draggable,illustrated,
 resourcefulconfig,3.0.11,gui/sprites/edit,illustrated,
 resourcefulconfig,3.0.11,gui/sprites/eye_dropper,illustrated,
-resourcefulconfig,3.0.11,gui/sprites/header,review,"Check source layout, scaling or renderer use"
+resourcefulconfig,3.0.11,gui/sprites/header,illustrated,
 resourcefulconfig,3.0.11,gui/sprites/icons/clipboard,illustrated,
 resourcefulconfig,3.0.11,gui/sprites/icons/clipboard_edit,illustrated,
 resourcefulconfig,3.0.11,gui/sprites/icons/clipboard_list,illustrated,

@@ -1,20 +1,14 @@
 {
   "namespace": "create_submarine",
   "version": "3.4.8",
-  "native": {},
+  "native": {
+    "gui/options/vortex": "identity_mark",
+    "gui/options/deep_seas": "identity_mark",
+    "gui/options/high_seas": "identity_mark"
+  },
   "review": {
     "block/rockcutting_base": "Check aspect and frame timing",
     "block/steel_cable/winch_steel_coil_scroll": "Check aspect and frame timing",
-    "gui/electrolysator_gui": "Check interface layout and sprite bounds",
-    "gui/industrial_alarm": "Check interface layout and sprite bounds",
-    "gui/off": "Check interface layout and sprite bounds",
-    "gui/off_over": "Check interface layout and sprite bounds",
-    "gui/on": "Check interface layout and sprite bounds",
-    "gui/on_over": "Check interface layout and sprite bounds",
-    "gui/options/deep_seas": "Check interface layout and sprite bounds",
-    "gui/options/high_seas": "Check interface layout and sprite bounds",
-    "gui/options/vortex": "Check interface layout and sprite bounds",
-    "gui/sprites/banner": "Check interface layout and sprite bounds",
     "block/arresting_hook/arresting_hook_0": "Needs dedicated drawing or model verification",
     "block/arresting_hook/arresting_hook_1": "Needs dedicated drawing or model verification",
     "block/ballast/above_connected": "Check connected tile layout and joins",

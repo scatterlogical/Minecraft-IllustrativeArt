@@ -34,21 +34,21 @@ brandonscore,3.2.1.309,contributor/badges/veteran_overlay,native,Preserve origin
 brandonscore,3.2.1.309,contributor/contributor_wings_bones,native,Preserve original identity or technical resource
 brandonscore,3.2.1.309,contributor/contributor_wings_web,native,Preserve original identity or technical resource
 brandonscore,3.2.1.309,gui/add,illustrated,
-brandonscore,3.2.1.309,gui/bars/energy_empty,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/bars/energy_full,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/bars/food_empty,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/bars/food_full,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/bars/food_half,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/color_picker,review,"Check source layout, scaling or renderer use"
+brandonscore,3.2.1.309,gui/bars/energy_empty,illustrated,
+brandonscore,3.2.1.309,gui/bars/energy_full,illustrated,
+brandonscore,3.2.1.309,gui/bars/food_empty,illustrated,
+brandonscore,3.2.1.309,gui/bars/food_full,illustrated,
+brandonscore,3.2.1.309,gui/bars/food_half,illustrated,
+brandonscore,3.2.1.309,gui/color_picker,illustrated,
 brandonscore,3.2.1.309,gui/dark/advanced,illustrated,
 brandonscore,3.2.1.309,gui/dark/arrow_left,illustrated,
 brandonscore,3.2.1.309,gui/dark/arrow_right,illustrated,
-brandonscore,3.2.1.309,gui/dark/background_dynamic,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/dark/bg_dynamic_small,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/dark/borderless_bg_dynamic_small,review,"Check source layout, scaling or renderer use"
+brandonscore,3.2.1.309,gui/dark/background_dynamic,illustrated,
+brandonscore,3.2.1.309,gui/dark/bg_dynamic_small,illustrated,
+brandonscore,3.2.1.309,gui/dark/borderless_bg_dynamic_small,illustrated,
 brandonscore,3.2.1.309,gui/dark/button,illustrated,
-brandonscore,3.2.1.309,gui/dark/button_borderless,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/dark/button_borderless_invert,review,"Check source layout, scaling or renderer use"
+brandonscore,3.2.1.309,gui/dark/button_borderless,illustrated,
+brandonscore,3.2.1.309,gui/dark/button_borderless_invert,illustrated,
 brandonscore,3.2.1.309,gui/dark/button_disabled,illustrated,
 brandonscore,3.2.1.309,gui/dark/button_highlight,illustrated,
 brandonscore,3.2.1.309,gui/dark/collapse_content,illustrated,
@@ -58,18 +58,18 @@ brandonscore,3.2.1.309,gui/dark/gear,illustrated,
 brandonscore,3.2.1.309,gui/dark/global_icon,illustrated,
 brandonscore,3.2.1.309,gui/dark/global_icon_inactive,illustrated,
 brandonscore,3.2.1.309,gui/dark/global_key_icon,illustrated,
-brandonscore,3.2.1.309,gui/dark/grid_large,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/dark/grid_small,review,"Check source layout, scaling or renderer use"
+brandonscore,3.2.1.309,gui/dark/grid_large,illustrated,
+brandonscore,3.2.1.309,gui/dark/grid_small,illustrated,
 brandonscore,3.2.1.309,gui/dark/hud_button,illustrated,
 brandonscore,3.2.1.309,gui/dark/info_icon,illustrated,
 brandonscore,3.2.1.309,gui/dark/item_config,illustrated,
 brandonscore,3.2.1.309,gui/dark/preset_icon,illustrated,
-brandonscore,3.2.1.309,gui/dark/prog_arrow_right,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/dark/prog_arrow_right_over,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/dark/prog_arrow_up,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/dark/prog_arrow_up_over,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/dark/prog_arrow_up_tall,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/dark/prog_arrow_up_tall_over,review,"Check source layout, scaling or renderer use"
+brandonscore,3.2.1.309,gui/dark/prog_arrow_right,illustrated,
+brandonscore,3.2.1.309,gui/dark/prog_arrow_right_over,illustrated,
+brandonscore,3.2.1.309,gui/dark/prog_arrow_up,illustrated,
+brandonscore,3.2.1.309,gui/dark/prog_arrow_up_over,illustrated,
+brandonscore,3.2.1.309,gui/dark/prog_arrow_up_tall,illustrated,
+brandonscore,3.2.1.309,gui/dark/prog_arrow_up_tall_over,illustrated,
 brandonscore,3.2.1.309,gui/dark/pwr_btn,illustrated,
 brandonscore,3.2.1.309,gui/dark/reposition,illustrated,
 brandonscore,3.2.1.309,gui/dark/resize,illustrated,
@@ -80,31 +80,31 @@ brandonscore,3.2.1.309,gui/delete,illustrated,
 brandonscore,3.2.1.309,gui/delete_all,illustrated,
 brandonscore,3.2.1.309,gui/download_failed,illustrated,
 brandonscore,3.2.1.309,gui/downloading,illustrated,
-brandonscore,3.2.1.309,gui/info_panel,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/item_charge/btn_right_both,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/item_charge/btn_right_charge,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/item_charge/btn_right_disabled,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/item_charge/btn_right_discharge,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/item_charge/btn_vertical_both,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/item_charge/btn_vertical_charge,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/item_charge/btn_vertical_disabled,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/item_charge/btn_vertical_discharge,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/item_charge/horizontal_charge,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/item_charge/horizontal_discharge,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/item_charge/right_charge,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/item_charge/right_discharge,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/item_charge/vertical_charge,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/item_charge/vertical_discharge,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/legacy,review,"Check source layout, scaling or renderer use"
+brandonscore,3.2.1.309,gui/info_panel,illustrated,
+brandonscore,3.2.1.309,gui/item_charge/btn_right_both,illustrated,
+brandonscore,3.2.1.309,gui/item_charge/btn_right_charge,illustrated,
+brandonscore,3.2.1.309,gui/item_charge/btn_right_disabled,illustrated,
+brandonscore,3.2.1.309,gui/item_charge/btn_right_discharge,illustrated,
+brandonscore,3.2.1.309,gui/item_charge/btn_vertical_both,illustrated,
+brandonscore,3.2.1.309,gui/item_charge/btn_vertical_charge,illustrated,
+brandonscore,3.2.1.309,gui/item_charge/btn_vertical_disabled,illustrated,
+brandonscore,3.2.1.309,gui/item_charge/btn_vertical_discharge,illustrated,
+brandonscore,3.2.1.309,gui/item_charge/horizontal_charge,illustrated,
+brandonscore,3.2.1.309,gui/item_charge/horizontal_discharge,illustrated,
+brandonscore,3.2.1.309,gui/item_charge/right_charge,illustrated,
+brandonscore,3.2.1.309,gui/item_charge/right_discharge,illustrated,
+brandonscore,3.2.1.309,gui/item_charge/vertical_charge,illustrated,
+brandonscore,3.2.1.309,gui/item_charge/vertical_discharge,illustrated,
+brandonscore,3.2.1.309,gui/legacy,illustrated,
 brandonscore,3.2.1.309,gui/light/advanced,illustrated,
 brandonscore,3.2.1.309,gui/light/arrow_left,illustrated,
 brandonscore,3.2.1.309,gui/light/arrow_right,illustrated,
-brandonscore,3.2.1.309,gui/light/background_dynamic,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/light/bg_dynamic_small,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/light/borderless_bg_dynamic_small,review,"Check source layout, scaling or renderer use"
+brandonscore,3.2.1.309,gui/light/background_dynamic,illustrated,
+brandonscore,3.2.1.309,gui/light/bg_dynamic_small,illustrated,
+brandonscore,3.2.1.309,gui/light/borderless_bg_dynamic_small,illustrated,
 brandonscore,3.2.1.309,gui/light/button,illustrated,
-brandonscore,3.2.1.309,gui/light/button_borderless,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/light/button_borderless_invert,review,"Check source layout, scaling or renderer use"
+brandonscore,3.2.1.309,gui/light/button_borderless,illustrated,
+brandonscore,3.2.1.309,gui/light/button_borderless_invert,illustrated,
 brandonscore,3.2.1.309,gui/light/button_disabled,illustrated,
 brandonscore,3.2.1.309,gui/light/button_highlight,illustrated,
 brandonscore,3.2.1.309,gui/light/collapse_content,illustrated,
@@ -114,25 +114,25 @@ brandonscore,3.2.1.309,gui/light/gear,illustrated,
 brandonscore,3.2.1.309,gui/light/global_icon,illustrated,
 brandonscore,3.2.1.309,gui/light/global_icon_inactive,illustrated,
 brandonscore,3.2.1.309,gui/light/global_key_icon,illustrated,
-brandonscore,3.2.1.309,gui/light/grid_large,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/light/grid_small,review,"Check source layout, scaling or renderer use"
+brandonscore,3.2.1.309,gui/light/grid_large,illustrated,
+brandonscore,3.2.1.309,gui/light/grid_small,illustrated,
 brandonscore,3.2.1.309,gui/light/hud_button,illustrated,
 brandonscore,3.2.1.309,gui/light/info_icon,illustrated,
 brandonscore,3.2.1.309,gui/light/item_config,illustrated,
 brandonscore,3.2.1.309,gui/light/preset_icon,illustrated,
-brandonscore,3.2.1.309,gui/light/prog_arrow_right,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/light/prog_arrow_right_over,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/light/prog_arrow_up,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/light/prog_arrow_up_over,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/light/prog_arrow_up_tall,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,gui/light/prog_arrow_up_tall_over,review,"Check source layout, scaling or renderer use"
+brandonscore,3.2.1.309,gui/light/prog_arrow_right,illustrated,
+brandonscore,3.2.1.309,gui/light/prog_arrow_right_over,illustrated,
+brandonscore,3.2.1.309,gui/light/prog_arrow_up,illustrated,
+brandonscore,3.2.1.309,gui/light/prog_arrow_up_over,illustrated,
+brandonscore,3.2.1.309,gui/light/prog_arrow_up_tall,illustrated,
+brandonscore,3.2.1.309,gui/light/prog_arrow_up_tall_over,illustrated,
 brandonscore,3.2.1.309,gui/light/pwr_btn,illustrated,
 brandonscore,3.2.1.309,gui/light/reposition,illustrated,
 brandonscore,3.2.1.309,gui/light/resize,illustrated,
 brandonscore,3.2.1.309,gui/light/slot,illustrated,
 brandonscore,3.2.1.309,gui/light/slot_large,illustrated,
 brandonscore,3.2.1.309,gui/light/theme,illustrated,
-brandonscore,3.2.1.309,gui/modular_gui,review,"Check source layout, scaling or renderer use"
+brandonscore,3.2.1.309,gui/modular_gui,illustrated,
 brandonscore,3.2.1.309,gui/new_group,illustrated,
 brandonscore,3.2.1.309,gui/redstone/active_high,illustrated,
 brandonscore,3.2.1.309,gui/redstone/active_low,illustrated,
@@ -148,54 +148,54 @@ brandonscore,3.2.1.309,gui/slots/sword,illustrated,
 brandonscore,3.2.1.309,gui/slots/trash,illustrated,
 brandonscore,3.2.1.309,loading_texture,review,"Check source layout, scaling or renderer use"
 brandonscore,3.2.1.309,loading_texture_failed,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/cursors/drag,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/cursors/resize_diag_tlbr,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/cursors/resize_diag_trbl,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/cursors/resize_h,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/cursors/resize_v,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/dynamic/button_borderless,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/dynamic/button_borderless_pressed,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/dynamic/button_highlight,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/dynamic/button_highlight_borderless,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/dynamic/button_highlight_pressed,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/dynamic/button_pressed,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/dynamic/button_vanilla,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/dynamic/button_vanilla_disabled,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/dynamic/gui_borderless,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/dynamic/gui_vanilla,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/widgets/energy_empty,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/widgets/energy_full,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/widgets/progress_arrow_empty,review,"Check source layout, scaling or renderer use"
-codechickenlib,4.6.1.529,gui/widgets/progress_arrow_full,review,"Check source layout, scaling or renderer use"
+codechickenlib,4.6.1.529,gui/cursors/drag,illustrated,
+codechickenlib,4.6.1.529,gui/cursors/resize_diag_tlbr,illustrated,
+codechickenlib,4.6.1.529,gui/cursors/resize_diag_trbl,illustrated,
+codechickenlib,4.6.1.529,gui/cursors/resize_h,illustrated,
+codechickenlib,4.6.1.529,gui/cursors/resize_v,illustrated,
+codechickenlib,4.6.1.529,gui/dynamic/button_borderless,illustrated,
+codechickenlib,4.6.1.529,gui/dynamic/button_borderless_pressed,illustrated,
+codechickenlib,4.6.1.529,gui/dynamic/button_highlight,illustrated,
+codechickenlib,4.6.1.529,gui/dynamic/button_highlight_borderless,illustrated,
+codechickenlib,4.6.1.529,gui/dynamic/button_highlight_pressed,illustrated,
+codechickenlib,4.6.1.529,gui/dynamic/button_pressed,illustrated,
+codechickenlib,4.6.1.529,gui/dynamic/button_vanilla,illustrated,
+codechickenlib,4.6.1.529,gui/dynamic/button_vanilla_disabled,illustrated,
+codechickenlib,4.6.1.529,gui/dynamic/gui_borderless,illustrated,
+codechickenlib,4.6.1.529,gui/dynamic/gui_vanilla,illustrated,
+codechickenlib,4.6.1.529,gui/widgets/energy_empty,illustrated,
+codechickenlib,4.6.1.529,gui/widgets/energy_full,illustrated,
+codechickenlib,4.6.1.529,gui/widgets/progress_arrow_empty,illustrated,
+codechickenlib,4.6.1.529,gui/widgets/progress_arrow_full,illustrated,
 codechickenlib,4.6.1.529,gui/widgets/slot,illustrated,
 codechickenlib,4.6.1.529,gui/widgets/slot_large,illustrated,
-owo,0.12.15.6-beta.1+1.21,gui/buttons,review,"Check source layout, scaling or renderer use"
+owo,0.12.15.6-beta.1+1.21,gui/buttons,illustrated,
 owo,0.12.15.6-beta.1+1.21,gui/config_search,illustrated,
 owo,0.12.15.6-beta.1+1.21,gui/dark_panel,illustrated,
-owo,0.12.15.6-beta.1+1.21,gui/dropdown_icons,review,"Check source layout, scaling or renderer use"
-owo,0.12.15.6-beta.1+1.21,gui/icons,review,"Check source layout, scaling or renderer use"
+owo,0.12.15.6-beta.1+1.21,gui/dropdown_icons,illustrated,
+owo,0.12.15.6-beta.1+1.21,gui/icons,native,identity_mark
 owo,0.12.15.6-beta.1+1.21,gui/panel,illustrated,
 owo,0.12.15.6-beta.1+1.21,gui/panel_inset,illustrated,
-owo,0.12.15.6-beta.1+1.21,gui/scrollbar,review,"Check source layout, scaling or renderer use"
-owo,0.12.15.6-beta.1+1.21,gui/slim_slider,review,"Check source layout, scaling or renderer use"
-owo,0.12.15.6-beta.1+1.21,gui/smol_checkbox,review,"Check source layout, scaling or renderer use"
-owo,0.12.15.6-beta.1+1.21,gui/tabs,review,"Check source layout, scaling or renderer use"
+owo,0.12.15.6-beta.1+1.21,gui/scrollbar,illustrated,
+owo,0.12.15.6-beta.1+1.21,gui/slim_slider,illustrated,
+owo,0.12.15.6-beta.1+1.21,gui/smol_checkbox,illustrated,
+owo,0.12.15.6-beta.1+1.21,gui/tabs,illustrated,
 polylib,2100.1.0-build.183,creeperhost,native,Preserve original identity or technical resource
-polylib,2100.1.0-build.183,gui/cursors/drag,review,"Check source layout, scaling or renderer use"
-polylib,2100.1.0-build.183,gui/cursors/resize_diag_tlbr,review,"Check source layout, scaling or renderer use"
-polylib,2100.1.0-build.183,gui/cursors/resize_diag_trbl,review,"Check source layout, scaling or renderer use"
-polylib,2100.1.0-build.183,gui/cursors/resize_h,review,"Check source layout, scaling or renderer use"
-polylib,2100.1.0-build.183,gui/cursors/resize_v,review,"Check source layout, scaling or renderer use"
-polylib,2100.1.0-build.183,gui/dynamic/button_borderless,review,"Check source layout, scaling or renderer use"
-polylib,2100.1.0-build.183,gui/dynamic/button_borderless_pressed,review,"Check source layout, scaling or renderer use"
-polylib,2100.1.0-build.183,gui/dynamic/button_highlight,review,"Check source layout, scaling or renderer use"
-polylib,2100.1.0-build.183,gui/dynamic/button_highlight_borderless,review,"Check source layout, scaling or renderer use"
-polylib,2100.1.0-build.183,gui/dynamic/button_highlight_pressed,review,"Check source layout, scaling or renderer use"
-polylib,2100.1.0-build.183,gui/dynamic/button_pressed,review,"Check source layout, scaling or renderer use"
-polylib,2100.1.0-build.183,gui/dynamic/button_vanilla,review,"Check source layout, scaling or renderer use"
-polylib,2100.1.0-build.183,gui/dynamic/button_vanilla_disabled,review,"Check source layout, scaling or renderer use"
-polylib,2100.1.0-build.183,gui/dynamic/gui_borderless,review,"Check source layout, scaling or renderer use"
-polylib,2100.1.0-build.183,gui/dynamic/gui_vanilla,review,"Check source layout, scaling or renderer use"
+polylib,2100.1.0-build.183,gui/cursors/drag,illustrated,
+polylib,2100.1.0-build.183,gui/cursors/resize_diag_tlbr,illustrated,
+polylib,2100.1.0-build.183,gui/cursors/resize_diag_trbl,illustrated,
+polylib,2100.1.0-build.183,gui/cursors/resize_h,illustrated,
+polylib,2100.1.0-build.183,gui/cursors/resize_v,illustrated,
+polylib,2100.1.0-build.183,gui/dynamic/button_borderless,illustrated,
+polylib,2100.1.0-build.183,gui/dynamic/button_borderless_pressed,illustrated,
+polylib,2100.1.0-build.183,gui/dynamic/button_highlight,illustrated,
+polylib,2100.1.0-build.183,gui/dynamic/button_highlight_borderless,illustrated,
+polylib,2100.1.0-build.183,gui/dynamic/button_highlight_pressed,illustrated,
+polylib,2100.1.0-build.183,gui/dynamic/button_pressed,illustrated,
+polylib,2100.1.0-build.183,gui/dynamic/button_vanilla,illustrated,
+polylib,2100.1.0-build.183,gui/dynamic/button_vanilla_disabled,illustrated,
+polylib,2100.1.0-build.183,gui/dynamic/gui_borderless,illustrated,
+polylib,2100.1.0-build.183,gui/dynamic/gui_vanilla,illustrated,
 polylib,2100.1.0-build.183,gui/info_icon,illustrated,
 polylib,2100.1.0-build.183,gui/redstone/active_high,illustrated,
 polylib,2100.1.0-build.183,gui/redstone/active_low,illustrated,
@@ -205,15 +205,15 @@ polylib,2100.1.0-build.183,gui/slots/bucket,illustrated,
 polylib,2100.1.0-build.183,gui/slots/dust,illustrated,
 polylib,2100.1.0-build.183,gui/slots/energy,illustrated,
 polylib,2100.1.0-build.183,gui/slots/fuel,illustrated,
-polylib,2100.1.0-build.183,gui/widgets/energy_empty,review,"Check source layout, scaling or renderer use"
-polylib,2100.1.0-build.183,gui/widgets/energy_full,review,"Check source layout, scaling or renderer use"
+polylib,2100.1.0-build.183,gui/widgets/energy_empty,illustrated,
+polylib,2100.1.0-build.183,gui/widgets/energy_full,illustrated,
 polylib,2100.1.0-build.183,gui/widgets/gear_dark,illustrated,
 polylib,2100.1.0-build.183,gui/widgets/gear_light,illustrated,
-polylib,2100.1.0-build.183,gui/widgets/progress_arrow_empty,review,"Check source layout, scaling or renderer use"
-polylib,2100.1.0-build.183,gui/widgets/progress_arrow_full,review,"Check source layout, scaling or renderer use"
+polylib,2100.1.0-build.183,gui/widgets/progress_arrow_empty,illustrated,
+polylib,2100.1.0-build.183,gui/widgets/progress_arrow_full,illustrated,
 polylib,2100.1.0-build.183,gui/widgets/slot,illustrated,
 polylib,2100.1.0-build.183,gui/widgets/slot_large,illustrated,
-polylib,2100.1.0-build.183,gui/widgets/tank_window,review,"Check source layout, scaling or renderer use"
+polylib,2100.1.0-build.183,gui/widgets/tank_window,illustrated,
 polylib,2100.1.0-build.183,gui_sheet,review,"Check source layout, scaling or renderer use"
 polylib,2100.1.0-build.183,minetogether,native,Preserve original identity or technical resource
 polylib,2100.1.0-build.183,toast,review,"Check source layout, scaling or renderer use"

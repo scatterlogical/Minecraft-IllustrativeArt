@@ -4,13 +4,6 @@
   "native": {},
   "review": {
     "block/fertilizer_front_on": "Check aspect and frame timing",
-    "gui/awakening_altarnator": "Needs dedicated drawing or model verification",
-    "gui/crafter": "Needs dedicated drawing or model verification",
-    "gui/enchanternator": "Needs dedicated drawing or model verification",
-    "gui/farmer": "Needs dedicated drawing or model verification",
-    "gui/fertilizer": "Needs dedicated drawing or model verification",
-    "gui/infuser": "Needs dedicated drawing or model verification",
-    "gui/infusion_altarnator": "Needs dedicated drawing or model verification",
     "jei/farmer": "Needs dedicated drawing or model verification"
   }
 }

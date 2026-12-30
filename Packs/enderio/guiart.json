@@ -1,0 +1,1476 @@
+{
+  "gui/chemicalbackground": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["well", 0, 0, 56, 53]
+    ]
+  },
+  "gui/conduit": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 206, 195],
+      ["panel:paper", 206, 0, 42, 18],
+      ["strip:paper", 224, 18, 24, 5],
+      ["bar:dark", 255, 0, 1, 97],
+      ["slots", 206, 0, 18, 18],
+      ["slots", 22, 112, 162, 54],
+      ["slots", 22, 170, 162, 18]
+    ]
+  },
+  "gui/fluidbackground": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["well", 0, 0, 56, 53]
+    ]
+  },
+  "gui/icons": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["torch:off", 0, 0, 12, 12],
+      ["torch:red", 12, 0, 12, 12],
+      ["cross:red", 24, 0, 12, 12],
+      ["disc:red", 36, 0, 12, 12],
+      ["box", 48, 0, 12, 12],
+      ["battery", 60, 0, 12, 12],
+      ["box", 72, 0, 12, 12],
+      ["gear", 84, 0, 12, 12],
+      ["gear:off", 96, 0, 12, 12]
+    ]
+  },
+  "gui/icons/blacklist": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["file", 0, 0, 32, 32],
+      ["file:dark", 32, 0, 32, 32]
+    ]
+  },
+  "gui/icons/buttons": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["!cross", 0, 0, 16, 16],
+      ["!plus", 16, 0, 16, 16],
+      ["!minus", 32, 0, 16, 16],
+      ["!flag", 0, 16, 16, 16],
+      ["!plus", 16, 16, 16, 16],
+      ["!minus", 32, 16, 16, 16],
+      ["!cross:hot", 0, 32, 16, 16],
+      ["!plus:hot", 16, 32, 16, 16],
+      ["!minus:hot", 32, 32, 16, 16],
+      ["!flag:hot", 0, 48, 16, 16],
+      ["!plus:hot", 16, 48, 16, 16],
+      ["!minus:hot", 32, 48, 16, 16],
+      ["!left", 48, 0, 16, 32],
+      ["!right", 64, 0, 16, 32],
+      ["!left", 80, 0, 16, 32],
+      ["!right", 96, 0, 16, 32],
+      ["!left:hot", 48, 32, 16, 32],
+      ["!right:hot", 64, 32, 16, 32],
+      ["!left:hot", 80, 32, 16, 32],
+      ["!right:hot", 96, 32, 16, 32],
+      ["!frame", 0, 64, 16, 16],
+      ["!music", 0, 80, 16, 16],
+      ["!frame:hot", 0, 96, 16, 16],
+      ["!music:hot", 0, 112, 16, 16],
+      ["!up", 24, 64, 22, 16],
+      ["!up", 46, 64, 22, 16],
+      ["!up:hot", 68, 64, 22, 16],
+      ["!up:hot", 90, 64, 22, 16],
+      ["!down", 24, 80, 22, 16],
+      ["!down", 46, 80, 22, 16],
+      ["!down:hot", 68, 80, 22, 16],
+      ["!down:hot", 90, 80, 22, 16],
+      ["slate", 68, 96, 22, 16],
+      ["slate", 90, 96, 22, 16],
+      ["slate:hot", 68, 112, 22, 16],
+      ["slate:hot", 90, 112, 22, 16]
+    ]
+  },
+  "gui/icons/jei.grinding_ball": {
+    "w": 146,
+    "h": 40,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 146, 40],
+      ["well", 36, 11, 6, 18],
+      ["slots", 16, 11, 18, 18]
+    ]
+  },
+  "gui/icons/range_buttons": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["target", 0, 0, 32, 32],
+      ["cross:red", 32, 0, 32, 32]
+    ]
+  },
+  "gui/icons/visibility_buttons": {
+    "w": 64,
+    "h": 32,
+    "scale": 2,
+    "parts": [
+      ["cross:red", 0, 0, 32, 32],
+      ["priority", 32, 0, 32, 32]
+    ]
+  },
+  "gui/icons/weather_rain": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["rain", 0, 0, 64, 64]
+    ]
+  },
+  "gui/icons/weather_sun": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["sun", 7, 0, 52, 52]
+    ]
+  },
+  "gui/icons/weather_thunder": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["storm", 0, 0, 64, 64]
+    ]
+  },
+  "gui/jei_infinity": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 109, 63],
+      ["screen", 4, 4, 54, 55],
+      ["panel:paper", 109, 16, 21, 22],
+      ["spark", 113, 20, 13, 7],
+      ["spark", 113, 27, 13, 7],
+      ["strip:gold", 113, 9, 10, 7],
+      ["strip:orange", 115, 2, 4, 6],
+      ["slots", 87, 7, 18, 18],
+      ["slots", 87, 38, 18, 18]
+    ]
+  },
+  "gui/screen/alloy_smelter_alloy": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 208],
+      ["border", 54, 27, 67, 73],
+      ["bar", 57, 57, 3, 13],
+      ["bar", 67, 57, 3, 13],
+      ["bar", 105, 57, 3, 13],
+      ["bar", 115, 57, 3, 13],
+      ["bar", 62, 59, 3, 11],
+      ["bar", 110, 59, 3, 11],
+      ["well", 4, 83, 26, 28],
+      ["well", 146, 83, 26, 28],
+      ["slots", 7, 26, 18, 54],
+      ["slots", 7, 125, 162, 54],
+      ["slots", 7, 183, 162, 18],
+      ["meter:dark", 7, 27, 18, 52],
+      ["well", 75, 74, 26, 26]
+    ]
+  },
+  "gui/screen/alloy_smelter_auto": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 208],
+      ["border", 54, 27, 67, 73],
+      ["bar", 57, 57, 3, 13],
+      ["bar", 67, 57, 3, 13],
+      ["bar", 105, 57, 3, 13],
+      ["bar", 115, 57, 3, 13],
+      ["bar", 62, 59, 3, 11],
+      ["bar", 110, 59, 3, 11],
+      ["well", 4, 83, 26, 28],
+      ["well", 146, 83, 26, 28],
+      ["slots", 7, 26, 18, 54],
+      ["slots", 7, 125, 162, 54],
+      ["slots", 7, 183, 162, 18],
+      ["meter:dark", 7, 27, 18, 52],
+      ["well", 75, 74, 26, 26]
+    ]
+  },
+  "gui/screen/alloy_smelter_furnace": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 208],
+      ["well", 72, 27, 49, 73],
+      ["bar", 57, 57, 3, 13],
+      ["bar", 67, 57, 3, 13],
+      ["bar", 105, 57, 3, 13],
+      ["bar", 115, 57, 3, 13],
+      ["bar", 62, 59, 3, 11],
+      ["bar", 110, 59, 3, 11],
+      ["well", 4, 83, 26, 28],
+      ["well", 146, 83, 26, 28],
+      ["slots", 7, 26, 18, 54],
+      ["slots", 54, 37, 18, 18],
+      ["slots", 7, 125, 162, 54],
+      ["slots", 7, 183, 162, 18],
+      ["meter:dark", 7, 27, 18, 52],
+      ["well", 75, 74, 26, 26]
+    ]
+  },
+  "gui/screen/attractor": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 15, 13, 11, 44],
+      ["spark", 13, 74, 15, 6],
+      ["slots", 80, 30, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/augmented_travel_accessable": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 6, 6, 176, 185],
+      ["strip:paper", 0, 1, 23, 5],
+      ["strip:paper", 0, 6, 6, 16],
+      ["slots", 130, 15, 18, 18],
+      ["slots", 49, 78, 90, 18],
+      ["slots", 13, 108, 162, 54],
+      ["slots", 13, 166, 162, 18]
+    ]
+  },
+  "gui/screen/aversion": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 15, 13, 11, 44],
+      ["spark", 13, 74, 15, 6],
+      ["slots", 80, 30, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/buffer_full": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["panel:paper", 176, 56, 18, 17],
+      ["strip:paper", 187, 0, 7, 42],
+      ["panel:paper", 187, 0, 65, 54],
+      ["slots", 198, 0, 54, 54],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/capacitor_bank": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 7, 8, 11, 70],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/combustion_gen": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 15, 13, 11, 44],
+      ["well", 47, 20, 83, 49],
+      ["spark", 13, 74, 15, 6],
+      ["panel:paper", 176, 14, 24, 17],
+      ["spark", 180, 18, 16, 9],
+      ["strip:paper", 176, 0, 14, 14],
+      ["stud:red", 0, 223, 33, 33],
+      ["panel:red", 8, 232, 16, 16],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/crafter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 220, 166],
+      ["meter", 9, 13, 11, 44],
+      ["spark", 7, 74, 15, 6],
+      ["slots", 30, 15, 54, 54],
+      ["slots", 112, 15, 54, 54],
+      ["slots", 89, 33, 18, 18],
+      ["slots", 171, 33, 18, 18],
+      ["slots", 29, 83, 162, 54],
+      ["slots", 29, 141, 162, 18]
+    ]
+  },
+  "gui/screen/creative_spawner_admin": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 25, 11, 18, 54],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/creative_spawner_user": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 25, 29, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/dialing_device": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 230],
+      ["meter", 7, 8, 11, 122],
+      ["well", 25, 109, 126, 12],
+      ["well:red", 4, 217, 168, 9],
+      ["slots", 152, 46, 18, 18],
+      ["slots", 152, 83, 18, 18],
+      ["slots", 7, 137, 162, 54],
+      ["slots", 7, 195, 162, 18]
+    ]
+  },
+  "gui/screen/drain": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 15, 13, 11, 44],
+      ["meter", 79, 20, 18, 49],
+      ["spark", 13, 74, 15, 6],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/enchanter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["panel:paper", 176, 0, 28, 31],
+      ["spark:red", 180, 4, 20, 14],
+      ["spark", 180, 21, 19, 6],
+      ["slots", 15, 34, 18, 18],
+      ["slots", 64, 34, 18, 18],
+      ["slots", 84, 34, 18, 18],
+      ["slots", 143, 34, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/experience_obelisk": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 116]
+    ]
+  },
+  "gui/screen/farm_station": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 184, 169],
+      ["meter", 15, 13, 11, 47],
+      ["spark", 13, 77, 15, 6],
+      ["panel:paper", 214, 3, 30, 69],
+      ["meter", 218, 7, 22, 61],
+      ["strip:paper", 244, 13, 12, 9],
+      ["strip:paper", 244, 53, 12, 9],
+      ["slots", 43, 18, 54, 18],
+      ["slots", 115, 18, 36, 18],
+      ["slots", 52, 43, 36, 36],
+      ["slots", 106, 43, 54, 36],
+      ["slots", 7, 86, 162, 54],
+      ["slots", 7, 144, 162, 18]
+    ]
+  },
+  "gui/screen/impulse_hopper": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 14, 8, 11, 49],
+      ["spark", 48, 27, 8, 7],
+      ["spark", 66, 27, 8, 7],
+      ["spark", 84, 27, 8, 7],
+      ["spark", 102, 27, 8, 7],
+      ["spark", 120, 27, 8, 7],
+      ["spark", 138, 27, 8, 7],
+      ["spark", 48, 54, 8, 7],
+      ["spark", 66, 54, 8, 7],
+      ["spark", 84, 54, 8, 7],
+      ["spark", 102, 54, 8, 7],
+      ["spark", 120, 54, 8, 7],
+      ["spark", 138, 54, 8, 7],
+      ["spark", 12, 74, 15, 6],
+      ["panel:paper", 200, 0, 18, 18],
+      ["bar:red", 205, 4, 8, 4],
+      ["bar:green", 205, 10, 8, 4],
+      ["slots", 43, 8, 108, 18],
+      ["slots", 43, 35, 108, 18],
+      ["slots", 43, 62, 108, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/inhibitor": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 15, 13, 11, 44],
+      ["spark", 13, 74, 15, 6],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/killer_joe": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 17, 10, 18, 49],
+      ["slots", 47, 23, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/lava_generator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["well:red", 56, 12, 65, 65],
+      ["meter", 15, 13, 11, 44],
+      ["spark", 13, 74, 15, 6],
+      ["slots", 90, 16, 18, 18],
+      ["slots", 133, 17, 18, 54],
+      ["slots", 69, 20, 18, 18],
+      ["slots", 90, 36, 18, 18],
+      ["slots", 69, 40, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/niard": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 15, 13, 11, 44],
+      ["meter", 79, 20, 18, 49],
+      ["spark", 48, 41, 8, 7],
+      ["spark", 13, 74, 15, 6],
+      ["well", 133, 81, 18, 20],
+      ["panel:paper", 200, 0, 39, 56],
+      ["slots", 43, 20, 18, 18],
+      ["slots", 43, 51, 18, 18],
+      ["slots", 7, 83, 126, 54],
+      ["slots", 151, 83, 18, 54],
+      ["slots", 133, 101, 18, 36],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/painter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 15, 13, 11, 44],
+      ["well", 116, 30, 26, 26],
+      ["spark", 13, 74, 15, 6],
+      ["panel:paper", 176, 14, 24, 17],
+      ["spark", 180, 18, 16, 9],
+      ["slots", 37, 33, 18, 18],
+      ["slots", 66, 33, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/painting_machine": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 256, 256],
+      ["well", 4, 4, 196, 162],
+      ["slots", 37, 33, 18, 18],
+      ["slots", 66, 33, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/powered_spawner_capture": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 187],
+      ["well", 4, 62, 26, 28],
+      ["well", 146, 62, 26, 28],
+      ["slots", 7, 5, 18, 54],
+      ["slots", 53, 41, 18, 18],
+      ["slots", 104, 41, 18, 18],
+      ["slots", 7, 104, 162, 54],
+      ["slots", 7, 162, 162, 18]
+    ]
+  },
+  "gui/screen/powered_spawner_spawn": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 187],
+      ["bar", 82, 38, 3, 13],
+      ["bar", 92, 38, 3, 13],
+      ["bar", 87, 40, 3, 11],
+      ["well", 4, 62, 26, 28],
+      ["well", 146, 62, 26, 28],
+      ["slots", 7, 5, 18, 54],
+      ["slots", 7, 104, 162, 54],
+      ["slots", 7, 162, 162, 18]
+    ]
+  },
+  "gui/screen/relocator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 15, 13, 11, 44],
+      ["spark", 13, 74, 15, 6],
+      ["slots", 80, 30, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/sag_mill": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 208],
+      ["well", 141, 38, 6, 18],
+      ["well", 4, 83, 26, 28],
+      ["well", 146, 83, 26, 28],
+      ["slots", 7, 26, 18, 54],
+      ["slots", 79, 27, 18, 18],
+      ["slots", 121, 38, 18, 18],
+      ["slots", 48, 74, 18, 18],
+      ["slots", 69, 74, 18, 18],
+      ["slots", 90, 74, 18, 18],
+      ["slots", 111, 74, 18, 18],
+      ["slots", 7, 125, 162, 54],
+      ["slots", 7, 183, 162, 18]
+    ]
+  },
+  "gui/screen/slice_and_splice": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 208],
+      ["well", 4, 83, 26, 28],
+      ["well", 146, 83, 26, 28],
+      ["slots", 7, 26, 18, 54],
+      ["slots", 47, 27, 36, 18],
+      ["slots", 37, 51, 54, 36],
+      ["slots", 127, 60, 18, 18],
+      ["slots", 7, 125, 162, 54],
+      ["slots", 7, 183, 162, 18]
+    ]
+  },
+  "gui/screen/soul_binder": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 15, 13, 11, 44],
+      ["spark", 13, 74, 15, 6],
+      ["panel:paper", 176, 14, 24, 17],
+      ["spark", 180, 18, 16, 9],
+      ["slots", 37, 33, 18, 18],
+      ["slots", 58, 33, 18, 18],
+      ["slots", 111, 33, 18, 18],
+      ["slots", 133, 33, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/soul_engine": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 15, 13, 11, 44],
+      ["meter", 79, 20, 18, 49],
+      ["spark", 13, 74, 15, 6],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/stirling_generator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 15, 13, 11, 44],
+      ["bar", 81, 53, 3, 13],
+      ["bar", 91, 53, 3, 13],
+      ["bar", 86, 55, 3, 11],
+      ["slots", 79, 33, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["pan", 13, 74, 15, 6],
+      ["fire", 176, 0, 14, 14]
+    ]
+  },
+  "gui/screen/tank": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 79, 20, 18, 49],
+      ["spark", 48, 41, 8, 7],
+      ["spark", 120, 41, 8, 7],
+      ["slots", 43, 20, 18, 18],
+      ["slots", 115, 20, 18, 18],
+      ["slots", 43, 51, 18, 18],
+      ["slots", 115, 51, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/tele_pad": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 230],
+      ["meter", 7, 8, 12, 59],
+      ["meter", 7, 70, 12, 60],
+      ["well", 25, 109, 126, 12],
+      ["well:red", 4, 217, 168, 9],
+      ["strip:paper", 187, 0, 12, 122],
+      ["strip:paper", 200, 0, 12, 122],
+      ["slots", 152, 46, 18, 18],
+      ["slots", 152, 83, 18, 18],
+      ["slots", 7, 137, 162, 54],
+      ["slots", 7, 195, 162, 18]
+    ]
+  },
+  "gui/screen/transceiver_channel_select": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 256, 166]
+    ]
+  },
+  "gui/screen/transceiver_general": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 256, 166],
+      ["meter", 10, 13, 11, 60],
+      ["meter", 22, 13, 11, 60],
+      ["spark", 8, 90, 15, 6],
+      ["bar:teal", 221, 196, 9, 60],
+      ["slots", 53, 29, 72, 36],
+      ["slots", 130, 29, 72, 36],
+      ["slots", 46, 85, 162, 54],
+      ["slots", 46, 143, 162, 18]
+    ]
+  },
+  "gui/screen/travel_accessible": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 185],
+      ["slots", 124, 9, 18, 18],
+      ["slots", 43, 72, 90, 18],
+      ["slots", 7, 102, 162, 54],
+      ["slots", 7, 160, 162, 18]
+    ]
+  },
+  "gui/screen/travel_anchor": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 185],
+      ["screen", 22, 9, 92, 18],
+      ["slots", 124, 9, 18, 18],
+      ["slots", 7, 102, 162, 54],
+      ["slots", 7, 160, 162, 18]
+    ]
+  },
+  "gui/screen/travel_auth": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 165],
+      ["slots", 43, 27, 90, 18],
+      ["slots", 7, 82, 162, 54],
+      ["slots", 7, 140, 162, 18]
+    ]
+  },
+  "gui/screen/vacuum_chest": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 206],
+      ["slots", 7, 17, 162, 54],
+      ["slots", 7, 85, 18, 18],
+      ["slots", 7, 123, 162, 54],
+      ["slots", 7, 181, 162, 18]
+    ]
+  },
+  "gui/screen/vat": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["well", 29, 11, 119, 51],
+      ["bar", 82, 64, 3, 13],
+      ["bar", 92, 64, 3, 13],
+      ["bar", 87, 66, 3, 11],
+      ["panel:paper", 176, 14, 24, 17],
+      ["spark", 180, 18, 16, 9],
+      ["strip:paper", 176, 0, 14, 14],
+      ["spark:paper", 0, 228, 9, 17],
+      ["spark:paper", 17, 228, 9, 17],
+      ["spark:paper", 0, 247, 26, 9],
+      ["slots", 55, 11, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/weather_obelisk": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 21, 10, 18, 65],
+      ["spark", 86, 29, 5, 15],
+      ["spark", 82, 35, 6, 24],
+      ["spark", 88, 40, 5, 17],
+      ["bar:light", 181, 2, 4, 15],
+      ["bar:light", 178, 9, 3, 13],
+      ["bar:light", 183, 14, 4, 15],
+      ["bar:light", 180, 21, 3, 10],
+      ["slots", 79, 10, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/wired_charger": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 197, 166],
+      ["spark", 4, 4, 20, 5],
+      ["meter", 36, 13, 11, 44],
+      ["spark", 34, 74, 15, 6],
+      ["spark:lime", 242, 1, 12, 35],
+      ["slots", 5, 11, 18, 90],
+      ["slots", 74, 27, 18, 18],
+      ["slots", 125, 27, 18, 18],
+      ["slots", 28, 83, 162, 54],
+      ["slots", 28, 141, 162, 18]
+    ]
+  },
+  "gui/screen/wired_charger_baubles": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 6, 218, 136],
+      ["meter", 36, 13, 11, 44],
+      ["spark", 34, 74, 15, 6],
+      ["strip:paper", 21, 0, 176, 6],
+      ["panel:paper", 21, 142, 176, 24],
+      ["spark:lime", 242, 1, 12, 35],
+      ["slots", 5, 11, 18, 90],
+      ["slots", 195, 11, 18, 126],
+      ["slots", 74, 27, 18, 18],
+      ["slots", 125, 27, 18, 18],
+      ["slots", 28, 83, 162, 54],
+      ["slots", 28, 141, 162, 18]
+    ]
+  },
+  "gui/screen/wireless_charger": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 15, 13, 11, 44],
+      ["spark", 13, 74, 15, 6],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/screen/xp_obelisk": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 116]
+    ]
+  },
+  "gui/screen/xp_vacuum": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 152],
+      ["well", 26, 21, 34, 34],
+      ["slots", 7, 69, 162, 54],
+      ["slots", 7, 127, 162, 18]
+    ]
+  },
+  "gui/screens/filter_1x9": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 6, 6, 177, 139],
+      ["strip:paper", 0, 1, 23, 5],
+      ["strip:paper", 0, 6, 6, 16],
+      ["slots", 13, 26, 162, 18],
+      ["slots", 13, 62, 162, 54],
+      ["slots", 13, 120, 162, 18]
+    ]
+  },
+  "gui/screens/filter_2x9": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 6, 6, 177, 157],
+      ["strip:paper", 0, 1, 23, 5],
+      ["strip:paper", 0, 6, 6, 16],
+      ["slots", 13, 26, 162, 36],
+      ["slots", 13, 80, 162, 54],
+      ["slots", 13, 138, 162, 18]
+    ]
+  },
+  "gui/screens/filter_3x9": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 6, 6, 177, 175],
+      ["strip:paper", 0, 1, 23, 5],
+      ["strip:paper", 0, 6, 6, 16],
+      ["slots", 13, 26, 162, 54],
+      ["slots", 13, 98, 162, 54],
+      ["slots", 13, 156, 162, 18]
+    ]
+  },
+  "gui/screens/filter_4x9": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 6, 6, 177, 193],
+      ["strip:paper", 0, 1, 23, 5],
+      ["strip:paper", 0, 6, 6, 16],
+      ["slots", 13, 26, 162, 72],
+      ["slots", 13, 116, 162, 54],
+      ["slots", 13, 174, 162, 18]
+    ]
+  },
+  "gui/sprites/buttons/io_config_overlay": {
+    "w": 48,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["up:blue", 0, 0, 16, 16],
+      ["down:off", 16, 0, 16, 16],
+      ["frame", 32, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/conduit_icon/chemical": {
+    "w": 24,
+    "h": 24,
+    "scale": 4,
+    "parts": [
+      ["!alert:gold", 0, 0, 24, 24]
+    ]
+  },
+  "gui/sprites/conduit_icon/dense_me": {
+    "w": 24,
+    "h": 24,
+    "scale": 4,
+    "parts": [
+      ["!orb:purple", 0, 0, 24, 24]
+    ]
+  },
+  "gui/sprites/conduit_icon/ender_chemical": {
+    "w": 24,
+    "h": 24,
+    "scale": 4,
+    "parts": [
+      ["!alert:dark", 0, 0, 24, 24]
+    ]
+  },
+  "gui/sprites/conduit_icon/heat": {
+    "w": 24,
+    "h": 24,
+    "scale": 4,
+    "parts": [
+      ["!fire", 0, 0, 24, 24]
+    ]
+  },
+  "gui/sprites/conduit_icon/me": {
+    "w": 24,
+    "h": 24,
+    "scale": 4,
+    "parts": [
+      ["!orb", 0, 0, 24, 24]
+    ]
+  },
+  "gui/sprites/conduit_icon/pressurized_chemical": {
+    "w": 24,
+    "h": 24,
+    "scale": 4,
+    "parts": [
+      ["!alert", 0, 0, 24, 24]
+    ]
+  },
+  "gui/sprites/conduit_icon/rs": {
+    "w": 24,
+    "h": 24,
+    "scale": 4,
+    "parts": [
+      ["!orb:blue", 0, 0, 24, 24]
+    ]
+  },
+  "gui/sprites/icon/glass_collision/mobs_block": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["!face:dark", 3, 2, 9, 9]
+    ]
+  },
+  "gui/sprites/icon/glass_collision/mobs_pass": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["!face", 3, 2, 9, 9]
+    ]
+  },
+  "gui/sprites/screen/alloy_smelter/lit_progress": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["firestrip", 0, 0, 14, 14]
+    ]
+  },
+  "gui/sprites/screen/painting_machine/progress": {
+    "w": 24,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["progress:right", 0, 0, 24, 16]
+    ]
+  },
+  "gui/sprites/screen/powered_spawner/capture_progress": {
+    "w": 24,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["progress:right", 0, 0, 24, 16]
+    ]
+  },
+  "gui/sprites/screen/powered_spawner/spawn_progress": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["firestrip", 0, 0, 14, 14]
+    ]
+  },
+  "gui/sprites/screen/sag_mill/grinding_ball_durability": {
+    "w": 5,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bar:red", 0, 0, 5, 16]
+    ]
+  },
+  "gui/sprites/screen/sag_mill/progress": {
+    "w": 16,
+    "h": 24,
+    "scale": 4,
+    "parts": [
+      ["progress:down", 0, 0, 16, 24]
+    ]
+  },
+  "gui/sprites/screen/slice_and_splice/progress": {
+    "w": 24,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["border", 0, 0, 24, 16]
+    ]
+  },
+  "gui/sprites/vat_cover": {
+    "w": 26,
+    "h": 28,
+    "scale": 4,
+    "parts": [
+      ["border", 0, 0, 26, 28]
+    ]
+  },
+  "gui/viewer/alloy_smelter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 107, 73],
+      ["well", 4, 4, 63, 65],
+      ["bar", 13, 30, 3, 13],
+      ["bar", 51, 30, 3, 13],
+      ["bar", 61, 30, 3, 13],
+      ["bar", 8, 32, 3, 11],
+      ["bar", 56, 32, 3, 11]
+    ]
+  },
+  "gui/viewer/sag_mill": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 123, 65],
+      ["well", 93, 11, 6, 18],
+      ["slots", 31, 0, 18, 18],
+      ["slots", 73, 11, 18, 18],
+      ["slots", 0, 47, 18, 18],
+      ["slots", 21, 47, 18, 18],
+      ["slots", 42, 47, 18, 18],
+      ["slots", 63, 47, 18, 18]
+    ]
+  },
+  "gui/viewer/slice_and_splice": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 108, 60],
+      ["slots", 10, 0, 36, 18],
+      ["slots", 0, 24, 54, 36],
+      ["slots", 90, 33, 18, 18]
+    ]
+  },
+  "gui/widgets": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["spark:light", 81, 6, 3, 3],
+      ["spark:light", 181, 6, 3, 3],
+      ["spark:light", 91, 7, 3, 3],
+      ["spark:light", 191, 7, 3, 3],
+      ["spark:light", 101, 8, 3, 3],
+      ["spark:light", 201, 8, 3, 3],
+      ["spark:light", 111, 9, 3, 3],
+      ["spark:light", 211, 9, 3, 3],
+      ["spark:light", 121, 10, 3, 3],
+      ["spark:light", 221, 10, 3, 3],
+      ["spark:light", 131, 11, 3, 3],
+      ["spark:light", 231, 11, 3, 3],
+      ["spark:light", 141, 12, 3, 3],
+      ["spark:light", 215, 12, 3, 3],
+      ["spark:light", 241, 12, 3, 3],
+      ["spark:light", 1, 13, 3, 3],
+      ["spark:light", 151, 13, 3, 3],
+      ["spark:light", 225, 13, 3, 3],
+      ["spark:light", 11, 14, 3, 3],
+      ["spark:light", 161, 14, 3, 3],
+      ["spark:light", 235, 14, 3, 3],
+      ["spark:light", 21, 15, 3, 3],
+      ["spark:light", 171, 15, 3, 3],
+      ["spark:light", 245, 15, 3, 3],
+      ["spark:light", 5, 16, 3, 3],
+      ["spark:light", 31, 16, 3, 3],
+      ["spark:light", 181, 16, 3, 3],
+      ["spark:light", 15, 17, 3, 3],
+      ["spark:light", 41, 17, 3, 3],
+      ["spark:light", 191, 17, 3, 3],
+      ["spark:light", 25, 18, 3, 3],
+      ["spark:light", 51, 18, 3, 3],
+      ["spark:light", 201, 18, 3, 3],
+      ["spark:light", 35, 19, 3, 3],
+      ["spark:light", 61, 19, 3, 3],
+      ["spark:light", 211, 19, 3, 3],
+      ["spark:light", 45, 20, 3, 3],
+      ["spark:light", 71, 20, 3, 3],
+      ["spark:light", 221, 20, 3, 3],
+      ["spark:light", 55, 21, 3, 3],
+      ["spark:light", 81, 21, 3, 3],
+      ["spark:light", 231, 21, 3, 3],
+      ["spark:light", 65, 22, 3, 3],
+      ["spark:light", 91, 22, 3, 3],
+      ["spark:light", 241, 22, 3, 3],
+      ["spark:light", 1, 23, 3, 3],
+      ["spark:light", 75, 23, 3, 3],
+      ["spark:light", 101, 23, 3, 3],
+      ["spark:light", 11, 24, 3, 3],
+      ["spark:light", 85, 24, 3, 3],
+      ["spark:light", 111, 24, 3, 3],
+      ["spark:light", 21, 25, 3, 3],
+      ["spark:light", 95, 25, 3, 3],
+      ["spark:light", 121, 25, 3, 3],
+      ["spark:light", 31, 26, 3, 3],
+      ["spark:light", 105, 26, 3, 3],
+      ["spark:light", 131, 26, 3, 3],
+      ["spark:light", 41, 27, 3, 3],
+      ["spark:light", 115, 27, 3, 3],
+      ["spark:light", 141, 27, 3, 3],
+      ["spark:light", 51, 28, 3, 3],
+      ["spark:light", 125, 28, 3, 3],
+      ["spark:light", 151, 28, 3, 3],
+      ["spark:light", 61, 29, 3, 3],
+      ["spark:light", 135, 29, 3, 3],
+      ["spark:light", 161, 29, 3, 3],
+      ["spark:light", 71, 30, 3, 3],
+      ["spark:light", 145, 30, 3, 3],
+      ["spark:light", 171, 30, 3, 3],
+      ["spark:light", 81, 31, 3, 3],
+      ["spark:light", 155, 31, 3, 3],
+      ["spark:light", 181, 31, 3, 3],
+      ["spark:light", 91, 32, 3, 3],
+      ["spark:light", 165, 32, 3, 3],
+      ["spark:light", 191, 32, 3, 3],
+      ["spark:light", 101, 33, 3, 3],
+      ["spark:light", 175, 33, 3, 3],
+      ["spark:light", 201, 33, 3, 3],
+      ["spark:light", 111, 34, 3, 3],
+      ["spark:light", 185, 34, 3, 3],
+      ["spark:light", 211, 34, 3, 3],
+      ["spark:light", 121, 35, 3, 3],
+      ["spark:light", 195, 35, 3, 3],
+      ["spark:light", 221, 35, 3, 3],
+      ["spark:light", 131, 36, 3, 3],
+      ["spark:light", 205, 36, 3, 3],
+      ["spark:light", 231, 36, 3, 3],
+      ["spark:light", 141, 37, 3, 3],
+      ["spark:light", 215, 37, 3, 3],
+      ["spark:light", 241, 37, 3, 3],
+      ["spark:light", 1, 38, 3, 3],
+      ["spark:light", 151, 38, 3, 3],
+      ["spark:light", 225, 38, 3, 3],
+      ["spark:light", 11, 39, 3, 3],
+      ["spark:light", 161, 39, 3, 3],
+      ["spark:light", 235, 39, 3, 3],
+      ["spark:light", 21, 40, 3, 3],
+      ["spark:light", 171, 40, 3, 3],
+      ["spark:light", 245, 40, 3, 3],
+      ["spark:light", 5, 41, 3, 3],
+      ["spark:light", 31, 41, 3, 3],
+      ["spark:light", 181, 41, 3, 3],
+      ["spark:light", 15, 42, 3, 3],
+      ["spark:light", 41, 42, 3, 3],
+      ["spark:light", 191, 42, 3, 3],
+      ["spark:light", 25, 43, 3, 3],
+      ["spark:light", 51, 43, 3, 3],
+      ["spark:light", 201, 43, 3, 3],
+      ["spark:light", 35, 44, 3, 3],
+      ["spark:light", 61, 44, 3, 3],
+      ["spark:light", 211, 44, 3, 3],
+      ["spark:light", 45, 45, 3, 3],
+      ["spark:light", 71, 45, 3, 3],
+      ["spark:light", 221, 45, 3, 3],
+      ["spark:light", 55, 46, 3, 3],
+      ["spark:light", 81, 46, 3, 3],
+      ["spark:light", 231, 46, 3, 3],
+      ["spark:light", 65, 47, 3, 3],
+      ["spark:light", 91, 47, 3, 3],
+      ["spark:light", 241, 47, 3, 3],
+      ["spark:light", 1, 48, 3, 3],
+      ["spark:light", 75, 48, 3, 3],
+      ["spark:light", 101, 48, 3, 3],
+      ["spark:light", 11, 49, 3, 3],
+      ["spark:light", 85, 49, 3, 3],
+      ["spark:light", 111, 49, 3, 3],
+      ["spark:light", 21, 50, 3, 3],
+      ["spark:light", 95, 50, 3, 3],
+      ["spark:light", 121, 50, 3, 3],
+      ["spark:light", 31, 51, 3, 3],
+      ["spark:light", 105, 51, 3, 3],
+      ["spark:light", 131, 51, 3, 3],
+      ["spark:light", 41, 52, 3, 3],
+      ["spark:light", 115, 52, 3, 3],
+      ["spark:light", 141, 52, 3, 3],
+      ["spark:light", 51, 53, 3, 3],
+      ["spark:light", 125, 53, 3, 3],
+      ["spark:light", 151, 53, 3, 3],
+      ["spark:light", 61, 54, 3, 3],
+      ["spark:light", 135, 54, 3, 3],
+      ["spark:light", 161, 54, 3, 3],
+      ["spark:light", 71, 55, 3, 3],
+      ["spark:light", 145, 55, 3, 3],
+      ["spark:light", 171, 55, 3, 3],
+      ["spark:light", 81, 56, 3, 3],
+      ["spark:light", 155, 56, 3, 3],
+      ["spark:light", 181, 56, 3, 3],
+      ["spark:light", 91, 57, 3, 3],
+      ["spark:light", 165, 57, 3, 3],
+      ["spark:light", 191, 57, 3, 3],
+      ["spark:light", 101, 58, 3, 3],
+      ["spark:light", 175, 58, 3, 3],
+      ["spark:light", 201, 58, 3, 3],
+      ["spark:light", 111, 59, 3, 3],
+      ["spark:light", 185, 59, 3, 3],
+      ["spark:light", 211, 59, 3, 3],
+      ["spark:light", 121, 60, 3, 3],
+      ["spark:light", 195, 60, 3, 3],
+      ["spark:light", 221, 60, 3, 3],
+      ["spark:light", 131, 61, 3, 3],
+      ["spark:light", 205, 61, 3, 3],
+      ["spark:light", 231, 61, 3, 3],
+      ["spark:light", 141, 62, 3, 3],
+      ["spark:light", 215, 62, 3, 3],
+      ["spark:light", 241, 62, 3, 3],
+      ["spark:light", 1, 63, 3, 3],
+      ["spark:light", 151, 63, 3, 3],
+      ["spark:light", 225, 63, 3, 3],
+      ["spark:light", 11, 64, 3, 3],
+      ["spark:light", 161, 64, 3, 3],
+      ["spark:light", 235, 64, 3, 3],
+      ["spark:light", 21, 65, 3, 3],
+      ["spark:light", 171, 65, 3, 3],
+      ["spark:light", 245, 65, 3, 3],
+      ["spark:light", 5, 66, 3, 3],
+      ["spark:light", 31, 66, 3, 3],
+      ["spark:light", 181, 66, 3, 3],
+      ["spark:light", 15, 67, 3, 3],
+      ["spark:light", 41, 67, 3, 3],
+      ["spark:light", 191, 67, 3, 3],
+      ["spark:light", 25, 68, 3, 3],
+      ["spark:light", 51, 68, 3, 3],
+      ["spark:light", 201, 68, 3, 3],
+      ["spark:light", 35, 69, 3, 3],
+      ["spark:light", 61, 69, 3, 3],
+      ["spark:light", 211, 69, 3, 3],
+      ["spark:light", 45, 70, 3, 3],
+      ["spark:light", 71, 70, 3, 3],
+      ["spark:light", 221, 70, 3, 3],
+      ["spark:light", 55, 71, 3, 3],
+      ["spark:light", 81, 71, 3, 3],
+      ["spark:light", 231, 71, 3, 3],
+      ["spark:light", 65, 72, 3, 3],
+      ["spark:light", 91, 72, 3, 3],
+      ["spark:light", 241, 72, 3, 3],
+      ["spark:light", 1, 73, 3, 3],
+      ["spark:light", 75, 73, 3, 3],
+      ["spark:light", 101, 73, 3, 3],
+      ["spark:light", 11, 74, 3, 3],
+      ["spark:light", 85, 74, 3, 3],
+      ["spark:light", 111, 74, 3, 3],
+      ["spark:light", 21, 75, 3, 3],
+      ["spark:light", 95, 75, 3, 3],
+      ["spark:light", 121, 75, 3, 3],
+      ["spark:light", 31, 76, 3, 3],
+      ["spark:light", 105, 76, 3, 3],
+      ["spark:light", 131, 76, 3, 3],
+      ["spark:light", 41, 77, 3, 3],
+      ["spark:light", 115, 77, 3, 3],
+      ["spark:light", 141, 77, 3, 3],
+      ["spark:light", 51, 78, 3, 3],
+      ["spark:light", 125, 78, 3, 3],
+      ["spark:light", 151, 78, 3, 3],
+      ["spark:light", 61, 79, 3, 3],
+      ["spark:light", 135, 79, 3, 3],
+      ["spark:light", 161, 79, 3, 3],
+      ["spark:light", 71, 80, 3, 3],
+      ["spark:light", 145, 80, 3, 3],
+      ["spark:light", 171, 80, 3, 3],
+      ["spark:light", 81, 81, 3, 3],
+      ["spark:light", 155, 81, 3, 3],
+      ["spark:light", 181, 81, 3, 3],
+      ["spark:light", 91, 82, 3, 3],
+      ["spark:light", 165, 82, 3, 3],
+      ["spark:light", 191, 82, 3, 3],
+      ["spark:light", 101, 83, 3, 3],
+      ["spark:light", 175, 83, 3, 3],
+      ["spark:light", 201, 83, 3, 3],
+      ["spark:light", 111, 84, 3, 3],
+      ["spark:light", 185, 84, 3, 3],
+      ["spark:light", 211, 84, 3, 3],
+      ["spark:light", 121, 85, 3, 3],
+      ["spark:light", 195, 85, 3, 3],
+      ["spark:light", 221, 85, 3, 3],
+      ["spark:light", 131, 86, 3, 3],
+      ["spark:light", 205, 86, 3, 3],
+      ["spark:light", 231, 86, 3, 3],
+      ["spark:light", 141, 87, 3, 3],
+      ["spark:light", 215, 87, 3, 3],
+      ["spark:light", 241, 87, 3, 3],
+      ["spark:light", 1, 88, 3, 3],
+      ["spark:light", 151, 88, 3, 3],
+      ["spark:light", 225, 88, 3, 3],
+      ["spark:light", 11, 89, 3, 3],
+      ["spark:light", 161, 89, 3, 3],
+      ["spark:light", 235, 89, 3, 3],
+      ["spark:light", 21, 90, 3, 3],
+      ["spark:light", 171, 90, 3, 3],
+      ["spark:light", 245, 90, 3, 3],
+      ["spark:light", 5, 91, 3, 3],
+      ["spark:light", 31, 91, 3, 3],
+      ["spark:light", 181, 91, 3, 3],
+      ["spark:light", 15, 92, 3, 3],
+      ["spark:light", 41, 92, 3, 3],
+      ["spark:light", 191, 92, 3, 3],
+      ["spark:light", 25, 93, 3, 3],
+      ["spark:light", 51, 93, 3, 3],
+      ["spark:light", 201, 93, 3, 3],
+      ["spark:light", 35, 94, 3, 3],
+      ["spark:light", 61, 94, 3, 3],
+      ["spark:light", 211, 94, 3, 3],
+      ["spark:light", 45, 95, 3, 3],
+      ["spark:light", 71, 95, 3, 3],
+      ["spark:light", 221, 95, 3, 3],
+      ["spark:light", 55, 96, 3, 3],
+      ["spark:light", 81, 96, 3, 3],
+      ["spark:light", 231, 96, 3, 3],
+      ["spark:light", 65, 97, 3, 3],
+      ["spark:light", 91, 97, 3, 3],
+      ["spark:light", 241, 97, 3, 3],
+      ["spark:light", 1, 98, 3, 3],
+      ["spark:light", 75, 98, 3, 3],
+      ["spark:light", 101, 98, 3, 3],
+      ["spark:light", 11, 99, 3, 3],
+      ["spark:light", 85, 99, 3, 3],
+      ["spark:light", 111, 99, 3, 3],
+      ["spark:light", 21, 100, 3, 3],
+      ["spark:light", 95, 100, 3, 3],
+      ["spark:light", 121, 100, 3, 3],
+      ["spark:light", 31, 101, 3, 3],
+      ["spark:light", 105, 101, 3, 3],
+      ["spark:light", 131, 101, 3, 3],
+      ["spark:light", 41, 102, 3, 3],
+      ["spark:light", 115, 102, 3, 3],
+      ["spark:light", 141, 102, 3, 3],
+      ["spark:light", 51, 103, 3, 3],
+      ["spark:light", 125, 103, 3, 3],
+      ["spark:light", 151, 103, 3, 3],
+      ["spark:light", 61, 104, 3, 3],
+      ["spark:light", 135, 104, 3, 3],
+      ["spark:light", 161, 104, 3, 3],
+      ["spark:light", 71, 105, 3, 3],
+      ["spark:light", 145, 105, 3, 3],
+      ["spark:light", 171, 105, 3, 3],
+      ["spark:light", 81, 106, 3, 3],
+      ["spark:light", 155, 106, 3, 3],
+      ["spark:light", 181, 106, 3, 3],
+      ["spark:light", 91, 107, 3, 3],
+      ["spark:light", 165, 107, 3, 3],
+      ["spark:light", 191, 107, 3, 3],
+      ["spark:light", 101, 108, 3, 3],
+      ["spark:light", 175, 108, 3, 3],
+      ["spark:light", 201, 108, 3, 3],
+      ["spark:light", 111, 109, 3, 3],
+      ["spark:light", 185, 109, 3, 3],
+      ["spark:light", 211, 109, 3, 3],
+      ["spark:light", 121, 110, 3, 3],
+      ["spark:light", 195, 110, 3, 3],
+      ["spark:light", 221, 110, 3, 3],
+      ["spark:light", 131, 111, 3, 3],
+      ["spark:light", 205, 111, 3, 3],
+      ["spark:light", 231, 111, 3, 3],
+      ["spark:light", 141, 112, 3, 3],
+      ["spark:light", 215, 112, 3, 3],
+      ["spark:light", 241, 112, 3, 3],
+      ["spark:light", 1, 113, 3, 3],
+      ["spark:light", 151, 113, 3, 3],
+      ["spark:light", 225, 113, 3, 3],
+      ["spark:light", 11, 114, 3, 2],
+      ["spark:light", 161, 114, 3, 2],
+      ["spark:light", 235, 114, 3, 2],
+      ["strip:light", 0, 0, 250, 4],
+      ["meter:purple", 0, 128, 10, 120],
+      ["meter:purple", 10, 128, 10, 120],
+      ["meter:purple", 20, 128, 10, 120],
+      ["meter:purple", 30, 128, 10, 120],
+      ["meter:purple", 40, 128, 10, 120],
+      ["meter:purple", 50, 128, 10, 120],
+      ["meter:purple", 60, 128, 10, 120],
+      ["meter:purple", 70, 128, 10, 120],
+      ["meter:purple", 80, 128, 10, 120],
+      ["meter:purple", 90, 128, 10, 120],
+      ["meter:purple", 100, 128, 10, 120],
+      ["down:red", 161, 136, 8, 6],
+      ["down:red", 170, 137, 8, 6],
+      ["down:red", 179, 138, 8, 6],
+      ["down:red", 188, 139, 8, 6],
+      ["down:red", 197, 140, 8, 6],
+      ["strip:off", 128, 128, 20, 128]
+    ]
+  }
+}

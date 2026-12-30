@@ -1,0 +1,154 @@
+{
+  "gui/sprites/safety_state/insecure": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!alert:normal", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/insecure_disabled": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!alert:off", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/insecure_hovered": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!alert:hot", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/realms": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!eye:normal", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/realms_disabled": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!eye:off", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/realms_hovered": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!eye:hot", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/secure": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!check:normal", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/secure_disabled": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!check:off", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/secure_hovered": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!check:hot", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/undefined": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!priority:normal", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/undefined_disabled": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!priority:off", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/undefined_hovered": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!priority:hot", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/unintrusive": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!up:normal", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/unintrusive_disabled": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!up:off", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/unintrusive_hovered": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!up:hot", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/unknown": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!question:normal", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/unknown_disabled": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!question:off", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/safety_state/unknown_hovered": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!question:hot", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/verified_server": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["speech+check", 1, 1, 13, 12]
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "gui/blockui_sprites/spritesheet_leaves": {
+    "w": 1600,
+    "h": 300,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "interpolate": true,
+        "frametime": 10,
+        "height": 200,
+        "width": 200
+      }
+    },
+    "parts": [
+      ["leaves", 0, 0, 1600, 300]
+    ]
+  }
+}

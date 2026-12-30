@@ -533,51 +533,51 @@ herbsandharvest,1.21.1-24,entity/churn_top_open,illustrated,
 herbsandharvest,1.21.1-24,entity/plunger,illustrated,
 herbsandharvest,1.21.1-24,entity/stick,illustrated,
 herbsandharvest,1.21.1-24,entity/stripped_spruce_log,illustrated,
-herbsandharvest,1.21.1-24,gui/cheese_shelf_arrow_bg,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/cheese_shelf_arrow_fill,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/cheese_shelf_gui,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/cheese_wheel_empty,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/cheese_wheel_fill,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/book_background,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/basket/basket,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/basin,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/churn,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/cup_craft,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/drink,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/jars,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/pan_craft,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/pitcher_craft,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/plates,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/pot_craft,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/pots,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/served,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/shelf,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/shelf_gui,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/stands,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/cheese,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/cheese/add_milk,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/cheese/add_rennet,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/cheese/curds,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/cheese/shelf,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/cheese/wheel,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/cheese/wheel1,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/grapes/grapes,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/herbs/herbs,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/herbs/potted,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/intro/crops,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/items/dessert,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/items/milk,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/items/rennet,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/mama,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/pantry,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/plant/cinn_tree,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/plant/thistle,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/guide/chapters/trees/trees,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/herb_drying_rack,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/herb_empty,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/herb_fill,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/herb_rack_gui,review,Check sprite layout
-herbsandharvest,1.21.1-24,gui/spice_jar,review,Check sprite layout
+herbsandharvest,1.21.1-24,gui/cheese_shelf_arrow_bg,illustrated,
+herbsandharvest,1.21.1-24,gui/cheese_shelf_arrow_fill,illustrated,
+herbsandharvest,1.21.1-24,gui/cheese_shelf_gui,illustrated,
+herbsandharvest,1.21.1-24,gui/cheese_wheel_empty,illustrated,
+herbsandharvest,1.21.1-24,gui/cheese_wheel_fill,illustrated,
+herbsandharvest,1.21.1-24,gui/guide/book_background,illustrated,
+herbsandharvest,1.21.1-24,gui/guide/chapters/basket/basket,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/basin,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/churn,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/cup_craft,illustrated,
+herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/drink,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/jars,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/pan_craft,illustrated,
+herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/pitcher_craft,illustrated,
+herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/plates,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/pot_craft,illustrated,
+herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/pots,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/served,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/shelf,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/shelf_gui,illustrated,
+herbsandharvest,1.21.1-24,gui/guide/chapters/blocks/stands,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/cheese,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/cheese/add_milk,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/cheese/add_rennet,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/cheese/curds,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/cheese/shelf,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/cheese/wheel,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/cheese/wheel1,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/grapes/grapes,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/herbs/herbs,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/herbs/potted,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/intro/crops,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/items/dessert,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/items/milk,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/items/rennet,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/mama,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/pantry,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/plant/cinn_tree,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/plant/thistle,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/guide/chapters/trees/trees,native,instructional_screenshot
+herbsandharvest,1.21.1-24,gui/herb_drying_rack,illustrated,
+herbsandharvest,1.21.1-24,gui/herb_empty,illustrated,
+herbsandharvest,1.21.1-24,gui/herb_fill,illustrated,
+herbsandharvest,1.21.1-24,gui/herb_rack_gui,illustrated,
+herbsandharvest,1.21.1-24,gui/spice_jar,illustrated,
 herbsandharvest,1.21.1-24,item/aged_cheddar,illustrated,
 herbsandharvest,1.21.1-24,item/aged_gouda,illustrated,
 herbsandharvest,1.21.1-24,item/aged_parmesan,illustrated,

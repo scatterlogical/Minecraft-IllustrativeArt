@@ -2,7 +2,5 @@
   "namespace": "treetap",
   "version": "1.21.1-0.4.6",
   "native": {},
-  "review": {
-    "gui/jei/tap_extract": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

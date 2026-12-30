@@ -1,0 +1,50 @@
+{
+  "gui/button/io": {
+    "w": 51,
+    "h": 17,
+    "scale": 2,
+    "parts": [
+      ["well:dark", 0, 0, 17, 17],
+      ["!maximize:blue", 17, 0, 17, 17],
+      ["!minimize:orange", 34, 0, 17, 17]
+    ]
+  },
+  "gui/button/radio": {
+    "w": 24,
+    "h": 24,
+    "scale": 4,
+    "parts": [
+      ["circle:dark", 0, 0, 12, 11],
+      ["circle:dark", 12, 0, 12, 11],
+      ["disc", 0, 11, 12, 11],
+      ["disc", 12, 11, 12, 11]
+    ]
+  },
+  "gui/button/tab": {
+    "w": 45,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["panel:dark", 0, 0, 25, 19],
+      ["gear:green", 0, 19, 14, 13],
+      ["pulse:green", 14, 19, 14, 13],
+      ["tree:green", 28, 19, 14, 13]
+    ]
+  },
+  "gui/meter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["dual:dark", 0, 0, 234, 185]
+    ]
+  },
+  "gui/meter_screen": {
+    "w": 133,
+    "h": 127,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 133, 127]
+    ]
+  }
+}

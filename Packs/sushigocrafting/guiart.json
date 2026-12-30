@@ -1,0 +1,37 @@
+{
+  "gui/background": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["tank", 0, 0, 8, 18]
+    ]
+  },
+  "gui/jei": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["up", 0, 0, 16, 23],
+      ["arrow", 60, 69, 23, 16]
+    ]
+  },
+  "gui/roller": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 0, 0, 177, 184],
+      ["well:orange", 7, 16, 162, 81],
+      ["panel:orange", 1, 185, 18, 18],
+      ["panel:orange", 1, 204, 18, 18],
+      ["well:orange", 5, 208, 10, 10],
+      ["spark:lime", 20, 204, 18, 18],
+      ["bar:orange", 2, 223, 2, 18],
+      ["spark:lime", 5, 223, 6, 3],
+      ["slots", 7, 101, 162, 54],
+      ["slots", 7, 159, 162, 18],
+      ["slots", 1, 185, 18, 36]
+    ]
+  }
+}

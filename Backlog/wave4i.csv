@@ -124,7 +124,7 @@ deeperdarker,1.4.1,entity/sludge,illustrated,
 deeperdarker,1.4.1,entity/sorrow_pot,illustrated,
 deeperdarker,1.4.1,entity/soul_elytra,illustrated,
 deeperdarker,1.4.1,entity/stalker,illustrated,
-deeperdarker,1.4.1,gui/advancements/root,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,gui/advancements/root,illustrated,
 deeperdarker,1.4.1,item/ancient_compass_00,illustrated,
 deeperdarker,1.4.1,item/ancient_compass_01,illustrated,
 deeperdarker,1.4.1,item/ancient_compass_02,illustrated,
@@ -513,11 +513,11 @@ undergarden,0.9.6,entity/stoneborn_eyes,illustrated,
 undergarden,0.9.6,environment/otherside_vortex,review,Needs dedicated drawing or model verification
 undergarden,0.9.6,fluid/virulent_mix_flow,review,Needs dedicated drawing or model verification
 undergarden,0.9.6,fluid/virulent_mix_still,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/container/infuser/infuser,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/hanging_signs/ancient_root,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/hanging_signs/grongle,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/hanging_signs/smogstem,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/hanging_signs/wigglewood,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/container/infuser/infuser,illustrated,
+undergarden,0.9.6,gui/hanging_signs/ancient_root,illustrated,
+undergarden,0.9.6,gui/hanging_signs/grongle,illustrated,
+undergarden,0.9.6,gui/hanging_signs/smogstem,illustrated,
+undergarden,0.9.6,gui/hanging_signs/wigglewood,illustrated,
 undergarden,0.9.6,gui/sprites/brittleness_armor/empty,illustrated,
 undergarden,0.9.6,gui/sprites/brittleness_armor/full,illustrated,
 undergarden,0.9.6,gui/sprites/brittleness_armor/half,illustrated,

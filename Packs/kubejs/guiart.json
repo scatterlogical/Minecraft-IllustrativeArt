@@ -1,0 +1,12 @@
+{
+  "gui/container/generic_background": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 222],
+      ["slots", 7, 139, 162, 54],
+      ["slots", 7, 197, 162, 18]
+    ]
+  }
+}

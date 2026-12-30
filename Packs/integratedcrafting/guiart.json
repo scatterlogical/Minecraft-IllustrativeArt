@@ -1,0 +1,48 @@
+{
+  "gui/part_interface_crafting": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 141],
+      ["slots", 7, 21, 162, 18],
+      ["slots", 7, 58, 162, 54],
+      ["slots", 7, 116, 162, 18]
+    ]
+  },
+  "gui/part_interface_crafting_attuned_recipes": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 195, 231],
+      ["well", 80, 4, 90, 12],
+      ["meter", 174, 17, 14, 114],
+      ["bar", 8, 125, 162, 2],
+      ["slots", 8, 17, 162, 108],
+      ["slots", 8, 148, 162, 54],
+      ["slots", 8, 206, 162, 18]
+    ]
+  },
+  "gui/part_interface_crafting_enumerated": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 141],
+      ["slots", 79, 21, 18, 18],
+      ["slots", 7, 58, 162, 54],
+      ["slots", 7, 116, 162, 18]
+    ]
+  },
+  "gui/part_interface_settings": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 214, 256],
+      ["slots", 26, 173, 162, 54],
+      ["slots", 26, 231, 162, 18]
+    ]
+  }
+}

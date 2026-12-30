@@ -131,131 +131,131 @@ justdirethings,1.5.7,block/time_crystal_cluster_medium,illustrated,
 justdirethings,1.5.7,block/time_crystal_cluster_small,illustrated,
 justdirethings,1.5.7,entity/portal_projectile,illustrated,
 justdirethings,1.5.7,entity/vortex1,illustrated,
-justdirethings,1.5.7,gui/blockbreakert1,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/active,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/add,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/airburst,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/allowlistfalse,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/allowlisttrue,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/area,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/blank,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/blankbutton,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/cauterizewounds,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/click-hold,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/click-left,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/click-right,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/click-sneak,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/deathprotection,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/debuffremover,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/decoy,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/direction-down,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/direction-east,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/direction-none,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/direction-north,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/direction-south,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/direction-up,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/direction-west,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/dropteleport,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/earthquake,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/eclipsegate,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/elytra,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/entity-all,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/entity-none,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/epicarrow,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/equals,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/extinguish,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/filter-air,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/filter-block,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/filter-item,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/flight,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/glowing,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/greaterthan,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/groundstomp,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/hammer3,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/hammer5,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/hammer7,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/homing,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/ignore,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/inactive,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/instabreak,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/inv-armor,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/inv-normal,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/inv-offhand,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/invulnerability,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/item,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/jumpboost,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/lavaimmunity,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/lavarepair,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/lawnmower,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/leafbreaker,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/lessthan,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/lingering,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/matchnbttrue,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/mindfog,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/mobscanner,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/negatefalldamage,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/nightvision,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/noai,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/notreequireequipped,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/oreminer,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/orescanner,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/orexray,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/passivemob,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/passivemob-adult,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/passivemob-child,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/phase,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/player,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/polymorph_random,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/polymorph_target,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/positionswap,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/potionarrow,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/pullfluids,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/pullitems,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/pushfluids,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/redstonehigh,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/redstoneignore,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/redstonelow,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/redstonepulse,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/remove,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/requireequipped,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/runspeed,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/senditems,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/showfakeplayer,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/skysweeper,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/smelter,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/smoker,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/splash,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/stepheight,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/stupefy,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/swapitems,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/swimspeed,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/target-both,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/timeprotection,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/treefeller,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/voidshift,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/walkspeed,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/buttons/waterbreathing,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/fluidbar,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/fuelcanister,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/itemcollector,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/justinv,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/justslot,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/overlay/cauterizewounds,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/overlay/deathprotection,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/overlay/debuffremover,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/overlay/decoy,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/overlay/earthquake,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/overlay/epicarrow,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/overlay/extinguish,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/overlay/groundstomp,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/overlay/invulnerability,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/overlay/noai,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/overlay/stupefy,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/paradoxbar,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/pocketgenerator,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/powerbar,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/settings,review,Check interface layout and sprite bounds
-justdirethings,1.5.7,gui/sprites/background,review,Check interface layout and sprite bounds
+justdirethings,1.5.7,gui/blockbreakert1,illustrated,
+justdirethings,1.5.7,gui/buttons/active,illustrated,
+justdirethings,1.5.7,gui/buttons/add,illustrated,
+justdirethings,1.5.7,gui/buttons/airburst,illustrated,
+justdirethings,1.5.7,gui/buttons/allowlistfalse,illustrated,
+justdirethings,1.5.7,gui/buttons/allowlisttrue,illustrated,
+justdirethings,1.5.7,gui/buttons/area,illustrated,
+justdirethings,1.5.7,gui/buttons/blank,illustrated,
+justdirethings,1.5.7,gui/buttons/blankbutton,illustrated,
+justdirethings,1.5.7,gui/buttons/cauterizewounds,illustrated,
+justdirethings,1.5.7,gui/buttons/click-hold,illustrated,
+justdirethings,1.5.7,gui/buttons/click-left,illustrated,
+justdirethings,1.5.7,gui/buttons/click-right,illustrated,
+justdirethings,1.5.7,gui/buttons/click-sneak,illustrated,
+justdirethings,1.5.7,gui/buttons/deathprotection,illustrated,
+justdirethings,1.5.7,gui/buttons/debuffremover,illustrated,
+justdirethings,1.5.7,gui/buttons/decoy,illustrated,
+justdirethings,1.5.7,gui/buttons/direction-down,illustrated,
+justdirethings,1.5.7,gui/buttons/direction-east,illustrated,
+justdirethings,1.5.7,gui/buttons/direction-none,illustrated,
+justdirethings,1.5.7,gui/buttons/direction-north,illustrated,
+justdirethings,1.5.7,gui/buttons/direction-south,illustrated,
+justdirethings,1.5.7,gui/buttons/direction-up,illustrated,
+justdirethings,1.5.7,gui/buttons/direction-west,illustrated,
+justdirethings,1.5.7,gui/buttons/dropteleport,illustrated,
+justdirethings,1.5.7,gui/buttons/earthquake,illustrated,
+justdirethings,1.5.7,gui/buttons/eclipsegate,illustrated,
+justdirethings,1.5.7,gui/buttons/elytra,illustrated,
+justdirethings,1.5.7,gui/buttons/entity-all,illustrated,
+justdirethings,1.5.7,gui/buttons/entity-none,illustrated,
+justdirethings,1.5.7,gui/buttons/epicarrow,illustrated,
+justdirethings,1.5.7,gui/buttons/equals,illustrated,
+justdirethings,1.5.7,gui/buttons/extinguish,illustrated,
+justdirethings,1.5.7,gui/buttons/filter-air,illustrated,
+justdirethings,1.5.7,gui/buttons/filter-block,illustrated,
+justdirethings,1.5.7,gui/buttons/filter-item,illustrated,
+justdirethings,1.5.7,gui/buttons/flight,illustrated,
+justdirethings,1.5.7,gui/buttons/glowing,illustrated,
+justdirethings,1.5.7,gui/buttons/greaterthan,illustrated,
+justdirethings,1.5.7,gui/buttons/groundstomp,illustrated,
+justdirethings,1.5.7,gui/buttons/hammer3,illustrated,
+justdirethings,1.5.7,gui/buttons/hammer5,illustrated,
+justdirethings,1.5.7,gui/buttons/hammer7,illustrated,
+justdirethings,1.5.7,gui/buttons/homing,illustrated,
+justdirethings,1.5.7,gui/buttons/ignore,illustrated,
+justdirethings,1.5.7,gui/buttons/inactive,illustrated,
+justdirethings,1.5.7,gui/buttons/instabreak,illustrated,
+justdirethings,1.5.7,gui/buttons/inv-armor,illustrated,
+justdirethings,1.5.7,gui/buttons/inv-normal,illustrated,
+justdirethings,1.5.7,gui/buttons/inv-offhand,illustrated,
+justdirethings,1.5.7,gui/buttons/invulnerability,illustrated,
+justdirethings,1.5.7,gui/buttons/item,illustrated,
+justdirethings,1.5.7,gui/buttons/jumpboost,illustrated,
+justdirethings,1.5.7,gui/buttons/lavaimmunity,illustrated,
+justdirethings,1.5.7,gui/buttons/lavarepair,illustrated,
+justdirethings,1.5.7,gui/buttons/lawnmower,illustrated,
+justdirethings,1.5.7,gui/buttons/leafbreaker,illustrated,
+justdirethings,1.5.7,gui/buttons/lessthan,illustrated,
+justdirethings,1.5.7,gui/buttons/lingering,illustrated,
+justdirethings,1.5.7,gui/buttons/matchnbttrue,illustrated,
+justdirethings,1.5.7,gui/buttons/mindfog,illustrated,
+justdirethings,1.5.7,gui/buttons/mobscanner,illustrated,
+justdirethings,1.5.7,gui/buttons/negatefalldamage,illustrated,
+justdirethings,1.5.7,gui/buttons/nightvision,illustrated,
+justdirethings,1.5.7,gui/buttons/noai,illustrated,
+justdirethings,1.5.7,gui/buttons/notreequireequipped,illustrated,
+justdirethings,1.5.7,gui/buttons/oreminer,illustrated,
+justdirethings,1.5.7,gui/buttons/orescanner,illustrated,
+justdirethings,1.5.7,gui/buttons/orexray,illustrated,
+justdirethings,1.5.7,gui/buttons/passivemob,illustrated,
+justdirethings,1.5.7,gui/buttons/passivemob-adult,illustrated,
+justdirethings,1.5.7,gui/buttons/passivemob-child,illustrated,
+justdirethings,1.5.7,gui/buttons/phase,illustrated,
+justdirethings,1.5.7,gui/buttons/player,illustrated,
+justdirethings,1.5.7,gui/buttons/polymorph_random,illustrated,
+justdirethings,1.5.7,gui/buttons/polymorph_target,illustrated,
+justdirethings,1.5.7,gui/buttons/positionswap,illustrated,
+justdirethings,1.5.7,gui/buttons/potionarrow,illustrated,
+justdirethings,1.5.7,gui/buttons/pullfluids,illustrated,
+justdirethings,1.5.7,gui/buttons/pullitems,illustrated,
+justdirethings,1.5.7,gui/buttons/pushfluids,illustrated,
+justdirethings,1.5.7,gui/buttons/redstonehigh,illustrated,
+justdirethings,1.5.7,gui/buttons/redstoneignore,illustrated,
+justdirethings,1.5.7,gui/buttons/redstonelow,illustrated,
+justdirethings,1.5.7,gui/buttons/redstonepulse,illustrated,
+justdirethings,1.5.7,gui/buttons/remove,illustrated,
+justdirethings,1.5.7,gui/buttons/requireequipped,illustrated,
+justdirethings,1.5.7,gui/buttons/runspeed,illustrated,
+justdirethings,1.5.7,gui/buttons/senditems,illustrated,
+justdirethings,1.5.7,gui/buttons/showfakeplayer,illustrated,
+justdirethings,1.5.7,gui/buttons/skysweeper,illustrated,
+justdirethings,1.5.7,gui/buttons/smelter,illustrated,
+justdirethings,1.5.7,gui/buttons/smoker,illustrated,
+justdirethings,1.5.7,gui/buttons/splash,illustrated,
+justdirethings,1.5.7,gui/buttons/stepheight,illustrated,
+justdirethings,1.5.7,gui/buttons/stupefy,illustrated,
+justdirethings,1.5.7,gui/buttons/swapitems,illustrated,
+justdirethings,1.5.7,gui/buttons/swimspeed,illustrated,
+justdirethings,1.5.7,gui/buttons/target-both,illustrated,
+justdirethings,1.5.7,gui/buttons/timeprotection,illustrated,
+justdirethings,1.5.7,gui/buttons/treefeller,illustrated,
+justdirethings,1.5.7,gui/buttons/voidshift,illustrated,
+justdirethings,1.5.7,gui/buttons/walkspeed,illustrated,
+justdirethings,1.5.7,gui/buttons/waterbreathing,illustrated,
+justdirethings,1.5.7,gui/fluidbar,illustrated,
+justdirethings,1.5.7,gui/fuelcanister,illustrated,
+justdirethings,1.5.7,gui/itemcollector,illustrated,
+justdirethings,1.5.7,gui/justinv,illustrated,
+justdirethings,1.5.7,gui/justslot,illustrated,
+justdirethings,1.5.7,gui/overlay/cauterizewounds,illustrated,
+justdirethings,1.5.7,gui/overlay/deathprotection,illustrated,
+justdirethings,1.5.7,gui/overlay/debuffremover,illustrated,
+justdirethings,1.5.7,gui/overlay/decoy,illustrated,
+justdirethings,1.5.7,gui/overlay/earthquake,illustrated,
+justdirethings,1.5.7,gui/overlay/epicarrow,illustrated,
+justdirethings,1.5.7,gui/overlay/extinguish,illustrated,
+justdirethings,1.5.7,gui/overlay/groundstomp,illustrated,
+justdirethings,1.5.7,gui/overlay/invulnerability,illustrated,
+justdirethings,1.5.7,gui/overlay/noai,illustrated,
+justdirethings,1.5.7,gui/overlay/stupefy,illustrated,
+justdirethings,1.5.7,gui/paradoxbar,illustrated,
+justdirethings,1.5.7,gui/pocketgenerator,illustrated,
+justdirethings,1.5.7,gui/powerbar,illustrated,
+justdirethings,1.5.7,gui/settings,illustrated,
+justdirethings,1.5.7,gui/sprites/background,illustrated,
 justdirethings,1.5.7,item/abilityupgrades/blank,illustrated,
 justdirethings,1.5.7,item/abilityupgrades/cauterizewounds,illustrated,
 justdirethings,1.5.7,item/abilityupgrades/deathprotection,illustrated,
@@ -669,17 +669,17 @@ xycraft_machines,0.7.53,block/valve_side,illustrated,
 xycraft_machines,0.7.53,block/water_block_side,illustrated,
 xycraft_machines,0.7.53,block/xynergy_core,illustrated,
 xycraft_machines,0.7.53,block/xynergy_core_item,illustrated,
-xycraft_machines,0.7.53,gui/icons/arrow_full,review,Check interface layout and sprite bounds
-xycraft_machines,0.7.53,gui/icons/arrow_glow,review,Check interface layout and sprite bounds
-xycraft_machines,0.7.53,gui/icons/arrow_outline,review,Check interface layout and sprite bounds
-xycraft_machines,0.7.53,gui/icons/bucket,review,Check interface layout and sprite bounds
-xycraft_machines,0.7.53,gui/icons/buffer_flat,review,Check interface layout and sprite bounds
-xycraft_machines,0.7.53,gui/icons/buffer_flat_single,review,Check interface layout and sprite bounds
-xycraft_machines,0.7.53,gui/icons/buffer_parallel_far,review,Check interface layout and sprite bounds
-xycraft_machines,0.7.53,gui/icons/buffer_parallel_near,review,Check interface layout and sprite bounds
-xycraft_machines,0.7.53,gui/icons/buffer_square,review,Check interface layout and sprite bounds
-xycraft_machines,0.7.53,gui/icons/generic_cube,review,Check interface layout and sprite bounds
-xycraft_machines,0.7.53,gui/icons/liquid,review,Check interface layout and sprite bounds
+xycraft_machines,0.7.53,gui/icons/arrow_full,illustrated,
+xycraft_machines,0.7.53,gui/icons/arrow_glow,illustrated,
+xycraft_machines,0.7.53,gui/icons/arrow_outline,illustrated,
+xycraft_machines,0.7.53,gui/icons/bucket,illustrated,
+xycraft_machines,0.7.53,gui/icons/buffer_flat,illustrated,
+xycraft_machines,0.7.53,gui/icons/buffer_flat_single,illustrated,
+xycraft_machines,0.7.53,gui/icons/buffer_parallel_far,illustrated,
+xycraft_machines,0.7.53,gui/icons/buffer_parallel_near,illustrated,
+xycraft_machines,0.7.53,gui/icons/buffer_square,illustrated,
+xycraft_machines,0.7.53,gui/icons/generic_cube,illustrated,
+xycraft_machines,0.7.53,gui/icons/liquid,illustrated,
 xycraft_machines,0.7.53,item/aluminum_sheet,illustrated,
 xycraft_machines,0.7.53,item/aluminum_wrench,illustrated,
 xycraft_machines,0.7.53,item/armor/hover_pack,illustrated,

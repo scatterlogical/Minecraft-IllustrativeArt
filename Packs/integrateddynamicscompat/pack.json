@@ -2,9 +2,5 @@
   "namespace": "integrateddynamicscompat",
   "version": "unknown",
   "native": {},
-  "review": {
-    "gui/drying_basin_gui_jei": "Check GUI sheet offsets and states",
-    "gui/mechanical_squeezer_gui_jei": "Check GUI sheet offsets and states",
-    "gui/squeezer_gui_jei": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

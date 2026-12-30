@@ -3,7 +3,6 @@
   "version": "1.11.42",
   "native": {},
   "review": {
-    "gui/control_box_gui": "Check interface layout and sprite bounds",
     "block/track_particle": "Needs dedicated drawing or model verification"
   }
 }

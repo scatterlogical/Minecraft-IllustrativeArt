@@ -1,0 +1,92 @@
+{
+  "gui/boat_engine_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:blue", 0, 0, 192, 216],
+      ["well:blue", 4, 4, 184, 121],
+      ["bar", 98, 47, 3, 13],
+      ["bar", 108, 47, 3, 13],
+      ["bar", 103, 49, 3, 11],
+      ["strip:paper", 200, 0, 14, 14],
+      ["slots", 71, 44, 18, 18],
+      ["slots", 14, 130, 162, 54],
+      ["slots", 14, 188, 162, 18]
+    ]
+  },
+  "gui/engine_off": {
+    "w": 14,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["!disc:hot", 0, 0, 14, 15]
+    ]
+  },
+  "gui/engine_off_over": {
+    "w": 14,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["!disc", 0, 0, 14, 15]
+    ]
+  },
+  "gui/engine_on": {
+    "w": 14,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["!priority:hot", 0, 0, 14, 15]
+    ]
+  },
+  "gui/engine_on_over": {
+    "w": 14,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["!priority", 0, 0, 14, 15]
+    ]
+  },
+  "gui/engine_throttle": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["bar:dark", 0, 0, 256, 8],
+      ["bar:off", 0, 9, 3, 14],
+      ["strip:paper", 4, 9, 56, 14],
+      ["well", 8, 13, 48, 6],
+      ["bar:off", 61, 9, 3, 14],
+      ["spark:off", 65, 9, 4, 4],
+      ["spark:off", 70, 9, 4, 4],
+      ["spark:dark", 75, 9, 4, 4],
+      ["spark:dark", 75, 14, 11, 8],
+      ["spark:off", 65, 19, 4, 4],
+      ["spark:off", 70, 19, 4, 4],
+      ["bar:off", 0, 24, 256, 6],
+      ["stud:steel", 0, 31, 161, 11],
+      ["panel:paper", 1, 44, 20, 20],
+      ["spark", 5, 48, 12, 12],
+      ["panel:paper", 54, 44, 60, 20],
+      ["well", 58, 48, 52, 12],
+      ["slots", 0, 43, 18, 18],
+      ["slots", 57, 43, 18, 18],
+      ["slots", 85, 43, 18, 18]
+    ]
+  },
+  "gui/sprites/banner": {
+    "w": 162,
+    "h": 270,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frametime": 6,
+        "height": 36,
+        "width": 324
+      }
+    },
+    "parts": [
+      ["banner:teal", 0, 0, 162, 270]
+    ]
+  }
+}

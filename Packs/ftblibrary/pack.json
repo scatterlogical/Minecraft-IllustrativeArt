@@ -2,17 +2,10 @@
   "namespace": "ftblibrary",
   "version": "2101.1.37",
   "native": {
-    "item/missing_item": "Keep native branding, noise or technical helper"
+    "item/missing_item": "Keep native branding, noise or technical helper",
+    "gui/rgbcolorwheel": "calibration_reference"
   },
   "review": {
-    "gui/background": "Check interface layout and sprite bounds",
-    "gui/background_squares": "Check interface layout and sprite bounds",
-    "gui/entity": "Check interface layout and sprite bounds",
-    "gui/missing_image": "Check interface layout and sprite bounds",
-    "gui/nord_button": "Check interface layout and sprite bounds",
-    "gui/nord_button_disabled": "Check interface layout and sprite bounds",
-    "gui/nord_button_hovered": "Check interface layout and sprite bounds",
-    "gui/rgbcolorwheel": "Check interface layout and sprite bounds",
     "icons/blank": "Check interface layout and sprite bounds",
     "icons/blank_blue": "Check interface layout and sprite bounds",
     "icons/color_blank": "Check interface layout and sprite bounds"

@@ -3,10 +3,6 @@
   "version": "1.3.9",
   "native": {},
   "review": {
-    "gui/setting/affecttiles": "Check interface layout and sprite bounds",
-    "gui/setting/affecttiles_selected": "Check interface layout and sprite bounds",
-    "gui/setting/paste_replace": "Check interface layout and sprite bounds",
-    "gui/setting/paste_replace_selected": "Check interface layout and sprite bounds",
     "book/icons/paste_replace": "Check book page and illustration layout",
     "book/images/anchor1": "Check book page and illustration layout",
     "book/images/bindinv": "Check book page and illustration layout",

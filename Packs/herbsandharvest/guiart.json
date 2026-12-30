@@ -1,0 +1,248 @@
+{
+  "gui/cheese_shelf_arrow_bg": {
+    "w": 22,
+    "h": 15,
+    "scale": 4,
+    "parts": [
+      ["progress:right", 0, 0, 22, 15]
+    ]
+  },
+  "gui/cheese_shelf_arrow_fill": {
+    "w": 22,
+    "h": 15,
+    "scale": 4,
+    "parts": [
+      ["progress:rightGold", 0, 0, 22, 15]
+    ]
+  },
+  "gui/cheese_shelf_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 43, 16, 18, 18],
+      ["slots", 115, 16, 18, 18],
+      ["slots", 43, 52, 18, 18],
+      ["slots", 115, 52, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/cheese_wheel_empty": {
+    "w": 24,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["cheese", 3, 3, 18, 12]
+    ]
+  },
+  "gui/cheese_wheel_fill": {
+    "w": 24,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["cheese:dark", 3, 3, 18, 12]
+    ]
+  },
+  "gui/guide/book_background": {
+    "w": 280,
+    "h": 180,
+    "scale": 2,
+    "parts": [
+      ["book", 0, 0, 280, 180]
+    ]
+  },
+  "gui/guide/chapters/blocks/cup_craft": {
+    "w": 696,
+    "h": 390,
+    "scale": 1,
+    "parts": [
+      ["border:steel", 111, 85, 72, 72],
+      ["border:steel", 183, 85, 72, 72],
+      ["border:steel", 255, 85, 72, 72],
+      ["border:steel", 111, 157, 72, 72],
+      ["border:steel", 183, 157, 72, 72],
+      ["border:steel", 255, 157, 72, 72],
+      ["border:steel", 111, 229, 72, 72],
+      ["border:steel", 183, 229, 72, 72],
+      ["border:steel", 255, 229, 72, 72],
+      ["progress:right", 355, 161, 88, 60],
+      ["border:steel", 471, 141, 104, 104],
+      ["cup", 488, 158, 70, 70],
+      ["pane", 117, 91, 60, 60],
+      ["pane", 261, 91, 60, 60],
+      ["pane", 189, 163, 60, 60]
+    ]
+  },
+  "gui/guide/chapters/blocks/pan_craft": {
+    "w": 696,
+    "h": 390,
+    "scale": 1,
+    "parts": [
+      ["border:steel", 111, 78, 72, 72],
+      ["border:steel", 183, 78, 72, 72],
+      ["border:steel", 255, 78, 72, 72],
+      ["border:steel", 111, 150, 72, 72],
+      ["border:steel", 183, 150, 72, 72],
+      ["border:steel", 255, 150, 72, 72],
+      ["border:steel", 111, 222, 72, 72],
+      ["border:steel", 183, 222, 72, 72],
+      ["border:steel", 255, 222, 72, 72],
+      ["progress:right", 355, 154, 88, 60],
+      ["border:steel", 471, 134, 104, 104],
+      ["pan", 488, 151, 70, 70],
+      ["ingot", 117, 156, 60, 60],
+      ["ingot", 189, 156, 60, 60],
+      ["ingot", 261, 156, 60, 60],
+      ["stud:steel", 129, 100, 36, 28],
+      ["stud:steel", 273, 100, 36, 28]
+    ]
+  },
+  "gui/guide/chapters/blocks/pitcher_craft": {
+    "w": 696,
+    "h": 390,
+    "scale": 1,
+    "parts": [
+      ["border:steel", 112, 86, 72, 72],
+      ["border:steel", 184, 86, 72, 72],
+      ["border:steel", 256, 86, 72, 72],
+      ["border:steel", 112, 158, 72, 72],
+      ["border:steel", 184, 158, 72, 72],
+      ["border:steel", 256, 158, 72, 72],
+      ["border:steel", 112, 230, 72, 72],
+      ["border:steel", 184, 230, 72, 72],
+      ["border:steel", 256, 230, 72, 72],
+      ["progress:right", 356, 162, 88, 60],
+      ["border:steel", 472, 142, 104, 104],
+      ["pitcher", 489, 159, 70, 70],
+      ["pane", 118, 92, 60, 60],
+      ["pane", 190, 92, 60, 60],
+      ["pane", 118, 164, 60, 60],
+      ["pane", 190, 164, 60, 60],
+      ["pane", 262, 164, 60, 60],
+      ["pane", 118, 236, 60, 60],
+      ["pane", 190, 236, 60, 60]
+    ]
+  },
+  "gui/guide/chapters/blocks/pot_craft": {
+    "w": 696,
+    "h": 390,
+    "scale": 1,
+    "parts": [
+      ["border:steel", 111, 78, 72, 72],
+      ["border:steel", 183, 78, 72, 72],
+      ["border:steel", 255, 78, 72, 72],
+      ["border:steel", 111, 150, 72, 72],
+      ["border:steel", 183, 150, 72, 72],
+      ["border:steel", 255, 150, 72, 72],
+      ["border:steel", 111, 222, 72, 72],
+      ["border:steel", 183, 222, 72, 72],
+      ["border:steel", 255, 222, 72, 72],
+      ["progress:right", 355, 154, 88, 60],
+      ["border:steel", 471, 134, 104, 104],
+      ["pot", 488, 151, 70, 70],
+      ["ingot", 117, 156, 60, 60],
+      ["ingot", 261, 156, 60, 60],
+      ["ingot", 117, 228, 60, 60],
+      ["ingot", 189, 228, 60, 60],
+      ["ingot", 261, 228, 60, 60],
+      ["stud:steel", 129, 100, 36, 28],
+      ["stud:steel", 273, 100, 36, 28]
+    ]
+  },
+  "gui/guide/chapters/blocks/shelf_gui": {
+    "w": 696,
+    "h": 390,
+    "scale": 1,
+    "parts": [
+      ["panel:paper", 0, 0, 696, 390],
+      ["meter", 260, 20, 8, 28],
+      ["spark", 76, 28, 20, 20],
+      ["spark", 100, 28, 20, 20],
+      ["spark", 124, 28, 20, 20],
+      ["spark", 148, 28, 20, 20],
+      ["spark", 236, 28, 20, 20],
+      ["well:red", 168, 60, 72, 72],
+      ["well", 456, 60, 72, 72],
+      ["well:orange", 315, 103, 66, 45],
+      ["well", 168, 204, 72, 72],
+      ["well", 456, 204, 72, 72],
+      ["well:orange", 315, 215, 66, 45],
+      ["meter", 28, 284, 12, 28],
+      ["spark", 44, 292, 20, 20],
+      ["spark", 92, 292, 20, 20],
+      ["spark", 116, 292, 20, 20],
+      ["spark", 156, 292, 20, 20],
+      ["spark", 204, 292, 20, 24],
+      ["well", 24, 327, 648, 56]
+    ]
+  },
+  "gui/herb_drying_rack": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 25, 16, 18, 18],
+      ["slots", 61, 16, 18, 18],
+      ["slots", 97, 16, 18, 18],
+      ["slots", 133, 16, 18, 18],
+      ["slots", 25, 52, 18, 18],
+      ["slots", 61, 52, 18, 18],
+      ["slots", 97, 52, 18, 18],
+      ["slots", 133, 52, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/herb_empty": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["progress:down", 4, 2, 8, 12]
+    ]
+  },
+  "gui/herb_fill": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["progress:downHot", 5, 3, 6, 10]
+    ]
+  },
+  "gui/herb_rack_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 25, 13, 18, 18],
+      ["slots", 61, 13, 18, 18],
+      ["slots", 97, 13, 18, 18],
+      ["slots", 133, 13, 18, 18],
+      ["slots", 25, 33, 18, 18],
+      ["slots", 61, 33, 18, 18],
+      ["slots", 97, 33, 18, 18],
+      ["slots", 133, 33, 18, 18],
+      ["slots", 25, 53, 18, 18],
+      ["slots", 61, 53, 18, 18],
+      ["slots", 97, 53, 18, 18],
+      ["slots", 133, 53, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/spice_jar": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 79, 34, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  }
+}

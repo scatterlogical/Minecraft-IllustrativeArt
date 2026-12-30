@@ -1,0 +1,41 @@
+{
+  "gui/icons": {
+    "w": 320,
+    "h": 320,
+    "scale": 2,
+    "parts": [
+      ["energy+cross", 0, 0, 160, 160],
+      ["energy+cross", 160, 0, 160, 160]
+    ]
+  },
+  "gui/sprites/creative_casing_banner": {
+    "w": 162,
+    "h": 144,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frametime": 3,
+        "height": 36,
+        "width": 324
+      }
+    },
+    "parts": [
+      ["banner:purple", 0, 0, 162, 144]
+    ]
+  },
+  "gui/sprites/propulsion_banner": {
+    "w": 162,
+    "h": 144,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frametime": 3,
+        "height": 36,
+        "width": 324
+      }
+    },
+    "parts": [
+      ["banner:orange", 0, 0, 162, 144]
+    ]
+  }
+}

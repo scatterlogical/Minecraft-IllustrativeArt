@@ -2,8 +2,5 @@
   "namespace": "aquaculture",
   "version": "2.7.22",
   "native": {},
-  "review": {
-    "gui/container/fish_trap": "Check interface layout and sprite bounds",
-    "gui/container/tackle_box": "Check interface layout and sprite bounds"
-  }
+  "review": {}
 }

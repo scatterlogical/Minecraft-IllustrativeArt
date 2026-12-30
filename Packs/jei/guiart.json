@@ -1,0 +1,97 @@
+{
+  "gui/sprites/brewing_stand_arrow": {
+    "w": 7,
+    "h": 27,
+    "scale": 4,
+    "parts": [
+      ["progress:down", 0, 0, 7, 27]
+    ]
+  },
+  "gui/sprites/brewing_stand_background_v2": {
+    "w": 64,
+    "h": 60,
+    "scale": 2,
+    "parts": [
+      ["brewing", 0, 0, 64, 60]
+    ]
+  },
+  "gui/sprites/brewing_stand_blaze_heat": {
+    "w": 18,
+    "h": 4,
+    "scale": 8,
+    "parts": [
+      ["bar:gold", 0, 0, 18, 4]
+    ]
+  },
+  "gui/sprites/brewing_stand_bubbles": {
+    "w": 11,
+    "h": 28,
+    "scale": 4,
+    "parts": [
+      ["bubbles", 0, 0, 11, 28]
+    ]
+  },
+  "gui/sprites/completion_overlay_background": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 20,
+          "height": 20,
+          "border": {
+            "left": 1,
+            "right": 1,
+            "top": 1,
+            "bottom": 1
+          }
+        }
+      }
+    },
+    "parts": [
+      ["panel:dark", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/exclusion_area_shadow": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 16,
+          "height": 16,
+          "border": {
+            "left": 4,
+            "right": 4,
+            "top": 4,
+            "bottom": 4
+          },
+          "stretch_inner": false
+        }
+      }
+    },
+    "parts": [
+      ["shadow", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/recipe_arrow": {
+    "w": 22,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["progress:right", 0, 1, 22, 15]
+    ]
+  },
+  "gui/sprites/recipe_arrow_filled": {
+    "w": 22,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["progress:rightHot", 0, 0, 22, 16]
+    ]
+  }
+}

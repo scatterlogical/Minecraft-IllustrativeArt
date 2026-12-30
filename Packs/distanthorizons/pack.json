@@ -7,7 +7,5 @@
     "gui/changelog": "Preserve branding or documentation",
     "test-grid": "Empty or diagnostic resource"
   },
-  "review": {
-    "gui/button": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

@@ -1481,26 +1481,26 @@ refurbished_furniture,1.0.22,block/yellow_sofa,illustrated,
 refurbished_furniture,1.0.22,block/yellow_stool,illustrated,
 refurbished_furniture,1.0.22,block/yellow_toilet,review,Check model UV islands
 refurbished_furniture,1.0.22,block/yellow_trampoline,review,Check rectangular UV sheet
-refurbished_furniture,1.0.22,gui/container/computer,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/container/door_mat,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/container/electricity_generator,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/container/microwave,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/container/recycle_bin,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/container/stove,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/container/workbench,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/font,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/jei,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/jei2,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/program/paddle_ball,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/program_icons,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/sprites/filter_tab_selected,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/sprites/filter_tab_unselected,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/sprites/search_neighbours_selected,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/sprites/search_neighbours_selected_focused,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/sprites/search_neighbours_unselected,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/sprites/search_neighbours_unselected_focused,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/sprites/window,review,Verify model or interface layout
-refurbished_furniture,1.0.22,gui/widgets,review,Verify model or interface layout
+refurbished_furniture,1.0.22,gui/container/computer,illustrated,
+refurbished_furniture,1.0.22,gui/container/door_mat,illustrated,
+refurbished_furniture,1.0.22,gui/container/electricity_generator,illustrated,
+refurbished_furniture,1.0.22,gui/container/microwave,illustrated,
+refurbished_furniture,1.0.22,gui/container/recycle_bin,illustrated,
+refurbished_furniture,1.0.22,gui/container/stove,illustrated,
+refurbished_furniture,1.0.22,gui/container/workbench,illustrated,
+refurbished_furniture,1.0.22,gui/font,illustrated,
+refurbished_furniture,1.0.22,gui/jei,illustrated,
+refurbished_furniture,1.0.22,gui/jei2,illustrated,
+refurbished_furniture,1.0.22,gui/program/paddle_ball,illustrated,
+refurbished_furniture,1.0.22,gui/program_icons,illustrated,
+refurbished_furniture,1.0.22,gui/sprites/filter_tab_selected,illustrated,
+refurbished_furniture,1.0.22,gui/sprites/filter_tab_unselected,illustrated,
+refurbished_furniture,1.0.22,gui/sprites/search_neighbours_selected,illustrated,
+refurbished_furniture,1.0.22,gui/sprites/search_neighbours_selected_focused,illustrated,
+refurbished_furniture,1.0.22,gui/sprites/search_neighbours_unselected,illustrated,
+refurbished_furniture,1.0.22,gui/sprites/search_neighbours_unselected_focused,illustrated,
+refurbished_furniture,1.0.22,gui/sprites/window,illustrated,
+refurbished_furniture,1.0.22,gui/widgets,illustrated,
 refurbished_furniture,1.0.22,item/bread_slice,illustrated,
 refurbished_furniture,1.0.22,item/cheese,illustrated,
 refurbished_furniture,1.0.22,item/cheese_sandwich,illustrated,

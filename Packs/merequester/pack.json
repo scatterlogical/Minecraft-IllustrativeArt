@@ -2,10 +2,5 @@
   "namespace": "merequester",
   "version": "1.21.1-1.5.0",
   "native": {},
-  "review": {
-    "gui/requester": "Check GUI sheet offsets and states",
-    "gui/requester_terminal": "Check GUI sheet offsets and states",
-    "gui/state_box": "Check GUI sheet offsets and states",
-    "gui/submit_button": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

@@ -4,14 +4,5 @@
   "native": {
     "jei/gui/debug": "Preserve original identity or technical resource"
   },
-  "review": {
-    "gui/sprites/brewing_stand_arrow": "Check source layout, scaling or renderer use",
-    "gui/sprites/brewing_stand_background_v2": "Check source layout, scaling or renderer use",
-    "gui/sprites/brewing_stand_blaze_heat": "Check source layout, scaling or renderer use",
-    "gui/sprites/brewing_stand_bubbles": "Check source layout, scaling or renderer use",
-    "gui/sprites/completion_overlay_background": "Check source layout, scaling or renderer use",
-    "gui/sprites/exclusion_area_shadow": "Check source layout, scaling or renderer use",
-    "gui/sprites/recipe_arrow": "Check source layout, scaling or renderer use",
-    "gui/sprites/recipe_arrow_filled": "Check source layout, scaling or renderer use"
-  }
+  "review": {}
 }

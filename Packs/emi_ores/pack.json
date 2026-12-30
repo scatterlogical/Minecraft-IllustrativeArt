@@ -4,7 +4,5 @@
   "native": {
     "biome/missing": "Empty or diagnostic resource"
   },
-  "review": {
-    "gui/distribution": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

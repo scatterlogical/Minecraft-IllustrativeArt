@@ -1,30 +1,20 @@
 {
   "namespace": "stevescarts",
   "version": "1.2.18",
-  "native": {},
-  "review": {
-    "gui/arcade": "Check interface layout and sprite bounds",
-    "gui/cake": "Check interface layout and sprite bounds",
-    "gui/color_randomizer": "Check interface layout and sprite bounds",
-    "gui/garagebackground0": "Check interface layout and sprite bounds",
-    "gui/garagebackground1": "Check interface layout and sprite bounds",
-    "gui/garagebackground2": "Check interface layout and sprite bounds",
-    "gui/garagebackground3": "Check interface layout and sprite bounds",
-    "gui/gui_sheet": "Check interface layout and sprite bounds",
-    "gui/industrial_manager0": "Check interface layout and sprite bounds",
-    "gui/industrial_manager1": "Check interface layout and sprite bounds",
-    "gui/invaders": "Check interface layout and sprite bounds",
-    "gui/monopoly_0": "Check interface layout and sprite bounds",
-    "gui/monopoly_1": "Check interface layout and sprite bounds",
-    "gui/monopoly_2": "Check interface layout and sprite bounds",
-    "gui/monopoly_3": "Check interface layout and sprite bounds",
-    "gui/monopoly_4": "Check interface layout and sprite bounds",
-    "gui/note": "Check interface layout and sprite bounds",
-    "gui/observer": "Check interface layout and sprite bounds",
-    "gui/plantsize": "Check interface layout and sprite bounds",
-    "gui/return": "Check interface layout and sprite bounds",
-    "gui/tetris": "Check interface layout and sprite bounds",
-    "gui/trackgame": "Check interface layout and sprite bounds",
-    "gui/trackgamemenu": "Check interface layout and sprite bounds"
-  }
+  "native": {
+    "gui/monopoly_0": "scripted_game_surface",
+    "gui/invaders": "scripted_game_surface",
+    "gui/garagebackground0": "scripted_game_surface",
+    "gui/garagebackground1": "scripted_game_surface",
+    "gui/monopoly_2": "scripted_game_surface",
+    "gui/trackgamemenu": "scripted_game_surface",
+    "gui/monopoly_3": "scripted_game_surface",
+    "gui/garagebackground3": "instructional_screenshot",
+    "gui/trackgame": "scripted_game_surface",
+    "gui/tetris": "scripted_game_surface",
+    "gui/monopoly_1": "scripted_game_surface",
+    "gui/note": "scripted_game_surface",
+    "gui/monopoly_4": "scripted_game_surface"
+  },
+  "review": {}
 }

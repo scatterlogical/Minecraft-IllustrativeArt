@@ -2,7 +2,5 @@
   "namespace": "blockui",
   "version": "1.0.212-1.21.1-snapshot",
   "native": {},
-  "review": {
-    "gui/blockui_sprites/spritesheet_leaves": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

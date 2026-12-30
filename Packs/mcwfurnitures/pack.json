@@ -2,7 +2,5 @@
   "namespace": "mcwfurnitures",
   "version": "3.4.1",
   "native": {},
-  "review": {
-    "gui/generic_27": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

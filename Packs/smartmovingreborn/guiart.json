@@ -1,0 +1,22 @@
+{
+  "gui/icons": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["energy:gold", 2, 0, 5, 9],
+      ["energy:teal", 18, 0, 9, 18],
+      ["energy:green", 28, 1, 7, 17],
+      ["energy:gold", 12, 2, 3, 5],
+      ["energy:gold", 2, 9, 5, 9],
+      ["energy:gold", 11, 9, 5, 9],
+      ["energy:gold", 39, 11, 3, 5],
+      ["energy:steel", 2, 18, 5, 9],
+      ["energy:steel", 11, 18, 5, 9],
+      ["energy:paper", 20, 18, 5, 9],
+      ["energy:gold", 29, 18, 5, 9],
+      ["energy:paper", 39, 20, 3, 5],
+      ["energy:steel", 48, 20, 3, 5]
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "gui/container/misc": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["well", 0, 0, 16, 16]
+    ]
+  }
+}

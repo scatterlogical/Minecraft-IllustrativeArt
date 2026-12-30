@@ -1,0 +1,12 @@
+{
+  "gui/part_interface_settings": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 214, 216],
+      ["slots", 26, 133, 162, 54],
+      ["slots", 26, 191, 162, 18]
+    ]
+  }
+}

@@ -1,0 +1,569 @@
+{
+  "gui/book/allay": {
+    "w": 577,
+    "h": 545,
+    "scale": 2,
+    "parts": [
+      ["sprite", 0, 0, 577, 545]
+    ]
+  },
+  "gui/book/arrow": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["arrow:purple", 1, 2, 15, 12]
+    ]
+  },
+  "gui/book/autocrafting": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["hammer+fire", 2, 8, 59, 53]
+    ]
+  },
+  "gui/book/bat_familiar": {
+    "w": 353,
+    "h": 400,
+    "scale": 2,
+    "parts": [
+      ["bat", 5, 44, 333, 355]
+    ]
+  },
+  "gui/book/book_purple": {
+    "w": 512,
+    "h": 256,
+    "scale": 1,
+    "parts": [
+      ["book", 0, 0, 272, 180],
+      ["well:paper", 144, 183, 94, 10],
+      ["find", 140, 183, 13, 14],
+      ["border", 406, 150, 104, 104],
+      ["revert", 272, 0, 18, 10],
+      ["revert:gold", 290, 0, 18, 10],
+      ["left", 308, 0, 18, 10],
+      ["left:gold", 326, 0, 18, 10],
+      ["reset", 272, 10, 18, 10],
+      ["reset:gold", 290, 10, 18, 10],
+      ["cross", 308, 20, 11, 12],
+      ["cross:gold", 319, 20, 11, 12],
+      ["eye", 308, 32, 11, 8],
+      ["eye:gold", 319, 32, 11, 8],
+      ["down", 272, 20, 5, 14],
+      ["down:gold", 277, 20, 5, 14],
+      ["clock", 330, 20, 11, 22],
+      ["clock:gold", 341, 20, 11, 22],
+      ["edit", 308, 10, 11, 10],
+      ["edit:gold", 319, 10, 11, 10],
+      ["up", 330, 10, 11, 10],
+      ["up:gold", 341, 10, 11, 10],
+      ["padlock", 256, 183, 7, 11],
+      ["stud:red", 140, 197, 8, 8],
+      ["stud:gold", 148, 197, 8, 8],
+      ["stud:green", 156, 197, 8, 8],
+      ["strip:purple", 0, 180, 140, 24],
+      ["strip:purple", 272, 160, 13, 10],
+      ["strip:purple", 285, 160, 13, 10],
+      ["!plus", 272, 170, 13, 10],
+      ["!plus", 285, 170, 13, 10]
+    ]
+  },
+  "gui/book/cash": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["coins", 8, 8, 51, 51]
+    ]
+  },
+  "gui/book/crafting_textures": {
+    "w": 128,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["frame", 0, 1, 63, 72],
+      ["frame", 77, 20, 24, 24],
+      ["arrow", 65, 27, 9, 9],
+      ["arrow", 4, 66, 7, 9],
+      ["frame", 11, 71, 24, 24],
+      ["frame", 83, 71, 24, 24],
+      ["arrow", 38, 79, 9, 9],
+      ["arrow", 71, 79, 9, 9],
+      ["frame", 21, 103, 24, 24],
+      ["arrow", 16, 111, 4, 8],
+      ["arrow", 46, 111, 4, 8],
+      ["arrow", 1, 112, 14, 6],
+      ["arrow", 51, 112, 14, 6],
+      ["frame", 11, 135, 24, 43],
+      ["frame", 83, 144, 24, 24],
+      ["arrow", 38, 152, 9, 9],
+      ["arrow", 71, 152, 9, 9],
+      ["arrow", 0, 246, 18, 10]
+    ]
+  },
+  "gui/book/familiar": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["shuffle", 6, 5, 53, 54]
+    ]
+  },
+  "gui/book/familiar_beaver": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:beaver", 1, 17, 62, 29]
+    ]
+  },
+  "gui/book/familiar_beholder": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:beholder", 14, 4, 36, 56]
+    ]
+  },
+  "gui/book/familiar_blacksmith": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:blacksmith", 7, 0, 50, 64]
+    ]
+  },
+  "gui/book/familiar_chimera": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:chimera", 1, 2, 62, 60]
+    ]
+  },
+  "gui/book/familiar_cthulhu": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:cthulhu", 0, 6, 63, 47]
+    ]
+  },
+  "gui/book/familiar_deer": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:deer", 3, 6, 49, 54]
+    ]
+  },
+  "gui/book/familiar_devil": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:devil", 13, 2, 39, 59]
+    ]
+  },
+  "gui/book/familiar_dragon": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:dragon", 0, 4, 63, 56]
+    ]
+  },
+  "gui/book/familiar_fairy": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:fairy", 16, 0, 39, 63]
+    ]
+  },
+  "gui/book/familiar_greedy": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:greedy", 15, 3, 35, 61]
+    ]
+  },
+  "gui/book/familiar_guardian": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:guardian", 1, 0, 61, 63]
+    ]
+  },
+  "gui/book/familiar_headless_ratman": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:headless_ratman", 9, 1, 49, 62]
+    ]
+  },
+  "gui/book/familiar_mummy": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:mummy", 1, 1, 55, 63]
+    ]
+  },
+  "gui/book/familiar_shub_niggurath": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:shub_niggurath", 3, 1, 55, 62]
+    ]
+  },
+  "gui/book/iesnium_golem": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:iesnium_golem", 0, 7, 64, 57]
+    ]
+  },
+  "gui/book/infusion": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["reset+mesh", 19, 18, 472, 469]
+    ]
+  },
+  "gui/book/otherworld_bird": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:otherworld_bird", 10, 3, 43, 54]
+    ]
+  },
+  "gui/book/parrot": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["familiar:parrot", 17, 3, 37, 59]
+    ]
+  },
+  "gui/book/pentacle": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["sigil", 14, 20, 228, 217]
+    ]
+  },
+  "gui/book/pentagram_rose": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["sun+broadcast", 10, 15, 238, 231]
+    ]
+  },
+  "gui/book/possession": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["person+reset", 3, 3, 59, 59]
+    ]
+  },
+  "gui/book/robe": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["robe", 9, 2, 47, 60]
+    ]
+  },
+  "gui/book/spirits": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["sprite", 8, 2, 45, 59]
+    ]
+  },
+  "gui/book/summoning": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["sigil:gold", 20, 49, 473, 410]
+    ]
+  },
+  "gui/book/unbound_spirits": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["link", 2, 4, 60, 58]
+    ]
+  },
+  "gui/book/wild_hunt": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["cape", 2, 5, 60, 49]
+    ]
+  },
+  "gui/buttons": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["!list", 0, 0, 28, 28],
+      ["!list:hot", 28, 0, 28, 28],
+      ["!list", 0, 28, 28, 28],
+      ["!list:hot", 28, 28, 28, 28],
+      ["!tag", 0, 56, 28, 28],
+      ["!tag:hot", 28, 56, 28, 28],
+      ["!down", 0, 84, 28, 28],
+      ["!down:hot", 28, 84, 28, 28],
+      ["!up", 0, 112, 28, 28],
+      ["!up:hot", 28, 112, 28, 28],
+      ["!check", 0, 140, 28, 28],
+      ["!check:hot", 28, 140, 28, 28],
+      ["!revert", 0, 168, 28, 28],
+      ["!revert:hot", 28, 168, 28, 28],
+      ["!cross", 0, 196, 28, 28],
+      ["!cross:hot", 28, 196, 28, 28],
+      ["!frame", 0, 224, 28, 28],
+      ["!frame:hot", 28, 224, 28, 28],
+      ["!box", 160, 0, 48, 56],
+      ["!box", 160, 58, 48, 56],
+      ["!fire", 160, 116, 48, 56],
+      ["!fire", 160, 174, 48, 56]
+    ]
+  },
+  "gui/checklist": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["choice_list", 6, 0, 52, 64]
+    ]
+  },
+  "gui/emi/widgets": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["gear", 0, 0, 16, 16],
+      ["config", 16, 0, 16, 16],
+      ["check", 32, 0, 16, 16],
+      ["list", 48, 0, 16, 16],
+      ["cross", 64, 0, 16, 16],
+      ["copy", 80, 0, 16, 16],
+      ["right", 96, 0, 16, 16],
+      ["left", 112, 0, 16, 16],
+      ["up", 128, 0, 16, 16],
+      ["down", 144, 0, 16, 16],
+      ["edit", 0, 16, 16, 16],
+      ["filter", 16, 16, 16, 16],
+      ["save", 32, 16, 16, 16],
+      ["person", 0, 32, 16, 16],
+      ["eye", 240, 0, 16, 16],
+      ["eye+slash", 240, 16, 16, 16]
+    ]
+  },
+  "gui/inventory_ritual_satchel": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 7, 7, 162, 72],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/inventory_satchel": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 248, 176],
+      ["panel:paper", 36, 176, 176, 80],
+      ["slots", 7, 7, 234, 162],
+      ["slots", 43, 173, 162, 54],
+      ["slots", 43, 231, 162, 18]
+    ]
+  },
+  "gui/inventory_spirit": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 151, 53, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/inventory_spirit_transporter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 188],
+      ["panel:paper", 177, 0, 40, 40],
+      ["bar:dark", 181, 18, 15, 2],
+      ["slots", 178, 0, 18, 18],
+      ["slots", 198, 0, 18, 18],
+      ["slots", 178, 20, 18, 18],
+      ["slots", 198, 20, 18, 18],
+      ["slots", 151, 53, 18, 18],
+      ["slots", 7, 83, 126, 18],
+      ["slots", 7, 105, 162, 54],
+      ["slots", 7, 163, 162, 18]
+    ]
+  },
+  "gui/inventory_spirit_transporter_tagfilter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 220],
+      ["screen", 7, 122, 126, 12],
+      ["panel:paper", 177, 0, 40, 40],
+      ["bar:dark", 181, 18, 15, 2],
+      ["slots", 178, 0, 18, 18],
+      ["slots", 198, 0, 18, 18],
+      ["slots", 178, 20, 18, 18],
+      ["slots", 198, 20, 18, 18],
+      ["slots", 151, 53, 18, 18],
+      ["slots", 7, 83, 126, 36],
+      ["slots", 7, 137, 162, 54],
+      ["slots", 7, 195, 162, 18]
+    ]
+  },
+  "gui/jei/arrow": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["progress:right", 2, 3, 13, 9]
+    ]
+  },
+  "gui/jei/eye": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["!eye:dark", 0, 0, 16, 16],
+      ["!eye", 16, 0, 16, 16]
+    ]
+  },
+  "gui/jei/spirit_fire": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["progress:right", 0, 14, 32, 12],
+      ["progress:right", 32, 14, 32, 12]
+    ]
+  },
+  "gui/otherworld_butcher": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 193],
+      ["well", 17, 80, 36, 6],
+      ["panel:paper", 176, 0, 16, 52],
+      ["strip:red", 192, 0, 18, 4],
+      ["slots", 79, 16, 90, 90],
+      ["slots", 26, 36, 18, 18],
+      ["slots", 13, 58, 18, 18],
+      ["slots", 39, 58, 18, 18],
+      ["slots", 7, 110, 162, 54],
+      ["slots", 7, 168, 162, 18]
+    ]
+  },
+  "gui/otherworld_miner": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["well", 61, 40, 19, 6],
+      ["strip:pink", 176, 0, 18, 4],
+      ["slots", 97, 16, 54, 54],
+      ["slots", 25, 34, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/storage_controller": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 232, 256],
+      ["slots", 36, 112, 54, 54],
+      ["slots", 7, 173, 162, 54],
+      ["slots", 7, 231, 162, 18]
+    ]
+  },
+  "gui/storage_controller_bottom": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 48, 0, 176, 151],
+      ["well", 173, 21, 26, 26],
+      ["panel:paper", 0, 13, 42, 42],
+      ["well", 8, 21, 26, 26],
+      ["slots", 84, 7, 54, 54],
+      ["slots", 55, 68, 162, 54],
+      ["slots", 55, 126, 162, 18]
+    ]
+  },
+  "gui/storage_controller_droparea": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 48, 0, 176, 256],
+      ["well", 55, 7, 162, 18],
+      ["well", 55, 105, 162, 68],
+      ["bar", 55, 227, 162, 4],
+      ["panel:paper", 0, 23, 42, 42],
+      ["well", 8, 31, 26, 26],
+      ["slots", 84, 112, 54, 54],
+      ["slots", 55, 173, 162, 54],
+      ["slots", 55, 231, 162, 18]
+    ]
+  },
+  "gui/storage_controller_row": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:steel", 48, 0, 176, 18],
+      ["bar", 52, 4, 3, 10],
+      ["bar", 217, 4, 3, 10]
+    ]
+  },
+  "gui/storage_controller_top": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 48, 0, 176, 25],
+      ["screen", 55, 5, 90, 12]
+    ]
+  }
+}

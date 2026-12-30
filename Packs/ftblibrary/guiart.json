@@ -1,0 +1,63 @@
+{
+  "gui/background": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["panel", 0, 0, 16, 16]
+    ]
+  },
+  "gui/background_squares": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["tile:blue", 0, 0, 256, 256]
+    ]
+  },
+  "gui/entity": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "mcmeta": {
+      "texture": {
+        "blur": true
+      }
+    },
+    "parts": [
+      ["fluid:blue", 8, 0, 16, 24]
+    ]
+  },
+  "gui/missing_image": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!cross", 0, 0, 16, 16]
+    ]
+  },
+  "gui/nord_button": {
+    "w": 200,
+    "h": 20,
+    "scale": 2,
+    "parts": [
+      ["strip:navy", 0, 0, 200, 20]
+    ]
+  },
+  "gui/nord_button_disabled": {
+    "w": 200,
+    "h": 20,
+    "scale": 2,
+    "parts": [
+      ["strip:dark", 0, 0, 200, 20]
+    ]
+  },
+  "gui/nord_button_hovered": {
+    "w": 200,
+    "h": 20,
+    "scale": 2,
+    "parts": [
+      ["strip:blue", 0, 0, 200, 20]
+    ]
+  }
+}

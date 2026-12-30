@@ -4,16 +4,5 @@
   "native": {
     "block/empty": "Intentionally empty"
   },
-  "review": {
-    "gui/container/cryo_stasis": "Check sprite layout",
-    "gui/emi/icon/bee_breeding": "Check sprite layout",
-    "gui/emi/icon/bee_conversion": "Check sprite layout",
-    "gui/emi/icon/bee_fishing": "Check sprite layout",
-    "gui/emi/icon/bee_flowering": "Check sprite layout",
-    "gui/emi/icon/bee_produce": "Check sprite layout",
-    "gui/emi/icon/bee_spawning": "Check sprite layout",
-    "gui/emi/icon/block_conversion": "Check sprite layout",
-    "gui/emi/icon/centrifuge": "Check sprite layout",
-    "gui/emi/icon/item_conversion": "Check sprite layout"
-  }
+  "review": {}
 }

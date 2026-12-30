@@ -1,0 +1,718 @@
+{
+  "gui/bars": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["strip:dark", 0, 0, 182, 5],
+      ["strip:magenta", 0, 5, 182, 5],
+      ["strip:dark", 0, 10, 182, 5],
+      ["strip:blue", 0, 15, 182, 5],
+      ["strip:dark", 0, 20, 182, 5],
+      ["strip:orange", 0, 25, 182, 5],
+      ["strip:dark", 0, 30, 182, 5],
+      ["strip:lime", 0, 35, 182, 5],
+      ["strip:dark", 0, 40, 182, 5],
+      ["strip:gold", 0, 45, 182, 5],
+      ["strip:dark", 0, 50, 182, 5],
+      ["strip:violet", 0, 55, 182, 5],
+      ["strip:dark", 0, 60, 182, 5],
+      ["strip:white", 0, 65, 182, 5],
+      ["ticks:6", 0, 80, 182, 10],
+      ["ticks:10", 0, 90, 182, 10],
+      ["ticks:12", 0, 100, 182, 10],
+      ["ticks:20", 0, 110, 182, 10]
+    ]
+  },
+  "gui/celestial_manipulator/clear": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["sun", 1, 1, 16, 16]
+    ]
+  },
+  "gui/celestial_manipulator/midnight": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["midnight", 1, 1, 16, 16]
+    ]
+  },
+  "gui/celestial_manipulator/moonrise": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["moonrise", 1, 9, 16, 8]
+    ]
+  },
+  "gui/celestial_manipulator/moonset": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["moonset", 1, 9, 16, 8]
+    ]
+  },
+  "gui/celestial_manipulator/noon": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["sun:noon", 1, 1, 16, 16]
+    ]
+  },
+  "gui/celestial_manipulator/rain": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["rain", 2, 2, 14, 14]
+    ]
+  },
+  "gui/celestial_manipulator/storm": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["storm", 2, 1, 14, 17]
+    ]
+  },
+  "gui/celestial_manipulator/sunrise": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["dawn", 1, 9, 16, 8]
+    ]
+  },
+  "gui/celestial_manipulator/sunset": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["dusk", 1, 9, 16, 8]
+    ]
+  },
+  "gui/chest/autofill_all": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["!down", 1, 1, 10, 10]
+    ]
+  },
+  "gui/chest/autofill_fill": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["!down+fluid", 1, 1, 10, 10]
+    ]
+  },
+  "gui/chest/autofill_lock": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["!down+locked", 1, 1, 10, 10]
+    ]
+  },
+  "gui/chest/autofill_off": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["!cross", 1, 1, 10, 10]
+    ]
+  },
+  "gui/chest/feed_all": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bent", 3, 1, 13, 13]
+    ]
+  },
+  "gui/chest/feed_filter": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bent+filter", 0, 1, 16, 13]
+    ]
+  },
+  "gui/chest/feed_filter_sticky": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bent+check", 0, 1, 16, 13]
+    ]
+  },
+  "gui/chest/feed_off": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bent:off", 3, 1, 13, 13]
+    ]
+  },
+  "gui/chest/fire_base": {
+    "w": 88,
+    "h": 15,
+    "scale": 2,
+    "parts": [
+      ["fireline:dark", 0, 1, 88, 13]
+    ]
+  },
+  "gui/chest/fire_over": {
+    "w": 88,
+    "h": 15,
+    "scale": 2,
+    "parts": [
+      ["fireline", 0, 1, 88, 13]
+    ]
+  },
+  "gui/dark/advanced_dislocator": {
+    "w": 240,
+    "h": 177,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 240, 177]
+    ]
+  },
+  "gui/dark/celestial_manipulator": {
+    "w": 200,
+    "h": 132,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 200, 132]
+    ]
+  },
+  "gui/dark/disenchanter": {
+    "w": 198,
+    "h": 170,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 198, 170]
+    ]
+  },
+  "gui/dark/draconium_chest": {
+    "w": 478,
+    "h": 268,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 478, 268]
+    ]
+  },
+  "gui/dark/energy_core": {
+    "w": 180,
+    "h": 200,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 180, 200]
+    ]
+  },
+  "gui/dark/entity_detector": {
+    "w": 308,
+    "h": 180,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 308, 180]
+    ]
+  },
+  "gui/dark/flow_gate": {
+    "w": 176,
+    "h": 166,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 176, 166]
+    ]
+  },
+  "gui/dark/fusion_craft": {
+    "w": 218,
+    "h": 220,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 218, 220]
+    ]
+  },
+  "gui/dark/fusion_slot": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["border:steel", 0, 0, 16, 16]
+    ]
+  },
+  "gui/dark/generator": {
+    "w": 176,
+    "h": 166,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 176, 166]
+    ]
+  },
+  "gui/dark/grinder": {
+    "w": 270,
+    "h": 166,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 270, 166]
+    ]
+  },
+  "gui/dark/reactor": {
+    "w": 248,
+    "h": 222,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 248, 222]
+    ]
+  },
+  "gui/dark/transfuser": {
+    "w": 218,
+    "h": 215,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 218, 215]
+    ]
+  },
+  "gui/dislocator/add_bottom": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["down", 2, 3, 4, 2]
+    ]
+  },
+  "gui/dislocator/add_top": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["up", 2, 3, 4, 2]
+    ]
+  },
+  "gui/dislocator/delete": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["delete", 0, 1, 8, 6]
+    ]
+  },
+  "gui/dislocator/locked": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["locked", 1, 1, 6, 6]
+    ]
+  },
+  "gui/dislocator/slot": {
+    "w": 120,
+    "h": 12,
+    "scale": 2,
+    "parts": [
+      ["bar:purple", 0, 0, 120, 12]
+    ]
+  },
+  "gui/dislocator/slot_selected": {
+    "w": 120,
+    "h": 12,
+    "scale": 2,
+    "parts": [
+      ["bar:orange", 0, 0, 120, 12]
+    ]
+  },
+  "gui/dislocator/unlocked": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["unlock", 0, 0, 8, 7]
+    ]
+  },
+  "gui/dislocator_advanced": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 182, 141],
+      ["well:dark", 3, 4, 14, 134],
+      ["down", 3, 4, 14, 14],
+      ["down", 3, 122, 14, 14],
+      ["well", 112, 4, 66, 40],
+      ["well", 112, 84, 66, 14],
+      ["strip:steel", 182, 0, 11, 98],
+      ["strip:purple", 18, 4, 82, 11],
+      ["strip:purple", 18, 15, 82, 11],
+      ["strip:purple", 18, 26, 82, 11],
+      ["strip:purple", 18, 37, 82, 11],
+      ["strip:purple", 18, 48, 82, 11],
+      ["strip:purple", 18, 59, 82, 11],
+      ["strip:purple", 18, 70, 82, 11],
+      ["strip:purple", 18, 81, 82, 11],
+      ["strip:purple", 18, 92, 82, 11],
+      ["strip:purple", 18, 103, 82, 11],
+      ["strip:purple", 18, 114, 82, 11],
+      ["strip:purple", 18, 125, 82, 11],
+      ["!up:off", 0, 143, 12, 14],
+      ["!up:hot", 0, 158, 12, 14],
+      ["!up:dark", 0, 173, 12, 14],
+      ["!down:off", 13, 143, 12, 14],
+      ["!down:hot", 13, 158, 12, 14],
+      ["!down:dark", 13, 173, 12, 14],
+      ["bar:orange", 0, 188, 80, 10],
+      ["thumbtack:red", 40, 143, 7, 7],
+      ["thumbtack:crimson", 40, 151, 7, 7],
+      ["strip", 26, 143, 13, 12]
+    ]
+  },
+  "gui/effect/glitter_0": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["spark:light", 4, 4, 1, 1]
+    ]
+  },
+  "gui/effect/glitter_1": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["spark:light", 3, 3, 3, 3]
+    ]
+  },
+  "gui/effect/glitter_2": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["spark:light", 3, 3, 3, 3]
+    ]
+  },
+  "gui/effect/glitter_3": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["spark:light", 2, 2, 5, 5]
+    ]
+  },
+  "gui/effect/glitter_4": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["spark:light", 2, 2, 5, 5]
+    ]
+  },
+  "gui/effect/glitter_5": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["spark:light", 1, 1, 7, 7]
+    ]
+  },
+  "gui/effect/glitter_6": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["spark:light", 2, 2, 5, 5]
+    ]
+  },
+  "gui/effect/glitter_7": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["spark:light", 1, 1, 7, 7]
+    ]
+  },
+  "gui/hud": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["meter:dark", 0, 15, 16, 104],
+      ["shield:teal", 0, 0, 16, 15],
+      ["gauge", 16, 0, 11, 98],
+      ["shield:teal", 100, 29, 10, 12]
+    ]
+  },
+  "gui/hud/ryg_bar": {
+    "w": 128,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["spectrum", 0, 0, 128, 16]
+    ]
+  },
+  "gui/hud/shield_icon": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["shield:blue", 1, 0, 12, 14]
+    ]
+  },
+  "gui/hud/undying": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["charm:orange", 1, 1, 14, 15]
+    ]
+  },
+  "gui/jei_fusion_background": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 164, 111]
+    ]
+  },
+  "gui/light/advanced_dislocator": {
+    "w": 240,
+    "h": 177,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 240, 177]
+    ]
+  },
+  "gui/light/celestial_manipulator": {
+    "w": 200,
+    "h": 132,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 200, 132]
+    ]
+  },
+  "gui/light/disenchanter": {
+    "w": 198,
+    "h": 170,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 198, 170]
+    ]
+  },
+  "gui/light/draconium_chest": {
+    "w": 478,
+    "h": 268,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 478, 268]
+    ]
+  },
+  "gui/light/energy_core": {
+    "w": 180,
+    "h": 200,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 180, 200]
+    ]
+  },
+  "gui/light/entity_detector": {
+    "w": 308,
+    "h": 180,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 308, 180]
+    ]
+  },
+  "gui/light/flow_gate": {
+    "w": 176,
+    "h": 166,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 176, 166]
+    ]
+  },
+  "gui/light/fusion_craft": {
+    "w": 218,
+    "h": 220,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 218, 220]
+    ]
+  },
+  "gui/light/fusion_slot": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["border:dark", 0, 0, 16, 16]
+    ]
+  },
+  "gui/light/generator": {
+    "w": 176,
+    "h": 166,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 176, 166]
+    ]
+  },
+  "gui/light/grinder": {
+    "w": 270,
+    "h": 166,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 270, 166]
+    ]
+  },
+  "gui/light/reactor": {
+    "w": 248,
+    "h": 222,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 248, 222]
+    ]
+  },
+  "gui/light/transfuser": {
+    "w": 218,
+    "h": 215,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 218, 215]
+    ]
+  },
+  "gui/misc/es_buttons": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["knob:light", 2, 1, 4, 6],
+      ["knob:light", 10, 1, 4, 6],
+      ["knob:light", 18, 1, 4, 6],
+      ["knob:light", 26, 1, 4, 6],
+      ["knob:light", 2, 9, 4, 6],
+      ["knob:light", 10, 9, 4, 6],
+      ["knob:light", 18, 9, 4, 6],
+      ["knob:light", 26, 9, 4, 6],
+      ["knob:light", 2, 17, 4, 6],
+      ["knob:light", 10, 17, 4, 6],
+      ["knob:light", 18, 17, 4, 6],
+      ["knob:light", 26, 17, 4, 6],
+      ["knob:light", 2, 25, 4, 6],
+      ["knob:light", 10, 25, 4, 6],
+      ["knob:light", 18, 25, 4, 6],
+      ["knob:light", 26, 25, 4, 6]
+    ]
+  },
+  "gui/reactor/core": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["orb", 3, 3, 122, 122]
+    ]
+  },
+  "gui/reactor/fuel_gauge": {
+    "w": 18,
+    "h": 114,
+    "scale": 2,
+    "parts": [
+      ["gauge", 0, 0, 18, 114]
+    ]
+  },
+  "gui/reactor/pointer": {
+    "w": 16,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["right:blue", 0, 0, 8, 7],
+      ["left:blue", 8, 0, 8, 7]
+    ]
+  },
+  "gui/reactor/sat_gauge": {
+    "w": 18,
+    "h": 114,
+    "scale": 2,
+    "parts": [
+      ["gauge", 0, 0, 18, 114]
+    ]
+  },
+  "gui/reactor/shield_gauge": {
+    "w": 18,
+    "h": 114,
+    "scale": 2,
+    "parts": [
+      ["gauge", 0, 0, 18, 114]
+    ]
+  },
+  "gui/reactor/temp_gauge": {
+    "w": 18,
+    "h": 114,
+    "scale": 2,
+    "parts": [
+      ["gauge", 0, 0, 18, 114]
+    ]
+  },
+  "gui/transfuser/balanced_charge": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["well", 0, 2, 4, 6],
+      ["frame", 0, 9, 4, 4],
+      ["well", 7, 2, 4, 6],
+      ["frame", 7, 9, 4, 4],
+      ["well", 14, 2, 4, 6],
+      ["frame", 14, 9, 4, 4],
+      ["bar:red", 0, 13, 18, 3]
+    ]
+  },
+  "gui/transfuser/mode_buffer": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["up+down", 2, 1, 8, 10]
+    ]
+  },
+  "gui/transfuser/mode_charge": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["down:red", 2, 1, 8, 10]
+    ]
+  },
+  "gui/transfuser/mode_disabled": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["up:off", 2, 1, 8, 10]
+    ]
+  },
+  "gui/transfuser/mode_discharge": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["up:blue", 2, 1, 8, 10]
+    ]
+  },
+  "gui/transfuser/sequential_charge": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["well", 0, 2, 4, 6],
+      ["frame", 0, 9, 4, 4],
+      ["well", 7, 2, 4, 6],
+      ["frame", 7, 9, 4, 4],
+      ["well", 14, 2, 4, 6],
+      ["frame", 14, 9, 4, 4],
+      ["pulse:red", 0, 13, 18, 3]
+    ]
+  }
+}

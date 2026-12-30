@@ -1,0 +1,27 @@
+{
+  "gui/container/fish_trap": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 61, 16, 54, 54],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/tackle_box": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 194, 172],
+      ["slots", 7, 7, 72, 72],
+      ["slots", 176, 18, 18, 72],
+      ["slots", 116, 20, 18, 18],
+      ["slots", 7, 89, 162, 54],
+      ["slots", 7, 147, 162, 18],
+      ["bar:steel", 180, 17, 7, 80]
+    ]
+  }
+}

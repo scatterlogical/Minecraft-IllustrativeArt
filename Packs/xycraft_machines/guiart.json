@@ -1,0 +1,90 @@
+{
+  "gui/icons/arrow_full": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["right", 81, 86, 350, 340]
+    ]
+  },
+  "gui/icons/arrow_glow": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["right:hot", 51, 50, 412, 412]
+    ]
+  },
+  "gui/icons/arrow_outline": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["right:outline", 81, 86, 350, 340]
+    ]
+  },
+  "gui/icons/bucket": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["bucket", 7, 0, 114, 128]
+    ]
+  },
+  "gui/icons/buffer_flat": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["dashes", 1, 11, 30, 8]
+    ]
+  },
+  "gui/icons/buffer_flat_single": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["bar", 9, 12, 14, 6]
+    ]
+  },
+  "gui/icons/buffer_parallel_far": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["parallels", 1, 4, 30, 23]
+    ]
+  },
+  "gui/icons/buffer_parallel_near": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["parallels", 8, 9, 16, 14]
+    ]
+  },
+  "gui/icons/buffer_square": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["border", 0, 0, 32, 32]
+    ]
+  },
+  "gui/icons/generic_cube": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["box", 30, 8, 454, 498]
+    ]
+  },
+  "gui/icons/liquid": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["fluid", 82, 21, 348, 470]
+    ]
+  }
+}

@@ -1,0 +1,651 @@
+{
+  "gui/container/clibano_combustion": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 0, 0, 176, 173],
+      ["bar", 4, 12, 168, 2],
+      ["well:blue", 109, 25, 30, 31],
+      ["spark", 83, 34, 22, 7],
+      ["spark:blue", 55, 39, 12, 15],
+      ["spark", 83, 43, 22, 7],
+      ["well:purple", 108, 56, 32, 12],
+      ["spark:blue", 39, 60, 9, 9],
+      ["bar", 4, 78, 168, 2],
+      ["panel:paper", 176, 31, 23, 19],
+      ["well", 180, 35, 15, 11],
+      ["strip:red", 179, 21, 26, 7],
+      ["strip:blue", 199, 5, 10, 2],
+      ["strip:gold", 180, 5, 10, 2],
+      ["strip:blue", 218, 5, 10, 2],
+      ["strip:teal", 199, 8, 10, 5],
+      ["strip:gold", 181, 7, 8, 8],
+      ["strip:blue", 219, 7, 8, 8],
+      ["strip:gold", 180, 5, 10, 2],
+      ["strip:gold", 181, 7, 8, 8],
+      ["strip:blue", 199, 5, 10, 2],
+      ["strip:teal", 200, 7, 8, 8],
+      ["strip:blue", 218, 5, 10, 2],
+      ["strip:blue", 219, 7, 8, 8],
+      ["bar:red", 179, 21, 26, 7],
+      ["slots", 17, 19, 18, 18],
+      ["slots", 43, 19, 36, 18],
+      ["slots", 141, 27, 18, 18],
+      ["slots", 17, 55, 18, 18],
+      ["slots", 52, 55, 18, 18],
+      ["slots", 7, 90, 162, 54],
+      ["slots", 7, 148, 162, 18]
+    ]
+  },
+  "gui/container/creative_inventory/forbidden_arcanus_tabs": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["slate:dark", 0, 0, 28, 32],
+      ["slate:dark", 28, 0, 28, 32],
+      ["slate:dark", 56, 0, 28, 32],
+      ["slate:dark", 84, 0, 28, 32],
+      ["slate:dark", 112, 0, 28, 32],
+      ["slate:dark", 140, 0, 28, 32],
+      ["slate:dark", 168, 0, 28, 32],
+      ["slate:dark", 0, 32, 28, 32],
+      ["slate:dark", 28, 32, 28, 32],
+      ["slate:dark", 56, 32, 28, 32],
+      ["slate:dark", 84, 32, 28, 32],
+      ["slate:dark", 112, 32, 28, 32],
+      ["slate:dark", 140, 32, 28, 32],
+      ["slate:dark", 168, 32, 28, 32],
+      ["slate:dark", 0, 64, 28, 32],
+      ["slate:dark", 28, 64, 28, 32],
+      ["slate:dark", 56, 64, 28, 32],
+      ["slate:dark", 84, 64, 28, 32],
+      ["slate:dark", 112, 64, 28, 32],
+      ["slate:dark", 140, 64, 28, 32],
+      ["slate:dark", 168, 64, 28, 32],
+      ["slate:dark", 0, 96, 28, 32],
+      ["slate:dark", 28, 96, 28, 32],
+      ["slate:dark", 56, 96, 28, 32],
+      ["slate:dark", 84, 96, 28, 32],
+      ["slate:dark", 112, 96, 28, 32],
+      ["slate:dark", 140, 96, 28, 32],
+      ["slate:dark", 168, 96, 28, 32],
+      ["!cross:red", 196, 0, 28, 32],
+      ["!check:blue", 196, 32, 28, 32],
+      ["!cross:red", 196, 64, 28, 32],
+      ["!check:blue", 196, 96, 28, 32],
+      ["list", 232, 0, 12, 16],
+      ["frame", 244, 0, 12, 16]
+    ]
+  },
+  "gui/container/creative_inventory/tab_forbidden_arcanus": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:blue", 0, 0, 195, 136],
+      ["slots", 8, 17, 162, 90],
+      ["slots", 8, 111, 162, 18]
+    ]
+  },
+  "gui/container/dark_beacon": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 230, 219],
+      ["panel:paper", 0, 219, 88, 22],
+      ["bar", 21, 223, 2, 14],
+      ["well", 43, 223, 41, 14],
+      ["strip:green", 98, 226, 7, 3],
+      ["spark:green", 91, 224, 14, 12],
+      ["slots", 135, 109, 18, 18],
+      ["slots", 35, 136, 162, 54],
+      ["slots", 35, 194, 162, 18]
+    ]
+  },
+  "gui/container/hephaestus_forge": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:blue", 0, 61, 236, 104],
+      ["panel:gold", 0, 165, 200, 41],
+      ["screen", 4, 184, 192, 18],
+      ["panel:paper", 0, 0, 176, 61],
+      ["well", 4, 12, 168, 45],
+      ["meter:purple", 10, 19, 8, 38],
+      ["meter:purple", 22, 19, 8, 38],
+      ["meter:purple", 146, 19, 8, 38],
+      ["meter:purple", 158, 19, 8, 38],
+      ["bar", 34, 40, 20, 2],
+      ["bar", 122, 40, 20, 2],
+      ["well:blue", 34, 44, 20, 13],
+      ["well:blue", 122, 44, 20, 13],
+      ["panel:pink", 176, 40, 40, 20],
+      ["strip:purple", 200, 0, 12, 39],
+      ["bar:blue", 206, 4, 2, 31],
+      ["strip:blue", 177, 3, 4, 32],
+      ["strip:red", 183, 3, 4, 32],
+      ["strip:red", 189, 3, 4, 32],
+      ["strip:lime", 195, 3, 4, 32],
+      ["bar:blue", 177, 3, 4, 32],
+      ["bar:red", 183, 3, 4, 32],
+      ["bar:red", 189, 3, 4, 32],
+      ["bar:lime", 195, 3, 4, 32],
+      ["slots", 35, 23, 18, 18],
+      ["slots", 123, 23, 18, 18],
+      ["slots", 177, 41, 18, 18],
+      ["slots", 35, 45, 18, 18],
+      ["slots", 123, 45, 18, 18],
+      ["slots", 183, 69, 18, 36],
+      ["slots", 211, 69, 18, 36],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/stats_potion_efect": {
+    "w": 144,
+    "h": 54,
+    "scale": 2,
+    "parts": [
+      ["person", 0, 0, 18, 18],
+      ["eye:red", 18, 0, 18, 18]
+    ]
+  },
+  "gui/flight_timer_overlay": {
+    "w": 64,
+    "h": 32,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 57, 25]
+    ]
+  },
+  "gui/forbiddenmicon": {
+    "w": 512,
+    "h": 256,
+    "scale": 1,
+    "parts": [
+      ["book", 2, 2, 264, 182],
+      ["strip:steel", 273, 8, 115, 17],
+      ["border", 275, 29, 112, 64],
+      ["border", 276, 97, 110, 68],
+      ["border", 394, 8, 109, 132],
+      ["strip:steel", 492, 13, 10, 120],
+      ["up", 492, 8, 10, 10],
+      ["down", 492, 129, 10, 10],
+      ["slots", 221, 196, 54, 54],
+      ["well:dark", 154, 237, 62, 12],
+      ["well", 330, 206, 18, 18],
+      ["well", 330, 224, 18, 18],
+      ["fire", 329, 242, 12, 12],
+      ["fire:blue", 341, 242, 12, 12],
+      ["arrow", 347, 216, 16, 10],
+      ["arrow", 281, 216, 16, 10],
+      ["gear", 294, 210, 26, 26],
+      ["gear", 366, 210, 26, 26],
+      ["gear", 475, 210, 26, 26],
+      ["well", 423, 194, 18, 18],
+      ["well", 402, 205, 18, 18],
+      ["well", 443, 205, 18, 18],
+      ["well", 402, 225, 18, 18],
+      ["well", 443, 225, 18, 18],
+      ["well", 423, 235, 18, 18],
+      ["cross", 422, 214, 20, 20],
+      ["arrow", 272, 168, 18, 17],
+      ["gear", 290, 168, 18, 17],
+      ["box", 308, 168, 18, 17],
+      ["box", 326, 168, 18, 17],
+      ["box", 344, 168, 18, 17],
+      ["box", 362, 168, 18, 17],
+      ["arrow", 380, 168, 18, 17],
+      ["box:gold", 400, 145, 16, 16],
+      ["box", 416, 145, 16, 16],
+      ["box:steel", 432, 145, 16, 16],
+      ["box:gold", 400, 161, 16, 16],
+      ["box", 416, 161, 16, 16],
+      ["box:steel", 432, 161, 16, 16],
+      ["slate:gold", 52, 188, 16, 14],
+      ["right", 68, 188, 16, 14],
+      ["slate:gold", 84, 188, 16, 14],
+      ["slate:gold", 104, 188, 16, 14],
+      ["right", 120, 188, 16, 14],
+      ["slate:gold", 136, 188, 16, 14],
+      ["slate:gold", 52, 204, 17, 14],
+      ["right", 69, 204, 17, 14],
+      ["slate:gold", 86, 204, 17, 14],
+      ["slate:red", 103, 204, 17, 14],
+      ["right", 120, 204, 17, 14],
+      ["slate:red", 137, 204, 17, 14],
+      ["slate:gold", 52, 220, 17, 14],
+      ["right", 69, 220, 17, 14],
+      ["slate:gold", 86, 220, 17, 14],
+      ["slate:red", 103, 220, 17, 14],
+      ["right", 120, 220, 17, 14],
+      ["slate:red", 137, 220, 17, 14],
+      ["left", 157, 187, 14, 14],
+      ["right", 171, 187, 14, 14],
+      ["gem:blue", 185, 187, 14, 14],
+      ["gem:red", 199, 187, 14, 14],
+      ["left", 157, 203, 14, 14],
+      ["right", 171, 203, 14, 14],
+      ["gem:blue", 185, 203, 14, 14],
+      ["gem:red", 199, 203, 14, 14],
+      ["revert", 56, 237, 25, 14],
+      ["reset", 81, 237, 25, 14],
+      ["revert", 106, 237, 25, 14],
+      ["reset", 131, 237, 25, 14],
+      ["cross", 157, 220, 12, 12],
+      ["cross", 169, 220, 12, 12],
+      ["up", 467, 153, 9, 10],
+      ["down", 478, 153, 9, 10],
+      ["down", 490, 153, 9, 10],
+      ["hatch:purple", 8, 187, 40, 64]
+    ]
+  },
+  "gui/hud": {
+    "w": 256,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["orb:brown", 0, 0, 18, 18],
+      ["orb:light", 1, 19, 14, 12],
+      ["orb:blue", 1, 35, 14, 12],
+      ["bar:dark", 18, 9, 80, 9],
+      ["strip:blue", 21, 19, 75, 7],
+      ["moonrise", 19, 0, 9, 9],
+      ["moonset", 28, 0, 9, 9],
+      ["!question", 37, 0, 9, 9],
+      ["bar:dark", 0, 54, 11, 55],
+      ["meter:blue", 13, 57, 7, 49],
+      ["bar:dark", 22, 54, 11, 28],
+      ["meter:blue", 35, 57, 7, 22],
+      ["heart:light", 99, 0, 9, 9],
+      ["heart:white", 108, 0, 9, 9],
+      ["heart:blue", 117, 0, 9, 9],
+      ["heart:red", 126, 0, 9, 9],
+      ["heart:pink", 135, 0, 9, 9],
+      ["heart:dark", 144, 0, 9, 9],
+      ["heart:dark", 153, 0, 9, 9],
+      ["heart:red", 162, 0, 9, 9],
+      ["heart:lime", 171, 0, 9, 9],
+      ["heart:green", 180, 0, 9, 9],
+      ["heart:gold", 189, 0, 9, 9],
+      ["heart:red", 198, 0, 9, 9],
+      ["heart:dark", 207, 0, 9, 9],
+      ["heart:dark", 216, 0, 9, 9],
+      ["heart:red", 225, 0, 9, 9],
+      ["heart:red", 234, 0, 9, 9],
+      ["heart:blue", 99, 9, 9, 9],
+      ["heart:steel", 108, 9, 9, 9],
+      ["heart:blue", 117, 9, 9, 9],
+      ["heart:red", 126, 9, 9, 9],
+      ["heart:dark", 135, 9, 9, 9],
+      ["heart:purple", 144, 9, 9, 9],
+      ["heart:dark", 153, 9, 9, 9],
+      ["heart:gold", 162, 9, 9, 9],
+      ["heart:gold", 171, 9, 9, 9],
+      ["heart:orange", 180, 9, 9, 9],
+      ["heart:dark", 189, 9, 9, 9],
+      ["heart:blue", 198, 9, 9, 9],
+      ["heart:light", 207, 9, 9, 9],
+      ["heart:light", 216, 9, 9, 9],
+      ["heart:red", 225, 9, 9, 9],
+      ["heart:red", 234, 9, 9, 9],
+      ["heart:blue", 99, 18, 9, 9],
+      ["heart:blue", 108, 18, 9, 9],
+      ["heart:red", 117, 18, 9, 9],
+      ["heart:red", 126, 18, 9, 9],
+      ["shield:blue", 207, 54, 9, 9],
+      ["shield:gold", 216, 54, 9, 9],
+      ["shield:dark", 225, 54, 9, 9],
+      ["shield:red", 234, 54, 9, 9]
+    ]
+  },
+  "gui/jei/clibano_combustion": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 148, 98],
+      ["well", 89, 29, 32, 40],
+      ["spark", 48, 43, 12, 15],
+      ["well", 74, 43, 13, 11],
+      ["panel:paper", 223, 0, 20, 19],
+      ["strip:red", 151, 21, 26, 7],
+      ["strip:paper", 148, 31, 14, 14],
+      ["well", 152, 35, 6, 6],
+      ["strip:gold", 152, 5, 10, 2],
+      ["strip:blue", 171, 5, 10, 2],
+      ["strip:blue", 190, 5, 10, 2],
+      ["strip:gold", 153, 7, 8, 8],
+      ["strip:teal", 172, 7, 8, 8],
+      ["strip:blue", 191, 7, 8, 8],
+      ["strip:gold", 152, 5, 10, 2],
+      ["strip:gold", 153, 7, 8, 8],
+      ["strip:blue", 171, 5, 10, 2],
+      ["strip:teal", 172, 7, 8, 8],
+      ["strip:blue", 190, 5, 10, 2],
+      ["strip:blue", 191, 7, 8, 8],
+      ["bar:red", 151, 21, 26, 7],
+      ["slots", 224, 0, 18, 18],
+      ["slots", 11, 23, 18, 18],
+      ["slots", 36, 23, 36, 18],
+      ["slots", 120, 31, 18, 18],
+      ["slots", 11, 59, 18, 18],
+      ["slots", 45, 59, 18, 18]
+    ]
+  },
+  "gui/jei/hephaestus_forge/essences": {
+    "w": 64,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["orb:blue", 0, 0, 13, 13],
+      ["disc:red", 13, 0, 13, 13],
+      ["heart:red", 26, 0, 13, 13],
+      ["orb:green", 39, 0, 13, 13]
+    ]
+  },
+  "gui/jei/hephaestus_forge/forge_upgrading": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 148, 103],
+      ["well", 104, 31, 40, 26],
+      ["well", 60, 32, 22, 22],
+      ["well", 27, 38, 12, 11],
+      ["slots", 62, 12, 18, 18],
+      ["slots", 43, 15, 18, 18],
+      ["slots", 81, 15, 18, 18],
+      ["slots", 6, 34, 18, 18],
+      ["slots", 40, 34, 18, 18],
+      ["slots", 84, 34, 18, 18],
+      ["slots", 43, 53, 18, 18],
+      ["slots", 81, 53, 18, 18],
+      ["slots", 62, 56, 18, 18]
+    ]
+  },
+  "gui/jei/hephaestus_forge/smithing": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 148, 108],
+      ["well", 60, 32, 22, 22],
+      ["well", 106, 36, 12, 15],
+      ["slots", 9, 11, 18, 18],
+      ["slots", 62, 12, 18, 18],
+      ["slots", 43, 15, 18, 18],
+      ["slots", 81, 15, 18, 18],
+      ["slots", 9, 32, 18, 18],
+      ["slots", 40, 34, 18, 18],
+      ["slots", 84, 34, 18, 18],
+      ["slots", 121, 34, 18, 18],
+      ["slots", 9, 53, 18, 18],
+      ["slots", 43, 53, 18, 18],
+      ["slots", 81, 53, 18, 18],
+      ["slots", 62, 56, 18, 18],
+      ["slots", 9, 74, 18, 18],
+      ["slots", 121, 84, 18, 18]
+    ]
+  },
+  "gui/obsidian_skull_overlay": {
+    "w": 64,
+    "h": 32,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 57, 25]
+    ]
+  },
+  "gui/research/background": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["sky", 0, 0, 512, 512]
+    ]
+  },
+  "gui/research/background_stars": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["stars", 10, 4, 492, 501]
+    ]
+  },
+  "gui/research/background_stellar_dust_0": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["mist", 138, 149, 372, 361]
+    ]
+  },
+  "gui/research/background_stellar_dust_1": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["mist:blue", 96, 34, 321, 180]
+    ]
+  },
+  "gui/research/confirm_background": {
+    "w": 80,
+    "h": 34,
+    "scale": 2,
+    "parts": [
+      ["!check+cross", 0, 0, 80, 34]
+    ]
+  },
+  "gui/research/frame/bottom": {
+    "w": 42,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["woodedge", 0, 2, 42, 20]
+    ]
+  },
+  "gui/research/frame/bottom_left_corner": {
+    "w": 22,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["woodedge", 0, 0, 22, 22]
+    ]
+  },
+  "gui/research/frame/bottom_right_corner": {
+    "w": 22,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["woodedge", 0, 0, 22, 22]
+    ]
+  },
+  "gui/research/frame/left": {
+    "w": 22,
+    "h": 28,
+    "scale": 4,
+    "parts": [
+      ["woodedge", 0, 0, 20, 28]
+    ]
+  },
+  "gui/research/frame/right": {
+    "w": 22,
+    "h": 28,
+    "scale": 4,
+    "parts": [
+      ["woodedge", 2, 0, 20, 28]
+    ]
+  },
+  "gui/research/frame/top": {
+    "w": 42,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["woodedge", 0, 0, 42, 20]
+    ]
+  },
+  "gui/research/frame/top_center": {
+    "w": 50,
+    "h": 22,
+    "scale": 2,
+    "parts": [
+      ["woodedge", 0, 0, 50, 16]
+    ]
+  },
+  "gui/research/frame/top_left_corner": {
+    "w": 22,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["woodedge", 0, 0, 22, 22]
+    ]
+  },
+  "gui/research/frame/top_right_corner": {
+    "w": 22,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["woodedge", 0, 0, 22, 22]
+    ]
+  },
+  "gui/research/icon/documentation": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["edit+file", 1, 0, 15, 15]
+    ]
+  },
+  "gui/research/icon/feather": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["feather", 3, 2, 12, 12]
+    ]
+  },
+  "gui/research/icon/magic_wand": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["cosmetic", 1, 0, 14, 15]
+    ]
+  },
+  "gui/research/icon/research": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["find", 1, 1, 14, 14]
+    ]
+  },
+  "gui/research/icon/spell_seal": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["orb:blue", 1, 1, 14, 14]
+    ]
+  },
+  "gui/sprites/research/info_box": {
+    "w": 120,
+    "h": 20,
+    "scale": 2,
+    "parts": [
+      ["strip:dark", 0, 0, 120, 20]
+    ]
+  },
+  "gui/sprites/research/purple_tab": {
+    "w": 35,
+    "h": 27,
+    "scale": 4,
+    "parts": [
+      ["tab:purple", 0, 2, 29, 24]
+    ]
+  },
+  "gui/sprites/research/purple_tab_selected": {
+    "w": 35,
+    "h": 27,
+    "scale": 4,
+    "parts": [
+      ["tab:violet", 0, 2, 35, 24]
+    ]
+  },
+  "gui/sprites/research/red_tab": {
+    "w": 35,
+    "h": 27,
+    "scale": 4,
+    "parts": [
+      ["tab:red", 0, 2, 29, 24]
+    ]
+  },
+  "gui/sprites/research/red_tab_selected": {
+    "w": 35,
+    "h": 27,
+    "scale": 4,
+    "parts": [
+      ["tab:crimson", 0, 2, 35, 24]
+    ]
+  },
+  "gui/sprites/research/title_box": {
+    "w": 120,
+    "h": 20,
+    "scale": 2,
+    "parts": [
+      ["strip:brown", 0, 0, 120, 20]
+    ]
+  },
+  "gui/tooltip/aquatic": {
+    "w": 128,
+    "h": 32,
+    "scale": 2,
+    "parts": [
+      ["crest:blue", 3, 0, 108, 32]
+    ]
+  },
+  "gui/tooltip/demolishing": {
+    "w": 128,
+    "h": 32,
+    "scale": 2,
+    "parts": [
+      ["crest:orange", 3, 0, 108, 32]
+    ]
+  },
+  "gui/tooltip/eternal": {
+    "w": 128,
+    "h": 32,
+    "scale": 2,
+    "parts": [
+      ["crest:teal", 3, 0, 108, 32]
+    ]
+  },
+  "gui/tooltip/fiery": {
+    "w": 128,
+    "h": 32,
+    "scale": 2,
+    "parts": [
+      ["crest:red", 3, 0, 108, 32]
+    ]
+  },
+  "gui/tooltip/magnetized": {
+    "w": 128,
+    "h": 32,
+    "scale": 2,
+    "parts": [
+      ["crest:teal", 3, 0, 108, 32]
+    ]
+  },
+  "gui/tooltip/soulbound": {
+    "w": 128,
+    "h": 32,
+    "scale": 2,
+    "parts": [
+      ["crest:blue", 3, 0, 108, 32]
+    ]
+  }
+}

@@ -2,7 +2,5 @@
   "namespace": "smartmovingreborn",
   "version": "1.0.3+1.21.1",
   "native": {},
-  "review": {
-    "gui/icons": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

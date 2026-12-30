@@ -12,10 +12,6 @@
     "block/shieldstripes/shield1": "Check aspect and frame timing",
     "block/shieldstripes/shield2": "Check aspect and frame timing",
     "block/shieldstripes/shield3": "Check aspect and frame timing",
-    "gui/composer": "Check interface layout and sprite bounds",
-    "gui/projector": "Check interface layout and sprite bounds",
-    "gui/scanner": "Check interface layout and sprite bounds",
-    "gui/sidegui_projector": "Check interface layout and sprite bounds",
     "block/effects/black": "Needs dedicated drawing or model verification"
   }
 }

@@ -1,0 +1,48 @@
+{
+  "gui/framing_saw_encoder": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 256, 233],
+      ["well", 131, 5, 120, 14],
+      ["well:orange", 47, 21, 146, 110],
+      ["meter", 194, 21, 14, 110],
+      ["well", 218, 26, 26, 26],
+      ["strip:orange", 0, 233, 78, 15],
+      ["well", 17, 237, 57, 7],
+      ["strip:paper", 0, 248, 54, 3],
+      ["slots", 19, 27, 18, 18],
+      ["slots", 19, 63, 18, 54],
+      ["slots", 222, 72, 18, 18],
+      ["slots", 222, 108, 18, 18],
+      ["slots", 47, 150, 162, 54],
+      ["slots", 47, 208, 162, 18],
+      ["slots", 0, 233, 54, 18]
+    ]
+  },
+  "gui/sprites/button_encode": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!down", 0, 0, 14, 14]
+    ]
+  },
+  "gui/sprites/button_encode_disabled": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!down:off", 0, 0, 14, 14]
+    ]
+  },
+  "gui/sprites/button_encode_focused": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["!down:hot", 0, 0, 14, 14]
+    ]
+  }
+}

@@ -1,30 +1,17 @@
 {
   "namespace": "tempad",
   "version": "3.0.4",
-  "native": {},
+  "native": {
+    "gui/sprites/guide/images/tva": "identity_mark",
+    "gui/sprites/screen/new_location": "transparent_placeholder"
+  },
   "review": {
     "block/metronome_side": "Check aspect and frame timing",
-    "gui/sprites/guide/images/tva": "Needs dedicated drawing or model verification",
-    "gui/sprites/icons/alphabetical": "Needs dedicated drawing or model verification",
-    "gui/sprites/marker/death": "Needs dedicated drawing or model verification",
-    "gui/sprites/misc/bar": "Needs dedicated drawing or model verification",
-    "gui/sprites/power/background": "Needs dedicated drawing or model verification",
-    "gui/sprites/power/overlay": "Needs dedicated drawing or model verification",
-    "gui/sprites/power/overlay_vertical": "Needs dedicated drawing or model verification",
-    "gui/sprites/screen/metronome": "Needs dedicated drawing or model verification",
-    "gui/sprites/screen/spatial_anchor": "Needs dedicated drawing or model verification",
-    "gui/sprites/screen/tempad": "Needs dedicated drawing or model verification",
-    "gui/sprites/screen/wallet": "Needs dedicated drawing or model verification",
-    "gui/sprites/screen/wallet_slot": "Needs dedicated drawing or model verification",
     "item/chronometer": "Check aspect and frame timing",
     "item/chronon_generator": "Check aspect and frame timing",
     "item/creative_chronometer": "Check aspect and frame timing",
     "item/screening_device_enabled": "Check aspect and frame timing",
     "item/tempad/screen_on": "Needs dedicated drawing or model verification",
-    "widget/energy_bar_full": "Needs dedicated drawing or model verification",
-    "gui/sprites/screen/new_location": "Check original screen layout",
-    "gui/sprites/screen/teleport": "Check original screen layout",
-    "gui/sprites/screen/timeline": "Check original screen layout",
-    "gui/sprites/screen/tp_to": "Check original screen layout"
+    "widget/energy_bar_full": "Needs dedicated drawing or model verification"
   }
 }

@@ -1,0 +1,90 @@
+{
+  "gui/sprites/hud/heart/bleeding_full": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["heart:red", 1, 1, 7, 7]
+    ]
+  },
+  "gui/sprites/hud/heart/bleeding_full_blinking": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["heart:blink", 1, 1, 7, 7]
+    ]
+  },
+  "gui/sprites/hud/heart/bleeding_half": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["heart:red", 1, 1, 7, 7]
+    ]
+  },
+  "gui/sprites/hud/heart/bleeding_half_blinking": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["heart:blink", 1, 1, 7, 7]
+    ]
+  },
+  "gui/sprites/hud/heart/bleeding_hardcore_full": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["heart:red", 1, 1, 7, 7]
+    ]
+  },
+  "gui/sprites/hud/heart/bleeding_hardcore_full_blinking": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["heart:blink", 1, 1, 7, 7]
+    ]
+  },
+  "gui/sprites/hud/heart/bleeding_hardcore_half": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["heart:red", 1, 1, 7, 7]
+    ]
+  },
+  "gui/sprites/hud/heart/bleeding_hardcore_half_blinking": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["heart:blink", 1, 1, 7, 7]
+    ]
+  },
+  "gui/sprites/hud/item_progress_bar_background": {
+    "w": 182,
+    "h": 5,
+    "scale": 2,
+    "parts": [
+      ["bar:dark", 0, 0, 182, 5]
+    ]
+  },
+  "gui/sprites/hud/item_progress_bar_charged": {
+    "w": 182,
+    "h": 5,
+    "scale": 2,
+    "parts": [
+      ["bar:gold", 0, 0, 182, 5]
+    ]
+  },
+  "gui/sprites/hud/item_progress_bar_progress": {
+    "w": 182,
+    "h": 5,
+    "scale": 2,
+    "parts": [
+      ["bar:green", 0, 0, 182, 5]
+    ]
+  }
+}

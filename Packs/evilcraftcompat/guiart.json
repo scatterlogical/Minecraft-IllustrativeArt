@@ -1,0 +1,70 @@
+{
+  "gui/blood_infuser_gui_jei": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 0, 0, 139, 70],
+      ["well:red", 4, 4, 131, 62],
+      ["panel:red", 146, 0, 24, 17],
+      ["bar:red", 150, 9, 11, 4],
+      ["slots", 41, 7, 18, 18],
+      ["slots", 41, 27, 18, 18],
+      ["slots", 95, 27, 18, 18]
+    ]
+  },
+  "gui/environmental_accumulator_gui_jei": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 99, 54],
+      ["well:orange", 34, 25, 29, 25],
+      ["slots", 1, 7, 18, 18],
+      ["slots", 75, 7, 18, 18],
+      ["slots", 1, 27, 18, 18],
+      ["slots", 75, 27, 18, 18]
+    ]
+  },
+  "gui/sanguinary_environmental_accumulator_gui_jei": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 0, 0, 139, 70],
+      ["well:red", 4, 4, 131, 62],
+      ["panel:red", 146, 0, 24, 17],
+      ["bar:red", 150, 9, 11, 4],
+      ["slots", 41, 7, 18, 18],
+      ["slots", 95, 7, 18, 18],
+      ["slots", 41, 27, 18, 18],
+      ["slots", 95, 27, 18, 18]
+    ]
+  },
+  "gui/spirit_furnace_gui_jei": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 0, 0, 139, 70],
+      ["well:red", 4, 4, 131, 62],
+      ["panel:red", 146, 0, 24, 17],
+      ["bar:red", 150, 9, 11, 4],
+      ["slots", 41, 27, 18, 18],
+      ["slots", 95, 27, 18, 18]
+    ]
+  },
+  "gui/spirit_reanimator_gui_jei": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 0, 0, 139, 70],
+      ["well:red", 4, 4, 131, 62],
+      ["stud:red", 146, 0, 10, 24],
+      ["slots", 49, 16, 18, 18],
+      ["slots", 87, 16, 18, 18],
+      ["slots", 68, 46, 18, 18]
+    ]
+  }
+}

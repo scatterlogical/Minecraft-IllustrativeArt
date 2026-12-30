@@ -1,10 +1,10 @@
 namespace,version,path,treatment,note
-ae2importexportcard,1.21.1-1.9.1,gui/block_picker_amount,review,Check GUI sheet offsets and states
-ae2importexportcard,1.21.1-1.9.1,gui/block_picker_card,review,Check GUI sheet offsets and states
+ae2importexportcard,1.21.1-1.9.1,gui/block_picker_amount,illustrated,
+ae2importexportcard,1.21.1-1.9.1,gui/block_picker_card,illustrated,
 ae2importexportcard,1.21.1-1.9.1,gui/checkmark,illustrated,
-ae2importexportcard,1.21.1-1.9.1,gui/curios/inventory,review,Check GUI sheet offsets and states
-ae2importexportcard,1.21.1-1.9.1,gui/export_card,review,Check GUI sheet offsets and states
-ae2importexportcard,1.21.1-1.9.1,gui/import_card,review,Check GUI sheet offsets and states
+ae2importexportcard,1.21.1-1.9.1,gui/curios/inventory,illustrated,
+ae2importexportcard,1.21.1-1.9.1,gui/export_card,illustrated,
+ae2importexportcard,1.21.1-1.9.1,gui/import_card,illustrated,
 ae2importexportcard,1.21.1-1.9.1,gui/mass_select,illustrated,
 ae2importexportcard,1.21.1-1.9.1,gui/upgrade_0,illustrated,
 ae2importexportcard,1.21.1-1.9.1,gui/upgrade_1,illustrated,
@@ -48,8 +48,8 @@ cabletiers,1.21.1-0.6.15,block/interface/mega_active,illustrated,
 cabletiers,1.21.1-0.6.15,block/interface/mega_inactive,illustrated,
 cabletiers,1.21.1-0.6.15,block/interface/ultra_active,illustrated,
 cabletiers,1.21.1-0.6.15,block/interface/ultra_inactive,illustrated,
-cabletiers,1.21.1-0.6.15,gui/elite_interface,review,Check GUI sheet offsets and states
-cabletiers,1.21.1-0.6.15,gui/sided_input,review,Check GUI sheet offsets and states
+cabletiers,1.21.1-0.6.15,gui/elite_interface,illustrated,
+cabletiers,1.21.1-0.6.15,gui/sided_input,illustrated,
 cabletiers,1.21.1-0.6.15,gui/sprites/widget/side_button/dont_import,illustrated,
 cabletiers,1.21.1-0.6.15,gui/sprites/widget/side_button/import_everything,illustrated,
 cabletiers,1.21.1-0.6.15,gui/sprites/widget/side_button/import_pattern_outputs,illustrated,
@@ -58,7 +58,7 @@ cabletiers,1.21.1-0.6.15,gui/sprites/widget/side_button/import_requested_resourc
 cabletiers,1.21.1-0.6.15,gui/sprites/widget/sided_input,illustrated,
 cabletiers,1.21.1-0.6.15,gui/sprites/widget/sided_input_disabled,illustrated,
 cabletiers,1.21.1-0.6.15,gui/sprites/widget/sided_input_focused,illustrated,
-cabletiers,1.21.1-0.6.15,gui/ultra_mega_creative_interface,review,Check GUI sheet offsets and states
+cabletiers,1.21.1-0.6.15,gui/ultra_mega_creative_interface,illustrated,
 extrastorage,5.1.0,block/storage/1048576b_fluid_storage_block,illustrated,
 extrastorage,5.1.0,block/storage/16384b_fluid_storage_block,illustrated,
 extrastorage,5.1.0,block/storage/262144b_fluid_storage_block,illustrated,
@@ -76,8 +76,8 @@ hostilenetworks,6.5.1,block/data_center_io_port_inputs,illustrated,
 hostilenetworks,6.5.1,block/data_center_io_port_models,illustrated,
 hostilenetworks,6.5.1,block/data_center_io_port_outputs,illustrated,
 hostilenetworks,6.5.1,block/data_center_north,illustrated,
-hostilenetworks,6.5.1,gui/data_center,review,Check GUI sheet offsets and states
-hostilenetworks,6.5.1,gui/sprites/dl_hud_bg,review,Check GUI sheet offsets and states
+hostilenetworks,6.5.1,gui/data_center,illustrated,
+hostilenetworks,6.5.1,gui/sprites/dl_hud_bg,illustrated,
 hostilenetworks,6.5.1,gui/sprites/widget/fab_left,illustrated,
 hostilenetworks,6.5.1,gui/sprites/widget/fab_left_hovered,illustrated,
 hostilenetworks,6.5.1,gui/sprites/widget/fab_right,illustrated,
@@ -97,10 +97,10 @@ integratedcrafting,1.8.0,aspect/write/recipe/craft,illustrated,
 integratedcrafting,1.8.0,gui/infobook/setup_craftingtable,native,Preserve branding or documentation
 integratedcrafting,1.8.0,gui/infobook/setup_furnace,native,Preserve branding or documentation
 integratedcrafting,1.8.0,gui/infobook/tutorial_autocrafting_trigger,native,Preserve branding or documentation
-integratedcrafting,1.8.0,gui/part_interface_crafting,review,Check GUI sheet offsets and states
-integratedcrafting,1.8.0,gui/part_interface_crafting_attuned_recipes,review,Check GUI sheet offsets and states
-integratedcrafting,1.8.0,gui/part_interface_crafting_enumerated,review,Check GUI sheet offsets and states
-integratedcrafting,1.8.0,gui/part_interface_settings,review,Check GUI sheet offsets and states
+integratedcrafting,1.8.0,gui/part_interface_crafting,illustrated,
+integratedcrafting,1.8.0,gui/part_interface_crafting_attuned_recipes,illustrated,
+integratedcrafting,1.8.0,gui/part_interface_crafting_enumerated,illustrated,
+integratedcrafting,1.8.0,gui/part_interface_settings,illustrated,
 integratedcrafting,1.8.0,part/crafting_writer_back,illustrated,
 integratedcrafting,1.8.0,part/crafting_writer_front_active,illustrated,
 integratedcrafting,1.8.0,part/crafting_writer_front_error,illustrated,
@@ -113,22 +113,22 @@ integratedscripting,1.0.27,block/mendesite,illustrated,
 integratedscripting,1.0.27,block/scripting_drive_side,illustrated,
 integratedscripting,1.0.27,block/scripting_drive_top,illustrated,
 integratedscripting,1.0.27,customoverlay/script,illustrated,
-integratedscripting,1.0.27,gui/dialog,review,Check GUI sheet offsets and states
-integratedscripting,1.0.27,gui/icons,review,Check GUI sheet offsets and states
+integratedscripting,1.0.27,gui/dialog,illustrated,
+integratedscripting,1.0.27,gui/icons,illustrated,
 integratedscripting,1.0.27,gui/infobook/scriptingnetwork,native,Preserve branding or documentation
-integratedscripting,1.0.27,gui/scripting_drive,review,Check GUI sheet offsets and states
-integratedscripting,1.0.27,gui/scripting_terminal,review,Check GUI sheet offsets and states
+integratedscripting,1.0.27,gui/scripting_drive,illustrated,
+integratedscripting,1.0.27,gui/scripting_terminal,illustrated,
 integratedscripting,1.0.27,item/scripting_disk,illustrated,
 integratedscripting,1.0.27,part/terminal_back,illustrated,
 integratedscripting,1.0.27,part/terminal_scripting,illustrated,
 integratedterminals,1.11.1,block/chorus_glass,illustrated,
 integratedterminals,1.11.1,block/menril_glass,illustrated,
-integratedterminals,1.11.1,gui/crafting_option_amount,review,Check GUI sheet offsets and states
-integratedterminals,1.11.1,gui/crafting_plan,review,Check GUI sheet offsets and states
-integratedterminals,1.11.1,gui/crafting_plan_flat,review,Check GUI sheet offsets and states
-integratedterminals,1.11.1,gui/icons,review,Check GUI sheet offsets and states
-integratedterminals,1.11.1,gui/part_terminal_storage,review,Check GUI sheet offsets and states
-integratedterminals,1.11.1,gui/sprites/toast/crafting_job,review,Check GUI sheet offsets and states
+integratedterminals,1.11.1,gui/crafting_option_amount,illustrated,
+integratedterminals,1.11.1,gui/crafting_plan,illustrated,
+integratedterminals,1.11.1,gui/crafting_plan_flat,illustrated,
+integratedterminals,1.11.1,gui/icons,illustrated,
+integratedterminals,1.11.1,gui/part_terminal_storage,illustrated,
+integratedterminals,1.11.1,gui/sprites/toast/crafting_job,illustrated,
 integratedterminals,1.11.1,item/terminal_storage_portable,illustrated,
 integratedterminals,1.11.1,part/terminal_back,illustrated,
 integratedterminals,1.11.1,part/terminal_crafting_job,illustrated,
@@ -153,10 +153,10 @@ interdimensionalwirelesstransmitter,1.21.1-0.1.5,block/interdimensional_wireless
 interdimensionalwirelesstransmitter,1.21.1-0.1.5,block/interdimensional_wireless_transmitter/cutouts/yellow,illustrated,
 merequester,1.21.1-1.5.0,block/requester,illustrated,
 merequester,1.21.1-1.5.0,block/requester_active,illustrated,
-merequester,1.21.1-1.5.0,gui/requester,review,Check GUI sheet offsets and states
-merequester,1.21.1-1.5.0,gui/requester_terminal,review,Check GUI sheet offsets and states
-merequester,1.21.1-1.5.0,gui/state_box,review,Check GUI sheet offsets and states
-merequester,1.21.1-1.5.0,gui/submit_button,review,Check GUI sheet offsets and states
+merequester,1.21.1-1.5.0,gui/requester,illustrated,
+merequester,1.21.1-1.5.0,gui/requester_terminal,illustrated,
+merequester,1.21.1-1.5.0,gui/state_box,illustrated,
+merequester,1.21.1-1.5.0,gui/submit_button,illustrated,
 merequester,1.21.1-1.5.0,item/wireless_requester_terminal,illustrated,
 merequester,1.21.1-1.5.0,part/requester_terminal,illustrated,
 merequester,1.21.1-1.5.0,part/requester_terminal_bright,illustrated,
@@ -170,8 +170,8 @@ oritechthings,0.0.48,block/addon_block_efficient_speed,illustrated,
 oritechthings,0.0.48,block/addon_block_processing,illustrated,
 oritechthings,0.0.48,block/addon_block_speed,illustrated,
 oritechthings,0.0.48,entity/amethystfish,illustrated,
-oritechthings,0.0.48,gui/frame_placer,review,Check GUI sheet offsets and states
-oritechthings,0.0.48,gui/speed_sensor,review,Check GUI sheet offsets and states
+oritechthings,0.0.48,gui/frame_placer,illustrated,
+oritechthings,0.0.48,gui/speed_sensor,illustrated,
 oritechthings,0.0.48,item/advanced_target_designator,illustrated,
 oritechthings,0.0.48,item/frame_placer,illustrated,
 refinedstorage_mekanism_integration,1.2.0,block/chemical_storage_block/1024b_chemical_storage_block,illustrated,

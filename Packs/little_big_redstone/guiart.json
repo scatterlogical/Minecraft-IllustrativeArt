@@ -1,0 +1,429 @@
+{
+  "gui/container/logic_array/inventory_background": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 186],
+      ["slots", 25, 17, 126, 72],
+      ["slots", 7, 103, 162, 54],
+      ["slots", 7, 161, 162, 18]
+    ]
+  },
+  "gui/container/logic_array/microchip_inventory_background": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 2, 83, 140],
+      ["slots", 7, 9, 72, 126]
+    ]
+  },
+  "gui/container/logic_config/background": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 176, 196]
+    ]
+  },
+  "gui/container/logic_config/button": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["border", 0, 0, 18, 18]
+    ]
+  },
+  "gui/container/logic_config/button_scanline": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["hatch", 0, 0, 18, 18]
+    ]
+  },
+  "gui/container/logic_config/item_background": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["well:dark", 0, 2, 61, 64]
+    ]
+  },
+  "gui/container/microchip/circuit_background": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["tile:steel", 0, 0, 64, 64]
+    ]
+  },
+  "gui/container/microchip/grid_snapping_overlay": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tile:light", 0, 0, 16, 16]
+    ]
+  },
+  "gui/container/microchip/inventory_background": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 256, 144],
+      ["strip", 0, 0, 256, 7],
+      ["strip", 0, 137, 256, 7],
+      ["strip", 0, 6, 7, 132],
+      ["strip", 249, 6, 7, 132],
+      ["panel", 40, 137, 176, 90],
+      ["slots", 47, 144, 162, 54],
+      ["slots", 47, 202, 162, 18]
+    ]
+  },
+  "gui/container/microchip/thermometer": {
+    "w": 42,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["thermometer", 0, 0, 14, 64],
+      ["thermometer:off", 14, 0, 14, 64],
+      ["thermometer:outline", 28, 0, 14, 64]
+    ]
+  },
+  "gui/container/microchip/wire_off": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["checker:dark", 0, 0, 16, 16]
+    ]
+  },
+  "gui/container/microchip/wire_on": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["checker", 0, 0, 16, 16]
+    ]
+  },
+  "gui/container/note_board/inventory_background": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 90],
+      ["slots", 7, 7, 162, 54],
+      ["slots", 7, 65, 162, 18]
+    ]
+  },
+  "gui/container/note_board/overlay_note": {
+    "w": 180,
+    "h": 180,
+    "scale": 2,
+    "parts": [
+      ["hatch", 0, 0, 180, 180]
+    ]
+  },
+  "gui/guide/buttons": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["pause", 0, 0, 16, 16],
+      ["play", 16, 0, 16, 16]
+    ]
+  },
+  "gui/slot_atlas": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["slate", 0, 0, 18, 18],
+      ["left", 36, 0, 18, 18],
+      ["equal", 54, 0, 18, 18],
+      ["right", 72, 0, 18, 18],
+      ["check", 90, 0, 18, 18],
+      ["cross", 108, 0, 18, 18],
+      ["slate", 0, 18, 18, 18],
+      ["left", 36, 18, 18, 18],
+      ["equal", 54, 18, 18, 18],
+      ["right", 72, 18, 18, 18],
+      ["check", 90, 18, 18, 18],
+      ["cross", 108, 18, 18, 18],
+      ["slate", 0, 36, 18, 18],
+      ["left", 36, 36, 18, 18],
+      ["equal", 54, 36, 18, 18],
+      ["right", 72, 36, 18, 18],
+      ["check", 90, 36, 18, 18],
+      ["cross", 108, 36, 18, 18],
+      ["check:green", 30, 0, 6, 6],
+      ["cross:red", 30, 18, 6, 6]
+    ]
+  },
+  "gui/slot_background": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["slate", 0, 0, 32, 32]
+    ]
+  },
+  "gui/sticky_note/background_black": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["note:black", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sticky_note/background_blue": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["note:blue", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sticky_note/background_brown": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["note:brown", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sticky_note/background_cyan": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["note:cyan", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sticky_note/background_gray": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["note:gray", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sticky_note/background_green": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["note:green", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sticky_note/background_light_blue": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["note:light_blue", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sticky_note/background_light_gray": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["note:light_gray", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sticky_note/background_lime": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["note:lime", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sticky_note/background_magenta": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["note:magenta", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sticky_note/background_orange": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["note:orange", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sticky_note/background_pink": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["note:pink", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sticky_note/background_purple": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["note:purple", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sticky_note/background_red": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["note:red", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sticky_note/background_white": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["note:white", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sticky_note/background_yellow": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["note:yellow", 0, 0, 64, 64]
+    ]
+  },
+  "gui/sticky_note/pin_black": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["thumbtack:black", 2, 2, 14, 18]
+    ]
+  },
+  "gui/sticky_note/pin_blue": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["thumbtack:blue", 2, 2, 14, 18]
+    ]
+  },
+  "gui/sticky_note/pin_brown": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["thumbtack:brown", 2, 2, 14, 18]
+    ]
+  },
+  "gui/sticky_note/pin_cyan": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["thumbtack:cyan", 2, 2, 14, 18]
+    ]
+  },
+  "gui/sticky_note/pin_gray": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["thumbtack:gray", 2, 2, 14, 18]
+    ]
+  },
+  "gui/sticky_note/pin_green": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["thumbtack:green", 2, 2, 14, 18]
+    ]
+  },
+  "gui/sticky_note/pin_light_blue": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["thumbtack:light_blue", 2, 2, 14, 18]
+    ]
+  },
+  "gui/sticky_note/pin_light_gray": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["thumbtack:light_gray", 2, 2, 14, 18]
+    ]
+  },
+  "gui/sticky_note/pin_lime": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["thumbtack:lime", 2, 2, 14, 18]
+    ]
+  },
+  "gui/sticky_note/pin_magenta": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["thumbtack:magenta", 2, 2, 14, 18]
+    ]
+  },
+  "gui/sticky_note/pin_orange": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["thumbtack:orange", 2, 2, 14, 18]
+    ]
+  },
+  "gui/sticky_note/pin_pink": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["thumbtack:pink", 2, 2, 14, 18]
+    ]
+  },
+  "gui/sticky_note/pin_purple": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["thumbtack:purple", 2, 2, 14, 18]
+    ]
+  },
+  "gui/sticky_note/pin_red": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["thumbtack:red", 2, 2, 14, 18]
+    ]
+  },
+  "gui/sticky_note/pin_white": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["thumbtack:white", 2, 2, 14, 18]
+    ]
+  },
+  "gui/sticky_note/pin_yellow": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["thumbtack:yellow", 2, 2, 14, 18]
+    ]
+  }
+}

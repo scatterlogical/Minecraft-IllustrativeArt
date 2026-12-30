@@ -5,10 +5,6 @@
     "block/noise": "Keep native branding, noise or technical helper"
   },
   "review": {
-    "gui/sprites/background": "Check interface layout and sprite bounds",
-    "gui/sprites/recipe_arrow": "Check interface layout and sprite bounds",
-    "gui/sprites/recipe_arrow_filled": "Check interface layout and sprite bounds",
-    "gui/sprites/slot_cross": "Check interface layout and sprite bounds",
     "guide/buttons": "Check interface layout and sprite bounds",
     "guide/diamond": "Check book page and illustration layout"
   }

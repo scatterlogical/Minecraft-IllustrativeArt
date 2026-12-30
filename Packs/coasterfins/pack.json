@@ -3,7 +3,6 @@
   "version": "0.2.2",
   "native": {},
   "review": {
-    "gui/station": "Check interface layout and sprite bounds",
     "block/bm_inverted_cart": "Needs dedicated drawing or model verification",
     "block/toutatis_cart": "Needs dedicated drawing or model verification",
     "block/toutatis_cart_floor": "Needs dedicated drawing or model verification",

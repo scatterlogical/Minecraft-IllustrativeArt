@@ -3,8 +3,6 @@
   "version": "2.0.9",
   "native": {},
   "review": {
-    "gui/sprites/grid/tenth_anniversary_ribbon": "Needs dedicated drawing or model verification",
-    "gui/tenth_anniversary": "Needs dedicated drawing or model verification",
     "tenth_anniversary_cape": "Needs dedicated drawing or model verification"
   }
 }

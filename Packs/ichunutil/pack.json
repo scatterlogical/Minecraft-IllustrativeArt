@@ -2,8 +2,5 @@
   "namespace": "ichunutil",
   "version": "1.0.3",
   "native": {},
-  "review": {
-    "gui/bns/vanilla/horse": "Check mesh UV layout",
-    "gui/bns/vanilla/tab_items": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

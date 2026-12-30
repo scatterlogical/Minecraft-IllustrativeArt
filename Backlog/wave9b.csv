@@ -1,18 +1,18 @@
 namespace,version,path,treatment,note
 jei,unknown,gui/sprites/bookmark_list_background_v2,illustrated,
 jei,unknown,gui/sprites/bookmark_list_slot_background_v2,illustrated,
-jei,unknown,gui/sprites/brewing_stand_arrow,review,"Check source layout, scaling or renderer use"
-jei,unknown,gui/sprites/brewing_stand_background_v2,review,"Check source layout, scaling or renderer use"
-jei,unknown,gui/sprites/brewing_stand_blaze_heat,review,"Check source layout, scaling or renderer use"
-jei,unknown,gui/sprites/brewing_stand_bubbles,review,"Check source layout, scaling or renderer use"
+jei,unknown,gui/sprites/brewing_stand_arrow,illustrated,
+jei,unknown,gui/sprites/brewing_stand_background_v2,illustrated,
+jei,unknown,gui/sprites/brewing_stand_blaze_heat,illustrated,
+jei,unknown,gui/sprites/brewing_stand_bubbles,illustrated,
 jei,unknown,gui/sprites/button_disabled_v2,illustrated,
 jei,unknown,gui/sprites/button_enabled_v2,illustrated,
 jei,unknown,gui/sprites/button_highlight_v2,illustrated,
 jei,unknown,gui/sprites/button_pressed_highlight_v2,illustrated,
 jei,unknown,gui/sprites/button_pressed_v2,illustrated,
 jei,unknown,gui/sprites/catalyst_tab_v2,illustrated,
-jei,unknown,gui/sprites/completion_overlay_background,review,"Check source layout, scaling or renderer use"
-jei,unknown,gui/sprites/exclusion_area_shadow,review,"Check source layout, scaling or renderer use"
+jei,unknown,gui/sprites/completion_overlay_background,illustrated,
+jei,unknown,gui/sprites/exclusion_area_shadow,illustrated,
 jei,unknown,gui/sprites/gui_background_v2,illustrated,
 jei,unknown,gui/sprites/icons/arrow_next_v2,illustrated,
 jei,unknown,gui/sprites/icons/arrow_previous_v2,illustrated,
@@ -36,8 +36,8 @@ jei,unknown,gui/sprites/ingredient_list_background_v2,illustrated,
 jei,unknown,gui/sprites/ingredient_list_slot_background_v2,illustrated,
 jei,unknown,gui/sprites/interactive_ingredient_tooltip_background,illustrated,
 jei,unknown,gui/sprites/output_slot,illustrated,
-jei,unknown,gui/sprites/recipe_arrow,review,"Check source layout, scaling or renderer use"
-jei,unknown,gui/sprites/recipe_arrow_filled,review,"Check source layout, scaling or renderer use"
+jei,unknown,gui/sprites/recipe_arrow,illustrated,
+jei,unknown,gui/sprites/recipe_arrow_filled,illustrated,
 jei,unknown,gui/sprites/recipe_catalyst_slot_background_v2,illustrated,
 jei,unknown,gui/sprites/recipe_options_tab_v2,illustrated,
 jei,unknown,gui/sprites/recipe_plus_sign,illustrated,
@@ -177,7 +177,7 @@ trender,1.0.18,gui/sprites/widget/panel_vanilla_modern,illustrated,
 trender,1.0.18,gui/sprites/widget/panel_vanilla_old,illustrated,
 trender,1.0.18,gui/sprites/widget/scroll_bar/background_dark,illustrated,
 trender,1.0.18,gui/sprites/widget/scroll_bar/background_light,illustrated,
-trender,1.0.18,gui/sprites/widget/scroll_bar/focus,review,"Check source layout, scaling or renderer use"
+trender,1.0.18,gui/sprites/widget/scroll_bar/focus,illustrated,
 trender,1.0.18,gui/sprites/widget/scroll_bar/thumb_dark,illustrated,
 trender,1.0.18,gui/sprites/widget/scroll_bar/thumb_hovered_dark,illustrated,
 trender,1.0.18,gui/sprites/widget/scroll_bar/thumb_hovered_light,illustrated,

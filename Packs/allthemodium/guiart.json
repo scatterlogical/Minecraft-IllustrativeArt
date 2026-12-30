@@ -1,0 +1,26 @@
+{
+  "gui/sprites/conduit_icon/allthemodium_energy": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["energy:gold", 0, 0, 32, 32]
+    ]
+  },
+  "gui/sprites/conduit_icon/allthemodium_fluid": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["fluid:gold", 0, 0, 32, 32]
+    ]
+  },
+  "gui/sprites/conduit_icon/allthemodium_item": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["box:gold", 0, 0, 32, 32]
+    ]
+  }
+}

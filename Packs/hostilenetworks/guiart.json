@@ -1,0 +1,41 @@
+{
+  "gui/data_center": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 230, 128],
+      ["border", 6, 18, 94, 102],
+      ["meter:dark", 212, 18, 9, 102],
+      ["bar:red", 231, 0, 7, 100],
+      ["bar:paper", 0, 129, 16, 4],
+      ["bar:teal", 0, 138, 54, 18],
+      ["stud:teal", 40, 141, 10, 12],
+      ["slots", 131, 19, 72, 18],
+      ["slots", 8, 20, 90, 18],
+      ["slots", 8, 40, 90, 18],
+      ["slots", 131, 47, 72, 72],
+      ["slots", 8, 60, 90, 18],
+      ["slots", 8, 80, 90, 18],
+      ["slots", 8, 100, 90, 18]
+    ]
+  },
+  "gui/sprites/dl_hud_bg": {
+    "w": 113,
+    "h": 100,
+    "scale": 2,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 113,
+          "height": 100,
+          "border": 1
+        }
+      }
+    },
+    "parts": [
+      ["panel:dark", 0, 0, 113, 100]
+    ]
+  }
+}

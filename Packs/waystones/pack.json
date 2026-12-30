@@ -9,12 +9,6 @@
     "block/red_nether_bricks_waystone": "Check aspect and frame timing",
     "block/sharestone_runes": "Check aspect and frame timing",
     "block/warp_portal": "Check aspect and frame timing",
-    "block/waystone_runes": "Check aspect and frame timing",
-    "gui/sprites/groups/dimension/minecraft/overworld": "Needs dedicated drawing or model verification",
-    "gui/sprites/groups/dimension/minecraft/the_end": "Needs dedicated drawing or model verification",
-    "gui/sprites/groups/dimension/minecraft/the_nether": "Needs dedicated drawing or model verification",
-    "gui/sprites/groups/sable": "Needs dedicated drawing or model verification",
-    "gui/sprites/waystone_selection/dimension/minecraft/the_end": "Needs dedicated drawing or model verification",
-    "gui/sprites/waystone_selection/dimension/minecraft/the_nether": "Needs dedicated drawing or model verification"
+    "block/waystone_runes": "Check aspect and frame timing"
   }
 }

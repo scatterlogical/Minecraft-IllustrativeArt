@@ -21,7 +21,6 @@
     "block/sculk_tendrils": "Check aspect and frame timing",
     "block/sculk_tendrils_plant": "Check aspect and frame timing",
     "block/soundproof_glass": "Check aspect and frame timing",
-    "gui/advancements/root": "Needs dedicated drawing or model verification",
     "item/sonorous_staff_charging": "Check aspect and frame timing",
     "trims/items/warden_helmet_trim": "Needs dedicated drawing or model verification",
     "painting/abstraction": "Needs dedicated drawing or model verification",

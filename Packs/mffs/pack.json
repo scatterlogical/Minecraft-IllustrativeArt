@@ -1,30 +1,23 @@
 {
   "namespace": "mffs",
   "version": "5.4.44",
-  "native": {},
+  "native": {
+    "gui/handbook/custom_mode": "instructional_screenshot",
+    "gui/handbook/stabilization_module": "instructional_screenshot",
+    "gui/handbook/sphere_mode": "instructional_screenshot",
+    "gui/handbook/overview": "instructional_screenshot",
+    "gui/handbook/pyramid_camo": "instructional_screenshot",
+    "gui/handbook/biometric_identifier": "instructional_screenshot",
+    "gui/handbook/tube_mode": "instructional_screenshot",
+    "gui/handbook/custom_mode_camo": "instructional_screenshot",
+    "gui/handbook/pyramid_mode": "instructional_screenshot",
+    "gui/handbook/glow_module": "instructional_screenshot",
+    "gui/handbook/disintegration_module": "instructional_screenshot",
+    "gui/handbook/cube_mode": "instructional_screenshot",
+    "gui/handbook/cylinder_mode": "instructional_screenshot"
+  },
   "review": {
     "block/force_field": "Check aspect and frame timing",
-    "fluid/fortron": "Check fluid frames and tint",
-    "gui/base": "Check interface layout and sprite bounds",
-    "gui/biometric_identifier": "Check interface layout and sprite bounds",
-    "gui/buttons": "Check interface layout and sprite bounds",
-    "gui/coercion_deriver": "Check interface layout and sprite bounds",
-    "gui/components": "Check interface layout and sprite bounds",
-    "gui/fortron_capacitor": "Check interface layout and sprite bounds",
-    "gui/handbook/biometric_identifier": "Check interface layout and sprite bounds",
-    "gui/handbook/cube_mode": "Check interface layout and sprite bounds",
-    "gui/handbook/custom_mode": "Check interface layout and sprite bounds",
-    "gui/handbook/custom_mode_camo": "Check interface layout and sprite bounds",
-    "gui/handbook/cylinder_mode": "Check interface layout and sprite bounds",
-    "gui/handbook/disintegration_module": "Check interface layout and sprite bounds",
-    "gui/handbook/glow_module": "Check interface layout and sprite bounds",
-    "gui/handbook/overview": "Check interface layout and sprite bounds",
-    "gui/handbook/pyramid_camo": "Check interface layout and sprite bounds",
-    "gui/handbook/pyramid_mode": "Check interface layout and sprite bounds",
-    "gui/handbook/sphere_mode": "Check interface layout and sprite bounds",
-    "gui/handbook/stabilization_module": "Check interface layout and sprite bounds",
-    "gui/handbook/tube_mode": "Check interface layout and sprite bounds",
-    "gui/interdiction_matrix": "Check interface layout and sprite bounds",
-    "gui/projector": "Check interface layout and sprite bounds"
+    "fluid/fortron": "Check fluid frames and tint"
   }
 }

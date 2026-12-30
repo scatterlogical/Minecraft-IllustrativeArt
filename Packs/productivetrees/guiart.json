@@ -1,0 +1,1449 @@
+{
+  "gui/container/pollen_sifter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["spark", 75, 33, 18, 18],
+      ["panel:paper", 176, 0, 26, 86],
+      ["panel:paper", 202, 0, 18, 18],
+      ["slots", 176, 6, 18, 72],
+      ["slots", 43, 33, 18, 18],
+      ["slots", 108, 33, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/sawmill": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["spark", 75, 33, 18, 18],
+      ["panel:paper", 176, 0, 26, 86],
+      ["panel:paper", 202, 0, 18, 18],
+      ["slots", 176, 6, 18, 72],
+      ["slots", 115, 24, 18, 18],
+      ["slots", 43, 33, 18, 18],
+      ["slots", 106, 42, 36, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/stripper": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 202, 166],
+      ["border", 173, 83, 25, 79],
+      ["slots", 176, 6, 18, 72],
+      ["slots", 43, 24, 18, 18],
+      ["slots", 115, 24, 18, 18],
+      ["slots", 43, 43, 18, 18],
+      ["slots", 115, 43, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/emi/icon/fruiting": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["apple", 2, 1, 12, 14]
+    ]
+  },
+  "gui/emi/icon/pollination": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["grass", 3, 1, 10, 15]
+    ]
+  },
+  "gui/emi/icon/sawmill": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["blade", 0, 0, 16, 16]
+    ]
+  },
+  "gui/emi/icon/stripping": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["hammer", 2, 1, 12, 14]
+    ]
+  },
+  "gui/hanging_signs/alder": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/allspice": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/almond": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/apricot": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/aquilaria": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/asai_palm": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/ash": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:sand", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/aspen": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:light", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/avocado": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/balsa": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:light", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/balsam_fir": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/banana": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:lime", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/bay_leaf": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:light", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/beech": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:steel", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/beliy_naliv_apple": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/black_cherry": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/black_ember": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:dark", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/black_locust": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/blackthorn": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:sand", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/blue_mahoe": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/blue_yonder": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:blue", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/boxwood": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:sand", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/brazil_nut": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/brazilwood": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/breadfruit": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:light", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/brown_amber": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/buddhas_hand": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/bull_pine": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/butternut": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:sand", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/cacao": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/candlenut": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/carob": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:steel", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/cashew": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/cave_dweller": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:off", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/cedar": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:sand", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/cempedak": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/ceylon_ebony": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:light", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/cherry_plum": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/cinnamon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/citron": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:gold", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/clove": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/cocobolo": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/coconut": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:sand", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/coffea": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:light", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/copoazu": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/copper_beech": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/cork_oak": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/cultivated_pear": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:sand", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/date_palm": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/dogwood": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/douglas_fir": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/elderberry": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/elm": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/european_larch": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/finger_lime": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:gold", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/firecracker": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/flickering_sun": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:gold", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/flowering_crabapple": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:steel", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/foggy_blast": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/ginkgo": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/golden_delicious_apple": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/grandidiers_baobab": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:sand", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/granny_smith_apple": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/grapefruit": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/great_sallow": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:steel", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/greenheart": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/hawthorn": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:steel", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/hazel": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/holly": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/hornbeam": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:steel", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/ipe": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/iroko": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/jackfruit": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/juniper": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/kapok": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:steel", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/key_lime": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/kumquat": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/lawson_cypress": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:pink", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/lemon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/lime": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:steel", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/loblolly_pine": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/logwood": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/mahogany": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/mandarin": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:sand", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/mango": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/monkey_puzzle": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/moonlight_magic_crepe_myrtle": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/myrtle_ebony": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/nectarine": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:sand", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/night_fuchsia": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:pink", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/nutmeg": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/old_fustic": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/olive": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/orange": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:sand", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/osage_orange": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:sand", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/padauk": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:gold", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/pandanus": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:steel", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/papaya": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:gold", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/peach": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:sand", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/pecan": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/persimmon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/pink_ipe": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:steel", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/pink_ivory": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:light", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/pistachio": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/plantain": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:lime", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/plum": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/pomegranate": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/pomelo": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/prairie_crabapple": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/purple_blackthorn": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/purple_crepe_myrtle": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/purple_ipe": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/purple_spiral": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:purple", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/purpleheart": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/rainbow_gum": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:blue", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/red_banana": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/red_crepe_myrtle": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/red_delicious_apple": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/red_maple": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/rippling_willow": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:green", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/rose_gum": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:steel", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/rosewood": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/rowan": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/rubber_tree": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/salak": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:gold", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/sand_pear": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/sandalwood": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:red", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/satsuma": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/sequoia": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/silver_fir": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/silver_lime": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/slimy_delight": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:green", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/socotra_dragon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:off", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/soul_tree": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:light", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/sour_cherry": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/soursop": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:gold", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/sparkle_cherry": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/star_anise": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:off", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/star_fruit": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/sugar_apple": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/sugar_maple": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/swamp_gum": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:lime", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/sweet_chestnut": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/sweet_crabapple": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:gold", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/sweetgum": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/sycamore_fig": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/tangerine": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:sand", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/teak": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:light", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/thunder_bolt": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/time_traveller": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:blue", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/tuscarora_crepe_myrtle": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/walnut": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/water_wonder": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:blue", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/wenge": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:steel", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/western_hemlock": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/white_ipe": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:off", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/white_poplar": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:light", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/white_willow": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:sand", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/whitebeam": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:paper", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/wild_cherry": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/yellow_meranti": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/yew": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/zebrano": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/jei/pollen_sifter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 130, 60],
+      ["spark", 55, 21, 18, 18],
+      ["slots", 23, 21, 18, 18],
+      ["slots", 88, 21, 18, 18]
+    ]
+  },
+  "gui/jei/sawmill": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 130, 60],
+      ["slots", 87, 14, 18, 18],
+      ["slots", 29, 23, 18, 18],
+      ["slots", 78, 32, 36, 18]
+    ]
+  },
+  "gui/jei/stripping": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 130, 60],
+      ["slots", 29, 14, 18, 18],
+      ["slots", 82, 14, 18, 18],
+      ["slots", 29, 33, 18, 18],
+      ["slots", 82, 33, 18, 18]
+    ]
+  },
+  "gui/jei/tree_fruiting": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 130, 60],
+      ["border", 22, 6, 30, 48],
+      ["spark", 19, 30, 8, 15],
+      ["slots", 27, 26, 18, 18],
+      ["slots", 93, 26, 18, 18]
+    ]
+  },
+  "gui/jei/tree_pollination": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 130, 60],
+      ["border", 7, 6, 30, 48],
+      ["border", 50, 6, 30, 48],
+      ["spark", 4, 30, 8, 15],
+      ["spark", 47, 30, 8, 15],
+      ["spark", 39, 32, 6, 6],
+      ["slots", 12, 26, 18, 18],
+      ["slots", 55, 26, 18, 18],
+      ["slots", 108, 26, 18, 18]
+    ]
+  }
+}

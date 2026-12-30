@@ -1,0 +1,575 @@
+{
+  "gui/crusher": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 180],
+      ["meter", 7, 21, 18, 57],
+      ["well", 93, 33, 64, 33],
+      ["well", 96, 36, 26, 26],
+      ["well", 128, 36, 26, 26],
+      ["border", 43, 37, 24, 24],
+      ["bar", 4, 93, 168, 3],
+      ["slots", 152, 4, 18, 18],
+      ["slots", 46, 40, 18, 18],
+      ["slots", 7, 97, 162, 54],
+      ["slots", 7, 155, 162, 18]
+    ]
+  },
+  "gui/double_item_generator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 178],
+      ["meter", 114, 18, 18, 57],
+      ["border", 43, 42, 45, 24],
+      ["bar", 4, 91, 168, 3],
+      ["slots", 152, 4, 18, 18],
+      ["slots", 46, 45, 18, 18],
+      ["slots", 67, 45, 18, 18],
+      ["slots", 7, 95, 162, 54],
+      ["slots", 7, 153, 162, 18]
+    ]
+  },
+  "gui/enchanter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 180],
+      ["meter", 7, 21, 18, 57],
+      ["well", 119, 33, 32, 33],
+      ["well", 122, 36, 26, 26],
+      ["border", 45, 37, 48, 24],
+      ["bar", 4, 93, 168, 3],
+      ["slots", 152, 4, 18, 18],
+      ["slots", 48, 40, 18, 18],
+      ["slots", 72, 40, 18, 18],
+      ["slots", 7, 97, 162, 54],
+      ["slots", 7, 155, 162, 18]
+    ]
+  },
+  "gui/ender_frequency": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 221, 111]
+    ]
+  },
+  "gui/ender_porcupine": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 156, 178],
+      ["bar", 4, 34, 148, 3]
+    ]
+  },
+  "gui/energy_transfer_node": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 190],
+      ["well", 76, 21, 24, 39],
+      ["well", 79, 24, 18, 33],
+      ["border", 31, 64, 114, 24],
+      ["bar", 4, 103, 168, 3],
+      ["slots", 152, 4, 18, 18],
+      ["slots", 34, 67, 108, 18],
+      ["slots", 7, 107, 162, 54],
+      ["slots", 7, 165, 162, 18]
+    ]
+  },
+  "gui/fluid_filter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 223],
+      ["bar", 4, 136, 168, 3],
+      ["slots", 52, 28, 72, 72],
+      ["slots", 7, 140, 162, 54],
+      ["slots", 7, 198, 162, 18]
+    ]
+  },
+  "gui/fluid_flat_transfer_node": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["well", 76, 21, 24, 39],
+      ["well", 79, 24, 18, 33],
+      ["bar", 4, 79, 168, 3],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/fluid_transfer_node": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 190],
+      ["well", 76, 21, 24, 39],
+      ["well", 79, 24, 18, 33],
+      ["border", 31, 64, 114, 24],
+      ["bar", 4, 103, 168, 3],
+      ["slots", 152, 4, 18, 18],
+      ["slots", 34, 67, 108, 18],
+      ["slots", 7, 107, 162, 54],
+      ["slots", 7, 165, 162, 18]
+    ]
+  },
+  "gui/item_filter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 241],
+      ["bar", 4, 154, 168, 3],
+      ["slots", 52, 28, 72, 72],
+      ["slots", 7, 158, 162, 54],
+      ["slots", 7, 216, 162, 18]
+    ]
+  },
+  "gui/item_flat_transfer_node": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 76, 30, 24, 24],
+      ["bar", 4, 79, 168, 3],
+      ["slots", 79, 33, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/item_fluid_generator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 178],
+      ["meter", 114, 18, 18, 57],
+      ["well", 43, 35, 45, 39],
+      ["well", 67, 38, 18, 33],
+      ["bar", 4, 91, 168, 3],
+      ["slots", 152, 4, 18, 18],
+      ["slots", 46, 45, 18, 18],
+      ["slots", 7, 95, 162, 54],
+      ["slots", 7, 153, 162, 18]
+    ]
+  },
+  "gui/item_transfer_node": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 173],
+      ["border", 76, 21, 24, 24],
+      ["border", 31, 47, 114, 24],
+      ["bar", 4, 86, 168, 3],
+      ["slots", 152, 4, 18, 18],
+      ["slots", 79, 24, 18, 18],
+      ["slots", 34, 50, 108, 18],
+      ["slots", 7, 90, 162, 54],
+      ["slots", 7, 148, 162, 18]
+    ]
+  },
+  "gui/mechanical_miner": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 199],
+      ["border", 58, 39, 60, 60],
+      ["bar", 4, 112, 168, 3],
+      ["slots", 134, 4, 36, 18],
+      ["slots", 61, 42, 54, 54],
+      ["slots", 7, 116, 162, 54],
+      ["slots", 7, 174, 162, 18]
+    ]
+  },
+  "gui/mechanical_user": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 241],
+      ["border", 58, 39, 60, 60],
+      ["bar", 4, 154, 168, 3],
+      ["slots", 152, 4, 18, 18],
+      ["slots", 61, 42, 54, 54],
+      ["slots", 7, 158, 162, 54],
+      ["slots", 7, 216, 162, 18]
+    ]
+  },
+  "gui/qed": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 180],
+      ["border", 26, 19, 60, 60],
+      ["well", 116, 33, 32, 32],
+      ["well", 119, 36, 26, 26],
+      ["bar", 4, 93, 168, 3],
+      ["slots", 29, 22, 54, 54],
+      ["slots", 7, 97, 162, 54],
+      ["slots", 7, 155, 162, 18]
+    ]
+  },
+  "gui/quantum_quarry": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 198],
+      ["border", 6, 20, 24, 78],
+      ["meter", 149, 21, 18, 57],
+      ["bar", 4, 111, 168, 3],
+      ["slots", 9, 23, 18, 54],
+      ["slots", 7, 115, 162, 54],
+      ["slots", 7, 173, 162, 18]
+    ]
+  },
+  "gui/resonator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 172],
+      ["well", 97, 29, 32, 33],
+      ["well", 100, 32, 26, 26],
+      ["border", 47, 34, 24, 24],
+      ["bar", 4, 85, 168, 3],
+      ["slots", 152, 4, 18, 18],
+      ["slots", 50, 37, 18, 18],
+      ["slots", 7, 89, 162, 54],
+      ["slots", 7, 147, 162, 18]
+    ]
+  },
+  "gui/simple_machine": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 180],
+      ["meter", 7, 21, 18, 57],
+      ["well", 108, 33, 32, 33],
+      ["well", 111, 36, 26, 26],
+      ["border", 58, 37, 24, 24],
+      ["bar", 4, 93, 168, 3],
+      ["slots", 152, 4, 18, 18],
+      ["slots", 61, 40, 18, 18],
+      ["slots", 7, 97, 162, 54],
+      ["slots", 7, 155, 162, 18]
+    ]
+  },
+  "gui/single_fluid_generator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 178],
+      ["meter", 114, 18, 18, 57],
+      ["well", 64, 35, 24, 39],
+      ["well", 67, 38, 18, 33],
+      ["bar", 4, 91, 168, 3],
+      ["slots", 152, 4, 18, 18],
+      ["slots", 7, 95, 162, 54],
+      ["slots", 7, 153, 162, 18]
+    ]
+  },
+  "gui/single_item_generator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 178],
+      ["meter", 114, 18, 18, 57],
+      ["border", 64, 42, 24, 24],
+      ["bar", 4, 91, 168, 3],
+      ["slots", 152, 4, 18, 18],
+      ["slots", 67, 45, 18, 18],
+      ["slots", 7, 95, 162, 54],
+      ["slots", 7, 153, 162, 18]
+    ]
+  },
+  "gui/single_slot": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 76, 30, 24, 24],
+      ["bar", 4, 79, 168, 3],
+      ["slots", 79, 33, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/sprites/enchanter_arrow_right": {
+    "w": 22,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["progress:rightBlue", 0, 0, 22, 16]
+    ]
+  },
+  "gui/sprites/energy": {
+    "w": 18,
+    "h": 57,
+    "scale": 2,
+    "parts": [
+      ["meter:red", 1, 1, 16, 55]
+    ]
+  },
+  "gui/sprites/energy_small": {
+    "w": 18,
+    "h": 33,
+    "scale": 4,
+    "parts": [
+      ["meter:red", 1, 1, 16, 31]
+    ]
+  },
+  "gui/sprites/label/blue": {
+    "w": 70,
+    "h": 13,
+    "scale": 2,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 70,
+          "height": 13,
+          "border": {
+            "left": 2,
+            "top": 2,
+            "right": 2,
+            "bottom": 3
+          }
+        }
+      }
+    },
+    "parts": [
+      ["strip:blue", 0, 0, 70, 13]
+    ]
+  },
+  "gui/sprites/label/bright_teal": {
+    "w": 80,
+    "h": 13,
+    "scale": 2,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 80,
+          "height": 13,
+          "border": {
+            "left": 2,
+            "top": 2,
+            "right": 2,
+            "bottom": 3
+          }
+        }
+      }
+    },
+    "parts": [
+      ["strip:hot", 0, 0, 80, 13]
+    ]
+  },
+  "gui/sprites/label/dark_red": {
+    "w": 130,
+    "h": 13,
+    "scale": 2,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 130,
+          "height": 13,
+          "border": {
+            "left": 2,
+            "top": 2,
+            "right": 2,
+            "bottom": 3
+          }
+        }
+      }
+    },
+    "parts": [
+      ["strip:crimson", 0, 0, 130, 13]
+    ]
+  },
+  "gui/sprites/label/enchanter": {
+    "w": 80,
+    "h": 13,
+    "scale": 2,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 80,
+          "height": 13,
+          "border": {
+            "left": 2,
+            "top": 2,
+            "right": 2,
+            "bottom": 3
+          }
+        }
+      }
+    },
+    "parts": [
+      ["strip:purple", 0, 0, 80, 13]
+    ]
+  },
+  "gui/sprites/label/inventory": {
+    "w": 80,
+    "h": 12,
+    "scale": 2,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 80,
+          "height": 12,
+          "border": 2
+        }
+      }
+    },
+    "parts": [
+      ["strip:umber", 0, 0, 80, 12]
+    ]
+  },
+  "gui/sprites/label/plain": {
+    "w": 108,
+    "h": 13,
+    "scale": 2,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 108,
+          "height": 13,
+          "border": {
+            "left": 2,
+            "top": 2,
+            "right": 2,
+            "bottom": 3
+          }
+        }
+      }
+    },
+    "parts": [
+      ["strip:off", 0, 0, 108, 13]
+    ]
+  },
+  "gui/sprites/label/quantum_quarry": {
+    "w": 105,
+    "h": 13,
+    "scale": 2,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 105,
+          "height": 13,
+          "border": {
+            "left": 2,
+            "top": 2,
+            "right": 2,
+            "bottom": 3
+          }
+        }
+      }
+    },
+    "parts": [
+      ["strip:violet", 0, 0, 105, 13]
+    ]
+  },
+  "gui/sprites/label/red": {
+    "w": 80,
+    "h": 13,
+    "scale": 2,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 80,
+          "height": 13,
+          "border": {
+            "left": 2,
+            "top": 2,
+            "right": 2,
+            "bottom": 3
+          }
+        }
+      }
+    },
+    "parts": [
+      ["strip:red", 0, 0, 80, 13]
+    ]
+  },
+  "gui/sprites/label/teal": {
+    "w": 115,
+    "h": 13,
+    "scale": 2,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 115,
+          "height": 13,
+          "border": {
+            "left": 2,
+            "top": 2,
+            "right": 2,
+            "bottom": 3
+          }
+        }
+      }
+    },
+    "parts": [
+      ["strip:teal", 0, 0, 115, 13]
+    ]
+  },
+  "gui/sprites/label/yellow": {
+    "w": 64,
+    "h": 13,
+    "scale": 2,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 64,
+          "height": 13,
+          "border": {
+            "left": 2,
+            "top": 2,
+            "right": 2,
+            "bottom": 3
+          }
+        }
+      }
+    },
+    "parts": [
+      ["strip:gold", 0, 0, 64, 13]
+    ]
+  },
+  "gui/sprites/resonator_arrow_right": {
+    "w": 22,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["progress:rightRed", 0, 0, 22, 16]
+    ]
+  }
+}

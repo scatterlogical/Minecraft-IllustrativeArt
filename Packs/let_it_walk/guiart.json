@@ -1,0 +1,60 @@
+{
+  "gui/limb_icons": {
+    "w": 32,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["leg", 0, 0, 16, 16],
+      ["feet", 16, 0, 16, 16]
+    ]
+  },
+  "gui/pilot_controls": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:steel", 0, 0, 176, 109],
+      ["well", 7, 7, 162, 95]
+    ]
+  },
+  "gui/sprites/hud/updated_hud_base": {
+    "w": 182,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["bar:dark", 0, 0, 182, 16]
+    ]
+  },
+  "gui/sprites/hud/updated_hud_empty": {
+    "w": 182,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["bar:dark", 3, 9, 176, 5]
+    ]
+  },
+  "gui/sprites/hud/updated_hud_full": {
+    "w": 182,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["bar:gold", 3, 9, 176, 5]
+    ]
+  },
+  "gui/sprites/hud/updated_hud_lava": {
+    "w": 182,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["bar:red", 3, 9, 176, 5]
+    ]
+  },
+  "gui/tab_section": {
+    "w": 162,
+    "h": 162,
+    "scale": 2,
+    "parts": [
+      ["banner:green", 0, 0, 162, 162]
+    ]
+  }
+}

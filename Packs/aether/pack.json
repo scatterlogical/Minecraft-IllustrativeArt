@@ -1,12 +1,11 @@
 {
   "namespace": "aether",
   "version": "1.5.10",
-  "native": {},
+  "native": {
+    "gui/title/aether": "identity_mark"
+  },
   "review": {
     "font/logomarks": "Check interface layout and sprite bounds",
-    "gui/menu_api/menu_icon_aether": "Check interface layout and sprite bounds",
-    "gui/sprites/title/button_highlighted_small": "Check interface layout and sprite bounds",
-    "gui/title/aether": "Check interface layout and sprite bounds",
     "trims/color_palettes/golden_amber": "Check mapped mesh UVs",
     "trims/color_palettes/gravitite": "Check mapped mesh UVs",
     "trims/color_palettes/zanite": "Check mapped mesh UVs",

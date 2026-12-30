@@ -58,7 +58,7 @@ kubejs,2101.7.2-build.368,block/water_essence_block,illustrated,
 kubejs,2101.7.2-build.368,font/icons/crafting,review,Check interface layout and sprite bounds
 kubejs,2101.7.2-build.368,font/icons/kube,review,Check interface layout and sprite bounds
 kubejs,2101.7.2-build.368,font/icons/vscode,review,Check interface layout and sprite bounds
-kubejs,2101.7.2-build.368,gui/container/generic_background,review,Check interface layout and sprite bounds
+kubejs,2101.7.2-build.368,gui/container/generic_background,illustrated,
 kubejs,2101.7.2-build.368,item/allthemodium_beam_package,illustrated,
 kubejs,2101.7.2-build.368,item/allthemodium_bolt,illustrated,
 kubejs,2101.7.2-build.368,item/allthemodium_curved_plate,illustrated,
@@ -162,22 +162,22 @@ powah,6.2.10,block/energizing_orb_glass,illustrated,
 powah,6.2.10,block/player_transmitter,illustrated,
 powah,6.2.10,block/player_transmitter_wall,illustrated,
 powah,6.2.10,block/raw_uraninite_block,illustrated,
-powah,6.2.10,gui/book/images/dry_ice,review,Check interface layout and sprite bounds
-powah,6.2.10,gui/book/images/ender_cell,review,Check interface layout and sprite bounds
-powah,6.2.10,gui/book/images/ender_gate,review,Check interface layout and sprite bounds
-powah,6.2.10,gui/book/images/energizing,review,Check interface layout and sprite bounds
-powah,6.2.10,gui/book/images/energy_cable,review,Check interface layout and sprite bounds
-powah,6.2.10,gui/book/images/energy_cell,review,Check interface layout and sprite bounds
-powah,6.2.10,gui/book/images/energy_discharger,review,Check interface layout and sprite bounds
-powah,6.2.10,gui/book/images/energy_hopper,review,Check interface layout and sprite bounds
-powah,6.2.10,gui/book/images/furnator,review,Check interface layout and sprite bounds
-powah,6.2.10,gui/book/images/magmator,review,Check interface layout and sprite bounds
-powah,6.2.10,gui/book/images/player_transmitter,review,Check interface layout and sprite bounds
-powah,6.2.10,gui/book/images/reactor,review,Check interface layout and sprite bounds
-powah,6.2.10,gui/book/images/reactor_gui,review,Check interface layout and sprite bounds
-powah,6.2.10,gui/book/images/solar_panel,review,Check interface layout and sprite bounds
-powah,6.2.10,gui/book/images/thermo_generator,review,Check interface layout and sprite bounds
-powah,6.2.10,gui/book/images/uraninite,review,Check interface layout and sprite bounds
+powah,6.2.10,gui/book/images/dry_ice,native,instructional_screenshot
+powah,6.2.10,gui/book/images/ender_cell,native,instructional_screenshot
+powah,6.2.10,gui/book/images/ender_gate,native,instructional_screenshot
+powah,6.2.10,gui/book/images/energizing,native,instructional_screenshot
+powah,6.2.10,gui/book/images/energy_cable,native,instructional_screenshot
+powah,6.2.10,gui/book/images/energy_cell,native,instructional_screenshot
+powah,6.2.10,gui/book/images/energy_discharger,native,instructional_screenshot
+powah,6.2.10,gui/book/images/energy_hopper,native,instructional_screenshot
+powah,6.2.10,gui/book/images/furnator,native,instructional_screenshot
+powah,6.2.10,gui/book/images/magmator,native,instructional_screenshot
+powah,6.2.10,gui/book/images/player_transmitter,native,instructional_screenshot
+powah,6.2.10,gui/book/images/reactor,native,instructional_screenshot
+powah,6.2.10,gui/book/images/reactor_gui,illustrated,
+powah,6.2.10,gui/book/images/solar_panel,native,instructional_screenshot
+powah,6.2.10,gui/book/images/thermo_generator,native,instructional_screenshot
+powah,6.2.10,gui/book/images/uraninite,native,instructional_screenshot
 powah,6.2.10,misc/reactor_ov,review,Needs dedicated drawing or model verification
 powah,6.2.10,model/tile/beam,illustrated,
 powah,6.2.10,model/tile/energy_cable_basic_all,illustrated,
@@ -225,33 +225,33 @@ rftoolsbuilder,1.21-7.0.8,block/shieldstripes/shield0,review,Check aspect and fr
 rftoolsbuilder,1.21-7.0.8,block/shieldstripes/shield1,review,Check aspect and frame timing
 rftoolsbuilder,1.21-7.0.8,block/shieldstripes/shield2,review,Check aspect and frame timing
 rftoolsbuilder,1.21-7.0.8,block/shieldstripes/shield3,review,Check aspect and frame timing
-rftoolsbuilder,1.21-7.0.8,gui/composer,review,Check interface layout and sprite bounds
-rftoolsbuilder,1.21-7.0.8,gui/projector,review,Check interface layout and sprite bounds
-rftoolsbuilder,1.21-7.0.8,gui/scanner,review,Check interface layout and sprite bounds
-rftoolsbuilder,1.21-7.0.8,gui/sidegui_projector,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/arcade,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/cake,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/color_randomizer,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/garagebackground0,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/garagebackground1,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/garagebackground2,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/garagebackground3,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/gui_sheet,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/industrial_manager0,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/industrial_manager1,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/invaders,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/monopoly_0,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/monopoly_1,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/monopoly_2,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/monopoly_3,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/monopoly_4,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/note,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/observer,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/plantsize,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/return,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/tetris,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/trackgame,review,Check interface layout and sprite bounds
-stevescarts,1.2.18,gui/trackgamemenu,review,Check interface layout and sprite bounds
+rftoolsbuilder,1.21-7.0.8,gui/composer,illustrated,
+rftoolsbuilder,1.21-7.0.8,gui/projector,illustrated,
+rftoolsbuilder,1.21-7.0.8,gui/scanner,illustrated,
+rftoolsbuilder,1.21-7.0.8,gui/sidegui_projector,illustrated,
+stevescarts,1.2.18,gui/arcade,illustrated,
+stevescarts,1.2.18,gui/cake,illustrated,
+stevescarts,1.2.18,gui/color_randomizer,illustrated,
+stevescarts,1.2.18,gui/garagebackground0,native,scripted_game_surface
+stevescarts,1.2.18,gui/garagebackground1,native,scripted_game_surface
+stevescarts,1.2.18,gui/garagebackground2,illustrated,
+stevescarts,1.2.18,gui/garagebackground3,native,instructional_screenshot
+stevescarts,1.2.18,gui/gui_sheet,illustrated,
+stevescarts,1.2.18,gui/industrial_manager0,illustrated,
+stevescarts,1.2.18,gui/industrial_manager1,illustrated,
+stevescarts,1.2.18,gui/invaders,native,scripted_game_surface
+stevescarts,1.2.18,gui/monopoly_0,native,scripted_game_surface
+stevescarts,1.2.18,gui/monopoly_1,native,scripted_game_surface
+stevescarts,1.2.18,gui/monopoly_2,native,scripted_game_surface
+stevescarts,1.2.18,gui/monopoly_3,native,scripted_game_surface
+stevescarts,1.2.18,gui/monopoly_4,native,scripted_game_surface
+stevescarts,1.2.18,gui/note,native,scripted_game_surface
+stevescarts,1.2.18,gui/observer,illustrated,
+stevescarts,1.2.18,gui/plantsize,illustrated,
+stevescarts,1.2.18,gui/return,illustrated,
+stevescarts,1.2.18,gui/tetris,native,scripted_game_surface
+stevescarts,1.2.18,gui/trackgame,native,scripted_game_surface
+stevescarts,1.2.18,gui/trackgamemenu,native,scripted_game_surface
 stevescarts,1.2.18,item/electric_engine_icon,illustrated,
 stevescarts,1.2.18,item/glass_o_magic_icon,illustrated,
 stevescarts,1.2.18,item/netherite_wood_cutter_icon,illustrated,
@@ -270,9 +270,9 @@ titanium,4.0.51,block/creative/top,illustrated,
 titanium,4.0.51,block/resource/block,illustrated,
 titanium,4.0.51,block/stone_slab_side,illustrated,
 titanium,4.0.51,block/stone_slab_top,illustrated,
-titanium,4.0.51,gui/background,review,Check interface layout and sprite bounds
-titanium,4.0.51,gui/background_alt,review,Check interface layout and sprite bounds
-titanium,4.0.51,gui/carpenter_dev,review,Check interface layout and sprite bounds
+titanium,4.0.51,gui/background,illustrated,
+titanium,4.0.51,gui/background_alt,illustrated,
+titanium,4.0.51,gui/carpenter_dev,illustrated,
 titanium,4.0.51,item/diamond/dust,illustrated,
 titanium,4.0.51,item/gold/casing,illustrated,
 titanium,4.0.51,item/gold/clump,illustrated,

@@ -1,0 +1,311 @@
+{
+  "gui/advancement": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tile:dark", 0, 0, 16, 16]
+    ]
+  },
+  "gui/altitude_sensor": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["dual:red", 0, 0, 90, 206]
+    ]
+  },
+  "gui/assembler": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["strip:orange", 0, 0, 32, 6],
+      ["strip:orange", 0, 7, 32, 7],
+      ["strip:orange", 0, 14, 14, 3],
+      ["spark:orange", 0, 18, 14, 5]
+    ]
+  },
+  "gui/banner/aeronautics": {
+    "w": 162,
+    "h": 18,
+    "scale": 2,
+    "parts": [
+      ["panorama:lime", 0, 0, 162, 18]
+    ]
+  },
+  "gui/banner/high_seas": {
+    "w": 162,
+    "h": 18,
+    "scale": 2,
+    "parts": [
+      ["panorama:blue", 0, 0, 162, 18]
+    ]
+  },
+  "gui/banner/offroad": {
+    "w": 162,
+    "h": 18,
+    "scale": 2,
+    "parts": [
+      ["panorama:orange", 0, 0, 162, 18]
+    ]
+  },
+  "gui/banner/simulated_": {
+    "w": 162,
+    "h": 18,
+    "scale": 2,
+    "parts": [
+      ["panorama:orange", 0, 0, 162, 18]
+    ]
+  },
+  "gui/diagram": {
+    "w": 512,
+    "h": 256,
+    "scale": 1,
+    "parts": [
+      ["panel:paper", 0, 64, 256, 192],
+      ["spark", 145, 113, 15, 15],
+      ["spark", 177, 145, 15, 15],
+      ["spark", 49, 161, 15, 15],
+      ["spark", 129, 161, 15, 15],
+      ["spark", 33, 209, 15, 15],
+      ["spark", 49, 209, 15, 15],
+      ["spark", 65, 209, 15, 15],
+      ["spark", 97, 209, 15, 15],
+      ["spark", 113, 209, 15, 15],
+      ["panel:paper", 64, 0, 64, 64],
+      ["well", 68, 4, 56, 56],
+      ["spark", 81, 49, 15, 11],
+      ["panel:paper", 260, 3, 88, 112],
+      ["panel:gold", 258, 131, 100, 99],
+      ["well:gold", 262, 217, 92, 9],
+      ["panel:paper", 229, 24, 23, 16],
+      ["strip:orange", 51, 52, 10, 8],
+      ["strip:paper", 19, 21, 11, 7],
+      ["strip:orange", 52, 6, 8, 4],
+      ["strip:paper", 244, 0, 7, 8],
+      ["strip:paper", 36, 53, 8, 6],
+      ["strip:gold", 256, 133, 2, 23],
+      ["strip:orange", 52, 23, 8, 3],
+      ["strip:paper", 256, 101, 4, 10],
+      ["strip:paper", 231, 22, 19, 2],
+      ["strip:paper", 162, 49, 6, 14],
+      ["strip:paper", 257, 89, 3, 12],
+      ["strip:paper", 5, 21, 7, 7],
+      ["strip:orange", 258, 75, 2, 14],
+      ["strip:paper", 6, 38, 5, 5],
+      ["strip:paper", 348, 6, 2, 18],
+      ["strip:paper", 231, 40, 19, 2],
+      ["spark:light", 244, 0, 7, 8],
+      ["spark:orange", 52, 4, 8, 8],
+      ["spark:light", 34, 18, 12, 12],
+      ["stud:light", 3, 19, 11, 11],
+      ["stud:light", 19, 19, 11, 11],
+      ["spark:orange", 52, 21, 8, 6],
+      ["panel:paper", 229, 24, 23, 16],
+      ["strip:paper", 231, 22, 19, 2],
+      ["strip:paper", 231, 40, 19, 2],
+      ["spark:light", 37, 34, 8, 5],
+      ["spark:light", 4, 36, 9, 9],
+      ["spark:light", 20, 36, 9, 9],
+      ["spark:light", 54, 36, 8, 7],
+      ["spark:light", 35, 41, 8, 5],
+      ["spark:light", 19, 50, 11, 11],
+      ["spark:light", 194, 50, 4, 9],
+      ["spark:light", 242, 50, 4, 9],
+      ["stud:orange", 51, 51, 10, 10],
+      ["spark:light", 36, 52, 8, 8]
+    ]
+  },
+  "gui/easter_egg_greeble": {
+    "w": 64,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["motes:steel", 0, 0, 64, 128]
+    ]
+  },
+  "gui/icons": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["login", 0, 0, 16, 16],
+      ["logout", 16, 0, 16, 16],
+      ["edit", 0, 16, 16, 16],
+      ["list", 16, 16, 16, 16],
+      ["cross", 32, 16, 16, 16],
+      ["gear", 48, 16, 16, 16],
+      ["plus", 0, 32, 16, 16],
+      ["plus", 16, 32, 16, 16],
+      ["plus", 32, 32, 16, 16],
+      ["plus", 48, 32, 16, 16]
+    ]
+  },
+  "gui/linked_remote": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 8, 1, 98, 109],
+      ["well:red", 15, 8, 84, 95],
+      ["strip:paper", 106, 93, 9, 4],
+      ["bar:light", 16, 112, 9, 40]
+    ]
+  },
+  "gui/linked_typewriter/linked_typewriter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 1, 0, 236, 127],
+      ["well:red", 8, 7, 222, 113],
+      ["panel:steel", 1, 145, 212, 80],
+      ["well", 5, 158, 204, 54],
+      ["panel:red", 95, 127, 36, 18],
+      ["panel:steel", 0, 127, 36, 18],
+      ["well:red", 4, 131, 28, 10],
+      ["panel:paper", 136, 127, 18, 18],
+      ["strip:orange", 61, 128, 12, 12],
+      ["strip:orange", 74, 128, 12, 12],
+      ["strip:paper", 36, 127, 24, 5],
+      ["strip:paper", 237, 110, 9, 4],
+      ["strip:steel", 39, 132, 12, 2],
+      ["strip:orange", 61, 128, 12, 12],
+      ["strip:orange", 74, 128, 12, 12],
+      ["slots", 92, 175, 36, 18],
+      ["slots", 179, 176, 18, 18]
+    ]
+  },
+  "gui/linked_typewriter/linked_typewriter_keys": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 0, 0, 238, 195],
+      ["panel:steel", 0, 225, 214, 30],
+      ["well", 6, 231, 70, 18],
+      ["slots", 8, 171, 18, 18],
+      ["slots", 184, 171, 18, 18],
+      ["slots", 213, 171, 18, 18],
+      ["slots", 80, 230, 36, 18],
+      ["slots", 167, 231, 18, 18],
+      ["slots", 190, 231, 18, 18]
+    ]
+  },
+  "gui/lock": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["locked", 4, 3, 9, 10]
+    ]
+  },
+  "gui/math_greeble_1": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["motes:steel", 0, 0, 128, 128]
+    ]
+  },
+  "gui/math_greeble_2": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["file", 0, 0, 16, 16],
+      ["list", 16, 0, 16, 16],
+      ["dots", 32, 0, 16, 16],
+      ["code", 48, 0, 16, 16],
+      ["question", 0, 16, 16, 16],
+      ["logout", 16, 16, 16, 16],
+      ["list", 32, 16, 16, 16],
+      ["up", 48, 16, 16, 16],
+      ["cheese", 0, 36, 24, 20],
+      ["cheese:green", 24, 36, 24, 20]
+    ]
+  },
+  "gui/modulating_linked_receiver": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:gold", 1, 0, 172, 99],
+      ["well:gold", 8, 7, 158, 85],
+      ["panel:red", 0, 99, 120, 18],
+      ["spark:red", 4, 103, 11, 10],
+      ["spark:red", 16, 103, 11, 10],
+      ["spark:red", 28, 103, 4, 10],
+      ["bar:red", 33, 103, 3, 10],
+      ["bar:red", 36, 103, 3, 10],
+      ["spark:red", 40, 103, 15, 10],
+      ["spark:red", 56, 103, 4, 10],
+      ["spark:red", 64, 103, 15, 10],
+      ["spark:red", 80, 103, 11, 10],
+      ["spark:red", 92, 103, 19, 10],
+      ["spark:red", 112, 103, 4, 10],
+      ["strip:paper", 173, 82, 9, 4],
+      ["bar:light", 198, 0, 7, 24],
+      ["spark:gold", 206, 1, 7, 13],
+      ["spark:red", 188, 4, 4, 4],
+      ["bar:light", 193, 4, 3, 20],
+      ["panel:red", 0, 118, 120, 16]
+    ]
+  },
+  "gui/sprites/banner": {
+    "w": 162,
+    "h": 144,
+    "scale": 2,
+    "mcmeta": {
+      "animation": {
+        "frametime": 3,
+        "height": 36,
+        "width": 324
+      }
+    },
+    "parts": [
+      ["banner:brown", 0, 0, 162, 144]
+    ]
+  },
+  "gui/sprites/default_banner": {
+    "w": 162,
+    "h": 18,
+    "scale": 2,
+    "parts": [
+      ["strip:paper", 0, 0, 162, 18]
+    ]
+  },
+  "gui/sprites/widgets/item_background": {
+    "w": 6,
+    "h": 6,
+    "scale": 8,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 6,
+          "height": 6,
+          "border": 2
+        }
+      }
+    },
+    "parts": [
+      ["knob", 0, 0, 6, 6]
+    ]
+  },
+  "gui/steering_wheel": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:orange", 224, 0, 9, 18],
+      ["meter:off", 239, 0, 6, 20],
+      ["bar:dark", 8, 10, 207, 20],
+      ["bar:dark", 8, 42, 207, 20],
+      ["bar:off", 8, 74, 207, 20],
+      ["panel:dark", 0, 96, 26, 14],
+      ["bar:dark", 8, 122, 207, 20]
+    ]
+  }
+}

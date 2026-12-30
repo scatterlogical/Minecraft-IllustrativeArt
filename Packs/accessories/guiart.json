@@ -1,0 +1,417 @@
+{
+  "gui/accessories_panel": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 161, 166],
+      ["meter", 144, 4, 13, 158],
+      ["strip:paper", 185, 0, 8, 152],
+      ["strip:paper", 161, 0, 24, 15],
+      ["spark", 165, 4, 9, 7],
+      ["strip:paper", 200, 16, 5, 15],
+      ["strip:paper", 200, 32, 5, 13],
+      ["strip:paper", 200, 46, 5, 11],
+      ["strip:paper", 193, 0, 12, 11],
+      ["strip:paper", 200, 58, 5, 9],
+      ["strip:paper", 200, 68, 5, 7],
+      ["spark:paper", 200, 16, 8, 15],
+      ["spark:paper", 209, 16, 6, 15],
+      ["bar:paper", 216, 16, 5, 15],
+      ["spark:paper", 200, 32, 8, 13],
+      ["spark:paper", 209, 32, 6, 13],
+      ["spark:paper", 216, 32, 5, 13],
+      ["spark:paper", 200, 46, 8, 11],
+      ["spark:paper", 209, 46, 6, 11],
+      ["spark:paper", 216, 46, 5, 11],
+      ["spark:paper", 200, 58, 8, 9],
+      ["spark:paper", 209, 58, 6, 9],
+      ["spark:paper", 216, 58, 5, 9],
+      ["spark:paper", 200, 68, 8, 7],
+      ["spark:paper", 209, 68, 6, 7],
+      ["spark:paper", 216, 68, 5, 7]
+    ]
+  },
+  "gui/container/accessories_inventory": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 7, 7, 162, 76],
+      ["bar", 7, 137, 162, 4],
+      ["slots", 7, 7, 18, 72],
+      ["slots", 151, 61, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/horizontal_tabs": {
+    "w": 32,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["tabs4", 0, 0, 32, 112]
+    ]
+  },
+  "gui/container/horizontal_tabs_small": {
+    "w": 19,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["tabs4", 0, 0, 19, 64]
+    ]
+  },
+  "gui/slot_frame": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["well", 0, 0, 18, 18]
+    ]
+  },
+  "gui/sprites/background_patch": {
+    "w": 15,
+    "h": 15,
+    "scale": 8,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 15,
+          "height": 15,
+          "border": 5
+        }
+      }
+    },
+    "parts": [
+      ["panel", 0, 0, 15, 15]
+    ]
+  },
+  "gui/sprites/highlight/clickbait": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["pointer", 37, 49, 313, 312]
+    ]
+  },
+  "gui/sprites/scroll_bar": {
+    "w": 6,
+    "h": 6,
+    "scale": 8,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 6,
+          "height": 6,
+          "border": 2
+        }
+      }
+    },
+    "parts": [
+      ["knob", 0, 0, 6, 6]
+    ]
+  },
+  "gui/sprites/scroll_bar_patch": {
+    "w": 6,
+    "h": 6,
+    "scale": 8,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 6,
+          "height": 6,
+          "border": 2
+        }
+      }
+    },
+    "parts": [
+      ["knob:dark", 0, 0, 6, 6]
+    ]
+  },
+  "gui/theme/all_arrow_directions": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["axes", 0, 0, 32, 32]
+    ]
+  },
+  "gui/theme/cosmetic_rainbow_icon": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["rainbow", 1, 3, 30, 26]
+    ]
+  },
+  "gui/theme/dark/button": {
+    "w": 64,
+    "h": 192,
+    "scale": 2,
+    "parts": [
+      ["stacked3:dark", 0, 0, 64, 192]
+    ]
+  },
+  "gui/theme/dark/button_toggle_rounded": {
+    "w": 64,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["stacked4:dark", 0, 0, 64, 256]
+    ]
+  },
+  "gui/theme/dark/crafting_grid": {
+    "w": 48,
+    "h": 88,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 48, 88],
+      ["slots", 6, 6, 36, 36],
+      ["slots", 15, 64, 18, 18]
+    ]
+  },
+  "gui/theme/dark/entity_view/full_armor": {
+    "w": 120,
+    "h": 138,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 120, 138],
+      ["border", 7, 24, 22, 82],
+      ["border", 91, 24, 22, 82],
+      ["slots", 6, 29, 18, 72],
+      ["slots", 96, 29, 18, 72]
+    ]
+  },
+  "gui/theme/dark/entity_view/single_armor": {
+    "w": 120,
+    "h": 138,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 120, 138],
+      ["screen", 7, 45, 22, 28],
+      ["screen", 91, 45, 22, 28],
+      ["slots", 6, 50, 18, 18],
+      ["slots", 96, 50, 18, 18]
+    ]
+  },
+  "gui/theme/dark/entity_view/single_armor_saddle": {
+    "w": 120,
+    "h": 138,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 120, 138],
+      ["screen", 7, 45, 22, 28],
+      ["screen", 91, 45, 22, 28],
+      ["border", 7, 109, 22, 22],
+      ["slots", 6, 50, 18, 18],
+      ["slots", 96, 50, 18, 18],
+      ["slots", 6, 114, 18, 18]
+    ]
+  },
+  "gui/theme/dark/inset": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["well:dark", 0, 0, 15, 15]
+    ]
+  },
+  "gui/theme/dark/panel": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["panel:dark", 0, 0, 15, 15]
+    ]
+  },
+  "gui/theme/dark/player_inv/with_crafting": {
+    "w": 234,
+    "h": 88,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 234, 88],
+      ["slots", 6, 6, 162, 54],
+      ["slots", 192, 6, 36, 36],
+      ["slots", 6, 64, 162, 18],
+      ["slots", 171, 64, 18, 18],
+      ["slots", 201, 64, 18, 18]
+    ]
+  },
+  "gui/theme/dark/player_inv/without_crafting": {
+    "w": 195,
+    "h": 88,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 195, 88],
+      ["slots", 6, 6, 162, 54],
+      ["slots", 6, 64, 162, 18],
+      ["slots", 171, 64, 18, 18]
+    ]
+  },
+  "gui/theme/dark/scrollbar": {
+    "w": 64,
+    "h": 32,
+    "scale": 2,
+    "parts": [
+      ["hatch", 0, 0, 12, 16],
+      ["hatch:dark", 0, 16, 12, 16],
+      ["hatch", 13, 0, 12, 16],
+      ["hatch:dark", 13, 16, 12, 16],
+      ["bar", 26, 0, 6, 32],
+      ["well", 33, 0, 16, 32]
+    ]
+  },
+  "gui/theme/dark/slot": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["well:dark", 0, 0, 18, 18]
+    ]
+  },
+  "gui/theme/dark/toggle_background": {
+    "w": 36,
+    "h": 36,
+    "scale": 4,
+    "parts": [
+      ["well:dark", 0, 0, 36, 36]
+    ]
+  },
+  "gui/theme/light/button": {
+    "w": 64,
+    "h": 192,
+    "scale": 2,
+    "parts": [
+      ["stacked3", 0, 0, 64, 192]
+    ]
+  },
+  "gui/theme/light/button_toggle_rounded": {
+    "w": 64,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["stacked4", 0, 0, 64, 256]
+    ]
+  },
+  "gui/theme/light/crafting_grid": {
+    "w": 48,
+    "h": 88,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 48, 88],
+      ["slots", 6, 6, 36, 36],
+      ["slots", 15, 64, 18, 18]
+    ]
+  },
+  "gui/theme/light/entity_view/full_armor": {
+    "w": 120,
+    "h": 138,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 120, 138],
+      ["border", 7, 24, 22, 82],
+      ["border", 91, 24, 22, 82],
+      ["slots", 6, 29, 18, 72],
+      ["slots", 96, 29, 18, 72]
+    ]
+  },
+  "gui/theme/light/entity_view/single_armor": {
+    "w": 120,
+    "h": 138,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 120, 138],
+      ["well", 7, 45, 22, 28],
+      ["well", 91, 45, 22, 28],
+      ["slots", 6, 50, 18, 18],
+      ["slots", 96, 50, 18, 18]
+    ]
+  },
+  "gui/theme/light/entity_view/single_armor_saddled": {
+    "w": 120,
+    "h": 138,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 120, 138],
+      ["well", 7, 45, 22, 28],
+      ["well", 91, 45, 22, 28],
+      ["border", 7, 109, 22, 22],
+      ["slots", 6, 50, 18, 18],
+      ["slots", 96, 50, 18, 18],
+      ["slots", 6, 114, 18, 18]
+    ]
+  },
+  "gui/theme/light/inset": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["well", 0, 0, 15, 15]
+    ]
+  },
+  "gui/theme/light/panel": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["panel", 0, 0, 15, 15]
+    ]
+  },
+  "gui/theme/light/player_inv/with_crafting": {
+    "w": 234,
+    "h": 88,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 234, 88],
+      ["slots", 6, 6, 162, 54],
+      ["slots", 192, 6, 36, 36],
+      ["slots", 6, 64, 162, 18],
+      ["slots", 171, 64, 18, 18],
+      ["slots", 201, 64, 18, 18]
+    ]
+  },
+  "gui/theme/light/player_inv/without_crafting": {
+    "w": 195,
+    "h": 88,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 195, 88],
+      ["slots", 6, 6, 162, 54],
+      ["slots", 6, 64, 162, 18],
+      ["slots", 171, 64, 18, 18]
+    ]
+  },
+  "gui/theme/light/scrollbar": {
+    "w": 64,
+    "h": 32,
+    "scale": 2,
+    "parts": [
+      ["hatch", 0, 0, 12, 16],
+      ["hatch:dark", 0, 16, 12, 16],
+      ["hatch", 13, 0, 12, 16],
+      ["hatch:dark", 13, 16, 12, 16],
+      ["bar", 26, 0, 6, 32],
+      ["well", 33, 0, 16, 32]
+    ]
+  },
+  "gui/theme/light/slot": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["well", 0, 0, 18, 18]
+    ]
+  },
+  "gui/theme/light/toggle_background": {
+    "w": 36,
+    "h": 36,
+    "scale": 4,
+    "parts": [
+      ["well", 0, 0, 36, 36]
+    ]
+  }
+}

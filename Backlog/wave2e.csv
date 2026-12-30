@@ -220,36 +220,36 @@ simplylight,1.5.3,block/omni/omni_yellow,illustrated,
 simplylight,1.5.3,block/omni2,illustrated,
 simplylight,1.5.3,block/panel/illuminant_panel,illustrated,
 simplylight,1.5.3,block/panel/illuminant_panel_black,illustrated,
-simplylight,1.5.3,block/panel/illuminant_panel_black_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/panel/illuminant_panel_black_ctm,illustrated,
 simplylight,1.5.3,block/panel/illuminant_panel_blue,illustrated,
-simplylight,1.5.3,block/panel/illuminant_panel_blue_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/panel/illuminant_panel_blue_ctm,illustrated,
 simplylight,1.5.3,block/panel/illuminant_panel_brown,illustrated,
-simplylight,1.5.3,block/panel/illuminant_panel_brown_ctm,native,Preserve connected texture metadata or mask
-simplylight,1.5.3,block/panel/illuminant_panel_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/panel/illuminant_panel_brown_ctm,illustrated,
+simplylight,1.5.3,block/panel/illuminant_panel_ctm,illustrated,
 simplylight,1.5.3,block/panel/illuminant_panel_cyan,illustrated,
-simplylight,1.5.3,block/panel/illuminant_panel_cyan_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/panel/illuminant_panel_cyan_ctm,illustrated,
 simplylight,1.5.3,block/panel/illuminant_panel_gray,illustrated,
-simplylight,1.5.3,block/panel/illuminant_panel_gray_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/panel/illuminant_panel_gray_ctm,illustrated,
 simplylight,1.5.3,block/panel/illuminant_panel_green,illustrated,
-simplylight,1.5.3,block/panel/illuminant_panel_green_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/panel/illuminant_panel_green_ctm,illustrated,
 simplylight,1.5.3,block/panel/illuminant_panel_light_blue,illustrated,
-simplylight,1.5.3,block/panel/illuminant_panel_light_blue_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/panel/illuminant_panel_light_blue_ctm,illustrated,
 simplylight,1.5.3,block/panel/illuminant_panel_light_gray,illustrated,
-simplylight,1.5.3,block/panel/illuminant_panel_light_gray_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/panel/illuminant_panel_light_gray_ctm,illustrated,
 simplylight,1.5.3,block/panel/illuminant_panel_lime,illustrated,
-simplylight,1.5.3,block/panel/illuminant_panel_lime_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/panel/illuminant_panel_lime_ctm,illustrated,
 simplylight,1.5.3,block/panel/illuminant_panel_magenta,illustrated,
-simplylight,1.5.3,block/panel/illuminant_panel_magenta_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/panel/illuminant_panel_magenta_ctm,illustrated,
 simplylight,1.5.3,block/panel/illuminant_panel_orange,illustrated,
-simplylight,1.5.3,block/panel/illuminant_panel_orange_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/panel/illuminant_panel_orange_ctm,illustrated,
 simplylight,1.5.3,block/panel/illuminant_panel_pink,illustrated,
-simplylight,1.5.3,block/panel/illuminant_panel_pink_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/panel/illuminant_panel_pink_ctm,illustrated,
 simplylight,1.5.3,block/panel/illuminant_panel_purple,illustrated,
-simplylight,1.5.3,block/panel/illuminant_panel_purple_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/panel/illuminant_panel_purple_ctm,illustrated,
 simplylight,1.5.3,block/panel/illuminant_panel_red,illustrated,
-simplylight,1.5.3,block/panel/illuminant_panel_red_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/panel/illuminant_panel_red_ctm,illustrated,
 simplylight,1.5.3,block/panel/illuminant_panel_yellow,illustrated,
-simplylight,1.5.3,block/panel/illuminant_panel_yellow_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/panel/illuminant_panel_yellow_ctm,illustrated,
 simplylight,1.5.3,block/post/post_lightface_black,illustrated,
 simplylight,1.5.3,block/post/post_lightface_blue,illustrated,
 simplylight,1.5.3,block/post/post_lightface_brown,illustrated,
@@ -268,41 +268,41 @@ simplylight,1.5.3,block/post/post_lightface_yellow,illustrated,
 simplylight,1.5.3,block/post_lightface,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_black,illustrated,
-simplylight,1.5.3,block/slab/illuminant_slab_black_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/slab/illuminant_slab_black_ctm,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_blue,illustrated,
-simplylight,1.5.3,block/slab/illuminant_slab_blue_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/slab/illuminant_slab_blue_ctm,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_brown,illustrated,
-simplylight,1.5.3,block/slab/illuminant_slab_brown_ctm,native,Preserve connected texture metadata or mask
-simplylight,1.5.3,block/slab/illuminant_slab_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/slab/illuminant_slab_brown_ctm,illustrated,
+simplylight,1.5.3,block/slab/illuminant_slab_ctm,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_cyan,illustrated,
-simplylight,1.5.3,block/slab/illuminant_slab_cyan_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/slab/illuminant_slab_cyan_ctm,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_down,illustrated,
-simplylight,1.5.3,block/slab/illuminant_slab_down_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/slab/illuminant_slab_down_ctm,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_gray,illustrated,
-simplylight,1.5.3,block/slab/illuminant_slab_gray_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/slab/illuminant_slab_gray_ctm,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_green,illustrated,
-simplylight,1.5.3,block/slab/illuminant_slab_green_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/slab/illuminant_slab_green_ctm,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_light_blue,illustrated,
-simplylight,1.5.3,block/slab/illuminant_slab_light_blue_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/slab/illuminant_slab_light_blue_ctm,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_light_gray,illustrated,
-simplylight,1.5.3,block/slab/illuminant_slab_light_gray_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/slab/illuminant_slab_light_gray_ctm,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_lime,illustrated,
-simplylight,1.5.3,block/slab/illuminant_slab_lime_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/slab/illuminant_slab_lime_ctm,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_magenta,illustrated,
-simplylight,1.5.3,block/slab/illuminant_slab_magenta_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/slab/illuminant_slab_magenta_ctm,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_orange,illustrated,
-simplylight,1.5.3,block/slab/illuminant_slab_orange_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/slab/illuminant_slab_orange_ctm,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_pink,illustrated,
-simplylight,1.5.3,block/slab/illuminant_slab_pink_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/slab/illuminant_slab_pink_ctm,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_purple,illustrated,
-simplylight,1.5.3,block/slab/illuminant_slab_purple_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/slab/illuminant_slab_purple_ctm,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_red,illustrated,
-simplylight,1.5.3,block/slab/illuminant_slab_red_ctm,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/slab/illuminant_slab_red_ctm,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_sides,illustrated,
 simplylight,1.5.3,block/slab/illuminant_slab_yellow,illustrated,
-simplylight,1.5.3,block/slab/illuminant_slab_yellow_ctm,native,Preserve connected texture metadata or mask
-simplylight,1.5.3,gui/small_editor,review,Check GUI layout
-simplylight,1.5.3,gui/switch,review,Check GUI layout
+simplylight,1.5.3,block/slab/illuminant_slab_yellow_ctm,illustrated,
+simplylight,1.5.3,gui/small_editor,illustrated,
+simplylight,1.5.3,gui/switch,illustrated,
 xtonesreworked,1.1.1-1.21.1,block/agon/agon_block_0_white,illustrated,
 xtonesreworked,1.1.1-1.21.1,block/agon/agon_block_10_red,illustrated,
 xtonesreworked,1.1.1-1.21.1,block/agon/agon_block_11_orange,illustrated,

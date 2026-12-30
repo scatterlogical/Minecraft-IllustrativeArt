@@ -2,8 +2,5 @@
   "namespace": "cucumber",
   "version": "8.0.16",
   "native": {},
-  "review": {
-    "gui/icons": "Check GUI sheet offsets and states",
-    "gui/widgets": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

@@ -3,7 +3,6 @@
   "version": "2.7.1",
   "native": {},
   "review": {
-    "gui/roly_poly_chest": "Check interface layout and sprite bounds",
     "item/armor/acorn": "Check mapped mesh UVs"
   }
 }

@@ -22,7 +22,7 @@ coasterfins,0.2.2,block/toutatis_cart_trim,review,Needs dedicated drawing or mod
 coasterfins,0.2.2,block/toutatis_front,review,Needs dedicated drawing or model verification
 coasterfins,0.2.2,block/toutatis_front_detail,review,Needs dedicated drawing or model verification
 coasterfins,0.2.2,block/toutatis_front_trim,review,Needs dedicated drawing or model verification
-coasterfins,0.2.2,gui/station,review,Check interface layout and sprite bounds
+coasterfins,0.2.2,gui/station,illustrated,
 coasterfins,0.2.2,item/cart_painter,illustrated,
 coasterfins,0.2.2,item/cart_support_tool,illustrated,
 coasterfins,0.2.2,item/current_buoyancy,illustrated,
@@ -259,27 +259,27 @@ simulated,1.3.2,effects/fire_palette,review,Check particle transparency and timi
 simulated,1.3.2,entity/diagram_large,illustrated,
 simulated,1.3.2,entity/diagram_medium,illustrated,
 simulated,1.3.2,entity/diagram_small,illustrated,
-simulated,1.3.2,gui/advancement,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/altitude_sensor,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/assembler,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/banner/aeronautics,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/banner/high_seas,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/banner/offroad,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/banner/simulated_,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/diagram,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/easter_egg_greeble,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/icons,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/linked_remote,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/linked_typewriter/linked_typewriter,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/linked_typewriter/linked_typewriter_keys,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/lock,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/math_greeble_1,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/math_greeble_2,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/modulating_linked_receiver,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/sprites/banner,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/sprites/default_banner,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/sprites/widgets/item_background,review,Check interface layout and sprite bounds
-simulated,1.3.2,gui/steering_wheel,review,Check interface layout and sprite bounds
+simulated,1.3.2,gui/advancement,illustrated,
+simulated,1.3.2,gui/altitude_sensor,illustrated,
+simulated,1.3.2,gui/assembler,illustrated,
+simulated,1.3.2,gui/banner/aeronautics,illustrated,
+simulated,1.3.2,gui/banner/high_seas,illustrated,
+simulated,1.3.2,gui/banner/offroad,illustrated,
+simulated,1.3.2,gui/banner/simulated_,illustrated,
+simulated,1.3.2,gui/diagram,illustrated,
+simulated,1.3.2,gui/easter_egg_greeble,illustrated,
+simulated,1.3.2,gui/icons,illustrated,
+simulated,1.3.2,gui/linked_remote,illustrated,
+simulated,1.3.2,gui/linked_typewriter/linked_typewriter,illustrated,
+simulated,1.3.2,gui/linked_typewriter/linked_typewriter_keys,illustrated,
+simulated,1.3.2,gui/lock,illustrated,
+simulated,1.3.2,gui/math_greeble_1,illustrated,
+simulated,1.3.2,gui/math_greeble_2,illustrated,
+simulated,1.3.2,gui/modulating_linked_receiver,illustrated,
+simulated,1.3.2,gui/sprites/banner,illustrated,
+simulated,1.3.2,gui/sprites/default_banner,illustrated,
+simulated,1.3.2,gui/sprites/widgets/item_background,illustrated,
+simulated,1.3.2,gui/steering_wheel,illustrated,
 simulated,1.3.2,item/contraption_diagram,illustrated,
 simulated,1.3.2,item/engine_assembly,illustrated,
 simulated,1.3.2,item/gyroscopic_mechanism,illustrated,

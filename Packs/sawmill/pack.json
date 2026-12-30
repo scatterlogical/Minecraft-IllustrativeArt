@@ -2,10 +2,5 @@
   "namespace": "sawmill",
   "version": "1.21-1.8.1",
   "native": {},
-  "review": {
-    "gui/container/sawmill": "Check GUI sheet offsets and states",
-    "gui/container/sawmill_search": "Check GUI sheet offsets and states",
-    "gui/container/sawmill_search_wide": "Check GUI sheet offsets and states",
-    "gui/container/sawmill_wide": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

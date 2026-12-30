@@ -170,52 +170,52 @@ securitycraft,1.10.2.1,entity/security_sea_boat/mangrove,illustrated,
 securitycraft,1.10.2.1,entity/security_sea_boat/oak,illustrated,
 securitycraft,1.10.2.1,entity/security_sea_boat/spruce,illustrated,
 securitycraft,1.10.2.1,entity/sentry,illustrated,
-securitycraft,1.10.2.1,gui/container/alarm,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/alarm_options,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/blank,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/block_change_detector,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/block_pocket_manager,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/block_pocket_manager_confirm,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/block_pocket_manager_storage,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/briefcase_inventory,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/check_passcode,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/color_chooser,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/customize0,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/customize1,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/customize2,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/customize3,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/customize4,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/customize5,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/customize6,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/edit_module,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/inventory_scanner_enhanced_gui,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/inventory_scanner_gui,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/keycard_holder,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/keycard_reader,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/laser_block,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/mrat,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/projector,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/secure_redstone_interface,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/secure_trading_station,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/secure_trading_station_owner,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/secure_trading_station_owner_storage,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/secure_trading_station_storage,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/single_lens,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/sonic_security_system,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/srat,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/state_selector,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/trophy_system,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/container/universal_block_reinforcer,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/info_book_texture,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/info_book_texture_special,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/info_book_title_page,review,Check interface layout and sprite bounds
+securitycraft,1.10.2.1,gui/container/alarm,illustrated,
+securitycraft,1.10.2.1,gui/container/alarm_options,illustrated,
+securitycraft,1.10.2.1,gui/container/blank,illustrated,
+securitycraft,1.10.2.1,gui/container/block_change_detector,illustrated,
+securitycraft,1.10.2.1,gui/container/block_pocket_manager,illustrated,
+securitycraft,1.10.2.1,gui/container/block_pocket_manager_confirm,illustrated,
+securitycraft,1.10.2.1,gui/container/block_pocket_manager_storage,illustrated,
+securitycraft,1.10.2.1,gui/container/briefcase_inventory,illustrated,
+securitycraft,1.10.2.1,gui/container/check_passcode,illustrated,
+securitycraft,1.10.2.1,gui/container/color_chooser,illustrated,
+securitycraft,1.10.2.1,gui/container/customize0,illustrated,
+securitycraft,1.10.2.1,gui/container/customize1,illustrated,
+securitycraft,1.10.2.1,gui/container/customize2,illustrated,
+securitycraft,1.10.2.1,gui/container/customize3,illustrated,
+securitycraft,1.10.2.1,gui/container/customize4,illustrated,
+securitycraft,1.10.2.1,gui/container/customize5,illustrated,
+securitycraft,1.10.2.1,gui/container/customize6,illustrated,
+securitycraft,1.10.2.1,gui/container/edit_module,illustrated,
+securitycraft,1.10.2.1,gui/container/inventory_scanner_enhanced_gui,illustrated,
+securitycraft,1.10.2.1,gui/container/inventory_scanner_gui,illustrated,
+securitycraft,1.10.2.1,gui/container/keycard_holder,illustrated,
+securitycraft,1.10.2.1,gui/container/keycard_reader,illustrated,
+securitycraft,1.10.2.1,gui/container/laser_block,illustrated,
+securitycraft,1.10.2.1,gui/container/mrat,illustrated,
+securitycraft,1.10.2.1,gui/container/projector,illustrated,
+securitycraft,1.10.2.1,gui/container/secure_redstone_interface,illustrated,
+securitycraft,1.10.2.1,gui/container/secure_trading_station,illustrated,
+securitycraft,1.10.2.1,gui/container/secure_trading_station_owner,illustrated,
+securitycraft,1.10.2.1,gui/container/secure_trading_station_owner_storage,illustrated,
+securitycraft,1.10.2.1,gui/container/secure_trading_station_storage,illustrated,
+securitycraft,1.10.2.1,gui/container/single_lens,illustrated,
+securitycraft,1.10.2.1,gui/container/sonic_security_system,illustrated,
+securitycraft,1.10.2.1,gui/container/srat,illustrated,
+securitycraft,1.10.2.1,gui/container/state_selector,illustrated,
+securitycraft,1.10.2.1,gui/container/trophy_system,illustrated,
+securitycraft,1.10.2.1,gui/container/universal_block_reinforcer,illustrated,
+securitycraft,1.10.2.1,gui/info_book_texture,illustrated,
+securitycraft,1.10.2.1,gui/info_book_texture_special,illustrated,
+securitycraft,1.10.2.1,gui/info_book_title_page,illustrated,
 securitycraft,1.10.2.1,gui/sprites/alarm/play_sound,illustrated,
 securitycraft,1.10.2.1,gui/sprites/alarm/play_sound_highlighted,illustrated,
-securitycraft,1.10.2.1,gui/sprites/hud/camera/background,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/hud/camera/live,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/hud/camera/night_vision_inactive,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/hud/camera/redstone_module_not_present,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/hud/camera/redstone_module_present,review,Check interface layout and sprite bounds
+securitycraft,1.10.2.1,gui/sprites/hud/camera/background,illustrated,
+securitycraft,1.10.2.1,gui/sprites/hud/camera/live,illustrated,
+securitycraft,1.10.2.1,gui/sprites/hud/camera/night_vision_inactive,illustrated,
+securitycraft,1.10.2.1,gui/sprites/hud/camera/redstone_module_not_present,illustrated,
+securitycraft,1.10.2.1,gui/sprites/hud/camera/redstone_module_present,illustrated,
 securitycraft,1.10.2.1,gui/sprites/projector/horizontal,illustrated,
 securitycraft,1.10.2.1,gui/sprites/projector/vertical,illustrated,
 securitycraft,1.10.2.1,gui/sprites/sc_manual/customizable,illustrated,
@@ -236,27 +236,27 @@ securitycraft,1.10.2.1,gui/sprites/sc_manual/passcode_protected,illustrated,
 securitycraft,1.10.2.1,gui/sprites/sc_manual/passcode_protected_highlighted,illustrated,
 securitycraft,1.10.2.1,gui/sprites/sc_manual/view_activated,illustrated,
 securitycraft,1.10.2.1,gui/sprites/sc_manual/view_activated_highlighted,illustrated,
-securitycraft,1.10.2.1,gui/sprites/sentry/aggressive,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sentry/attack_hostile,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sentry/attack_hostile_and_players,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sentry/attack_players,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sentry/camouflage,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sentry/idle,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/slot/lens,review,Check interface layout and sprite bounds
+securitycraft,1.10.2.1,gui/sprites/sentry/aggressive,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sentry/attack_hostile,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sentry/attack_hostile_and_players,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sentry/attack_players,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sentry/camouflage,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sentry/idle,illustrated,
+securitycraft,1.10.2.1,gui/sprites/slot/lens,illustrated,
 securitycraft,1.10.2.1,gui/sprites/sonic_security_system/no_sound,illustrated,
 securitycraft,1.10.2.1,gui/sprites/sonic_security_system/sound,illustrated,
-securitycraft,1.10.2.1,gui/sprites/widget/color_chooser/field_selector,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/widget/color_chooser/field_selector_highlighted,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/widget/color_chooser/hue_slider,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/widget/color_chooser/hue_slider_highlighted,review,Check interface layout and sprite bounds
+securitycraft,1.10.2.1,gui/sprites/widget/color_chooser/field_selector,illustrated,
+securitycraft,1.10.2.1,gui/sprites/widget/color_chooser/field_selector_highlighted,illustrated,
+securitycraft,1.10.2.1,gui/sprites/widget/color_chooser/hue_slider,illustrated,
+securitycraft,1.10.2.1,gui/sprites/widget/color_chooser/hue_slider_highlighted,illustrated,
 securitycraft,1.10.2.1,gui/sprites/widget/random,illustrated,
-securitycraft,1.10.2.1,gui/sprites/widget/random_inactive,review,Check interface layout and sprite bounds
+securitycraft,1.10.2.1,gui/sprites/widget/random_inactive,illustrated,
 securitycraft,1.10.2.1,gui/sprites/widget/reset,illustrated,
-securitycraft,1.10.2.1,gui/sprites/widget/reset_inactive,review,Check interface layout and sprite bounds
+securitycraft,1.10.2.1,gui/sprites/widget/reset_inactive,illustrated,
 securitycraft,1.10.2.1,gui/sprites/widget/return,illustrated,
-securitycraft,1.10.2.1,gui/sprites/widget/return_inactive,review,Check interface layout and sprite bounds
+securitycraft,1.10.2.1,gui/sprites/widget/return_inactive,illustrated,
 securitycraft,1.10.2.1,gui/sprites/widget/save,illustrated,
-securitycraft,1.10.2.1,gui/sprites/widget/save_inactive,review,Check interface layout and sprite bounds
+securitycraft,1.10.2.1,gui/sprites/widget/save_inactive,illustrated,
 securitycraft,1.10.2.1,item/acacia_security_sea_boat,illustrated,
 securitycraft,1.10.2.1,item/admin_tool,illustrated,
 securitycraft,1.10.2.1,item/bamboo_security_sea_raft,illustrated,

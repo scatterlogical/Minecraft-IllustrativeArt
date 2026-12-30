@@ -1,0 +1,66 @@
+{
+  "gui/filter_copy": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["copy", 51, 0, 410, 512]
+    ]
+  },
+  "gui/filter_paste": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["clipboard", 32, 32, 416, 448]
+    ]
+  },
+  "gui/filter_resource_rotation": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["reset", 0, 3, 512, 506]
+    ]
+  },
+  "gui/filter_scan_storage": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["choice_list", 41, 41, 430, 430]
+    ]
+  },
+  "gui/graph_left": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["left", 0, 41, 512, 429]
+    ]
+  },
+  "gui/graph_right": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["right", 0, 41, 512, 429]
+    ]
+  },
+  "gui/label_delete": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["cross", 119, 120, 273, 272]
+    ]
+  },
+  "gui/trash_can": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["delete", 31, 0, 450, 512]
+    ]
+  }
+}

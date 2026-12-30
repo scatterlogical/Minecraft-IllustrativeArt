@@ -1,0 +1,12 @@
+{
+  "gui/buttons": {
+    "w": 5,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["slate", 0, 0, 5, 5],
+      ["slate:hot", 0, 5, 5, 5],
+      ["slate:off", 0, 10, 5, 5]
+    ]
+  }
+}

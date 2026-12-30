@@ -109,12 +109,12 @@ integratedtunnels,1.13.0,aspects/write/world/fluid/export,illustrated,
 integratedtunnels,1.13.0,aspects/write/world/fluid/import,illustrated,
 integratedtunnels,1.13.0,aspects/write/world/item/block/export,illustrated,
 integratedtunnels,1.13.0,aspects/write/world/item/block/import,illustrated,
-integratedtunnels,1.13.0,gui/infobook/allparts,review,Infobook diagram layout
-integratedtunnels,1.13.0,gui/infobook/complexnetwork,review,Infobook diagram layout
-integratedtunnels,1.13.0,gui/infobook/exporter,review,Infobook diagram layout
-integratedtunnels,1.13.0,gui/infobook/importer,review,Infobook diagram layout
-integratedtunnels,1.13.0,gui/infobook/importerexporter,review,Infobook diagram layout
-integratedtunnels,1.13.0,gui/part_interface_settings,review,Infobook diagram layout
+integratedtunnels,1.13.0,gui/infobook/allparts,native,instructional_screenshot
+integratedtunnels,1.13.0,gui/infobook/complexnetwork,native,instructional_screenshot
+integratedtunnels,1.13.0,gui/infobook/exporter,native,instructional_screenshot
+integratedtunnels,1.13.0,gui/infobook/importer,native,instructional_screenshot
+integratedtunnels,1.13.0,gui/infobook/importerexporter,native,instructional_screenshot
+integratedtunnels,1.13.0,gui/part_interface_settings,illustrated,
 integratedtunnels,1.13.0,part/exporter_energy_active,illustrated,
 integratedtunnels,1.13.0,part/exporter_energy_error,illustrated,
 integratedtunnels,1.13.0,part/exporter_energy_inactive,illustrated,

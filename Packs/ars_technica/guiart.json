@@ -1,0 +1,20 @@
+{
+  "gui/abstract/composite_effect": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["border:gold", 0, 0, 18, 18]
+    ]
+  },
+  "gui/source_motor_screen": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:purple", 0, 0, 235, 99],
+      ["well:red", 7, 38, 213, 8],
+      ["slots", 202, 75, 18, 18]
+    ]
+  }
+}

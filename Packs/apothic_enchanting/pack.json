@@ -1,19 +1,15 @@
 {
   "namespace": "apothic_enchanting",
   "version": "1.6.4",
-  "native": {},
+  "native": {
+    "gui/book/slot_selector": "instructional_screenshot",
+    "gui/book/ench_info_scn": "instructional_screenshot",
+    "gui/book/weights": "instructional_screenshot",
+    "gui/book/power_slider": "instructional_screenshot",
+    "gui/book/enchantments_window": "instructional_screenshot"
+  },
   "review": {
     "blocks/blazing_hellshelf": "Check aspect and frame timing",
-    "gui/book/ench_info_scn": "Needs dedicated drawing or model verification",
-    "gui/book/enchantments_window": "Needs dedicated drawing or model verification",
-    "gui/book/power_slider": "Needs dedicated drawing or model verification",
-    "gui/book/question_mark": "Needs dedicated drawing or model verification",
-    "gui/book/slot_selector": "Needs dedicated drawing or model verification",
-    "gui/book/weights": "Needs dedicated drawing or model verification",
-    "gui/enchanting_info": "Needs dedicated drawing or model verification",
-    "gui/enchanting_jei": "Needs dedicated drawing or model verification",
-    "gui/enchanting_table": "Needs dedicated drawing or model verification",
-    "gui/library": "Needs dedicated drawing or model verification",
     "items/1occult_ender_lead_souls": "Check aspect and frame timing",
     "items/2occult_ender_lead_souls": "Check aspect and frame timing",
     "items/infused_breath": "Check aspect and frame timing",

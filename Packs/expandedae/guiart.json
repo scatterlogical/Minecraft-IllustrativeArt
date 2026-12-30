@@ -1,0 +1,10 @@
+{
+  "gui/states": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["checker:pink", 0, 0, 256, 256]
+    ]
+  }
+}

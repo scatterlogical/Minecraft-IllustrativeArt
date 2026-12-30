@@ -1,0 +1,287 @@
+{
+  "gui/blackboard": {
+    "w": 32,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["dual:light", 0, 0, 32, 16]
+    ]
+  },
+  "gui/cannon_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:gold", 0, 0, 176, 166],
+      ["well:orange", 125, 11, 43, 59],
+      ["spark", 108, 16, 12, 6],
+      ["bar", 73, 18, 19, 2],
+      ["meter:purple", 17, 23, 14, 38],
+      ["border", 55, 23, 58, 40],
+      ["well", 82, 32, 22, 22],
+      ["slots", 37, 34, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/cannon_overlay": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["border:dark", 0, 0, 256, 256]
+    ]
+  },
+  "gui/config_background": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tile:dark", 0, 0, 16, 16]
+    ]
+  },
+  "gui/config_background_old": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["planks", 0, 0, 16, 16]
+    ]
+  },
+  "gui/credist_background": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["planks", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hearts_bleeding": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["heart:red", 0, 0, 7, 7],
+      ["heart:half", 9, 0, 4, 7],
+      ["heart:red", 0, 8, 7, 7],
+      ["heart:half", 9, 8, 4, 7]
+    ]
+  },
+  "gui/lunch_basket_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/notice_board_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["well:orange", 81, 10, 62, 62],
+      ["well:orange", 88, 13, 48, 56],
+      ["slots", 34, 32, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/present_empty_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 11, 10, 28, 30],
+      ["well", 50, 15, 110, 55],
+      ["well:purple", 14, 45, 22, 22],
+      ["slots", 16, 19, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/present_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 11, 10, 28, 30],
+      ["well", 50, 15, 110, 55],
+      ["well:purple", 14, 45, 22, 22],
+      ["slots", 16, 19, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/pulley_block_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 4, 4, 45, 59],
+      ["border", 68, 4, 57, 70],
+      ["spark", 146, 4, 16, 6],
+      ["spark", 27, 9, 5, 6],
+      ["border", 127, 9, 39, 53],
+      ["border", 26, 10, 31, 28],
+      ["spark", 16, 17, 5, 6],
+      ["spark", 140, 24, 6, 7],
+      ["spark", 116, 33, 6, 5],
+      ["bar", 134, 56, 10, 4],
+      ["bar", 120, 57, 9, 4],
+      ["spark", 54, 64, 8, 7],
+      ["bar", 15, 73, 10, 3],
+      ["spark", 81, 74, 6, 5],
+      ["bar", 4, 81, 3, 10],
+      ["bar", 169, 97, 3, 14],
+      ["bar", 18, 137, 15, 4],
+      ["bar", 37, 137, 7, 4],
+      ["bar", 144, 137, 7, 4],
+      ["bar", 151, 137, 21, 4],
+      ["slots", 78, 38, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/red_merchant": {
+    "w": 512,
+    "h": 256,
+    "scale": 1,
+    "parts": [
+      ["panel:paper", 0, 0, 276, 166],
+      ["well:red", 128, 5, 120, 17],
+      ["well", 4, 17, 97, 142],
+      ["well", 215, 33, 26, 26],
+      ["panel:paper", 279, 73, 61, 27],
+      ["panel:paper", 276, 0, 64, 21],
+      ["well", 280, 4, 7, 13],
+      ["well:blue", 289, 4, 10, 13],
+      ["screen", 301, 4, 10, 13],
+      ["spark:red", 315, 4, 21, 13],
+      ["panel:paper", 280, 35, 50, 26],
+      ["spark:red", 284, 41, 14, 16],
+      ["spark:red", 311, 41, 14, 16],
+      ["spark", 300, 45, 9, 7],
+      ["strip:paper", 276, 21, 36, 14],
+      ["well", 280, 25, 6, 6],
+      ["well:blue", 290, 25, 8, 6],
+      ["screen", 302, 25, 6, 6],
+      ["panel:paper", 279, 73, 88, 27],
+      ["spark:paper", 15, 171, 20, 9],
+      ["bar:red", 0, 176, 9, 2],
+      ["strip:steel", 0, 181, 102, 15],
+      ["bar:green", 4, 187, 94, 3],
+      ["strip:paper", 0, 199, 12, 27],
+      ["bar", 4, 203, 3, 19],
+      ["slots", 135, 36, 18, 18],
+      ["slots", 161, 36, 18, 18],
+      ["slots", 107, 83, 162, 54],
+      ["slots", 107, 141, 162, 18]
+    ]
+  },
+  "gui/sack_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/slime_overlay": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["vines", 0, 0, 256, 256]
+    ]
+  },
+  "gui/slots/key": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["key", 0, 0, 16, 16]
+    ]
+  },
+  "gui/slots/quiver": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["quiver", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/blackboard/dye_button": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["tile:light", 0, 0, 10, 10]
+    ]
+  },
+  "gui/sprites/blackboard/dye_outline": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["border", 0, 0, 12, 12]
+    ]
+  },
+  "gui/sprites/blackboard/outline": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["border", 0, 0, 8, 8]
+    ]
+  },
+  "gui/sprites/notice_board/paper": {
+    "w": 48,
+    "h": 56,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 48, 56]
+    ]
+  },
+  "gui/sprites/present/overlay": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["corners", 0, 0, 16, 16]
+    ]
+  },
+  "gui/tattered_book": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["leafpage", 20, 1, 146, 180],
+      ["revert", 3, 194, 23, 11],
+      ["revert:purple", 26, 194, 23, 11],
+      ["reset", 3, 207, 23, 11],
+      ["reset:purple", 26, 207, 23, 11]
+    ]
+  },
+  "gui/trapped_present_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 56, 27, 28, 29],
+      ["well:purple", 93, 33, 22, 22],
+      ["slots", 61, 35, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  }
+}

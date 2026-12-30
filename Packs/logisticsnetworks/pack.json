@@ -2,14 +2,5 @@
   "namespace": "logisticsnetworks",
   "version": "1.17.2",
   "native": {},
-  "review": {
-    "gui/filter_copy": "Needs dedicated drawing or model verification",
-    "gui/filter_paste": "Needs dedicated drawing or model verification",
-    "gui/filter_resource_rotation": "Needs dedicated drawing or model verification",
-    "gui/filter_scan_storage": "Needs dedicated drawing or model verification",
-    "gui/graph_left": "Needs dedicated drawing or model verification",
-    "gui/graph_right": "Needs dedicated drawing or model verification",
-    "gui/label_delete": "Needs dedicated drawing or model verification",
-    "gui/trash_can": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

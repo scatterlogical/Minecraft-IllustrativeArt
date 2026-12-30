@@ -42,8 +42,8 @@ farmersdelight,1.3.4,block/wooden_basket_bottom,illustrated,
 farmersdelight,1.3.4,block/wooden_basket_handle,illustrated,
 farmersdelight,1.3.4,block/wooden_basket_side,illustrated,
 farmersdelight,1.3.4,block/wooden_basket_top,illustrated,
-farmersdelight,1.3.4,gui/emi/simplified,review,Check interface layout and sprite bounds
-farmersdelight,1.3.4,gui/jei/cooking_pot,review,Check interface layout and sprite bounds
+farmersdelight,1.3.4,gui/emi/simplified,illustrated,
+farmersdelight,1.3.4,gui/jei/cooking_pot,illustrated,
 farmersdelight,1.3.4,item/debug_pumpkin_pie,review,Keep original technical texture pending inspection
 farmersdelight,1.3.4,item/gleaming_salad,illustrated,
 farmersdelight,1.3.4,item/gleaming_salad_block,illustrated,
@@ -65,18 +65,18 @@ farmingforblockheads,21.1.14,block/fertilized_farmland_stable_moist,illustrated,
 farmingforblockheads,21.1.14,block/market_roof,illustrated,
 farmingforblockheads,21.1.14,block/market_top,illustrated,
 farmingforblockheads,21.1.14,entity/merchant,illustrated,
-farmingforblockheads,21.1.14,gui/jei_market,review,Check interface layout and sprite bounds
-farmingforblockheads,21.1.14,gui/market,review,Check interface layout and sprite bounds
+farmingforblockheads,21.1.14,gui/jei_market,illustrated,
+farmingforblockheads,21.1.14,gui/market,illustrated,
 farmingforblockheads,21.1.14,item/green_fertilizer,illustrated,
 farmingforblockheads,21.1.14,item/red_fertilizer,illustrated,
 farmingforblockheads,21.1.14,item/yellow_fertilizer,illustrated,
 gastronomancy,0.1.0-alpha.38,block/packer_sheet,review,Needs dedicated drawing or model verification
-gastronomancy,0.1.0-alpha.38,gui/lunchbox/automatic,review,Check interface layout and sprite bounds
-gastronomancy,0.1.0-alpha.38,gui/lunchbox/manual,review,Check interface layout and sprite bounds
-gastronomancy,0.1.0-alpha.38,gui/lunchbox/match,review,Check interface layout and sprite bounds
-gastronomancy,0.1.0-alpha.38,gui/lunchbox/off,review,Check interface layout and sprite bounds
-gastronomancy,0.1.0-alpha.38,gui/lunchbox/refill,review,Check interface layout and sprite bounds
-gastronomancy,0.1.0-alpha.38,gui/lunchbox/restock,review,Check interface layout and sprite bounds
+gastronomancy,0.1.0-alpha.38,gui/lunchbox/automatic,illustrated,
+gastronomancy,0.1.0-alpha.38,gui/lunchbox/manual,illustrated,
+gastronomancy,0.1.0-alpha.38,gui/lunchbox/match,illustrated,
+gastronomancy,0.1.0-alpha.38,gui/lunchbox/off,illustrated,
+gastronomancy,0.1.0-alpha.38,gui/lunchbox/refill,illustrated,
+gastronomancy,0.1.0-alpha.38,gui/lunchbox/restock,illustrated,
 gastronomancy,0.1.0-alpha.38,item/herbal_poultice,illustrated,
 gastronomancy,0.1.0-alpha.38,item/honey_remedy,illustrated,
 gastronomancy,0.1.0-alpha.38,item/lunch_order,illustrated,
@@ -157,10 +157,10 @@ sushigocrafting,0.6.7,block/wasabi_stage_2,illustrated,
 sushigocrafting,0.6.7,block/wasabi_stage_3,illustrated,
 sushigocrafting,0.6.7,entity/shrimp,illustrated,
 sushigocrafting,0.6.7,entity/tuna,illustrated,
-sushigocrafting,0.6.7,gui/background,review,Check interface layout and sprite bounds
-sushigocrafting,0.6.7,gui/book/nori,review,Check interface layout and sprite bounds
-sushigocrafting,0.6.7,gui/jei,review,Check interface layout and sprite bounds
-sushigocrafting,0.6.7,gui/roller,review,Check interface layout and sprite bounds
+sushigocrafting,0.6.7,gui/background,illustrated,
+sushigocrafting,0.6.7,gui/book/nori,native,instructional_screenshot
+sushigocrafting,0.6.7,gui/jei,illustrated,
+sushigocrafting,0.6.7,gui/roller,illustrated,
 sushigocrafting,0.6.7,item/avocado_sapling,illustrated,
 sushigocrafting,0.6.7,item/book,illustrated,
 sushigocrafting,0.6.7,item/california/crab_california,illustrated,

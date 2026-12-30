@@ -2,8 +2,5 @@
   "namespace": "cobblegengalore",
   "version": "1.21.1-0.2.9",
   "native": {},
-  "review": {
-    "gui/jei/block_generator": "Needs dedicated drawing or model verification",
-    "gui/jei/consume_indicator": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

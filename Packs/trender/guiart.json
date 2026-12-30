@@ -1,0 +1,20 @@
+{
+  "gui/sprites/widget/scroll_bar/focus": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 16,
+          "height": 16,
+          "border": 1
+        }
+      }
+    },
+    "parts": [
+      ["border:gold", 0, 0, 16, 16]
+    ]
+  }
+}

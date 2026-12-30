@@ -5,8 +5,5 @@
     "block/blankstripe": "Preserve connected texture metadata or mask",
     "block/glow": "Preserve connected texture metadata or mask"
   },
-  "review": {
-    "gui/small_editor": "Check GUI layout",
-    "gui/switch": "Check GUI layout"
-  }
+  "review": {}
 }

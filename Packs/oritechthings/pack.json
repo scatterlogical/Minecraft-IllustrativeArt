@@ -2,8 +2,5 @@
   "namespace": "oritechthings",
   "version": "0.0.48",
   "native": {},
-  "review": {
-    "gui/frame_placer": "Check GUI sheet offsets and states",
-    "gui/speed_sensor": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

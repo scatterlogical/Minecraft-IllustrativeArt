@@ -1,11 +1,12 @@
 {
   "namespace": "create",
   "version": "6.0.10",
-  "native": {},
+  "native": {
+    "gui/platform_icons/modrinth": "identity_mark",
+    "gui/platform_icons/curseforge": "identity_mark",
+    "gui/logo": "identity_mark"
+  },
   "review": {
-    "gui/logo": "Check interface layout and sprite bounds",
-    "gui/platform_icons/curseforge": "Check interface layout and sprite bounds",
-    "gui/platform_icons/modrinth": "Check interface layout and sprite bounds",
     "misc/package_blur": "Needs dedicated drawing or model verification",
     "particle/wifi_13": "Check particle transparency and timing",
     "particle/wifi_14": "Check particle transparency and timing",

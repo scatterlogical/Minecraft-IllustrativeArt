@@ -1,0 +1,58 @@
+{
+  "gui/sprites/star": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["charm:gold", 0, 0, 12, 11]
+    ]
+  },
+  "gui/sprites/star_empty": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["charm:off", 0, 0, 12, 11]
+    ]
+  },
+  "gui/sprites/widget/chat_bubble_body": {
+    "w": 14,
+    "h": 12,
+    "scale": 8,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 14,
+          "height": 12,
+          "border": {
+            "left": 6,
+            "top": 0,
+            "right": 6,
+            "bottom": 0
+          },
+          "stretch_inner": true
+        }
+      }
+    },
+    "parts": [
+      ["speech", 0, 0, 14, 12]
+    ]
+  },
+  "gui/sprites/widget/chat_bubble_tail": {
+    "w": 7,
+    "h": 5,
+    "scale": 8,
+    "parts": [
+      ["tail", 0, 0, 7, 5]
+    ]
+  },
+  "gui/sprites/widget/clock_face": {
+    "w": 77,
+    "h": 77,
+    "scale": 2,
+    "parts": [
+      ["circle", 1, 1, 75, 75]
+    ]
+  }
+}

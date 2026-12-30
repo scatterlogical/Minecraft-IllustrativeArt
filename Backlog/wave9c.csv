@@ -1,10 +1,10 @@
 namespace,version,path,treatment,note
 accessories,unknown,gui/accessories_open_icon,illustrated,
 accessories,unknown,gui/accessories_open_icon_hovered,illustrated,
-accessories,unknown,gui/accessories_panel,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/container/accessories_inventory,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/container/horizontal_tabs,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/container/horizontal_tabs_small,review,"Check source layout, scaling or renderer use"
+accessories,unknown,gui/accessories_panel,illustrated,
+accessories,unknown,gui/container/accessories_inventory,illustrated,
+accessories,unknown,gui/container/horizontal_tabs,illustrated,
+accessories,unknown,gui/container/horizontal_tabs_small,illustrated,
 accessories,unknown,gui/group/arm,illustrated,
 accessories,unknown,gui/group/chest,illustrated,
 accessories,unknown,gui/group/feet,illustrated,
@@ -12,8 +12,8 @@ accessories,unknown,gui/group/head,illustrated,
 accessories,unknown,gui/group/leg,illustrated,
 accessories,unknown,gui/group/misc,illustrated,
 accessories,unknown,gui/group/unknown,illustrated,
-accessories,unknown,gui/new_gui_image_crop,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/original_gui_image_crop,review,"Check source layout, scaling or renderer use"
+accessories,unknown,gui/new_gui_image_crop,native,instructional_screenshot
+accessories,unknown,gui/original_gui_image_crop,native,instructional_screenshot
 accessories,unknown,gui/reset_icon,illustrated,
 accessories,unknown,gui/slot/anklet,illustrated,
 accessories,unknown,gui/slot/back,illustrated,
@@ -30,14 +30,14 @@ accessories,unknown,gui/slot/ring,illustrated,
 accessories,unknown,gui/slot/shoes,illustrated,
 accessories,unknown,gui/slot/socks,illustrated,
 accessories,unknown,gui/slot/wrist,illustrated,
-accessories,unknown,gui/slot_frame,review,"Check source layout, scaling or renderer use"
+accessories,unknown,gui/slot_frame,illustrated,
 accessories,unknown,gui/sprites/8x8/button,illustrated,
 accessories,unknown,gui/sprites/8x8/button_disabled,illustrated,
 accessories,unknown,gui/sprites/8x8/button_highlighted,illustrated,
-accessories,unknown,gui/sprites/background_patch,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/sprites/highlight/clickbait,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/sprites/scroll_bar,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/sprites/scroll_bar_patch,review,"Check source layout, scaling or renderer use"
+accessories,unknown,gui/sprites/background_patch,illustrated,
+accessories,unknown,gui/sprites/highlight/clickbait,illustrated,
+accessories,unknown,gui/sprites/scroll_bar,illustrated,
+accessories,unknown,gui/sprites/scroll_bar_patch,illustrated,
 accessories,unknown,gui/sprites/widget/12x12/button,illustrated,
 accessories,unknown,gui/sprites/widget/12x12/button_disabled,illustrated,
 accessories,unknown,gui/sprites/widget/12x12/button_highlighted,illustrated,
@@ -50,36 +50,36 @@ accessories,unknown,gui/sprites/widget/line_hidden,illustrated,
 accessories,unknown,gui/sprites/widget/line_shown,illustrated,
 accessories,unknown,gui/sprites/widget/unused_slots_hidden,illustrated,
 accessories,unknown,gui/sprites/widget/unused_slots_shown,illustrated,
-accessories,unknown,gui/theme/all_arrow_directions,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/cosmetic_rainbow_icon,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/dark/button,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/dark/button_toggle_rounded,review,"Check source layout, scaling or renderer use"
+accessories,unknown,gui/theme/all_arrow_directions,illustrated,
+accessories,unknown,gui/theme/cosmetic_rainbow_icon,illustrated,
+accessories,unknown,gui/theme/dark/button,illustrated,
+accessories,unknown,gui/theme/dark/button_toggle_rounded,illustrated,
 accessories,unknown,gui/theme/dark/charm_icon,illustrated,
-accessories,unknown,gui/theme/dark/crafting_grid,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/dark/entity_view/full_armor,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/dark/entity_view/single_armor,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/dark/entity_view/single_armor_saddle,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/dark/inset,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/dark/panel,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/dark/player_inv/with_crafting,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/dark/player_inv/without_crafting,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/dark/scrollbar,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/dark/slot,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/dark/toggle_background,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/light/button,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/light/button_toggle_rounded,review,"Check source layout, scaling or renderer use"
+accessories,unknown,gui/theme/dark/crafting_grid,illustrated,
+accessories,unknown,gui/theme/dark/entity_view/full_armor,illustrated,
+accessories,unknown,gui/theme/dark/entity_view/single_armor,illustrated,
+accessories,unknown,gui/theme/dark/entity_view/single_armor_saddle,illustrated,
+accessories,unknown,gui/theme/dark/inset,illustrated,
+accessories,unknown,gui/theme/dark/panel,illustrated,
+accessories,unknown,gui/theme/dark/player_inv/with_crafting,illustrated,
+accessories,unknown,gui/theme/dark/player_inv/without_crafting,illustrated,
+accessories,unknown,gui/theme/dark/scrollbar,illustrated,
+accessories,unknown,gui/theme/dark/slot,illustrated,
+accessories,unknown,gui/theme/dark/toggle_background,illustrated,
+accessories,unknown,gui/theme/light/button,illustrated,
+accessories,unknown,gui/theme/light/button_toggle_rounded,illustrated,
 accessories,unknown,gui/theme/light/charm_icon,illustrated,
-accessories,unknown,gui/theme/light/crafting_grid,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/light/entity_view/full_armor,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/light/entity_view/single_armor,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/light/entity_view/single_armor_saddled,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/light/inset,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/light/panel,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/light/player_inv/with_crafting,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/light/player_inv/without_crafting,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/light/scrollbar,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/light/slot,review,"Check source layout, scaling or renderer use"
-accessories,unknown,gui/theme/light/toggle_background,review,"Check source layout, scaling or renderer use"
+accessories,unknown,gui/theme/light/crafting_grid,illustrated,
+accessories,unknown,gui/theme/light/entity_view/full_armor,illustrated,
+accessories,unknown,gui/theme/light/entity_view/single_armor,illustrated,
+accessories,unknown,gui/theme/light/entity_view/single_armor_saddled,illustrated,
+accessories,unknown,gui/theme/light/inset,illustrated,
+accessories,unknown,gui/theme/light/panel,illustrated,
+accessories,unknown,gui/theme/light/player_inv/with_crafting,illustrated,
+accessories,unknown,gui/theme/light/player_inv/without_crafting,illustrated,
+accessories,unknown,gui/theme/light/scrollbar,illustrated,
+accessories,unknown,gui/theme/light/slot,illustrated,
+accessories,unknown,gui/theme/light/toggle_background,illustrated,
 nochatreports,1.21.1-v2.9.1,gui/sprites/config_reload_button,illustrated,
 nochatreports,1.21.1-v2.9.1,gui/sprites/config_reload_button_disabled,illustrated,
 nochatreports,1.21.1-v2.9.1,gui/sprites/config_reload_button_hovered,illustrated,
@@ -109,25 +109,25 @@ nochatreports,1.21.1-v2.9.1,gui/sprites/ncr_inactive_button_hovered,illustrated,
 nochatreports,1.21.1-v2.9.1,gui/sprites/report_server_button,illustrated,
 nochatreports,1.21.1-v2.9.1,gui/sprites/report_server_button_disabled,illustrated,
 nochatreports,1.21.1-v2.9.1,gui/sprites/report_server_button_hovered,illustrated,
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/insecure,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/insecure_disabled,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/insecure_hovered,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/realms,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/realms_disabled,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/realms_hovered,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/secure,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/secure_disabled,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/secure_hovered,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/undefined,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/undefined_disabled,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/undefined_hovered,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/unintrusive,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/unintrusive_disabled,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/unintrusive_hovered,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/unknown,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/unknown_disabled,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/unknown_hovered,review,"Check source layout, scaling or renderer use"
-nochatreports,1.21.1-v2.9.1,gui/sprites/verified_server,review,"Check source layout, scaling or renderer use"
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/insecure,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/insecure_disabled,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/insecure_hovered,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/realms,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/realms_disabled,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/realms_hovered,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/secure,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/secure_disabled,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/secure_hovered,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/undefined,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/undefined_disabled,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/undefined_hovered,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/unintrusive,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/unintrusive_disabled,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/unintrusive_hovered,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/unknown,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/unknown_disabled,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/safety_state/unknown_hovered,illustrated,
+nochatreports,1.21.1-v2.9.1,gui/sprites/verified_server,illustrated,
 nochatreports,1.21.1-v2.9.1,misc/ncr_logo,native,Preserve original identity or technical resource
 plasmovoice,2.2.1,icons/eye,illustrated,
 plasmovoice,2.2.1,icons/eye_disabled,illustrated,

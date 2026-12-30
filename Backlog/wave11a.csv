@@ -1,21 +1,21 @@
 namespace,version,path,treatment,note
 allthetweaks,2.12.1,block/greg_star_block,illustrated,
-allthetweaks,2.12.1,gui/options_background.0,review,Verify title and loading screen layout
-allthetweaks,2.12.1,gui/options_background.1,review,Verify title and loading screen layout
-allthetweaks,2.12.1,gui/options_background.2,review,Verify title and loading screen layout
-allthetweaks,2.12.1,gui/options_background.3,review,Verify title and loading screen layout
-allthetweaks,2.12.1,gui/options_background.4,review,Verify title and loading screen layout
-allthetweaks,2.12.1,gui/options_background.5,review,Verify title and loading screen layout
-allthetweaks,2.12.1,gui/the_other,review,Verify title and loading screen layout
-allthetweaks,2.12.1,gui/title/16x16,review,Verify title and loading screen layout
-allthetweaks,2.12.1,gui/title/32x32,review,Verify title and loading screen layout
-allthetweaks,2.12.1,gui/title/background.0,review,Verify title and loading screen layout
-allthetweaks,2.12.1,gui/title/background.1,review,Verify title and loading screen layout
-allthetweaks,2.12.1,gui/title/background.2,review,Verify title and loading screen layout
-allthetweaks,2.12.1,gui/title/background.3,review,Verify title and loading screen layout
+allthetweaks,2.12.1,gui/options_background.0,illustrated,
+allthetweaks,2.12.1,gui/options_background.1,illustrated,
+allthetweaks,2.12.1,gui/options_background.2,illustrated,
+allthetweaks,2.12.1,gui/options_background.3,illustrated,
+allthetweaks,2.12.1,gui/options_background.4,illustrated,
+allthetweaks,2.12.1,gui/options_background.5,illustrated,
+allthetweaks,2.12.1,gui/the_other,native,identity_mark
+allthetweaks,2.12.1,gui/title/16x16,illustrated,
+allthetweaks,2.12.1,gui/title/32x32,illustrated,
+allthetweaks,2.12.1,gui/title/background.0,native,instructional_screenshot
+allthetweaks,2.12.1,gui/title/background.1,native,instructional_screenshot
+allthetweaks,2.12.1,gui/title/background.2,native,instructional_screenshot
+allthetweaks,2.12.1,gui/title/background.3,native,instructional_screenshot
 allthetweaks,2.12.1,gui/title/mojangstudios,native,Retain original branding or reference material
-allthetweaks,2.12.1,gui/title/pie,review,Verify title and loading screen layout
-allthetweaks,2.12.1,gui/title/pie-loading,review,Verify title and loading screen layout
+allthetweaks,2.12.1,gui/title/pie,illustrated,
+allthetweaks,2.12.1,gui/title/pie-loading,illustrated,
 allthetweaks,2.12.1,icons/icon_128x128,native,Retain original branding or reference material
 allthetweaks,2.12.1,icons/icon_16x16,native,Retain original branding or reference material
 allthetweaks,2.12.1,icons/icon_256x256,native,Retain original branding or reference material

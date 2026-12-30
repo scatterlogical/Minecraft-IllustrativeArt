@@ -1,0 +1,12 @@
+{
+  "gui/distribution": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["curve:blue", 0, 0, 32, 16],
+      ["curve:green", 0, 16, 32, 16],
+      ["curve:red", 0, 32, 32, 16]
+    ]
+  }
+}

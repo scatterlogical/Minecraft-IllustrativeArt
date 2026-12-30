@@ -5,7 +5,6 @@
     "widget/kirb": "Preserve original identity or technical resource"
   },
   "review": {
-    "gui/sprites/widget/scroll_bar/focus": "Check source layout, scaling or renderer use",
     "widget/tab/focus": "Check source layout, scaling or renderer use",
     "widget/toggle_focus": "Check source layout, scaling or renderer use"
   }

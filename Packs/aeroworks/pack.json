@@ -3,15 +3,6 @@
   "version": "1.5.0",
   "native": {},
   "review": {
-    "gui/controls/config": "Check interface layout and sprite bounds",
-    "gui/controls/console": "Check interface layout and sprite bounds",
-    "gui/controls/module": "Check interface layout and sprite bounds",
-    "gui/dial_bar": "Check interface layout and sprite bounds",
-    "gui/dial_bar_enabled": "Check interface layout and sprite bounds",
-    "gui/icons/icons": "Check interface layout and sprite bounds",
-    "gui/icons/keyboard": "Check interface layout and sprite bounds",
-    "gui/icons/mouse": "Check interface layout and sprite bounds",
-    "gui/mechanical_servo": "Check interface layout and sprite bounds",
     "block/joystick/brass/indicator_empty": "Needs dedicated drawing or model verification"
   }
 }

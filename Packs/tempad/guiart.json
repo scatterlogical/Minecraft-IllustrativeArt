@@ -1,0 +1,142 @@
+{
+  "gui/sprites/icons/alphabetical": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["letters", 1, 3, 10, 7]
+    ]
+  },
+  "gui/sprites/marker/death": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["skull", 1, 1, 10, 11]
+    ]
+  },
+  "gui/sprites/misc/bar": {
+    "w": 6,
+    "h": 54,
+    "scale": 2,
+    "parts": [
+      ["bar:orange", 0, 0, 6, 54]
+    ]
+  },
+  "gui/sprites/power/background": {
+    "w": 74,
+    "h": 13,
+    "scale": 2,
+    "parts": [
+      ["bar:brown", 0, 0, 74, 13]
+    ]
+  },
+  "gui/sprites/power/overlay": {
+    "w": 72,
+    "h": 11,
+    "scale": 2,
+    "parts": [
+      ["bar:orange", 0, 0, 72, 11]
+    ]
+  },
+  "gui/sprites/power/overlay_vertical": {
+    "w": 6,
+    "h": 54,
+    "scale": 2,
+    "parts": [
+      ["bar:orange", 0, 0, 6, 54]
+    ]
+  },
+  "gui/sprites/screen/metronome": {
+    "w": 211,
+    "h": 178,
+    "scale": 2,
+    "parts": [
+      ["panel:cork", 0, 0, 211, 178],
+      ["meter:orange", 101, 19, 8, 56],
+      ["slots", 24, 39, 72, 18],
+      ["slots", 114, 39, 72, 18],
+      ["slots", 24, 84, 162, 54],
+      ["slots", 24, 142, 162, 18]
+    ]
+  },
+  "gui/sprites/screen/spatial_anchor": {
+    "w": 200,
+    "h": 120,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 200, 120],
+      ["meter", 5, 5, 12, 108]
+    ]
+  },
+  "gui/sprites/screen/teleport": {
+    "w": 198,
+    "h": 118,
+    "scale": 2,
+    "parts": [
+      ["panel:brown", 118, 20, 76, 76]
+    ]
+  },
+  "gui/sprites/screen/tempad": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:cork", 23, 144, 211, 105],
+      ["panel:cork", 2, 9, 245, 140],
+      ["screen", 10, 17, 221, 124],
+      ["border:orange", 13, 20, 215, 118],
+      ["bar:orange", 30, 20, 1, 118],
+      ["meter:orange", 236, 51, 8, 56],
+      ["slots", 47, 156, 162, 54],
+      ["slots", 47, 214, 162, 18]
+    ]
+  },
+  "gui/sprites/screen/timeline": {
+    "w": 198,
+    "h": 118,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 4, 20, 127, 94],
+      ["panel:dark", 133, 20, 61, 16],
+      ["panel:dark", 133, 38, 61, 58],
+      ["panel:dark", 133, 98, 61, 16]
+    ]
+  },
+  "gui/sprites/screen/tp_to": {
+    "w": 198,
+    "h": 118,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 4, 20, 112, 16],
+      ["panel:dark", 118, 20, 76, 76],
+      ["panel:dark", 4, 38, 112, 76]
+    ]
+  },
+  "gui/sprites/screen/wallet": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "nine_slice",
+          "width": 256,
+          "height": 256,
+          "border": 4
+        }
+      }
+    },
+    "parts": [
+      ["tile:orange", 0, 0, 256, 256]
+    ]
+  },
+  "gui/sprites/screen/wallet_slot": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["panel:orange", 0, 0, 18, 18]
+    ]
+  }
+}

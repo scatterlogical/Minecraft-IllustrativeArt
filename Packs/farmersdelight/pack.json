@@ -3,8 +3,6 @@
   "version": "1.3.4",
   "native": {},
   "review": {
-    "gui/emi/simplified": "Check interface layout and sprite bounds",
-    "gui/jei/cooking_pot": "Check interface layout and sprite bounds",
     "item/debug_pumpkin_pie": "Keep original technical texture pending inspection"
   }
 }

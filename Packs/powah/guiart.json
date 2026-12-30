@@ -1,0 +1,21 @@
+{
+  "gui/book/images/reactor_gui": {
+    "w": 412,
+    "h": 144,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 29, 1, 46, 90],
+      ["panel:paper", 0, 11, 29, 30],
+      ["strip:dark", 33, 91, 38, 2],
+      ["panel:paper", 77, 0, 242, 141],
+      ["well", 84, 7, 208, 127],
+      ["meter:blue", 295, 96, 16, 37],
+      ["panel:blue", 321, 7, 90, 48],
+      ["strip:paper", 321, 1, 46, 6],
+      ["panel:blue", 321, 55, 46, 86],
+      ["panel:paper", 367, 57, 29, 30],
+      ["strip:dark", 325, 141, 38, 2],
+      ["panel:paper", 29, 95, 46, 46]
+    ]
+  }
+}

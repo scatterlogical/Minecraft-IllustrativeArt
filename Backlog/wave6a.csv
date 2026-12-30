@@ -191,72 +191,72 @@ enderio,8.2.12-beta,block/wireless_charger_front,illustrated,
 enderio,8.2.12-beta,block/wireless_charger_front_active,illustrated,
 enderio,8.2.12-beta,block/xp_juice_flowing,review,Check aspect and frame timing
 enderio,8.2.12-beta,block/xp_juice_still,review,Check aspect and frame timing
-enderio,8.2.12-beta,gui/chemicalbackground,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/conduit,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/fluidbackground,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/icons,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/icons/blacklist,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/icons/buttons,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/icons/jei.grinding_ball,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/icons/range_buttons,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/icons/visibility_buttons,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/icons/weather_rain,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/icons/weather_sun,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/icons/weather_thunder,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/jei_infinity,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/alloy_smelter_alloy,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/alloy_smelter_auto,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/alloy_smelter_furnace,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/attractor,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/augmented_travel_accessable,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/aversion,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/buffer_full,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/capacitor_bank,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/combustion_gen,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/crafter,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/creative_spawner_admin,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/creative_spawner_user,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/dialing_device,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/drain,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/enchanter,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/experience_obelisk,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/farm_station,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/impulse_hopper,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/inhibitor,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/killer_joe,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/lava_generator,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/niard,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/painter,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/painting_machine,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/powered_spawner_capture,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/powered_spawner_spawn,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/relocator,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/sag_mill,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/slice_and_splice,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/soul_binder,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/soul_engine,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/stirling_generator,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/tank,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/tele_pad,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/transceiver_channel_select,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/transceiver_general,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/travel_accessible,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/travel_anchor,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/travel_auth,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/vacuum_chest,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/vat,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/weather_obelisk,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/wired_charger,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/wired_charger_baubles,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/wireless_charger,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/xp_obelisk,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screen/xp_vacuum,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screens/filter_1x9,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screens/filter_2x9,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screens/filter_3x9,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/screens/filter_4x9,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/chemicalbackground,illustrated,
+enderio,8.2.12-beta,gui/conduit,illustrated,
+enderio,8.2.12-beta,gui/fluidbackground,illustrated,
+enderio,8.2.12-beta,gui/icons,illustrated,
+enderio,8.2.12-beta,gui/icons/blacklist,illustrated,
+enderio,8.2.12-beta,gui/icons/buttons,illustrated,
+enderio,8.2.12-beta,gui/icons/jei.grinding_ball,illustrated,
+enderio,8.2.12-beta,gui/icons/range_buttons,illustrated,
+enderio,8.2.12-beta,gui/icons/visibility_buttons,illustrated,
+enderio,8.2.12-beta,gui/icons/weather_rain,illustrated,
+enderio,8.2.12-beta,gui/icons/weather_sun,illustrated,
+enderio,8.2.12-beta,gui/icons/weather_thunder,illustrated,
+enderio,8.2.12-beta,gui/jei_infinity,illustrated,
+enderio,8.2.12-beta,gui/screen/alloy_smelter_alloy,illustrated,
+enderio,8.2.12-beta,gui/screen/alloy_smelter_auto,illustrated,
+enderio,8.2.12-beta,gui/screen/alloy_smelter_furnace,illustrated,
+enderio,8.2.12-beta,gui/screen/attractor,illustrated,
+enderio,8.2.12-beta,gui/screen/augmented_travel_accessable,illustrated,
+enderio,8.2.12-beta,gui/screen/aversion,illustrated,
+enderio,8.2.12-beta,gui/screen/buffer_full,illustrated,
+enderio,8.2.12-beta,gui/screen/capacitor_bank,illustrated,
+enderio,8.2.12-beta,gui/screen/combustion_gen,illustrated,
+enderio,8.2.12-beta,gui/screen/crafter,illustrated,
+enderio,8.2.12-beta,gui/screen/creative_spawner_admin,illustrated,
+enderio,8.2.12-beta,gui/screen/creative_spawner_user,illustrated,
+enderio,8.2.12-beta,gui/screen/dialing_device,illustrated,
+enderio,8.2.12-beta,gui/screen/drain,illustrated,
+enderio,8.2.12-beta,gui/screen/enchanter,illustrated,
+enderio,8.2.12-beta,gui/screen/experience_obelisk,illustrated,
+enderio,8.2.12-beta,gui/screen/farm_station,illustrated,
+enderio,8.2.12-beta,gui/screen/impulse_hopper,illustrated,
+enderio,8.2.12-beta,gui/screen/inhibitor,illustrated,
+enderio,8.2.12-beta,gui/screen/killer_joe,illustrated,
+enderio,8.2.12-beta,gui/screen/lava_generator,illustrated,
+enderio,8.2.12-beta,gui/screen/niard,illustrated,
+enderio,8.2.12-beta,gui/screen/painter,illustrated,
+enderio,8.2.12-beta,gui/screen/painting_machine,illustrated,
+enderio,8.2.12-beta,gui/screen/powered_spawner_capture,illustrated,
+enderio,8.2.12-beta,gui/screen/powered_spawner_spawn,illustrated,
+enderio,8.2.12-beta,gui/screen/relocator,illustrated,
+enderio,8.2.12-beta,gui/screen/sag_mill,illustrated,
+enderio,8.2.12-beta,gui/screen/slice_and_splice,illustrated,
+enderio,8.2.12-beta,gui/screen/soul_binder,illustrated,
+enderio,8.2.12-beta,gui/screen/soul_engine,illustrated,
+enderio,8.2.12-beta,gui/screen/stirling_generator,illustrated,
+enderio,8.2.12-beta,gui/screen/tank,illustrated,
+enderio,8.2.12-beta,gui/screen/tele_pad,illustrated,
+enderio,8.2.12-beta,gui/screen/transceiver_channel_select,illustrated,
+enderio,8.2.12-beta,gui/screen/transceiver_general,illustrated,
+enderio,8.2.12-beta,gui/screen/travel_accessible,illustrated,
+enderio,8.2.12-beta,gui/screen/travel_anchor,illustrated,
+enderio,8.2.12-beta,gui/screen/travel_auth,illustrated,
+enderio,8.2.12-beta,gui/screen/vacuum_chest,illustrated,
+enderio,8.2.12-beta,gui/screen/vat,illustrated,
+enderio,8.2.12-beta,gui/screen/weather_obelisk,illustrated,
+enderio,8.2.12-beta,gui/screen/wired_charger,illustrated,
+enderio,8.2.12-beta,gui/screen/wired_charger_baubles,illustrated,
+enderio,8.2.12-beta,gui/screen/wireless_charger,illustrated,
+enderio,8.2.12-beta,gui/screen/xp_obelisk,illustrated,
+enderio,8.2.12-beta,gui/screen/xp_vacuum,illustrated,
+enderio,8.2.12-beta,gui/screens/filter_1x9,illustrated,
+enderio,8.2.12-beta,gui/screens/filter_2x9,illustrated,
+enderio,8.2.12-beta,gui/screens/filter_3x9,illustrated,
+enderio,8.2.12-beta,gui/screens/filter_4x9,illustrated,
 enderio,8.2.12-beta,gui/sprites/buttons/io_config,illustrated,
-enderio,8.2.12-beta,gui/sprites/buttons/io_config_overlay,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/sprites/buttons/io_config_overlay,illustrated,
 enderio,8.2.12-beta,gui/sprites/buttons/minus_small,illustrated,
 enderio,8.2.12-beta,gui/sprites/buttons/move_fluid,illustrated,
 enderio,8.2.12-beta,gui/sprites/buttons/neighbour,illustrated,
@@ -268,9 +268,9 @@ enderio,8.2.12-beta,gui/sprites/buttons/xp_add_one,illustrated,
 enderio,8.2.12-beta,gui/sprites/buttons/xp_remove_all,illustrated,
 enderio,8.2.12-beta,gui/sprites/buttons/xp_remove_multi,illustrated,
 enderio,8.2.12-beta,gui/sprites/buttons/xp_remove_one,illustrated,
-enderio,8.2.12-beta,gui/sprites/conduit_icon/chemical,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/conduit_icon/dense_me,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/conduit_icon/ender_chemical,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/sprites/conduit_icon/chemical,illustrated,
+enderio,8.2.12-beta,gui/sprites/conduit_icon/dense_me,illustrated,
+enderio,8.2.12-beta,gui/sprites/conduit_icon/ender_chemical,illustrated,
 enderio,8.2.12-beta,gui/sprites/conduit_icon/ender_energy,illustrated,
 enderio,8.2.12-beta,gui/sprites/conduit_icon/ender_fluid,illustrated,
 enderio,8.2.12-beta,gui/sprites/conduit_icon/ender_item,illustrated,
@@ -278,13 +278,13 @@ enderio,8.2.12-beta,gui/sprites/conduit_icon/energy,illustrated,
 enderio,8.2.12-beta,gui/sprites/conduit_icon/enhanced_energy,illustrated,
 enderio,8.2.12-beta,gui/sprites/conduit_icon/enhanced_item,illustrated,
 enderio,8.2.12-beta,gui/sprites/conduit_icon/fluid,illustrated,
-enderio,8.2.12-beta,gui/sprites/conduit_icon/heat,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/sprites/conduit_icon/heat,illustrated,
 enderio,8.2.12-beta,gui/sprites/conduit_icon/item,illustrated,
-enderio,8.2.12-beta,gui/sprites/conduit_icon/me,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/conduit_icon/pressurized_chemical,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/sprites/conduit_icon/me,illustrated,
+enderio,8.2.12-beta,gui/sprites/conduit_icon/pressurized_chemical,illustrated,
 enderio,8.2.12-beta,gui/sprites/conduit_icon/pressurized_fluid,illustrated,
 enderio,8.2.12-beta,gui/sprites/conduit_icon/redstone,illustrated,
-enderio,8.2.12-beta,gui/sprites/conduit_icon/rs,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/sprites/conduit_icon/rs,illustrated,
 enderio,8.2.12-beta,gui/sprites/icon/allow_list,illustrated,
 enderio,8.2.12-beta,gui/sprites/icon/alloy_smelter_mode/all,illustrated,
 enderio,8.2.12-beta,gui/sprites/icon/alloy_smelter_mode/alloys,illustrated,
@@ -322,8 +322,8 @@ enderio,8.2.12-beta,gui/sprites/icon/dye_color/white,illustrated,
 enderio,8.2.12-beta,gui/sprites/icon/dye_color/yellow,illustrated,
 enderio,8.2.12-beta,gui/sprites/icon/glass_collision/animals_block,illustrated,
 enderio,8.2.12-beta,gui/sprites/icon/glass_collision/animals_pass,illustrated,
-enderio,8.2.12-beta,gui/sprites/icon/glass_collision/mobs_block,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/glass_collision/mobs_pass,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/sprites/icon/glass_collision/mobs_block,illustrated,
+enderio,8.2.12-beta,gui/sprites/icon/glass_collision/mobs_pass,illustrated,
 enderio,8.2.12-beta,gui/sprites/icon/glass_collision/players_block,illustrated,
 enderio,8.2.12-beta,gui/sprites/icon/glass_collision/players_pass,illustrated,
 enderio,8.2.12-beta,gui/sprites/icon/glass_lighting/blocking,illustrated,
@@ -351,22 +351,22 @@ enderio,8.2.12-beta,gui/sprites/icon/round_robin_disabled,illustrated,
 enderio,8.2.12-beta,gui/sprites/icon/round_robin_enabled,illustrated,
 enderio,8.2.12-beta,gui/sprites/icon/self_feed_disabled,illustrated,
 enderio,8.2.12-beta,gui/sprites/icon/self_feed_enabled,illustrated,
-enderio,8.2.12-beta,gui/sprites/screen/alloy_smelter/lit_progress,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/screen/painting_machine/progress,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/screen/powered_spawner/capture_progress,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/screen/powered_spawner/spawn_progress,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/screen/sag_mill/grinding_ball_durability,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/screen/sag_mill/progress,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/screen/slice_and_splice/progress,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/sprites/screen/alloy_smelter/lit_progress,illustrated,
+enderio,8.2.12-beta,gui/sprites/screen/painting_machine/progress,illustrated,
+enderio,8.2.12-beta,gui/sprites/screen/powered_spawner/capture_progress,illustrated,
+enderio,8.2.12-beta,gui/sprites/screen/powered_spawner/spawn_progress,illustrated,
+enderio,8.2.12-beta,gui/sprites/screen/sag_mill/grinding_ball_durability,illustrated,
+enderio,8.2.12-beta,gui/sprites/screen/sag_mill/progress,illustrated,
+enderio,8.2.12-beta,gui/sprites/screen/slice_and_splice/progress,illustrated,
 enderio,8.2.12-beta,gui/sprites/screen/travel_anchor/not_visible,illustrated,
 enderio,8.2.12-beta,gui/sprites/screen/travel_anchor/visible,illustrated,
-enderio,8.2.12-beta,gui/sprites/vat_cover,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/sprites/vat_cover,illustrated,
 enderio,8.2.12-beta,gui/sprites/widget/energy_bar_error,illustrated,
 enderio,8.2.12-beta,gui/sprites/widget/energy_bar_fill,illustrated,
-enderio,8.2.12-beta,gui/viewer/alloy_smelter,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/viewer/sag_mill,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/viewer/slice_and_splice,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/widgets,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/viewer/alloy_smelter,illustrated,
+enderio,8.2.12-beta,gui/viewer/sag_mill,illustrated,
+enderio,8.2.12-beta,gui/viewer/slice_and_splice,illustrated,
+enderio,8.2.12-beta,gui/widgets,illustrated,
 enderio,8.2.12-beta,item/advanced_item_filter,illustrated,
 enderio,8.2.12-beta,item/animal_token,illustrated,
 enderio,8.2.12-beta,item/basic_capacitor,illustrated,

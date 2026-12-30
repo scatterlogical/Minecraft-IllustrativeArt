@@ -1,0 +1,156 @@
+{
+  "gui/arcade": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:steel", 0, 0, 170, 88],
+      ["panel:paper", 0, 136, 166, 42],
+      ["well", 4, 156, 158, 18],
+      ["panel:paper", 32, 88, 32, 16],
+      ["well:green", 45, 92, 15, 8],
+      ["panel:paper", 0, 104, 16, 32],
+      ["strip:blue", 19, 89, 10, 14],
+      ["strip:orange", 1, 89, 15, 2],
+      ["strip:gold", 1, 101, 15, 2],
+      ["strip:gold", 1, 93, 13, 2],
+      ["stud:blue", 19, 89, 10, 14]
+    ]
+  },
+  "gui/cake": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 23, 34],
+      ["well:orange", 12, 4, 7, 26],
+      ["strip:paper", 0, 34, 13, 38]
+    ]
+  },
+  "gui/color_randomizer": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["!shuffle", 0, 0, 16, 16],
+      ["border", 16, 0, 16, 16],
+      ["border:green", 32, 0, 16, 16],
+      ["well:light", 0, 16, 28, 28]
+    ]
+  },
+  "gui/garagebackground2": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 221, 151]
+    ]
+  },
+  "gui/gui_sheet": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:steel", 0, 0, 150, 150],
+      ["panel:red", 0, 150, 27, 104],
+      ["meter:red", 4, 154, 19, 96],
+      ["panel:paper", 150, 0, 18, 18],
+      ["strip:paper", 150, 24, 21, 3],
+      ["strip:paper", 150, 39, 22, 4],
+      ["strip:paper", 0, 254, 14, 2],
+      ["bar:orange", 28, 217, 3, 13],
+      ["bar:orange", 38, 217, 3, 13],
+      ["bar:orange", 33, 219, 3, 11],
+      ["slots", 150, 0, 18, 18]
+    ]
+  },
+  "gui/industrial_manager0": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 256, 134],
+      ["screen", 100, 15, 20, 20],
+      ["screen", 182, 15, 20, 20],
+      ["well:green", 101, 49, 8, 8],
+      ["screen", 112, 49, 8, 8],
+      ["screen", 182, 49, 8, 8],
+      ["well:green", 193, 49, 8, 8],
+      ["screen", 141, 59, 20, 20],
+      ["well:green", 101, 81, 8, 8],
+      ["screen", 112, 81, 8, 8],
+      ["screen", 182, 81, 8, 8],
+      ["well:green", 193, 81, 8, 8],
+      ["screen", 100, 103, 20, 20],
+      ["screen", 182, 103, 20, 20],
+      ["panel:paper", 65, 134, 176, 88],
+      ["slots", 72, 139, 162, 54],
+      ["slots", 72, 197, 162, 18]
+    ]
+  },
+  "gui/industrial_manager1": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 49, 134]
+    ]
+  },
+  "gui/observer": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["border:red", 20, 0, 114, 21],
+      ["border:light", 20, 22, 114, 21],
+      ["border:blue", 20, 44, 114, 21],
+      ["border:green", 20, 66, 114, 21],
+      ["border:orange", 20, 88, 114, 21],
+      ["border:pink", 20, 110, 114, 21],
+      ["border:purple", 20, 132, 114, 21],
+      ["border:gold", 20, 154, 114, 21],
+      ["tile", 0, 0, 20, 22],
+      ["bar:green", 134, 0, 30, 22],
+      ["bar:red", 164, 0, 30, 22],
+      ["bar:off", 194, 0, 30, 22]
+    ]
+  },
+  "gui/plantsize": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["border:light", 0, 0, 44, 44],
+      ["checker", 0, 44, 44, 44],
+      ["border:dark", 0, 44, 44, 44],
+      ["tile:green", 19, 63, 6, 6],
+      ["checker", 44, 44, 44, 44],
+      ["border:dark", 44, 44, 44, 44],
+      ["tile:green", 60, 60, 12, 12],
+      ["checker", 88, 44, 44, 44],
+      ["border:dark", 88, 44, 44, 44],
+      ["tile:green", 101, 57, 18, 18],
+      ["checker", 132, 44, 44, 44],
+      ["border:dark", 132, 44, 44, 44],
+      ["tile:green", 142, 54, 24, 24],
+      ["checker", 176, 44, 44, 44],
+      ["border:dark", 176, 44, 44, 44],
+      ["tile:green", 183, 51, 30, 30],
+      ["checker", 0, 88, 44, 44],
+      ["border:dark", 0, 88, 44, 44],
+      ["tile:green", 4, 92, 36, 36],
+      ["checker", 44, 88, 44, 44],
+      ["border:dark", 44, 88, 44, 44],
+      ["tile:green", 45, 89, 42, 42]
+    ]
+  },
+  "gui/return": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["!revert:dark", 0, 0, 24, 12],
+      ["!revert:blue", 0, 12, 24, 12]
+    ]
+  }
+}

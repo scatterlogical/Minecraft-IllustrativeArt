@@ -1,0 +1,51 @@
+{
+  "gui/container/infuser/infuser": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 32, 17, 41, 29],
+      ["border", 103, 17, 41, 29],
+      ["well", 85, 35, 6, 11],
+      ["well", 75, 47, 26, 26],
+      ["slots", 79, 16, 18, 18],
+      ["slots", 25, 52, 18, 18],
+      ["slots", 133, 52, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/hanging_signs/ancient_root": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/grongle": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:lime", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/smogstem": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:off", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/wigglewood": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  }
+}

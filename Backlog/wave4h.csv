@@ -111,7 +111,7 @@ expandedae,2.1.1,block/generics/bottom,illustrated,
 expandedae,2.1.1,block/generics/front,illustrated,
 expandedae,2.1.1,block/generics/side,illustrated,
 expandedae,2.1.1,block/generics/top,illustrated,
-expandedae,2.1.1,gui/states,review,Needs dedicated drawing or model verification
+expandedae,2.1.1,gui/states,illustrated,
 expandedae,2.1.1,item/advanced_blocking_card,illustrated,
 expandedae,2.1.1,item/artificial_universe_cell,review,Check aspect and frame timing
 expandedae,2.1.1,item/artificial_universe_cell_blank,review,Check aspect and frame timing
@@ -289,7 +289,7 @@ extradisks,1.21.1-4.0.15,block/disk/fluid_disk,illustrated,
 extradisks,1.21.1-4.0.15,block/disk/item_disk,illustrated,
 extradisks,1.21.1-4.0.15,block/infinite_chemical_storage_block,illustrated,
 extradisks,1.21.1-4.0.15,block/infinite_item_storage_block,illustrated,
-extradisks,1.21.1-4.0.15,gui/advancements,review,Needs dedicated drawing or model verification
+extradisks,1.21.1-4.0.15,gui/advancements,illustrated,
 extradisks,1.21.1-4.0.15,item/1024k_item_storage_disk,illustrated,
 extradisks,1.21.1-4.0.15,item/1024k_item_storage_part,illustrated,
 extradisks,1.21.1-4.0.15,item/1048576b_chemical_storage_disk,illustrated,
@@ -327,14 +327,14 @@ extradisks,1.21.1-4.0.15,item/infinite_item_storage_part,illustrated,
 logisticsnetworks,1.17.2,block/desktop,illustrated,
 logisticsnetworks,1.17.2,block/server_rack,illustrated,
 logisticsnetworks,1.17.2,entity/node,illustrated,
-logisticsnetworks,1.17.2,gui/filter_copy,review,Needs dedicated drawing or model verification
-logisticsnetworks,1.17.2,gui/filter_paste,review,Needs dedicated drawing or model verification
-logisticsnetworks,1.17.2,gui/filter_resource_rotation,review,Needs dedicated drawing or model verification
-logisticsnetworks,1.17.2,gui/filter_scan_storage,review,Needs dedicated drawing or model verification
-logisticsnetworks,1.17.2,gui/graph_left,review,Needs dedicated drawing or model verification
-logisticsnetworks,1.17.2,gui/graph_right,review,Needs dedicated drawing or model verification
-logisticsnetworks,1.17.2,gui/label_delete,review,Needs dedicated drawing or model verification
-logisticsnetworks,1.17.2,gui/trash_can,review,Needs dedicated drawing or model verification
+logisticsnetworks,1.17.2,gui/filter_copy,illustrated,
+logisticsnetworks,1.17.2,gui/filter_paste,illustrated,
+logisticsnetworks,1.17.2,gui/filter_resource_rotation,illustrated,
+logisticsnetworks,1.17.2,gui/filter_scan_storage,illustrated,
+logisticsnetworks,1.17.2,gui/graph_left,illustrated,
+logisticsnetworks,1.17.2,gui/graph_right,illustrated,
+logisticsnetworks,1.17.2,gui/label_delete,illustrated,
+logisticsnetworks,1.17.2,gui/trash_can,illustrated,
 logisticsnetworks,1.17.2,item/amount_filter,illustrated,
 logisticsnetworks,1.17.2,item/ars_source_upgrade,illustrated,
 logisticsnetworks,1.17.2,item/big_filter,illustrated,
@@ -402,16 +402,16 @@ modularrouters,13.2.7,block/modular_router_top,illustrated,
 modularrouters,13.2.7,block/port_closed,illustrated,
 modularrouters,13.2.7,block/port_open,illustrated,
 modularrouters,13.2.7,block/template_frame,native,Keep technical helper texture
-modularrouters,13.2.7,gui/bulkitemfilter,review,Needs dedicated drawing or model verification
-modularrouters,13.2.7,gui/energy_widget,review,Needs dedicated drawing or model verification
-modularrouters,13.2.7,gui/inspectionfilter,review,Needs dedicated drawing or model verification
-modularrouters,13.2.7,gui/modfilter,review,Needs dedicated drawing or model verification
-modularrouters,13.2.7,gui/module,review,Needs dedicated drawing or model verification
-modularrouters,13.2.7,gui/regexfilter,review,Needs dedicated drawing or model verification
-modularrouters,13.2.7,gui/router,review,Needs dedicated drawing or model verification
-modularrouters,13.2.7,gui/sync_upgrade,review,Needs dedicated drawing or model verification
-modularrouters,13.2.7,gui/tagfilter,review,Needs dedicated drawing or model verification
-modularrouters,13.2.7,gui/widgets,review,Needs dedicated drawing or model verification
+modularrouters,13.2.7,gui/bulkitemfilter,illustrated,
+modularrouters,13.2.7,gui/energy_widget,illustrated,
+modularrouters,13.2.7,gui/inspectionfilter,illustrated,
+modularrouters,13.2.7,gui/modfilter,illustrated,
+modularrouters,13.2.7,gui/module,illustrated,
+modularrouters,13.2.7,gui/regexfilter,illustrated,
+modularrouters,13.2.7,gui/router,illustrated,
+modularrouters,13.2.7,gui/sync_upgrade,illustrated,
+modularrouters,13.2.7,gui/tagfilter,illustrated,
+modularrouters,13.2.7,gui/widgets,illustrated,
 modularrouters,13.2.7,item/augment/augment_layer0,illustrated,
 modularrouters,13.2.7,item/augment/fast_pickup_augment,illustrated,
 modularrouters,13.2.7,item/augment/filter_round_robin_augment,illustrated,
@@ -512,8 +512,8 @@ refinedstorage,2.0.9,block/storage_monitor/back,illustrated,
 refinedstorage,2.0.9,block/storage_monitor/left,illustrated,
 refinedstorage,2.0.9,block/storage_monitor/right,illustrated,
 refinedstorage,2.0.9,block/storage_monitor/top,illustrated,
-refinedstorage,2.0.9,gui/sprites/grid/tenth_anniversary_ribbon,review,Needs dedicated drawing or model verification
-refinedstorage,2.0.9,gui/tenth_anniversary,review,Needs dedicated drawing or model verification
+refinedstorage,2.0.9,gui/sprites/grid/tenth_anniversary_ribbon,illustrated,
+refinedstorage,2.0.9,gui/tenth_anniversary,illustrated,
 refinedstorage,2.0.9,tenth_anniversary_cape,review,Needs dedicated drawing or model verification
 rftoolsstorage,1.21-6.0.5,block/machinecraftingmanager,illustrated,
 rftoolsstorage,1.21-6.0.5,block/machinecraftingmanager_top,illustrated,
@@ -524,11 +524,11 @@ rftoolsstorage,1.21-6.0.5,block/overlayamountremote,illustrated,
 rftoolsstorage,1.21-6.0.5,block/overlaygeneric,illustrated,
 rftoolsstorage,1.21-6.0.5,block/overlaynone,review,Needs dedicated drawing or model verification
 rftoolsstorage,1.21-6.0.5,block/overlayore,illustrated,
-rftoolsstorage,1.21-6.0.5,gui/craftinggrid,review,Needs dedicated drawing or model verification
-rftoolsstorage,1.21-6.0.5,gui/craftingmanager,review,Needs dedicated drawing or model verification
-rftoolsstorage,1.21-6.0.5,gui/modularstorage,review,Needs dedicated drawing or model verification
-rftoolsstorage,1.21-6.0.5,gui/modularstoragetop,review,Needs dedicated drawing or model verification
-rftoolsstorage,1.21-6.0.5,gui/storagescanner,review,Needs dedicated drawing or model verification
+rftoolsstorage,1.21-6.0.5,gui/craftinggrid,illustrated,
+rftoolsstorage,1.21-6.0.5,gui/craftingmanager,illustrated,
+rftoolsstorage,1.21-6.0.5,gui/modularstorage,illustrated,
+rftoolsstorage,1.21-6.0.5,gui/modularstoragetop,illustrated,
+rftoolsstorage,1.21-6.0.5,gui/storagescanner,illustrated,
 rftoolsstorage,1.21-6.0.5,item/dumpmoduleitem,illustrated,
 rftoolsstorage,1.21-6.0.5,item/storage/dimletmodule,illustrated,
 rftoolsstorage,1.21-6.0.5,item/storage/filtermodule,illustrated,
