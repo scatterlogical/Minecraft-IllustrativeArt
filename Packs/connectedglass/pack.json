@@ -1,0 +1,23 @@
+{
+  "namespace": "connectedglass",
+  "version": "1.1.14",
+  "native": {
+    "palettes/black_palette": "Palette lookup",
+    "palettes/blue_palette": "Palette lookup",
+    "palettes/brown_palette": "Palette lookup",
+    "palettes/cyan_palette": "Palette lookup",
+    "palettes/gray_palette": "Palette lookup",
+    "palettes/green_palette": "Palette lookup",
+    "palettes/light_blue_palette": "Palette lookup",
+    "palettes/light_gray_palette": "Palette lookup",
+    "palettes/lime_palette": "Palette lookup",
+    "palettes/magenta_palette": "Palette lookup",
+    "palettes/orange_palette": "Palette lookup",
+    "palettes/pink_palette": "Palette lookup",
+    "palettes/purple_palette": "Palette lookup",
+    "palettes/red_palette": "Palette lookup",
+    "palettes/white_palette": "Palette lookup",
+    "palettes/yellow_palette": "Palette lookup"
+  },
+  "review": {}
+}
