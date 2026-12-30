@@ -10,6 +10,18 @@ A small SVG workshop for faceted Minecraft textures and HD player skins.
 - [Wave results and remaining checks](Backlog/status.md)
 - [Per-mod sources](Packs/)
 
+## Build every mod pack
+
+On Windows install Node.js 22.12+, Python 3.10+ and Inkscape 1.4. Use a short checkout path.
+Run [Build-All.cmd](Build-All.cmd) from anywhere. It installs the root npm dependencies if sharp is missing.
+On Linux or macOS run `npm install` then `python3 Workshop/build_all.py` with Inkscape on PATH.
+
+Choose one combined ZIP from `out/all` or select individual mods from its `64x` and `128x` subfolders.
+The manifest `packs.csv` lists texture counts per pack. Use only one resolution for each mod.
+The script uses a temporary workspace, leaves player skins and individual SVG edits alone and replaces
+the generated `out/all` directory after a successful build. Put personal files elsewhere.
+It rebuilds from generator sources and skips review-only folders. Use the separate batch commands for galleries.
+
 ## Mod packs
 
 Each pack lives in `Packs/<mod-id>/`. Run its `Rebuild.cmd` to produce both resolutions.
