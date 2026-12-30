@@ -112,5 +112,32 @@
     "item/trail",
     "item/undead",
     "item/water_jet"
+  ],
+  [
+    "particle/breaking_circle_0",
+    "particle/breaking_circle_1",
+    "particle/breaking_circle_2",
+    "particle/breaking_circle_3",
+    "particle/breaking_circle_4",
+    "particle/breaking_circle_5",
+    "particle/breaking_circle_6"
+  ],
+  [
+    "particle/projectile_0",
+    "particle/projectile_1",
+    "particle/projectile_2",
+    "particle/projectile_3"
+  ],
+  [
+    "particle/snowflake_1",
+    "particle/snowflake_2",
+    "particle/snowflake_3",
+    "particle/snowflake_4"
+  ],
+  [
+    "particle/sparkle_0",
+    "particle/sparkle_1",
+    "particle/sparkle_2",
+    "particle/sparkle_3"
   ]
 ]

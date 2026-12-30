@@ -458,15 +458,15 @@ justdirethings,1.5.7,models/armor/eclipsealloy_layer_1,illustrated,
 justdirethings,1.5.7,models/armor/eclipsealloy_layer_2,illustrated,
 justdirethings,1.5.7,models/armor/ferricore_layer_1,illustrated,
 justdirethings,1.5.7,models/armor/ferricore_layer_2,illustrated,
-justdirethings,1.5.7,particle/glitter_0,review,Check particle transparency and timing
-justdirethings,1.5.7,particle/glitter_1,review,Check particle transparency and timing
-justdirethings,1.5.7,particle/glitter_2,review,Check particle transparency and timing
-justdirethings,1.5.7,particle/glitter_3,review,Check particle transparency and timing
-justdirethings,1.5.7,particle/glitter_4,review,Check particle transparency and timing
-justdirethings,1.5.7,particle/glitter_5,review,Check particle transparency and timing
-justdirethings,1.5.7,particle/glitter_6,review,Check particle transparency and timing
-justdirethings,1.5.7,particle/glitter_7,review,Check particle transparency and timing
-justdirethings,1.5.7,particle/glow,review,Check particle transparency and timing
+justdirethings,1.5.7,particle/glitter_0,illustrated,
+justdirethings,1.5.7,particle/glitter_1,illustrated,
+justdirethings,1.5.7,particle/glitter_2,illustrated,
+justdirethings,1.5.7,particle/glitter_3,illustrated,
+justdirethings,1.5.7,particle/glitter_4,illustrated,
+justdirethings,1.5.7,particle/glitter_5,illustrated,
+justdirethings,1.5.7,particle/glitter_6,illustrated,
+justdirethings,1.5.7,particle/glitter_7,illustrated,
+justdirethings,1.5.7,particle/glow,illustrated,
 xycraft_machines,0.7.53,block/adapter,illustrated,
 xycraft_machines,0.7.53,block/balloon,illustrated,
 xycraft_machines,0.7.53,block/basic_machine,illustrated,
@@ -801,7 +801,7 @@ xycraft_override,0.7.53,block/quartz_bricks,illustrated,
 xycraft_override,0.7.53,block/red_nether_bricks,illustrated,
 xycraft_override,0.7.53,block/stone_bricks,illustrated,
 xycraft_override,0.7.53,environment/rain,review,Needs dedicated drawing or model verification
-xycraft_override,0.7.53,particle/rain,review,Check particle transparency and timing
+xycraft_override,0.7.53,particle/rain,illustrated,
 xycraft_world,0.7.53,block/aluminum_bricks,illustrated,
 xycraft_world,0.7.53,block/aluminum_bricks_cloud,illustrated,
 xycraft_world,0.7.53,block/aluminum_ore_deepslate,illustrated,
@@ -916,5 +916,5 @@ xycraft_world,0.7.53,item/xychorium_gem_dark,illustrated,
 xycraft_world,0.7.53,item/xychorium_gem_green,illustrated,
 xycraft_world,0.7.53,item/xychorium_gem_light,illustrated,
 xycraft_world,0.7.53,item/xychorium_gem_red,illustrated,
-xycraft_world,0.7.53,particle/aluminum_flame,review,Check particle transparency and timing
-xycraft_world,0.7.53,particle/copper_flame,review,Check particle transparency and timing
+xycraft_world,0.7.53,particle/aluminum_flame,illustrated,
+xycraft_world,0.7.53,particle/copper_flame,illustrated,

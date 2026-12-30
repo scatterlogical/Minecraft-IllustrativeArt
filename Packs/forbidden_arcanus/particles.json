@@ -1,0 +1,404 @@
+{
+  "particle/aureal_mote": [
+    "glint",
+    "ffbe51",
+    0,
+    1
+  ],
+  "particle/drop/aureal_0": [
+    "water",
+    "ffd453",
+    0,
+    7
+  ],
+  "particle/drop/aureal_1": [
+    "water",
+    "ffd453",
+    1,
+    7
+  ],
+  "particle/drop/aureal_2": [
+    "water",
+    "ffd453",
+    2,
+    7
+  ],
+  "particle/drop/aureal_3": [
+    "water",
+    "ffd453",
+    3,
+    7
+  ],
+  "particle/drop/aureal_4": [
+    "water",
+    "ffd453",
+    4,
+    7
+  ],
+  "particle/drop/aureal_5": [
+    "water",
+    "ffd453",
+    5,
+    7
+  ],
+  "particle/drop/aureal_6": [
+    "water",
+    "ffd453",
+    6,
+    7
+  ],
+  "particle/drop/blood_0": [
+    "water",
+    "d52f40",
+    0,
+    7
+  ],
+  "particle/drop/blood_1": [
+    "water",
+    "d52f40",
+    1,
+    7
+  ],
+  "particle/drop/blood_2": [
+    "water",
+    "d52f40",
+    2,
+    7
+  ],
+  "particle/drop/blood_3": [
+    "water",
+    "d52f40",
+    3,
+    7
+  ],
+  "particle/drop/blood_4": [
+    "water",
+    "d52f40",
+    4,
+    7
+  ],
+  "particle/drop/blood_5": [
+    "water",
+    "d52f40",
+    5,
+    7
+  ],
+  "particle/drop/blood_6": [
+    "water",
+    "d52f40",
+    6,
+    7
+  ],
+  "particle/drop/experience_0": [
+    "water",
+    "99fb40",
+    0,
+    7
+  ],
+  "particle/drop/experience_1": [
+    "water",
+    "99fb40",
+    1,
+    7
+  ],
+  "particle/drop/experience_2": [
+    "water",
+    "99fb40",
+    2,
+    7
+  ],
+  "particle/drop/experience_3": [
+    "water",
+    "99fb40",
+    3,
+    7
+  ],
+  "particle/drop/experience_4": [
+    "water",
+    "99fb40",
+    4,
+    7
+  ],
+  "particle/drop/experience_5": [
+    "water",
+    "99fb40",
+    5,
+    7
+  ],
+  "particle/drop/experience_6": [
+    "water",
+    "99fb40",
+    6,
+    7
+  ],
+  "particle/drop/souls_0": [
+    "water",
+    "66fdee",
+    0,
+    7
+  ],
+  "particle/drop/souls_1": [
+    "water",
+    "66fdee",
+    1,
+    7
+  ],
+  "particle/drop/souls_2": [
+    "water",
+    "66fdee",
+    2,
+    7
+  ],
+  "particle/drop/souls_3": [
+    "water",
+    "66fdee",
+    3,
+    7
+  ],
+  "particle/drop/souls_4": [
+    "water",
+    "66fdee",
+    4,
+    7
+  ],
+  "particle/drop/souls_5": [
+    "water",
+    "66fdee",
+    5,
+    7
+  ],
+  "particle/drop/souls_6": [
+    "water",
+    "66fdee",
+    6,
+    7
+  ],
+  "particle/magic_explosion_0": [
+    "burst",
+    "ab69fd",
+    0,
+    5
+  ],
+  "particle/magic_explosion_1": [
+    "burst",
+    "ab69fd",
+    1,
+    5
+  ],
+  "particle/magic_explosion_2": [
+    "burst",
+    "ab69fd",
+    2,
+    5
+  ],
+  "particle/magic_explosion_3": [
+    "burst",
+    "ab69fd",
+    3,
+    5
+  ],
+  "particle/magic_explosion_4": [
+    "burst",
+    "ab69fd",
+    4,
+    5
+  ],
+  "particle/magic_glint_0": [
+    "glint",
+    "ffffff",
+    0,
+    5
+  ],
+  "particle/magic_glint_1": [
+    "glint",
+    "ffffff",
+    1,
+    5
+  ],
+  "particle/magic_glint_2": [
+    "glint",
+    "ffffff",
+    2,
+    5
+  ],
+  "particle/magic_glint_3": [
+    "glint",
+    "ffffff",
+    3,
+    5
+  ],
+  "particle/magic_glint_4": [
+    "glint",
+    "ffffff",
+    4,
+    5
+  ],
+  "particle/magic_hit_0": [
+    "burst",
+    "ab69fd",
+    0,
+    3
+  ],
+  "particle/magic_hit_1": [
+    "burst",
+    "ab69fd",
+    1,
+    3
+  ],
+  "particle/magic_hit_2": [
+    "burst",
+    "ab69fd",
+    2,
+    3
+  ],
+  "particle/magnetic_glow": [
+    "glint",
+    "82fff8",
+    0,
+    1
+  ],
+  "particle/soul_0": [
+    "wisp",
+    "78faf0",
+    0,
+    16
+  ],
+  "particle/soul_1": [
+    "wisp",
+    "78faf0",
+    1,
+    16
+  ],
+  "particle/soul_2": [
+    "wisp",
+    "78faf0",
+    2,
+    16
+  ],
+  "particle/soul_3": [
+    "wisp",
+    "78faf0",
+    3,
+    16
+  ],
+  "particle/soul_4": [
+    "wisp",
+    "78faf0",
+    4,
+    16
+  ],
+  "particle/soul_5": [
+    "wisp",
+    "78faf0",
+    5,
+    16
+  ],
+  "particle/soul_6": [
+    "wisp",
+    "78faf0",
+    6,
+    16
+  ],
+  "particle/soul_7": [
+    "wisp",
+    "78faf0",
+    7,
+    16
+  ],
+  "particle/soul_8": [
+    "wisp",
+    "78faf0",
+    8,
+    16
+  ],
+  "particle/soul_9": [
+    "wisp",
+    "78faf0",
+    9,
+    16
+  ],
+  "particle/soul_10": [
+    "wisp",
+    "78faf0",
+    10,
+    16
+  ],
+  "particle/soul_11": [
+    "wisp",
+    "78faf0",
+    11,
+    16
+  ],
+  "particle/soul_12": [
+    "wisp",
+    "78faf0",
+    12,
+    16
+  ],
+  "particle/soul_13": [
+    "wisp",
+    "78faf0",
+    13,
+    16
+  ],
+  "particle/soul_14": [
+    "wisp",
+    "78faf0",
+    14,
+    16
+  ],
+  "particle/soul_15": [
+    "wisp",
+    "78faf0",
+    15,
+    16
+  ],
+  "particle/spell_explosion_0": [
+    "burst",
+    "ab69fd",
+    0,
+    8
+  ],
+  "particle/spell_explosion_1": [
+    "burst",
+    "ab69fd",
+    1,
+    8
+  ],
+  "particle/spell_explosion_2": [
+    "burst",
+    "ab69fd",
+    2,
+    8
+  ],
+  "particle/spell_explosion_3": [
+    "burst",
+    "ab69fd",
+    3,
+    8
+  ],
+  "particle/spell_explosion_4": [
+    "burst",
+    "ab69fd",
+    4,
+    8
+  ],
+  "particle/spell_explosion_5": [
+    "burst",
+    "ab69fd",
+    5,
+    8
+  ],
+  "particle/spell_explosion_6": [
+    "burst",
+    "ab69fd",
+    6,
+    8
+  ],
+  "particle/spell_explosion_7": [
+    "burst",
+    "ab69fd",
+    7,
+    8
+  ]
+}

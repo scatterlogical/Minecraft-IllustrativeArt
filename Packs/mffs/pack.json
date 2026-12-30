@@ -36,7 +36,6 @@
     "model/holo_screen": "Check mapped mesh UVs",
     "model/noise": "Check mapped mesh UVs",
     "model/projector_off": "Check mapped mesh UVs",
-    "model/projector_on": "Check mapped mesh UVs",
-    "particle/fortron": "Check particle transparency and timing"
+    "model/projector_on": "Check mapped mesh UVs"
   }
 }

@@ -1,0 +1,56 @@
+{
+  "particle/glitter_0": [
+    "glint",
+    "ffffff",
+    0,
+    8
+  ],
+  "particle/glitter_1": [
+    "glint",
+    "ffffff",
+    1,
+    8
+  ],
+  "particle/glitter_2": [
+    "glint",
+    "ffffff",
+    2,
+    8
+  ],
+  "particle/glitter_3": [
+    "glint",
+    "ffffff",
+    3,
+    8
+  ],
+  "particle/glitter_4": [
+    "glint",
+    "ffffff",
+    4,
+    8
+  ],
+  "particle/glitter_5": [
+    "glint",
+    "ffffff",
+    5,
+    8
+  ],
+  "particle/glitter_6": [
+    "glint",
+    "ffffff",
+    6,
+    8
+  ],
+  "particle/glitter_7": [
+    "glint",
+    "ffffff",
+    7,
+    8
+  ],
+  "particle/glow": [
+    "orb",
+    "ffffff",
+    0,
+    1
+  ]
+}

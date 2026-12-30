@@ -55,11 +55,6 @@
     "item/sulfur_attuned_divination_rod_precious/divination_rod_searching": "Check aspect and frame timing",
     "item/sulfur_attuned_divination_rod_rare/divination_rod_searching": "Check aspect and frame timing",
     "misc/blank": "Needs dedicated drawing or model verification",
-    "particle/bubble": "Needs dedicated drawing or model verification",
-    "particle/bubble_pop_0": "Needs dedicated drawing or model verification",
-    "particle/bubble_pop_1": "Needs dedicated drawing or model verification",
-    "particle/bubble_pop_2": "Needs dedicated drawing or model verification",
-    "particle/particle_glow": "Needs dedicated drawing or model verification",
     "block/overlay/white": "Needs dedicated drawing or model verification",
     "block/sal_ammoniac/overlay": "Needs dedicated drawing or model verification"
   }

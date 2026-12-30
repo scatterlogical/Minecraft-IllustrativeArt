@@ -3,8 +3,6 @@
   "version": "0.7.53",
   "native": {},
   "review": {
-    "particle/aluminum_flame": "Check particle transparency and timing",
-    "particle/copper_flame": "Check particle transparency and timing",
     "block/connected/aluminum_storage": "Check connected tile layout and joins",
     "block/connected/aluminum_storage_single": "Check connected tile layout and joins",
     "block/connected/aluminum_trim": "Check connected tile layout and joins",

@@ -32,5 +32,20 @@
     "block/envelope_block/gearbox_red",
     "block/envelope_block/gearbox_white",
     "block/envelope_block/gearbox_yellow"
+  ],
+  [
+    "particle/gust_0",
+    "particle/gust_1",
+    "particle/gust_2"
+  ],
+  [
+    "particle/levitite1",
+    "particle/levitite2",
+    "particle/levitite3",
+    "particle/levitite4",
+    "particle/levitite5",
+    "particle/levitite6",
+    "particle/levitite7",
+    "particle/levitite8"
   ]
 ]

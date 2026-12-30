@@ -1,0 +1,542 @@
+{
+  "particle/air_burst_0": [
+    "ripple",
+    "ffffff",
+    0,
+    6
+  ],
+  "particle/air_burst_1": [
+    "ripple",
+    "ffffff",
+    1,
+    6
+  ],
+  "particle/air_burst_2": [
+    "ripple",
+    "ffffff",
+    2,
+    6
+  ],
+  "particle/air_burst_3": [
+    "ripple",
+    "ffffff",
+    3,
+    6
+  ],
+  "particle/air_burst_4": [
+    "ripple",
+    "ffffff",
+    4,
+    6
+  ],
+  "particle/air_burst_5": [
+    "ripple",
+    "ffffff",
+    5,
+    6
+  ],
+  "particle/air_stream": [
+    "wind",
+    "ffffff",
+    0,
+    1
+  ],
+  "particle/amethyst_shard": [
+    "ice",
+    "c391ff",
+    0,
+    1
+  ],
+  "particle/bomb_explosion_0": [
+    "burst",
+    "ffc456",
+    0,
+    10
+  ],
+  "particle/bomb_explosion_1": [
+    "burst",
+    "ffc456",
+    1,
+    10
+  ],
+  "particle/bomb_explosion_2": [
+    "burst",
+    "ffc456",
+    2,
+    10
+  ],
+  "particle/bomb_explosion_3": [
+    "burst",
+    "ffc456",
+    3,
+    10
+  ],
+  "particle/bomb_explosion_4": [
+    "burst",
+    "ffc456",
+    4,
+    10
+  ],
+  "particle/bomb_explosion_5": [
+    "burst",
+    "ffc456",
+    5,
+    10
+  ],
+  "particle/bomb_explosion_6": [
+    "burst",
+    "ffc456",
+    6,
+    10
+  ],
+  "particle/bomb_explosion_7": [
+    "burst",
+    "ffc456",
+    7,
+    10
+  ],
+  "particle/bomb_explosion_8": [
+    "burst",
+    "ffc456",
+    8,
+    10
+  ],
+  "particle/bomb_explosion_9": [
+    "burst",
+    "ffc456",
+    9,
+    10
+  ],
+  "particle/bomb_smoke_0": [
+    "smoke",
+    "ffffff",
+    0,
+    5
+  ],
+  "particle/bomb_smoke_1": [
+    "smoke",
+    "ffffff",
+    1,
+    5
+  ],
+  "particle/bomb_smoke_2": [
+    "smoke",
+    "ffffff",
+    2,
+    5
+  ],
+  "particle/bomb_smoke_3": [
+    "smoke",
+    "ffffff",
+    3,
+    5
+  ],
+  "particle/bomb_smoke_4": [
+    "smoke",
+    "ffffff",
+    4,
+    5
+  ],
+  "particle/bubble_block_pop_0": [
+    "bubble",
+    "ffffff",
+    0,
+    7
+  ],
+  "particle/bubble_block_pop_1": [
+    "bubble",
+    "ffffff",
+    1,
+    7
+  ],
+  "particle/bubble_block_pop_2": [
+    "bubble",
+    "ffffff",
+    2,
+    7
+  ],
+  "particle/bubble_block_pop_3": [
+    "bubble",
+    "ffffff",
+    3,
+    7
+  ],
+  "particle/bubble_block_pop_4": [
+    "bubble",
+    "ffffff",
+    4,
+    7
+  ],
+  "particle/bubble_block_pop_5": [
+    "bubble",
+    "ffffff",
+    5,
+    7
+  ],
+  "particle/bubble_block_pop_6": [
+    "bubble",
+    "ffffff",
+    6,
+    7
+  ],
+  "particle/cannon_bang_00": [
+    "burst",
+    "ffc456",
+    0,
+    5
+  ],
+  "particle/cannon_bang_01": [
+    "burst",
+    "ffc456",
+    1,
+    5
+  ],
+  "particle/cannon_bang_02": [
+    "burst",
+    "ffc456",
+    2,
+    5
+  ],
+  "particle/cannon_bang_03": [
+    "burst",
+    "ffc456",
+    3,
+    5
+  ],
+  "particle/cannon_bang_04": [
+    "burst",
+    "ffc456",
+    4,
+    5
+  ],
+  "particle/cannon_ring_00": [
+    "ripple",
+    "ffffff",
+    0,
+    5
+  ],
+  "particle/cannon_ring_01": [
+    "ripple",
+    "ffffff",
+    1,
+    5
+  ],
+  "particle/cannon_ring_02": [
+    "ripple",
+    "ffffff",
+    2,
+    5
+  ],
+  "particle/cannon_ring_03": [
+    "ripple",
+    "ffffff",
+    3,
+    5
+  ],
+  "particle/cannon_ring_04": [
+    "ripple",
+    "ffffff",
+    4,
+    5
+  ],
+  "particle/confetti_0": [
+    "sheet",
+    "ffffff",
+    0,
+    4
+  ],
+  "particle/confetti_1": [
+    "sheet",
+    "ffffff",
+    1,
+    4
+  ],
+  "particle/confetti_2": [
+    "sheet",
+    "ffffff",
+    2,
+    4
+  ],
+  "particle/confetti_3": [
+    "sheet",
+    "ffffff",
+    3,
+    4
+  ],
+  "particle/confetti_gray": [
+    "sheet",
+    "ffffff",
+    0,
+    1
+  ],
+  "particle/ember_spark": [
+    "glint",
+    "ffbe51",
+    0,
+    1
+  ],
+  "particle/feather_0": [
+    "leaf",
+    "ffffff",
+    0,
+    3
+  ],
+  "particle/feather_1": [
+    "leaf",
+    "ffffff",
+    1,
+    3
+  ],
+  "particle/feather_2": [
+    "leaf",
+    "ffffff",
+    2,
+    3
+  ],
+  "particle/green_flame": [
+    "flame",
+    "9ceb48",
+    0,
+    1
+  ],
+  "particle/sonic_boom_0": [
+    "ripple",
+    "7bfaff",
+    0,
+    16
+  ],
+  "particle/sonic_boom_1": [
+    "ripple",
+    "7bfaff",
+    1,
+    16
+  ],
+  "particle/sonic_boom_2": [
+    "ripple",
+    "7bfaff",
+    2,
+    16
+  ],
+  "particle/sonic_boom_3": [
+    "ripple",
+    "7bfaff",
+    3,
+    16
+  ],
+  "particle/sonic_boom_4": [
+    "ripple",
+    "7bfaff",
+    4,
+    16
+  ],
+  "particle/sonic_boom_5": [
+    "ripple",
+    "7bfaff",
+    5,
+    16
+  ],
+  "particle/sonic_boom_6": [
+    "ripple",
+    "7bfaff",
+    6,
+    16
+  ],
+  "particle/sonic_boom_7": [
+    "ripple",
+    "7bfaff",
+    7,
+    16
+  ],
+  "particle/sonic_boom_8": [
+    "ripple",
+    "7bfaff",
+    8,
+    16
+  ],
+  "particle/sonic_boom_9": [
+    "ripple",
+    "7bfaff",
+    9,
+    16
+  ],
+  "particle/sonic_boom_10": [
+    "ripple",
+    "7bfaff",
+    10,
+    16
+  ],
+  "particle/sonic_boom_11": [
+    "ripple",
+    "7bfaff",
+    11,
+    16
+  ],
+  "particle/sonic_boom_12": [
+    "ripple",
+    "7bfaff",
+    12,
+    16
+  ],
+  "particle/sonic_boom_13": [
+    "ripple",
+    "7bfaff",
+    13,
+    16
+  ],
+  "particle/sonic_boom_14": [
+    "ripple",
+    "7bfaff",
+    14,
+    16
+  ],
+  "particle/sonic_boom_15": [
+    "ripple",
+    "7bfaff",
+    15,
+    16
+  ],
+  "particle/sparkle_0": [
+    "glint",
+    "ffffff",
+    0,
+    5
+  ],
+  "particle/sparkle_1": [
+    "glint",
+    "ffffff",
+    1,
+    5
+  ],
+  "particle/sparkle_2": [
+    "glint",
+    "ffffff",
+    2,
+    5
+  ],
+  "particle/sparkle_3": [
+    "glint",
+    "ffffff",
+    3,
+    5
+  ],
+  "particle/sparkle_4": [
+    "glint",
+    "ffffff",
+    4,
+    5
+  ],
+  "particle/speaker_sound": [
+    "pulse",
+    "ffffff",
+    0,
+    1
+  ],
+  "particle/splash_0": [
+    "water",
+    "ffffff",
+    0,
+    4
+  ],
+  "particle/splash_1": [
+    "water",
+    "ffffff",
+    1,
+    4
+  ],
+  "particle/splash_2": [
+    "water",
+    "ffffff",
+    2,
+    4
+  ],
+  "particle/splash_3": [
+    "water",
+    "ffffff",
+    3,
+    4
+  ],
+  "particle/streamer_0": [
+    "sheet",
+    "ffffff",
+    0,
+    4
+  ],
+  "particle/streamer_1": [
+    "sheet",
+    "ffffff",
+    1,
+    4
+  ],
+  "particle/streamer_2": [
+    "sheet",
+    "ffffff",
+    2,
+    4
+  ],
+  "particle/streamer_3": [
+    "sheet",
+    "ffffff",
+    3,
+    4
+  ],
+  "particle/streamer_gray": [
+    "sheet",
+    "ffffff",
+    0,
+    1
+  ],
+  "particle/suds_0": [
+    "bubble",
+    "ffffff",
+    0,
+    4
+  ],
+  "particle/suds_1": [
+    "bubble",
+    "ffffff",
+    1,
+    4
+  ],
+  "particle/suds_2": [
+    "bubble",
+    "ffffff",
+    2,
+    4
+  ],
+  "particle/suds_3": [
+    "bubble",
+    "ffffff",
+    3,
+    4
+  ],
+  "particle/wind_stream_0": [
+    "wind",
+    "ffffff",
+    0,
+    4
+  ],
+  "particle/wind_stream_1": [
+    "wind",
+    "ffffff",
+    1,
+    4
+  ],
+  "particle/wind_stream_2": [
+    "wind",
+    "ffffff",
+    2,
+    4
+  ],
+  "particle/wind_stream_3": [
+    "wind",
+    "ffffff",
+    3,
+    4
+  ],
+  "particle/wind_swirl": [
+    "wind",
+    "ffffff",
+    0,
+    1
+  ]
+}

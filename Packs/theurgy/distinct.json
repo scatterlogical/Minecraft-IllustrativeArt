@@ -78,5 +78,10 @@
     "item/niters/other_minerals_common",
     "item/niters/other_minerals_precious",
     "item/niters/other_minerals_rare"
+  ],
+  [
+    "particle/bubble_pop_0",
+    "particle/bubble_pop_1",
+    "particle/bubble_pop_2"
   ]
 ]

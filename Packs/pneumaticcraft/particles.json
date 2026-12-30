@@ -1,0 +1,14 @@
+{
+  "particle/air_particle": [
+    "ripple",
+    "ffffff",
+    0,
+    2
+  ],
+  "particle/air_particle_2": [
+    "ripple",
+    "ffffff",
+    1,
+    2
+  ]
+}

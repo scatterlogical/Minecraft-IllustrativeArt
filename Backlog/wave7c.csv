@@ -592,198 +592,198 @@ cataclysm,3.33,mob_effect/ghost_sickness,illustrated,
 cataclysm,3.33,mob_effect/monstrous,illustrated,
 cataclysm,3.33,mob_effect/stun,illustrated,
 cataclysm,3.33,mob_effect/wetness,illustrated,
-cataclysm,3.33,particle/amethyst_crash_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/amethyst_crash_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/amethyst_crash_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/amethyst_crash_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/amethyst_crash_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/amethyst_crash_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/amethyst_crash_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/amethyst_crash_7,review,Check particle transparency and timing
+cataclysm,3.33,particle/amethyst_crash_0,illustrated,
+cataclysm,3.33,particle/amethyst_crash_1,illustrated,
+cataclysm,3.33,particle/amethyst_crash_2,illustrated,
+cataclysm,3.33,particle/amethyst_crash_3,illustrated,
+cataclysm,3.33,particle/amethyst_crash_4,illustrated,
+cataclysm,3.33,particle/amethyst_crash_5,illustrated,
+cataclysm,3.33,particle/amethyst_crash_6,illustrated,
+cataclysm,3.33,particle/amethyst_crash_7,illustrated,
 cataclysm,3.33,particle/amogus,review,Check particle transparency and timing
-cataclysm,3.33,particle/blast_dust_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/blast_dust_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/blast_dust_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/blast_dust_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/blast_dust_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/blast_dust_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/circle,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_algiz_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_algiz_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_algiz_10,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_algiz_11,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_algiz_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_algiz_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_algiz_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_algiz_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_algiz_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_algiz_7,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_algiz_8,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_algiz_9,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_flame,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_mark_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_mark_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_mark_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_mark_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_mark_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_mark_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/cursed_mark_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/custom_explosion_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/custom_explosion_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/custom_explosion_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/custom_explosion_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/custom_explosion_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/custom_explosion_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/custom_explosion_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/desert_glyph_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/desert_glyph_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/desert_glyph_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/desert_glyph_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/desert_glyph_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/desert_glyph_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/desert_glyph_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/desert_glyph_7,review,Check particle transparency and timing
-cataclysm,3.33,particle/desert_glyph_8,review,Check particle transparency and timing
-cataclysm,3.33,particle/em_pulse,review,Check particle transparency and timing
-cataclysm,3.33,particle/flame_jet_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/flame_jet_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/flame_jet_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/flame_jet_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/flame_jet_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/flame_jet_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/flame_jet_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/flame_jet_7,review,Check particle transparency and timing
-cataclysm,3.33,particle/gathering_lightning,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_abyss_explode_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_abyss_explode_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_abyss_explode_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_abyss_explode_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_abyss_explode_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_abyss_explode_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_abyss_explode_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_abyss_explode_7,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_explode_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_explode_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_explode_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_explode_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_explode_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_explode_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_explode_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_explode_7,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_explode_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_explode_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_explode_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_explode_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_explode_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_explode_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_explode_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_explode_7,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_swing_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_swing_10,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_swing_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_swing_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_swing_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_swing_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_swing_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_swing_7,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_swing_8,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_soul_swing_9,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_swing_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_swing_10,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_swing_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_swing_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_swing_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_swing_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_swing_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_swing_7,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_swing_8,review,Check particle transparency and timing
-cataclysm,3.33,particle/ignis_swing_9,review,Check particle transparency and timing
-cataclysm,3.33,particle/lacrima,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_explosion_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_explosion_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_explosion_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_explosion_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_explosion_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_explosion_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_explosion_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_explosion_7,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_storm_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_storm_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_storm_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_storm_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_storm_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_storm_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_storm_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_storm_7,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_zap_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_zap_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_zap_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_zap_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_zap_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_zap_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/lightning_zap_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/phantom_emitter_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/phantom_emitter_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/phantom_emitter_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/phantom_emitter_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/phantom_emitter_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/phantom_wing_flame_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/phantom_wing_flame_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/phantom_wing_flame_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/phantom_wing_flame_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/phantom_wing_flame_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/phantom_wing_flame_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/phantom_wing_flame_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/rain_cloud_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/rain_cloud_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/rain_cloud_10,review,Check particle transparency and timing
-cataclysm,3.33,particle/rain_cloud_11,review,Check particle transparency and timing
-cataclysm,3.33,particle/rain_cloud_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/rain_cloud_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/rain_cloud_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/rain_cloud_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/rain_cloud_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/rain_cloud_7,review,Check particle transparency and timing
-cataclysm,3.33,particle/rain_cloud_8,review,Check particle transparency and timing
-cataclysm,3.33,particle/rain_cloud_9,review,Check particle transparency and timing
-cataclysm,3.33,particle/ring_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/ring_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/ring_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/ring_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/ring_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/ring_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/roar,review,Check particle transparency and timing
-cataclysm,3.33,particle/sandstorm_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/sandstorm_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/sandstorm_10,review,Check particle transparency and timing
-cataclysm,3.33,particle/sandstorm_11,review,Check particle transparency and timing
-cataclysm,3.33,particle/sandstorm_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/sandstorm_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/sandstorm_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/sandstorm_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/sandstorm_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/sandstorm_7,review,Check particle transparency and timing
-cataclysm,3.33,particle/sandstorm_8,review,Check particle transparency and timing
-cataclysm,3.33,particle/sandstorm_9,review,Check particle transparency and timing
-cataclysm,3.33,particle/scylla_swing_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/scylla_swing_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/scylla_swing_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/scylla_swing_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/scylla_swing_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/scylla_swing_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/scylla_swing_7,review,Check particle transparency and timing
-cataclysm,3.33,particle/shock_wave,review,Check particle transparency and timing
-cataclysm,3.33,particle/soul_lava,review,Check particle transparency and timing
-cataclysm,3.33,particle/spark,review,Check particle transparency and timing
+cataclysm,3.33,particle/blast_dust_0,illustrated,
+cataclysm,3.33,particle/blast_dust_1,illustrated,
+cataclysm,3.33,particle/blast_dust_2,illustrated,
+cataclysm,3.33,particle/blast_dust_3,illustrated,
+cataclysm,3.33,particle/blast_dust_4,illustrated,
+cataclysm,3.33,particle/blast_dust_5,illustrated,
+cataclysm,3.33,particle/circle,illustrated,
+cataclysm,3.33,particle/cursed_algiz_0,illustrated,
+cataclysm,3.33,particle/cursed_algiz_1,illustrated,
+cataclysm,3.33,particle/cursed_algiz_10,illustrated,
+cataclysm,3.33,particle/cursed_algiz_11,illustrated,
+cataclysm,3.33,particle/cursed_algiz_2,illustrated,
+cataclysm,3.33,particle/cursed_algiz_3,illustrated,
+cataclysm,3.33,particle/cursed_algiz_4,illustrated,
+cataclysm,3.33,particle/cursed_algiz_5,illustrated,
+cataclysm,3.33,particle/cursed_algiz_6,illustrated,
+cataclysm,3.33,particle/cursed_algiz_7,illustrated,
+cataclysm,3.33,particle/cursed_algiz_8,illustrated,
+cataclysm,3.33,particle/cursed_algiz_9,illustrated,
+cataclysm,3.33,particle/cursed_flame,illustrated,
+cataclysm,3.33,particle/cursed_mark_0,illustrated,
+cataclysm,3.33,particle/cursed_mark_1,illustrated,
+cataclysm,3.33,particle/cursed_mark_2,illustrated,
+cataclysm,3.33,particle/cursed_mark_3,illustrated,
+cataclysm,3.33,particle/cursed_mark_4,illustrated,
+cataclysm,3.33,particle/cursed_mark_5,illustrated,
+cataclysm,3.33,particle/cursed_mark_6,illustrated,
+cataclysm,3.33,particle/custom_explosion_0,illustrated,
+cataclysm,3.33,particle/custom_explosion_1,illustrated,
+cataclysm,3.33,particle/custom_explosion_2,illustrated,
+cataclysm,3.33,particle/custom_explosion_3,illustrated,
+cataclysm,3.33,particle/custom_explosion_4,illustrated,
+cataclysm,3.33,particle/custom_explosion_5,illustrated,
+cataclysm,3.33,particle/custom_explosion_6,illustrated,
+cataclysm,3.33,particle/desert_glyph_0,illustrated,
+cataclysm,3.33,particle/desert_glyph_1,illustrated,
+cataclysm,3.33,particle/desert_glyph_2,illustrated,
+cataclysm,3.33,particle/desert_glyph_3,illustrated,
+cataclysm,3.33,particle/desert_glyph_4,illustrated,
+cataclysm,3.33,particle/desert_glyph_5,illustrated,
+cataclysm,3.33,particle/desert_glyph_6,illustrated,
+cataclysm,3.33,particle/desert_glyph_7,illustrated,
+cataclysm,3.33,particle/desert_glyph_8,illustrated,
+cataclysm,3.33,particle/em_pulse,illustrated,
+cataclysm,3.33,particle/flame_jet_0,illustrated,
+cataclysm,3.33,particle/flame_jet_1,illustrated,
+cataclysm,3.33,particle/flame_jet_2,illustrated,
+cataclysm,3.33,particle/flame_jet_3,illustrated,
+cataclysm,3.33,particle/flame_jet_4,illustrated,
+cataclysm,3.33,particle/flame_jet_5,illustrated,
+cataclysm,3.33,particle/flame_jet_6,illustrated,
+cataclysm,3.33,particle/flame_jet_7,illustrated,
+cataclysm,3.33,particle/gathering_lightning,illustrated,
+cataclysm,3.33,particle/ignis_abyss_explode_0,illustrated,
+cataclysm,3.33,particle/ignis_abyss_explode_1,illustrated,
+cataclysm,3.33,particle/ignis_abyss_explode_2,illustrated,
+cataclysm,3.33,particle/ignis_abyss_explode_3,illustrated,
+cataclysm,3.33,particle/ignis_abyss_explode_4,illustrated,
+cataclysm,3.33,particle/ignis_abyss_explode_5,illustrated,
+cataclysm,3.33,particle/ignis_abyss_explode_6,illustrated,
+cataclysm,3.33,particle/ignis_abyss_explode_7,illustrated,
+cataclysm,3.33,particle/ignis_explode_0,illustrated,
+cataclysm,3.33,particle/ignis_explode_1,illustrated,
+cataclysm,3.33,particle/ignis_explode_2,illustrated,
+cataclysm,3.33,particle/ignis_explode_3,illustrated,
+cataclysm,3.33,particle/ignis_explode_4,illustrated,
+cataclysm,3.33,particle/ignis_explode_5,illustrated,
+cataclysm,3.33,particle/ignis_explode_6,illustrated,
+cataclysm,3.33,particle/ignis_explode_7,illustrated,
+cataclysm,3.33,particle/ignis_soul_explode_0,illustrated,
+cataclysm,3.33,particle/ignis_soul_explode_1,illustrated,
+cataclysm,3.33,particle/ignis_soul_explode_2,illustrated,
+cataclysm,3.33,particle/ignis_soul_explode_3,illustrated,
+cataclysm,3.33,particle/ignis_soul_explode_4,illustrated,
+cataclysm,3.33,particle/ignis_soul_explode_5,illustrated,
+cataclysm,3.33,particle/ignis_soul_explode_6,illustrated,
+cataclysm,3.33,particle/ignis_soul_explode_7,illustrated,
+cataclysm,3.33,particle/ignis_soul_swing_1,illustrated,
+cataclysm,3.33,particle/ignis_soul_swing_10,illustrated,
+cataclysm,3.33,particle/ignis_soul_swing_2,illustrated,
+cataclysm,3.33,particle/ignis_soul_swing_3,illustrated,
+cataclysm,3.33,particle/ignis_soul_swing_4,illustrated,
+cataclysm,3.33,particle/ignis_soul_swing_5,illustrated,
+cataclysm,3.33,particle/ignis_soul_swing_6,illustrated,
+cataclysm,3.33,particle/ignis_soul_swing_7,illustrated,
+cataclysm,3.33,particle/ignis_soul_swing_8,illustrated,
+cataclysm,3.33,particle/ignis_soul_swing_9,illustrated,
+cataclysm,3.33,particle/ignis_swing_1,illustrated,
+cataclysm,3.33,particle/ignis_swing_10,illustrated,
+cataclysm,3.33,particle/ignis_swing_2,illustrated,
+cataclysm,3.33,particle/ignis_swing_3,illustrated,
+cataclysm,3.33,particle/ignis_swing_4,illustrated,
+cataclysm,3.33,particle/ignis_swing_5,illustrated,
+cataclysm,3.33,particle/ignis_swing_6,illustrated,
+cataclysm,3.33,particle/ignis_swing_7,illustrated,
+cataclysm,3.33,particle/ignis_swing_8,illustrated,
+cataclysm,3.33,particle/ignis_swing_9,illustrated,
+cataclysm,3.33,particle/lacrima,illustrated,
+cataclysm,3.33,particle/lightning_explosion_0,illustrated,
+cataclysm,3.33,particle/lightning_explosion_1,illustrated,
+cataclysm,3.33,particle/lightning_explosion_2,illustrated,
+cataclysm,3.33,particle/lightning_explosion_3,illustrated,
+cataclysm,3.33,particle/lightning_explosion_4,illustrated,
+cataclysm,3.33,particle/lightning_explosion_5,illustrated,
+cataclysm,3.33,particle/lightning_explosion_6,illustrated,
+cataclysm,3.33,particle/lightning_explosion_7,illustrated,
+cataclysm,3.33,particle/lightning_storm_0,illustrated,
+cataclysm,3.33,particle/lightning_storm_1,illustrated,
+cataclysm,3.33,particle/lightning_storm_2,illustrated,
+cataclysm,3.33,particle/lightning_storm_3,illustrated,
+cataclysm,3.33,particle/lightning_storm_4,illustrated,
+cataclysm,3.33,particle/lightning_storm_5,illustrated,
+cataclysm,3.33,particle/lightning_storm_6,illustrated,
+cataclysm,3.33,particle/lightning_storm_7,illustrated,
+cataclysm,3.33,particle/lightning_zap_0,illustrated,
+cataclysm,3.33,particle/lightning_zap_1,illustrated,
+cataclysm,3.33,particle/lightning_zap_2,illustrated,
+cataclysm,3.33,particle/lightning_zap_3,illustrated,
+cataclysm,3.33,particle/lightning_zap_4,illustrated,
+cataclysm,3.33,particle/lightning_zap_5,illustrated,
+cataclysm,3.33,particle/lightning_zap_6,illustrated,
+cataclysm,3.33,particle/phantom_emitter_0,illustrated,
+cataclysm,3.33,particle/phantom_emitter_1,illustrated,
+cataclysm,3.33,particle/phantom_emitter_2,illustrated,
+cataclysm,3.33,particle/phantom_emitter_3,illustrated,
+cataclysm,3.33,particle/phantom_emitter_4,illustrated,
+cataclysm,3.33,particle/phantom_wing_flame_0,illustrated,
+cataclysm,3.33,particle/phantom_wing_flame_1,illustrated,
+cataclysm,3.33,particle/phantom_wing_flame_2,illustrated,
+cataclysm,3.33,particle/phantom_wing_flame_3,illustrated,
+cataclysm,3.33,particle/phantom_wing_flame_4,illustrated,
+cataclysm,3.33,particle/phantom_wing_flame_5,illustrated,
+cataclysm,3.33,particle/phantom_wing_flame_6,illustrated,
+cataclysm,3.33,particle/rain_cloud_0,illustrated,
+cataclysm,3.33,particle/rain_cloud_1,illustrated,
+cataclysm,3.33,particle/rain_cloud_10,illustrated,
+cataclysm,3.33,particle/rain_cloud_11,illustrated,
+cataclysm,3.33,particle/rain_cloud_2,illustrated,
+cataclysm,3.33,particle/rain_cloud_3,illustrated,
+cataclysm,3.33,particle/rain_cloud_4,illustrated,
+cataclysm,3.33,particle/rain_cloud_5,illustrated,
+cataclysm,3.33,particle/rain_cloud_6,illustrated,
+cataclysm,3.33,particle/rain_cloud_7,illustrated,
+cataclysm,3.33,particle/rain_cloud_8,illustrated,
+cataclysm,3.33,particle/rain_cloud_9,illustrated,
+cataclysm,3.33,particle/ring_0,illustrated,
+cataclysm,3.33,particle/ring_1,illustrated,
+cataclysm,3.33,particle/ring_2,illustrated,
+cataclysm,3.33,particle/ring_3,illustrated,
+cataclysm,3.33,particle/ring_4,illustrated,
+cataclysm,3.33,particle/ring_5,illustrated,
+cataclysm,3.33,particle/roar,illustrated,
+cataclysm,3.33,particle/sandstorm_0,illustrated,
+cataclysm,3.33,particle/sandstorm_1,illustrated,
+cataclysm,3.33,particle/sandstorm_10,illustrated,
+cataclysm,3.33,particle/sandstorm_11,illustrated,
+cataclysm,3.33,particle/sandstorm_2,illustrated,
+cataclysm,3.33,particle/sandstorm_3,illustrated,
+cataclysm,3.33,particle/sandstorm_4,illustrated,
+cataclysm,3.33,particle/sandstorm_5,illustrated,
+cataclysm,3.33,particle/sandstorm_6,illustrated,
+cataclysm,3.33,particle/sandstorm_7,illustrated,
+cataclysm,3.33,particle/sandstorm_8,illustrated,
+cataclysm,3.33,particle/sandstorm_9,illustrated,
+cataclysm,3.33,particle/scylla_swing_1,illustrated,
+cataclysm,3.33,particle/scylla_swing_2,illustrated,
+cataclysm,3.33,particle/scylla_swing_3,illustrated,
+cataclysm,3.33,particle/scylla_swing_4,illustrated,
+cataclysm,3.33,particle/scylla_swing_5,illustrated,
+cataclysm,3.33,particle/scylla_swing_6,illustrated,
+cataclysm,3.33,particle/scylla_swing_7,illustrated,
+cataclysm,3.33,particle/shock_wave,illustrated,
+cataclysm,3.33,particle/soul_lava,illustrated,
+cataclysm,3.33,particle/spark,illustrated,
 cataclysm,3.33,particle/storm,review,Check particle transparency and timing
-cataclysm,3.33,particle/trap_flame_0,review,Check particle transparency and timing
-cataclysm,3.33,particle/trap_flame_1,review,Check particle transparency and timing
-cataclysm,3.33,particle/trap_flame_2,review,Check particle transparency and timing
-cataclysm,3.33,particle/trap_flame_3,review,Check particle transparency and timing
-cataclysm,3.33,particle/trap_flame_4,review,Check particle transparency and timing
-cataclysm,3.33,particle/trap_flame_5,review,Check particle transparency and timing
-cataclysm,3.33,particle/trap_flame_6,review,Check particle transparency and timing
-cataclysm,3.33,particle/trap_flame_7,review,Check particle transparency and timing
+cataclysm,3.33,particle/trap_flame_0,illustrated,
+cataclysm,3.33,particle/trap_flame_1,illustrated,
+cataclysm,3.33,particle/trap_flame_2,illustrated,
+cataclysm,3.33,particle/trap_flame_3,illustrated,
+cataclysm,3.33,particle/trap_flame_4,illustrated,
+cataclysm,3.33,particle/trap_flame_5,illustrated,
+cataclysm,3.33,particle/trap_flame_6,illustrated,
+cataclysm,3.33,particle/trap_flame_7,illustrated,
 cataclysm,3.33,trims/color_palettes/ancient_metal,review,Check mapped mesh UVs
 cataclysm,3.33,trims/color_palettes/cursium,review,Check mapped mesh UVs
 cataclysm,3.33,trims/color_palettes/ignitium,review,Check mapped mesh UVs

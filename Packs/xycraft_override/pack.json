@@ -4,7 +4,6 @@
   "native": {},
   "review": {
     "block/matte_temp": "Check aspect and frame timing",
-    "particle/rain": "Check particle transparency and timing",
     "environment/rain": "Needs dedicated drawing or model verification",
     "block/connected/black_stained_glass": "Check connected tile layout and joins",
     "block/connected/black_stained_glass_single": "Check connected tile layout and joins",

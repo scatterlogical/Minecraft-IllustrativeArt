@@ -20,7 +20,6 @@
     "gui/book/images/thermo_generator": "Check interface layout and sprite bounds",
     "gui/book/images/uraninite": "Check interface layout and sprite bounds",
     "misc/reactor_ov": "Needs dedicated drawing or model verification",
-    "particle/glow_small": "Check particle transparency and timing",
     "model/tile/beam": "Check mapped mesh UVs",
     "model/tile/energy_cable_basic_all": "Check mapped mesh UVs",
     "model/tile/energy_cable_basic_in": "Check mapped mesh UVs",

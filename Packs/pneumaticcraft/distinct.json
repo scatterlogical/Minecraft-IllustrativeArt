@@ -22,5 +22,9 @@
     "item/drill_bit_diamond",
     "item/drill_bit_iron",
     "item/drill_bit_netherite"
+  ],
+  [
+    "particle/air_particle",
+    "particle/air_particle_2"
   ]
 ]

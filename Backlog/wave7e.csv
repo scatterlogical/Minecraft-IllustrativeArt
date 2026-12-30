@@ -347,41 +347,41 @@ draconicevolution,3.1.4.633,module/wyvern_shield_recovery,review,Needs dedicated
 draconicevolution,3.1.4.633,module/wyvern_speed,review,Needs dedicated drawing or model verification
 draconicevolution,3.1.4.633,module/wyvern_tree_harvest,review,Needs dedicated drawing or model verification
 draconicevolution,3.1.4.633,module/wyvern_undying,review,Needs dedicated drawing or model verification
-draconicevolution,3.1.4.633,particle/energy_0,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/energy_1,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/energy_2,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/energy_3,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/energy_4,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/energy_0,illustrated,
+draconicevolution,3.1.4.633,particle/energy_1,illustrated,
+draconicevolution,3.1.4.633,particle/energy_2,illustrated,
+draconicevolution,3.1.4.633,particle/energy_3,illustrated,
+draconicevolution,3.1.4.633,particle/energy_4,illustrated,
 draconicevolution,3.1.4.633,particle/energy_beam_basic,review,Check particle transparency and timing
 draconicevolution,3.1.4.633,particle/energy_beam_draconic,review,Check particle transparency and timing
 draconicevolution,3.1.4.633,particle/energy_beam_highlight,review,Check particle transparency and timing
 draconicevolution,3.1.4.633,particle/energy_beam_wyvern,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/flame,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/flame,illustrated,
 draconicevolution,3.1.4.633,particle/orb2,review,Check particle transparency and timing
 draconicevolution,3.1.4.633,particle/orb3,review,Check particle transparency and timing
 draconicevolution,3.1.4.633,particle/particles,review,Check particle transparency and timing
 draconicevolution,3.1.4.633,particle/portal,review,Check particle transparency and timing
 draconicevolution,3.1.4.633,particle/reactor_beam,review,Check particle transparency and timing
 draconicevolution,3.1.4.633,particle/reactor_energy_beam,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/spark_0,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/spark_1,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/spark_2,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/spark_3,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/spark_4,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/spark_5,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/spark_6,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/spark_7,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/spell_0,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/spell_1,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/spell_2,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/spell_3,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/spell_4,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/spell_5,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/spell_6,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/spell_7,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spark_0,illustrated,
+draconicevolution,3.1.4.633,particle/spark_1,illustrated,
+draconicevolution,3.1.4.633,particle/spark_2,illustrated,
+draconicevolution,3.1.4.633,particle/spark_3,illustrated,
+draconicevolution,3.1.4.633,particle/spark_4,illustrated,
+draconicevolution,3.1.4.633,particle/spark_5,illustrated,
+draconicevolution,3.1.4.633,particle/spark_6,illustrated,
+draconicevolution,3.1.4.633,particle/spark_7,illustrated,
+draconicevolution,3.1.4.633,particle/spell_0,illustrated,
+draconicevolution,3.1.4.633,particle/spell_1,illustrated,
+draconicevolution,3.1.4.633,particle/spell_2,illustrated,
+draconicevolution,3.1.4.633,particle/spell_3,illustrated,
+draconicevolution,3.1.4.633,particle/spell_4,illustrated,
+draconicevolution,3.1.4.633,particle/spell_5,illustrated,
+draconicevolution,3.1.4.633,particle/spell_6,illustrated,
+draconicevolution,3.1.4.633,particle/spell_7,illustrated,
 draconicevolution,3.1.4.633,particle/todo/celestial_manipulator,review,Check particle transparency and timing
 draconicevolution,3.1.4.633,particle/todo/particle_generator,review,Check particle transparency and timing
 draconicevolution,3.1.4.633,particle/todo/particles,review,Check particle transparency and timing
-draconicevolution,3.1.4.633,particle/white_orb,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/white_orb,illustrated,
 draconicevolution,3.1.4.633,special/lolnet_badge,review,Needs dedicated drawing or model verification
 draconicevolution,3.1.4.633,special/patreon_badge,review,Needs dedicated drawing or model verification

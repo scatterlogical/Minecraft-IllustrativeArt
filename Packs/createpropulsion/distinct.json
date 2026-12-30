@@ -13,5 +13,45 @@
     "block/solid_fuel_thruster_open",
     "block/thruster",
     "block/vector_thruster"
+  ],
+  [
+    "particle/plasma/plasma1",
+    "particle/plasma/plasma2",
+    "particle/plasma/plasma3",
+    "particle/plasma/plasma4",
+    "particle/plasma/plasma5",
+    "particle/plasma/plasma6",
+    "particle/plasma/plasma7",
+    "particle/plasma/plasma8",
+    "particle/plasma/plasma9",
+    "particle/plasma/plasma10"
+  ],
+  [
+    "particle/plume/plume1",
+    "particle/plume/plume2",
+    "particle/plume/plume3",
+    "particle/plume/plume4",
+    "particle/plume/plume5",
+    "particle/plume/plume6"
+  ],
+  [
+    "particle/plume/plume1_e",
+    "particle/plume/plume2_e",
+    "particle/plume/plume3_e",
+    "particle/plume/plume4_e",
+    "particle/plume/plume5_e",
+    "particle/plume/plume6_e"
+  ],
+  [
+    "particle/smoke/big_smoke_2",
+    "particle/smoke/big_smoke_3",
+    "particle/smoke/big_smoke_4",
+    "particle/smoke/big_smoke_5",
+    "particle/smoke/big_smoke_6",
+    "particle/smoke/big_smoke_7",
+    "particle/smoke/big_smoke_8",
+    "particle/smoke/big_smoke_9",
+    "particle/smoke/big_smoke_10",
+    "particle/smoke/big_smoke_11"
   ]
 ]

@@ -1,0 +1,20 @@
+{
+  "particle/red_fire_flame": [
+    "flame",
+    "ff3439",
+    0,
+    1
+  ],
+  "particle/snowflake": [
+    "snow",
+    "ffffff",
+    0,
+    1
+  ],
+  "particle/spirit_fire_flame": [
+    "flame",
+    "68edea",
+    0,
+    1
+  ]
+}

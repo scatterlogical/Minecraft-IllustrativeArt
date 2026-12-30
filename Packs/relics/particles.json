@@ -1,0 +1,32 @@
+{
+  "particle/fog_1": [
+    "smoke",
+    "ffffff",
+    0,
+    4
+  ],
+  "particle/fog_2": [
+    "smoke",
+    "ffffff",
+    1,
+    4
+  ],
+  "particle/fog_3": [
+    "smoke",
+    "ffffff",
+    2,
+    4
+  ],
+  "particle/fog_4": [
+    "smoke",
+    "ffffff",
+    3,
+    4
+  ],
+  "particle/spark": [
+    "glint",
+    "ffffff",
+    0,
+    1
+  ]
+}

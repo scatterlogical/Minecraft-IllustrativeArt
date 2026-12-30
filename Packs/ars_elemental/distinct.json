@@ -8,5 +8,33 @@
     "block/archfruit/flashing_archfruit_pod_0",
     "block/archfruit/flashing_archfruit_pod_1",
     "block/archfruit/flashing_archfruit_pod_2"
+  ],
+  [
+    "particle/shockwave_0",
+    "particle/shockwave_1",
+    "particle/shockwave_2",
+    "particle/shockwave_3",
+    "particle/shockwave_4",
+    "particle/shockwave_5",
+    "particle/shockwave_6",
+    "particle/shockwave_7",
+    "particle/shockwave_8",
+    "particle/shockwave_9",
+    "particle/shockwave_10"
+  ],
+  [
+    "particle/spark_0",
+    "particle/spark_1",
+    "particle/spark_2",
+    "particle/spark_3",
+    "particle/spark_4",
+    "particle/spark_5",
+    "particle/spark_6"
+  ],
+  [
+    "particle/venom_0",
+    "particle/venom_1",
+    "particle/venom_2",
+    "particle/venom_3"
   ]
 ]

@@ -286,20 +286,6 @@
     "gui/widgets": "Verify model or interface layout",
     "misc/electricity_nodes": "Verify model or interface layout",
     "misc/powerable_area": "Verify model or interface layout",
-    "misc/unpowerable_area": "Verify model or interface layout",
-    "particle/bounce_0": "Verify model or interface layout",
-    "particle/bounce_1": "Verify model or interface layout",
-    "particle/bounce_2": "Verify model or interface layout",
-    "particle/steam_0": "Verify model or interface layout",
-    "particle/steam_1": "Verify model or interface layout",
-    "particle/steam_2": "Verify model or interface layout",
-    "particle/steam_3": "Verify model or interface layout",
-    "particle/steam_4": "Verify model or interface layout",
-    "particle/super_bounce_0": "Verify model or interface layout",
-    "particle/super_bounce_1": "Verify model or interface layout",
-    "particle/super_bounce_2": "Verify model or interface layout",
-    "particle/super_bounce_3": "Verify model or interface layout",
-    "particle/super_bounce_4": "Verify model or interface layout",
-    "particle/super_bounce_5": "Verify model or interface layout"
+    "misc/unpowerable_area": "Verify model or interface layout"
   }
 }

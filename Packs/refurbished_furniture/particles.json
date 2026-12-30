@@ -1,0 +1,86 @@
+{
+  "particle/bounce_0": [
+    "pulse",
+    "ffffff",
+    0,
+    3
+  ],
+  "particle/bounce_1": [
+    "pulse",
+    "ffffff",
+    1,
+    3
+  ],
+  "particle/bounce_2": [
+    "pulse",
+    "ffffff",
+    2,
+    3
+  ],
+  "particle/steam_0": [
+    "smoke",
+    "ffffff",
+    0,
+    5
+  ],
+  "particle/steam_1": [
+    "smoke",
+    "ffffff",
+    1,
+    5
+  ],
+  "particle/steam_2": [
+    "smoke",
+    "ffffff",
+    2,
+    5
+  ],
+  "particle/steam_3": [
+    "smoke",
+    "ffffff",
+    3,
+    5
+  ],
+  "particle/steam_4": [
+    "smoke",
+    "ffffff",
+    4,
+    5
+  ],
+  "particle/super_bounce_0": [
+    "pulse",
+    "ffffff",
+    0,
+    6
+  ],
+  "particle/super_bounce_1": [
+    "pulse",
+    "ffffff",
+    1,
+    6
+  ],
+  "particle/super_bounce_2": [
+    "pulse",
+    "ffffff",
+    2,
+    6
+  ],
+  "particle/super_bounce_3": [
+    "pulse",
+    "ffffff",
+    3,
+    6
+  ],
+  "particle/super_bounce_4": [
+    "pulse",
+    "ffffff",
+    4,
+    6
+  ],
+  "particle/super_bounce_5": [
+    "pulse",
+    "ffffff",
+    5,
+    6
+  ]
+}

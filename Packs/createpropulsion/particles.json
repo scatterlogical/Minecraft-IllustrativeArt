@@ -1,0 +1,194 @@
+{
+  "particle/plasma/plasma1": [
+    "jet",
+    "91ebff",
+    0,
+    10
+  ],
+  "particle/plasma/plasma2": [
+    "jet",
+    "91ebff",
+    1,
+    10
+  ],
+  "particle/plasma/plasma3": [
+    "jet",
+    "91ebff",
+    2,
+    10
+  ],
+  "particle/plasma/plasma4": [
+    "jet",
+    "91ebff",
+    3,
+    10
+  ],
+  "particle/plasma/plasma5": [
+    "jet",
+    "91ebff",
+    4,
+    10
+  ],
+  "particle/plasma/plasma6": [
+    "jet",
+    "91ebff",
+    5,
+    10
+  ],
+  "particle/plasma/plasma7": [
+    "jet",
+    "91ebff",
+    6,
+    10
+  ],
+  "particle/plasma/plasma8": [
+    "jet",
+    "91ebff",
+    7,
+    10
+  ],
+  "particle/plasma/plasma9": [
+    "jet",
+    "91ebff",
+    8,
+    10
+  ],
+  "particle/plasma/plasma10": [
+    "jet",
+    "91ebff",
+    9,
+    10
+  ],
+  "particle/plume/plume1": [
+    "jet",
+    "ffba53",
+    0,
+    6
+  ],
+  "particle/plume/plume2": [
+    "jet",
+    "ffba53",
+    1,
+    6
+  ],
+  "particle/plume/plume3": [
+    "jet",
+    "ffba53",
+    2,
+    6
+  ],
+  "particle/plume/plume4": [
+    "jet",
+    "ffba53",
+    3,
+    6
+  ],
+  "particle/plume/plume5": [
+    "jet",
+    "ffba53",
+    4,
+    6
+  ],
+  "particle/plume/plume6": [
+    "jet",
+    "ffba53",
+    5,
+    6
+  ],
+  "particle/plume/plume1_e": [
+    "jet",
+    "ffffff",
+    0,
+    6
+  ],
+  "particle/plume/plume2_e": [
+    "jet",
+    "ffffff",
+    1,
+    6
+  ],
+  "particle/plume/plume3_e": [
+    "jet",
+    "ffffff",
+    2,
+    6
+  ],
+  "particle/plume/plume4_e": [
+    "jet",
+    "ffffff",
+    3,
+    6
+  ],
+  "particle/plume/plume5_e": [
+    "jet",
+    "ffffff",
+    4,
+    6
+  ],
+  "particle/plume/plume6_e": [
+    "jet",
+    "ffffff",
+    5,
+    6
+  ],
+  "particle/smoke/big_smoke_2": [
+    "smoke",
+    "ffffff",
+    0,
+    10
+  ],
+  "particle/smoke/big_smoke_3": [
+    "smoke",
+    "ffffff",
+    1,
+    10
+  ],
+  "particle/smoke/big_smoke_4": [
+    "smoke",
+    "ffffff",
+    2,
+    10
+  ],
+  "particle/smoke/big_smoke_5": [
+    "smoke",
+    "ffffff",
+    3,
+    10
+  ],
+  "particle/smoke/big_smoke_6": [
+    "smoke",
+    "ffffff",
+    4,
+    10
+  ],
+  "particle/smoke/big_smoke_7": [
+    "smoke",
+    "ffffff",
+    5,
+    10
+  ],
+  "particle/smoke/big_smoke_8": [
+    "smoke",
+    "ffffff",
+    6,
+    10
+  ],
+  "particle/smoke/big_smoke_9": [
+    "smoke",
+    "ffffff",
+    7,
+    10
+  ],
+  "particle/smoke/big_smoke_10": [
+    "smoke",
+    "ffffff",
+    8,
+    10
+  ],
+  "particle/smoke/big_smoke_11": [
+    "smoke",
+    "ffffff",
+    9,
+    10
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "particle/fog": [
+    "smoke",
+    "ffffff",
+    0,
+    2
+  ],
+  "particle/fog3": [
+    "smoke",
+    "ffffff",
+    1,
+    2
+  ],
+  "particle/petal": [
+    "leaf",
+    "ffffff",
+    0,
+    1
+  ],
+  "particle/white_magic_particle1": [
+    "glint",
+    "ffffff",
+    0,
+    6
+  ],
+  "particle/white_magic_particle2": [
+    "glint",
+    "ffffff",
+    1,
+    6
+  ],
+  "particle/white_magic_particle3": [
+    "glint",
+    "ffffff",
+    2,
+    6
+  ],
+  "particle/white_magic_particle4": [
+    "glint",
+    "ffffff",
+    3,
+    6
+  ],
+  "particle/white_magic_particle5": [
+    "glint",
+    "ffffff",
+    4,
+    6
+  ],
+  "particle/white_magic_particle6": [
+    "glint",
+    "ffffff",
+    5,
+    6
+  ],
+  "particle/wind": [
+    "wind",
+    "ffffff",
+    0,
+    1
+  ]
+}

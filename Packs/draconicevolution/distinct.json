@@ -37,5 +37,32 @@
     "item/tools/creative_capacitor",
     "item/tools/draconic_capacitor",
     "item/tools/wyvern_capacitor"
+  ],
+  [
+    "particle/energy_0",
+    "particle/energy_1",
+    "particle/energy_2",
+    "particle/energy_3",
+    "particle/energy_4"
+  ],
+  [
+    "particle/spark_0",
+    "particle/spark_1",
+    "particle/spark_2",
+    "particle/spark_3",
+    "particle/spark_4",
+    "particle/spark_5",
+    "particle/spark_6",
+    "particle/spark_7"
+  ],
+  [
+    "particle/spell_0",
+    "particle/spell_1",
+    "particle/spell_2",
+    "particle/spell_3",
+    "particle/spell_4",
+    "particle/spell_5",
+    "particle/spell_6",
+    "particle/spell_7"
   ]
 ]

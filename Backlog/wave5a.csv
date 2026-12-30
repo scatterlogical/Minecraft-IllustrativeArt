@@ -481,28 +481,28 @@ ars_elemental,0.7.10.4,mob_effect/slip_feet,illustrated,
 ars_elemental,0.7.10.4,mob_effect/static_charged,illustrated,
 ars_elemental,0.7.10.4,mob_effect/venom,illustrated,
 ars_elemental,0.7.10.4,mob_effect/watery_grave,illustrated,
-ars_elemental,0.7.10.4,particle/shockwave_0,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/shockwave_1,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/shockwave_10,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/shockwave_2,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/shockwave_3,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/shockwave_4,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/shockwave_5,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/shockwave_6,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/shockwave_7,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/shockwave_8,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/shockwave_9,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/spark_0,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/spark_1,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/spark_2,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/spark_3,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/spark_4,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/spark_5,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/spark_6,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/venom_0,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/venom_1,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/venom_2,review,Needs dedicated drawing or model verification
-ars_elemental,0.7.10.4,particle/venom_3,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/shockwave_0,illustrated,
+ars_elemental,0.7.10.4,particle/shockwave_1,illustrated,
+ars_elemental,0.7.10.4,particle/shockwave_10,illustrated,
+ars_elemental,0.7.10.4,particle/shockwave_2,illustrated,
+ars_elemental,0.7.10.4,particle/shockwave_3,illustrated,
+ars_elemental,0.7.10.4,particle/shockwave_4,illustrated,
+ars_elemental,0.7.10.4,particle/shockwave_5,illustrated,
+ars_elemental,0.7.10.4,particle/shockwave_6,illustrated,
+ars_elemental,0.7.10.4,particle/shockwave_7,illustrated,
+ars_elemental,0.7.10.4,particle/shockwave_8,illustrated,
+ars_elemental,0.7.10.4,particle/shockwave_9,illustrated,
+ars_elemental,0.7.10.4,particle/spark_0,illustrated,
+ars_elemental,0.7.10.4,particle/spark_1,illustrated,
+ars_elemental,0.7.10.4,particle/spark_2,illustrated,
+ars_elemental,0.7.10.4,particle/spark_3,illustrated,
+ars_elemental,0.7.10.4,particle/spark_4,illustrated,
+ars_elemental,0.7.10.4,particle/spark_5,illustrated,
+ars_elemental,0.7.10.4,particle/spark_6,illustrated,
+ars_elemental,0.7.10.4,particle/venom_0,illustrated,
+ars_elemental,0.7.10.4,particle/venom_1,illustrated,
+ars_elemental,0.7.10.4,particle/venom_2,illustrated,
+ars_elemental,0.7.10.4,particle/venom_3,illustrated,
 ars_nouveau,5.13.3,block/advanced_prism,illustrated,
 ars_nouveau,5.13.3,block/air_turret,illustrated,
 ars_nouveau,5.13.3,block/alteration_apparatus,illustrated,
@@ -742,28 +742,28 @@ ars_nouveau,5.13.3,item/watery_grave,review,Check aspect and frame timing
 ars_nouveau,5.13.3,mob_effect/soaked,illustrated,
 ars_nouveau,5.13.3,painting/resting_drygmy,review,Needs dedicated drawing or model verification
 ars_nouveau,5.13.3,painting/starbuncle,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/breaking_circle_0,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/breaking_circle_1,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/breaking_circle_2,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/breaking_circle_3,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/breaking_circle_4,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/breaking_circle_5,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/breaking_circle_6,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/leaf,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/particle_glow,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/particle_mote,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/projectile_0,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/projectile_1,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/projectile_2,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/projectile_3,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/snowflake_1,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/snowflake_2,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/snowflake_3,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/snowflake_4,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/sparkle_0,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/sparkle_1,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/sparkle_2,review,Needs dedicated drawing or model verification
-ars_nouveau,5.13.3,particle/sparkle_3,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/breaking_circle_0,illustrated,
+ars_nouveau,5.13.3,particle/breaking_circle_1,illustrated,
+ars_nouveau,5.13.3,particle/breaking_circle_2,illustrated,
+ars_nouveau,5.13.3,particle/breaking_circle_3,illustrated,
+ars_nouveau,5.13.3,particle/breaking_circle_4,illustrated,
+ars_nouveau,5.13.3,particle/breaking_circle_5,illustrated,
+ars_nouveau,5.13.3,particle/breaking_circle_6,illustrated,
+ars_nouveau,5.13.3,particle/leaf,illustrated,
+ars_nouveau,5.13.3,particle/particle_glow,illustrated,
+ars_nouveau,5.13.3,particle/particle_mote,illustrated,
+ars_nouveau,5.13.3,particle/projectile_0,illustrated,
+ars_nouveau,5.13.3,particle/projectile_1,illustrated,
+ars_nouveau,5.13.3,particle/projectile_2,illustrated,
+ars_nouveau,5.13.3,particle/projectile_3,illustrated,
+ars_nouveau,5.13.3,particle/snowflake_1,illustrated,
+ars_nouveau,5.13.3,particle/snowflake_2,illustrated,
+ars_nouveau,5.13.3,particle/snowflake_3,illustrated,
+ars_nouveau,5.13.3,particle/snowflake_4,illustrated,
+ars_nouveau,5.13.3,particle/sparkle_0,illustrated,
+ars_nouveau,5.13.3,particle/sparkle_1,illustrated,
+ars_nouveau,5.13.3,particle/sparkle_2,illustrated,
+ars_nouveau,5.13.3,particle/sparkle_3,illustrated,
 ars_nouveau,5.13.3,particle_config/gravity_field,review,Needs dedicated drawing or model verification
 ars_nouveau,5.13.3,particle_config/light,review,Needs dedicated drawing or model verification
 ars_nouveau,5.13.3,particle_config/linger,review,Needs dedicated drawing or model verification

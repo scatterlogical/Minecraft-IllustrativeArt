@@ -1,0 +1,80 @@
+{
+  "particle/blood_bubble": [
+    "bubble",
+    "d73656",
+    0,
+    1
+  ],
+  "particle/blood_drip": [
+    "water",
+    "d52f40",
+    0,
+    1
+  ],
+  "particle/blood_flame_0": [
+    "flame",
+    "ff3439",
+    0,
+    8
+  ],
+  "particle/blood_flame_1": [
+    "flame",
+    "ff3439",
+    1,
+    8
+  ],
+  "particle/blood_flame_2": [
+    "flame",
+    "ff3439",
+    2,
+    8
+  ],
+  "particle/blood_flame_3": [
+    "flame",
+    "ff3439",
+    3,
+    8
+  ],
+  "particle/blood_flame_4": [
+    "flame",
+    "ff3439",
+    4,
+    8
+  ],
+  "particle/blood_flame_5": [
+    "flame",
+    "ff3439",
+    5,
+    8
+  ],
+  "particle/blood_flame_6": [
+    "flame",
+    "ff3439",
+    6,
+    8
+  ],
+  "particle/blood_flame_7": [
+    "flame",
+    "ff3439",
+    7,
+    8
+  ],
+  "particle/blood_glow": [
+    "glint",
+    "ff3649",
+    0,
+    1
+  ],
+  "particle/ritual": [
+    "sigil",
+    "fc4449",
+    0,
+    1
+  ],
+  "particle/rune_glow": [
+    "sigil",
+    "fc4449",
+    0,
+    1
+  ]
+}

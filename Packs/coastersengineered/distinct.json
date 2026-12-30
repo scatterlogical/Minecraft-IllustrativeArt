@@ -8,5 +8,19 @@
     "block/linear_motor_controller_5",
     "block/linear_motor_controller_bottom",
     "block/linear_motor_controller_top"
+  ],
+  [
+    "particle/linear_motor_field_0",
+    "particle/linear_motor_field_1",
+    "particle/linear_motor_field_2",
+    "particle/linear_motor_field_3",
+    "particle/linear_motor_field_4"
+  ],
+  [
+    "particle/splashdown_spray_0",
+    "particle/splashdown_spray_1",
+    "particle/splashdown_spray_2",
+    "particle/splashdown_spray_3",
+    "particle/splashdown_spray_4"
   ]
 ]

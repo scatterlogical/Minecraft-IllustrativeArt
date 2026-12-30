@@ -41,10 +41,10 @@ coasterfins,0.2.2,item/lift_path,illustrated,
 coasterfins,0.2.2,item/restraint_selector,illustrated,
 coasterfins,0.2.2,item/track_override,illustrated,
 coasterfins,0.2.2,item/track_smoother,illustrated,
-coasterfins,0.2.2,particle/water_drop_0,review,Check particle transparency and timing
-coasterfins,0.2.2,particle/water_drop_1,review,Check particle transparency and timing
-coasterfins,0.2.2,particle/water_drop_2,review,Check particle transparency and timing
-coasterfins,0.2.2,particle/water_drop_3,review,Check particle transparency and timing
+coasterfins,0.2.2,particle/water_drop_0,illustrated,
+coasterfins,0.2.2,particle/water_drop_1,illustrated,
+coasterfins,0.2.2,particle/water_drop_2,illustrated,
+coasterfins,0.2.2,particle/water_drop_3,illustrated,
 coastersengineered,1.1.1,block/coaster_casing,illustrated,
 coastersengineered,1.1.1,block/coaster_casing_connected,review,Check connected tile layout and joins
 coastersengineered,1.1.1,block/coaster_casing_side,illustrated,
@@ -66,16 +66,16 @@ coastersengineered,1.1.1,block/linear_motor_fin,illustrated,
 coastersengineered,1.1.1,block/linear_motor_fin_powered,illustrated,
 coastersengineered,1.1.1,block/splashdown_scoop,illustrated,
 coastersengineered,1.1.1,item/linear_motor,illustrated,
-coastersengineered,1.1.1,particle/linear_motor_field_0,review,Check particle transparency and timing
-coastersengineered,1.1.1,particle/linear_motor_field_1,review,Check particle transparency and timing
-coastersengineered,1.1.1,particle/linear_motor_field_2,review,Check particle transparency and timing
-coastersengineered,1.1.1,particle/linear_motor_field_3,review,Check particle transparency and timing
-coastersengineered,1.1.1,particle/linear_motor_field_4,review,Check particle transparency and timing
-coastersengineered,1.1.1,particle/splashdown_spray_0,review,Check particle transparency and timing
-coastersengineered,1.1.1,particle/splashdown_spray_1,review,Check particle transparency and timing
-coastersengineered,1.1.1,particle/splashdown_spray_2,review,Check particle transparency and timing
-coastersengineered,1.1.1,particle/splashdown_spray_3,review,Check particle transparency and timing
-coastersengineered,1.1.1,particle/splashdown_spray_4,review,Check particle transparency and timing
+coastersengineered,1.1.1,particle/linear_motor_field_0,illustrated,
+coastersengineered,1.1.1,particle/linear_motor_field_1,illustrated,
+coastersengineered,1.1.1,particle/linear_motor_field_2,illustrated,
+coastersengineered,1.1.1,particle/linear_motor_field_3,illustrated,
+coastersengineered,1.1.1,particle/linear_motor_field_4,illustrated,
+coastersengineered,1.1.1,particle/splashdown_spray_0,illustrated,
+coastersengineered,1.1.1,particle/splashdown_spray_1,illustrated,
+coastersengineered,1.1.1,particle/splashdown_spray_2,illustrated,
+coastersengineered,1.1.1,particle/splashdown_spray_3,illustrated,
+coastersengineered,1.1.1,particle/splashdown_spray_4,illustrated,
 simulated,1.3.2,block/absorber/absorber,illustrated,
 simulated,1.3.2,block/absorber/absorber_base,illustrated,
 simulated,1.3.2,block/absorber/absorber_base_powered,illustrated,

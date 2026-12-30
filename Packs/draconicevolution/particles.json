@@ -1,0 +1,140 @@
+{
+  "particle/energy_0": [
+    "orb",
+    "ba65fd",
+    0,
+    5
+  ],
+  "particle/energy_1": [
+    "orb",
+    "ba65fd",
+    1,
+    5
+  ],
+  "particle/energy_2": [
+    "orb",
+    "ba65fd",
+    2,
+    5
+  ],
+  "particle/energy_3": [
+    "orb",
+    "ba65fd",
+    3,
+    5
+  ],
+  "particle/energy_4": [
+    "orb",
+    "ba65fd",
+    4,
+    5
+  ],
+  "particle/flame": [
+    "flame",
+    "ff8e30",
+    0,
+    1
+  ],
+  "particle/spark_0": [
+    "glint",
+    "ffffff",
+    0,
+    8
+  ],
+  "particle/spark_1": [
+    "glint",
+    "ffffff",
+    1,
+    8
+  ],
+  "particle/spark_2": [
+    "glint",
+    "ffffff",
+    2,
+    8
+  ],
+  "particle/spark_3": [
+    "glint",
+    "ffffff",
+    3,
+    8
+  ],
+  "particle/spark_4": [
+    "glint",
+    "ffffff",
+    4,
+    8
+  ],
+  "particle/spark_5": [
+    "glint",
+    "ffffff",
+    5,
+    8
+  ],
+  "particle/spark_6": [
+    "glint",
+    "ffffff",
+    6,
+    8
+  ],
+  "particle/spark_7": [
+    "glint",
+    "ffffff",
+    7,
+    8
+  ],
+  "particle/spell_0": [
+    "wisp",
+    "ffffff",
+    0,
+    8
+  ],
+  "particle/spell_1": [
+    "wisp",
+    "ffffff",
+    1,
+    8
+  ],
+  "particle/spell_2": [
+    "wisp",
+    "ffffff",
+    2,
+    8
+  ],
+  "particle/spell_3": [
+    "wisp",
+    "ffffff",
+    3,
+    8
+  ],
+  "particle/spell_4": [
+    "wisp",
+    "ffffff",
+    4,
+    8
+  ],
+  "particle/spell_5": [
+    "wisp",
+    "ffffff",
+    5,
+    8
+  ],
+  "particle/spell_6": [
+    "wisp",
+    "ffffff",
+    6,
+    8
+  ],
+  "particle/spell_7": [
+    "wisp",
+    "ffffff",
+    7,
+    8
+  ],
+  "particle/white_orb": [
+    "orb",
+    "ffffff",
+    0,
+    1
+  ]
+}

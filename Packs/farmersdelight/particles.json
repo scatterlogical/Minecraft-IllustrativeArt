@@ -1,0 +1,26 @@
+{
+  "particle/sparkle_0": [
+    "glint",
+    "ffffff",
+    0,
+    4
+  ],
+  "particle/sparkle_1": [
+    "glint",
+    "ffffff",
+    1,
+    4
+  ],
+  "particle/sparkle_2": [
+    "glint",
+    "ffffff",
+    2,
+    4
+  ],
+  "particle/sparkle_3": [
+    "glint",
+    "ffffff",
+    3,
+    4
+  ]
+}

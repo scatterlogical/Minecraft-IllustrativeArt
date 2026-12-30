@@ -6,7 +6,6 @@
     "entity/tunnel_bore/netherite_tunnel_bore": "Check mapped mesh UVs",
     "gui/container/cargo_minecart": "Check interface layout and sprite bounds",
     "gui/container/dumping_track": "Check interface layout and sprite bounds",
-    "item/void_dust": "Check aspect and frame timing",
-    "particle/steam": "Check particle transparency and timing"
+    "item/void_dust": "Check aspect and frame timing"
   }
 }

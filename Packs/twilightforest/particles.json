@@ -1,0 +1,38 @@
+{
+  "particle/dim_flame": [
+    "flame",
+    "87a4ff",
+    0,
+    1
+  ],
+  "particle/fallen_leaf": [
+    "leaf",
+    "ffffff",
+    0,
+    1
+  ],
+  "particle/firefly": [
+    "orb",
+    "fff293",
+    0,
+    1
+  ],
+  "particle/ominous_flame": [
+    "flame",
+    "c377ee",
+    0,
+    1
+  ],
+  "particle/twilight_orb": [
+    "orb",
+    "88e4ff",
+    0,
+    1
+  ],
+  "particle/twilight_orb_swirl": [
+    "wind",
+    "73e9ef",
+    0,
+    1
+  ]
+}

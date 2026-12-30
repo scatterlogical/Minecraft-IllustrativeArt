@@ -1,0 +1,134 @@
+{
+  "particle/breaking_circle_0": [
+    "ripple",
+    "9d66ff",
+    0,
+    7
+  ],
+  "particle/breaking_circle_1": [
+    "ripple",
+    "9d66ff",
+    1,
+    7
+  ],
+  "particle/breaking_circle_2": [
+    "ripple",
+    "9d66ff",
+    2,
+    7
+  ],
+  "particle/breaking_circle_3": [
+    "ripple",
+    "9d66ff",
+    3,
+    7
+  ],
+  "particle/breaking_circle_4": [
+    "ripple",
+    "9d66ff",
+    4,
+    7
+  ],
+  "particle/breaking_circle_5": [
+    "ripple",
+    "9d66ff",
+    5,
+    7
+  ],
+  "particle/breaking_circle_6": [
+    "ripple",
+    "9d66ff",
+    6,
+    7
+  ],
+  "particle/leaf": [
+    "leaf",
+    "ffffff",
+    0,
+    1
+  ],
+  "particle/particle_glow": [
+    "orb",
+    "ffffff",
+    0,
+    1
+  ],
+  "particle/particle_mote": [
+    "orb",
+    "ffffff",
+    0,
+    1
+  ],
+  "particle/projectile_0": [
+    "wisp",
+    "ffffff",
+    0,
+    4
+  ],
+  "particle/projectile_1": [
+    "wisp",
+    "ffffff",
+    1,
+    4
+  ],
+  "particle/projectile_2": [
+    "wisp",
+    "ffffff",
+    2,
+    4
+  ],
+  "particle/projectile_3": [
+    "wisp",
+    "ffffff",
+    3,
+    4
+  ],
+  "particle/snowflake_1": [
+    "snow",
+    "ffffff",
+    0,
+    4
+  ],
+  "particle/snowflake_2": [
+    "snow",
+    "ffffff",
+    1,
+    4
+  ],
+  "particle/snowflake_3": [
+    "snow",
+    "ffffff",
+    2,
+    4
+  ],
+  "particle/snowflake_4": [
+    "snow",
+    "ffffff",
+    3,
+    4
+  ],
+  "particle/sparkle_0": [
+    "glint",
+    "ffffff",
+    0,
+    4
+  ],
+  "particle/sparkle_1": [
+    "glint",
+    "ffffff",
+    1,
+    4
+  ],
+  "particle/sparkle_2": [
+    "glint",
+    "ffffff",
+    2,
+    4
+  ],
+  "particle/sparkle_3": [
+    "glint",
+    "ffffff",
+    3,
+    4
+  ]
+}

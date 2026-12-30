@@ -54,5 +54,57 @@
     "entity/chest_boat/grongle",
     "entity/chest_boat/smogstem",
     "entity/chest_boat/wigglewood"
+  ],
+  [
+    "particle/gloomper_fart_1",
+    "particle/gloomper_fart_2",
+    "particle/gloomper_fart_3"
+  ],
+  [
+    "particle/grongle_spore_1",
+    "particle/grongle_spore_2",
+    "particle/grongle_spore_3"
+  ],
+  [
+    "particle/rogdorium_sparkle_1",
+    "particle/rogdorium_sparkle_2",
+    "particle/rogdorium_sparkle_3"
+  ],
+  [
+    "particle/rogdorium_wisp_1",
+    "particle/rogdorium_wisp_2",
+    "particle/rogdorium_wisp_3",
+    "particle/rogdorium_wisp_4",
+    "particle/rogdorium_wisp_5",
+    "particle/rogdorium_wisp_6",
+    "particle/rogdorium_wisp_7",
+    "particle/rogdorium_wisp_8",
+    "particle/rogdorium_wisp_9",
+    "particle/rogdorium_wisp_10",
+    "particle/rogdorium_wisp_11",
+    "particle/rogdorium_wisp_12",
+    "particle/rogdorium_wisp_13",
+    "particle/rogdorium_wisp_14",
+    "particle/rogdorium_wisp_15",
+    "particle/rogdorium_wisp_16",
+    "particle/rogdorium_wisp_17",
+    "particle/rogdorium_wisp_18",
+    "particle/rogdorium_wisp_19",
+    "particle/rogdorium_wisp_20",
+    "particle/rogdorium_wisp_21",
+    "particle/rogdorium_wisp_22"
+  ],
+  [
+    "particle/shimmer_0",
+    "particle/shimmer_1",
+    "particle/shimmer_2",
+    "particle/shimmer_3",
+    "particle/shimmer_4",
+    "particle/shimmer_5"
+  ],
+  [
+    "particle/snowflake_1",
+    "particle/snowflake_2",
+    "particle/snowflake_3"
   ]
 ]

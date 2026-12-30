@@ -27,5 +27,16 @@
     "item/spawner_upgrade_height",
     "item/spawner_upgrade_width",
     "item/xp_solidifier_upgrade"
+  ],
+  [
+    "particle/fluid_xp_particles0",
+    "particle/fluid_xp_particles1",
+    "particle/fluid_xp_particles2",
+    "particle/fluid_xp_particles3",
+    "particle/fluid_xp_particles4",
+    "particle/fluid_xp_particles5",
+    "particle/fluid_xp_particles6",
+    "particle/fluid_xp_particles7",
+    "particle/fluid_xp_particles8"
   ]
 ]

@@ -618,11 +618,11 @@ relics,0.12.11,mob_effect/model/stun_star,review,Needs dedicated drawing or mode
 relics,0.12.11,mob_effect/paralysis,illustrated,
 relics,0.12.11,mob_effect/stun,illustrated,
 relics,0.12.11,mob_effect/vanishing,illustrated,
-relics,0.12.11,particle/fog_1,review,Needs dedicated drawing or model verification
-relics,0.12.11,particle/fog_2,review,Needs dedicated drawing or model verification
-relics,0.12.11,particle/fog_3,review,Needs dedicated drawing or model verification
-relics,0.12.11,particle/fog_4,review,Needs dedicated drawing or model verification
-relics,0.12.11,particle/spark,review,Needs dedicated drawing or model verification
+relics,0.12.11,particle/fog_1,illustrated,
+relics,0.12.11,particle/fog_2,illustrated,
+relics,0.12.11,particle/fog_3,illustrated,
+relics,0.12.11,particle/fog_4,illustrated,
+relics,0.12.11,particle/spark,illustrated,
 relics,0.12.11,parts/halo,review,Needs dedicated drawing or model verification
 relics,0.12.11,parts/wings,review,Needs dedicated drawing or model verification
 relics,0.12.11,sky/star_0,review,Needs dedicated drawing or model verification

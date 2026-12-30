@@ -19,7 +19,6 @@
     "gui/tabletmortar": "Needs dedicated drawing or model verification",
     "gui/tabletsmelting": "Needs dedicated drawing or model verification",
     "models/armor/sylvan": "Needs dedicated drawing or model verification",
-    "models/armor/wildwood": "Needs dedicated drawing or model verification",
-    "particle/magic": "Needs dedicated drawing or model verification"
+    "models/armor/wildwood": "Needs dedicated drawing or model verification"
   }
 }

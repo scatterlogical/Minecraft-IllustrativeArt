@@ -133,5 +133,15 @@
     "models/armor/celestigem_layer_2",
     "models/armor/eclipsealloy_layer_2",
     "models/armor/ferricore_layer_2"
+  ],
+  [
+    "particle/glitter_0",
+    "particle/glitter_1",
+    "particle/glitter_2",
+    "particle/glitter_3",
+    "particle/glitter_4",
+    "particle/glitter_5",
+    "particle/glitter_6",
+    "particle/glitter_7"
   ]
 ]

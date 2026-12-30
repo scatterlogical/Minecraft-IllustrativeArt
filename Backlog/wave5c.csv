@@ -20,7 +20,7 @@ apotheosis,8.9.0,gui/tutorial/tier_difficulty,review,Needs dedicated drawing or 
 apotheosis,8.9.0,gui/tutorial/tier_name,review,Needs dedicated drawing or model verification
 apotheosis,8.9.0,gui/tutorial/world_tiers,review,Needs dedicated drawing or model verification
 apotheosis,8.9.0,items/spawner_runes/infused_spawner_rune,illustrated,
-apotheosis,8.9.0,particle/rarity_glow,review,Needs dedicated drawing or model verification
+apotheosis,8.9.0,particle/rarity_glow,illustrated,
 apotheosis,8.9.0,rarity/beam,review,Needs dedicated drawing or model verification
 apotheosis,8.9.0,rarity/glow,review,Needs dedicated drawing or model verification
 apotheosis,8.9.0,rarity/shadow,review,Needs dedicated drawing or model verification
@@ -462,18 +462,18 @@ mahoutsukai,1.21.1-v1.36.29,mob_effect/wall_stick,illustrated,
 mahoutsukai,1.21.1-v1.36.29,mob_effect/wounded,illustrated,
 mahoutsukai,1.21.1-v1.36.29,mob_effect/zap_cooldown,illustrated,
 mahoutsukai,1.21.1-v1.36.29,particle/depth,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,particle/fog,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,particle/fog,illustrated,
 mahoutsukai,1.21.1-v1.36.29,particle/fog-screen,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,particle/fog3,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,particle/petal,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,particle/fog3,illustrated,
+mahoutsukai,1.21.1-v1.36.29,particle/petal,illustrated,
 mahoutsukai,1.21.1-v1.36.29,particle/white,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,particle/white_magic_particle1,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,particle/white_magic_particle2,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,particle/white_magic_particle3,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,particle/white_magic_particle4,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,particle/white_magic_particle5,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,particle/white_magic_particle6,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,particle/wind,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,particle/white_magic_particle1,illustrated,
+mahoutsukai,1.21.1-v1.36.29,particle/white_magic_particle2,illustrated,
+mahoutsukai,1.21.1-v1.36.29,particle/white_magic_particle3,illustrated,
+mahoutsukai,1.21.1-v1.36.29,particle/white_magic_particle4,illustrated,
+mahoutsukai,1.21.1-v1.36.29,particle/white_magic_particle5,illustrated,
+mahoutsukai,1.21.1-v1.36.29,particle/white_magic_particle6,illustrated,
+mahoutsukai,1.21.1-v1.36.29,particle/wind,illustrated,
 mysticalagriculture,8.0.29,block/awakened_supremium_growth_accelerator,illustrated,
 mysticalagriculture,8.0.29,block/flower/armadillo_flower,illustrated,
 mysticalagriculture,8.0.29,block/flower/breeze_flower,illustrated,
@@ -681,7 +681,7 @@ rootsclassic,1.21.1-1.5.10,item/wildwood_mask,illustrated,
 rootsclassic,1.21.1-1.5.10,item/wildwood_plate,illustrated,
 rootsclassic,1.21.1-1.5.10,models/armor/sylvan,review,Needs dedicated drawing or model verification
 rootsclassic,1.21.1-1.5.10,models/armor/wildwood,review,Needs dedicated drawing or model verification
-rootsclassic,1.21.1-1.5.10,particle/magic,review,Needs dedicated drawing or model verification
+rootsclassic,1.21.1-1.5.10,particle/magic,illustrated,
 theurgy,1.78.0,block/calcination_oven,illustrated,
 theurgy,1.78.0,block/caloric_flux_emitter,illustrated,
 theurgy,1.78.0,block/deepslate_sal_ammoniac_ore,illustrated,
@@ -881,8 +881,8 @@ theurgy,1.78.0,item/sulfur_ingot,illustrated,
 theurgy,1.78.0,item/the_hermetica,illustrated,
 theurgy,1.78.0,item/unfired_jar,illustrated,
 theurgy,1.78.0,misc/blank,review,Needs dedicated drawing or model verification
-theurgy,1.78.0,particle/bubble,review,Needs dedicated drawing or model verification
-theurgy,1.78.0,particle/bubble_pop_0,review,Needs dedicated drawing or model verification
-theurgy,1.78.0,particle/bubble_pop_1,review,Needs dedicated drawing or model verification
-theurgy,1.78.0,particle/bubble_pop_2,review,Needs dedicated drawing or model verification
-theurgy,1.78.0,particle/particle_glow,review,Needs dedicated drawing or model verification
+theurgy,1.78.0,particle/bubble,illustrated,
+theurgy,1.78.0,particle/bubble_pop_0,illustrated,
+theurgy,1.78.0,particle/bubble_pop_1,illustrated,
+theurgy,1.78.0,particle/bubble_pop_2,illustrated,
+theurgy,1.78.0,particle/particle_glow,illustrated,

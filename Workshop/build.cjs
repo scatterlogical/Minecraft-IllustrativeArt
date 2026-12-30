@@ -13,6 +13,11 @@ for(const {ns,name,keys} of entries){
   const surfaces=fs.existsSync(index)?require(index):{}
   const surface=fs.existsSync(index)?require(surfaceFile):null
   const available=new Set(keys)
+  const effects=path.join(__dirname,'..','Packs',ns,'particles.json')
+  const particles=fs.existsSync(effects)?require(effects):{}
+  for(const key of Object.keys(particles)){
+    if(!key.startsWith('particle/')||!available.has(key))throw Error('Unexpected particle '+ns+':'+key)
+  }
   for(const key of Object.keys(surfaces)){
     if(!/^(entity|entities|models?\/armor|armor)\//.test(key)||!available.has(key)){
       throw Error('Unexpected UV sheet '+ns+':'+key)
@@ -23,7 +28,8 @@ for(const {ns,name,keys} of entries){
   }
   for(const key of keys){
     if(!/^[a-z0-9_./-]+$/.test(key)||key.includes('..')||key.startsWith('/'))throw Error(key)
-    const art=Object.hasOwn(controls,key)?require('./actions.cjs')(controls[key]):
+    const art=Object.hasOwn(particles,key)?require('./particles.cjs')(key,particles[key]):
+      Object.hasOwn(controls,key)?require('./actions.cjs')(controls[key]):
       Object.hasOwn(surfaces,key)?surface(key,surfaces[key]):render(key)
     if(!art)throw Error('Missing '+ns+':'+key)
     const {body,w=128,h=w,mcmeta}=typeof art==='string'?{body:art}:art

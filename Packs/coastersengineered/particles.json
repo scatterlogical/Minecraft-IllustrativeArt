@@ -1,0 +1,62 @@
+{
+  "particle/linear_motor_field_0": [
+    "pulse",
+    "80dfff",
+    0,
+    5
+  ],
+  "particle/linear_motor_field_1": [
+    "pulse",
+    "80dfff",
+    1,
+    5
+  ],
+  "particle/linear_motor_field_2": [
+    "pulse",
+    "80dfff",
+    2,
+    5
+  ],
+  "particle/linear_motor_field_3": [
+    "pulse",
+    "80dfff",
+    3,
+    5
+  ],
+  "particle/linear_motor_field_4": [
+    "pulse",
+    "80dfff",
+    4,
+    5
+  ],
+  "particle/splashdown_spray_0": [
+    "water",
+    "ffffff",
+    0,
+    5
+  ],
+  "particle/splashdown_spray_1": [
+    "water",
+    "ffffff",
+    1,
+    5
+  ],
+  "particle/splashdown_spray_2": [
+    "water",
+    "ffffff",
+    2,
+    5
+  ],
+  "particle/splashdown_spray_3": [
+    "water",
+    "ffffff",
+    3,
+    5
+  ],
+  "particle/splashdown_spray_4": [
+    "water",
+    "ffffff",
+    4,
+    5
+  ]
+}

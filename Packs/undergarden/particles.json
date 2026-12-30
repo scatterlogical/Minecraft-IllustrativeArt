@@ -1,0 +1,260 @@
+{
+  "particle/gloomper_fart_1": [
+    "smoke",
+    "a1b259",
+    0,
+    3
+  ],
+  "particle/gloomper_fart_2": [
+    "smoke",
+    "a1b259",
+    1,
+    3
+  ],
+  "particle/gloomper_fart_3": [
+    "smoke",
+    "a1b259",
+    2,
+    3
+  ],
+  "particle/grongle_spore_1": [
+    "spore",
+    "9dd2af",
+    0,
+    3
+  ],
+  "particle/grongle_spore_2": [
+    "spore",
+    "9dd2af",
+    1,
+    3
+  ],
+  "particle/grongle_spore_3": [
+    "spore",
+    "9dd2af",
+    2,
+    3
+  ],
+  "particle/rogdorium_sparkle_1": [
+    "glint",
+    "be99fc",
+    0,
+    3
+  ],
+  "particle/rogdorium_sparkle_2": [
+    "glint",
+    "be99fc",
+    1,
+    3
+  ],
+  "particle/rogdorium_sparkle_3": [
+    "glint",
+    "be99fc",
+    2,
+    3
+  ],
+  "particle/rogdorium_wisp_1": [
+    "wisp",
+    "c587ed",
+    0,
+    22
+  ],
+  "particle/rogdorium_wisp_2": [
+    "wisp",
+    "c587ed",
+    1,
+    22
+  ],
+  "particle/rogdorium_wisp_3": [
+    "wisp",
+    "c587ed",
+    2,
+    22
+  ],
+  "particle/rogdorium_wisp_4": [
+    "wisp",
+    "c587ed",
+    3,
+    22
+  ],
+  "particle/rogdorium_wisp_5": [
+    "wisp",
+    "c587ed",
+    4,
+    22
+  ],
+  "particle/rogdorium_wisp_6": [
+    "wisp",
+    "c587ed",
+    5,
+    22
+  ],
+  "particle/rogdorium_wisp_7": [
+    "wisp",
+    "c587ed",
+    6,
+    22
+  ],
+  "particle/rogdorium_wisp_8": [
+    "wisp",
+    "c587ed",
+    7,
+    22
+  ],
+  "particle/rogdorium_wisp_9": [
+    "wisp",
+    "c587ed",
+    8,
+    22
+  ],
+  "particle/rogdorium_wisp_10": [
+    "wisp",
+    "c587ed",
+    9,
+    22
+  ],
+  "particle/rogdorium_wisp_11": [
+    "wisp",
+    "c587ed",
+    10,
+    22
+  ],
+  "particle/rogdorium_wisp_12": [
+    "wisp",
+    "c587ed",
+    11,
+    22
+  ],
+  "particle/rogdorium_wisp_13": [
+    "wisp",
+    "c587ed",
+    12,
+    22
+  ],
+  "particle/rogdorium_wisp_14": [
+    "wisp",
+    "c587ed",
+    13,
+    22
+  ],
+  "particle/rogdorium_wisp_15": [
+    "wisp",
+    "c587ed",
+    14,
+    22
+  ],
+  "particle/rogdorium_wisp_16": [
+    "wisp",
+    "c587ed",
+    15,
+    22
+  ],
+  "particle/rogdorium_wisp_17": [
+    "wisp",
+    "c587ed",
+    16,
+    22
+  ],
+  "particle/rogdorium_wisp_18": [
+    "wisp",
+    "c587ed",
+    17,
+    22
+  ],
+  "particle/rogdorium_wisp_19": [
+    "wisp",
+    "c587ed",
+    18,
+    22
+  ],
+  "particle/rogdorium_wisp_20": [
+    "wisp",
+    "c587ed",
+    19,
+    22
+  ],
+  "particle/rogdorium_wisp_21": [
+    "wisp",
+    "c587ed",
+    20,
+    22
+  ],
+  "particle/rogdorium_wisp_22": [
+    "wisp",
+    "c587ed",
+    21,
+    22
+  ],
+  "particle/shard": [
+    "ice",
+    "c391ff",
+    0,
+    1
+  ],
+  "particle/shimmer_0": [
+    "glint",
+    "ffffff",
+    0,
+    6
+  ],
+  "particle/shimmer_1": [
+    "glint",
+    "ffffff",
+    1,
+    6
+  ],
+  "particle/shimmer_2": [
+    "glint",
+    "ffffff",
+    2,
+    6
+  ],
+  "particle/shimmer_3": [
+    "glint",
+    "ffffff",
+    3,
+    6
+  ],
+  "particle/shimmer_4": [
+    "glint",
+    "ffffff",
+    4,
+    6
+  ],
+  "particle/shimmer_5": [
+    "glint",
+    "ffffff",
+    5,
+    6
+  ],
+  "particle/snowflake_1": [
+    "snow",
+    "ffffff",
+    0,
+    3
+  ],
+  "particle/snowflake_2": [
+    "snow",
+    "ffffff",
+    1,
+    3
+  ],
+  "particle/snowflake_3": [
+    "snow",
+    "ffffff",
+    2,
+    3
+  ],
+  "particle/utherium_crit": [
+    "glint",
+    "82fff8",
+    0,
+    1
+  ],
+  "particle/utherium_flame": [
+    "flame",
+    "68edea",
+    0,
+    1
+  ]
+}

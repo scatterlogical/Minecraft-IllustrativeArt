@@ -95,7 +95,6 @@
     "item/remote_access_sentry_idle": "Check aspect and frame timing",
     "item/sonic_security_system_idle": "Check aspect and frame timing",
     "models/armor/incognito_mask_layer_1": "Check mapped mesh UVs",
-    "particle/floor_trap_cloud": "Check particle transparency and timing",
     "block/alarm_particle_texture": "Needs dedicated drawing or model verification",
     "block/electrified_iron_fence_particle": "Needs dedicated drawing or model verification",
     "block/protecto_active_particle": "Needs dedicated drawing or model verification",

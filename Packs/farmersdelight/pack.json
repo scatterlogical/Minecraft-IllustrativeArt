@@ -5,10 +5,6 @@
   "review": {
     "gui/emi/simplified": "Check interface layout and sprite bounds",
     "gui/jei/cooking_pot": "Check interface layout and sprite bounds",
-    "particle/sparkle_0": "Check particle transparency and timing",
-    "particle/sparkle_1": "Check particle transparency and timing",
-    "particle/sparkle_2": "Check particle transparency and timing",
-    "particle/sparkle_3": "Check particle transparency and timing",
     "item/debug_pumpkin_pie": "Keep original technical texture pending inspection"
   }
 }

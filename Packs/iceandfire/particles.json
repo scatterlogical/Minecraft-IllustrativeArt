@@ -1,0 +1,44 @@
+{
+  "particle/blood": [
+    "water",
+    "d52f40",
+    0,
+    1
+  ],
+  "particle/dragon_flame": [
+    "flame",
+    "ff8e30",
+    0,
+    1
+  ],
+  "particle/dragon_frost_0": [
+    "ice",
+    "89edff",
+    0,
+    2
+  ],
+  "particle/dragon_frost_1": [
+    "ice",
+    "89edff",
+    1,
+    2
+  ],
+  "particle/hydra_breath": [
+    "flame",
+    "9ceb48",
+    0,
+    1
+  ],
+  "particle/pixie_dust": [
+    "glint",
+    "ffffff",
+    0,
+    1
+  ],
+  "particle/serpent_bubble": [
+    "bubble",
+    "95eeff",
+    0,
+    1
+  ]
+}

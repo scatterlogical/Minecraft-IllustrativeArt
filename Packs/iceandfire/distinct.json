@@ -17,5 +17,9 @@
     "entity/misc/elytra_beta",
     "entity/misc/elytra_fire",
     "entity/misc/elytra_ice"
+  ],
+  [
+    "particle/dragon_frost_0",
+    "particle/dragon_frost_1"
   ]
 ]

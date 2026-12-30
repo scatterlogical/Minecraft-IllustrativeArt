@@ -1,0 +1,134 @@
+{
+  "particle/shockwave_0": [
+    "ripple",
+    "ffffff",
+    0,
+    11
+  ],
+  "particle/shockwave_1": [
+    "ripple",
+    "ffffff",
+    1,
+    11
+  ],
+  "particle/shockwave_2": [
+    "ripple",
+    "ffffff",
+    2,
+    11
+  ],
+  "particle/shockwave_3": [
+    "ripple",
+    "ffffff",
+    3,
+    11
+  ],
+  "particle/shockwave_4": [
+    "ripple",
+    "ffffff",
+    4,
+    11
+  ],
+  "particle/shockwave_5": [
+    "ripple",
+    "ffffff",
+    5,
+    11
+  ],
+  "particle/shockwave_6": [
+    "ripple",
+    "ffffff",
+    6,
+    11
+  ],
+  "particle/shockwave_7": [
+    "ripple",
+    "ffffff",
+    7,
+    11
+  ],
+  "particle/shockwave_8": [
+    "ripple",
+    "ffffff",
+    8,
+    11
+  ],
+  "particle/shockwave_9": [
+    "ripple",
+    "ffffff",
+    9,
+    11
+  ],
+  "particle/shockwave_10": [
+    "ripple",
+    "ffffff",
+    10,
+    11
+  ],
+  "particle/spark_0": [
+    "glint",
+    "ffffff",
+    0,
+    7
+  ],
+  "particle/spark_1": [
+    "glint",
+    "ffffff",
+    1,
+    7
+  ],
+  "particle/spark_2": [
+    "glint",
+    "ffffff",
+    2,
+    7
+  ],
+  "particle/spark_3": [
+    "glint",
+    "ffffff",
+    3,
+    7
+  ],
+  "particle/spark_4": [
+    "glint",
+    "ffffff",
+    4,
+    7
+  ],
+  "particle/spark_5": [
+    "glint",
+    "ffffff",
+    5,
+    7
+  ],
+  "particle/spark_6": [
+    "glint",
+    "ffffff",
+    6,
+    7
+  ],
+  "particle/venom_0": [
+    "water",
+    "94e94c",
+    0,
+    4
+  ],
+  "particle/venom_1": [
+    "water",
+    "94e94c",
+    1,
+    4
+  ],
+  "particle/venom_2": [
+    "water",
+    "94e94c",
+    2,
+    4
+  ],
+  "particle/venom_3": [
+    "water",
+    "94e94c",
+    3,
+    4
+  ]
+}

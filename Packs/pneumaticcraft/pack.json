@@ -93,8 +93,6 @@
     "models/armor/pneumatic_layer_2_primary": "Check mapped mesh UVs",
     "models/armor/pneumatic_layer_2_secondary": "Check mapped mesh UVs",
     "models/armor/pneumatic_layer_2_translucent": "Check mapped mesh UVs",
-    "particle/air_particle": "Check particle transparency and timing",
-    "particle/air_particle_2": "Check particle transparency and timing",
     "particle/bullet_particle": "Check particle transparency and timing",
     "pnc_model/advanced_air_compressor_active": "Check mapped mesh UVs",
     "pnc_model/air_compressor_active": "Check mapped mesh UVs",

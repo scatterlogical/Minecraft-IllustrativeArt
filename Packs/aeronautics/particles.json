@@ -1,0 +1,74 @@
+{
+  "particle/gust_0": [
+    "wind",
+    "ffffff",
+    0,
+    3
+  ],
+  "particle/gust_1": [
+    "wind",
+    "ffffff",
+    1,
+    3
+  ],
+  "particle/gust_2": [
+    "wind",
+    "ffffff",
+    2,
+    3
+  ],
+  "particle/hot_air_ember": [
+    "glint",
+    "ffbe51",
+    0,
+    1
+  ],
+  "particle/levitite1": [
+    "ice",
+    "65dbc8",
+    0,
+    8
+  ],
+  "particle/levitite2": [
+    "ice",
+    "65dbc8",
+    1,
+    8
+  ],
+  "particle/levitite3": [
+    "ice",
+    "65dbc8",
+    2,
+    8
+  ],
+  "particle/levitite4": [
+    "ice",
+    "65dbc8",
+    3,
+    8
+  ],
+  "particle/levitite5": [
+    "ice",
+    "65dbc8",
+    4,
+    8
+  ],
+  "particle/levitite6": [
+    "ice",
+    "65dbc8",
+    5,
+    8
+  ],
+  "particle/levitite7": [
+    "ice",
+    "65dbc8",
+    6,
+    8
+  ],
+  "particle/levitite8": [
+    "ice",
+    "65dbc8",
+    7,
+    8
+  ]
+}

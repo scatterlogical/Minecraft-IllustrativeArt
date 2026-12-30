@@ -1,0 +1,38 @@
+{
+  "particle/cheese_bubble": [
+    "bubble",
+    "ffcf4b",
+    0,
+    1
+  ],
+  "particle/cheese_bubble_pop_0": [
+    "bubble",
+    "ffcf4b",
+    0,
+    5
+  ],
+  "particle/cheese_bubble_pop_1": [
+    "bubble",
+    "ffcf4b",
+    1,
+    5
+  ],
+  "particle/cheese_bubble_pop_2": [
+    "bubble",
+    "ffcf4b",
+    2,
+    5
+  ],
+  "particle/cheese_bubble_pop_3": [
+    "bubble",
+    "ffcf4b",
+    3,
+    5
+  ],
+  "particle/cheese_bubble_pop_4": [
+    "bubble",
+    "ffcf4b",
+    4,
+    5
+  ]
+}

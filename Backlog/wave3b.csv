@@ -1527,20 +1527,20 @@ refurbished_furniture,1.0.22,item/wrench,illustrated,
 refurbished_furniture,1.0.22,misc/electricity_nodes,review,Verify model or interface layout
 refurbished_furniture,1.0.22,misc/powerable_area,review,Verify model or interface layout
 refurbished_furniture,1.0.22,misc/unpowerable_area,review,Verify model or interface layout
-refurbished_furniture,1.0.22,particle/bounce_0,review,Verify model or interface layout
-refurbished_furniture,1.0.22,particle/bounce_1,review,Verify model or interface layout
-refurbished_furniture,1.0.22,particle/bounce_2,review,Verify model or interface layout
-refurbished_furniture,1.0.22,particle/steam_0,review,Verify model or interface layout
-refurbished_furniture,1.0.22,particle/steam_1,review,Verify model or interface layout
-refurbished_furniture,1.0.22,particle/steam_2,review,Verify model or interface layout
-refurbished_furniture,1.0.22,particle/steam_3,review,Verify model or interface layout
-refurbished_furniture,1.0.22,particle/steam_4,review,Verify model or interface layout
-refurbished_furniture,1.0.22,particle/super_bounce_0,review,Verify model or interface layout
-refurbished_furniture,1.0.22,particle/super_bounce_1,review,Verify model or interface layout
-refurbished_furniture,1.0.22,particle/super_bounce_2,review,Verify model or interface layout
-refurbished_furniture,1.0.22,particle/super_bounce_3,review,Verify model or interface layout
-refurbished_furniture,1.0.22,particle/super_bounce_4,review,Verify model or interface layout
-refurbished_furniture,1.0.22,particle/super_bounce_5,review,Verify model or interface layout
+refurbished_furniture,1.0.22,particle/bounce_0,illustrated,
+refurbished_furniture,1.0.22,particle/bounce_1,illustrated,
+refurbished_furniture,1.0.22,particle/bounce_2,illustrated,
+refurbished_furniture,1.0.22,particle/steam_0,illustrated,
+refurbished_furniture,1.0.22,particle/steam_1,illustrated,
+refurbished_furniture,1.0.22,particle/steam_2,illustrated,
+refurbished_furniture,1.0.22,particle/steam_3,illustrated,
+refurbished_furniture,1.0.22,particle/steam_4,illustrated,
+refurbished_furniture,1.0.22,particle/super_bounce_0,illustrated,
+refurbished_furniture,1.0.22,particle/super_bounce_1,illustrated,
+refurbished_furniture,1.0.22,particle/super_bounce_2,illustrated,
+refurbished_furniture,1.0.22,particle/super_bounce_3,illustrated,
+refurbished_furniture,1.0.22,particle/super_bounce_4,illustrated,
+refurbished_furniture,1.0.22,particle/super_bounce_5,illustrated,
 refurbished_furniture,1.0.22,tv_channels/black_noise,native,Preserve original picture
 refurbished_furniture,1.0.22,tv_channels/block_game,native,Preserve original picture
 refurbished_furniture,1.0.22,tv_channels/colour_test,native,Preserve original picture

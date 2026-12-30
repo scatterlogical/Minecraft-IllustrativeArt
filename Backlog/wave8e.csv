@@ -210,7 +210,7 @@ powah,6.2.10,model/tile/reactor_niotic,review,Check mapped mesh UVs
 powah,6.2.10,model/tile/reactor_nitro,review,Check mapped mesh UVs
 powah,6.2.10,model/tile/reactor_on,review,Check mapped mesh UVs
 powah,6.2.10,model/tile/reactor_spirited,review,Check mapped mesh UVs
-powah,6.2.10,particle/glow_small,review,Check particle transparency and timing
+powah,6.2.10,particle/glow_small,illustrated,
 rftoolsbuilder,1.21-7.0.8,block/effects/black,review,Needs dedicated drawing or model verification
 rftoolsbuilder,1.21-7.0.8,block/machinecomposer,illustrated,
 rftoolsbuilder,1.21-7.0.8,block/machineprojector,review,Check aspect and frame timing

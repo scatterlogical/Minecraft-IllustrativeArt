@@ -1094,97 +1094,97 @@ supplementaries,1.21.1-4.0.2,mob_effect/overencumbered,illustrated,
 supplementaries,1.21.1-4.0.2,models/armor/shulker_shell_layer_1,review,Check mapped mesh UVs
 supplementaries,1.21.1-4.0.2,painting/bombs,review,Needs dedicated drawing or model verification
 supplementaries,1.21.1-4.0.2,painting/jar,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,particle/air_burst_0,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/air_burst_1,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/air_burst_2,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/air_burst_3,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/air_burst_4,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/air_burst_5,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/air_stream,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/amethyst_shard,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bomb_explosion_0,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bomb_explosion_1,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bomb_explosion_2,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bomb_explosion_3,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bomb_explosion_4,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bomb_explosion_5,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bomb_explosion_6,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bomb_explosion_7,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bomb_explosion_8,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bomb_explosion_9,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bomb_smoke_0,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bomb_smoke_1,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bomb_smoke_2,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bomb_smoke_3,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bomb_smoke_4,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bubble_block_pop_0,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bubble_block_pop_1,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bubble_block_pop_2,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bubble_block_pop_3,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bubble_block_pop_4,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bubble_block_pop_5,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/bubble_block_pop_6,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/cannon_bang_00,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/cannon_bang_01,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/cannon_bang_02,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/cannon_bang_03,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/cannon_bang_04,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/cannon_ring_00,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/cannon_ring_01,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/cannon_ring_02,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/cannon_ring_03,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/cannon_ring_04,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/confetti_0,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/confetti_1,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/confetti_2,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/confetti_3,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/confetti_gray,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/ember_spark,review,Check particle transparency and timing
+supplementaries,1.21.1-4.0.2,particle/air_burst_0,illustrated,
+supplementaries,1.21.1-4.0.2,particle/air_burst_1,illustrated,
+supplementaries,1.21.1-4.0.2,particle/air_burst_2,illustrated,
+supplementaries,1.21.1-4.0.2,particle/air_burst_3,illustrated,
+supplementaries,1.21.1-4.0.2,particle/air_burst_4,illustrated,
+supplementaries,1.21.1-4.0.2,particle/air_burst_5,illustrated,
+supplementaries,1.21.1-4.0.2,particle/air_stream,illustrated,
+supplementaries,1.21.1-4.0.2,particle/amethyst_shard,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bomb_explosion_0,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bomb_explosion_1,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bomb_explosion_2,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bomb_explosion_3,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bomb_explosion_4,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bomb_explosion_5,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bomb_explosion_6,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bomb_explosion_7,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bomb_explosion_8,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bomb_explosion_9,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bomb_smoke_0,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bomb_smoke_1,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bomb_smoke_2,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bomb_smoke_3,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bomb_smoke_4,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bubble_block_pop_0,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bubble_block_pop_1,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bubble_block_pop_2,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bubble_block_pop_3,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bubble_block_pop_4,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bubble_block_pop_5,illustrated,
+supplementaries,1.21.1-4.0.2,particle/bubble_block_pop_6,illustrated,
+supplementaries,1.21.1-4.0.2,particle/cannon_bang_00,illustrated,
+supplementaries,1.21.1-4.0.2,particle/cannon_bang_01,illustrated,
+supplementaries,1.21.1-4.0.2,particle/cannon_bang_02,illustrated,
+supplementaries,1.21.1-4.0.2,particle/cannon_bang_03,illustrated,
+supplementaries,1.21.1-4.0.2,particle/cannon_bang_04,illustrated,
+supplementaries,1.21.1-4.0.2,particle/cannon_ring_00,illustrated,
+supplementaries,1.21.1-4.0.2,particle/cannon_ring_01,illustrated,
+supplementaries,1.21.1-4.0.2,particle/cannon_ring_02,illustrated,
+supplementaries,1.21.1-4.0.2,particle/cannon_ring_03,illustrated,
+supplementaries,1.21.1-4.0.2,particle/cannon_ring_04,illustrated,
+supplementaries,1.21.1-4.0.2,particle/confetti_0,illustrated,
+supplementaries,1.21.1-4.0.2,particle/confetti_1,illustrated,
+supplementaries,1.21.1-4.0.2,particle/confetti_2,illustrated,
+supplementaries,1.21.1-4.0.2,particle/confetti_3,illustrated,
+supplementaries,1.21.1-4.0.2,particle/confetti_gray,illustrated,
+supplementaries,1.21.1-4.0.2,particle/ember_spark,illustrated,
 supplementaries,1.21.1-4.0.2,particle/empty,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/feather_0,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/feather_1,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/feather_2,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/green_flame,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sonic_boom_0,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sonic_boom_1,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sonic_boom_10,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sonic_boom_11,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sonic_boom_12,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sonic_boom_13,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sonic_boom_14,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sonic_boom_15,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sonic_boom_2,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sonic_boom_3,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sonic_boom_4,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sonic_boom_5,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sonic_boom_6,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sonic_boom_7,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sonic_boom_8,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sonic_boom_9,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sparkle_0,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sparkle_1,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sparkle_2,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sparkle_3,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/sparkle_4,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/speaker_sound,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/splash_0,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/splash_1,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/splash_2,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/splash_3,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/streamer_0,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/streamer_1,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/streamer_2,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/streamer_3,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/streamer_gray,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/suds_0,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/suds_1,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/suds_2,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/suds_3,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/wind_stream_0,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/wind_stream_1,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/wind_stream_2,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/wind_stream_3,review,Check particle transparency and timing
-supplementaries,1.21.1-4.0.2,particle/wind_swirl,review,Check particle transparency and timing
+supplementaries,1.21.1-4.0.2,particle/feather_0,illustrated,
+supplementaries,1.21.1-4.0.2,particle/feather_1,illustrated,
+supplementaries,1.21.1-4.0.2,particle/feather_2,illustrated,
+supplementaries,1.21.1-4.0.2,particle/green_flame,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sonic_boom_0,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sonic_boom_1,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sonic_boom_10,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sonic_boom_11,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sonic_boom_12,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sonic_boom_13,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sonic_boom_14,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sonic_boom_15,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sonic_boom_2,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sonic_boom_3,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sonic_boom_4,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sonic_boom_5,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sonic_boom_6,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sonic_boom_7,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sonic_boom_8,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sonic_boom_9,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sparkle_0,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sparkle_1,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sparkle_2,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sparkle_3,illustrated,
+supplementaries,1.21.1-4.0.2,particle/sparkle_4,illustrated,
+supplementaries,1.21.1-4.0.2,particle/speaker_sound,illustrated,
+supplementaries,1.21.1-4.0.2,particle/splash_0,illustrated,
+supplementaries,1.21.1-4.0.2,particle/splash_1,illustrated,
+supplementaries,1.21.1-4.0.2,particle/splash_2,illustrated,
+supplementaries,1.21.1-4.0.2,particle/splash_3,illustrated,
+supplementaries,1.21.1-4.0.2,particle/streamer_0,illustrated,
+supplementaries,1.21.1-4.0.2,particle/streamer_1,illustrated,
+supplementaries,1.21.1-4.0.2,particle/streamer_2,illustrated,
+supplementaries,1.21.1-4.0.2,particle/streamer_3,illustrated,
+supplementaries,1.21.1-4.0.2,particle/streamer_gray,illustrated,
+supplementaries,1.21.1-4.0.2,particle/suds_0,illustrated,
+supplementaries,1.21.1-4.0.2,particle/suds_1,illustrated,
+supplementaries,1.21.1-4.0.2,particle/suds_2,illustrated,
+supplementaries,1.21.1-4.0.2,particle/suds_3,illustrated,
+supplementaries,1.21.1-4.0.2,particle/wind_stream_0,illustrated,
+supplementaries,1.21.1-4.0.2,particle/wind_stream_1,illustrated,
+supplementaries,1.21.1-4.0.2,particle/wind_stream_2,illustrated,
+supplementaries,1.21.1-4.0.2,particle/wind_stream_3,illustrated,
+supplementaries,1.21.1-4.0.2,particle/wind_swirl,illustrated,
 supplementaries,1.21.1-4.0.2,plus,review,Needs dedicated drawing or model verification
 supplementaries,1.21.1-4.0.2,trims/models/armor/blast,review,Check mapped mesh UVs
 supplementaries,1.21.1-4.0.2,trims/models/armor/blast_leggings,review,Check mapped mesh UVs
