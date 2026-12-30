@@ -91,6 +91,7 @@ def run(args, folder, job, client):
     for name in ("mods", "config", "resourcepacks"):
         (folder / name).mkdir(parents=True)
     shutil.copy(args.output / "probe.jar", folder / "mods")
+    (folder / "batch.json").write_text(json.dumps(job, indent=2))
     for mod in job["mods"]:
         path = Path(mod)
         if path.name != mod or path.suffix != ".jar" or mod == "probe.jar":
@@ -106,10 +107,14 @@ def run(args, folder, job, client):
         "onboardAccessibility:false\nenableVsync:false\nresourcePacks:" + json.dumps(packs) + "\n")
     (folder / "config/fml.toml").write_text(
         "earlyWindowControl=false\nversionCheck=false\ndisableConfigWatcher=true\n")
+    heap = int(job.get("heap_mib", 2200))
+    if heap < 512:
+        raise ValueError("Invalid heap size")
+    collector = "-XX:+UseG1GC" if heap > 2200 else "-XX:+UseSerialGC"
     command = [
         "java", "-Dillustrated.probe=true", "-Dillustrated.mods=" + ",".join(names),
         "-Dillustrated.baseline=" + str(args.baseline).lower(), "-XX:ActiveProcessorCount=4",
-        "-Xmx2200m", "-XX:+UseSerialGC", "-Djava.awt.headless=true", *options,
+        f"-Xmx{heap}m", collector, "-Djava.awt.headless=true", *options,
         "-cp", os.pathsep.join(map(str, jars)), neo["mainClass"], *neo["arguments"]["game"],
         "--version", "1.21.1", "--gameDir", str(folder), "--assetsDir", str(args.home / "assets"),
         "--assetIndex", index, "--accessToken", "0", "--username", "TextureTest", "--width", "1024", "--height", "768"
@@ -151,7 +156,8 @@ def main():
             if counts["provider_error"]:
                 failures.append(folder.name)
         except (OSError, subprocess.SubprocessError, ValueError, KeyError) as error:
-            print(folder.name, error, flush=True)
+            detail = error.__class__.__name__ if isinstance(error, subprocess.SubprocessError) else str(error)
+            print(folder.name, detail, flush=True)
             failures.append(folder.name)
     if failures:
         raise SystemExit("Inspect incomplete batches: " + ", ".join(failures))

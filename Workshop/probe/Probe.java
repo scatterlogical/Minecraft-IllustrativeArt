@@ -131,9 +131,16 @@ public final class Probe {
 
     private void capture(ScreenEvent.Render.Post event) {
         var client = Minecraft.getInstance();
-        if (done || !(event.getScreen() instanceof TitleScreen) || client.getOverlay() != null) return;
+        if (done || client.getOverlay() != null) return;
+        String screen = event.getScreen().getClass().getName();
+        // Deep Seas displays a notice before the menu. Render over it without accepting or dismissing it.
+        if (!(event.getScreen() instanceof TitleScreen)
+                && !screen.equals("com.maxenonyme.createsubmarine.submarine.client.DeepSeasSafetyScreen")) return;
         try {
-            if (!started) inventory(client);
+            if (!started) {
+                System.out.println("Capture screen " + screen);
+                inventory(client);
+            }
             if (cursor < items.size()) page(client, event.getGuiGraphics());
             if (cursor == items.size()) {
                 Files.write(output.resolve("index.tsv"), rows);

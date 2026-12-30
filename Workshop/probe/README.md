@@ -1,7 +1,7 @@
 # Minecraft client checks
 
 This client-only probe starts an isolated Minecraft 1.21.1 / NeoForge 21.1.265 client. It runs once at
-the title screen and exits. No save, server, launcher profile or existing options file is modified.
+the title screen or over the Deep Seas launch notice and exits without acknowledging it. No save, server, launcher profile or existing options file is modified.
 Only supply trusted local mod jars. The probe remains inert without the illustrated.probe JVM property.
 
 ## Setup
@@ -62,3 +62,24 @@ A missing quad sprite can be invisible or replaced by custom rendering. The chec
 catches some legitimate purple and black art. Empty stacks may require components or a world. The probe
 samples one seed and empty model data for each block state. It cannot validate adjacency, placed entities,
 animation over time, shader packs, inventories with populated components or live HUD behaviour.
+
+## Scatternauts model pass
+
+The optional scatternauts.json plan lists the exact jar filenames used for the completed model batches.
+It supplies no binaries. Point --mods at a directory containing the matching local files. Run the default
+resource pass as well, since some namespaces have no compatible model batch. Use a distinct output
+directory for each resolution and the control pass.
+
+```bat
+python Workshop\probe\run.py C:\ProbeClient out\models64 --mods C:\Mods --plan Workshop\probe\scatternauts.json
+```
+
+The plan targets 64x. The runner executes batches sequentially and accepts an optional heap_mib
+per batch. For 128x, split batches further if required by available memory. The --limit option only
+controls automatic grouping for the resource pass. Run python Workshop/probe/test_probe.py to test
+the screenshot classifier, provider check and grouping logic without launching a client.
+
+The Supplementaries batch exposed a resource priority conflict. Moonlight supplied a 32x32 version of
+supplementaries:textures/item/party_hat_christmas.png through moonlight:merged_pack in the 64x run.
+This is still flagged as a provider error. The runner continues the remaining batches and exits with
+a failure at the end. Check review.tsv and resources.tsv before assuming a batch crashed.
