@@ -22,6 +22,14 @@ module.exports=f=>{
   players:'team',capacities:'maximize',fluidstacks:'fluid',itemstacks:'chest',recipes:'list',time:'clock',
   totaltime:'calendar',tile:'tag',variablebyid:'id',biome:'crop',dimension:'infinity',worldname:'tag',
   redstone:'pulse',pulse:'power',particle:'star',sound:'speaker',text:'book'}
+ Object.assign(types,{charsetpipe:'link',tesla:'energy',thaumcraft:'test_tube',refinedstorage:'grid',
+  ic2:'battery',signals:'flag'})
+ Object.assign(colors,{charsetpipe:e,tesla:u,thaumcraft:v,refinedstorage:t,ic2:b,signals:j})
+ Object.assign(op,{hascontents:'box',isaspectcontainer:'bucket',isessentiaprovider:'right',
+  isessentiareceiver:'left',isessentiatransport:'link',auraflux:'pulse',auravis:'energy',aurabase:'low',
+  essentiaminsuction:'down',content:'ingredient',contents:'list',craftableitems:'gear',craftingitems:'clock',
+  allaspects:'world',aspectcontainer:'test_tube',essentia:'fluid',suction:'filter',shifter:'move',
+  shifterfluid:'bucket',cancelcraft:'cross',destindex:'one',craft:'gear',destinations:'map'})
  const signs={posx:'M5 4L19 20M19 4L5 20',posy:'M5 4L12 12 19 4M12 12V21',posz:'M5 4H19L5 20H19'}
  function icon(id,tone){
   if(id==='rays'||id==='star')return rune(tone,id)
@@ -31,7 +39,7 @@ module.exports=f=>{
  const instruments={banjo:'ring',basedrum:'disc',bass:'low',bell:'radio',bit:'grid',chime:'spark',
   cow_bell:'face',didgeridoo:'slash',flute:'vertical',guitar:'music',harp:'thirds',hat:'hat',
   iron_xylophone:'layout',pling:'star',snare:'horizontal',xylophone:'list'}
- const data={boolean:l,integer:b,double:t,long:h,list:v,operator:u,entity:q,fluidstack:e,any:s,
+ const data={thaumcraftaspect:m,boolean:l,integer:b,double:t,long:h,list:v,operator:u,entity:q,fluidstack:e,any:s,
   inventory:b,itemstack:j,string:m,nbt:d}
  return key=>{
   const parts=key.split('/'),name=parts.at(-1)

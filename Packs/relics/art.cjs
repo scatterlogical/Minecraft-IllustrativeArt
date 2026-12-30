@@ -4,6 +4,7 @@ module.exports=kit=>{
  const icons={anti_heal:'no',bleeding:'water',confusion:'wind',glitch:'field',immortality:'heart',
   paralysis:'bolt',stun:'star',vanishing:'mist'}
  return key=>{
+  if(key.startsWith('abilities/'))return require('./abilities.cjs')(key)
   const name=key.split('/').pop()
   if(icons[name])return f.rune(name==='bleeding'||name==='anti_heal'?j:v,icons[name])
   if(name.endsWith('meatball'))return f.round(name.startsWith('raw')?j:w,64,64,1.08)+f.gem(q,47,58,.54)

@@ -2,8 +2,8 @@ namespace,version,path,treatment,note
 integrateddynamics,1.38.1,aspect/read/any/network/value,illustrated,
 integrateddynamics,1.38.1,aspect/read/block,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/block/block,illustrated,
-integrateddynamics,1.38.1,aspect/read/boolean/charsetpipe/applicable,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/charsetpipe/hascontents,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/read/boolean/charsetpipe/applicable,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/charsetpipe/hascontents,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/fe/applicable,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/fe/canextract,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/fe/caninsert,illustrated,
@@ -16,12 +16,12 @@ integrateddynamics,1.38.1,aspect/read/boolean/fluid/applicable,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/fluid/empty,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/fluid/full,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/fluid/nonempty,illustrated,
-integrateddynamics,1.38.1,aspect/read/boolean/ic2/eu/applicable,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/ic2/eu/canextract,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/ic2/eu/caninsert,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/ic2/eu/isempty,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/ic2/eu/isfull,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/ic2/eu/isnonempty,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/read/boolean/ic2/eu/applicable,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/ic2/eu/canextract,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/ic2/eu/caninsert,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/ic2/eu/isempty,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/ic2/eu/isfull,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/ic2/eu/isnonempty,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/inventory/applicable,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/inventory/empty,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/inventory/full,illustrated,
@@ -36,20 +36,20 @@ integrateddynamics,1.38.1,aspect/read/boolean/redstone/clock,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/redstone/high,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/redstone/low,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/redstone/nonlow,illustrated,
-integrateddynamics,1.38.1,aspect/read/boolean/refinedstorage/network/applicable,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/read/boolean/refinedstorage/network/applicable,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/temperature/istemperature,illustrated,
-integrateddynamics,1.38.1,aspect/read/boolean/tesla/applicable,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/tesla/canextract,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/tesla/caninsert,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/tesla/isempty,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/tesla/isfull,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/tesla/isnonempty,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/tesla/isprovider,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/tesla/isreceiver,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/thaumcraft/isaspectcontainer,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/thaumcraft/isessentiaprovider,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/thaumcraft/isessentiareceiver,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/boolean/thaumcraft/isessentiatransport,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/read/boolean/tesla/applicable,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/tesla/canextract,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/tesla/caninsert,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/tesla/isempty,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/tesla/isfull,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/tesla/isnonempty,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/tesla/isprovider,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/tesla/isreceiver,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/thaumcraft/isaspectcontainer,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/thaumcraft/isessentiaprovider,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/thaumcraft/isessentiareceiver,illustrated,
+integrateddynamics,1.38.1,aspect/read/boolean/thaumcraft/isessentiatransport,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/world/animal,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/world/entity,illustrated,
 integrateddynamics,1.38.1,aspect/read/boolean/world/isday,illustrated,
@@ -63,15 +63,15 @@ integrateddynamics,1.38.1,aspect/read/boolean/world/weather/thunder,illustrated,
 integrateddynamics,1.38.1,aspect/read/double/extradimensional/tps,illustrated,
 integrateddynamics,1.38.1,aspect/read/double/fe/fillratio,illustrated,
 integrateddynamics,1.38.1,aspect/read/double/fluid/fillratio,illustrated,
-integrateddynamics,1.38.1,aspect/read/double/ic2/eu/fillratio,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/read/double/ic2/eu/fillratio,illustrated,
 integrateddynamics,1.38.1,aspect/read/double/inventory/fillratio,illustrated,
 integrateddynamics,1.38.1,aspect/read/double/temperature/defaulttemperature,illustrated,
 integrateddynamics,1.38.1,aspect/read/double/temperature/maxtemperature,illustrated,
 integrateddynamics,1.38.1,aspect/read/double/temperature/mintemperature,illustrated,
 integrateddynamics,1.38.1,aspect/read/double/temperature/temperature,illustrated,
-integrateddynamics,1.38.1,aspect/read/double/tesla/fillratio,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/double/thaumcraft/auraflux,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/double/thaumcraft/auravis,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/read/double/tesla/fillratio,illustrated,
+integrateddynamics,1.38.1,aspect/read/double/thaumcraft/auraflux,illustrated,
+integrateddynamics,1.38.1,aspect/read/double/thaumcraft/auravis,illustrated,
 integrateddynamics,1.38.1,aspect/read/double/world/tps,illustrated,
 integrateddynamics,1.38.1,aspect/read/entity/entity,illustrated,
 integrateddynamics,1.38.1,aspect/read/fluidstack/block,illustrated,
@@ -107,8 +107,8 @@ integrateddynamics,1.38.1,aspect/read/integer/fluid/capacity,illustrated,
 integrateddynamics,1.38.1,aspect/read/integer/fluid/tanks,illustrated,
 integrateddynamics,1.38.1,aspect/read/integer/fluid/totalamount,illustrated,
 integrateddynamics,1.38.1,aspect/read/integer/fluid/totalcapacity,illustrated,
-integrateddynamics,1.38.1,aspect/read/integer/ic2/eu/amount,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/integer/ic2/eu/capacity,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/read/integer/ic2/eu/amount,illustrated,
+integrateddynamics,1.38.1,aspect/read/integer/ic2/eu/capacity,illustrated,
 integrateddynamics,1.38.1,aspect/read/integer/inventory/count,illustrated,
 integrateddynamics,1.38.1,aspect/read/integer/inventory/slots,illustrated,
 integrateddynamics,1.38.1,aspect/read/integer/inventory/slotsfilled,illustrated,
@@ -119,8 +119,8 @@ integrateddynamics,1.38.1,aspect/read/integer/network/energy/max,illustrated,
 integrateddynamics,1.38.1,aspect/read/integer/network/energy/stored,illustrated,
 integrateddynamics,1.38.1,aspect/read/integer/redstone/comparator,illustrated,
 integrateddynamics,1.38.1,aspect/read/integer/redstone/value,illustrated,
-integrateddynamics,1.38.1,aspect/read/integer/thaumcraft/aurabase,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/integer/thaumcraft/essentiaminsuction,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/read/integer/thaumcraft/aurabase,illustrated,
+integrateddynamics,1.38.1,aspect/read/integer/thaumcraft/essentiaminsuction,illustrated,
 integrateddynamics,1.38.1,aspect/read/integer/world/daytime,illustrated,
 integrateddynamics,1.38.1,aspect/read/integer/world/entity,illustrated,
 integrateddynamics,1.38.1,aspect/read/integer/world/lightlevel,illustrated,
@@ -128,9 +128,9 @@ integrateddynamics,1.38.1,aspect/read/integer/world/playercount,illustrated,
 integrateddynamics,1.38.1,aspect/read/integer/world/raincountdown,illustrated,
 integrateddynamics,1.38.1,aspect/read/integer/world/ticktime,illustrated,
 integrateddynamics,1.38.1,aspect/read/inventory/itemstack,illustrated,
-integrateddynamics,1.38.1,aspect/read/itemstack/charsetpipe/content,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/read/itemstack/charsetpipe/content,illustrated,
 integrateddynamics,1.38.1,aspect/read/itemstack/entity/itemframecontents,illustrated,
-integrateddynamics,1.38.1,aspect/read/list/charsetpipe/contents,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/read/list/charsetpipe/contents,illustrated,
 integrateddynamics,1.38.1,aspect/read/list/entity/entities,illustrated,
 integrateddynamics,1.38.1,aspect/read/list/entity/players,illustrated,
 integrateddynamics,1.38.1,aspect/read/list/extradimensional/players,illustrated,
@@ -138,15 +138,15 @@ integrateddynamics,1.38.1,aspect/read/list/fluid/capacities,illustrated,
 integrateddynamics,1.38.1,aspect/read/list/fluid/fluidstacks,illustrated,
 integrateddynamics,1.38.1,aspect/read/list/inventory/itemstacks,illustrated,
 integrateddynamics,1.38.1,aspect/read/list/recipehandler/recipes,illustrated,
-integrateddynamics,1.38.1,aspect/read/list/refinedstorage/fluid/fluidstacks,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/list/refinedstorage/inventory/craftableitems,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/list/refinedstorage/inventory/craftingitems,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/list/refinedstorage/inventory/itemstacks,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/list/thaumcraft/allaspects,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/list/thaumcraft/aspectcontainer,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/read/list/refinedstorage/fluid/fluidstacks,illustrated,
+integrateddynamics,1.38.1,aspect/read/list/refinedstorage/inventory/craftableitems,illustrated,
+integrateddynamics,1.38.1,aspect/read/list/refinedstorage/inventory/craftingitems,illustrated,
+integrateddynamics,1.38.1,aspect/read/list/refinedstorage/inventory/itemstacks,illustrated,
+integrateddynamics,1.38.1,aspect/read/list/thaumcraft/allaspects,illustrated,
+integrateddynamics,1.38.1,aspect/read/list/thaumcraft/aspectcontainer,illustrated,
 integrateddynamics,1.38.1,aspect/read/list/world/players,illustrated,
-integrateddynamics,1.38.1,aspect/read/long/tesla/amount,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/long/tesla/capacity,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/read/long/tesla/amount,illustrated,
+integrateddynamics,1.38.1,aspect/read/long/tesla/capacity,illustrated,
 integrateddynamics,1.38.1,aspect/read/long/world/time,illustrated,
 integrateddynamics,1.38.1,aspect/read/long/world/totaltime,illustrated,
 integrateddynamics,1.38.1,aspect/read/nbt/block/tile,illustrated,
@@ -159,18 +159,18 @@ integrateddynamics,1.38.1,aspect/read/operator/recipehandler/recipeoutputlist,il
 integrateddynamics,1.38.1,aspect/read/operator/recipehandler/recipeoutputsingle,illustrated,
 integrateddynamics,1.38.1,aspect/read/string/block/biome,illustrated,
 integrateddynamics,1.38.1,aspect/read/string/block/dimension,illustrated,
-integrateddynamics,1.38.1,aspect/read/string/tesla/amount,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/string/tesla/capacity,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/read/string/tesla/amount,illustrated,
+integrateddynamics,1.38.1,aspect/read/string/tesla/capacity,illustrated,
 integrateddynamics,1.38.1,aspect/read/string/world/worldname,illustrated,
-integrateddynamics,1.38.1,aspect/read/thaumcraftaspect/thaumcraft/aspectcontainer,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/thaumcraftaspect/thaumcraft/essentia,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/read/thaumcraftaspect/thaumcraft/suction,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/write/boolean/charsetpipe/shifter,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/read/thaumcraftaspect/thaumcraft/aspectcontainer,illustrated,
+integrateddynamics,1.38.1,aspect/read/thaumcraftaspect/thaumcraft/essentia,illustrated,
+integrateddynamics,1.38.1,aspect/read/thaumcraftaspect/thaumcraft/suction,illustrated,
+integrateddynamics,1.38.1,aspect/write/boolean/charsetpipe/shifter,illustrated,
 integrateddynamics,1.38.1,aspect/write/boolean/redstone,illustrated,
 integrateddynamics,1.38.1,aspect/write/boolean/redstone/pulse,illustrated,
-integrateddynamics,1.38.1,aspect/write/boolean/refinedstorage/cancelcraft,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/write/boolean/refinedstorage/cancelcraft,illustrated,
 integrateddynamics,1.38.1,aspect/write/double/effect/particle,illustrated,
-integrateddynamics,1.38.1,aspect/write/fluidstack/charsetpipe/shifterfluid,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/write/fluidstack/charsetpipe/shifterfluid,illustrated,
 integrateddynamics,1.38.1,aspect/write/integer/audio/instrument/banjo,illustrated,
 integrateddynamics,1.38.1,aspect/write/integer/audio/instrument/basedrum,illustrated,
 integrateddynamics,1.38.1,aspect/write/integer/audio/instrument/bass,illustrated,
@@ -189,17 +189,17 @@ integrateddynamics,1.38.1,aspect/write/integer/audio/instrument/snare,illustrate
 integrateddynamics,1.38.1,aspect/write/integer/audio/instrument/xylophone,illustrated,
 integrateddynamics,1.38.1,aspect/write/integer/redstone,illustrated,
 integrateddynamics,1.38.1,aspect/write/integer/redstone/pulse,illustrated,
-integrateddynamics,1.38.1,aspect/write/integer/signals/destindex,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/write/itemstack/charsetpipe/shifter,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/write/itemstack/refinedstorage/cancelcraft,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/write/itemstack/refinedstorage/craft,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/write/list/charsetpipe/shifter,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/write/list/charsetpipe/shifterfluid,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/write/list/refinedstorage/cancelcraft,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/write/list/refinedstorage/craft,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/write/list/signals/destinations,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/write/operator/charsetpipe/shifter,review,Check logic diagram and part layout
-integrateddynamics,1.38.1,aspect/write/operator/charsetpipe/shifterfluid,review,Check logic diagram and part layout
+integrateddynamics,1.38.1,aspect/write/integer/signals/destindex,illustrated,
+integrateddynamics,1.38.1,aspect/write/itemstack/charsetpipe/shifter,illustrated,
+integrateddynamics,1.38.1,aspect/write/itemstack/refinedstorage/cancelcraft,illustrated,
+integrateddynamics,1.38.1,aspect/write/itemstack/refinedstorage/craft,illustrated,
+integrateddynamics,1.38.1,aspect/write/list/charsetpipe/shifter,illustrated,
+integrateddynamics,1.38.1,aspect/write/list/charsetpipe/shifterfluid,illustrated,
+integrateddynamics,1.38.1,aspect/write/list/refinedstorage/cancelcraft,illustrated,
+integrateddynamics,1.38.1,aspect/write/list/refinedstorage/craft,illustrated,
+integrateddynamics,1.38.1,aspect/write/list/signals/destinations,illustrated,
+integrateddynamics,1.38.1,aspect/write/operator/charsetpipe/shifter,illustrated,
+integrateddynamics,1.38.1,aspect/write/operator/charsetpipe/shifterfluid,illustrated,
 integrateddynamics,1.38.1,aspect/write/string/audio/sound,illustrated,
 integrateddynamics,1.38.1,aspect/write/string/audio/text,illustrated,
 integrateddynamics,1.38.1,block/cable,illustrated,
