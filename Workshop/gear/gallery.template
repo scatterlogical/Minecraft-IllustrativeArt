@@ -107,7 +107,7 @@ const el=id=>document.getElementById(id)
 const clean=s=>s.replace(/[_/-]+/g,' ').trim()
 const activeMotion=new Set()
 const dialog=el('detail')
-let active='blocks',size=128,filtered=[],current=0
+let active=entries.some(row=>row.group==='blocks')?'blocks':'all',size=128,filtered=[],current=0
 let paused=matchMedia('(prefers-reduced-motion: reduce)').matches
 let zoomMotion=null
 function updateMotion(){

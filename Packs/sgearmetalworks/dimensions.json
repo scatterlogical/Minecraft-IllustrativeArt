@@ -1,0 +1,168 @@
+{
+  "assets/sgearmetalworks/textures/item/casting_base": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/arrow_heads_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/axe_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/boot_plates_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/bow_limbs_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/bracelet_band_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/chestplate_plates_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/crossbow_limbs_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/dagger_blade_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/elytra_wings_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/excavator_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/fishing_reel_and_hook_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/hammer_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/helmet_plates_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/hoe_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/katana_blade_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/knife_blade_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/leggings_plates_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/mace_core_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/machete_blade_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/mattock_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/necklace_chain_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/paxel_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/pickaxe_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/prospector_hammer_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/ring_shank_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/saw_blade_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/shear_blades_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/shield_plate_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/shovel_head_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/sickle_blade_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/slingshot_limbs_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/spear_tip_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/sword_blade_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/tip_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/tool_rod_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/silentgear/trident_prongs_cast": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/uru_metal_ingot": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/item/uru_metal_nugget": {
+    "width": 128,
+    "height": 128
+  },
+  "assets/sgearmetalworks/textures/block/uru_metal_block": {
+    "width": 128,
+    "height": 1792,
+    "mcmeta": {
+      "animation": {
+        "frametime": 20,
+        "interpolate": true
+      }
+    }
+  }
+}

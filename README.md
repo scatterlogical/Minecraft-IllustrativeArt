@@ -5,18 +5,17 @@ A small SVG workshop for faceted Minecraft textures and HD player skins.
 - [Illustration and skin specification](STYLE.md)
 - [Aethernaut example](PlayerSkins/aethernaut.cjs)
 - [Player renderer](renderer.js)
-- [Silent Gear and Metalworks texture sources](SilentGear/)
-- [Modern Dynamics](ModernDynamics/)
-- [Sophisticated Storage](SophisticatedStorage/)
-- [Create Thrusters](CreateThrusters/)
-- [Create Enchantment Industry](CreateEnchantmentIndustry/)
-- [Oritech](Oritech/)
-- [Modern Industrialization](ModernIndustrialization/)
-- [Rechiseled](Rechiseled/)
 - [Pack production and rebuild guide](Workshop/)
 - [Production inventory](Backlog/inventory.csv)
 - [Wave 1 results and remaining checks](Backlog/status.md)
 - [Per-mod sources](Packs/)
+
+## Mod packs
+
+Each pack lives in `Packs/<mod-id>/`. Run its `Rebuild.cmd` to produce both resolutions.
+Folders containing just a pack.json record native resources or pending layout checks.
+Silent Gear and Silent Gear Metalworks build separately. Replace the old combined pack with both
+if you use both mods. See [Silent Gear](Packs/silentgear/) and [Metalworks](Packs/sgearmetalworks/).
 
 ## Generate the example
 

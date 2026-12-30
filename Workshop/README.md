@@ -2,15 +2,16 @@
 
 The [inventory](../Backlog/inventory.csv) records exact-path gaps in the supplied Scatternauts Full Max report
 from 30 December 2026. It excludes all generated donor remaps. A namespace may belong to an addon or library.
-The seven prior projects and Silent Gear Plus retain their own entry points. Gaps are candidates, never a count
+Earlier packs retain their own build scripts. Gaps are candidates, never a count
 of verified visual defects.
 
 ## Build
 
 Install Node.js 22.12+, Inkscape 1.4 and Python 3.10+. Run npm install at repository root for sharp.
 Use a short checkout path on Windows. From the root run Workshop\Run.cmd wave1 or pass one namespace instead.
-Each new pack has its own Packs/<namespace>/Rebuild.cmd. On Linux run python3 Workshop/produce.py wave1.
-Each pack can be built with the Workshop folder, its own folder and the Backlog data. The game ZIP is independent.
+Each pack with art has its own Packs/<namespace>/Rebuild.cmd. On Linux run python3 Workshop/produce.py wave1.
+Wave packs use Workshop and Backlog. The nine earlier packs have build instructions in their own directories.
+Silent Gear and Metalworks share the gear generator here. Each game ZIP is independent.
 The out folder contains editable SVG exports, an offline gallery, checks, a per-path report, standalone ZIPs
 and both combined resolutions for multi-pack builds. Rebuilds regenerate exports from text. Keep edits in source.
 Install one resolution per namespace. Disable legacy model and atlas remaps that cover the same namespaces.

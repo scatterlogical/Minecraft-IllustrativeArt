@@ -1,16 +1,16 @@
 // Optional sample board. Render the seven featured packs first.
 const fs=require('node:fs')
 const {execFileSync}=require('node:child_process')
-const {svg,group}=require('../ModernDynamics/base.cjs')
+const {svg,group}=require('../Packs/moderndynamics/base.cjs')
 process.chdir(__dirname)
 const folders={
-  "moderndynamics": "ModernDynamics",
-  "sophisticatedstorage": "SophisticatedStorage",
-  "createthrusters": "CreateThrusters",
-  "create_enchantment_industry": "CreateEnchantmentIndustry",
-  "oritech": "Oritech",
-  "modern_industrialization": "ModernIndustrialization",
-  "rechiseled": "Rechiseled"
+  "moderndynamics": "Packs/moderndynamics",
+  "sophisticatedstorage": "Packs/sophisticatedstorage",
+  "createthrusters": "Packs/createthrusters",
+  "create_enchantment_industry": "Packs/create_enchantment_industry",
+  "oritech": "Packs/oritech",
+  "modern_industrialization": "Packs/modern_industrialization",
+  "rechiseled": "Packs/rechiseled"
 }
 const records=new Map()
 for(const [ns,folder] of Object.entries(folders)){

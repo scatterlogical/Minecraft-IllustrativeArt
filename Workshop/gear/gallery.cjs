@@ -1,5 +1,6 @@
 const fs=require('node:fs')
-process.chdir(__dirname)
+const manifest=JSON.parse(fs.readFileSync('pack.json','utf8'))
+const namespace=manifest.namespace
 const names=fs.readFileSync('drawings.txt','utf8').trim().split(/\r?\n/)
 const dimensions=JSON.parse(fs.readFileSync('dimensions.json','utf8'))
 function category(key,type,part,animation) {
@@ -30,6 +31,7 @@ const files=names.map(key=>{
   return {group,title,key,animation,64:src(64),128:src(128)}
 })
 files.sort((a,b)=>a.key.localeCompare(b.key,'en',{numeric:true}))
-const template=fs.readFileSync('gallery.template','utf8')
+const template=fs.readFileSync(require.resolve('./gallery.template'),'utf8')
+  .replaceAll('Silent Gear',manifest.name)
 const embedded=JSON.stringify(files).replaceAll('<','\\u003c')
-fs.writeFileSync('Silent-Gear-Plus-Gallery.html',template.replace('/*ART*/',()=>embedded))
+fs.writeFileSync(namespace+'-Gallery.html',template.replace('/*ART*/',()=>embedded))

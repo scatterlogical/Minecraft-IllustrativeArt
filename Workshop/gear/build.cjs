@@ -1,7 +1,8 @@
 // Generate every vector before starting either PNG export.
 const fs=require('node:fs')
 const path=require('node:path')
-process.chdir(__dirname)
+const manifest=JSON.parse(fs.readFileSync('pack.json','utf8'))
+const namespace=manifest.namespace
 const kit=require('./base.cjs')
 const {paint:p,group,place,steel,wood,teal,linen,brass,mould,svg,cavity,neutral,inked}=kit
 const tools=Object.assign({},...['tools','pair','ranged','wearable'].map(name=>require('./'+name+'.cjs')(kit)))
@@ -71,6 +72,8 @@ const omit=[...helpers,'trident/model','shield_base']
 const keys=[]
 const dimensions={}
 function save(name,body,w=128,h=w,mcmeta) {
+  if(name.startsWith('studies/') && namespace!=='silentgear')return
+  if(name.startsWith('assets/') && !name.startsWith('assets/'+namespace+'/'))return
   if(dimensions[name])throw new Error('Duplicate '+name)
   const scale=name.includes('/textures/gui/')?4:
     /textures\/(models|entity)\/|item\/(trident\/model|shield_base)$/.test(name)?8:1

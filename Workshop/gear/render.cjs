@@ -2,7 +2,8 @@
 const fs=require('node:fs')
 const path=require('node:path')
 const {spawn}=require('node:child_process')
-process.chdir(__dirname)
+const manifest=JSON.parse(fs.readFileSync('pack.json','utf8'))
+const namespace=manifest.namespace
 const keys=fs.readFileSync('drawings.txt','utf8').trim().split(/\r?\n/)
 const dimensions=JSON.parse(fs.readFileSync('dimensions.json','utf8'))
 const jobs=[]
