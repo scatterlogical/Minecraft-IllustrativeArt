@@ -15,7 +15,10 @@ module.exports=kit=>{
   plate(d,27,76,74,36,10)+gem(c,64,89,1.21)
  const fang=(c,ink)=>rot(39,path(c,3,'M44 83L49 32 77 1 76 33 87 27 74 84Z',5)+
   path(ink,4,'M51 69L69 21 62 63Z')+plate(d,55,72,18,49)+path(c,3,'M19 58L65 76 103 56 93 88H31Z',4)+gem(ink,63,80,1))
+ const cycles=require('./cycles.json')
+ const animated=require('../../Workshop/pulses.cjs')(f)
  return key=>{
+  if(Object.hasOwn(cycles,key))return animated(key,cycles[key])
   const n=key.split('/').pop(),has=x=>n.includes(x),folder=x=>key.includes('/'+x+'/')
   const item=key.startsWith('item/'),index=Number(n.match(/[0-9]+$/)?.[0]||0)
   const c=metal(n,s),ink=accent(n,b),top=has('top'),active=has('_on')

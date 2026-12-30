@@ -435,7 +435,7 @@ cataclysm,3.33,gui/ministrosity2,review,Check interface layout and sprite bounds
 cataclysm,3.33,gui/sandstorm_icons,review,Check interface layout and sprite bounds
 cataclysm,3.33,gui/select_icon,review,Check interface layout and sprite bounds
 cataclysm,3.33,gui/unselect_icon,review,Check interface layout and sprite bounds
-cataclysm,3.33,item/abyss_eye,review,Check aspect and frame timing
+cataclysm,3.33,item/abyss_eye,illustrated,
 cataclysm,3.33,item/abyssal_sacrifice,illustrated,
 cataclysm,3.33,item/amethyst_crab_meat,illustrated,
 cataclysm,3.33,item/amethyst_crab_shell,illustrated,
@@ -465,7 +465,7 @@ cataclysm,3.33,item/bone_reptile_helmet,illustrated,
 cataclysm,3.33,item/brontes,illustrated,
 cataclysm,3.33,item/brontes_layer,review,Needs dedicated drawing or model verification
 cataclysm,3.33,item/bulwark_of_the_flame,illustrated,
-cataclysm,3.33,item/burning_ashes,review,Check aspect and frame timing
+cataclysm,3.33,item/burning_ashes,illustrated,
 cataclysm,3.33,item/ceraunus,illustrated,
 cataclysm,3.33,item/ceraunus_chain,illustrated,
 cataclysm,3.33,item/chain_of_soul_binding,illustrated,
@@ -478,7 +478,7 @@ cataclysm,3.33,item/crystallized_coral,illustrated,
 cataclysm,3.33,item/crystallized_coral_fragments,illustrated,
 cataclysm,3.33,item/cursed_bow,illustrated,
 cataclysm,3.33,item/cursed_bow_ghost,review,Needs dedicated drawing or model verification
-cataclysm,3.33,item/cursed_eye,review,Check aspect and frame timing
+cataclysm,3.33,item/cursed_eye,illustrated,
 cataclysm,3.33,item/cursed_tombstone,illustrated,
 cataclysm,3.33,item/cursium_boots,illustrated,
 cataclysm,3.33,item/cursium_chestplate,illustrated,
@@ -488,14 +488,14 @@ cataclysm,3.33,item/cursium_leggings,illustrated,
 cataclysm,3.33,item/cursium_upgrade_smithing_template,illustrated,
 cataclysm,3.33,item/desert_eye,illustrated,
 cataclysm,3.33,item/door_of_seal,illustrated,
-cataclysm,3.33,item/dying_ember,review,Check aspect and frame timing
+cataclysm,3.33,item/dying_ember,illustrated,
 cataclysm,3.33,item/empty_ring_slot,review,Needs dedicated drawing or model verification
 cataclysm,3.33,item/empty_talisman_slot,review,Needs dedicated drawing or model verification
 cataclysm,3.33,item/empty_waist_slot,review,Needs dedicated drawing or model verification
 cataclysm,3.33,item/enderite_ingot,illustrated,
-cataclysm,3.33,item/essence_of_the_storm,review,Check aspect and frame timing
+cataclysm,3.33,item/essence_of_the_storm,illustrated,
 cataclysm,3.33,item/final_fractal,illustrated,
-cataclysm,3.33,item/flame_eye,review,Check aspect and frame timing
+cataclysm,3.33,item/flame_eye,illustrated,
 cataclysm,3.33,item/gauntlet_of_bulwark,illustrated,
 cataclysm,3.33,item/gauntlet_of_bulwark_layer,review,Needs dedicated drawing or model verification
 cataclysm,3.33,item/gauntlet_of_guard,illustrated,
@@ -521,15 +521,15 @@ cataclysm,3.33,item/lionfish,illustrated,
 cataclysm,3.33,item/lionfish_spike,illustrated,
 cataclysm,3.33,item/meat_shredder,illustrated,
 cataclysm,3.33,item/meat_shredder_layer,review,Needs dedicated drawing or model verification
-cataclysm,3.33,item/mech_eye,review,Check aspect and frame timing
+cataclysm,3.33,item/mech_eye,illustrated,
 cataclysm,3.33,item/modern_remnant_bucket,illustrated,
-cataclysm,3.33,item/monstrous_eye,review,Check aspect and frame timing
+cataclysm,3.33,item/monstrous_eye,illustrated,
 cataclysm,3.33,item/monstrous_helm,illustrated,
 cataclysm,3.33,item/monstrous_horn,illustrated,
 cataclysm,3.33,item/music_disc_ancient_remnant,illustrated,
 cataclysm,3.33,item/music_disc_ender_guardian,illustrated,
 cataclysm,3.33,item/music_disc_ignis,illustrated,
-cataclysm,3.33,item/music_disc_maledictus,review,Check aspect and frame timing
+cataclysm,3.33,item/music_disc_maledictus,illustrated,
 cataclysm,3.33,item/music_disc_netherite_monstrosity,illustrated,
 cataclysm,3.33,item/music_disc_scylla,illustrated,
 cataclysm,3.33,item/music_disc_the_cataclysmfarer,illustrated,
@@ -552,8 +552,8 @@ cataclysm,3.33,item/sandstorm_in_a_bottle,illustrated,
 cataclysm,3.33,item/soul_render,illustrated,
 cataclysm,3.33,item/soul_render_ghost,review,Needs dedicated drawing or model verification
 cataclysm,3.33,item/sticky_gloves,illustrated,
-cataclysm,3.33,item/storm_eye,review,Check aspect and frame timing
-cataclysm,3.33,item/strange_key,review,Check aspect and frame timing
+cataclysm,3.33,item/storm_eye,illustrated,
+cataclysm,3.33,item/strange_key,illustrated,
 cataclysm,3.33,item/sturdy_boots,illustrated,
 cataclysm,3.33,item/the_annihilator,illustrated,
 cataclysm,3.33,item/the_annihilator_ghost,review,Needs dedicated drawing or model verification
@@ -568,7 +568,7 @@ cataclysm,3.33,item/vitality_ankh,illustrated,
 cataclysm,3.33,item/void_assualt_shoulder_weapon,illustrated,
 cataclysm,3.33,item/void_assualt_shoulder_weapon_layer,review,Needs dedicated drawing or model verification
 cataclysm,3.33,item/void_core,illustrated,
-cataclysm,3.33,item/void_eye,review,Check aspect and frame timing
+cataclysm,3.33,item/void_eye,illustrated,
 cataclysm,3.33,item/void_forge,illustrated,
 cataclysm,3.33,item/void_forge_layer,review,Needs dedicated drawing or model verification
 cataclysm,3.33,item/void_jaw,illustrated,

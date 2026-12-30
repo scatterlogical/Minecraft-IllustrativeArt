@@ -1,0 +1,104 @@
+{
+  "item/abyss_eye": [
+    8,
+    {
+      "interpolate": false,
+      "frametime": 3,
+      "frames": [
+        {
+          "index": 0,
+          "time": 48
+        },
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "item/burning_ashes": [
+    8,
+    {
+      "frametime": 2
+    }
+  ],
+  "item/cursed_eye": [
+    10,
+    {
+      "interpolate": false,
+      "frametime": 3,
+      "frames": [
+        {
+          "index": 0,
+          "time": 48
+        },
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "item/dying_ember": [
+    8,
+    {
+      "frametime": 2
+    }
+  ],
+  "item/essence_of_the_storm": [
+    8,
+    {
+      "frametime": 2
+    }
+  ],
+  "item/flame_eye": [
+    8,
+    {
+      "frametime": 2
+    }
+  ],
+  "item/mech_eye": [
+    8,
+    {
+      "frametime": 2
+    }
+  ],
+  "item/monstrous_eye": [
+    8,
+    {
+      "frametime": 2
+    }
+  ],
+  "item/music_disc_maledictus": [
+    13,
+    {
+      "frametime": 3
+    }
+  ],
+  "item/storm_eye": [
+    12,
+    {
+      "frametime": 2
+    }
+  ],
+  "item/strange_key": [
+    8,
+    {
+      "frametime": 2
+    }
+  ],
+  "item/void_eye": [
+    8,
+    {
+      "frametime": 2
+    }
+  ]
+}

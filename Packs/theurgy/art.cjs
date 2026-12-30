@@ -2,7 +2,10 @@ module.exports=kit=>{
  const f=require('../../Workshop/arcana.cjs')(kit)
  const {s,b,e,h,d,v,l,a,t,u,q,w,j}=f.c
  const {plate,ring,gem,place,rot,slab,frame}=f
+ const cycles=require('./cycles.json')
+ const animated=require('../../Workshop/pulses.cjs')(f)
  return key=>{
+  if(Object.hasOwn(cycles,key))return animated(key,cycles[key])
   const has=x=>key.includes(x),n=Number(key.at(-1))||0
   const c=has('rare')?v:has('precious')?b:has('abundant')?h:s
   if(has('divination_rod')){

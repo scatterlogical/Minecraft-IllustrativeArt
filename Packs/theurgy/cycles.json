@@ -1,0 +1,218 @@
+{
+  "item/amethyst_divination_rod/divination_rod_searching": [
+    8,
+    {
+      "frametime": 5,
+      "interpolate": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "item/divination_rod_t1/divination_rod_searching": [
+    8,
+    {
+      "frametime": 5,
+      "interpolate": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "item/divination_rod_t2/divination_rod_searching": [
+    8,
+    {
+      "frametime": 5,
+      "interpolate": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "item/divination_rod_t3/divination_rod_searching": [
+    8,
+    {
+      "frametime": 5,
+      "interpolate": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "item/divination_rod_t4/divination_rod_searching": [
+    8,
+    {
+      "frametime": 5,
+      "interpolate": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "item/sulfur_attuned_divination_rod_abundant/divination_rod_searching": [
+    8,
+    {
+      "frametime": 5,
+      "interpolate": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "item/sulfur_attuned_divination_rod_common/divination_rod_searching": [
+    8,
+    {
+      "frametime": 5,
+      "interpolate": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "item/sulfur_attuned_divination_rod_precious/divination_rod_searching": [
+    8,
+    {
+      "frametime": 5,
+      "interpolate": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "item/sulfur_attuned_divination_rod_rare/divination_rod_searching": [
+    8,
+    {
+      "frametime": 5,
+      "interpolate": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    }
+  ]
+}

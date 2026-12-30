@@ -295,5 +295,19 @@
     "particle/trap_flame_5",
     "particle/trap_flame_6",
     "particle/trap_flame_7"
+  ],
+  [
+    "item/abyss_eye",
+    "item/burning_ashes",
+    "item/cursed_eye",
+    "item/dying_ember",
+    "item/essence_of_the_storm",
+    "item/flame_eye",
+    "item/mech_eye",
+    "item/monstrous_eye",
+    "item/music_disc_maledictus",
+    "item/storm_eye",
+    "item/strange_key",
+    "item/void_eye"
   ]
 ]

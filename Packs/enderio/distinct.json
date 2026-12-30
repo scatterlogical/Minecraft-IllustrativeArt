@@ -127,5 +127,17 @@
     "gui/sprites/icon/machine_state_type_new/idle",
     "gui/sprites/widget/energy_bar_error",
     "gui/sprites/widget/energy_bar_fill"
+  ],
+  [
+    "item/big_advanced_filter",
+    "item/big_advanced_item_filter",
+    "item/copper_alloy_grinding_ball",
+    "item/end_steel_axe",
+    "item/end_steel_grinding_ball",
+    "item/end_steel_pickaxe",
+    "item/end_steel_sword",
+    "item/guardian_diode",
+    "item/infinity_goop",
+    "item/loot_capacitor"
   ]
 ]
