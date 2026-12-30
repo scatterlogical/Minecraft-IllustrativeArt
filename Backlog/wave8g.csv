@@ -1,0 +1,29 @@
+namespace,version,path,treatment,note
+simplemagnets,1.1.12+c,advanced_demagnetization_coil,illustrated,
+simplemagnets,1.1.12+c,advancedmagnet,illustrated,
+simplemagnets,1.1.12+c,basic_demagnetization_coil,illustrated,
+simplemagnets,1.1.12+c,basicmagnet,illustrated,
+simplemagnets,1.1.12+c,blacklist_button,review,Needs dedicated drawing or model verification
+simplemagnets,1.1.12+c,checkmarkbox,review,Needs dedicated drawing or model verification
+simplemagnets,1.1.12+c,demagnetization_coil_bottom,illustrated,
+simplemagnets,1.1.12+c,demagnetization_coil_screen,review,Needs dedicated drawing or model verification
+simplemagnets,1.1.12+c,demagnetization_coil_top,illustrated,
+simplemagnets,1.1.12+c,durability_button,review,Needs dedicated drawing or model verification
+simplemagnets,1.1.12+c,filtered_demagnetization_coil_screen,review,Needs dedicated drawing or model verification
+simplemagnets,1.1.12+c,left_right_arrow_buttons,review,Needs dedicated drawing or model verification
+simplemagnets,1.1.12+c,plus_minus_buttons,review,Needs dedicated drawing or model verification
+simplemagnets,1.1.12+c,screen,review,Needs dedicated drawing or model verification
+simplemagnets,1.1.12+c,up_down_arrow_buttons,review,Needs dedicated drawing or model verification
+simplemagnets,1.1.12+c,visualize_button,review,Needs dedicated drawing or model verification
+trashcans,1.1.2,arrow_buttons,review,Needs dedicated drawing or model verification
+trashcans,1.1.2,blacklist_button,review,Needs dedicated drawing or model verification
+trashcans,1.1.2,checkmarkbox,review,Needs dedicated drawing or model verification
+trashcans,1.1.2,energy_screen,review,Needs dedicated drawing or model verification
+trashcans,1.1.2,item_screen,review,Needs dedicated drawing or model verification
+trashcans,1.1.2,liquid_screen,review,Needs dedicated drawing or model verification
+trashcans,1.1.2,toggle_tab,review,Needs dedicated drawing or model verification
+trashcans,1.1.2,trash_can_energy,illustrated,
+trashcans,1.1.2,trash_can_items,illustrated,
+trashcans,1.1.2,trash_can_liquids,illustrated,
+trashcans,1.1.2,trash_can_ultimate,illustrated,
+trashcans,1.1.2,ultimate_screen,review,Needs dedicated drawing or model verification

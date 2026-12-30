@@ -1,0 +1,34 @@
+{
+  "simplemagnets": [
+    "advanced_demagnetization_coil",
+    "advancedmagnet",
+    "basic_demagnetization_coil",
+    "basicmagnet",
+    "blacklist_button",
+    "checkmarkbox",
+    "demagnetization_coil_bottom",
+    "demagnetization_coil_screen",
+    "demagnetization_coil_top",
+    "durability_button",
+    "filtered_demagnetization_coil_screen",
+    "left_right_arrow_buttons",
+    "plus_minus_buttons",
+    "screen",
+    "up_down_arrow_buttons",
+    "visualize_button"
+  ],
+  "trashcans": [
+    "arrow_buttons",
+    "blacklist_button",
+    "checkmarkbox",
+    "energy_screen",
+    "item_screen",
+    "liquid_screen",
+    "toggle_tab",
+    "trash_can_energy",
+    "trash_can_items",
+    "trash_can_liquids",
+    "trash_can_ultimate",
+    "ultimate_screen"
+  ]
+}

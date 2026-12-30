@@ -1,0 +1,15 @@
+{
+  "namespace": "trashcans",
+  "version": "1.1.2",
+  "native": {},
+  "review": {
+    "arrow_buttons": "Needs dedicated drawing or model verification",
+    "blacklist_button": "Needs dedicated drawing or model verification",
+    "checkmarkbox": "Needs dedicated drawing or model verification",
+    "energy_screen": "Needs dedicated drawing or model verification",
+    "item_screen": "Needs dedicated drawing or model verification",
+    "liquid_screen": "Needs dedicated drawing or model verification",
+    "toggle_tab": "Needs dedicated drawing or model verification",
+    "ultimate_screen": "Needs dedicated drawing or model verification"
+  }
+}
