@@ -18,6 +18,13 @@ module.exports=kit=>{
    if(has('post'))return f.strip(c,true)
    if(has('valve'))return f.port(m,has('front')?b:d)+f.frame(c)
    if(has('wall'))return (has('side')?f.strip(m):f.slab(m))+f.frame(c)
+   if(has('strengthened_glass')){
+    const edge=plate(c,0,0,128,8,1)
+    const end=edge+repeat(2,i=>plate(c,3+i*103,3,19,17,4)+f.pin(12+i*103,11,.68))
+    const rails=rot(90,edge)+rot(-90,edge)
+    const shine=f.path(e,5,'M34 63L57 39H65L34 72Z M69 93L92 70V78Z')
+    return shine+rails+(!has('side')?end+rot(180,end):has('top')?end:has('bottom')?rot(180,end):'')
+   }
    const gauge=has('gauge'),y=has('bottom')?92:has('center')?54:15
    return f.glass(e)+(gauge?repeat(6,i=>fill(m,2,13,13+i*19,i%2?11:24,5)):'')+
     (has('side')?plate(c,0,0,13,128)+plate(c,115,0,13,128)+plate(c,108,y,20,20)+

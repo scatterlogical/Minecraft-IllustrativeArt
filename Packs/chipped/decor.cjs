@@ -16,18 +16,43 @@ module.exports=f=>{
   const lattice=rot(45,plate(m,-36,60,200,8,2))+rot(-45,plate(m,-36,60,200,8,2))
   if(material.includes('glass')){
    const lead=has('oak')?h:has('leaded')?s:m
-   let art=glass(m)+alpha(.22,base)
-   if(has('large_diamond')||has('diamond_bordered'))art+=rot(45,alpha(.27,plate(lead,16,16,96,96,4,true)))
-   else if(has('arched'))art+=ring(lead,64,48,1.21)+lines(lead,2)
-   else if(has('circular')||has('circle'))art+=ring(lead,64,64,1.58)
+   if(material==='glass_pane'){
+    const rail=fill(lead,1,56,0,16,128)+fill(lead,4,58,0,3,128)+fill(lead,3,61,0,9,128)
+    if(has('large_diamond')){
+     return rail+path(lead,1,'M56 64L64 42 72 64 64 86Z')+path(lead,5,'M59 64L64 50 69 64 64 78Z')
+    }
+    if(has('line_bared'))return rail+repeat(3,i=>fill(lead,0,56,23+38*i,16,6)+fill(lead,4,56,24+38*i,16,2))
+    return rail
+   }
+   const clear=material==='glass'
+   if(clear&&id===0&&(has('clear_leaded')||has('ornate_leaded'))){
+    return path(m,5,'M12 37L35 11H44L12 44Z M88 113L109 92V98Z')
+   }
+   const hoop=(x,y,z)=>at(x,y,
+    f.stroke('M-43 -17L-17 -43H17L43 -17V17L17 43H-17L-43 17Z',lead[0],13)+
+    f.stroke('M-43 -17L-17 -43H17L43 -17V17L17 43H-17L-43 17Z',lead[3],9),z)
+   let art=clear?f.clearGlass(m):glass(m)+alpha(.22,base)
+   if(has('large_diamond')||has('diamond_bordered')){
+    art+=clear?rot(45,four(plate(lead,16,16,96,7,1))):rot(45,alpha(.27,plate(lead,16,16,96,96,4,true)))
+   }
+   else if(has('arched'))art+=(clear?hoop(64,48,.93):ring(lead,64,48,1.21))+lines(lead,2)
+   else if(has('circular')||has('circle'))art+=clear?hoop(64,64,1.07):ring(lead,64,64,1.58)
    else if(has('ornate')||has('fancy')||has('snowflake'))art+=spin(has('ornate')?8:4,gem(lead,64,25,.8))
    else if(has('woven'))art+=lattice+lines(lead,2)
    else if(has('small'))art+=repeatGrid(2,2,()=>group('scale(.5)',lattice))
    else if(has('horizontal'))art+=rot(90,lines(lead,4))
-   else if(has('square'))art+=border(lead,14)
+   else if(has('square'))art+=clear?four(plate(lead,24,24,80,9,2)):border(lead,14)
+   else if(clear&&has('line_bared'))art+=lines(lead,2)+plate(lead,0,60,128,8,2)
+   else if(clear&&has('bared'))art+=lines(lead,4)
+   else if(clear&&has('bordered'))art+=four(pin(17,17,.9))
    else if(has('tiled'))art+=lines(lead,2)+rot(90,lines(lead,2))
    else if(has('raster'))art+=lines(lead,3)+rot(90,lines(lead,3))
    else if(!has('clear'))art+=lines(lead,has('vertical')?6:2)
+   if(clear&&has('diamond_bordered'))art+=lattice
+   if(clear&&has('oak')){
+    const surround=four(plate(lead,0,0,128,13,2))
+    return art+surround+border(lead,16)
+   }
    return art+border(lead,5)
   }
   if(material.endsWith('wool')){

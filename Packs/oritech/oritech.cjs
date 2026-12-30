@@ -199,7 +199,7 @@ module.exports=(kit,paths)=>{
   }
   function tile(name,mode='empty'){
     const m=name==='reactor_wall'?coal:hue(name),glass=name.includes('glass')
-    const b=glass?alpha(.18,full(teal,4))+p(teal,[[5,'M34 34L58 17 66 18 20 58Z M50 49L84 21 40 63Z']]):
+    const b=glass?p(teal,[[5,'M8 47L42 16H56L8 58Z M36 45L59 26 49 41Z M91 104L120 75V85Z']]):
       field(m)+p(m,[[3,'M0 87L19 82 26 86 63 79 36 97 0 94Z']])
     const rail=p(glass?steel:m,[[1,'M0 0H128V11H0Z'],[4,'M0 2H128V6H0Z'],[3,'M0 6H128V8H0Z']])
     const etch=name.startsWith('reactor')?p(iron,[[2,'M0 31H128V44H0Z M0 84H128V97H0Z'],
@@ -207,6 +207,13 @@ module.exports=(kit,paths)=>{
       name.startsWith('capacitor')?many(3,k=>box(brass,2,17+k*39,0,10,128)+box(brass,4,19+k*39,0,3,128)):
       name.startsWith('carbon')?alpha(.34,many(4,j=>many(4,k=>shift(j*32,k*32,p(coal,[
         [4,'M0 0H15V15H0Z M16 16H31V31H16Z'],[1,'M16 0H31V15H16Z M0 16H15V31H0Z']]))))):''
+    if(glass){
+      const strip=p(steel,[[1,'M0 0H128V8H0Z'],[4,'M0 1H128V4H0Z'],[3,'M0 4H128V6H0Z']])
+      const edges=strip+rot(180,strip)
+      const corners=many(4,j=>rot(j*90,box(steel,3,0,0,8,8)))
+      return b+(mode==='particle'?edges+rot(90,edges):mode==='horizontal'?edges:
+        mode==='vertical'?rot(90,edges):mode==='center'?corners:'')
+    }
     return b+etch+(['horizontal','empty','particle'].includes(mode)?rail+rot(180,rail):'')+
       (['vertical','empty','particle'].includes(mode)?rot(90,rail)+rot(-90,rail):'')+
       (['empty','particle'].includes(mode)?screws:'')

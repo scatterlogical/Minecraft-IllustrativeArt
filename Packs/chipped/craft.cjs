@@ -104,7 +104,7 @@ module.exports=f=>{
    repeat(21,i=>at(7+i*49%115,12+i*31%110,path(d,i%3?3:5,'M-3 0L4 -4 7 1 0 3Z'),.78,i*43))
   if(has('glass')){
    const trim=has('line')?plate(wood,60,0,8,128,2):has('diamond')?rot(45,frame(wood)):''
-   return base+frame(wood)+trim+(kind==='glass_pane'?band(wood,58):'')
+   return kind==='glass_pane'?base:base+frame(wood)+trim
   }
   if(kind.endsWith('_wool'))return base+four(plate(color(f.dyes,'eeeedd'),12,6,104,6,2))+
    repeat(8,i=>fill(color(f.dyes,'eeeedd'),4,8+i*16,60,9,4))

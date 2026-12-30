@@ -106,12 +106,14 @@ module.exports=f=>{
  const slab=m=>fill(m,1)+plate(m,0,0,128,128,5)+four(pin(10,10,.82))
  const vent=m=>slab(m)+plate(s,13,13,102,102,6,true)+n(5,i=>plate(m,20,20+i*19,88,12,3))
  const machine=(m,icon)=>slab(m)+plate(c.d,15,15,98,98,8,true)+place(18,18,92,icon)
- const glass=m=>alpha(.22,fill(m,3))+path(m,5,'M5 39L39 5H59L5 60Z M23 56L54 25 48 38Z M95 114L117 92 113 106Z')
+ // In a cutout layer the alpha test discards empty texels and draws surviving pixels as solid.
+ const clearGlass=m=>path(m,5,'M5 39L39 5H59L5 60Z M23 56L54 25 48 38Z M95 114L117 92 113 106Z')
+ const glass=m=>alpha(.22,fill(m,3))+clearGlass(m)
  const pulse=(count,fn,frametime=3)=>({w:128,h:128*count,mcmeta:{animation:{frametime}},
   body:n(count,i=>at(0,128*i,f.clip('frame'+i,'M0 0H128V128H0Z',fn(i,Math.sin(2*Math.PI*i/count)))))})
  const link=m=>rot(-36,ring(m,64,38,.85)+ring(m,64,90,.85)+plate(m,56,30,16,69,4))
  const eye=m=>path(m,4,'M5 64L33 32 66 21 97 33 123 64 95 94 64 105 27 92Z',4)+ring(m,64,64,1.1)+
   gem(m,64,64,.77)+pin(55,51,.68)
  return {...f,c,spin,round,spark,heart,drop,fire,bolt,helm,boot,chest,flask,jar,dust,paper,seal,belt,book,label,
-  rod,handle,hook,gun,magnify,box,disc,mark,filter,jewel,figure,slab,vent,machine,glass,pulse,link,eye}
+  rod,handle,hook,gun,magnify,box,disc,mark,filter,jewel,figure,slab,vent,machine,glass,clearGlass,pulse,link,eye}
 }

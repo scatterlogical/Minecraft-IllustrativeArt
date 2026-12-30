@@ -36,6 +36,10 @@ function render(kit,ns,key,recipe,table){
    const extra=kind==='figurine'||kind==='widget'||kind==='landscape'||kind==='garden'?
     require('./inlays.cjs')(kit,ns,key,kind,m,seed,w,h):''
    let lighting=''
+   if(recipe.halo){
+    const band=path(m[4],'M0 56H128V72H0Z')+path(m[1],'M0 69H128V72H0Z')+path(m[5],'M0 56H128V59H0Z')
+    lighting=units(128,128,fade(.7,band+repeat(4,j=>spark(16+j*32,64,7,m[5]))))
+   }
    if(total>1){
     const x=172*t-32
     lighting=units(128,128,fade(.11*lum,rect(0,0,128,128,m[5]))+

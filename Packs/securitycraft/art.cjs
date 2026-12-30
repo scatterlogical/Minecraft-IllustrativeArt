@@ -50,6 +50,8 @@ module.exports=kit=>{
    }
    throw Error(key)
   }
+  if(n==='reinforced_glass')return f.clearGlass(e)+frame(s)+
+   f.four(path(s,3,'M9 9H43L11 41Z',2)+f.pin(16,16,.82))
   if(has('glass')){
    const pane=has('pane'),tint=has('tinted')?d:c
    return f.glass(tint)+(pane?plate(tint,0,0,128,14)+plate(tint,0,114,128,14):frame(tint)+f.four(f.pin(9,9,.75)))

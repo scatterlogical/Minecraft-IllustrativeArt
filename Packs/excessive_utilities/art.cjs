@@ -36,7 +36,31 @@ module.exports=kit=>{
   if(side==='side')return f.vent(d)+frame(c)
   return f.machine(c,icon(c))+plate(side==='front_on'?l:d,35,99,58,12)
  }
+ function clearPanel(c,kind,name){
+  // The connected renderer chooses horizontal, vertical, centre and standalone faces separately.
+  const edged=kind.includes('edged'),width=kind==='obsidian_glass'?15:8
+  const outer=fill(c,1,0,0,128,width)+fill(c,4,0,1,128,3)+fill(c,3,0,4,128,width-5)
+  const border=outer+(edged?plate(c,0,16,128,5,1):'')
+  const rails=border+rot(180,border)
+  const corners=f.four(plate(c,0,0,edged?17:8,edged?17:8,1))
+  const trim=name==='horizontal'?rails:name==='vertical'?rot(90,rails):name==='center'?corners:rails+rot(90,rails)
+  if(kind==='glass_bricks')return trim+plate(c,0,58,128,12,2)+plate(c,57,0,14,61)+
+   plate(c,0,67,8,61,1)+plate(c,120,67,8,61,1)
+  if(kind==='square_glass')return trim+railsAtCenter(c)+rot(90,railsAtCenter(c))+f.four(pin(22,22,.78))
+  if(kind.includes('ethereal'))return trim+f.spark(kind.includes('inverted')?v:e,64,64,1.5)
+  if(kind.includes('ineffable'))return trim+f.four(gem(kind.includes('inverted')?d:e,64,19,.37))
+  if(kind.includes('heart'))return trim+place(34,34,60,f.heart(m))
+  if(kind.includes('swirling'))return trim+f.spin(3,path(e,4,'M64 64Q0 39 70 14L49 38Z',3))
+  if(kind.includes('patterned'))return trim+f.four(rot(45,plate(s,22,22,84,5,1)))
+  if(kind.includes('carved'))return trim+f.four(gem(e,64,27,.86))
+  if(kind.includes('redstone'))return trim+f.four(gem(j,64,13,.68))+path(j,3,'M9 42H29V20H37V50H9Z')
+  return trim
+ }
+ const railsAtCenter=c=>plate(c,0,58,128,12,2)
  const panel=(c,kind,name)=>{
+  if(kind.includes('glass')&&!kind.includes('dark')&&kind!=='sandy_glass'&&kind!=='glowing_glass'){
+   return clearPanel(c,kind,name)
+  }
   const glass=kind.includes('glass'),base=glass?f.alpha(kind.includes('dark')?.65:.14,fill(c,4)):
    kind.includes('brick')?pave(c,'running_bond'):kind.includes('plank')?boards(c,4):ashlar(c,0,0,128,128)
   const band=plate(c,0,58,128,12,3)

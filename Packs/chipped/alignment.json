@@ -50,7 +50,7 @@
   "block/red_stained_glass/vertical_stiped_red_stained_glass": {"kind":"pane","grid":[16,16,1,1],"dye":"b42","poses":["52804b2a6c679d"]},
   "block/soul_lantern/small_red_soul_lantern": {"kind":"shine","grid":[16,16,1,1],"dye":"x51","poses":["4805cfd5773019"]},
   "block/special_lantern/big_lantern": {"kind":"shine","grid":[48,48,1,1],"dye":"c40","poses":["5b9b2195578692"]},
-  "block/special_lantern/donut_lantern": {"kind":"shine","grid":[48,48,1,1],"dye":"c40","poses":["5b9b2195578692"]},
+  "block/special_lantern/donut_lantern": {"kind":"shine","halo":true,"grid":[48,48,1,1],"dye":"c40","poses":["5b9b2195578692"]},
   "block/special_lantern/tall_lantern": {"kind":"shine","grid":[48,48,1,1],"dye":"c40","poses":["3e3c2412c01153"]},
   "block/special_lantern/wide_lantern": {"kind":"shine","grid":[48,48,1,1],"dye":"b40","poses":["94a31a642cff42"]},
   "block/special_soul_lantern/big_soul_lantern": {"kind":"shine","grid":[48,48,1,1],"dye":"o41","poses":["d603e8fcbaa848"]},

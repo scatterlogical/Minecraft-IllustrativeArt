@@ -28,7 +28,8 @@ module.exports=f=>{
    function half(top){
     let face=upright+window+board(m,20,22,88,84,2)
     if(clear&&(top||trap||has('glass'))){
-     face=glass(e)+(bars?ribs(4,color):lattice?ribs(5)+rot(90,ribs(5)):has('beach')?ribs(2):
+     const pane=has('glass')?f.clearGlass(e):glass(e)
+     face=pane+(bars?ribs(4,color):lattice?ribs(5)+rot(90,ribs(5)):has('beach')?ribs(2):
       has('tile')||has('classic')?plate(m,57,0,14,128)+plate(m,0,57,128,14):'')
     }else if(has('paper'))face=fill(q,4)+ribs(4)+rot(90,ribs(3))
     else if(has('secret')||has('solid'))return woodwork

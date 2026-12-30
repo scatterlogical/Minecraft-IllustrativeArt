@@ -13,7 +13,13 @@ module.exports=kit=>{
     repeat(1+i%4,k=>gem(b,64+(k-i%4/2)*24,62,.89))+plate(q,24,81,80,7,2)
   }
   if(has('chain'))return f.link(b)
-  if(has('glass'))return f.alpha(.28,fill(f.c.e,4)+f.path(q,5,'M8 81L64 7H85Z'))
+  if(has('glass')){
+   // The models address the upper-left 10x12 and 12x6 regions of a 16x16 sheet.
+   const display=has('display_case'),w=display?80:96,height=display?96:48
+   const edge=plate(f.c.e,0,0,w,8,1)+plate(f.c.e,0,height-8,w,8,1)
+   const brace=repeat(2,i=>plate(f.c.e,i*(w-8),8,8,height-16,1))
+   return edge+brace+(display?f.path(q,5,'M13 41L39 13H48L13 49Z M48 81L67 60V69Z'):'')
+  }
   if(has('lantern'))return ring(b,64,19,.42)+plate(b,20,27,88,89,9)+plate(has('soul')?t:a,31,34,66,74)+
    f.spark(q,64,70,.82)+plate(b,11,24,106,13)
   if(has('clipboard'))return plate(h,17,8,94,113)+(has('back')?'':place(20,16,90,f.paper(q)))+plate(s,42,5,44,19)
