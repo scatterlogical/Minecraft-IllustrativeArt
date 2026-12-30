@@ -1,0 +1,26 @@
+{
+  "namespace": "ars_additions",
+  "version": "1.21.1-21.3.0",
+  "native": {},
+  "review": {
+    "block/archwood_lantern": "Check aspect and frame timing",
+    "block/golden_lantern": "Check aspect and frame timing",
+    "block/polished_sourcestone_lantern": "Check aspect and frame timing",
+    "block/sourcestone_lantern": "Check aspect and frame timing",
+    "gui/sprites/widget/button": "Needs dedicated drawing or model verification",
+    "gui/sprites/widget/button_highlighted": "Needs dedicated drawing or model verification",
+    "item/dispel_protection_charm": "Check aspect and frame timing",
+    "item/exploration_warp_scroll": "Check aspect and frame timing",
+    "item/fire_resistance_charm": "Check aspect and frame timing",
+    "item/memory_crystal": "Check aspect and frame timing",
+    "item/nexus_warp_scroll": "Check aspect and frame timing",
+    "item/night_vision_charm": "Check aspect and frame timing",
+    "item/powdered_snow_walk_charm": "Check aspect and frame timing",
+    "item/ritual_chunk_loading": "Check aspect and frame timing",
+    "item/sonic_boom_protection_charm": "Check aspect and frame timing",
+    "item/void_protection_charm": "Check aspect and frame timing",
+    "item/water_breathing_charm": "Check aspect and frame timing",
+    "item/xp_jar": "Check aspect and frame timing",
+    "painting/snoozebuncle": "Needs dedicated drawing or model verification"
+  }
+}

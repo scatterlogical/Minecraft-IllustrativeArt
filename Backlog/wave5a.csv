@@ -1,0 +1,933 @@
+namespace,version,path,treatment,note
+ars_additions,1.21.1-21.3.0,block/archwood_chain,illustrated,
+ars_additions,1.21.1-21.3.0,block/archwood_lantern,review,Check aspect and frame timing
+ars_additions,1.21.1-21.3.0,block/archwood_magelight_lantern,illustrated,
+ars_additions,1.21.1-21.3.0,block/cracked_polished_sourcestone,illustrated,
+ars_additions,1.21.1-21.3.0,block/cracked_polished_sourcestone_large_bricks,illustrated,
+ars_additions,1.21.1-21.3.0,block/cracked_polished_sourcestone_small_bricks,illustrated,
+ars_additions,1.21.1-21.3.0,block/cracked_sourcestone,illustrated,
+ars_additions,1.21.1-21.3.0,block/cracked_sourcestone_large_bricks,illustrated,
+ars_additions,1.21.1-21.3.0,block/cracked_sourcestone_small_bricks,illustrated,
+ars_additions,1.21.1-21.3.0,block/golden_chain,illustrated,
+ars_additions,1.21.1-21.3.0,block/golden_lantern,review,Check aspect and frame timing
+ars_additions,1.21.1-21.3.0,block/golden_magelight_lantern,illustrated,
+ars_additions,1.21.1-21.3.0,block/magebloom_carpet,illustrated,
+ars_additions,1.21.1-21.3.0,block/magelight_lantern,illustrated,
+ars_additions,1.21.1-21.3.0,block/polished_sourcestone_chain,illustrated,
+ars_additions,1.21.1-21.3.0,block/polished_sourcestone_door_bottom,illustrated,
+ars_additions,1.21.1-21.3.0,block/polished_sourcestone_door_top,illustrated,
+ars_additions,1.21.1-21.3.0,block/polished_sourcestone_lantern,review,Check aspect and frame timing
+ars_additions,1.21.1-21.3.0,block/polished_sourcestone_magelight_lantern,illustrated,
+ars_additions,1.21.1-21.3.0,block/polished_sourcestone_trapdoor,illustrated,
+ars_additions,1.21.1-21.3.0,block/soul_magelight_lantern,illustrated,
+ars_additions,1.21.1-21.3.0,block/source_jar,illustrated,
+ars_additions,1.21.1-21.3.0,block/source_spawner,illustrated,
+ars_additions,1.21.1-21.3.0,block/sourcestone_chain,illustrated,
+ars_additions,1.21.1-21.3.0,block/sourcestone_door_bottom,illustrated,
+ars_additions,1.21.1-21.3.0,block/sourcestone_door_top,illustrated,
+ars_additions,1.21.1-21.3.0,block/sourcestone_lantern,review,Check aspect and frame timing
+ars_additions,1.21.1-21.3.0,block/sourcestone_magelight_lantern,illustrated,
+ars_additions,1.21.1-21.3.0,block/sourcestone_trapdoor,illustrated,
+ars_additions,1.21.1-21.3.0,block/warp_nexus,illustrated,
+ars_additions,1.21.1-21.3.0,gui/sprites/widget/button,review,Needs dedicated drawing or model verification
+ars_additions,1.21.1-21.3.0,gui/sprites/widget/button_highlighted,review,Needs dedicated drawing or model verification
+ars_additions,1.21.1-21.3.0,item/advanced_dominion_wand,illustrated,
+ars_additions,1.21.1-21.3.0,item/ancient_codex_entry,illustrated,
+ars_additions,1.21.1-21.3.0,item/archwood_chain,illustrated,
+ars_additions,1.21.1-21.3.0,item/archwood_lantern,illustrated,
+ars_additions,1.21.1-21.3.0,item/archwood_magelight_lantern,illustrated,
+ars_additions,1.21.1-21.3.0,item/codex_entry,illustrated,
+ars_additions,1.21.1-21.3.0,item/dispel_protection_charm,review,Check aspect and frame timing
+ars_additions,1.21.1-21.3.0,item/ender_mask_charm,illustrated,
+ars_additions,1.21.1-21.3.0,item/exploration_warp_scroll,review,Check aspect and frame timing
+ars_additions,1.21.1-21.3.0,item/fall_prevention_charm,illustrated,
+ars_additions,1.21.1-21.3.0,item/fire_resistance_charm,review,Check aspect and frame timing
+ars_additions,1.21.1-21.3.0,item/glyph_mark,illustrated,
+ars_additions,1.21.1-21.3.0,item/glyph_recall,illustrated,
+ars_additions,1.21.1-21.3.0,item/glyph_retaliate,illustrated,
+ars_additions,1.21.1-21.3.0,item/golden_chain,illustrated,
+ars_additions,1.21.1-21.3.0,item/golden_charm,illustrated,
+ars_additions,1.21.1-21.3.0,item/golden_lantern,illustrated,
+ars_additions,1.21.1-21.3.0,item/golden_magelight_lantern,illustrated,
+ars_additions,1.21.1-21.3.0,item/handy_haversack,illustrated,
+ars_additions,1.21.1-21.3.0,item/handy_haversack_filled,illustrated,
+ars_additions,1.21.1-21.3.0,item/imbued_spell_parchment,illustrated,
+ars_additions,1.21.1-21.3.0,item/lost_codex_entry,illustrated,
+ars_additions,1.21.1-21.3.0,item/magelight_lantern,illustrated,
+ars_additions,1.21.1-21.3.0,item/memory_crystal,review,Check aspect and frame timing
+ars_additions,1.21.1-21.3.0,item/nexus_warp_scroll,review,Check aspect and frame timing
+ars_additions,1.21.1-21.3.0,item/night_vision_charm,review,Check aspect and frame timing
+ars_additions,1.21.1-21.3.0,item/polished_sourcestone_chain,illustrated,
+ars_additions,1.21.1-21.3.0,item/polished_sourcestone_door,illustrated,
+ars_additions,1.21.1-21.3.0,item/polished_sourcestone_lantern,illustrated,
+ars_additions,1.21.1-21.3.0,item/polished_sourcestone_magelight_lantern,illustrated,
+ars_additions,1.21.1-21.3.0,item/powdered_snow_walk_charm,review,Check aspect and frame timing
+ars_additions,1.21.1-21.3.0,item/ritual_chunk_loading,review,Check aspect and frame timing
+ars_additions,1.21.1-21.3.0,item/ritual_locate_structure,illustrated,
+ars_additions,1.21.1-21.3.0,item/sonic_boom_protection_charm,review,Check aspect and frame timing
+ars_additions,1.21.1-21.3.0,item/soul_magelight_lantern,illustrated,
+ars_additions,1.21.1-21.3.0,item/sourcestone_chain,illustrated,
+ars_additions,1.21.1-21.3.0,item/sourcestone_door,illustrated,
+ars_additions,1.21.1-21.3.0,item/sourcestone_lantern,illustrated,
+ars_additions,1.21.1-21.3.0,item/sourcestone_magelight_lantern,illustrated,
+ars_additions,1.21.1-21.3.0,item/stabilized_warp_index,illustrated,
+ars_additions,1.21.1-21.3.0,item/thread_reach,illustrated,
+ars_additions,1.21.1-21.3.0,item/undying_charm,illustrated,
+ars_additions,1.21.1-21.3.0,item/unstable_reliquary,illustrated,
+ars_additions,1.21.1-21.3.0,item/void_protection_charm,review,Check aspect and frame timing
+ars_additions,1.21.1-21.3.0,item/warp_index,illustrated,
+ars_additions,1.21.1-21.3.0,item/water_breathing_charm,review,Check aspect and frame timing
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_00,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_01,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_02,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_03,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_04,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_05,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_06,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_07,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_08,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_09,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_10,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_11,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_12,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_13,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_14,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_15,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_16,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_17,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_18,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_19,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_20,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_21,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_22,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_23,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_24,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_25,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_26,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_27,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_28,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_29,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_30,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_31,illustrated,
+ars_additions,1.21.1-21.3.0,item/wayfinder/wayfinder_blank,illustrated,
+ars_additions,1.21.1-21.3.0,item/wither_protection_charm,illustrated,
+ars_additions,1.21.1-21.3.0,item/xp_jar,review,Check aspect and frame timing
+ars_additions,1.21.1-21.3.0,mob_effect/marked,illustrated,
+ars_additions,1.21.1-21.3.0,painting/snoozebuncle,review,Needs dedicated drawing or model verification
+ars_arsenal,unknown,item/air_hat,illustrated,
+ars_arsenal,unknown,item/earth_hat,illustrated,
+ars_arsenal,unknown,item/fire_hat,illustrated,
+ars_arsenal,unknown,item/sigil_of_aethermancy,illustrated,
+ars_arsenal,unknown,item/sigil_of_aquamancy,illustrated,
+ars_arsenal,unknown,item/sigil_of_geomancy,illustrated,
+ars_arsenal,unknown,item/sigil_of_pyromancy,illustrated,
+ars_arsenal,unknown,item/water_hat,illustrated,
+ars_arsenal,unknown,models/armor/air_layer_1,review,Needs dedicated drawing or model verification
+ars_arsenal,unknown,models/armor/air_layer_2,review,Needs dedicated drawing or model verification
+ars_arsenal,unknown,models/armor/earth_layer_1,review,Needs dedicated drawing or model verification
+ars_arsenal,unknown,models/armor/earth_layer_2,review,Needs dedicated drawing or model verification
+ars_arsenal,unknown,models/armor/fire_layer_1,review,Needs dedicated drawing or model verification
+ars_arsenal,unknown,models/armor/fire_layer_2,review,Needs dedicated drawing or model verification
+ars_arsenal,unknown,models/armor/sourcesteel_layer_1,review,Needs dedicated drawing or model verification
+ars_arsenal,unknown,models/armor/sourcesteel_layer_2,review,Needs dedicated drawing or model verification
+ars_arsenal,unknown,models/armor/water_layer_1,review,Needs dedicated drawing or model verification
+ars_arsenal,unknown,models/armor/water_layer_2,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/heavy_armor_cinder,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/heavy_armor_elemental,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/heavy_armor_lava,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/heavy_armor_mire,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/heavy_armor_silt,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/heavy_armor_tempest,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/heavy_armor_vapor,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/light_armor_cinder,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/light_armor_elemental,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/light_armor_lava,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/light_armor_mire,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/light_armor_silt,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/light_armor_tempest,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/light_armor_vapor,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/medium_armor_allthemodium,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/medium_armor_anima,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/medium_armor_cinder,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/medium_armor_elemental,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/medium_armor_elemental_bckp,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/medium_armor_lava,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/medium_armor_mire,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/medium_armor_silt,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/medium_armor_tempest,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/medium_armor_unobtanium,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/medium_armor_vapor,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,armor/medium_armor_vibranium,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,entity/cavebuncle,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,entity/cloudbuncle,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,entity/faebuncle,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,entity/frostbuncle,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,entity/pyrobuncle,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,entity/sandbuncle,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,entity/sculkbuncle,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,entity/starbuncle_lyrellion,review,Needs dedicated drawing or model verification
+ars_elemancy,1.18.3,item/cinder_bangle,illustrated,
+ars_elemancy,1.18.3,item/cinder_boots,illustrated,
+ars_elemancy,1.18.3,item/cinder_boots_heavy,illustrated,
+ars_elemancy,1.18.3,item/cinder_chestplate,illustrated,
+ars_elemancy,1.18.3,item/cinder_essence,illustrated,
+ars_elemancy,1.18.3,item/cinder_focus,illustrated,
+ars_elemancy,1.18.3,item/cinder_hat,illustrated,
+ars_elemancy,1.18.3,item/cinder_helmet,illustrated,
+ars_elemancy,1.18.3,item/cinder_hood,illustrated,
+ars_elemancy,1.18.3,item/cinder_leggings,illustrated,
+ars_elemancy,1.18.3,item/cinder_leggings_heavy,illustrated,
+ars_elemancy,1.18.3,item/cinder_pants,illustrated,
+ars_elemancy,1.18.3,item/cinder_robes,illustrated,
+ars_elemancy,1.18.3,item/cinder_shoes,illustrated,
+ars_elemancy,1.18.3,item/cinder_tunic,illustrated,
+ars_elemancy,1.18.3,item/elemancer_bangle,illustrated,
+ars_elemancy,1.18.3,item/elemancer_boots,illustrated,
+ars_elemancy,1.18.3,item/elemancer_boots_heavy,illustrated,
+ars_elemancy,1.18.3,item/elemancer_chestplate,illustrated,
+ars_elemancy,1.18.3,item/elemancer_essence,illustrated,
+ars_elemancy,1.18.3,item/elemancer_focus,illustrated,
+ars_elemancy,1.18.3,item/elemancer_hat,illustrated,
+ars_elemancy,1.18.3,item/elemancer_helmet,illustrated,
+ars_elemancy,1.18.3,item/elemancer_hood,illustrated,
+ars_elemancy,1.18.3,item/elemancer_leggings,illustrated,
+ars_elemancy,1.18.3,item/elemancer_leggings_heavy,illustrated,
+ars_elemancy,1.18.3,item/elemancer_pants,illustrated,
+ars_elemancy,1.18.3,item/elemancer_robes,illustrated,
+ars_elemancy,1.18.3,item/elemancer_shoes,illustrated,
+ars_elemancy,1.18.3,item/elemancer_tunic,illustrated,
+ars_elemancy,1.18.3,item/heavy_armor_vapor,illustrated,
+ars_elemancy,1.18.3,item/lava_bangle,illustrated,
+ars_elemancy,1.18.3,item/lava_boots,illustrated,
+ars_elemancy,1.18.3,item/lava_boots_heavy,illustrated,
+ars_elemancy,1.18.3,item/lava_chestplate,illustrated,
+ars_elemancy,1.18.3,item/lava_essence,illustrated,
+ars_elemancy,1.18.3,item/lava_focus,illustrated,
+ars_elemancy,1.18.3,item/lava_hat,illustrated,
+ars_elemancy,1.18.3,item/lava_helmet,illustrated,
+ars_elemancy,1.18.3,item/lava_hood,illustrated,
+ars_elemancy,1.18.3,item/lava_leggings,illustrated,
+ars_elemancy,1.18.3,item/lava_leggings_heavy,illustrated,
+ars_elemancy,1.18.3,item/lava_pants,illustrated,
+ars_elemancy,1.18.3,item/lava_robes,illustrated,
+ars_elemancy,1.18.3,item/lava_shoes,illustrated,
+ars_elemancy,1.18.3,item/lava_tunic,illustrated,
+ars_elemancy,1.18.3,item/light_armor_vapor,illustrated,
+ars_elemancy,1.18.3,item/mire_bangle,illustrated,
+ars_elemancy,1.18.3,item/mire_boots,illustrated,
+ars_elemancy,1.18.3,item/mire_boots_heavy,illustrated,
+ars_elemancy,1.18.3,item/mire_chestplate,illustrated,
+ars_elemancy,1.18.3,item/mire_essence,illustrated,
+ars_elemancy,1.18.3,item/mire_focus,illustrated,
+ars_elemancy,1.18.3,item/mire_hat,illustrated,
+ars_elemancy,1.18.3,item/mire_helmet,illustrated,
+ars_elemancy,1.18.3,item/mire_hood,illustrated,
+ars_elemancy,1.18.3,item/mire_leggings,illustrated,
+ars_elemancy,1.18.3,item/mire_leggings_heavy,illustrated,
+ars_elemancy,1.18.3,item/mire_pants,illustrated,
+ars_elemancy,1.18.3,item/mire_robes,illustrated,
+ars_elemancy,1.18.3,item/mire_shoes,illustrated,
+ars_elemancy,1.18.3,item/mire_tunic,illustrated,
+ars_elemancy,1.18.3,item/ritual_aquatic_summon,illustrated,
+ars_elemancy,1.18.3,item/silt_bangle,illustrated,
+ars_elemancy,1.18.3,item/silt_boots,illustrated,
+ars_elemancy,1.18.3,item/silt_boots_heavy,illustrated,
+ars_elemancy,1.18.3,item/silt_chestplate,illustrated,
+ars_elemancy,1.18.3,item/silt_essence,illustrated,
+ars_elemancy,1.18.3,item/silt_focus,illustrated,
+ars_elemancy,1.18.3,item/silt_hat,illustrated,
+ars_elemancy,1.18.3,item/silt_helmet,illustrated,
+ars_elemancy,1.18.3,item/silt_hood,illustrated,
+ars_elemancy,1.18.3,item/silt_leggings,illustrated,
+ars_elemancy,1.18.3,item/silt_leggings_heavy,illustrated,
+ars_elemancy,1.18.3,item/silt_pants,illustrated,
+ars_elemancy,1.18.3,item/silt_robes,illustrated,
+ars_elemancy,1.18.3,item/silt_shoes,illustrated,
+ars_elemancy,1.18.3,item/silt_tunic,illustrated,
+ars_elemancy,1.18.3,item/tempest_bangle,illustrated,
+ars_elemancy,1.18.3,item/tempest_boots,illustrated,
+ars_elemancy,1.18.3,item/tempest_boots_heavy,illustrated,
+ars_elemancy,1.18.3,item/tempest_chestplate,illustrated,
+ars_elemancy,1.18.3,item/tempest_essence,illustrated,
+ars_elemancy,1.18.3,item/tempest_focus,illustrated,
+ars_elemancy,1.18.3,item/tempest_hat,illustrated,
+ars_elemancy,1.18.3,item/tempest_helmet,illustrated,
+ars_elemancy,1.18.3,item/tempest_hood,illustrated,
+ars_elemancy,1.18.3,item/tempest_leggings,illustrated,
+ars_elemancy,1.18.3,item/tempest_leggings_heavy,illustrated,
+ars_elemancy,1.18.3,item/tempest_pants,illustrated,
+ars_elemancy,1.18.3,item/tempest_robes,illustrated,
+ars_elemancy,1.18.3,item/tempest_shoes,illustrated,
+ars_elemancy,1.18.3,item/tempest_tunic,illustrated,
+ars_elemancy,1.18.3,item/vapor_bangle,illustrated,
+ars_elemancy,1.18.3,item/vapor_boots,illustrated,
+ars_elemancy,1.18.3,item/vapor_boots_heavy,illustrated,
+ars_elemancy,1.18.3,item/vapor_chestplate,illustrated,
+ars_elemancy,1.18.3,item/vapor_essence,illustrated,
+ars_elemancy,1.18.3,item/vapor_focus,illustrated,
+ars_elemancy,1.18.3,item/vapor_hat,illustrated,
+ars_elemancy,1.18.3,item/vapor_helmet,illustrated,
+ars_elemancy,1.18.3,item/vapor_hood,illustrated,
+ars_elemancy,1.18.3,item/vapor_leggings,illustrated,
+ars_elemancy,1.18.3,item/vapor_leggings_heavy,illustrated,
+ars_elemancy,1.18.3,item/vapor_pants,illustrated,
+ars_elemancy,1.18.3,item/vapor_robes,illustrated,
+ars_elemancy,1.18.3,item/vapor_shoes,illustrated,
+ars_elemancy,1.18.3,item/vapor_tunic,illustrated,
+ars_elemental,0.7.10.4,armor/heavy_armor_air,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,armor/heavy_armor_earth,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,armor/heavy_armor_fire,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,armor/heavy_armor_red,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,armor/heavy_armor_water,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,armor/light_armor_air,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,armor/light_armor_earth,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,armor/light_armor_fire,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,armor/light_armor_water,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,armor/medium_armor_air,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,armor/medium_armor_earth,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,armor/medium_armor_fire,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,armor/medium_armor_water,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,block/acc_prism,illustrated,
+ars_elemental,0.7.10.4,block/air_relay,illustrated,
+ars_elemental,0.7.10.4,block/air_upstream,illustrated,
+ars_elemental,0.7.10.4,block/air_upstream_top,review,Check aspect and frame timing
+ars_elemental,0.7.10.4,block/arc_prism,illustrated,
+ars_elemental,0.7.10.4,block/archfruit/flashing_archfruit_pod_0,illustrated,
+ars_elemental,0.7.10.4,block/archfruit/flashing_archfruit_pod_1,illustrated,
+ars_elemental,0.7.10.4,block/archfruit/flashing_archfruit_pod_2,illustrated,
+ars_elemental,0.7.10.4,block/archwood_log_top,illustrated,
+ars_elemental,0.7.10.4,block/chaining_prism,illustrated,
+ars_elemental,0.7.10.4,block/dec_prism,illustrated,
+ars_elemental,0.7.10.4,block/earth_relay,illustrated,
+ars_elemental,0.7.10.4,block/everfull_urn,illustrated,
+ars_elemental,0.7.10.4,block/everfull_urn_0,review,Check aspect and frame timing
+ars_elemental,0.7.10.4,block/fire_relay,illustrated,
+ars_elemental,0.7.10.4,block/homing_prism,illustrated,
+ars_elemental,0.7.10.4,block/magma_upstream,illustrated,
+ars_elemental,0.7.10.4,block/magma_upstream_e,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,block/magma_upstream_top,review,Check aspect and frame timing
+ars_elemental,0.7.10.4,block/magma_upstream_top_e,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,block/mermaid_rock,illustrated,
+ars_elemental,0.7.10.4,block/pierce_prism,illustrated,
+ars_elemental,0.7.10.4,block/rainbow_prism,illustrated,
+ars_elemental,0.7.10.4,block/siren_shrine,illustrated,
+ars_elemental,0.7.10.4,block/source_vines,illustrated,
+ars_elemental,0.7.10.4,block/source_vines_lit,illustrated,
+ars_elemental,0.7.10.4,block/source_vines_lit_e,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,block/source_vines_lit_s,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,block/source_vines_plant,illustrated,
+ars_elemental,0.7.10.4,block/source_vines_plant_lit,illustrated,
+ars_elemental,0.7.10.4,block/source_vines_plant_lit_e,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,block/source_vines_plant_lit_s,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,block/sparkflower,illustrated,
+ars_elemental,0.7.10.4,block/sparkflower_e,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,block/spell_mirror,illustrated,
+ars_elemental,0.7.10.4,block/spell_prism_base,illustrated,
+ars_elemental,0.7.10.4,block/stripped_archwood_log_top,illustrated,
+ars_elemental,0.7.10.4,block/stripped_yellow_archwood_log,illustrated,
+ars_elemental,0.7.10.4,block/stripped_yellow_archwood_log_1,illustrated,
+ars_elemental,0.7.10.4,block/stripped_yellow_archwood_log_2,illustrated,
+ars_elemental,0.7.10.4,block/stripped_yellow_archwood_log_3,illustrated,
+ars_elemental,0.7.10.4,block/water_relay,illustrated,
+ars_elemental,0.7.10.4,block/water_upstream,review,Check aspect and frame timing
+ars_elemental,0.7.10.4,block/water_upstream_top,review,Check aspect and frame timing
+ars_elemental,0.7.10.4,block/yellow_archwood_leaves,illustrated,
+ars_elemental,0.7.10.4,block/yellow_archwood_leaves_1,illustrated,
+ars_elemental,0.7.10.4,block/yellow_archwood_leaves_2,illustrated,
+ars_elemental,0.7.10.4,block/yellow_archwood_log,review,Check aspect and frame timing
+ars_elemental,0.7.10.4,block/yellow_archwood_log_1,review,Check aspect and frame timing
+ars_elemental,0.7.10.4,block/yellow_archwood_log_2,review,Check aspect and frame timing
+ars_elemental,0.7.10.4,block/yellow_archwood_log_3,review,Check aspect and frame timing
+ars_elemental,0.7.10.4,block/yellow_archwood_log_top,illustrated,
+ars_elemental,0.7.10.4,block/yellow_archwood_sapling,illustrated,
+ars_elemental,0.7.10.4,entity/air_mage,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/bee,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/bee_angry,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/bluejay,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/direwolf,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/earth_mage,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/fire_golem,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/fire_mage,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/firenando_inactive,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/firenando_magma,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/firenando_soul,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/flapjack,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/flashjack,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/ice_spike,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/mermaid,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/mermaid_brain,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/mermaid_bubble,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/mermaid_fire,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/mermaid_horn,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/mermaid_kelp,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/mermaid_tube,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/necro_mage,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/old_vhex,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/slime/slime,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/slime/slime_air,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/slime/slime_earth,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/slime/slime_fire,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/slime/slime_manipulation,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/slime/slime_mk,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/slime/slime_water,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/spike,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/vhex,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,entity/water_mage,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,gui/curio_bag,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,gui/curio_bag_2,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,item/_glyph_template_augment,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,item/_glyph_template_component,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,item/_glyph_template_form,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,item/air_bangle,illustrated,
+ars_elemental,0.7.10.4,item/air_boots,illustrated,
+ars_elemental,0.7.10.4,item/air_boots_heavy,illustrated,
+ars_elemental,0.7.10.4,item/air_caster_tome,illustrated,
+ars_elemental,0.7.10.4,item/air_chestplate,illustrated,
+ars_elemental,0.7.10.4,item/air_focus,illustrated,
+ars_elemental,0.7.10.4,item/air_focus_3d,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,item/air_hat,illustrated,
+ars_elemental,0.7.10.4,item/air_helmet,illustrated,
+ars_elemental,0.7.10.4,item/air_hood,illustrated,
+ars_elemental,0.7.10.4,item/air_leggings,illustrated,
+ars_elemental,0.7.10.4,item/air_leggings_heavy,illustrated,
+ars_elemental,0.7.10.4,item/air_pants,illustrated,
+ars_elemental,0.7.10.4,item/air_robes,illustrated,
+ars_elemental,0.7.10.4,item/air_shoes,illustrated,
+ars_elemental,0.7.10.4,item/air_tunic,illustrated,
+ars_elemental,0.7.10.4,item/anima_bangle,illustrated,
+ars_elemental,0.7.10.4,item/anima_caster_tome,illustrated,
+ars_elemental,0.7.10.4,item/aqua_boots,illustrated,
+ars_elemental,0.7.10.4,item/aqua_boots_heavy,illustrated,
+ars_elemental,0.7.10.4,item/aqua_chestplate,illustrated,
+ars_elemental,0.7.10.4,item/aqua_hat,illustrated,
+ars_elemental,0.7.10.4,item/aqua_helmet,illustrated,
+ars_elemental,0.7.10.4,item/aqua_hood,illustrated,
+ars_elemental,0.7.10.4,item/aqua_leggings,illustrated,
+ars_elemental,0.7.10.4,item/aqua_leggings_heavy,illustrated,
+ars_elemental,0.7.10.4,item/aqua_pants,illustrated,
+ars_elemental,0.7.10.4,item/aqua_robes,illustrated,
+ars_elemental,0.7.10.4,item/aqua_shoes,illustrated,
+ars_elemental,0.7.10.4,item/aqua_tunic,illustrated,
+ars_elemental,0.7.10.4,item/base_bangle,illustrated,
+ars_elemental,0.7.10.4,item/blank_thread,illustrated,
+ars_elemental,0.7.10.4,item/caster_bag,illustrated,
+ars_elemental,0.7.10.4,item/caster_bag_trim,illustrated,
+ars_elemental,0.7.10.4,item/curio_bag,illustrated,
+ars_elemental,0.7.10.4,item/debug,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,item/earth_bangle,illustrated,
+ars_elemental,0.7.10.4,item/earth_boots,illustrated,
+ars_elemental,0.7.10.4,item/earth_boots_heavy,illustrated,
+ars_elemental,0.7.10.4,item/earth_caster_tome,illustrated,
+ars_elemental,0.7.10.4,item/earth_chestplate,illustrated,
+ars_elemental,0.7.10.4,item/earth_focus,illustrated,
+ars_elemental,0.7.10.4,item/earth_hat,illustrated,
+ars_elemental,0.7.10.4,item/earth_helmet,illustrated,
+ars_elemental,0.7.10.4,item/earth_hood,illustrated,
+ars_elemental,0.7.10.4,item/earth_leggings,illustrated,
+ars_elemental,0.7.10.4,item/earth_leggings_heavy,illustrated,
+ars_elemental,0.7.10.4,item/earth_pants,illustrated,
+ars_elemental,0.7.10.4,item/earth_robes,illustrated,
+ars_elemental,0.7.10.4,item/earth_shoes,illustrated,
+ars_elemental,0.7.10.4,item/earth_tunic,illustrated,
+ars_elemental,0.7.10.4,item/enchanted_book/mirror_shield,illustrated,
+ars_elemental,0.7.10.4,item/enchanted_book/soulbound,illustrated,
+ars_elemental,0.7.10.4,item/fire_bangle,illustrated,
+ars_elemental,0.7.10.4,item/fire_boots,illustrated,
+ars_elemental,0.7.10.4,item/fire_boots_heavy,illustrated,
+ars_elemental,0.7.10.4,item/fire_caster_tome,illustrated,
+ars_elemental,0.7.10.4,item/fire_chestplate,illustrated,
+ars_elemental,0.7.10.4,item/fire_focus,illustrated,
+ars_elemental,0.7.10.4,item/fire_hat,illustrated,
+ars_elemental,0.7.10.4,item/fire_helmet,illustrated,
+ars_elemental,0.7.10.4,item/fire_hood,illustrated,
+ars_elemental,0.7.10.4,item/fire_leggings,illustrated,
+ars_elemental,0.7.10.4,item/fire_leggings_heavy,illustrated,
+ars_elemental,0.7.10.4,item/fire_pants,illustrated,
+ars_elemental,0.7.10.4,item/fire_robes,illustrated,
+ars_elemental,0.7.10.4,item/fire_shoes,illustrated,
+ars_elemental,0.7.10.4,item/fire_tunic,illustrated,
+ars_elemental,0.7.10.4,item/firenando_charm,illustrated,
+ars_elemental,0.7.10.4,item/flashjack_charm,illustrated,
+ars_elemental,0.7.10.4,item/flashjack_shards,review,Check aspect and frame timing
+ars_elemental,0.7.10.4,item/flashpine_pod,illustrated,
+ars_elemental,0.7.10.4,item/lesser_air_focus,illustrated,
+ars_elemental,0.7.10.4,item/lesser_earth_focus,illustrated,
+ars_elemental,0.7.10.4,item/lesser_fire_focus,illustrated,
+ars_elemental,0.7.10.4,item/lesser_water_focus,illustrated,
+ars_elemental,0.7.10.4,item/manipulation_caster_tome,illustrated,
+ars_elemental,0.7.10.4,item/mark_of_mastery,illustrated,
+ars_elemental,0.7.10.4,item/necrotic_focus,illustrated,
+ars_elemental,0.7.10.4,item/siren_charm,illustrated,
+ars_elemental,0.7.10.4,item/siren_shards,review,Check aspect and frame timing
+ars_elemental,0.7.10.4,item/spell_horn,illustrated,
+ars_elemental,0.7.10.4,item/summon_bangle,illustrated,
+ars_elemental,0.7.10.4,item/thread_shock,illustrated,
+ars_elemental,0.7.10.4,item/thread_spore,illustrated,
+ars_elemental,0.7.10.4,item/thread_summon,illustrated,
+ars_elemental,0.7.10.4,item/water_bangle,illustrated,
+ars_elemental,0.7.10.4,item/water_caster_tome,illustrated,
+ars_elemental,0.7.10.4,item/water_focus,illustrated,
+ars_elemental,0.7.10.4,mob_effect/enderference,illustrated,
+ars_elemental,0.7.10.4,mob_effect/enthralled,illustrated,
+ars_elemental,0.7.10.4,mob_effect/frozen,illustrated,
+ars_elemental,0.7.10.4,mob_effect/hellfire,illustrated,
+ars_elemental,0.7.10.4,mob_effect/hymn_of_order,illustrated,
+ars_elemental,0.7.10.4,mob_effect/life_link,illustrated,
+ars_elemental,0.7.10.4,mob_effect/mana_shield,illustrated,
+ars_elemental,0.7.10.4,mob_effect/mist,illustrated,
+ars_elemental,0.7.10.4,mob_effect/repel,illustrated,
+ars_elemental,0.7.10.4,mob_effect/rust,illustrated,
+ars_elemental,0.7.10.4,mob_effect/slip_feet,illustrated,
+ars_elemental,0.7.10.4,mob_effect/static_charged,illustrated,
+ars_elemental,0.7.10.4,mob_effect/venom,illustrated,
+ars_elemental,0.7.10.4,mob_effect/watery_grave,illustrated,
+ars_elemental,0.7.10.4,particle/shockwave_0,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/shockwave_1,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/shockwave_10,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/shockwave_2,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/shockwave_3,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/shockwave_4,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/shockwave_5,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/shockwave_6,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/shockwave_7,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/shockwave_8,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/shockwave_9,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/spark_0,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/spark_1,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/spark_2,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/spark_3,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/spark_4,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/spark_5,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/spark_6,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/venom_0,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/venom_1,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/venom_2,review,Needs dedicated drawing or model verification
+ars_elemental,0.7.10.4,particle/venom_3,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,block/advanced_prism,illustrated,
+ars_nouveau,5.13.3,block/air_turret,illustrated,
+ars_nouveau,5.13.3,block/alteration_apparatus,illustrated,
+ars_nouveau,5.13.3,block/earth_turret,illustrated,
+ars_nouveau,5.13.3,block/empty,native,Intentionally empty
+ars_nouveau,5.13.3,block/fire_turret,illustrated,
+ars_nouveau,5.13.3,block/fluid_jar,illustrated,
+ars_nouveau,5.13.3,block/fluid_sourcelink,illustrated,
+ars_nouveau,5.13.3,block/greater_rune_unpowered,illustrated,
+ars_nouveau,5.13.3,block/log_oak_top,illustrated,
+ars_nouveau,5.13.3,block/mana16,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,block/mana64,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,block/mana_relay,illustrated,
+ars_nouveau,5.13.3,block/mana_splitter,illustrated,
+ars_nouveau,5.13.3,block/manipulation_turret,illustrated,
+ars_nouveau,5.13.3,block/planarium,illustrated,
+ars_nouveau,5.13.3,block/runes/rune_necromancy,illustrated,
+ars_nouveau,5.13.3,block/source_condenser,illustrated,
+ars_nouveau,5.13.3,block/starbuncle_plush,illustrated,
+ars_nouveau,5.13.3,block/transmutation_turret,illustrated,
+ars_nouveau,5.13.3,block/water_turret,illustrated,
+ars_nouveau,5.13.3,entity/bubble_pop1,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/bubble_pop2,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/carbuncle_shades,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/cube,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/flashing_weald_waddler,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/flashing_weald_walker,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/nook,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/particle_mote,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/sir_squirrely,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/spike,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/star_balloon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/starbuncle_goo,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/starbuncle_jarva,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/starbuncle_mask,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/starbuncle_racoon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/xacris,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/zieg,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,entity/zombie_villager/profession/shady_wizard,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/bookwyrm_storage_tabs,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/clear_paper,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/collapse,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/collapsed_marker,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/black_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/blue_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/brown_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/cyan_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/default_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/gray_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/green_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/light_blue_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/lime_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/magenta_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/orange_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/pink_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/purple_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/rainbow_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/red_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/white_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_icons/yellow_color_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_wheel,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/color_wheel_bookmark,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/doc_info,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/doc_search_bar,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/doc_spellcrafting_icon_augment,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/doc_spellcrafting_icon_effect,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/doc_spellcrafting_icon_filter,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/doc_spellcrafting_icon_form,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/doc_spellstyle_preview_color,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/doc_spellstyle_rainbow,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_button_settings_off,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_button_settings_on,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_chapter_header,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_detail_arrow_down,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_detail_arrow_left,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_icon_anima,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_icon_help,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_icon_not_applicable,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_icon_settings_dynamiclights,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_icon_settings_lily,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_icon_settings_nook,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_icon_settings_radialmenu,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_icon_shapeless_recipe,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_spellcrafting_icon_contingency,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_spellcrafting_icon_subform,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_spellstyle_button_down,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_spellstyle_button_down_hover,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_spellstyle_button_test,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_spellstyle_button_up,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/doc_spellstyle_button_up_hover,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/favorite_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/documentation/favorite_icon_hover,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/entries/arcanist_thread_diagram,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/entries/battlemage_diagram,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/entries/item_frame_enchanting_apparatus,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/entries/item_frame_imbuement_chamber,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/entries/sorcerer_diagram,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/expand,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/expanded_marker,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/manabar_gui_grayscale,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/schools/necromancy_tooltip,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/settings_summon_nook,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/settings_unsummon_nook,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/slider_gilding,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/sort_tabs,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/sound_bar,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/sound_bar_knob,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/sound_slider_gilding,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/sounds_tab,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/starbuncle_plush,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/storage_tab2,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/storage_tab2_selected,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/summon_circle_bookmark,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/test_icon,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,gui/worn_book_bookmark,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,item/_glyph_template_component,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,item/aerial,illustrated,
+ars_nouveau,5.13.3,item/aquatic_f,illustrated,
+ars_nouveau,5.13.3,item/arc_projectile,illustrated,
+ars_nouveau,5.13.3,item/blank_book_thread,illustrated,
+ars_nouveau,5.13.3,item/bubble_shield,illustrated,
+ars_nouveau,5.13.3,item/carian_phalanx,illustrated,
+ars_nouveau,5.13.3,item/cauterize,illustrated,
+ars_nouveau,5.13.3,item/cavitate,review,Check aspect and frame timing
+ars_nouveau,5.13.3,item/chaining,illustrated,
+ars_nouveau,5.13.3,item/charm,illustrated,
+ars_nouveau,5.13.3,item/conflagrate,illustrated,
+ars_nouveau,5.13.3,item/conjure_terrain,review,Check aspect and frame timing
+ars_nouveau,5.13.3,item/contingency,illustrated,
+ars_nouveau,5.13.3,item/contingency_blink,illustrated,
+ars_nouveau,5.13.3,item/contingency_death,illustrated,
+ars_nouveau,5.13.3,item/contingency_fall,illustrated,
+ars_nouveau,5.13.3,item/contingency_fire,illustrated,
+ars_nouveau,5.13.3,item/contingency_heal,illustrated,
+ars_nouveau,5.13.3,item/contingency_health,illustrated,
+ars_nouveau,5.13.3,item/contingency_time,illustrated,
+ars_nouveau,5.13.3,item/discharge,illustrated,
+ars_nouveau,5.13.3,item/effect,illustrated,
+ars_nouveau,5.13.3,item/end_fiber,illustrated,
+ars_nouveau,5.13.3,item/envenom,illustrated,
+ars_nouveau,5.13.3,item/familiar_firenando,illustrated,
+ars_nouveau,5.13.3,item/familiar_flashjack,illustrated,
+ars_nouveau,5.13.3,item/familiar_siren,illustrated,
+ars_nouveau,5.13.3,item/feed,illustrated,
+ars_nouveau,5.13.3,item/fiery,illustrated,
+ars_nouveau,5.13.3,item/filter,illustrated,
+ars_nouveau,5.13.3,item/filter_allow,illustrated,
+ars_nouveau,5.13.3,item/filter_animal,illustrated,
+ars_nouveau,5.13.3,item/filter_base,illustrated,
+ars_nouveau,5.13.3,item/filter_block,illustrated,
+ars_nouveau,5.13.3,item/filter_deny,illustrated,
+ars_nouveau,5.13.3,item/filter_entity,illustrated,
+ars_nouveau,5.13.3,item/filter_is_baby,illustrated,
+ars_nouveau,5.13.3,item/filter_item,illustrated,
+ars_nouveau,5.13.3,item/filter_light,illustrated,
+ars_nouveau,5.13.3,item/filter_living,illustrated,
+ars_nouveau,5.13.3,item/filter_monster,illustrated,
+ars_nouveau,5.13.3,item/filter_player,illustrated,
+ars_nouveau,5.13.3,item/flatten,review,Check aspect and frame timing
+ars_nouveau,5.13.3,item/form,illustrated,
+ars_nouveau,5.13.3,item/geyser,review,Check aspect and frame timing
+ars_nouveau,5.13.3,item/homing_projectile,illustrated,
+ars_nouveau,5.13.3,item/insect,illustrated,
+ars_nouveau,5.13.3,item/lay_on_hands,illustrated,
+ars_nouveau,5.13.3,item/life_link,illustrated,
+ars_nouveau,5.13.3,item/missile,illustrated,
+ars_nouveau,5.13.3,item/mist,illustrated,
+ars_nouveau,5.13.3,item/nullify,illustrated,
+ars_nouveau,5.13.3,item/overhead,illustrated,
+ars_nouveau,5.13.3,item/oxidize,review,Check aspect and frame timing
+ars_nouveau,5.13.3,item/phantom_grasp,illustrated,
+ars_nouveau,5.13.3,item/pickup_fluid,illustrated,
+ars_nouveau,5.13.3,item/place_fluid,illustrated,
+ars_nouveau,5.13.3,item/plow,illustrated,
+ars_nouveau,5.13.3,item/poison_spores,illustrated,
+ars_nouveau,5.13.3,item/propagator_arc,illustrated,
+ars_nouveau,5.13.3,item/propagator_base,illustrated,
+ars_nouveau,5.13.3,item/propagator_homing,illustrated,
+ars_nouveau,5.13.3,item/rage,illustrated,
+ars_nouveau,5.13.3,item/ray,illustrated,
+ars_nouveau,5.13.3,item/resize,review,Check aspect and frame timing
+ars_nouveau,5.13.3,item/reverse_direction,illustrated,
+ars_nouveau,5.13.3,item/ride,illustrated,
+ars_nouveau,5.13.3,item/ritual_archwood_forest,illustrated,
+ars_nouveau,5.13.3,item/ritual_archwood_island,illustrated,
+ars_nouveau,5.13.3,item/ritual_attraction,illustrated,
+ars_nouveau,5.13.3,item/ritual_detection,illustrated,
+ars_nouveau,5.13.3,item/ritual_flashing_base,illustrated,
+ars_nouveau,5.13.3,item/ritual_pollination,illustrated,
+ars_nouveau,5.13.3,item/ritual_repulsion,illustrated,
+ars_nouveau,5.13.3,item/ritual_squirrels,illustrated,
+ars_nouveau,5.13.3,item/ritual_tesla,illustrated,
+ars_nouveau,5.13.3,item/sbn/black_frame,illustrated,
+ars_nouveau,5.13.3,item/sbn/spellbook_black,illustrated,
+ars_nouveau,5.13.3,item/sbn/spellbook_blue,illustrated,
+ars_nouveau,5.13.3,item/sbn/spellbook_brown,illustrated,
+ars_nouveau,5.13.3,item/sbn/spellbook_cyan,illustrated,
+ars_nouveau,5.13.3,item/sbn/spellbook_gray,illustrated,
+ars_nouveau,5.13.3,item/sbn/spellbook_green,illustrated,
+ars_nouveau,5.13.3,item/sbn/spellbook_light_blue,illustrated,
+ars_nouveau,5.13.3,item/sbn/spellbook_light_gray,illustrated,
+ars_nouveau,5.13.3,item/sbn/spellbook_lime,illustrated,
+ars_nouveau,5.13.3,item/sbn/spellbook_magenta,illustrated,
+ars_nouveau,5.13.3,item/sbn/spellbook_orange,illustrated,
+ars_nouveau,5.13.3,item/sbn/spellbook_pink,illustrated,
+ars_nouveau,5.13.3,item/sbn/spellbook_purple,illustrated,
+ars_nouveau,5.13.3,item/sbn/spellbook_red,illustrated,
+ars_nouveau,5.13.3,item/sbn/spellbook_white,illustrated,
+ars_nouveau,5.13.3,item/sbn/spellbook_yellow,illustrated,
+ars_nouveau,5.13.3,item/scroll_runes,illustrated,
+ars_nouveau,5.13.3,item/shuffle,illustrated,
+ars_nouveau,5.13.3,item/slip_feet,illustrated,
+ars_nouveau,5.13.3,item/source_bucket,illustrated,
+ars_nouveau,5.13.3,item/spark,illustrated,
+ars_nouveau,5.13.3,item/spike,review,Check aspect and frame timing
+ars_nouveau,5.13.3,item/summon,illustrated,
+ars_nouveau,5.13.3,item/summon_bee,illustrated,
+ars_nouveau,5.13.3,item/summon_slime,illustrated,
+ars_nouveau,5.13.3,item/teleport,illustrated,
+ars_nouveau,5.13.3,item/thread_air_focus,illustrated,
+ars_nouveau,5.13.3,item/thread_cheap_damage,illustrated,
+ars_nouveau,5.13.3,item/thread_earth_focus,illustrated,
+ars_nouveau,5.13.3,item/thread_fire_focus,illustrated,
+ars_nouveau,5.13.3,item/thread_knockback,illustrated,
+ars_nouveau,5.13.3,item/thread_scritchance,illustrated,
+ars_nouveau,5.13.3,item/thread_scritdamage,illustrated,
+ars_nouveau,5.13.3,item/thread_shaper_focus,illustrated,
+ars_nouveau,5.13.3,item/thread_sharp_paper,illustrated,
+ars_nouveau,5.13.3,item/thread_slow_power,illustrated,
+ars_nouveau,5.13.3,item/thread_summon_focus,illustrated,
+ars_nouveau,5.13.3,item/thread_water_focus,illustrated,
+ars_nouveau,5.13.3,item/thread_wild_magic,illustrated,
+ars_nouveau,5.13.3,item/trail,illustrated,
+ars_nouveau,5.13.3,item/undead,illustrated,
+ars_nouveau,5.13.3,item/water_jet,illustrated,
+ars_nouveau,5.13.3,item/watery_grave,review,Check aspect and frame timing
+ars_nouveau,5.13.3,mob_effect/soaked,illustrated,
+ars_nouveau,5.13.3,painting/resting_drygmy,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,painting/starbuncle,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/breaking_circle_0,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/breaking_circle_1,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/breaking_circle_2,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/breaking_circle_3,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/breaking_circle_4,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/breaking_circle_5,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/breaking_circle_6,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/leaf,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/particle_glow,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/particle_mote,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/projectile_0,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/projectile_1,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/projectile_2,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/projectile_3,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/snowflake_1,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/snowflake_2,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/snowflake_3,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/snowflake_4,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/sparkle_0,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/sparkle_1,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/sparkle_2,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle/sparkle_3,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle_config/gravity_field,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle_config/light,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle_config/linger,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle_config/ray,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle_config/upward_field,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle_config/upward_wall,review,Needs dedicated drawing or model verification
+ars_nouveau,5.13.3,particle_config/wisp,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/artificer_light_armor_black,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/artificer_light_armor_blue,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/artificer_light_armor_brown,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/artificer_light_armor_cyan,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/artificer_light_armor_gray,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/artificer_light_armor_green,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/artificer_light_armor_light_blue,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/artificer_light_armor_light_gray,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/artificer_light_armor_lime,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/artificer_light_armor_magenta,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/artificer_light_armor_orange,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/artificer_light_armor_pink,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/artificer_light_armor_purple,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/artificer_light_armor_red,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/artificer_light_armor_yellow,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/machinaguard_heavy_armor_black,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/machinaguard_heavy_armor_blue,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/machinaguard_heavy_armor_brown,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/machinaguard_heavy_armor_cyan,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/machinaguard_heavy_armor_gray,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/machinaguard_heavy_armor_green,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/machinaguard_heavy_armor_light_blue,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/machinaguard_heavy_armor_light_gray,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/machinaguard_heavy_armor_lime,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/machinaguard_heavy_armor_magenta,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/machinaguard_heavy_armor_orange,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/machinaguard_heavy_armor_pink,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/machinaguard_heavy_armor_purple,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/machinaguard_heavy_armor_red,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/machinaguard_heavy_armor_white,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/machinaguard_heavy_armor_yellow,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor_black,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor_blue,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor_brown,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor_cyan,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor_gray,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor_green,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor_light_blue,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor_light_gray,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor_lime,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor_magenta,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor_orange,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor_pink,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor_purple,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor_red,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor_white,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,armor/technomancer_medium_armor_yellow,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,block/arcane_axis,illustrated,
+ars_technica,2.7.6,block/arcane_cannon,illustrated,
+ars_technica,2.7.6,block/ars_nouveau_axis,illustrated,
+ars_technica,2.7.6,block/precise_relay,illustrated,
+ars_technica,2.7.6,block/source_motor,illustrated,
+ars_technica,2.7.6,entity/arcane_fusion_heated,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,entity/arcane_fusion_regular,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,entity/arcane_fusion_super,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,entity/arcane_hammer,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,entity/arcane_press,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,entity/spy_monocle,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,entity/whirl,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,entity/whirl_blast,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,entity/whirl_haunt,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,entity/whirl_smoke,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,entity/whirl_wash,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,gui/abstract/composite_effect,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,gui/source_motor_screen,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,item/_glyph_template_augment,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,item/_glyph_template_component,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,item/_glyph_template_form,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,item/artificer_cap_brass,illustrated,
+ars_technica,2.7.6,item/artificer_cap_tint,illustrated,
+ars_technica,2.7.6,item/artificer_pants_brass,illustrated,
+ars_technica,2.7.6,item/artificer_pants_tint,illustrated,
+ars_technica,2.7.6,item/artificer_shoes_brass,illustrated,
+ars_technica,2.7.6,item/artificer_shoes_tint,illustrated,
+ars_technica,2.7.6,item/artificer_tunic_brass,illustrated,
+ars_technica,2.7.6,item/artificer_tunic_tint,illustrated,
+ars_technica,2.7.6,item/blank_disc,illustrated,
+ars_technica,2.7.6,item/calibrated_precision_mechanism,illustrated,
+ars_technica,2.7.6,item/gargantuan_experience_gem,illustrated,
+ars_technica,2.7.6,item/giant_experience_gem,illustrated,
+ars_technica,2.7.6,item/glyph_apply,illustrated,
+ars_technica,2.7.6,item/glyph_carve,illustrated,
+ars_technica,2.7.6,item/glyph_fuse,review,Check aspect and frame timing
+ars_technica,2.7.6,item/glyph_insert,illustrated,
+ars_technica,2.7.6,item/glyph_obliterate,review,Check aspect and frame timing
+ars_technica,2.7.6,item/glyph_pack,review,Check aspect and frame timing
+ars_technica,2.7.6,item/glyph_polish,review,Check aspect and frame timing
+ars_technica,2.7.6,item/glyph_press,review,Check aspect and frame timing
+ars_technica,2.7.6,item/glyph_superheat,illustrated,
+ars_technica,2.7.6,item/glyph_telefeast,illustrated,
+ars_technica,2.7.6,item/glyph_whirl,review,Check aspect and frame timing
+ars_technica,2.7.6,item/machinaguard_boots_brass,illustrated,
+ars_technica,2.7.6,item/machinaguard_boots_tint,illustrated,
+ars_technica,2.7.6,item/machinaguard_chestplate_brass,illustrated,
+ars_technica,2.7.6,item/machinaguard_chestplate_tint,illustrated,
+ars_technica,2.7.6,item/machinaguard_helmet_brass,illustrated,
+ars_technica,2.7.6,item/machinaguard_helmet_tint,illustrated,
+ars_technica,2.7.6,item/machinaguard_leggings_brass,illustrated,
+ars_technica,2.7.6,item/machinaguard_leggings_tint,illustrated,
+ars_technica,2.7.6,item/mark_of_technomancy,illustrated,
+ars_technica,2.7.6,item/pocket_factory,illustrated,
+ars_technica,2.7.6,item/runic_spanner,illustrated,
+ars_technica,2.7.6,item/spy_monocle,illustrated,
+ars_technica,2.7.6,item/techno_boots_brass,illustrated,
+ars_technica,2.7.6,item/techno_boots_tint,illustrated,
+ars_technica,2.7.6,item/techno_hat_brass,illustrated,
+ars_technica,2.7.6,item/techno_hat_tint,illustrated,
+ars_technica,2.7.6,item/techno_leggings_brass,illustrated,
+ars_technica,2.7.6,item/techno_leggings_tint,illustrated,
+ars_technica,2.7.6,item/techno_robes_brass,illustrated,
+ars_technica,2.7.6,item/techno_robes_tint,illustrated,
+ars_technica,2.7.6,item/thread_pressure,illustrated,
+ars_technica,2.7.6,item/transmutation_focus,illustrated,
+ars_technica,2.7.6,models/armor/medium_techno_layer_1,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,models/armor/medium_techno_layer_2,review,Needs dedicated drawing or model verification
+ars_technica,2.7.6,sounds/example_sound,review,Needs dedicated drawing or model verification
+starbunclemania,1.5.9,block/source_flow,review,Needs dedicated drawing or model verification
+starbunclemania,1.5.9,block/source_still,review,Needs dedicated drawing or model verification
+starbunclemania,1.5.9,block/stonecutter_saw,review,Check aspect and frame timing
+starbunclemania,1.5.9,block/stonecutter_side,illustrated,
+starbunclemania,1.5.9,block/stonecutter_top,illustrated,
+starbunclemania,1.5.9,block/wixie_cooking_pot_gold,illustrated,
+starbunclemania,1.5.9,block/wixie_cooking_pot_grate,illustrated,
+starbunclemania,1.5.9,block/wixie_cooking_pot_side,illustrated,
+starbunclemania,1.5.9,block/wixie_cooking_pot_spoon,illustrated,
+starbunclemania,1.5.9,block/wixie_cooking_pot_top,illustrated,
+starbunclemania,1.5.9,block/wixie_cooking_pot_tray_side,illustrated,
+starbunclemania,1.5.9,block/wixie_cutting_board,illustrated,
+starbunclemania,1.5.9,block/wixie_grill,illustrated,
+starbunclemania,1.5.9,block/wixie_mixer,illustrated,
+starbunclemania,1.5.9,item/_glyph_template_augment,review,Needs dedicated drawing or model verification
+starbunclemania,1.5.9,item/_glyph_template_component,review,Needs dedicated drawing or model verification
+starbunclemania,1.5.9,item/_glyph_template_form,review,Needs dedicated drawing or model verification
+starbunclemania,1.5.9,item/alakarkinos,illustrated,
+starbunclemania,1.5.9,item/balloon_string,review,Needs dedicated drawing or model verification
+starbunclemania,1.5.9,item/blank_parchment,illustrated,
+starbunclemania,1.5.9,item/builder_hat,illustrated,
+starbunclemania,1.5.9,item/chef_hat,illustrated,
+starbunclemania,1.5.9,item/drygmy,illustrated,
+starbunclemania,1.5.9,item/ds/direction_scroll_down,illustrated,
+starbunclemania,1.5.9,item/ds/direction_scroll_east,illustrated,
+starbunclemania,1.5.9,item/ds/direction_scroll_north,illustrated,
+starbunclemania,1.5.9,item/ds/direction_scroll_south,illustrated,
+starbunclemania,1.5.9,item/ds/direction_scroll_up,illustrated,
+starbunclemania,1.5.9,item/ds/direction_scroll_west,illustrated,
+starbunclemania,1.5.9,item/fluid_scroll,illustrated,
+starbunclemania,1.5.9,item/fluid_scroll_allow,illustrated,
+starbunclemania,1.5.9,item/fluid_scroll_deny,illustrated,
+starbunclemania,1.5.9,item/glass_shades,illustrated,
+starbunclemania,1.5.9,item/miner_hat,illustrated,
+starbunclemania,1.5.9,item/prof_hat,illustrated,
+starbunclemania,1.5.9,item/robin_mask,illustrated,
+starbunclemania,1.5.9,item/star_battery,illustrated,
+starbunclemania,1.5.9,item/star_bin,illustrated,
+starbunclemania,1.5.9,item/star_hat,illustrated,
+starbunclemania,1.5.9,item/starbuncle,illustrated,
+starbunclemania,1.5.9,item/whirlisprig,illustrated,
+starbunclemania,1.5.9,item/whirlisprig_fall,illustrated,
+starbunclemania,1.5.9,item/wyrm_degree,illustrated,

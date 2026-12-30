@@ -105,3 +105,14 @@ compass direction and crop stages in game. The automated checks cannot verify mo
 
 A pack can include a distinct.json file listing groups of texture paths that must render differently.
 The verifier compares decoded pixels within each group at both resolutions. Other artwork can be reused.
+
+## Wave 5
+
+Each row links to the path decisions for one batch. Run Workshop/Run.cmd with the batch ID.
+Atlas counts compare frame count and aspect ratio against Full ObservedAtlas v1.7.
+Unobserved artwork needs client verification. Timing and UV alignment are unverified in game.
+The per-mod archives were checked against the combined build at both sizes.
+
+| Batch | Packs | Illustrated | Native | Review | Atlas matches | Unobserved |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [wave5a](wave5a.csv) | 7 | 559 | 1 | 372 | 543 | 16 |

@@ -1,0 +1,14 @@
+{
+  "namespace": "starbunclemania",
+  "version": "1.5.9",
+  "native": {},
+  "review": {
+    "block/source_flow": "Needs dedicated drawing or model verification",
+    "block/source_still": "Needs dedicated drawing or model verification",
+    "block/stonecutter_saw": "Check aspect and frame timing",
+    "item/_glyph_template_augment": "Needs dedicated drawing or model verification",
+    "item/_glyph_template_component": "Needs dedicated drawing or model verification",
+    "item/_glyph_template_form": "Needs dedicated drawing or model verification",
+    "item/balloon_string": "Needs dedicated drawing or model verification"
+  }
+}
