@@ -1,0 +1,10 @@
+{
+  "block/crafting/injector_core_chaotic": {"kind":"stone","grid":[16,16,1,1],"dye":"g1","poses":["c736ad61c4e702"]},
+  "block/crafting/injector_core_draconic": {"kind":"stone","grid":[16,16,1,1],"dye":"b43","poses":["7c531388a994fd"]},
+  "block/crafting/injector_core_draconium": {"kind":"stone","grid":[16,16,1,1],"dye":"g9","poses":["b38cc32bbe83be"]},
+  "block/crafting/injector_core_wyvern": {"kind":"stone","grid":[16,16,1,1],"dye":"t42","poses":["db71c117122ee4"]},
+  "block/crafting/injector_ring": {"kind":"alloy","grid":[16,16,1,1],"dye":"n71","poses":["93f17737a7fb55"]},
+  "block/energy_transfuser": {"kind":"shine","grid":[32,32,1,1],"dye":"g2","poses":["2b1e27b36b3cc6"]},
+  "block/generator/generator": {"kind":"alloy","grid":[32,32,1,1],"dye":"t31","poses":["edcd239c4b4d1a"]},
+  "block/parts/machine_fan": {"kind":"alloy","grid":[32,32,1,1],"dye":"o20","poses":["e85f3e2225cc05"]}
+}

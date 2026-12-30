@@ -4,7 +4,5 @@
   "native": {
     "empty": "Empty or diagnostic resource"
   },
-  "review": {
-    "item/meter_indicators": "Check GUI sheet offsets and states"
-  }
+  "review": {}
 }

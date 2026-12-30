@@ -5,26 +5,5 @@
     "block/empty": "Intentionally empty",
     "gui/documentation/doc_spellstyle_button_test": "transparent_placeholder"
   },
-  "review": {
-    "item/cavitate": "Check aspect and frame timing",
-    "item/conjure_terrain": "Check aspect and frame timing",
-    "item/flatten": "Check aspect and frame timing",
-    "item/geyser": "Check aspect and frame timing",
-    "item/oxidize": "Check aspect and frame timing",
-    "item/resize": "Check aspect and frame timing",
-    "item/spike": "Check aspect and frame timing",
-    "item/watery_grave": "Check aspect and frame timing",
-    "painting/resting_drygmy": "Needs dedicated drawing or model verification",
-    "painting/starbuncle": "Needs dedicated drawing or model verification",
-    "particle_config/gravity_field": "Needs dedicated drawing or model verification",
-    "particle_config/light": "Needs dedicated drawing or model verification",
-    "particle_config/linger": "Needs dedicated drawing or model verification",
-    "particle_config/ray": "Needs dedicated drawing or model verification",
-    "particle_config/upward_field": "Needs dedicated drawing or model verification",
-    "particle_config/upward_wall": "Needs dedicated drawing or model verification",
-    "particle_config/wisp": "Needs dedicated drawing or model verification",
-    "block/mana16": "Needs dedicated drawing or model verification",
-    "block/mana64": "Needs dedicated drawing or model verification",
-    "item/_glyph_template_component": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

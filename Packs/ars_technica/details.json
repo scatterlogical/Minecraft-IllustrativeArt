@@ -1,0 +1,12 @@
+{
+  "item/_glyph_template_augment": {"kind":"alloy","grid":[16,16,1,1],"dye":"d61","poses":["d0541a887022a7"]},
+  "item/_glyph_template_component": {"kind":"alloy","grid":[16,16,1,1],"dye":"h60","poses":["221215923d34fb"]},
+  "item/_glyph_template_form": {"kind":"alloy","grid":[16,16,1,1],"dye":"y60","poses":["7f57c7560f7385"]},
+  "item/glyph_fuse": {"kind":"glyph","grid":[16,16,1,16],"dye":"h60","metadata":{"animation":{"frametime":1,"interpolate":true,"frames":[0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,6,6,6,6,1,1,1,2,2,2,3,3,3,4,4,4,5,5,5,6,6,6,1,1,2,2,3,3,4,4,5,5,6,6,1,2,3,4,5,6,7,8,9,10,11,11,11,11,11,11,11,11,11,12,12,12,12]}},"opacity":1.0},
+  "item/glyph_obliterate": {"kind":"glyph","grid":[16,16,1,10],"dye":"i50","metadata":{"animation":{"frametime":2,"interpolate":false,"frames":[0,0,1,1,2,2,3,3,3,3,4,5,6,6,6,6,7,7,8,8,9,9]}},"opacity":1.0},
+  "item/glyph_pack": {"kind":"glyph","grid":[16,16,1,5],"dye":"i50","metadata":{"animation":{"frametime":4,"interpolate":false,"frames":[0,0,0,0,0,0,1,2,3,4,4,4,4,4,4]}},"opacity":1.0},
+  "item/glyph_polish": {"kind":"glyph","grid":[16,16,1,8],"dye":"i50","metadata":{"animation":{"frametime":4,"interpolate":true,"frames":[0,1,2,3,4,5,6,7,0,0,0,0]}},"opacity":1.0},
+  "item/glyph_press": {"kind":"glyph","grid":[16,16,1,8],"dye":"i50","metadata":{"animation":{"frametime":4,"interpolate":false,"frames":[0,1,2,3,4,5,6,7,0,0,0,0]}},"opacity":1.0},
+  "item/glyph_whirl": {"kind":"glyph","grid":[16,16,1,8],"dye":"i50","metadata":{"animation":{"frametime":3,"interpolate":false,"frames":[0,1,2,3,4,5,6,7]}},"opacity":1.0},
+  "sounds/example_sound": {"kind":"alloy","grid":[14,14,1,1],"dye":"d50","poses":["f3b9ab073ebb07"]}
+}

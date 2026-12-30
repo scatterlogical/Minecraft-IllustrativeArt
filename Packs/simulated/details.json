@@ -1,0 +1,20 @@
+{
+  "block/altitude_sensor/altitude_sensor_dial_linear": {"kind":"alloy","grid":[16,16,1,1],"dye":"d70","poses":["7ad4e2840d42a5"]},
+  "block/portable_engine/heated_overlay": {"kind":"join","grid":[32,32,1,1],"dye":"b43","poses":["65ad1a10131162"]},
+  "block/portable_engine/superheated_overlay": {"kind":"join","grid":[32,32,1,1],"dye":"p43","poses":["b993361d949354"]},
+  "block/redstone_accumulator/diode": {"kind":"stone","grid":[32,16,1,1],"dye":"y42","poses":["613c044fe712da"]},
+  "block/rope_winch/winch_coil_scroll": {"kind":"alloy","grid":[16,32,1,1],"dye":"c33","poses":["330a3aa11537c9"]},
+  "effects/cracks": {"kind":"alloy","grid":[64,64,1,1],"dye":"g9","poses":["830024d6c87918"]},
+  "particle/magnet": {"kind":"dust","grid":[16,16,1,1],"dye":"g9","opacity":0.36},
+  "particle/magnet01": {"kind":"dust","grid":[8,8,1,1],"dye":"g6","opacity":1.0},
+  "particle/magnet02": {"kind":"dust","grid":[8,8,1,1],"dye":"g7","opacity":1.0},
+  "particle/magnet03": {"kind":"dust","grid":[8,8,1,1],"dye":"g9","opacity":1.0},
+  "particle/magnet04": {"kind":"dust","grid":[8,8,1,1],"dye":"g7","opacity":1.0},
+  "particle/magnet05": {"kind":"dust","grid":[8,8,1,1],"dye":"g6","opacity":1.0},
+  "particle/magnet1": {"kind":"dust","grid":[8,8,1,1],"dye":"g7","opacity":1.0},
+  "particle/magnet2": {"kind":"dust","grid":[8,8,1,1],"dye":"g7","opacity":1.0},
+  "particle/magnet3": {"kind":"dust","grid":[8,8,1,1],"dye":"g7","opacity":1.0},
+  "particle/magnet4": {"kind":"dust","grid":[8,8,1,1],"dye":"g7","opacity":1.0},
+  "particle/magnet5": {"kind":"dust","grid":[8,8,1,1],"dye":"g7","opacity":1.0},
+  "special/honey_glue": {"kind":"alloy","grid":[16,16,1,1],"dye":"g9","poses":["f3e707554220ed"]}
+}

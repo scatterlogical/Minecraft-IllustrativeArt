@@ -1,0 +1,4 @@
+{
+  "item/barreldeco_onside": {"kind":"join","grid":[32,32,1,1],"dye":"c21","poses":["0a2188ecd49e0b"]},
+  "item/barreldeco_standing": {"kind":"join","grid":[32,32,1,1],"dye":"c21","poses":["390e3fb28989a2"]}
+}

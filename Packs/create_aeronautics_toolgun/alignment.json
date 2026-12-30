@@ -1,0 +1,8 @@
+{
+  "item/aesub_gun": {"kind":"alloy","grid":[64,64,1,1],"dye":"u30","poses":["917fb0caeaec1f"]},
+  "item/container": {"kind":"alloy","grid":[16,16,1,1],"dye":"b41","poses":["229d7ab201b1bb"]},
+  "item/container2": {"kind":"alloy","grid":[16,16,1,1],"dye":"g4","poses":["e6d9984a7c2d0f"]},
+  "item/creative_magnetic_gun": {"kind":"alloy","grid":[64,64,1,1],"dye":"u30","poses":["6074f1ded2bc55"]},
+  "item/survival_structure_tool": {"kind":"alloy","grid":[64,64,1,1],"dye":"b41","poses":["09e3e10560b6d8"]},
+  "item/text_gun": {"kind":"alloy","grid":[64,64,1,1],"dye":"b41","poses":["70e4b9dac99a4d"]}
+}

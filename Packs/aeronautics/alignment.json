@@ -1,0 +1,9 @@
+{
+  "block/adjustable_burner/adjustable_burner": {"kind":"join","grid":[32,32,1,1],"dye":"g3","poses":["9a0237d1c6173f"]},
+  "block/adjustable_burner/adjustable_burner_soulful": {"kind":"join","grid":[32,32,1,1],"dye":"g3","poses":["4fb9f3872cd3a8"]},
+  "block/propeller": {"kind":"alloy","grid":[32,32,1,1],"dye":"c30","poses":["f74ca22635c2b5"]},
+  "block/propeller_wood": {"kind":"join","grid":[32,32,1,1],"dye":"c30","poses":["5c6477c2b780e5"]},
+  "block/smart_propeller": {"kind":"alloy","grid":[32,32,1,1],"dye":"c31","poses":["49ec9cb90e88ad"]},
+  "block/steam_vent/steam_vent_head": {"kind":"alloy","grid":[32,32,1,1],"dye":"g2","poses":["857774c1cc785b"]},
+  "block/steam_vent/steam_vent_head_brass": {"kind":"alloy","grid":[32,32,1,1],"dye":"c32","poses":["778dd4a194c4aa"]}
+}

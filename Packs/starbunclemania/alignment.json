@@ -1,0 +1,17 @@
+{
+  "block/wixie_cooking_pot_tray_side": {"kind":"shine","grid":[16,16,1,1],"dye":"c40","poses":["be6a7ec715f04b"]},
+  "block/wixie_grill": {"kind":"alloy","grid":[64,64,1,1],"dye":"y30","poses":["5e3ed4c895076d"]},
+  "block/wixie_mixer": {"kind":"alloy","grid":[64,64,1,1],"dye":"p40","poses":["3b5dd7d52d02b5"]},
+  "item/alakarkinos": {"kind":"alloy","grid":[64,64,1,1],"dye":"d71","poses":["72ab3f0178829d"]},
+  "item/builder_hat": {"kind":"cloth","grid":[32,32,1,1],"dye":"d63","poses":["a11b65c29d5edf"]},
+  "item/chef_hat": {"kind":"cloth","grid":[16,16,1,1],"dye":"g9","poses":["7dea7d9b4cdbb7"]},
+  "item/drygmy": {"kind":"alloy","grid":[32,32,1,1],"dye":"c32","poses":["825bd76ae41e97"]},
+  "item/glass_shades": {"kind":"pane","grid":[16,16,1,1],"dye":"n80","poses":["2cc2188db91b45"]},
+  "item/miner_hat": {"kind":"cloth","grid":[32,32,1,1],"dye":"p31","poses":["045cc788775a31"]},
+  "item/prof_hat": {"kind":"cloth","grid":[16,16,1,1],"dye":"a11","poses":["88284fcf9b2f83"]},
+  "item/robin_mask": {"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["52e2b396c9c94d"]},
+  "item/star_battery": {"kind":"shine","grid":[32,32,1,1],"dye":"d43","poses":["b4324f1f6d130b"]},
+  "item/star_hat": {"kind":"cloth","grid":[16,16,1,1],"dye":"y21","poses":["c295acac6599ca"]},
+  "item/starbuncle": {"kind":"shine","grid":[16,16,1,1],"dye":"q71","poses":["40777b901b4a75"]},
+  "item/whirlisprig": {"kind":"alloy","grid":[16,16,1,1],"dye":"h52","poses":["88853e7b5fe48e"]}
+}

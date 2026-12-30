@@ -1,0 +1,8 @@
+{
+  "advancements/bg/apoth": {"kind":"alloy","grid":[64,64,1,1],"dye":"r11","poses":["4b80067804c833"]},
+  "blocks/blazing_hellshelf": {"kind":"join","grid":[16,16,1,7],"dye":"b32","metadata":{"animation":{"interpolate":true,"frametime":3,"frames":[0,1,2,3,4,5,6]}},"poses":["5b040d8a263646","4639d82d912a32","756005ebe895bb","63c615f7855475"],"indexes":[0,0,1,1,2,2,3]},
+  "items/1occult_ender_lead_souls": {"kind":"alloy","grid":[16,112,1,1],"dye":"t62","poses":["3e97029fc260e6"]},
+  "items/2occult_ender_lead_souls": {"kind":"alloy","grid":[16,112,1,1],"dye":"t52","poses":["f434fdb59c99ca"]},
+  "items/infused_breath": {"kind":"alloy","grid":[16,16,1,8],"dye":"v60","metadata":{"animation":{"frametime":3,"interpolate":true}},"poses":["68001f361870bf","80db00da3036e1","8e078785b99a3c","f3374acd5c91f4"],"indexes":[0,0,1,1,2,2,3,3]},
+  "items/occult_ender_lead_souls": {"kind":"alloy","grid":[16,16,1,7],"dye":"t52","metadata":{"animation":{"frametime":4,"interpolate":false,"frames":[3,3,3,0,1,2,3,3,3,4,5,6]}},"poses":["b6c00e5a1142ec","f5217d45a851b5","f7a8266aea452a","24c9e3fbe5b109","57c57f42d3ae34","bf6a6940bc2f81"],"indexes":[0,1,2,-1,3,4,5]}
+}

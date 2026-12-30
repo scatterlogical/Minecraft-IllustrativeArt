@@ -1,0 +1,11 @@
+{
+  "block/canvas_rug_fraying": {"kind":"shine","grid":[16,16,1,1],"dye":"c52","poses":["0817f08a2cc261"]},
+  "block/gleaming_salad_details": {"kind":"alloy","grid":[16,16,1,1],"dye":"f42","poses":["5f6a95d8a87f96"]},
+  "block/honey_glazed_ham_details": {"kind":"alloy","grid":[16,16,1,1],"dye":"b42","poses":["a8daf9e351e606"]},
+  "block/honey_glazed_ham_side_dish": {"kind":"alloy","grid":[16,16,1,1],"dye":"c42","poses":["d2309de1df51dc"]},
+  "block/roast_chicken_details": {"kind":"alloy","grid":[16,16,1,1],"dye":"c51","poses":["8fb0e52b40f246"]},
+  "block/roast_chicken_side_dish": {"kind":"alloy","grid":[16,16,1,1],"dye":"d43","poses":["2263b0dc8fc273"]},
+  "block/rope_fence": {"kind":"join","grid":[16,16,1,1],"dye":"c32","poses":["5be94c954c3ec2"]},
+  "block/rope_fence_gate": {"kind":"join","grid":[16,16,1,1],"dye":"c33","poses":["3bb4c5d44d2022"]},
+  "block/rope_fence_gate_open": {"kind":"join","grid":[16,16,1,1],"dye":"c32","poses":["31762bf5df95b1"]}
+}

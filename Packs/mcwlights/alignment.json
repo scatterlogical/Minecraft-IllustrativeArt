@@ -1,0 +1,4 @@
+{
+  "block/copper_chain": {"kind":"alloy","grid":[16,16,1,1],"dye":"b42","poses":["e5e873249547c4"]},
+  "block/golden_chain": {"kind":"alloy","grid":[16,16,1,1],"dye":"d63","poses":["66bd3652572b1c"]}
+}

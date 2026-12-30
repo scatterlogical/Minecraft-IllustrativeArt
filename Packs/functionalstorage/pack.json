@@ -4,7 +4,5 @@
   "native": {
     "block/placeholder": "Empty or diagnostic resource"
   },
-  "review": {
-    "block/indicator": "Check original sprite metadata and geometry"
-  }
+  "review": {}
 }

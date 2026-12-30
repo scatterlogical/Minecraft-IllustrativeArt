@@ -1,0 +1,15 @@
+{
+  "block/advanced_tilt_adapter": {"kind":"alloy","grid":[64,64,1,1],"dye":"c41","poses":["6f4b847afeee9a"]},
+  "block/creative_vector_thruster": {"kind":"alloy","grid":[64,64,1,1],"dye":"t30","poses":["74f25ab983b60e"]},
+  "block/fluid_container_window": {"kind":"pane","grid":[64,64,1,1],"dye":"o61","poses":["45c7e5d92b2371"]},
+  "block/liquid_burner": {"kind":"alloy","grid":[64,64,1,1],"dye":"b31","poses":["52aaa5d9f87bd7"]},
+  "block/liquid_vector_thruster": {"kind":"alloy","grid":[64,64,1,1],"dye":"a31","poses":["0c428fb138baae"]},
+  "block/reaction_wheel": {"kind":"alloy","grid":[64,64,1,1],"dye":"c41","poses":["6ca10731522946"]},
+  "block/redstone_converter_off": {"kind":"stone","grid":[64,64,1,1],"dye":"g4","poses":["f471214b6b14bf"]},
+  "block/redstone_converter_on": {"kind":"stone","grid":[64,64,1,1],"dye":"g4","poses":["d5c0b657e05566"]},
+  "block/solid_fuel_thruster_open": {"kind":"alloy","grid":[64,64,1,1],"dye":"b41","poses":["4c90af95b9d844"]},
+  "block/stirling": {"kind":"alloy","grid":[32,32,1,1],"dye":"b50","poses":["a6eb68c48bdfd5"]},
+  "block/thruster": {"kind":"alloy","grid":[64,64,1,1],"dye":"b40","poses":["77a3d0e2e59fd8"]},
+  "block/tilt_adapter": {"kind":"alloy","grid":[64,64,1,1],"dye":"c31","poses":["3eaddeb1a82876"]},
+  "block/vector_thruster": {"kind":"alloy","grid":[64,64,1,1],"dye":"o40","poses":["caa08ebc2d323a"]}
+}

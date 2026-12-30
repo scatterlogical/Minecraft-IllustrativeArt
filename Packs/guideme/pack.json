@@ -4,8 +4,5 @@
   "native": {
     "block/noise": "Keep native branding, noise or technical helper"
   },
-  "review": {
-    "guide/buttons": "Check interface layout and sprite bounds",
-    "guide/diamond": "Check book page and illustration layout"
-  }
+  "review": {}
 }

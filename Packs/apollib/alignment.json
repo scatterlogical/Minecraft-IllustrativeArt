@@ -1,0 +1,3 @@
+{
+  "gui/sprites/background": {"kind":"alloy","grid":[20,20,1,1],"dye":"g1","metadata":{"gui":{"scaling":{"border":2,"height":20,"stretch_inner":true,"type":"nine_slice","width":20}}},"poses":["b644b9682eef9e"]}
+}

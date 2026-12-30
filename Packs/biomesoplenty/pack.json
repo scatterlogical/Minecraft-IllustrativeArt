@@ -2,19 +2,5 @@
   "namespace": "biomesoplenty",
   "version": "21.1.0.14",
   "native": {},
-  "review": {
-    "block/anomaly": "Needs dedicated drawing or model verification",
-    "block/liquid_null_flow": "Needs dedicated drawing or model verification",
-    "block/liquid_null_still": "Needs dedicated drawing or model verification",
-    "particle/null_0": "Check sprite layout",
-    "particle/null_1": "Check sprite layout",
-    "particle/null_2": "Check sprite layout",
-    "block/liquid_null_underwater": "Needs dedicated drawing or model verification",
-    "block/null_block": "Needs dedicated drawing or model verification",
-    "block/null_overlay": "Needs dedicated drawing or model verification",
-    "block/null_overlay_alt": "Needs dedicated drawing or model verification",
-    "block/null_plant": "Needs dedicated drawing or model verification",
-    "block/null_plant_alt": "Needs dedicated drawing or model verification",
-    "block/wispjelly": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

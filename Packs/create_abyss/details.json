@@ -1,0 +1,8 @@
+{
+  "block/geothermal/foam_rock": {"kind":"stone","grid":[35,44,1,1],"dye":"f40","poses":["65b020ed7ff35a"]},
+  "block/geothermal/geothermal_deepslate": {"kind":"stone","grid":[35,44,1,1],"dye":"g3","poses":["01086ac7d05513"]},
+  "block/geothermal/geothermal_vent": {"kind":"alloy","grid":[35,44,1,1],"dye":"g4","poses":["dc60fd3106fc5e"]},
+  "block/magma": {"kind":"alloy","grid":[128,16,1,1],"dye":"b61","poses":["08142ce573baaa"]},
+  "block/magma_glow": {"kind":"shine","grid":[128,16,1,1],"dye":"b81","poses":["3eb4ad572dfc07"]},
+  "block/volcanic_vent": {"kind":"alloy","grid":[21,32,1,1],"dye":"g4","poses":["7b4d90f54a3a32"]}
+}

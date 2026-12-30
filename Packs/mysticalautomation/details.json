@@ -1,0 +1,4 @@
+{
+  "block/fertilizer_front_on": {"kind":"shine","grid":[16,16,1,2],"dye":"g4","metadata":{"animation":{"frametime":5}},"poses":["f8de6ce0d378bf","523cf29816a91a"],"indexes":[0,1]},
+  "jei/farmer": {"kind":"alloy","grid":[256,256,1,1],"dye":"g7","poses":["65d5e90b86cf47"]}
+}

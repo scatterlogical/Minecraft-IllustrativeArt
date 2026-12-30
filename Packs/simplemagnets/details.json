@@ -1,0 +1,12 @@
+{
+  "blacklist_button": {"kind":"alloy","grid":[40,60,1,1],"dye":"g4","poses":["c49d85c75f013c"]},
+  "checkmarkbox": {"kind":"alloy","grid":[40,60,1,1],"dye":"c31","poses":["e717d0ebe13203"]},
+  "demagnetization_coil_screen": {"kind":"alloy","grid":[170,82,1,1],"dye":"g7","poses":["9c3eee63c51831"]},
+  "durability_button": {"kind":"alloy","grid":[40,60,1,1],"dye":"g4","poses":["740bb3bfcdf37c"]},
+  "filtered_demagnetization_coil_screen": {"kind":"alloy","grid":[224,206,1,1],"dye":"g7","poses":["11f73ed8920172"]},
+  "left_right_arrow_buttons": {"kind":"alloy","grid":[22,51,1,1],"dye":"q30","poses":["feafc4229b5c54"]},
+  "plus_minus_buttons": {"kind":"alloy","grid":[34,51,1,1],"dye":"g4","poses":["3254fcacf5b8f0"]},
+  "screen": {"kind":"alloy","grid":[224,196,1,1],"dye":"g7","poses":["8cf06d7899a255"]},
+  "up_down_arrow_buttons": {"kind":"alloy","grid":[34,33,1,1],"dye":"q30","poses":["f9b3f92b2d4043"]},
+  "visualize_button": {"kind":"alloy","grid":[40,60,1,1],"dye":"d40","poses":["888fd4bab15ac1"]}
+}

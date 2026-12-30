@@ -1,0 +1,5 @@
+{
+  "block/metal_decoration/sign/icon_creeper": {"kind":"join","grid":[16,16,1,1],"dye":"g2","poses":["d65978fcfbc956"]},
+  "block/metal_decoration/sign/icon_falling": {"kind":"join","grid":[16,16,1,1],"dye":"g2","poses":["fde00ff9ef91d8"]},
+  "block/wooden_device/blueprint_roll": {"kind":"join","grid":[16,16,1,1],"dye":"p32","poses":["a1edd1762c6391"]}
+}

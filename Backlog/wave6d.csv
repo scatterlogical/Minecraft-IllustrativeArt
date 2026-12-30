@@ -40,12 +40,12 @@ aeronautics,1.3.2,block/envelope_block/gearbox_yellow,illustrated,
 aeronautics,1.3.2,block/gyroscopic_propeller_bearing,illustrated,
 aeronautics,1.3.2,block/gyroscopic_propeller_bearing_side,illustrated,
 aeronautics,1.3.2,block/levitite,illustrated,
-aeronautics,1.3.2,block/levitite_connected,review,Check connected tile layout and joins
+aeronautics,1.3.2,block/levitite_connected,illustrated,
 aeronautics,1.3.2,block/metal_bearing_plate,illustrated,
-aeronautics,1.3.2,block/mounted_potato_cannon/mounted_potato_cannon_1,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,block/mounted_potato_cannon/mounted_potato_cannon_2,review,Needs dedicated drawing or model verification
+aeronautics,1.3.2,block/mounted_potato_cannon/mounted_potato_cannon_1,illustrated,
+aeronautics,1.3.2,block/mounted_potato_cannon/mounted_potato_cannon_2,illustrated,
 aeronautics,1.3.2,block/pearlescent_levitite,illustrated,
-aeronautics,1.3.2,block/pearlescent_levitite_connected,review,Check connected tile layout and joins
+aeronautics,1.3.2,block/pearlescent_levitite_connected,illustrated,
 aeronautics,1.3.2,block/propeller,illustrated,
 aeronautics,1.3.2,block/propeller_bearing,illustrated,
 aeronautics,1.3.2,block/propeller_bearing_side,illustrated,
@@ -53,14 +53,14 @@ aeronautics,1.3.2,block/propeller_wood,illustrated,
 aeronautics,1.3.2,block/smart_propeller,illustrated,
 aeronautics,1.3.2,block/steam_vent/redstone_powered,illustrated,
 aeronautics,1.3.2,block/steam_vent/redstone_unpowered,illustrated,
-aeronautics,1.3.2,block/steam_vent/steam_anim,review,Check aspect and frame timing
+aeronautics,1.3.2,block/steam_vent/steam_anim,illustrated,
 aeronautics,1.3.2,block/steam_vent/steam_vent_base,illustrated,
 aeronautics,1.3.2,block/steam_vent/steam_vent_head,illustrated,
 aeronautics,1.3.2,block/steam_vent/steam_vent_head_brass,illustrated,
 aeronautics,1.3.2,block/wooden_bearing_plate,illustrated,
-aeronautics,1.3.2,effects/fire_palette,review,Check particle transparency and timing
-aeronautics,1.3.2,fluid/levitite_blend_flow,review,Check fluid frames and tint
-aeronautics,1.3.2,fluid/levitite_blend_still,review,Check fluid frames and tint
+aeronautics,1.3.2,effects/fire_palette,native,Retain indexed lookup colours for runtime swaps.
+aeronautics,1.3.2,fluid/levitite_blend_flow,illustrated,
+aeronautics,1.3.2,fluid/levitite_blend_still,illustrated,
 aeronautics,1.3.2,gui/advancement,illustrated,
 aeronautics,1.3.2,gui/sprites/banner,illustrated,
 aeronautics,1.3.2,item/aviators_goggles,illustrated,
@@ -81,13 +81,13 @@ aeronautics,1.3.2,particle/levitite5,illustrated,
 aeronautics,1.3.2,particle/levitite6,illustrated,
 aeronautics,1.3.2,particle/levitite7,illustrated,
 aeronautics,1.3.2,particle/levitite8,illustrated,
-aeronautics,1.3.2,particle/levitite_splash1,review,Check particle transparency and timing
-aeronautics,1.3.2,particle/levitite_splash2,review,Check particle transparency and timing
-aeronautics,1.3.2,particle/levitite_splash3,review,Check particle transparency and timing
-aeronautics,1.3.2,particle/levitite_splash4.,review,Check particle transparency and timing
-aeronautics,1.3.2,special/heat_overlay,review,Check shader or layer alignment and tint
-aeronautics,1.3.2,special/lava_still,review,Needs dedicated drawing or model verification
-aeronautics,1.3.2,special/noise_composed,review,Needs dedicated drawing or model verification
+aeronautics,1.3.2,particle/levitite_splash1,illustrated,
+aeronautics,1.3.2,particle/levitite_splash2,illustrated,
+aeronautics,1.3.2,particle/levitite_splash3,illustrated,
+aeronautics,1.3.2,particle/levitite_splash4.,illustrated,
+aeronautics,1.3.2,special/heat_overlay,illustrated,
+aeronautics,1.3.2,special/lava_still,illustrated,
+aeronautics,1.3.2,special/noise_composed,native,"Sampling input for a postprocess, tint or distortion."
 aeroworks,1.5.0,block/controls/button/button,illustrated,
 aeroworks,1.5.0,block/controls/button/copper/base_2x2,illustrated,
 aeroworks,1.5.0,block/controls/button/copper/base_3x3,illustrated,
@@ -145,7 +145,7 @@ aeroworks,1.5.0,block/joystick/brass/block,illustrated,
 aeroworks,1.5.0,block/joystick/brass/button,illustrated,
 aeroworks,1.5.0,block/joystick/brass/handle,illustrated,
 aeroworks,1.5.0,block/joystick/brass/handle_stand,illustrated,
-aeroworks,1.5.0,block/joystick/brass/indicator_empty,review,Needs dedicated drawing or model verification
+aeroworks,1.5.0,block/joystick/brass/indicator_empty,illustrated,
 aeroworks,1.5.0,block/joystick/brass/indicators,illustrated,
 aeroworks,1.5.0,block/mechanical_servo/mechanical_servo,illustrated,
 aeroworks,1.5.0,block/mechanical_servo/redstone_panel,illustrated,
@@ -195,20 +195,20 @@ create,6.0.10,item/incomplete_track,illustrated,
 create,6.0.10,item/track,illustrated,
 create,6.0.10,item/train_door,illustrated,
 create,6.0.10,item/wrench,illustrated,
-create,6.0.10,map/decorations/station,review,Check interface layout and sprite bounds
-create,6.0.10,misc/package_blur,review,Needs dedicated drawing or model verification
-create,6.0.10,particle/wifi_13,review,Check particle transparency and timing
-create,6.0.10,particle/wifi_14,review,Check particle transparency and timing
-create,6.0.10,particle/wifi_15,review,Check particle transparency and timing
-create,6.0.10,trims/models/armor/card_bolt,review,Check mapped mesh UVs
-create,6.0.10,trims/models/armor/card_bolt_leggings,review,Check mapped mesh UVs
-create,6.0.10,trims/models/armor/card_flow,review,Check mapped mesh UVs
-create,6.0.10,trims/models/armor/card_flow_leggings,review,Check mapped mesh UVs
+create,6.0.10,map/decorations/station,illustrated,
+create,6.0.10,misc/package_blur,native,"Sampling input for a postprocess, tint or distortion."
+create,6.0.10,particle/wifi_13,native,Verified fully transparent renderer pass.
+create,6.0.10,particle/wifi_14,native,Verified fully transparent renderer pass.
+create,6.0.10,particle/wifi_15,native,Verified fully transparent renderer pass.
+create,6.0.10,trims/models/armor/card_bolt,illustrated,
+create,6.0.10,trims/models/armor/card_bolt_leggings,illustrated,
+create,6.0.10,trims/models/armor/card_flow,illustrated,
+create,6.0.10,trims/models/armor/card_flow_leggings,illustrated,
 create_high_seas,unknown,block/anchor/anchor,illustrated,
 create_high_seas,unknown,block/anchor/anchor_rope,illustrated,
-create_high_seas,unknown,block/boat_engine/boat_engine_powered,review,Needs dedicated drawing or model verification
-create_high_seas,unknown,block/boat_engine/boat_engine_powered_glow,review,Needs dedicated drawing or model verification
-create_high_seas,unknown,block/boat_engine/boatenginetexture,review,Needs dedicated drawing or model verification
+create_high_seas,unknown,block/boat_engine/boat_engine_powered,illustrated,
+create_high_seas,unknown,block/boat_engine/boat_engine_powered_glow,illustrated,
+create_high_seas,unknown,block/boat_engine/boatenginetexture,illustrated,
 create_high_seas,unknown,block/oar,illustrated,
 create_high_seas,unknown,block/ring/ring,illustrated,
 create_high_seas,unknown,block/ring/winch,illustrated,
@@ -229,7 +229,7 @@ create_high_seas,unknown,block/sail/side_red,illustrated,
 create_high_seas,unknown,block/sail/side_white,illustrated,
 create_high_seas,unknown,block/sail/side_yellow,illustrated,
 create_high_seas,unknown,block/wind_vane/wind_vane_base,illustrated,
-create_high_seas,unknown,block/wind_vane/wind_vane_rotor_vanilla_chicken,review,Needs dedicated drawing or model verification
+create_high_seas,unknown,block/wind_vane/wind_vane_rotor_vanilla_chicken,illustrated,
 create_high_seas,unknown,gui/boat_engine_gui,illustrated,
 create_high_seas,unknown,gui/engine_off,illustrated,
 create_high_seas,unknown,gui/engine_off_over,illustrated,
@@ -240,19 +240,19 @@ create_high_seas,unknown,gui/sprites/banner,illustrated,
 create_high_seas,unknown,item/music_disc_hidden_between_fluent_waters,illustrated,
 create_high_seas,unknown,item/seaglide/fan_blades,illustrated,
 create_high_seas,unknown,item/seaglide/iron_handle,illustrated,
-create_high_seas,unknown,item/seaglide/texture,review,Needs dedicated drawing or model verification
+create_high_seas,unknown,item/seaglide/texture,illustrated,
 create_high_seas,unknown,item/seaglide/velocity_sensor,illustrated,
 create_high_seas,unknown,item/seaglide/water_thruster,illustrated,
-create_submarine,3.4.8,block/arresting_hook/arresting_hook_0,review,Needs dedicated drawing or model verification
-create_submarine,3.4.8,block/arresting_hook/arresting_hook_1,review,Needs dedicated drawing or model verification
+create_submarine,3.4.8,block/arresting_hook/arresting_hook_0,illustrated,
+create_submarine,3.4.8,block/arresting_hook/arresting_hook_1,illustrated,
 create_submarine,3.4.8,block/ballast/above,illustrated,
-create_submarine,3.4.8,block/ballast/above_connected,review,Check connected tile layout and joins
+create_submarine,3.4.8,block/ballast/above_connected,illustrated,
 create_submarine,3.4.8,block/ballast/ballast_all,illustrated,
-create_submarine,3.4.8,block/ballast/ballast_all_connected,review,Check connected tile layout and joins
+create_submarine,3.4.8,block/ballast/ballast_all_connected,illustrated,
 create_submarine,3.4.8,block/ballast/below,illustrated,
-create_submarine,3.4.8,block/ballast/below_connected,review,Check connected tile layout and joins
+create_submarine,3.4.8,block/ballast/below_connected,illustrated,
 create_submarine,3.4.8,block/ballast_vent/gear,illustrated,
-create_submarine,3.4.8,block/barometer/barometer_details,review,Needs dedicated drawing or model verification
+create_submarine,3.4.8,block/barometer/barometer_details,illustrated,
 create_submarine,3.4.8,block/barometer/barometer_frame,illustrated,
 create_submarine,3.4.8,block/barometer/barometer_horizontal,illustrated,
 create_submarine,3.4.8,block/bottom_pipe,illustrated,
@@ -292,8 +292,8 @@ create_submarine,3.4.8,block/pump_controller/pump_base,illustrated,
 create_submarine,3.4.8,block/pump_controller/pump_base_seized,illustrated,
 create_submarine,3.4.8,block/pump_controller/pump_underside,illustrated,
 create_submarine,3.4.8,block/pump_controller/pump_underside_seized,illustrated,
-create_submarine,3.4.8,block/rockcutting_base,review,Check aspect and frame timing
-create_submarine,3.4.8,block/sonar/emissive,review,Needs dedicated drawing or model verification
+create_submarine,3.4.8,block/rockcutting_base,illustrated,
+create_submarine,3.4.8,block/sonar/emissive,illustrated,
 create_submarine,3.4.8,block/sonar/sonar_a,illustrated,
 create_submarine,3.4.8,block/sonar/sonar_base,illustrated,
 create_submarine,3.4.8,block/sonar/sonar_p,illustrated,
@@ -302,7 +302,7 @@ create_submarine,3.4.8,block/sonar/sonar_plate,illustrated,
 create_submarine,3.4.8,block/steel_cable,illustrated,
 create_submarine,3.4.8,block/steel_cable/connector_steel_knot,illustrated,
 create_submarine,3.4.8,block/steel_cable/winch_steel_coil,illustrated,
-create_submarine,3.4.8,block/steel_cable/winch_steel_coil_scroll,review,Check aspect and frame timing
+create_submarine,3.4.8,block/steel_cable/winch_steel_coil_scroll,illustrated,
 create_submarine,3.4.8,block/steel_cable_particle,illustrated,
 create_submarine,3.4.8,block/submarine_propeller/2x2_base,illustrated,
 create_submarine,3.4.8,block/submarine_propeller/2x2_propeller,illustrated,
@@ -326,7 +326,7 @@ create_submarine,3.4.8,item/phycological_membrane,illustrated,
 create_submarine,3.4.8,item/pressure_goggles,illustrated,
 create_submarine,3.4.8,item/pressure_goggles_frame,illustrated,
 create_submarine,3.4.8,item/pressure_goggles_lens,illustrated,
-create_submarine,3.4.8,item/pressure_goggles_model,review,Needs dedicated drawing or model verification
+create_submarine,3.4.8,item/pressure_goggles_model,illustrated,
 create_submarine,3.4.8,item/steel_cable,illustrated,
 create_submarine,3.4.8,item/submarine_staff/submarine_crystal_staff,illustrated,
 create_submarine,3.4.8,item/submarine_staff/submarine_main_staff,illustrated,
@@ -376,7 +376,7 @@ creategeoresonance,1.21.1-1.2.0,block/seismic_station/seismic_station_additional
 creategeoresonance,1.21.1-1.2.0,block/seismic_station/seismogram,illustrated,
 creategeoresonance,1.21.1-1.2.0,block/seismic_station/sturdy_block,illustrated,
 creategeoresonance,1.21.1-1.2.0,block/seismic_station/sturdy_hammer_head,illustrated,
-creategeoresonance,1.21.1-1.2.0,block/seismic_wave_clear,review,Needs dedicated drawing or model verification
+creategeoresonance,1.21.1-1.2.0,block/seismic_wave_clear,illustrated,
 creategeoresonance,1.21.1-1.2.0,item/compat/metallurgy/raw_tungsten,illustrated,
 creategeoresonance,1.21.1-1.2.0,item/compat/new_age/thorium,illustrated,
 creategeoresonance,1.21.1-1.2.0,item/compat/tfmg/crude_oil,illustrated,
@@ -394,30 +394,30 @@ createpropulsion,1.1.5,block/cable_hub,illustrated,
 createpropulsion,1.1.5,block/cable_relay_block,illustrated,
 createpropulsion,1.1.5,block/cogwheel,illustrated,
 createpropulsion,1.1.5,block/copper_blade,illustrated,
-createpropulsion,1.1.5,block/coral_flow,review,Check aspect and frame timing
+createpropulsion,1.1.5,block/coral_flow,illustrated,
 createpropulsion,1.1.5,block/coral_generator,illustrated,
-createpropulsion,1.1.5,block/coral_still,review,Check aspect and frame timing
+createpropulsion,1.1.5,block/coral_still,illustrated,
 createpropulsion,1.1.5,block/creative_thruster,illustrated,
-createpropulsion,1.1.5,block/creative_thruster_multiblock_2x2x2,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,block/creative_thruster_multiblock_3x3x3,review,Needs dedicated drawing or model verification
+createpropulsion,1.1.5,block/creative_thruster_multiblock_2x2x2,illustrated,
+createpropulsion,1.1.5,block/creative_thruster_multiblock_3x3x3,illustrated,
 createpropulsion,1.1.5,block/creative_vector_thruster,illustrated,
 createpropulsion,1.1.5,block/deepslate_platinum_ore,illustrated,
 createpropulsion,1.1.5,block/fluid_container_window,illustrated,
 createpropulsion,1.1.5,block/fluid_tank,illustrated,
-createpropulsion,1.1.5,block/fluid_tank_connected,review,Check connected tile layout and joins
+createpropulsion,1.1.5,block/fluid_tank_connected,illustrated,
 createpropulsion,1.1.5,block/fluid_tank_inner,illustrated,
-createpropulsion,1.1.5,block/fluid_tank_inner_connected,review,Check connected tile layout and joins
+createpropulsion,1.1.5,block/fluid_tank_inner_connected,illustrated,
 createpropulsion,1.1.5,block/fluid_tank_top,illustrated,
-createpropulsion,1.1.5,block/fluid_tank_top_connected,review,Check connected tile layout and joins
+createpropulsion,1.1.5,block/fluid_tank_top_connected,illustrated,
 createpropulsion,1.1.5,block/fluid_tank_window,illustrated,
 createpropulsion,1.1.5,block/fluid_tank_window_single,illustrated,
 createpropulsion,1.1.5,block/ion_thruster,illustrated,
 createpropulsion,1.1.5,block/liquid_burner,illustrated,
 createpropulsion,1.1.5,block/liquid_vector_thruster,illustrated,
-createpropulsion,1.1.5,block/lodestone_overlay,review,Check shader or layer alignment and tint
+createpropulsion,1.1.5,block/lodestone_overlay,illustrated,
 createpropulsion,1.1.5,block/platinum_block,illustrated,
 createpropulsion,1.1.5,block/platinum_casing,illustrated,
-createpropulsion,1.1.5,block/platinum_casing_connected,review,Check connected tile layout and joins
+createpropulsion,1.1.5,block/platinum_casing_connected,illustrated,
 createpropulsion,1.1.5,block/platinum_ore,illustrated,
 createpropulsion,1.1.5,block/propeller,illustrated,
 createpropulsion,1.1.5,block/raw_platinum_block,illustrated,
@@ -425,30 +425,30 @@ createpropulsion,1.1.5,block/reaction_wheel,illustrated,
 createpropulsion,1.1.5,block/redstone_converter_off,illustrated,
 createpropulsion,1.1.5,block/redstone_converter_on,illustrated,
 createpropulsion,1.1.5,block/solid_burner_front,illustrated,
-createpropulsion,1.1.5,block/solid_burner_front_on,review,Check aspect and frame timing
+createpropulsion,1.1.5,block/solid_burner_front_on,illustrated,
 createpropulsion,1.1.5,block/solid_burner_side,illustrated,
 createpropulsion,1.1.5,block/solid_burner_top,illustrated,
 createpropulsion,1.1.5,block/solid_fuel_thruster_closed,illustrated,
 createpropulsion,1.1.5,block/solid_fuel_thruster_open,illustrated,
 createpropulsion,1.1.5,block/stirling,illustrated,
-createpropulsion,1.1.5,block/stuff/2x2x2_ion_thruster,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,block/stuff/3x3x3_ion_truster,review,Needs dedicated drawing or model verification
+createpropulsion,1.1.5,block/stuff/2x2x2_ion_thruster,illustrated,
+createpropulsion,1.1.5,block/stuff/3x3x3_ion_truster,illustrated,
 createpropulsion,1.1.5,block/tempered_wing,illustrated,
-createpropulsion,1.1.5,block/tempered_wing_connected,review,Check connected tile layout and joins
+createpropulsion,1.1.5,block/tempered_wing_connected,illustrated,
 createpropulsion,1.1.5,block/thruster,illustrated,
-createpropulsion,1.1.5,block/thruster_multiblock_2x2x2,review,Needs dedicated drawing or model verification
-createpropulsion,1.1.5,block/thruster_multiblock_3x3x3,review,Needs dedicated drawing or model verification
+createpropulsion,1.1.5,block/thruster_multiblock_2x2x2,illustrated,
+createpropulsion,1.1.5,block/thruster_multiblock_3x3x3,illustrated,
 createpropulsion,1.1.5,block/tilt_adapter,illustrated,
-createpropulsion,1.1.5,block/tilt_adapter_screw_overlay,review,Check shader or layer alignment and tint
-createpropulsion,1.1.5,block/tilt_adapter_side_overlay,review,Check shader or layer alignment and tint
+createpropulsion,1.1.5,block/tilt_adapter_screw_overlay,illustrated,
+createpropulsion,1.1.5,block/tilt_adapter_side_overlay,illustrated,
 createpropulsion,1.1.5,block/transmission,illustrated,
-createpropulsion,1.1.5,block/transmission_overlays,review,Check shader or layer alignment and tint
+createpropulsion,1.1.5,block/transmission_overlays,illustrated,
 createpropulsion,1.1.5,block/vector_thruster,illustrated,
 createpropulsion,1.1.5,block/wing,illustrated,
-createpropulsion,1.1.5,block/wing_connected,review,Check connected tile layout and joins
+createpropulsion,1.1.5,block/wing_connected,illustrated,
 createpropulsion,1.1.5,block/wooden_blade,illustrated,
-createpropulsion,1.1.5,fluid/coral_flow,review,Check fluid frames and tint
-createpropulsion,1.1.5,fluid/coral_still,review,Check fluid frames and tint
+createpropulsion,1.1.5,fluid/coral_flow,illustrated,
+createpropulsion,1.1.5,fluid/coral_still,illustrated,
 createpropulsion,1.1.5,gui/icons,illustrated,
 createpropulsion,1.1.5,gui/sprites/creative_casing_banner,illustrated,
 createpropulsion,1.1.5,gui/sprites/propulsion_banner,illustrated,
@@ -501,7 +501,7 @@ dashpanels,2.1,block/big_red_button,illustrated,
 dashpanels,2.1,block/cable,illustrated,
 dashpanels,2.1,block/ceiling_control_panel,illustrated,
 dashpanels,2.1,block/ceiling_nostromo,illustrated,
-dashpanels,2.1,block/ceiling_nostromo_tint,review,Check shader or layer alignment and tint
+dashpanels,2.1,block/ceiling_nostromo_tint,illustrated,
 dashpanels,2.1,block/control_lever,illustrated,
 dashpanels,2.1,block/control_link,illustrated,
 dashpanels,2.1,block/control_panel,illustrated,
@@ -515,10 +515,10 @@ dashpanels,2.1,block/metal,illustrated,
 dashpanels,2.1,block/momentary_switch,illustrated,
 dashpanels,2.1,block/navball,illustrated,
 dashpanels,2.1,block/nostromo,illustrated,
-dashpanels,2.1,block/nostromo_tint,review,Check shader or layer alignment and tint
+dashpanels,2.1,block/nostromo_tint,illustrated,
 dashpanels,2.1,block/panel,illustrated,
 dashpanels,2.1,block/push_button,illustrated,
-dashpanels,2.1,block/seven_segment,review,Needs dedicated drawing or model verification
+dashpanels,2.1,block/seven_segment,illustrated,
 dashpanels,2.1,block/steering_wheel,illustrated,
 dashpanels,2.1,block/stripped_cable,illustrated,
 dashpanels,2.1,block/switch,illustrated,
@@ -568,20 +568,20 @@ let_it_walk,1.0.0,block/control_desk,illustrated,
 let_it_walk,1.0.0,block/cord_anchor,illustrated,
 let_it_walk,1.0.0,block/cord_connector,illustrated,
 let_it_walk,1.0.0,block/klaxium_casing,illustrated,
-let_it_walk,1.0.0,block/klaxium_casing_connected,review,Check connected tile layout and joins
+let_it_walk,1.0.0,block/klaxium_casing_connected,illustrated,
 let_it_walk,1.0.0,block/redstone_plunger,illustrated,
 let_it_walk,1.0.0,block/redstone_plunger_activated,illustrated,
 let_it_walk,1.0.0,block/reinforced_spruce_log,illustrated,
 let_it_walk,1.0.0,block/signal_lever,illustrated,
-let_it_walk,1.0.0,block/walker/attach,review,Check mapped mesh UVs
-let_it_walk,1.0.0,block/walker/claw_foot,review,Check mapped mesh UVs
-let_it_walk,1.0.0,block/walker/claw_foot_multi3,review,Check mapped mesh UVs
-let_it_walk,1.0.0,block/walker/claw_foot_multiblock,review,Check mapped mesh UVs
-let_it_walk,1.0.0,block/walker/engine,review,Check mapped mesh UVs
-let_it_walk,1.0.0,block/walker/hinge,review,Check mapped mesh UVs
-let_it_walk,1.0.0,block/walker/jet_foot,review,Check mapped mesh UVs
-let_it_walk,1.0.0,block/walker/leg_joint,review,Check mapped mesh UVs
-let_it_walk,1.0.0,block/walker/spiked_foot,review,Check mapped mesh UVs
+let_it_walk,1.0.0,block/walker/attach,illustrated,
+let_it_walk,1.0.0,block/walker/claw_foot,illustrated,
+let_it_walk,1.0.0,block/walker/claw_foot_multi3,illustrated,
+let_it_walk,1.0.0,block/walker/claw_foot_multiblock,illustrated,
+let_it_walk,1.0.0,block/walker/engine,illustrated,
+let_it_walk,1.0.0,block/walker/hinge,illustrated,
+let_it_walk,1.0.0,block/walker/jet_foot,illustrated,
+let_it_walk,1.0.0,block/walker/leg_joint,illustrated,
+let_it_walk,1.0.0,block/walker/spiked_foot,illustrated,
 let_it_walk,1.0.0,gui/limb_icons,illustrated,
 let_it_walk,1.0.0,gui/pilot_controls,illustrated,
 let_it_walk,1.0.0,gui/sprites/hud/updated_hud_base,illustrated,

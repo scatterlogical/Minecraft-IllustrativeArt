@@ -21,14 +21,14 @@ apotheosis,8.9.0,gui/tutorial/tier_name,native,instructional_screenshot
 apotheosis,8.9.0,gui/tutorial/world_tiers,native,instructional_screenshot
 apotheosis,8.9.0,items/spawner_runes/infused_spawner_rune,illustrated,
 apotheosis,8.9.0,particle/rarity_glow,illustrated,
-apotheosis,8.9.0,rarity/beam,review,Needs dedicated drawing or model verification
-apotheosis,8.9.0,rarity/glow,review,Needs dedicated drawing or model verification
-apotheosis,8.9.0,rarity/shadow,review,Needs dedicated drawing or model verification
-apotheosis,8.9.0,rarity/shadow_t1,review,Needs dedicated drawing or model verification
-apotheosis,8.9.0,rarity/shadow_t2,review,Needs dedicated drawing or model verification
-apotheosis,8.9.0,rarity/shadow_t3,review,Needs dedicated drawing or model verification
-apotheosis,8.9.0,rarity/shadow_t4,review,Needs dedicated drawing or model verification
-apothic_enchanting,1.6.4,advancements/bg/apoth,review,Needs dedicated drawing or model verification
+apotheosis,8.9.0,rarity/beam,illustrated,
+apotheosis,8.9.0,rarity/glow,illustrated,
+apotheosis,8.9.0,rarity/shadow,illustrated,
+apotheosis,8.9.0,rarity/shadow_t1,illustrated,
+apotheosis,8.9.0,rarity/shadow_t2,illustrated,
+apotheosis,8.9.0,rarity/shadow_t3,illustrated,
+apotheosis,8.9.0,rarity/shadow_t4,illustrated,
+apothic_enchanting,1.6.4,advancements/bg/apoth,illustrated,
 apothic_enchanting,1.6.4,blocks/base_shelf,illustrated,
 apothic_enchanting,1.6.4,blocks/basic_bookshelf,illustrated,
 apothic_enchanting,1.6.4,blocks/basic_bookshelf_2,illustrated,
@@ -36,7 +36,7 @@ apothic_enchanting,1.6.4,blocks/basic_bookshelf_3,illustrated,
 apothic_enchanting,1.6.4,blocks/beeshelf,illustrated,
 apothic_enchanting,1.6.4,blocks/beeshelf_2,illustrated,
 apothic_enchanting,1.6.4,blocks/beeshelf_3,illustrated,
-apothic_enchanting,1.6.4,blocks/blazing_hellshelf,review,Check aspect and frame timing
+apothic_enchanting,1.6.4,blocks/blazing_hellshelf,illustrated,
 apothic_enchanting,1.6.4,blocks/crystal_seashelf,illustrated,
 apothic_enchanting,1.6.4,blocks/crystal_seashelf_2,illustrated,
 apothic_enchanting,1.6.4,blocks/crystal_seashelf_3,illustrated,
@@ -127,16 +127,16 @@ apothic_enchanting,1.6.4,gui/enchanting_info,illustrated,
 apothic_enchanting,1.6.4,gui/enchanting_jei,illustrated,
 apothic_enchanting,1.6.4,gui/enchanting_table,illustrated,
 apothic_enchanting,1.6.4,gui/library,illustrated,
-apothic_enchanting,1.6.4,items/1occult_ender_lead_souls,review,Check aspect and frame timing
-apothic_enchanting,1.6.4,items/2occult_ender_lead_souls,review,Check aspect and frame timing
+apothic_enchanting,1.6.4,items/1occult_ender_lead_souls,illustrated,
+apothic_enchanting,1.6.4,items/2occult_ender_lead_souls,illustrated,
 apothic_enchanting,1.6.4,items/disks/arcana,illustrated,
 apothic_enchanting,1.6.4,items/disks/eterna,illustrated,
 apothic_enchanting,1.6.4,items/disks/quanta,illustrated,
 apothic_enchanting,1.6.4,items/ender_lead,illustrated,
 apothic_enchanting,1.6.4,items/flimsy_ender_lead,illustrated,
 apothic_enchanting,1.6.4,items/inert_trident,illustrated,
-apothic_enchanting,1.6.4,items/infused_breath,review,Check aspect and frame timing
-apothic_enchanting,1.6.4,items/occult_ender_lead_souls,review,Check aspect and frame timing
+apothic_enchanting,1.6.4,items/infused_breath,illustrated,
+apothic_enchanting,1.6.4,items/occult_ender_lead_souls,illustrated,
 apothic_enchanting,1.6.4,items/prismatic_web,illustrated,
 apothic_enchanting,1.6.4,items/tome,illustrated,
 apothic_enchanting,1.6.4,items/tomes/archers,illustrated,
@@ -268,18 +268,18 @@ evilcraft,1.2.99,block/dark_power_gem_block_border,illustrated,
 evilcraft,1.2.99,block/dark_power_gem_block_corner,illustrated,
 evilcraft,1.2.99,block/dark_power_gem_block_inner_corner,illustrated,
 evilcraft,1.2.99,block/dark_power_gem_block_inventory,illustrated,
-evilcraft,1.2.99,block/eternal_water_block,review,Check aspect and frame timing
-evilcraft,1.2.99,block/eternal_water_block_bottom,review,Check aspect and frame timing
-evilcraft,1.2.99,block/eternal_water_block_top,review,Check aspect and frame timing
+evilcraft,1.2.99,block/eternal_water_block,illustrated,
+evilcraft,1.2.99,block/eternal_water_block_bottom,illustrated,
+evilcraft,1.2.99,block/eternal_water_block_top,illustrated,
 evilcraft,1.2.99,block/gem,illustrated,
 evilcraft,1.2.99,block/large_door_lower,illustrated,
 evilcraft,1.2.99,block/large_door_middle,illustrated,
 evilcraft,1.2.99,block/large_door_upper,illustrated,
 evilcraft,1.2.99,block/spirit_portal,illustrated,
-evilcraft,1.2.99,broom_part/cap_gem,review,Needs dedicated drawing or model verification
-evilcraft,1.2.99,broom_part/cap_head_player,review,Needs dedicated drawing or model verification
-evilcraft,1.2.99,broom_part/cap_metal,review,Needs dedicated drawing or model verification
-evilcraft,1.2.99,broom_part/ring,review,Needs dedicated drawing or model verification
+evilcraft,1.2.99,broom_part/cap_gem,illustrated,
+evilcraft,1.2.99,broom_part/cap_head_player,illustrated,
+evilcraft,1.2.99,broom_part/cap_metal,illustrated,
+evilcraft,1.2.99,broom_part/ring,illustrated,
 evilcraft,1.2.99,gui/infobook/catch_spirits,native,instructional_screenshot
 evilcraft,1.2.99,gui/infobook/colossal_blood_chest,native,instructional_screenshot
 evilcraft,1.2.99,gui/infobook/dark_temple,native,instructional_screenshot
@@ -292,13 +292,13 @@ evilcraft,1.2.99,gui/infobook/werewolf_villager,native,instructional_screenshot
 evilcraft,1.2.99,item/large_door_item,illustrated,
 evilcraft,1.2.99,model/gem,illustrated,
 evilcraft,1.2.99,model/portal_bases,illustrated,
-evilcraft,1.2.99,particle/blood_brick_activation,review,Needs dedicated drawing or model verification
-evilcraft,1.2.99,particle/blood_brick_activation_flipped,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,advancements/background-advancements,review,Needs dedicated drawing or model verification
+evilcraft,1.2.99,particle/blood_brick_activation,illustrated,
+evilcraft,1.2.99,particle/blood_brick_activation_flipped,illustrated,
+mahoutsukai,1.21.1-v1.36.29,advancements/background-advancements,illustrated,
 mahoutsukai,1.21.1-v1.36.29,block/barrier_hit,illustrated,
-mahoutsukai,1.21.1-v1.36.29,block/black,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,block/black_fire_layer_0,review,Check aspect and frame timing
-mahoutsukai,1.21.1-v1.36.29,block/black_fire_layer_1,review,Check aspect and frame timing
+mahoutsukai,1.21.1-v1.36.29,block/black,illustrated,
+mahoutsukai,1.21.1-v1.36.29,block/black_fire_layer_0,illustrated,
+mahoutsukai,1.21.1-v1.36.29,block/black_fire_layer_1,illustrated,
 mahoutsukai,1.21.1-v1.36.29,block/blood-circle,illustrated,
 mahoutsukai,1.21.1-v1.36.29,block/blood-circle2,illustrated,
 mahoutsukai,1.21.1-v1.36.29,block/blood-circle3,illustrated,
@@ -307,22 +307,22 @@ mahoutsukai,1.21.1-v1.36.29,block/circuit1,illustrated,
 mahoutsukai,1.21.1-v1.36.29,block/circuit2,illustrated,
 mahoutsukai,1.21.1-v1.36.29,block/circuit3,illustrated,
 mahoutsukai,1.21.1-v1.36.29,block/crosshair,illustrated,
-mahoutsukai,1.21.1-v1.36.29,block/empty_image,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,block/empty_image,native,Verified fully transparent renderer pass.
 mahoutsukai,1.21.1-v1.36.29,block/fay-circle,illustrated,
 mahoutsukai,1.21.1-v1.36.29,block/fay-circle2,illustrated,
 mahoutsukai,1.21.1-v1.36.29,block/fay-circle3,illustrated,
 mahoutsukai,1.21.1-v1.36.29,block/fay-square2,illustrated,
-mahoutsukai,1.21.1-v1.36.29,block/gun_pattern,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,block/invisible_barrier,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,block/gun_pattern,illustrated,
+mahoutsukai,1.21.1-v1.36.29,block/invisible_barrier,illustrated,
 mahoutsukai,1.21.1-v1.36.29,block/mahoujin,illustrated,
 mahoutsukai,1.21.1-v1.36.29,block/mahoujin_casting,illustrated,
 mahoutsukai,1.21.1-v1.36.29,block/mahoujin_changeable,illustrated,
 mahoutsukai,1.21.1-v1.36.29,block/mahoujin_changeable_fae,illustrated,
-mahoutsukai,1.21.1-v1.36.29,block/murky_flow,review,Check aspect and frame timing
-mahoutsukai,1.21.1-v1.36.29,block/murky_still,review,Check aspect and frame timing
-mahoutsukai,1.21.1-v1.36.29,block/runes,review,Check aspect and frame timing
+mahoutsukai,1.21.1-v1.36.29,block/murky_flow,illustrated,
+mahoutsukai,1.21.1-v1.36.29,block/murky_still,illustrated,
+mahoutsukai,1.21.1-v1.36.29,block/runes,illustrated,
 mahoutsukai,1.21.1-v1.36.29,block/spell_cloth,illustrated,
-mahoutsukai,1.21.1-v1.36.29,block/white,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,block/white,native,"Solid fill, empty sentinel or renderer utility."
 mahoutsukai,1.21.1-v1.36.29,entity/butterfly1,illustrated,
 mahoutsukai,1.21.1-v1.36.29,entity/butterfly2,illustrated,
 mahoutsukai,1.21.1-v1.36.29,entity/butterfly3,illustrated,
@@ -369,10 +369,10 @@ mahoutsukai,1.21.1-v1.36.29,item/dagger,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/emrys,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/fae_essence,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/faecake,illustrated,
-mahoutsukai,1.21.1-v1.36.29,item/familiar-texture1,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,item/familiar-texture2,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,item/familiar-texture1,illustrated,
+mahoutsukai,1.21.1-v1.36.29,item/familiar-texture2,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/funbook,illustrated,
-mahoutsukai,1.21.1-v1.36.29,item/gauntlet_color,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,item/gauntlet_color,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/hammer,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/kodoku,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/morgan,illustrated,
@@ -381,22 +381,22 @@ mahoutsukai,1.21.1-v1.36.29,item/mortar_and_pestle,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/mtguidebook,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/mystic_code_commands,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/mystic_code_commands_1,illustrated,
-mahoutsukai,1.21.1-v1.36.29,item/mystic_code_commands_1_transparent,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,item/mystic_code_commands_1_transparent,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/mystic_code_commands_2,illustrated,
-mahoutsukai,1.21.1-v1.36.29,item/mystic_code_commands_2_transparent,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,item/mystic_code_commands_2_transparent,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/mystic_code_commands_3,illustrated,
-mahoutsukai,1.21.1-v1.36.29,item/mystic_code_commands_3_transparent,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,item/mystic_code_commands_transparent,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,item/mystic_code_commands_3_transparent,illustrated,
+mahoutsukai,1.21.1-v1.36.29,item/mystic_code_commands_transparent,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/mystic_code_first_sorcery_commands,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/mystic_code_first_sorcery_commands_1,illustrated,
-mahoutsukai,1.21.1-v1.36.29,item/mystic_code_first_sorcery_commands_1_transparent,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,item/mystic_code_first_sorcery_commands_1_transparent,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/mystic_code_first_sorcery_commands_2,illustrated,
-mahoutsukai,1.21.1-v1.36.29,item/mystic_code_first_sorcery_commands_2_transparent,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,item/mystic_code_first_sorcery_commands_2_transparent,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/mystic_code_first_sorcery_commands_3,illustrated,
-mahoutsukai,1.21.1-v1.36.29,item/mystic_code_first_sorcery_commands_3_transparent,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,item/mystic_code_first_sorcery_commands_transparent,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,item/mystic_code_first_sorcery_commands_3_transparent,illustrated,
+mahoutsukai,1.21.1-v1.36.29,item/mystic_code_first_sorcery_commands_transparent,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/mystic_code_glove,illustrated,
-mahoutsukai,1.21.1-v1.36.29,item/mystic_code_glove_transparent,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,item/mystic_code_glove_transparent,native,Verified fully transparent renderer pass.
 mahoutsukai,1.21.1-v1.36.29,item/mystic_staff,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/pestle,illustrated,
 mahoutsukai,1.21.1-v1.36.29,item/powdered_diamond,illustrated,
@@ -461,12 +461,12 @@ mahoutsukai,1.21.1-v1.36.29,mob_effect/treasury_projection_gauntlet,illustrated,
 mahoutsukai,1.21.1-v1.36.29,mob_effect/wall_stick,illustrated,
 mahoutsukai,1.21.1-v1.36.29,mob_effect/wounded,illustrated,
 mahoutsukai,1.21.1-v1.36.29,mob_effect/zap_cooldown,illustrated,
-mahoutsukai,1.21.1-v1.36.29,particle/depth,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,particle/depth,illustrated,
 mahoutsukai,1.21.1-v1.36.29,particle/fog,illustrated,
-mahoutsukai,1.21.1-v1.36.29,particle/fog-screen,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,particle/fog-screen,illustrated,
 mahoutsukai,1.21.1-v1.36.29,particle/fog3,illustrated,
 mahoutsukai,1.21.1-v1.36.29,particle/petal,illustrated,
-mahoutsukai,1.21.1-v1.36.29,particle/white,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,particle/white,native,"Solid fill, empty sentinel or renderer utility."
 mahoutsukai,1.21.1-v1.36.29,particle/white_magic_particle1,illustrated,
 mahoutsukai,1.21.1-v1.36.29,particle/white_magic_particle2,illustrated,
 mahoutsukai,1.21.1-v1.36.29,particle/white_magic_particle3,illustrated,
@@ -480,7 +480,7 @@ mysticalagriculture,8.0.29,block/flower/breeze_flower,illustrated,
 mysticalagriculture,8.0.29,block/flower/entro_flower,illustrated,
 mysticalagriculture,8.0.29,block/flower/phantom_flower,illustrated,
 mysticalagriculture,8.0.29,block/flower/sculk_flower,illustrated,
-mysticalagriculture,8.0.29,block/flower/xychorium_gem_flower,review,Check aspect and frame timing
+mysticalagriculture,8.0.29,block/flower/xychorium_gem_flower,illustrated,
 mysticalagriculture,8.0.29,block/furnace_front,illustrated,
 mysticalagriculture,8.0.29,block/furnace_front_on,illustrated,
 mysticalagriculture,8.0.29,gui/furnace,illustrated,
@@ -489,14 +489,14 @@ mysticalagriculture,8.0.29,item/essence/breeze_essence,illustrated,
 mysticalagriculture,8.0.29,item/essence/entro_essence,illustrated,
 mysticalagriculture,8.0.29,item/essence/phantom_essence,illustrated,
 mysticalagriculture,8.0.29,item/essence/sculk_essence,illustrated,
-mysticalagriculture,8.0.29,item/essence/xychorium_gem_essence,review,Check aspect and frame timing
+mysticalagriculture,8.0.29,item/essence/xychorium_gem_essence,illustrated,
 mysticalagriculture,8.0.29,item/seeds/armadillo_seeds,illustrated,
 mysticalagriculture,8.0.29,item/seeds/breeze_seeds,illustrated,
 mysticalagriculture,8.0.29,item/seeds/entro_seeds,illustrated,
 mysticalagriculture,8.0.29,item/seeds/phantom_seeds,illustrated,
 mysticalagriculture,8.0.29,item/seeds/sculk_seeds,illustrated,
-mysticalagriculture,8.0.29,item/seeds/xychorium_gem_seeds,review,Check aspect and frame timing
-mysticalagriculture,8.0.29,jei/soul_extractor,review,Needs dedicated drawing or model verification
+mysticalagriculture,8.0.29,item/seeds/xychorium_gem_seeds,illustrated,
+mysticalagriculture,8.0.29,jei/soul_extractor,illustrated,
 mysticalautomation,1.0.8,block/awakening_altarnator_front,illustrated,
 mysticalautomation,1.0.8,block/awakening_altarnator_front_on,illustrated,
 mysticalautomation,1.0.8,block/crafter_front,illustrated,
@@ -506,7 +506,7 @@ mysticalautomation,1.0.8,block/enchanternator_front_on,illustrated,
 mysticalautomation,1.0.8,block/farmer_front,illustrated,
 mysticalautomation,1.0.8,block/farmer_front_on,illustrated,
 mysticalautomation,1.0.8,block/fertilizer_front,illustrated,
-mysticalautomation,1.0.8,block/fertilizer_front_on,review,Check aspect and frame timing
+mysticalautomation,1.0.8,block/fertilizer_front_on,illustrated,
 mysticalautomation,1.0.8,block/infuser_front,illustrated,
 mysticalautomation,1.0.8,block/infuser_front_on,illustrated,
 mysticalautomation,1.0.8,block/infusion_altarnator_front,illustrated,
@@ -518,8 +518,8 @@ mysticalautomation,1.0.8,gui/farmer,illustrated,
 mysticalautomation,1.0.8,gui/fertilizer,illustrated,
 mysticalautomation,1.0.8,gui/infuser,illustrated,
 mysticalautomation,1.0.8,gui/infusion_altarnator,illustrated,
-mysticalautomation,1.0.8,jei/farmer,review,Needs dedicated drawing or model verification
-potionsmaster,1.0.1,blue-potion,review,Needs dedicated drawing or model verification
+mysticalautomation,1.0.8,jei/farmer,illustrated,
+potionsmaster,1.0.1,blue-potion,illustrated,
 potionsmaster,1.0.1,item/activated_charcoal,illustrated,
 potionsmaster,1.0.1,item/allthemodium_powder,illustrated,
 potionsmaster,1.0.1,item/aluminium_powder,illustrated,
@@ -709,15 +709,15 @@ theurgy,1.78.0,block/logistics_node,illustrated,
 theurgy,1.78.0,block/logistics_node_base,illustrated,
 theurgy,1.78.0,block/logistics_node_connector,illustrated,
 theurgy,1.78.0,block/mercury_catalyst,illustrated,
-theurgy,1.78.0,block/overlay/white,review,Needs dedicated drawing or model verification
+theurgy,1.78.0,block/overlay/white,native,"Solid fill, empty sentinel or renderer utility."
 theurgy,1.78.0,block/pyromantic_brazier,illustrated,
 theurgy,1.78.0,block/pyromantic_brazier_lit,illustrated,
 theurgy,1.78.0,block/reformation_result_pedestal,illustrated,
 theurgy,1.78.0,block/reformation_source_pedestal,illustrated,
 theurgy,1.78.0,block/reformation_target_pedestal,illustrated,
-theurgy,1.78.0,block/sal_ammoniac/flow,review,Check aspect and frame timing
-theurgy,1.78.0,block/sal_ammoniac/overlay,review,Needs dedicated drawing or model verification
-theurgy,1.78.0,block/sal_ammoniac/still,review,Check aspect and frame timing
+theurgy,1.78.0,block/sal_ammoniac/flow,illustrated,
+theurgy,1.78.0,block/sal_ammoniac/overlay,illustrated,
+theurgy,1.78.0,block/sal_ammoniac/still,illustrated,
 theurgy,1.78.0,block/sal_ammoniac_accumulator,illustrated,
 theurgy,1.78.0,block/sal_ammoniac_ore,illustrated,
 theurgy,1.78.0,block/sal_ammoniac_tank,illustrated,
@@ -880,7 +880,7 @@ theurgy,1.78.0,item/sulfur_attuned_divination_rod_rare/divination_rod_searching,
 theurgy,1.78.0,item/sulfur_ingot,illustrated,
 theurgy,1.78.0,item/the_hermetica,illustrated,
 theurgy,1.78.0,item/unfired_jar,illustrated,
-theurgy,1.78.0,misc/blank,review,Needs dedicated drawing or model verification
+theurgy,1.78.0,misc/blank,native,"Solid fill, empty sentinel or renderer utility."
 theurgy,1.78.0,particle/bubble,illustrated,
 theurgy,1.78.0,particle/bubble_pop_0,illustrated,
 theurgy,1.78.0,particle/bubble_pop_1,illustrated,

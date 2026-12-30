@@ -1,0 +1,19 @@
+{
+  "block/bogeys/standard/radial_body": {"kind":"alloy","grid":[64,64,1,1],"dye":"g3","poses":["23c0c69f3cf32f"]},
+  "block/smokestack/diesel": {"kind":"alloy","grid":[16,16,1,1],"dye":"g4","poses":["61ac1203f73ee4"]},
+  "item/dev_caps/bosbesballon": {"kind":"alloy","grid":[32,32,1,1],"dye":"c61","poses":["016214dc39ee9b"]},
+  "item/dev_caps/crown": {"kind":"alloy","grid":[32,16,1,1],"dye":"c61","poses":["2d5cf7a0cc5abe"]},
+  "item/dev_caps/demon": {"kind":"alloy","grid":[16,16,1,1],"dye":"a23","poses":["f435ce88bee045"]},
+  "item/dev_caps/headphones": {"kind":"alloy","grid":[16,16,1,1],"dye":"p31","poses":["2409806fad2d11"]},
+  "item/dev_caps/ithundxr": {"kind":"alloy","grid":[32,16,1,1],"dye":"c31","poses":["5be2f0391128f6"]},
+  "item/dev_caps/littlechasiu": {"kind":"alloy","grid":[64,64,1,1],"dye":"k10","poses":["15570000464694"]},
+  "item/dev_caps/neoncitydrifter": {"kind":"alloy","grid":[32,32,1,1],"dye":"b43","poses":["09a9d53900ced2"]},
+  "item/dev_caps/pride": {"kind":"alloy","grid":[64,64,1,1],"dye":"c60","poses":["59b86b19b624b1"]},
+  "item/dev_caps/rabbitminers": {"kind":"alloy","grid":[16,16,1,1],"dye":"y41","poses":["0eadcb76ef54a1"]},
+  "item/dev_caps/rileyhighline": {"kind":"alloy","grid":[64,64,1,1],"dye":"u60","poses":["8601da835535f8"]},
+  "item/dev_caps/stonks_hat": {"kind":"cloth","grid":[32,32,1,1],"dye":"d20","poses":["395a36a8727bc2"]},
+  "item/dev_caps/stonks_hat_blue": {"kind":"cloth","grid":[32,32,1,1],"dye":"q43","poses":["1ea12f79ad7fd0"]},
+  "item/dev_caps/stonks_hat_red": {"kind":"cloth","grid":[32,32,1,1],"dye":"b33","poses":["dadf0bdc114907"]},
+  "item/dev_caps/tropheusjay": {"kind":"alloy","grid":[64,64,1,1],"dye":"i43","poses":["e75205f66eae8c"]},
+  "item/dev_caps/turtle": {"kind":"alloy","grid":[64,64,1,1],"dye":"j42","poses":["96c0bab93831c9"]}
+}

@@ -1,0 +1,12 @@
+{
+  "block/arresting_hook/arresting_hook_0": {"kind":"alloy","grid":[16,16,1,1],"dye":"g2","poses":["7f71dba5da528c"]},
+  "block/arresting_hook/arresting_hook_1": {"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["a0b626be6bd2a5"]},
+  "block/ballast/above_connected": {"kind":"alloy","grid":[64,64,1,1],"dye":"g4","poses":["ff28d73b30e1c5"]},
+  "block/ballast/ballast_all_connected": {"kind":"alloy","grid":[64,64,1,1],"dye":"g5","poses":["f4d17850b7667b"]},
+  "block/ballast/below_connected": {"kind":"alloy","grid":[64,64,1,1],"dye":"g4","poses":["ff28d73b30e1c5"]},
+  "block/barometer/barometer_details": {"kind":"alloy","grid":[32,32,1,1],"dye":"g4","poses":["13dee2b2d0f800"]},
+  "block/rockcutting_base": {"kind":"stone","grid":[51,84,1,1],"dye":"g3","poses":["d7ecdf9e51ff8b"]},
+  "block/sonar/emissive": {"kind":"alloy","grid":[32,32,1,1],"dye":"g5","poses":["d7f7cb9227dc96"]},
+  "block/steel_cable/winch_steel_coil_scroll": {"kind":"alloy","grid":[16,32,1,1],"dye":"g2","poses":["6ec9a3bfe00792"]},
+  "item/pressure_goggles_model": {"kind":"alloy","grid":[16,16,1,1],"dye":"y22","poses":["fa1c0da3c7578f"]}
+}

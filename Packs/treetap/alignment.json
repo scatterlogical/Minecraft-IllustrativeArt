@@ -1,0 +1,6 @@
+{
+  "block/bucket_top": {"kind":"alloy","grid":[16,16,1,1],"dye":"g9","poses":["43a6c2decf4329"]},
+  "block/ceramic_bucket_top": {"kind":"alloy","grid":[16,16,1,1],"dye":"c51","poses":["505742109f3de7"]},
+  "block/tap": {"kind":"alloy","grid":[16,16,1,1],"dye":"b52","poses":["335a3d8773eb48"]},
+  "block/wooden_bucket_top": {"kind":"join","grid":[16,16,1,1],"dye":"d31","poses":["5b2bf4bf3226e3"]}
+}

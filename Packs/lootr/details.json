@@ -1,0 +1,10 @@
+{
+  "chest_trapped": {"kind":"join","grid":[64,64,1,1],"dye":"d33","poses":["af135e68e0a004"]},
+  "chest_trapped_opened": {"kind":"join","grid":[64,64,1,1],"dye":"c31","poses":["0503666e30759d"]},
+  "old_chest": {"kind":"join","grid":[64,64,1,1],"dye":"d31","poses":["8ff23c09dc9b92"]},
+  "old_chest_opened": {"kind":"join","grid":[64,64,1,1],"dye":"p40","poses":["7b5b53cdf3ae92"]},
+  "old_chest_trapped": {"kind":"join","grid":[64,64,1,1],"dye":"d33","poses":["7dfa6d77a7e6ab"]},
+  "old_chest_trapped_opened": {"kind":"join","grid":[64,64,1,1],"dye":"p40","poses":["cd88219ef9a147"]},
+  "old_shulker": {"kind":"alloy","grid":[64,64,1,1],"dye":"b61","poses":["838d72835c3b5b"]},
+  "old_shulker_opened": {"kind":"alloy","grid":[64,64,1,1],"dye":"t60","poses":["936bef87dab63a"]}
+}

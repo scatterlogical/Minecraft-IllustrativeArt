@@ -2,7 +2,5 @@
   "namespace": "crittersandcompanions",
   "version": "2.7.1",
   "native": {},
-  "review": {
-    "item/armor/acorn": "Check mapped mesh UVs"
-  }
+  "review": {}
 }

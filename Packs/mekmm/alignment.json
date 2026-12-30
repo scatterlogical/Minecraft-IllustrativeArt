@@ -1,0 +1,16 @@
+{
+  "block/chemical_tank/chemical_tank_max": {"kind":"alloy","grid":[64,64,1,1],"dye":"g5","poses":["183dcacbb4543a"]},
+  "block/chemical_tank/chemical_tank_mid": {"kind":"alloy","grid":[64,64,1,1],"dye":"g5","poses":["e6ddfd58ddfaf4"]},
+  "block/factory/planting/planting_factory_front2": {"kind":"alloy","grid":[16,16,1,1],"dye":"g5","poses":["53f2da038f29b0"]},
+  "block/large_machine/large_antiprotonic_nucleosynthesizer/base": {"kind":"alloy","grid":[256,256,1,1],"dye":"g5","poses":["4ee6065134f48f"]},
+  "block/large_machine/large_antiprotonic_nucleosynthesizer/light_off": {"kind":"shine","grid":[32,32,1,1],"dye":"g6","poses":["f34a41cee3f200"]},
+  "block/large_machine/large_antiprotonic_nucleosynthesizer/light_on": {"kind":"shine","grid":[32,32,1,1],"dye":"u72","poses":["d6d0122dbbcab2"]},
+  "block/large_machine/large_chemical_infuser/base": {"kind":"alloy","grid":[256,256,1,1],"dye":"g2","poses":["c7ef6b3c706ae1"]},
+  "block/large_machine/large_electrolytic_separator/base": {"kind":"alloy","grid":[256,256,1,1],"dye":"g2","poses":["dd644a74d2ca25"]},
+  "block/large_machine/large_gas_burning_generator/base": {"kind":"alloy","grid":[128,128,1,1],"dye":"g2","poses":["fdc5d70e93e6b6"]},
+  "block/large_machine/large_heat_generator/base": {"kind":"alloy","grid":[256,256,1,1],"dye":"g2","poses":["6e6a229eb7281b"]},
+  "block/large_machine/large_pigment_mixer/base": {"kind":"alloy","grid":[256,256,1,1],"dye":"g2","poses":["22456be95feb80"]},
+  "block/large_machine/large_rotary_condensentrator/base": {"kind":"alloy","grid":[128,128,1,1],"dye":"g2","poses":["cc1df827e43993"]},
+  "block/large_machine/large_solar_neutron_activator/base": {"kind":"alloy","grid":[256,256,1,1],"dye":"g2","poses":["d748055b1b1def"]},
+  "block/planting_station/side2": {"kind":"alloy","grid":[16,16,1,1],"dye":"g5","poses":["6a4a861a1c2264"]}
+}

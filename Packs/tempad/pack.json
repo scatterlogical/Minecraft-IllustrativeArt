@@ -5,13 +5,5 @@
     "gui/sprites/guide/images/tva": "identity_mark",
     "gui/sprites/screen/new_location": "transparent_placeholder"
   },
-  "review": {
-    "block/metronome_side": "Check aspect and frame timing",
-    "item/chronometer": "Check aspect and frame timing",
-    "item/chronon_generator": "Check aspect and frame timing",
-    "item/creative_chronometer": "Check aspect and frame timing",
-    "item/screening_device_enabled": "Check aspect and frame timing",
-    "item/tempad/screen_on": "Needs dedicated drawing or model verification",
-    "widget/energy_bar_full": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

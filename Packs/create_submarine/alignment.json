@@ -1,0 +1,12 @@
+{
+  "block/barometer/barometer_frame": {"kind":"alloy","grid":[32,32,1,1],"dye":"n40","poses":["98c041be1cfd2d"]},
+  "block/electrolyzer/electrolyzer": {"kind":"alloy","grid":[128,128,1,1],"dye":"b51","poses":["2b5d2d39affc9b"]},
+  "block/industrial_alarm/iron_lamp": {"kind":"stone","grid":[16,16,1,1],"dye":"g1","poses":["d6b9ccf43a5c1c"]},
+  "block/propeller": {"kind":"alloy","grid":[32,32,1,1],"dye":"g3","poses":["a14290f0f59f74"]},
+  "block/submarine_propeller/2x2_base": {"kind":"alloy","grid":[128,128,1,1],"dye":"g3","poses":["2bc81920102d14"]},
+  "block/submarine_propeller/3x3_base": {"kind":"alloy","grid":[256,256,1,1],"dye":"g3","poses":["c73adc6c11a499"]},
+  "item/pressure_goggles_frame": {"kind":"alloy","grid":[16,16,1,1],"dye":"a32","poses":["62da70a5a0f207"]},
+  "item/pressure_goggles_lens": {"kind":"pane","grid":[16,16,1,1],"dye":"b42","poses":["8a2824ebf12948"]},
+  "item/submarine_staff/submarine_crystal_staff": {"kind":"alloy","grid":[128,128,1,1],"dye":"c52","poses":["b421c9825143c4"]},
+  "item/submarine_staff/submarine_main_staff": {"kind":"alloy","grid":[128,128,1,1],"dye":"c52","poses":["622ce1e7e59d17"]}
+}

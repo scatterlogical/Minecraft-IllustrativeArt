@@ -13,21 +13,9 @@
     "gui/sprites/media/youtube": "identity_mark",
     "gui/sprites/media/patreon": "identity_mark",
     "gui/sprites/media/curseforge": "identity_mark",
-    "gui/sprites/media/discord": "identity_mark"
+    "gui/sprites/media/discord": "identity_mark",
+    "map/decorations/dummy2": "Verified fully transparent renderer pass.",
+    "map/decorations/dummy1": "Verified fully transparent renderer pass."
   },
-  "review": {
-    "block/soft_fluids/dragon_breath_liquid": "Check aspect and frame timing",
-    "block/soft_fluids/honey_liquid": "Check aspect and frame timing",
-    "block/soft_fluids/magma_flow": "Check aspect and frame timing",
-    "block/soft_fluids/magma_still": "Check aspect and frame timing",
-    "block/soft_fluids/milk_liquid": "Check aspect and frame timing",
-    "block/soft_fluids/potion_flow": "Check aspect and frame timing",
-    "block/soft_fluids/potion_still": "Check aspect and frame timing",
-    "block/soft_fluids/soup_liquid": "Check aspect and frame timing",
-    "block/soft_fluids/xp_flow": "Check aspect and frame timing",
-    "block/soft_fluids/xp_still": "Check aspect and frame timing",
-    "map/decorations/dummy1": "Check interface layout and sprite bounds",
-    "map/decorations/dummy2": "Check interface layout and sprite bounds",
-    "map/decorations/generic_structure": "Check interface layout and sprite bounds"
-  }
+  "review": {}
 }

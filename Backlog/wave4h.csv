@@ -1,17 +1,17 @@
 namespace,version,path,treatment,note
-ae2,19.2.17,block/debug/cube_gen,review,Needs dedicated drawing or model verification
-ae2,19.2.17,block/debug/energy_gen,review,Needs dedicated drawing or model verification
-ae2,19.2.17,block/debug/item_gen,review,Needs dedicated drawing or model verification
-ae2,19.2.17,block/debug/phantom_node,review,Needs dedicated drawing or model verification
+ae2,19.2.17,block/debug/cube_gen,illustrated,
+ae2,19.2.17,block/debug/energy_gen,illustrated,
+ae2,19.2.17,block/debug/item_gen,illustrated,
+ae2,19.2.17,block/debug/phantom_node,illustrated,
 ae2,19.2.17,block/drive/drive_inside_bottom,illustrated,
 ae2,19.2.17,block/drive/drive_inside_top,illustrated,
-ae2,19.2.17,block/fluix_block_center,review,Check aspect and frame timing
-ae2,19.2.17,block/fluix_block_empty,review,Needs dedicated drawing or model verification
-ae2,19.2.17,block/fluix_block_h,review,Check aspect and frame timing
-ae2,19.2.17,block/fluix_block_v,review,Check aspect and frame timing
+ae2,19.2.17,block/fluix_block_center,illustrated,
+ae2,19.2.17,block/fluix_block_empty,illustrated,
+ae2,19.2.17,block/fluix_block_h,illustrated,
+ae2,19.2.17,block/fluix_block_v,illustrated,
 ae2,19.2.17,block/glass/quartz_glass_item,illustrated,
-ae2,19.2.17,block/mysterious_cube_side,review,Check aspect and frame timing
-ae2,19.2.17,block/mysterious_cube_top,review,Check aspect and frame timing
+ae2,19.2.17,block/mysterious_cube_side,illustrated,
+ae2,19.2.17,block/mysterious_cube_top,illustrated,
 ae2,19.2.17,gui/sprites/big_scroller,illustrated,
 ae2,19.2.17,gui/sprites/big_scroller_disabled,illustrated,
 ae2,19.2.17,gui/sprites/button,illustrated,
@@ -20,36 +20,36 @@ ae2,19.2.17,gui/sprites/button_highlighted,illustrated,
 ae2,19.2.17,gui/sprites/small_scroller,illustrated,
 ae2,19.2.17,gui/sprites/small_scroller_disabled,illustrated,
 ae2,19.2.17,gui/sprites/vertical_buttons_bg,illustrated,
-ae2,19.2.17,guis/assembler_matrix,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/circuit_cutter,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/config_modifier,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/crystal_assembler,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/csb_bridge,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/exp_pattern,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/exp_pattern_provider,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/framing_saw_pattern,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/network_analyser,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/output_direction,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/pattern_config,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/precise_storage_bus,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/quantum_armor_setting_config,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/quantum_armor_style_config,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/set_output_sides,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/tick_analyser,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/void_cell,review,Needs dedicated drawing or model verification
-ae2,19.2.17,guis/wireless_hub,review,Needs dedicated drawing or model verification
-ae2,19.2.17,item/debug/chunk_loader,review,Needs dedicated drawing or model verification
-ae2,19.2.17,item/debug/cube_gen,review,Needs dedicated drawing or model verification
-ae2,19.2.17,item/debug/energy_gen,review,Needs dedicated drawing or model verification
-ae2,19.2.17,item/debug/eraser,review,Needs dedicated drawing or model verification
-ae2,19.2.17,item/debug/item_gen,review,Needs dedicated drawing or model verification
-ae2,19.2.17,item/debug/meteorite_placer,review,Needs dedicated drawing or model verification
-ae2,19.2.17,item/debug/phantom_node,review,Needs dedicated drawing or model verification
-ae2,19.2.17,item/debug/replicator_card,review,Needs dedicated drawing or model verification
-ae2,19.2.17,patchouli/patchouli_filler,review,Needs dedicated drawing or model verification
-ae2,19.2.17,wtlib/guis/crafting,review,Needs dedicated drawing or model verification
-ae2,19.2.17,wtlib/guis/icons,review,Needs dedicated drawing or model verification
-ae2,19.2.17,xei/crystal_fixer,review,Needs dedicated drawing or model verification
+ae2,19.2.17,guis/assembler_matrix,illustrated,
+ae2,19.2.17,guis/circuit_cutter,illustrated,
+ae2,19.2.17,guis/config_modifier,illustrated,
+ae2,19.2.17,guis/crystal_assembler,illustrated,
+ae2,19.2.17,guis/csb_bridge,illustrated,
+ae2,19.2.17,guis/exp_pattern,illustrated,
+ae2,19.2.17,guis/exp_pattern_provider,illustrated,
+ae2,19.2.17,guis/framing_saw_pattern,illustrated,
+ae2,19.2.17,guis/network_analyser,illustrated,
+ae2,19.2.17,guis/output_direction,illustrated,
+ae2,19.2.17,guis/pattern_config,illustrated,
+ae2,19.2.17,guis/precise_storage_bus,illustrated,
+ae2,19.2.17,guis/quantum_armor_setting_config,illustrated,
+ae2,19.2.17,guis/quantum_armor_style_config,illustrated,
+ae2,19.2.17,guis/set_output_sides,illustrated,
+ae2,19.2.17,guis/tick_analyser,illustrated,
+ae2,19.2.17,guis/void_cell,illustrated,
+ae2,19.2.17,guis/wireless_hub,illustrated,
+ae2,19.2.17,item/debug/chunk_loader,illustrated,
+ae2,19.2.17,item/debug/cube_gen,illustrated,
+ae2,19.2.17,item/debug/energy_gen,illustrated,
+ae2,19.2.17,item/debug/eraser,illustrated,
+ae2,19.2.17,item/debug/item_gen,illustrated,
+ae2,19.2.17,item/debug/meteorite_placer,illustrated,
+ae2,19.2.17,item/debug/phantom_node,illustrated,
+ae2,19.2.17,item/debug/replicator_card,illustrated,
+ae2,19.2.17,patchouli/patchouli_filler,illustrated,
+ae2,19.2.17,wtlib/guis/crafting,illustrated,
+ae2,19.2.17,wtlib/guis/icons,illustrated,
+ae2,19.2.17,xei/crystal_fixer,illustrated,
 expandedae,2.1.1,block/crafting/exp_crafting_accelerator_128,illustrated,
 expandedae,2.1.1,block/crafting/exp_crafting_accelerator_128_light,illustrated,
 expandedae,2.1.1,block/crafting/exp_crafting_accelerator_128k,illustrated,
@@ -60,8 +60,8 @@ expandedae,2.1.1,block/crafting/exp_crafting_accelerator_16k,illustrated,
 expandedae,2.1.1,block/crafting/exp_crafting_accelerator_16k_light,illustrated,
 expandedae,2.1.1,block/crafting/exp_crafting_accelerator_1k,illustrated,
 expandedae,2.1.1,block/crafting/exp_crafting_accelerator_1k_light,illustrated,
-expandedae,2.1.1,block/crafting/exp_crafting_accelerator_1m,review,Check aspect and frame timing
-expandedae,2.1.1,block/crafting/exp_crafting_accelerator_1m_light,review,Check aspect and frame timing
+expandedae,2.1.1,block/crafting/exp_crafting_accelerator_1m,illustrated,
+expandedae,2.1.1,block/crafting/exp_crafting_accelerator_1m_light,illustrated,
 expandedae,2.1.1,block/crafting/exp_crafting_accelerator_2,illustrated,
 expandedae,2.1.1,block/crafting/exp_crafting_accelerator_256,illustrated,
 expandedae,2.1.1,block/crafting/exp_crafting_accelerator_256_light,illustrated,
@@ -113,8 +113,8 @@ expandedae,2.1.1,block/generics/side,illustrated,
 expandedae,2.1.1,block/generics/top,illustrated,
 expandedae,2.1.1,gui/states,illustrated,
 expandedae,2.1.1,item/advanced_blocking_card,illustrated,
-expandedae,2.1.1,item/artificial_universe_cell,review,Check aspect and frame timing
-expandedae,2.1.1,item/artificial_universe_cell_blank,review,Check aspect and frame timing
+expandedae,2.1.1,item/artificial_universe_cell,illustrated,
+expandedae,2.1.1,item/artificial_universe_cell_blank,illustrated,
 expandedae,2.1.1,item/artificial_universe_cell_housing,illustrated,
 expandedae,2.1.1,item/artificial_universe_component,illustrated,
 expandedae,2.1.1,item/auto_complete_card,illustrated,
@@ -123,9 +123,9 @@ expandedae,2.1.1,item/ext_pattern_provider_upgrader,illustrated,
 expandedae,2.1.1,item/greater_accel_card,illustrated,
 expandedae,2.1.1,item/pattern_refiller_card,illustrated,
 expandedae,2.1.1,item/sticky_card,illustrated,
-expandedae,2.1.1,item/unused/base_card,review,Needs dedicated drawing or model verification
-expandedae,2.1.1,item/unused/greater_acceleration_card,review,Needs dedicated drawing or model verification
-expandedae,2.1.1,item/unused/sticky_card_alternative,review,Needs dedicated drawing or model verification
+expandedae,2.1.1,item/unused/base_card,illustrated,
+expandedae,2.1.1,item/unused/greater_acceleration_card,illustrated,
+expandedae,2.1.1,item/unused/sticky_card_alternative,illustrated,
 expandedae,2.1.1,item/wireless_exp_encoding_terminal,illustrated,
 expandedae,2.1.1,part/exp_encoding_terminal,illustrated,
 expandedae,2.1.1,part/exp_encoding_terminal_bright,illustrated,
@@ -150,9 +150,9 @@ extendedae,1.21-2.2.35-neoforge,block/assembler_matrix/wall_block,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/caner/base,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/circuit_cutter/frame,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/circuit_cutter/saw_off,illustrated,
-extendedae,1.21-2.2.35-neoforge,block/circuit_cutter/saw_on,review,Check aspect and frame timing
+extendedae,1.21-2.2.35-neoforge,block/circuit_cutter/saw_on,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/crystal_assembler/off,illustrated,
-extendedae,1.21-2.2.35-neoforge,block/crystal_assembler/on,review,Check aspect and frame timing
+extendedae,1.21-2.2.35-neoforge,block/crystal_assembler/on,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/crystal_assembler/top,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/crystal_fixer/base,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/drive/void_cell,illustrated,
@@ -177,27 +177,27 @@ extendedae,1.21-2.2.35-neoforge,block/extended_drive/ex_drive_side,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/extended_drive/ex_drive_top,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/extended_inscriber/base,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/extended_inscriber/ex_inscriber_inside,illustrated,
-extendedae,1.21-2.2.35-neoforge,block/fishbig/arm,review,Needs dedicated drawing or model verification
-extendedae,1.21-2.2.35-neoforge,block/fishbig/body,review,Needs dedicated drawing or model verification
-extendedae,1.21-2.2.35-neoforge,block/fishbig/button,review,Needs dedicated drawing or model verification
-extendedae,1.21-2.2.35-neoforge,block/fishbig/hair,review,Needs dedicated drawing or model verification
-extendedae,1.21-2.2.35-neoforge,block/fishbig/hair2,review,Needs dedicated drawing or model verification
-extendedae,1.21-2.2.35-neoforge,block/fishbig/head,review,Needs dedicated drawing or model verification
-extendedae,1.21-2.2.35-neoforge,block/fishbig/leg,review,Needs dedicated drawing or model verification
-extendedae,1.21-2.2.35-neoforge,block/fishbig/leg2,review,Needs dedicated drawing or model verification
+extendedae,1.21-2.2.35-neoforge,block/fishbig/arm,illustrated,
+extendedae,1.21-2.2.35-neoforge,block/fishbig/body,illustrated,
+extendedae,1.21-2.2.35-neoforge,block/fishbig/button,illustrated,
+extendedae,1.21-2.2.35-neoforge,block/fishbig/hair,illustrated,
+extendedae,1.21-2.2.35-neoforge,block/fishbig/hair2,illustrated,
+extendedae,1.21-2.2.35-neoforge,block/fishbig/head,illustrated,
+extendedae,1.21-2.2.35-neoforge,block/fishbig/leg,illustrated,
+extendedae,1.21-2.2.35-neoforge,block/fishbig/leg2,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/generics/back,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/generics/front,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/generics/side,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/large_entro_bud,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/machine_frame,illustrated,
-extendedae,1.21-2.2.35-neoforge,block/mddyue/arm,review,Needs dedicated drawing or model verification
-extendedae,1.21-2.2.35-neoforge,block/mddyue/body,review,Needs dedicated drawing or model verification
-extendedae,1.21-2.2.35-neoforge,block/mddyue/button,review,Needs dedicated drawing or model verification
-extendedae,1.21-2.2.35-neoforge,block/mddyue/hair,review,Needs dedicated drawing or model verification
-extendedae,1.21-2.2.35-neoforge,block/mddyue/hair2,review,Needs dedicated drawing or model verification
-extendedae,1.21-2.2.35-neoforge,block/mddyue/head,review,Needs dedicated drawing or model verification
-extendedae,1.21-2.2.35-neoforge,block/mddyue/leg,review,Needs dedicated drawing or model verification
-extendedae,1.21-2.2.35-neoforge,block/mddyue/leg2,review,Needs dedicated drawing or model verification
+extendedae,1.21-2.2.35-neoforge,block/mddyue/arm,illustrated,
+extendedae,1.21-2.2.35-neoforge,block/mddyue/body,illustrated,
+extendedae,1.21-2.2.35-neoforge,block/mddyue/button,illustrated,
+extendedae,1.21-2.2.35-neoforge,block/mddyue/hair,illustrated,
+extendedae,1.21-2.2.35-neoforge,block/mddyue/hair2,illustrated,
+extendedae,1.21-2.2.35-neoforge,block/mddyue/head,illustrated,
+extendedae,1.21-2.2.35-neoforge,block/mddyue/leg,illustrated,
+extendedae,1.21-2.2.35-neoforge,block/mddyue/leg2,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/medium_entro_bud,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/oversize_interface,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/silicon_block,illustrated,
@@ -238,7 +238,7 @@ extendedae,1.21-2.2.35-neoforge,block/wireless_hub/wireless_hub_purple,illustrat
 extendedae,1.21-2.2.35-neoforge,block/wireless_hub/wireless_hub_red,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/wireless_hub/wireless_hub_white,illustrated,
 extendedae,1.21-2.2.35-neoforge,block/wireless_hub/wireless_hub_yellow,illustrated,
-extendedae,1.21-2.2.35-neoforge,guis/nicons,review,Needs dedicated drawing or model verification
+extendedae,1.21-2.2.35-neoforge,guis/nicons,illustrated,
 extendedae,1.21-2.2.35-neoforge,item/concurrent_processor,illustrated,
 extendedae,1.21-2.2.35-neoforge,item/concurrent_processor_press,illustrated,
 extendedae,1.21-2.2.35-neoforge,item/concurrent_processor_print,illustrated,
@@ -257,7 +257,7 @@ extendedae,1.21-2.2.35-neoforge,item/quartz_blend,illustrated,
 extendedae,1.21-2.2.35-neoforge,item/void_cell,illustrated,
 extendedae,1.21-2.2.35-neoforge,item/wireless_connector_upgrade,illustrated,
 extendedae,1.21-2.2.35-neoforge,part/active_formation_plane,illustrated,
-extendedae,1.21-2.2.35-neoforge,part/active_formation_plane_on,review,Check aspect and frame timing
+extendedae,1.21-2.2.35-neoforge,part/active_formation_plane_on,illustrated,
 extendedae,1.21-2.2.35-neoforge,part/ex_emc_export_bus,illustrated,
 extendedae,1.21-2.2.35-neoforge,part/ex_emc_import_bus,illustrated,
 extendedae,1.21-2.2.35-neoforge,part/ex_emc_interface,illustrated,
@@ -266,7 +266,7 @@ extendedae,1.21-2.2.35-neoforge,part/oversize_interface_back,illustrated,
 extendedae,1.21-2.2.35-neoforge,part/oversize_interface_sides,illustrated,
 extendedae,1.21-2.2.35-neoforge,part/precise_storage_bus_base,illustrated,
 extendedae,1.21-2.2.35-neoforge,part/smart_annihilation_plane,illustrated,
-extendedae,1.21-2.2.35-neoforge,part/smart_annihilation_plane_on,review,Check aspect and frame timing
+extendedae,1.21-2.2.35-neoforge,part/smart_annihilation_plane_on,illustrated,
 extendedae,1.21-2.2.35-neoforge,part/threshold_emitter,illustrated,
 extendedae,1.21-2.2.35-neoforge,part/threshold_export_bus,illustrated,
 extradisks,1.21.1-4.0.15,block/1024k_item_storage_block,illustrated,
@@ -395,13 +395,13 @@ megacells,4.11.0,part/mega_monitor_sides,illustrated,
 modularrouters,13.2.7,block/modular_router_back,illustrated,
 modularrouters,13.2.7,block/modular_router_bottom,illustrated,
 modularrouters,13.2.7,block/modular_router_front,illustrated,
-modularrouters,13.2.7,block/modular_router_front_active,review,Check aspect and frame timing
+modularrouters,13.2.7,block/modular_router_front_active,illustrated,
 modularrouters,13.2.7,block/modular_router_other,illustrated,
 modularrouters,13.2.7,block/modular_router_side,illustrated,
 modularrouters,13.2.7,block/modular_router_top,illustrated,
 modularrouters,13.2.7,block/port_closed,illustrated,
 modularrouters,13.2.7,block/port_open,illustrated,
-modularrouters,13.2.7,block/template_frame,native,Keep technical helper texture
+modularrouters,13.2.7,block/template_frame,illustrated,
 modularrouters,13.2.7,gui/bulkitemfilter,illustrated,
 modularrouters,13.2.7,gui/energy_widget,illustrated,
 modularrouters,13.2.7,gui/inspectionfilter,illustrated,
@@ -471,12 +471,12 @@ modularrouters,13.2.7,item/upgrade/stack_upgrade,illustrated,
 modularrouters,13.2.7,item/upgrade/sync_upgrade,illustrated,
 modularrouters,13.2.7,item/upgrade/upgrade_layer0,illustrated,
 modularrouters,13.2.7,item/upgrade/upgrade_layer1,illustrated,
-modularrouters,13.2.7,misc/particleblob,review,Needs dedicated drawing or model verification
-modularrouters,13.2.7,patchouli/augments,review,Needs dedicated drawing or model verification
-modularrouters,13.2.7,patchouli/bulk_filter,review,Needs dedicated drawing or model verification
-modularrouters,13.2.7,patchouli/modular_router,review,Needs dedicated drawing or model verification
-modularrouters,13.2.7,patchouli/module_gui,review,Needs dedicated drawing or model verification
-modularrouters,13.2.7,patchouli/router_gui,review,Needs dedicated drawing or model verification
+modularrouters,13.2.7,misc/particleblob,illustrated,
+modularrouters,13.2.7,patchouli/augments,native,Guide reference screenshot of an actual interface or build.
+modularrouters,13.2.7,patchouli/bulk_filter,native,Guide reference screenshot of an actual interface or build.
+modularrouters,13.2.7,patchouli/modular_router,native,Guide reference screenshot of an actual interface or build.
+modularrouters,13.2.7,patchouli/module_gui,native,Guide reference screenshot of an actual interface or build.
+modularrouters,13.2.7,patchouli/router_gui,native,Guide reference screenshot of an actual interface or build.
 refinedstorage,2.0.9,block/autocrafting_monitor/back,illustrated,
 refinedstorage,2.0.9,block/autocrafting_monitor/front,illustrated,
 refinedstorage,2.0.9,block/autocrafting_monitor/left,illustrated,
@@ -514,7 +514,7 @@ refinedstorage,2.0.9,block/storage_monitor/right,illustrated,
 refinedstorage,2.0.9,block/storage_monitor/top,illustrated,
 refinedstorage,2.0.9,gui/sprites/grid/tenth_anniversary_ribbon,illustrated,
 refinedstorage,2.0.9,gui/tenth_anniversary,illustrated,
-refinedstorage,2.0.9,tenth_anniversary_cape,review,Needs dedicated drawing or model verification
+refinedstorage,2.0.9,tenth_anniversary_cape,native,"Project mark, contributor skin or commemorative cape."
 rftoolsstorage,1.21-6.0.5,block/machinecraftingmanager,illustrated,
 rftoolsstorage,1.21-6.0.5,block/machinecraftingmanager_top,illustrated,
 rftoolsstorage,1.21-6.0.5,block/machinemodularstorage,illustrated,
@@ -522,7 +522,7 @@ rftoolsstorage,1.21-6.0.5,block/machinestoragescanner,illustrated,
 rftoolsstorage,1.21-6.0.5,block/overlayamount,illustrated,
 rftoolsstorage,1.21-6.0.5,block/overlayamountremote,illustrated,
 rftoolsstorage,1.21-6.0.5,block/overlaygeneric,illustrated,
-rftoolsstorage,1.21-6.0.5,block/overlaynone,review,Needs dedicated drawing or model verification
+rftoolsstorage,1.21-6.0.5,block/overlaynone,native,"Solid fill, empty sentinel or renderer utility."
 rftoolsstorage,1.21-6.0.5,block/overlayore,illustrated,
 rftoolsstorage,1.21-6.0.5,gui/craftinggrid,illustrated,
 rftoolsstorage,1.21-6.0.5,gui/craftingmanager,illustrated,
@@ -545,7 +545,7 @@ rftoolsstorage,1.21-6.0.5,item/storage/storagemoduletabletempty,illustrated,
 rftoolsstorage,1.21-6.0.5,item/storage/storagemoduletabletscanner,illustrated,
 rftoolsstorage,1.21-6.0.5,item/storagecontrolmoduleitem,illustrated,
 rftoolsstorage,1.21-6.0.5,item/tablet_scanner,illustrated,
-sophisticatedbackpacks,3.26.17,block/backpack_display_item_anchor,review,Needs dedicated drawing or model verification
+sophisticatedbackpacks,3.26.17,block/backpack_display_item_anchor,illustrated,
 sophisticatedbackpacks,3.26.17,item/advanced_alchemy_upgrade,illustrated,
 sophisticatedbackpacks,3.26.17,item/advanced_jukebox_upgrade,illustrated,
 sophisticatedbackpacks,3.26.17,item/advanced_mob_catcher_upgrade,illustrated,

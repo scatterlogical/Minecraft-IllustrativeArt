@@ -1,8 +1,8 @@
 {
   "namespace": "refinedstorage",
   "version": "2.0.9",
-  "native": {},
-  "review": {
-    "tenth_anniversary_cape": "Needs dedicated drawing or model verification"
-  }
+  "native": {
+    "tenth_anniversary_cape": "Project mark, contributor skin or commemorative cape."
+  },
+  "review": {}
 }

@@ -1,43 +1,43 @@
 namespace,version,path,treatment,note
 enderio,8.2.12-beta,block/advanced_capacitor_bank,illustrated,
 enderio,8.2.12-beta,block/alloy_smelter_front,illustrated,
-enderio,8.2.12-beta,block/alloy_smelter_front_active,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/alloy_smelter_front_active,illustrated,
 enderio,8.2.12-beta,block/basic_capacitor_bank,illustrated,
-enderio,8.2.12-beta,block/capacitor_additionals/1x1_full,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/capacitor_bank_bar_end,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/capacitor_bank_bar_energy,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/capacitor_bank_bar_full,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/corner_bl,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/corner_br,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/corner_tl,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/corner_tr,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/full,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/side_b,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/side_l,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/side_r,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/side_t,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/small_d,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/small_l,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/small_lr,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/small_r,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/small_u,review,Needs dedicated drawing or model verification
-enderio,8.2.12-beta,block/capacitor_additionals/small_ud,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/1x1_full,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/capacitor_bank_bar_end,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/capacitor_bank_bar_energy,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/capacitor_bank_bar_full,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/corner_bl,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/corner_br,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/corner_tl,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/corner_tr,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/full,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/side_b,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/side_l,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/side_r,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/side_t,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/small_d,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/small_l,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/small_lr,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/small_r,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/small_u,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/small_ud,illustrated,
 enderio,8.2.12-beta,block/clear_glass,illustrated,
-enderio,8.2.12-beta,block/cloud_seed_concentrated_flowing,review,Check aspect and frame timing
-enderio,8.2.12-beta,block/cloud_seed_concentrated_still,review,Check aspect and frame timing
-enderio,8.2.12-beta,block/cloud_seed_flowing,review,Check aspect and frame timing
-enderio,8.2.12-beta,block/cloud_seed_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/cloud_seed_concentrated_flowing,illustrated,
+enderio,8.2.12-beta,block/cloud_seed_concentrated_still,illustrated,
+enderio,8.2.12-beta,block/cloud_seed_flowing,illustrated,
+enderio,8.2.12-beta,block/cloud_seed_still,illustrated,
 enderio,8.2.12-beta,block/conductive_alloy_block,illustrated,
 enderio,8.2.12-beta,block/conduit/chemical,illustrated,
 enderio,8.2.12-beta,block/conduit/dense_me,illustrated,
 enderio,8.2.12-beta,block/conduit/ender_chemical,illustrated,
 enderio,8.2.12-beta,block/conduit/ender_energy,illustrated,
-enderio,8.2.12-beta,block/conduit/ender_fluid,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/conduit/ender_fluid,illustrated,
 enderio,8.2.12-beta,block/conduit/energy,illustrated,
 enderio,8.2.12-beta,block/conduit/enhanced_energy,illustrated,
 enderio,8.2.12-beta,block/conduit/fluid,illustrated,
 enderio,8.2.12-beta,block/conduit/heat,illustrated,
-enderio,8.2.12-beta,block/conduit/item,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/conduit/item,illustrated,
 enderio,8.2.12-beta,block/conduit/me,illustrated,
 enderio,8.2.12-beta,block/conduit/pressurized_chemical,illustrated,
 enderio,8.2.12-beta,block/conduit/pressurized_fluid,illustrated,
@@ -46,36 +46,36 @@ enderio,8.2.12-beta,block/conduit/redstone_active,illustrated,
 enderio,8.2.12-beta,block/conduit/rs,illustrated,
 enderio,8.2.12-beta,block/conduit_box,illustrated,
 enderio,8.2.12-beta,block/conduit_connector,illustrated,
-enderio,8.2.12-beta,block/conduit_facade_overlay,review,Check shader or layer alignment and tint
+enderio,8.2.12-beta,block/conduit_facade_overlay,illustrated,
 enderio,8.2.12-beta,block/copper_alloy_block,illustrated,
 enderio,8.2.12-beta,block/crafter_front,illustrated,
-enderio,8.2.12-beta,block/crafter_front_active,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/crafter_front_active,illustrated,
 enderio,8.2.12-beta,block/crafter_side,illustrated,
 enderio,8.2.12-beta,block/crafter_top,illustrated,
 enderio,8.2.12-beta,block/creative_capacitor_bank,illustrated,
 enderio,8.2.12-beta,block/creative_power,illustrated,
-enderio,8.2.12-beta,block/ctm/advanced_capacitor_bank_center,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/advanced_capacitor_bank_empty,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/advanced_capacitor_bank_horizontal,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/advanced_capacitor_bank_vertical,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/basic_capacitor_bank_center,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/basic_capacitor_bank_empty,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/basic_capacitor_bank_horizontal,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/basic_capacitor_bank_vertical,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/clear_glass/center,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/clear_glass/empty,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/clear_glass/horizontal,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/clear_glass/particle,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/clear_glass/vertical,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/fused_quartz/center,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/fused_quartz/empty,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/fused_quartz/horizontal,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/fused_quartz/particle,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/fused_quartz/vertical,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/vibrant_capacitor_bank_center,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/vibrant_capacitor_bank_empty,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/vibrant_capacitor_bank_horizontal,review,Check connected tile layout and joins
-enderio,8.2.12-beta,block/ctm/vibrant_capacitor_bank_vertical,review,Check connected tile layout and joins
+enderio,8.2.12-beta,block/ctm/advanced_capacitor_bank_center,illustrated,
+enderio,8.2.12-beta,block/ctm/advanced_capacitor_bank_empty,illustrated,
+enderio,8.2.12-beta,block/ctm/advanced_capacitor_bank_horizontal,illustrated,
+enderio,8.2.12-beta,block/ctm/advanced_capacitor_bank_vertical,illustrated,
+enderio,8.2.12-beta,block/ctm/basic_capacitor_bank_center,illustrated,
+enderio,8.2.12-beta,block/ctm/basic_capacitor_bank_empty,illustrated,
+enderio,8.2.12-beta,block/ctm/basic_capacitor_bank_horizontal,illustrated,
+enderio,8.2.12-beta,block/ctm/basic_capacitor_bank_vertical,illustrated,
+enderio,8.2.12-beta,block/ctm/clear_glass/center,illustrated,
+enderio,8.2.12-beta,block/ctm/clear_glass/empty,native,Verified fully transparent renderer pass.
+enderio,8.2.12-beta,block/ctm/clear_glass/horizontal,illustrated,
+enderio,8.2.12-beta,block/ctm/clear_glass/particle,illustrated,
+enderio,8.2.12-beta,block/ctm/clear_glass/vertical,illustrated,
+enderio,8.2.12-beta,block/ctm/fused_quartz/center,illustrated,
+enderio,8.2.12-beta,block/ctm/fused_quartz/empty,native,Verified fully transparent renderer pass.
+enderio,8.2.12-beta,block/ctm/fused_quartz/horizontal,illustrated,
+enderio,8.2.12-beta,block/ctm/fused_quartz/particle,illustrated,
+enderio,8.2.12-beta,block/ctm/fused_quartz/vertical,illustrated,
+enderio,8.2.12-beta,block/ctm/vibrant_capacitor_bank_center,illustrated,
+enderio,8.2.12-beta,block/ctm/vibrant_capacitor_bank_empty,illustrated,
+enderio,8.2.12-beta,block/ctm/vibrant_capacitor_bank_horizontal,illustrated,
+enderio,8.2.12-beta,block/ctm/vibrant_capacitor_bank_vertical,illustrated,
 enderio,8.2.12-beta,block/dark_steel_bars,illustrated,
 enderio,8.2.12-beta,block/dark_steel_block,illustrated,
 enderio,8.2.12-beta,block/dark_steel_door_bottom,illustrated,
@@ -83,8 +83,8 @@ enderio,8.2.12-beta,block/dark_steel_door_top,illustrated,
 enderio,8.2.12-beta,block/dark_steel_ladder,illustrated,
 enderio,8.2.12-beta,block/dark_steel_pressure_plate,illustrated,
 enderio,8.2.12-beta,block/dark_steel_trapdoor,illustrated,
-enderio,8.2.12-beta,block/dew_of_the_void_flowing,review,Check aspect and frame timing
-enderio,8.2.12-beta,block/dew_of_the_void_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/dew_of_the_void_flowing,illustrated,
+enderio,8.2.12-beta,block/dew_of_the_void_still,illustrated,
 enderio,8.2.12-beta,block/dialing_device_button,illustrated,
 enderio,8.2.12-beta,block/dish1,illustrated,
 enderio,8.2.12-beta,block/dish2,illustrated,
@@ -93,9 +93,9 @@ enderio,8.2.12-beta,block/drain_front_active,illustrated,
 enderio,8.2.12-beta,block/empty_chassis,illustrated,
 enderio,8.2.12-beta,block/enchanter,illustrated,
 enderio,8.2.12-beta,block/end_steel_bars,illustrated,
-enderio,8.2.12-beta,block/end_steel_block,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/end_steel_block,illustrated,
 enderio,8.2.12-beta,block/end_steel_machine_chassis,illustrated,
-enderio,8.2.12-beta,block/ender_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/ender_still,illustrated,
 enderio,8.2.12-beta,block/enderface,illustrated,
 enderio,8.2.12-beta,block/energetic_alloy_block,illustrated,
 enderio,8.2.12-beta,block/energetic_side,illustrated,
@@ -109,17 +109,17 @@ enderio,8.2.12-beta,block/enhanced_machine_top,illustrated,
 enderio,8.2.12-beta,block/ensouled_chassis,illustrated,
 enderio,8.2.12-beta,block/ensouled_machine_chassis,illustrated,
 enderio,8.2.12-beta,block/farming_station_side,illustrated,
-enderio,8.2.12-beta,block/fire_water_flowing,review,Check aspect and frame timing
-enderio,8.2.12-beta,block/fire_water_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/fire_water_flowing,illustrated,
+enderio,8.2.12-beta,block/fire_water_still,illustrated,
 enderio,8.2.12-beta,block/fluid_tank,illustrated,
 enderio,8.2.12-beta,block/fused_quartz,illustrated,
 enderio,8.2.12-beta,block/glazed_nether_brick,illustrated,
-enderio,8.2.12-beta,block/glowstone_flowing,review,Check aspect and frame timing
-enderio,8.2.12-beta,block/glowstone_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/glowstone_flowing,illustrated,
+enderio,8.2.12-beta,block/glowstone_still,illustrated,
 enderio,8.2.12-beta,block/hollow_core_frame,illustrated,
 enderio,8.2.12-beta,block/hollow_core_frame_inner,illustrated,
-enderio,8.2.12-beta,block/hootch_flowing,review,Check aspect and frame timing
-enderio,8.2.12-beta,block/hootch_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/hootch_flowing,illustrated,
+enderio,8.2.12-beta,block/hootch_still,illustrated,
 enderio,8.2.12-beta,block/impulse_hopper_front,illustrated,
 enderio,8.2.12-beta,block/impulse_hopper_front_active,illustrated,
 enderio,8.2.12-beta,block/industrial_insulation,illustrated,
@@ -127,17 +127,17 @@ enderio,8.2.12-beta,block/item_conduit_in,illustrated,
 enderio,8.2.12-beta,block/item_conduit_in_out_in,illustrated,
 enderio,8.2.12-beta,block/item_conduit_in_out_out,illustrated,
 enderio,8.2.12-beta,block/item_conduit_out,illustrated,
-enderio,8.2.12-beta,block/liquid_darkness_flowing,review,Check aspect and frame timing
-enderio,8.2.12-beta,block/liquid_darkness_still,review,Check aspect and frame timing
-enderio,8.2.12-beta,block/liquid_sunshine_flowing,review,Check aspect and frame timing
-enderio,8.2.12-beta,block/liquid_sunshine_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/liquid_darkness_flowing,illustrated,
+enderio,8.2.12-beta,block/liquid_darkness_still,illustrated,
+enderio,8.2.12-beta,block/liquid_sunshine_flowing,illustrated,
+enderio,8.2.12-beta,block/liquid_sunshine_still,illustrated,
 enderio,8.2.12-beta,block/machine_back,illustrated,
 enderio,8.2.12-beta,block/machine_bottom,illustrated,
 enderio,8.2.12-beta,block/machine_side,illustrated,
 enderio,8.2.12-beta,block/machine_top,illustrated,
 enderio,8.2.12-beta,block/niard_front,illustrated,
-enderio,8.2.12-beta,block/nutrient_distillation_flowing,review,Check aspect and frame timing
-enderio,8.2.12-beta,block/nutrient_distillation_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/nutrient_distillation_flowing,illustrated,
+enderio,8.2.12-beta,block/nutrient_distillation_still,illustrated,
 enderio,8.2.12-beta,block/overlay/disabled,illustrated,
 enderio,8.2.12-beta,block/overlay/pull,illustrated,
 enderio,8.2.12-beta,block/overlay/push,illustrated,
@@ -153,8 +153,8 @@ enderio,8.2.12-beta,block/pulsating_side,illustrated,
 enderio,8.2.12-beta,block/pulsating_top,illustrated,
 enderio,8.2.12-beta,block/redstone_alloy_block,illustrated,
 enderio,8.2.12-beta,block/reinforced_obsidian_block,illustrated,
-enderio,8.2.12-beta,block/rocket_fuel_flowing,review,Check aspect and frame timing
-enderio,8.2.12-beta,block/rocket_fuel_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/rocket_fuel_flowing,illustrated,
+enderio,8.2.12-beta,block/rocket_fuel_still,illustrated,
 enderio,8.2.12-beta,block/sag_mill_front,illustrated,
 enderio,8.2.12-beta,block/sag_mill_front_active,illustrated,
 enderio,8.2.12-beta,block/slice_and_splice_front,illustrated,
@@ -163,7 +163,7 @@ enderio,8.2.12-beta,block/soul_binder_front,illustrated,
 enderio,8.2.12-beta,block/soul_binder_front_active,illustrated,
 enderio,8.2.12-beta,block/soul_chain,illustrated,
 enderio,8.2.12-beta,block/soul_engine_front,illustrated,
-enderio,8.2.12-beta,block/soul_engine_front_active,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/soul_engine_front_active,illustrated,
 enderio,8.2.12-beta,block/soul_machine_back,illustrated,
 enderio,8.2.12-beta,block/soul_machine_bottom,illustrated,
 enderio,8.2.12-beta,block/soul_machine_side,illustrated,
@@ -172,12 +172,12 @@ enderio,8.2.12-beta,block/soularium_block,illustrated,
 enderio,8.2.12-beta,block/soularium_pressure_plate,illustrated,
 enderio,8.2.12-beta,block/soulless_machine_chassis,illustrated,
 enderio,8.2.12-beta,block/stirling_generator_front,illustrated,
-enderio,8.2.12-beta,block/stirling_generator_front_active,review,Check aspect and frame timing
-enderio,8.2.12-beta,block/tintable,review,Check shader or layer alignment and tint
+enderio,8.2.12-beta,block/stirling_generator_front_active,illustrated,
+enderio,8.2.12-beta,block/tintable,illustrated,
 enderio,8.2.12-beta,block/travel_anchor_backdrop,illustrated,
-enderio,8.2.12-beta,block/vacuum_portal,review,Check aspect and frame timing
-enderio,8.2.12-beta,block/vapor_of_levity_flowing,review,Check aspect and frame timing
-enderio,8.2.12-beta,block/vapor_of_levity_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/vacuum_portal,illustrated,
+enderio,8.2.12-beta,block/vapor_of_levity_flowing,illustrated,
+enderio,8.2.12-beta,block/vapor_of_levity_still,illustrated,
 enderio,8.2.12-beta,block/vat_back,illustrated,
 enderio,8.2.12-beta,block/vat_front,illustrated,
 enderio,8.2.12-beta,block/vat_top,illustrated,
@@ -189,8 +189,8 @@ enderio,8.2.12-beta,block/void_chassis,illustrated,
 enderio,8.2.12-beta,block/wired_charger_front,illustrated,
 enderio,8.2.12-beta,block/wireless_charger_front,illustrated,
 enderio,8.2.12-beta,block/wireless_charger_front_active,illustrated,
-enderio,8.2.12-beta,block/xp_juice_flowing,review,Check aspect and frame timing
-enderio,8.2.12-beta,block/xp_juice_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/xp_juice_flowing,illustrated,
+enderio,8.2.12-beta,block/xp_juice_still,illustrated,
 enderio,8.2.12-beta,gui/chemicalbackground,illustrated,
 enderio,8.2.12-beta,gui/conduit,illustrated,
 enderio,8.2.12-beta,gui/fluidbackground,illustrated,
@@ -463,7 +463,7 @@ enderio,8.2.12-beta,item/death_pouch,illustrated,
 enderio,8.2.12-beta,item/double_layer_capacitor,illustrated,
 enderio,8.2.12-beta,item/electromagnet,illustrated,
 enderio,8.2.12-beta,item/empowered_5_upgrade,illustrated,
-enderio,8.2.12-beta,item/empty_capacitor_slot,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,item/empty_capacitor_slot,illustrated,
 enderio,8.2.12-beta,item/enchantment_filter_big,illustrated,
 enderio,8.2.12-beta,item/enchantment_filter_normal,illustrated,
 enderio,8.2.12-beta,item/end_steel_axe,illustrated,
@@ -519,7 +519,7 @@ enderio,8.2.12-beta,item/mod_filter,illustrated,
 enderio,8.2.12-beta,item/monster_token,illustrated,
 enderio,8.2.12-beta,item/nutritious_stick,illustrated,
 enderio,8.2.12-beta,item/octadic_capacitor,illustrated,
-enderio,8.2.12-beta,item/paint_overlay,review,Check shader or layer alignment and tint
+enderio,8.2.12-beta,item/paint_overlay,illustrated,
 enderio,8.2.12-beta,item/photovoltaic_composite,illustrated,
 enderio,8.2.12-beta,item/photovoltaic_plate,illustrated,
 enderio,8.2.12-beta,item/plant_matter_brown,illustrated,
@@ -587,4 +587,4 @@ enderio,8.2.12-beta,item/withering_powder,illustrated,
 enderio,8.2.12-beta,item/yeta_wrench,illustrated,
 enderio,8.2.12-beta,item/z_logic_controller,illustrated,
 enderio,8.2.12-beta,item/zombie_electrode,illustrated,
-enderio,8.2.12-beta,particle/white,review,Check particle transparency and timing
+enderio,8.2.12-beta,particle/white,native,"Solid fill, empty sentinel or renderer utility."

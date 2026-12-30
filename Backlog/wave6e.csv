@@ -17,12 +17,12 @@ bits_n_bobs,2.3.5,block/chain_cogwheel,illustrated,
 bits_n_bobs,2.3.5,block/chain_drive_carriage,illustrated,
 bits_n_bobs,2.3.5,block/chain_pulley,illustrated,
 bits_n_bobs,2.3.5,block/chain_pulley_coil,illustrated,
-bits_n_bobs,2.3.5,block/chain_pulley_coil_scroll,review,Check aspect and frame timing
+bits_n_bobs,2.3.5,block/chain_pulley_coil_scroll,illustrated,
 bits_n_bobs,2.3.5,block/chain_pulley_magnet,illustrated,
 bits_n_bobs,2.3.5,block/chain_pulley_rope,illustrated,
 bits_n_bobs,2.3.5,block/chain_pulley_z,illustrated,
 bits_n_bobs,2.3.5,block/chain_rope,illustrated,
-bits_n_bobs,2.3.5,block/chain_scroll,review,Check aspect and frame timing
+bits_n_bobs,2.3.5,block/chain_scroll,illustrated,
 bits_n_bobs,2.3.5,block/chair/chair_black,illustrated,
 bits_n_bobs,2.3.5,block/chair/chair_blue,illustrated,
 bits_n_bobs,2.3.5,block/chair/chair_brown,illustrated,
@@ -40,8 +40,8 @@ bits_n_bobs,2.3.5,block/chair/chair_red,illustrated,
 bits_n_bobs,2.3.5,block/chair/chair_white,illustrated,
 bits_n_bobs,2.3.5,block/chair/chair_yellow,illustrated,
 bits_n_bobs,2.3.5,block/chiseled_planks,illustrated,
-bits_n_bobs,2.3.5,block/chiseled_planks_connected,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/chiseled_planks_ct,review,Check aspect and frame timing
+bits_n_bobs,2.3.5,block/chiseled_planks_connected,illustrated,
+bits_n_bobs,2.3.5,block/chiseled_planks_ct,illustrated,
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/boiler_gauge_black,illustrated,
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/boiler_gauge_blue,illustrated,
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/boiler_gauge_brown,illustrated,
@@ -58,54 +58,54 @@ bits_n_bobs,2.3.5,block/dyed_fluid_tank/boiler_gauge_purple,illustrated,
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/boiler_gauge_red,illustrated,
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/boiler_gauge_white,illustrated,
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/boiler_gauge_yellow,illustrated,
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_black,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_blue,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_brown,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_cyan,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_gray,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_green,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_light_blue,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_light_gray,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_lime,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_magenta,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_orange,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_pink,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_purple,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_red,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_white,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_yellow,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_black,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_blue,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_brown,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_cyan,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_gray,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_green,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_light_blue,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_light_gray,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_lime,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_magenta,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_orange,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_pink,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_purple,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_red,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_white,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_yellow,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_black,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_blue,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_brown,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_cyan,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_gray,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_green,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_light_blue,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_light_gray,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_lime,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_magenta,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_orange,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_pink,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_purple,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_red,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_white,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_yellow,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_black,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_blue,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_brown,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_cyan,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_gray,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_green,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_light_blue,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_light_gray,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_lime,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_magenta,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_orange,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_pink,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_purple,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_red,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_white,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_connected_yellow,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_black,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_blue,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_brown,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_cyan,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_gray,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_green,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_light_blue,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_light_gray,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_lime,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_magenta,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_orange,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_pink,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_purple,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_red,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_white,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_inner_connected_yellow,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_black,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_blue,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_brown,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_cyan,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_gray,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_green,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_light_blue,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_light_gray,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_lime,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_magenta,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_orange,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_pink,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_purple,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_red,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_white,illustrated,
+bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_top_connected_yellow,illustrated,
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_window_black,illustrated,
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_window_blue,illustrated,
 bits_n_bobs,2.3.5,block/dyed_fluid_tank/fluid_tank_window_brown,illustrated,
@@ -157,22 +157,22 @@ bits_n_bobs,2.3.5,block/dyed_pipes/glass_fluid_pipe_yellow,illustrated,
 bits_n_bobs,2.3.5,block/dyed_pipes/pipes_black,illustrated,
 bits_n_bobs,2.3.5,block/dyed_pipes/pipes_blue,illustrated,
 bits_n_bobs,2.3.5,block/dyed_pipes/pipes_brown,illustrated,
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_black,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_blue,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_brown,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_cyan,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_gray,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_green,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_light_blue,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_light_gray,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_lime,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_magenta,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_orange,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_pink,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_purple,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_red,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_white,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_yellow,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_black,illustrated,
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_blue,illustrated,
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_brown,illustrated,
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_cyan,illustrated,
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_gray,illustrated,
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_green,illustrated,
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_light_blue,illustrated,
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_light_gray,illustrated,
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_lime,illustrated,
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_magenta,illustrated,
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_orange,illustrated,
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_pink,illustrated,
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_purple,illustrated,
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_red,illustrated,
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_white,illustrated,
+bits_n_bobs,2.3.5,block/dyed_pipes/pipes_connected_yellow,illustrated,
 bits_n_bobs,2.3.5,block/dyed_pipes/pipes_cyan,illustrated,
 bits_n_bobs,2.3.5,block/dyed_pipes/pipes_gray,illustrated,
 bits_n_bobs,2.3.5,block/dyed_pipes/pipes_green,illustrated,
@@ -337,16 +337,16 @@ bits_n_bobs,2.3.5,block/headlight/headlight_on_red,illustrated,
 bits_n_bobs,2.3.5,block/headlight/headlight_on_white,illustrated,
 bits_n_bobs,2.3.5,block/headlight/headlight_on_yellow,illustrated,
 bits_n_bobs,2.3.5,block/industrial_grating,illustrated,
-bits_n_bobs,2.3.5,block/industrial_grating_connected,review,Check connected tile layout and joins
-bits_n_bobs,2.3.5,block/industrial_grating_ct_source,review,Check aspect and frame timing
+bits_n_bobs,2.3.5,block/industrial_grating_connected,illustrated,
+bits_n_bobs,2.3.5,block/industrial_grating_ct_source,illustrated,
 bits_n_bobs,2.3.5,block/industrial_grating_cutout,illustrated,
-bits_n_bobs,2.3.5,block/industrial_grating_cutout_connected,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/industrial_grating_cutout_connected,illustrated,
 bits_n_bobs,2.3.5,block/industrial_grating_panel_side,illustrated,
 bits_n_bobs,2.3.5,block/industrial_grating_pipe_cutout,illustrated,
-bits_n_bobs,2.3.5,block/industrial_grating_pipe_cutout_connected,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/industrial_grating_pipe_cutout_connected,illustrated,
 bits_n_bobs,2.3.5,block/industrial_iron_block,illustrated,
 bits_n_bobs,2.3.5,block/industrial_iron_encased_cogwheel_side,illustrated,
-bits_n_bobs,2.3.5,block/industrial_iron_encased_cogwheel_side_connected,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/industrial_iron_encased_cogwheel_side_connected,illustrated,
 bits_n_bobs,2.3.5,block/industrial_iron_gearbox,illustrated,
 bits_n_bobs,2.3.5,block/industrial_truss,illustrated,
 bits_n_bobs,2.3.5,block/industrial_truss_pipe_cutout,illustrated,
@@ -358,7 +358,7 @@ bits_n_bobs,2.3.5,block/lightbulb,illustrated,
 bits_n_bobs,2.3.5,block/lightbulb_on,illustrated,
 bits_n_bobs,2.3.5,block/nixie/large_nixie_tube,illustrated,
 bits_n_bobs,2.3.5,block/nixie/nixie_board,illustrated,
-bits_n_bobs,2.3.5,block/nixie/text_atlas,review,Needs dedicated drawing or model verification
+bits_n_bobs,2.3.5,block/nixie/text_atlas,illustrated,
 bits_n_bobs,2.3.5,block/palettes/stone_types/tiles/andesite_cut_tiles,illustrated,
 bits_n_bobs,2.3.5,block/palettes/stone_types/tiles/asurine_cut_tiles,illustrated,
 bits_n_bobs,2.3.5,block/palettes/stone_types/tiles/calcite_cut_tiles,illustrated,
@@ -392,18 +392,18 @@ bits_n_bobs,2.3.5,block/weathered_girder,illustrated,
 bits_n_bobs,2.3.5,block/weathered_girder_attachment,illustrated,
 bits_n_bobs,2.3.5,block/weathered_girder_pole,illustrated,
 bits_n_bobs,2.3.5,block/weathered_girder_pole_side,illustrated,
-bits_n_bobs,2.3.5,block/weathered_girder_pole_side_connected,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/weathered_girder_pole_side_connected,illustrated,
 bits_n_bobs,2.3.5,block/weathered_industrial_iron_block,illustrated,
 bits_n_bobs,2.3.5,block/weathered_industrial_iron_block_top,illustrated,
 bits_n_bobs,2.3.5,block/weathered_iron_block,illustrated,
 bits_n_bobs,2.3.5,block/weathered_iron_block_top,illustrated,
 bits_n_bobs,2.3.5,block/weathered_iron_encased_cogwheel_side,illustrated,
-bits_n_bobs,2.3.5,block/weathered_iron_encased_cogwheel_side_connected,review,Check connected tile layout and joins
+bits_n_bobs,2.3.5,block/weathered_iron_encased_cogwheel_side_connected,illustrated,
 bits_n_bobs,2.3.5,block/weathered_iron_gearbox,illustrated,
 bits_n_bobs,2.3.5,block/wooden_girder,illustrated,
 bits_n_bobs,2.3.5,block/wooden_girder_strut_attachment,illustrated,
 bits_n_bobs,2.3.5,item/cookie_dough,illustrated,
-bits_n_bobs,2.3.5,item/test_rope,review,Needs dedicated drawing or model verification
+bits_n_bobs,2.3.5,item/test_rope,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,block/bank_terminal/bank_terminal_back,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,block/bank_terminal/bank_terminal_drum,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,block/bank_terminal/bank_terminal_drum_endcap,illustrated,
@@ -457,7 +457,7 @@ numismatics,1.1.0+neoforge-mc1.21.1,gui/salepoint,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,gui/salepoint_config,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,gui/trust_list,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,gui/vendor,illustrated,
-numismatics,1.1.0+neoforge-mc1.21.1,item/any_card_outline,review,Check aspect and frame timing
+numismatics,1.1.0+neoforge-mc1.21.1,item/any_card_outline,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/black_authorized_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/blue_authorized_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/brown_authorized_card,illustrated,
@@ -469,7 +469,7 @@ numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/light_gray_authorized_c
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/lime_authorized_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/magenta_authorized_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/orange_authorized_card,illustrated,
-numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/outline,review,Check shader or layer alignment and tint
+numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/outline,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/pink_authorized_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/purple_authorized_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/authorized_card/red_authorized_card,illustrated,
@@ -487,7 +487,7 @@ numismatics,1.1.0+neoforge-mc1.21.1,item/card/light_gray_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/card/lime_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/card/magenta_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/card/orange_card,illustrated,
-numismatics,1.1.0+neoforge-mc1.21.1,item/card/outline,review,Check shader or layer alignment and tint
+numismatics,1.1.0+neoforge-mc1.21.1,item/card/outline,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/card/pink_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/card/purple_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/card/red_card,illustrated,
@@ -496,13 +496,13 @@ numismatics,1.1.0+neoforge-mc1.21.1,item/card/yellow_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/coin/bevel,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/coin/cog,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/coin/crown,illustrated,
-numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/animated,review,Check shader or layer alignment and tint
-numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/bevel,review,Check shader or layer alignment and tint
-numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/cog,review,Check shader or layer alignment and tint
-numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/crown,review,Check shader or layer alignment and tint
-numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/sprocket,review,Check shader or layer alignment and tint
-numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/spur,review,Check shader or layer alignment and tint
-numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/sun,review,Check shader or layer alignment and tint
+numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/animated,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/bevel,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/cog,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/crown,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/sprocket,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/spur,illustrated,
+numismatics,1.1.0+neoforge-mc1.21.1,item/coin/outline/sun,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/coin/sprocket,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/coin/spur,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/coin/sun,illustrated,
@@ -517,7 +517,7 @@ numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/light_gray_id_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/lime_id_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/magenta_id_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/orange_id_card,illustrated,
-numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/outline,review,Check shader or layer alignment and tint
+numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/outline,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/pink_id_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/purple_id_card,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,item/id_card/red_id_card,illustrated,

@@ -1,0 +1,12 @@
+{
+  "block/effects/black": {"kind":"alloy","grid":[16,16,1,1],"dye":"g0","poses":["41167c04b7b03d"]},
+  "block/machineprojector": {"kind":"alloy","grid":[16,16,1,10],"dye":"n11","metadata":{"animation":{"frametime":3}},"poses":["6fc6ef9d9b0810","2e2aec23391e44"],"indexes":[0,0,1,1,1,1,1,1,1,1]},
+  "block/shield/shield0": {"kind":"alloy","grid":[16,16,1,51],"dye":"g9","metadata":{"animation":{"frametime":2}},"poses":["16370e46933f89"]},
+  "block/shield/shield1": {"kind":"alloy","grid":[16,16,1,51],"dye":"g9","metadata":{"animation":{"frametime":2}},"poses":["16370e46933f89","b6244ac8668e81"],"indexes":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0]},
+  "block/shield/shield2": {"kind":"alloy","grid":[16,16,1,51],"dye":"g9","metadata":{"animation":{"frametime":2}},"poses":["16370e46933f89","b6244ac8668e81"],"indexes":[0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]},
+  "block/shield/shield3": {"kind":"alloy","grid":[16,16,1,51],"dye":"g9","metadata":{"animation":{"frametime":2}},"poses":["16370e46933f89","b6244ac8668e81"],"indexes":[0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0]},
+  "block/shieldstripes/shield0": {"kind":"alloy","grid":[16,16,1,8],"dye":"g9","metadata":{"animation":{"frametime":2}},"poses":["d69cb6fe253eae","29f26ae110d913","0ad1007ee856e2","97f44503f1d1ab","0df9b86a9e8cdf","ef9efa57e3182d","886054b5f9e5a5","af33f67e8bf08a"],"indexes":[0,1,2,3,4,5,6,7]},
+  "block/shieldstripes/shield1": {"kind":"alloy","grid":[16,16,1,8],"dye":"g9","metadata":{"animation":{"frametime":2}},"poses":["d69cb6fe253eae","29f26ae110d913","0ad1007ee856e2","97f44503f1d1ab","0df9b86a9e8cdf","ef9efa57e3182d","886054b5f9e5a5","af33f67e8bf08a"],"indexes":[0,1,2,3,4,5,6,7]},
+  "block/shieldstripes/shield2": {"kind":"alloy","grid":[16,16,1,8],"dye":"g9","metadata":{"animation":{"frametime":2}},"poses":["d69cb6fe253eae","29f26ae110d913","0ad1007ee856e2","97f44503f1d1ab","0df9b86a9e8cdf","ef9efa57e3182d","886054b5f9e5a5","af33f67e8bf08a"],"indexes":[0,1,2,3,4,5,6,7]},
+  "block/shieldstripes/shield3": {"kind":"alloy","grid":[16,16,1,8],"dye":"g9","metadata":{"animation":{"frametime":2}},"poses":["d69cb6fe253eae","29f26ae110d913","0ad1007ee856e2","97f44503f1d1ab","0df9b86a9e8cdf","ef9efa57e3182d","886054b5f9e5a5","af33f67e8bf08a"],"indexes":[0,1,2,3,4,5,6,7]}
+}

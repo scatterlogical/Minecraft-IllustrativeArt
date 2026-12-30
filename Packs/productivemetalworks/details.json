@@ -1,0 +1,4 @@
+{
+  "block/high_powered_heating_coil_side_on": {"kind":"shine","grid":[16,16,1,16],"dye":"p72","metadata":{"animation":{"frametime":3}},"poses":["d003ffdad7fed9","fece27021ffd2f"],"indexes":[0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1]},
+  "block/high_powered_heating_coil_top_on": {"kind":"shine","grid":[16,16,1,16],"dye":"p72","metadata":{"animation":{"frametime":3}},"poses":["d003ffdad7fed9","fece27021ffd2f"],"indexes":[0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1]}
+}

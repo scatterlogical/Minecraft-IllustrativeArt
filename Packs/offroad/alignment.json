@@ -1,0 +1,9 @@
+{
+  "block/custom_break_particles/wheel": {"kind":"alloy","grid":[16,16,1,1],"dye":"c20","poses":["784f22d10b60f0"]},
+  "block/rockcutting_base": {"kind":"stone","grid":[32,32,1,1],"dye":"g3","poses":["ba64cc01ba3290"]},
+  "block/rockcutting_wheel": {"kind":"stone","grid":[32,32,1,1],"dye":"g5","poses":["f2f77ac7812802"]},
+  "block/suspension_0": {"kind":"alloy","grid":[32,32,1,1],"dye":"g3","poses":["b7e76561bb0a80"]},
+  "block/suspension_1": {"kind":"alloy","grid":[32,32,1,1],"dye":"d20","poses":["220ee24b43a0c6"]},
+  "block/tire/tire_0": {"kind":"alloy","grid":[32,32,1,1],"dye":"c20","poses":["a23fcde8c9ab40"]},
+  "block/tire/tire_1": {"kind":"alloy","grid":[32,32,1,1],"dye":"c10","poses":["69386faaaafc33"]}
+}

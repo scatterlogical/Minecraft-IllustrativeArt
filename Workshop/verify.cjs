@@ -42,7 +42,8 @@ async function check(r,n){
    if(digest)digest.update(data.subarray(start-3,start-3+4*bw))
    for(let a=start;a<start+4*bw;a+=4)if(data[a])count++
   }
-  if(count===0)warn.push([src,'empty cell',x,y])
+  const blank=r.blankCells?.includes(y*columns+x)??false
+  if((count===0)!==blank)warn.push([src,blank?'unexpected paint':'empty cell',x,y])
   if(digest)hashes.add(digest.digest('hex'))
  }
  if(animation&&rows*columns>1&&hashes.size===1)warn.push([src,'static animation',rows])

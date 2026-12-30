@@ -1,0 +1,5 @@
+{
+  "block/roller_texture": {"kind":"alloy","grid":[16,16,1,1],"dye":"g9","poses":["b38cc32bbe83be"]},
+  "block/seaweed": {"kind":"garden","grid":[16,16,1,20],"dye":"f23","metadata":{"animation":{"frametime":2}},"poses":["545da353b3882b","0b8c455222d1bf","c4084b1309afbf","804270b533377b","fd40398fe0f570","534f99a7ce908b","d44bc6efb76018","72c25a6d513e45","ed4580b2c630f0","fd734ee4645f2f","7ad00eb0017f7a","78eb903129009f","aae56ba14cfe1d","fd01eede48647c","a8fdc080897d47","922560546cf958","740e3daa92c723","3f76a2e689ceb2","3e5d0c33e0e7e4","e2529f866f7f09"],"indexes":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]},
+  "block/seaweed_plant": {"kind":"garden","grid":[16,16,1,20],"dye":"f23","metadata":{"animation":{"frametime":2}},"poses":["463d675e662a51","47d1d546774004","c12a8bf23f406f","7dddbf5940b0ae","673eaf5e2743e1","46f485a4ab8c11","648a5529a76bd7","0713a623aabd98","6c984601fbd97b","2c2a859cb6e44a","0c471e81bfbc64","4812a131634e8b","c6ad0331769e62","712479c476a734","c4a8688b0c31c0","acfbe6efab4f9e","5dca63831d720c","df9a87d89b52b4","1c5f2c2e327c14","dab78048aed54c"],"indexes":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]}
+}

@@ -8,12 +8,5 @@
     "gui/book/power_slider": "instructional_screenshot",
     "gui/book/enchantments_window": "instructional_screenshot"
   },
-  "review": {
-    "blocks/blazing_hellshelf": "Check aspect and frame timing",
-    "items/1occult_ender_lead_souls": "Check aspect and frame timing",
-    "items/2occult_ender_lead_souls": "Check aspect and frame timing",
-    "items/infused_breath": "Check aspect and frame timing",
-    "items/occult_ender_lead_souls": "Check aspect and frame timing",
-    "advancements/bg/apoth": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

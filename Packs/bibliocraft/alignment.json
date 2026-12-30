@@ -1,0 +1,7 @@
+{
+  "block/clock_hand": {"kind":"alloy","grid":[16,16,1,1],"dye":"c20","poses":["784f22d10b60f0"]},
+  "block/cookie_jar_bottom": {"kind":"alloy","grid":[16,16,1,1],"dye":"n80","poses":["10c1d5caf8a071"]},
+  "block/fancy_lantern_glass": {"kind":"pane","grid":[16,16,1,1],"dye":"o80","poses":["dbe60cee3ec14e"]},
+  "block/gold_chain": {"kind":"alloy","grid":[16,16,1,1],"dye":"d53","poses":["f1ef3fd78577f3"]},
+  "block/typewriter_paper": {"kind":"alloy","grid":[16,16,1,1],"dye":"g8","poses":["50989bbd31b4bd"]}
+}

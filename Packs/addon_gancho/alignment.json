@@ -1,0 +1,9 @@
+{
+  "item/conector": {"kind":"alloy","grid":[32,32,1,1],"dye":"g2","poses":["2ad6ca9fb2b97e"]},
+  "item/grapple_swing": {"kind":"alloy","grid":[64,64,1,1],"dye":"g3","poses":["9df60cf67e801a"]},
+  "item/plunger_launcher_test": {"kind":"alloy","grid":[64,64,1,1],"dye":"e30","poses":["6983f72e38ea73"]},
+  "item/plunger_tether": {"kind":"alloy","grid":[32,32,1,1],"dye":"g4","poses":["6f891becf62780"]},
+  "item/spool_joint": {"kind":"alloy","grid":[16,16,1,1],"dye":"c51","poses":["011f06b422879a"]},
+  "item/tether_spool": {"kind":"alloy","grid":[16,16,1,1],"dye":"c21","poses":["2a83ff95d2e72e"]},
+  "item/tube": {"kind":"alloy","grid":[32,32,1,1],"dye":"g5","poses":["b0ea028a54ef88"]}
+}

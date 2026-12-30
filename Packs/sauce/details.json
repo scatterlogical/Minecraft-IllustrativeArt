@@ -1,0 +1,6 @@
+{
+  "block/source_flow": {"kind":"liquid","grid":[32,32,1,16],"dye":"g9","metadata":{"animation":{"frametime":4}},"opacity":1.0},
+  "block/source_still": {"kind":"liquid","grid":[16,16,1,20],"dye":"g9","metadata":{"animation":{"frametime":2,"frames":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1]}},"opacity":1.0},
+  "item/anima_essence": {"kind":"alloy","grid":[16,16,1,5],"dye":"g5","metadata":{"animation":{"frametime":40,"interpolate":true,"frames":[0,1,2,3,4,3,2,1,0]}},"poses":["720fea11410f2b","94e5c8615cb869","9eff66c9fb1871","bc0bb9c9f00b9c","5e78ff48fe6b99"],"indexes":[0,1,2,3,4]},
+  "sounds/example_sound": {"kind":"alloy","grid":[14,14,1,1],"dye":"d50","poses":["f3b9ab073ebb07"]}
+}

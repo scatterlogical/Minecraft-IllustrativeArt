@@ -11,8 +11,5 @@
     "item/track_color3": "Technical data, mask or font",
     "item/track_color4": "Technical data, mask or font"
   },
-  "review": {
-    "block/track/bobseld_track_s": "Check mesh UV layout",
-    "block/track/bobsled_track": "Check mesh UV layout"
-  }
+  "review": {}
 }

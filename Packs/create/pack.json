@@ -4,17 +4,11 @@
   "native": {
     "gui/platform_icons/modrinth": "identity_mark",
     "gui/platform_icons/curseforge": "identity_mark",
-    "gui/logo": "identity_mark"
+    "gui/logo": "identity_mark",
+    "particle/wifi_15": "Verified fully transparent renderer pass.",
+    "misc/package_blur": "Sampling input for a postprocess, tint or distortion.",
+    "particle/wifi_14": "Verified fully transparent renderer pass.",
+    "particle/wifi_13": "Verified fully transparent renderer pass."
   },
-  "review": {
-    "misc/package_blur": "Needs dedicated drawing or model verification",
-    "particle/wifi_13": "Check particle transparency and timing",
-    "particle/wifi_14": "Check particle transparency and timing",
-    "particle/wifi_15": "Check particle transparency and timing",
-    "trims/models/armor/card_bolt": "Check mapped mesh UVs",
-    "trims/models/armor/card_bolt_leggings": "Check mapped mesh UVs",
-    "trims/models/armor/card_flow": "Check mapped mesh UVs",
-    "trims/models/armor/card_flow_leggings": "Check mapped mesh UVs",
-    "map/decorations/station": "Check interface layout and sprite bounds"
-  }
+  "review": {}
 }

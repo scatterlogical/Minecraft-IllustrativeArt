@@ -1,33 +1,11 @@
 {
   "namespace": "mahoutsukai",
   "version": "1.21.1-v1.36.29",
-  "native": {},
-  "review": {
-    "block/black_fire_layer_0": "Check aspect and frame timing",
-    "block/black_fire_layer_1": "Check aspect and frame timing",
-    "block/murky_flow": "Check aspect and frame timing",
-    "block/murky_still": "Check aspect and frame timing",
-    "block/runes": "Check aspect and frame timing",
-    "particle/depth": "Needs dedicated drawing or model verification",
-    "particle/fog-screen": "Needs dedicated drawing or model verification",
-    "particle/white": "Needs dedicated drawing or model verification",
-    "advancements/background-advancements": "Needs dedicated drawing or model verification",
-    "block/black": "Needs dedicated drawing or model verification",
-    "block/empty_image": "Needs dedicated drawing or model verification",
-    "block/gun_pattern": "Needs dedicated drawing or model verification",
-    "block/invisible_barrier": "Needs dedicated drawing or model verification",
-    "block/white": "Needs dedicated drawing or model verification",
-    "item/familiar-texture1": "Needs dedicated drawing or model verification",
-    "item/familiar-texture2": "Needs dedicated drawing or model verification",
-    "item/gauntlet_color": "Needs dedicated drawing or model verification",
-    "item/mystic_code_commands_1_transparent": "Needs dedicated drawing or model verification",
-    "item/mystic_code_commands_2_transparent": "Needs dedicated drawing or model verification",
-    "item/mystic_code_commands_3_transparent": "Needs dedicated drawing or model verification",
-    "item/mystic_code_commands_transparent": "Needs dedicated drawing or model verification",
-    "item/mystic_code_first_sorcery_commands_1_transparent": "Needs dedicated drawing or model verification",
-    "item/mystic_code_first_sorcery_commands_2_transparent": "Needs dedicated drawing or model verification",
-    "item/mystic_code_first_sorcery_commands_3_transparent": "Needs dedicated drawing or model verification",
-    "item/mystic_code_first_sorcery_commands_transparent": "Needs dedicated drawing or model verification",
-    "item/mystic_code_glove_transparent": "Needs dedicated drawing or model verification"
-  }
+  "native": {
+    "block/white": "Solid fill, empty sentinel or renderer utility.",
+    "item/mystic_code_glove_transparent": "Verified fully transparent renderer pass.",
+    "particle/white": "Solid fill, empty sentinel or renderer utility.",
+    "block/empty_image": "Verified fully transparent renderer pass."
+  },
+  "review": {}
 }

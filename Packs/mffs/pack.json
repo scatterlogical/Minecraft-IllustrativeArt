@@ -16,8 +16,5 @@
     "gui/handbook/cube_mode": "instructional_screenshot",
     "gui/handbook/cylinder_mode": "instructional_screenshot"
   },
-  "review": {
-    "block/force_field": "Check aspect and frame timing",
-    "fluid/fortron": "Check fluid frames and tint"
-  }
+  "review": {}
 }

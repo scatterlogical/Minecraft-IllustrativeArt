@@ -2,8 +2,5 @@
   "namespace": "modularbees",
   "version": "1.21.1-3.4-neoforge",
   "native": {},
-  "review": {
-    "block/dragon_breath_flow": "Check aspect and frame timing",
-    "block/dragon_breath_still": "Check aspect and frame timing"
-  }
+  "review": {}
 }

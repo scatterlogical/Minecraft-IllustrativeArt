@@ -1,0 +1,9 @@
+{
+  "rarity/beam": {"kind":"shine","grid":[16,16,1,1],"dye":"g9","poses":["b38cc32bbe83be"]},
+  "rarity/glow": {"kind":"shine","grid":[16,16,1,1],"dye":"g9","poses":["b38cc32bbe83be"]},
+  "rarity/shadow": {"kind":"alloy","grid":[64,64,1,1],"dye":"g5","poses":["e94298174ff0b8"]},
+  "rarity/shadow_t1": {"kind":"alloy","grid":[64,1280,1,1],"dye":"g5","poses":["3fea44f6c7779c"]},
+  "rarity/shadow_t2": {"kind":"alloy","grid":[64,1280,1,1],"dye":"g5","poses":["35321520d488b8"]},
+  "rarity/shadow_t3": {"kind":"alloy","grid":[64,1280,1,1],"dye":"g5","poses":["ef1de37fe35b63"]},
+  "rarity/shadow_t4": {"kind":"alloy","grid":[64,448,1,1],"dye":"g5","poses":["9f92f93e8d7ce2"]}
+}

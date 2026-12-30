@@ -1,0 +1,23 @@
+{
+  "block/coral_flow": {"kind":"liquid","grid":[32,32,1,32],"dye":"a53","metadata":{"animation":{}},"opacity":0.89},
+  "block/coral_still": {"kind":"liquid","grid":[16,16,1,32],"dye":"a52","metadata":{"animation":{"frametime":1}},"opacity":0.94},
+  "block/creative_thruster_multiblock_2x2x2": {"kind":"alloy","grid":[128,128,1,1],"dye":"u31","poses":["f9f309d5cead7a"]},
+  "block/creative_thruster_multiblock_3x3x3": {"kind":"alloy","grid":[128,128,1,1],"dye":"t31","poses":["fac376657b20df"]},
+  "block/fluid_tank_connected": {"kind":"alloy","grid":[64,64,1,1],"dye":"o70","poses":["027280b732b44e"]},
+  "block/fluid_tank_inner_connected": {"kind":"alloy","grid":[64,64,1,1],"dye":"o70","poses":["c2b69da33fdd27"]},
+  "block/fluid_tank_top_connected": {"kind":"alloy","grid":[64,64,1,1],"dye":"o70","poses":["aa2292cdcf83f3"]},
+  "block/lodestone_overlay": {"kind":"stone","grid":[16,16,1,1],"dye":"g8","poses":["4fd5db598b41d1"]},
+  "block/platinum_casing_connected": {"kind":"alloy","grid":[128,128,1,1],"dye":"o30","poses":["de6ce9daa47016"]},
+  "block/solid_burner_front_on": {"kind":"shine","grid":[16,16,1,2],"dye":"b51","metadata":{"animation":{"interpolate":true,"frametime":10}},"poses":["75c2bfcd79e3e6","7e735d358b4948"],"indexes":[0,1]},
+  "block/stuff/2x2x2_ion_thruster": {"kind":"alloy","grid":[128,128,1,1],"dye":"d31","poses":["e2ecd9c23272e8"]},
+  "block/stuff/3x3x3_ion_truster": {"kind":"alloy","grid":[128,128,1,1],"dye":"c31","poses":["e1e1cdc279181b"]},
+  "block/tempered_wing_connected": {"kind":"alloy","grid":[128,128,1,1],"dye":"p70","poses":["0964dce6f5f9ad"]},
+  "block/thruster_multiblock_2x2x2": {"kind":"alloy","grid":[128,128,1,1],"dye":"b41","poses":["7d214803675e7c"]},
+  "block/thruster_multiblock_3x3x3": {"kind":"alloy","grid":[128,128,1,1],"dye":"b41","poses":["f071950438a893"]},
+  "block/tilt_adapter_screw_overlay": {"kind":"alloy","grid":[16,16,1,1],"dye":"g8","poses":["e500e461eeb95c"]},
+  "block/tilt_adapter_side_overlay": {"kind":"alloy","grid":[16,16,1,1],"dye":"g8","poses":["cdd9077d214997"]},
+  "block/transmission_overlays": {"kind":"alloy","grid":[32,32,1,1],"dye":"g9","poses":["a8af665ccc0db0"]},
+  "block/wing_connected": {"kind":"alloy","grid":[128,128,1,1],"dye":"g7","poses":["75534f0f9c0a44"]},
+  "fluid/coral_flow": {"kind":"liquid","grid":[32,32,1,32],"dye":"a53","metadata":{"animation":{}},"opacity":0.89},
+  "fluid/coral_still": {"kind":"liquid","grid":[16,16,1,32],"dye":"a52","metadata":{"animation":{"frametime":1}},"opacity":0.94}
+}

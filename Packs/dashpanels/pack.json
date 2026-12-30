@@ -2,9 +2,5 @@
   "namespace": "dashpanels",
   "version": "2.1",
   "native": {},
-  "review": {
-    "block/ceiling_nostromo_tint": "Check shader or layer alignment and tint",
-    "block/nostromo_tint": "Check shader or layer alignment and tint",
-    "block/seven_segment": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

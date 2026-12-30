@@ -1,0 +1,5 @@
+{
+  "block/animal_container_eye": {"kind":"alloy","grid":[16,16,1,1],"dye":"n32","poses":["57fe46618bbfbc"]},
+  "block/infused_stone": {"kind":"stone","grid":[16,16,1,1],"dye":"t80","poses":["7bc5fa336a1170"]},
+  "block/spawn_lamp": {"kind":"shine","grid":[16,16,1,1],"dye":"f40","poses":["3aa7b099a873e3"]}
+}

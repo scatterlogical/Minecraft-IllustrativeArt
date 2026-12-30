@@ -1,0 +1,4 @@
+{
+  "block/incubator_pipe": {"kind":"alloy","grid":[16,16,1,1],"dye":"g4","poses":["51a08b3ae3dee8"]},
+  "block/logistics_node_connector": {"kind":"alloy","grid":[16,16,1,1],"dye":"g5","poses":["70eb31ec78248b"]}
+}

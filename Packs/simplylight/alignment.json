@@ -1,0 +1,18 @@
+{
+  "block/omni": {"kind":"alloy","grid":[16,16,1,1],"dye":"g6","poses":["cfb496c46bf396"]},
+  "block/omni/omni_black": {"kind":"alloy","grid":[16,16,1,1],"dye":"g2","poses":["b6288776ff8627"]},
+  "block/omni/omni_blue": {"kind":"alloy","grid":[16,16,1,1],"dye":"q41","poses":["d67543af8dd75c"]},
+  "block/omni/omni_brown": {"kind":"alloy","grid":[16,16,1,1],"dye":"c31","poses":["415cd83d240b13"]},
+  "block/omni/omni_cyan": {"kind":"alloy","grid":[16,16,1,1],"dye":"o41","poses":["d486acc680bf4f"]},
+  "block/omni/omni_gray": {"kind":"shine","grid":[16,16,1,1],"dye":"g3","poses":["fa7c6e0c86af18"]},
+  "block/omni/omni_green": {"kind":"alloy","grid":[16,16,1,1],"dye":"i31","poses":["dc8757e364d247"]},
+  "block/omni/omni_light_blue": {"kind":"shine","grid":[16,16,1,1],"dye":"o51","poses":["a682c18c4d925a"]},
+  "block/omni/omni_light_gray": {"kind":"shine","grid":[16,16,1,1],"dye":"g4","poses":["945c4d8d9cf973"]},
+  "block/omni/omni_lime": {"kind":"alloy","grid":[16,16,1,1],"dye":"h42","poses":["57cff2e1e9e527"]},
+  "block/omni/omni_magenta": {"kind":"alloy","grid":[16,16,1,1],"dye":"v42","poses":["75c7829fc10f44"]},
+  "block/omni/omni_orange": {"kind":"alloy","grid":[16,16,1,1],"dye":"d42","poses":["731483ae90a441"]},
+  "block/omni/omni_pink": {"kind":"alloy","grid":[16,16,1,1],"dye":"v50","poses":["3b81c8a98a5303"]},
+  "block/omni/omni_purple": {"kind":"alloy","grid":[16,16,1,1],"dye":"u41","poses":["a71a3c0042116b"]},
+  "block/omni/omni_red": {"kind":"alloy","grid":[16,16,1,1],"dye":"a42","poses":["b17324ed7b2356"]},
+  "block/omni/omni_yellow": {"kind":"alloy","grid":[16,16,1,1],"dye":"e42","poses":["7572efe40e142a"]}
+}

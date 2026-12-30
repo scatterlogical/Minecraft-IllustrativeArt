@@ -14,8 +14,5 @@
     "contributor/contributor_wings_web": "Preserve original identity or technical resource",
     "gui/rgb_checker": "Preserve original identity or technical resource"
   },
-  "review": {
-    "loading_texture": "Check source layout, scaling or renderer use",
-    "loading_texture_failed": "Check source layout, scaling or renderer use"
-  }
+  "review": {}
 }

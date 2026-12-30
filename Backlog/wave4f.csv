@@ -28,20 +28,20 @@ iceandfire,2.1.3,block/dragon_bone_block_side,illustrated,
 iceandfire,2.1.3,block/dragon_ice,illustrated,
 iceandfire,2.1.3,block/dragon_ice_spikes,illustrated,
 iceandfire,2.1.3,block/dragonforge_fire_brick,illustrated,
-iceandfire,2.1.3,block/dragonforge_fire_brick_grill,review,Check aspect and frame timing
-iceandfire,2.1.3,block/dragonforge_fire_core,review,Check aspect and frame timing
+iceandfire,2.1.3,block/dragonforge_fire_brick_grill,illustrated,
+iceandfire,2.1.3,block/dragonforge_fire_core,illustrated,
 iceandfire,2.1.3,block/dragonforge_fire_core_disabled,illustrated,
 iceandfire,2.1.3,block/dragonforge_fire_input,illustrated,
 iceandfire,2.1.3,block/dragonforge_fire_input_active,illustrated,
 iceandfire,2.1.3,block/dragonforge_ice_brick,illustrated,
-iceandfire,2.1.3,block/dragonforge_ice_brick_grill,review,Check aspect and frame timing
-iceandfire,2.1.3,block/dragonforge_ice_core,review,Check aspect and frame timing
+iceandfire,2.1.3,block/dragonforge_ice_brick_grill,illustrated,
+iceandfire,2.1.3,block/dragonforge_ice_core,illustrated,
 iceandfire,2.1.3,block/dragonforge_ice_core_disabled,illustrated,
 iceandfire,2.1.3,block/dragonforge_ice_input,illustrated,
 iceandfire,2.1.3,block/dragonforge_ice_input_active,illustrated,
 iceandfire,2.1.3,block/dragonforge_lightning_brick,illustrated,
-iceandfire,2.1.3,block/dragonforge_lightning_brick_grill,review,Check aspect and frame timing
-iceandfire,2.1.3,block/dragonforge_lightning_core,review,Check aspect and frame timing
+iceandfire,2.1.3,block/dragonforge_lightning_brick_grill,illustrated,
+iceandfire,2.1.3,block/dragonforge_lightning_core,illustrated,
 iceandfire,2.1.3,block/dragonforge_lightning_core_disabled,illustrated,
 iceandfire,2.1.3,block/dragonforge_lightning_input,illustrated,
 iceandfire,2.1.3,block/dragonforge_lightning_input_active,illustrated,
@@ -75,7 +75,7 @@ iceandfire,2.1.3,block/dread_stone_face_overlay,illustrated,
 iceandfire,2.1.3,block/dread_stone_face_top,illustrated,
 iceandfire,2.1.3,block/dread_stone_tile,illustrated,
 iceandfire,2.1.3,block/dread_torch,illustrated,
-iceandfire,2.1.3,block/dreadwood_leaves,review,Needs dedicated drawing or model verification
+iceandfire,2.1.3,block/dreadwood_leaves,illustrated,
 iceandfire,2.1.3,block/dreadwood_log,illustrated,
 iceandfire,2.1.3,block/dreadwood_log_top,illustrated,
 iceandfire,2.1.3,block/dreadwood_planks,illustrated,
@@ -102,7 +102,7 @@ iceandfire,2.1.3,block/lectern,illustrated,
 iceandfire,2.1.3,block/lectern_side,illustrated,
 iceandfire,2.1.3,block/lectern_top,illustrated,
 iceandfire,2.1.3,block/lightning_lily,illustrated,
-iceandfire,2.1.3,block/lightning_stone,review,Check aspect and frame timing
+iceandfire,2.1.3,block/lightning_stone,illustrated,
 iceandfire,2.1.3,block/nest,illustrated,
 iceandfire,2.1.3,block/raw_silver_block,illustrated,
 iceandfire,2.1.3,block/sapphire_block,illustrated,
@@ -647,7 +647,7 @@ iceandfire,2.1.3,entity/troll/weapon/weapon_trunk,illustrated,
 iceandfire,2.1.3,entity/troll/weapon/weapon_trunk_frost,illustrated,
 iceandfire,2.1.3,entity/villager/profession/scribe,illustrated,
 iceandfire,2.1.3,entity/zombie_villager/profession/scribe,illustrated,
-iceandfire,2.1.3,font/bestiary,review,Needs dedicated drawing or model verification
+iceandfire,2.1.3,font/bestiary,native,"Font glyph sheet. Preserve metrics, code points and layout."
 iceandfire,2.1.3,gui/bestiary/bestiary,illustrated,
 iceandfire,2.1.3,gui/bestiary/drawings_0,illustrated,
 iceandfire,2.1.3,gui/bestiary/drawings_1,illustrated,
@@ -791,7 +791,7 @@ iceandfire,2.1.3,item/deathworm_red_chestplate,illustrated,
 iceandfire,2.1.3,item/deathworm_red_helmet,illustrated,
 iceandfire,2.1.3,item/deathworm_red_leggings,illustrated,
 iceandfire,2.1.3,item/deathworm_tounge,illustrated,
-iceandfire,2.1.3,item/deathworm_white,review,Check aspect and frame timing
+iceandfire,2.1.3,item/deathworm_white,illustrated,
 iceandfire,2.1.3,item/deathworm_white_boots,illustrated,
 iceandfire,2.1.3,item/deathworm_white_chestplate,illustrated,
 iceandfire,2.1.3,item/deathworm_white_helmet,illustrated,
@@ -1076,8 +1076,8 @@ iceandfire,2.1.3,item/troll_leather_frost,illustrated,
 iceandfire,2.1.3,item/troll_leather_mountain,illustrated,
 iceandfire,2.1.3,item/troll_skull,illustrated,
 iceandfire,2.1.3,item/troll_tusk,illustrated,
-iceandfire,2.1.3,item/weezer,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,item/weezer_blue_album,review,Needs dedicated drawing or model verification
+iceandfire,2.1.3,item/weezer,illustrated,
+iceandfire,2.1.3,item/weezer_blue_album,illustrated,
 iceandfire,2.1.3,item/wither_shard,illustrated,
 iceandfire,2.1.3,item/witherbone,illustrated,
 iceandfire,2.1.3,mob_effect/depetrification,illustrated,
@@ -1167,65 +1167,65 @@ iceandfire,2.1.3,particle/dragon_frost_1,illustrated,
 iceandfire,2.1.3,particle/hydra_breath,illustrated,
 iceandfire,2.1.3,particle/pixie_dust,illustrated,
 iceandfire,2.1.3,particle/serpent_bubble,illustrated,
-iceandfire,2.1.3,particle/siren_music,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,thaumcraft/dragon,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,thaumcraft/mythical,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/arrow/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/arrow/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/battleaxe/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/battleaxe/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/battlesign/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/battlesign/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/bolt/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/bolt/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/broadsword/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/broadsword/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/cleaver/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/cleaver/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/crossbow/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/crossbow/mod_flame_2,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/crossbow/mod_flame_3,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/crossbow/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/crossbow/mod_frost_2,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/crossbow/mod_frost_3,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/dragonsteel_fire,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/dragonsteel_ice,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/excavator/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/excavator/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/frypan/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/frypan/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/hammer/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/hammer/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/hatchet/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/hatchet/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/kama/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/kama/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/longbow/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/longbow/mod_flame_2,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/longbow/mod_flame_3,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/longbow/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/longbow/mod_frost_2,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/longbow/mod_frost_3,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/longsword/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/longsword/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/lumberaxe/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/lumberaxe/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/mattock/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/mattock/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/pickaxe/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/pickaxe/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/rapier/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/rapier/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/scythe/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/scythe/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/shortbow/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/shortbow/mod_flame_2,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/shortbow/mod_flame_3,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/shortbow/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/shortbow/mod_frost_2,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/shortbow/mod_frost_3,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/shovel/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/shovel/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/shuriken/mod_flame,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/shuriken/mod_frost,review,Needs dedicated drawing or model verification
-iceandfire,2.1.3,tinkers/weezer,review,Needs dedicated drawing or model verification
+iceandfire,2.1.3,particle/siren_music,illustrated,
+iceandfire,2.1.3,thaumcraft/dragon,illustrated,
+iceandfire,2.1.3,thaumcraft/mythical,illustrated,
+iceandfire,2.1.3,tinkers/arrow/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/arrow/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/battleaxe/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/battleaxe/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/battlesign/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/battlesign/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/bolt/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/bolt/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/broadsword/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/broadsword/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/cleaver/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/cleaver/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/crossbow/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/crossbow/mod_flame_2,illustrated,
+iceandfire,2.1.3,tinkers/crossbow/mod_flame_3,illustrated,
+iceandfire,2.1.3,tinkers/crossbow/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/crossbow/mod_frost_2,illustrated,
+iceandfire,2.1.3,tinkers/crossbow/mod_frost_3,illustrated,
+iceandfire,2.1.3,tinkers/dragonsteel_fire,illustrated,
+iceandfire,2.1.3,tinkers/dragonsteel_ice,illustrated,
+iceandfire,2.1.3,tinkers/excavator/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/excavator/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/frypan/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/frypan/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/hammer/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/hammer/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/hatchet/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/hatchet/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/kama/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/kama/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/longbow/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/longbow/mod_flame_2,illustrated,
+iceandfire,2.1.3,tinkers/longbow/mod_flame_3,illustrated,
+iceandfire,2.1.3,tinkers/longbow/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/longbow/mod_frost_2,illustrated,
+iceandfire,2.1.3,tinkers/longbow/mod_frost_3,illustrated,
+iceandfire,2.1.3,tinkers/longsword/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/longsword/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/lumberaxe/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/lumberaxe/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/mattock/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/mattock/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/pickaxe/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/pickaxe/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/rapier/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/rapier/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/scythe/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/scythe/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/shortbow/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/shortbow/mod_flame_2,illustrated,
+iceandfire,2.1.3,tinkers/shortbow/mod_flame_3,illustrated,
+iceandfire,2.1.3,tinkers/shortbow/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/shortbow/mod_frost_2,illustrated,
+iceandfire,2.1.3,tinkers/shortbow/mod_frost_3,illustrated,
+iceandfire,2.1.3,tinkers/shovel/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/shovel/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/shuriken/mod_flame,illustrated,
+iceandfire,2.1.3,tinkers/shuriken/mod_frost,illustrated,
+iceandfire,2.1.3,tinkers/weezer,illustrated,

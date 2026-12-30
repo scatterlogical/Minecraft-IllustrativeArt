@@ -1,0 +1,5 @@
+{
+  "block/microchip/bottom/white": {"kind":"alloy","grid":[16,16,1,24],"dye":"g3","metadata":{"animation":{"frametime":1}},"poses":["ab6eecc0444db9","131b32f29e45f5","488805b0d7df40"],"indexes":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,2,2,2,2]},
+  "block/microchip/side/white": {"kind":"alloy","grid":[16,16,1,24],"dye":"g4","metadata":{"animation":{"frametime":1}},"poses":["af6359ebcda75e","f58196de7b604d","dabac4aa4dd704","02eb337f5e1544"],"indexes":[0,0,0,0,0,1,1,1,1,1,2,2,2,2,2,3,3,3,3,3,0,0,0,0]},
+  "block/microchip/top/white": {"kind":"alloy","grid":[16,16,1,24],"dye":"g3","metadata":{"animation":{"frametime":1}},"poses":["6919cb13e080ca","c7f24875d01117","925c929ab96e99","4818561c44ec50","5857d92723647f"],"indexes":[0,0,0,0,0,1,1,1,1,1,2,2,2,2,2,3,3,3,3,3,4,4,4,4]}
+}

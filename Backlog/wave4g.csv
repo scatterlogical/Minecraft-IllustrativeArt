@@ -61,8 +61,8 @@ bibliocraft,1.6.6,block/fancy_crafter_right,illustrated,
 bibliocraft,1.6.6,block/fancy_lantern_glass,illustrated,
 bibliocraft,1.6.6,block/fancy_sign,illustrated,
 bibliocraft,1.6.6,block/gold_chain,illustrated,
-bibliocraft,1.6.6,block/gold_lantern,review,Check aspect and frame timing
-bibliocraft,1.6.6,block/gold_soul_lantern,review,Check aspect and frame timing
+bibliocraft,1.6.6,block/gold_lantern,illustrated,
+bibliocraft,1.6.6,block/gold_soul_lantern,illustrated,
 bibliocraft,1.6.6,block/iron_fancy_armor_stand,illustrated,
 bibliocraft,1.6.6,block/iron_printing_table_front,illustrated,
 bibliocraft,1.6.6,block/iron_printing_table_side,illustrated,
@@ -238,7 +238,7 @@ crystalix,3.0.3,block/glass/clear,illustrated,
 crystalix,3.0.3,block/glass/clear_top,illustrated,
 crystalix,3.0.3,block/glass/color,illustrated,
 crystalix,3.0.3,block/glass/color_top,illustrated,
-crystalix,3.0.3,item/crystalix_wand,review,Check aspect and frame timing
+crystalix,3.0.3,item/crystalix_wand,illustrated,
 domum_ornamentum,1.0.236-snapshot,block/allbrick/allbrick_brick_overlay_dark,illustrated,
 domum_ornamentum,1.0.236-snapshot,block/allbrick/allbrick_brick_overlay_light,illustrated,
 domum_ornamentum,1.0.236-snapshot,block/door/fancy/door_lower,illustrated,
@@ -292,7 +292,7 @@ framedblocks,10.6.3,item/framed_chain,illustrated,
 framedblocks,10.6.3,item/framed_lantern,illustrated,
 framedblocks,10.6.3,item/framed_soul_lantern,illustrated,
 framedblocks,10.6.3,item/phantom_paste,illustrated,
-framedblocks,10.6.3,overlay/copycat_style_symbols,review,Needs dedicated drawing or model verification
+framedblocks,10.6.3,overlay/copycat_style_symbols,illustrated,
 rechiseledcreate,1.1.1,block/acacia_window_bars_end,illustrated,
 rechiseledcreate,1.1.1,block/acacia_window_bars_side,illustrated,
 rechiseledcreate,1.1.1,block/acacia_window_covered_end,illustrated,
@@ -496,10 +496,10 @@ rechiseledcreate,1.1.1,block/warped_window_tiles_side,illustrated,
 structurize,1.0.832-1.21.1,block/barrel_dec/barrel_bottom,illustrated,
 structurize,1.0.832-1.21.1,block/barrel_dec/barrel_side,illustrated,
 structurize,1.0.832-1.21.1,block/barrel_dec/barrel_top,illustrated,
-structurize,1.0.832-1.21.1,block/blockfluidsubstitution,native,Keep technical helper texture
-structurize,1.0.832-1.21.1,block/blocksolidsubstitution,native,Keep technical helper texture
-structurize,1.0.832-1.21.1,block/blocksubstitution,native,Keep technical helper texture
-structurize,1.0.832-1.21.1,block/blocktagsubstitution,native,Keep technical helper texture
+structurize,1.0.832-1.21.1,block/blockfluidsubstitution,illustrated,
+structurize,1.0.832-1.21.1,block/blocksolidsubstitution,illustrated,
+structurize,1.0.832-1.21.1,block/blocksubstitution,illustrated,
+structurize,1.0.832-1.21.1,block/blocktagsubstitution,illustrated,
 structurize,1.0.832-1.21.1,block/bricks/beige_bricks,illustrated,
 structurize,1.0.832-1.21.1,block/bricks/beige_stone_bricks,illustrated,
 structurize,1.0.832-1.21.1,block/bricks/brown_bricks,illustrated,
@@ -771,8 +771,8 @@ structurize,1.0.832-1.21.1,gui/buildtool/up,illustrated,
 structurize,1.0.832-1.21.1,gui/buildtool/up_green,illustrated,
 structurize,1.0.832-1.21.1,gui/buildtool/up_red,illustrated,
 structurize,1.0.832-1.21.1,gui/transparent,native,transparent_placeholder
-structurize,1.0.832-1.21.1,item/barreldeco_onside,review,Check aspect and frame timing
-structurize,1.0.832-1.21.1,item/barreldeco_standing,review,Check aspect and frame timing
+structurize,1.0.832-1.21.1,item/barreldeco_onside,illustrated,
+structurize,1.0.832-1.21.1,item/barreldeco_standing,illustrated,
 structurize,1.0.832-1.21.1,item/blockcactusdoor,illustrated,
 structurize,1.0.832-1.21.1,item/buildtoolplusplus,illustrated,
 structurize,1.0.832-1.21.1,item/caliper,illustrated,

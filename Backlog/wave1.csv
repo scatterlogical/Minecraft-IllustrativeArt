@@ -22,7 +22,7 @@ advanced_ae,1.6.12-1.21.1,item/quantum_armor_tint_glowmask,illustrated,
 ae2addonlib,1.0.3-1.21.1,block/water_flowing,illustrated,
 ae2addonlib,1.0.3-1.21.1,block/water_overlay,illustrated,
 ae2addonlib,1.0.3-1.21.1,block/water_still,illustrated,
-ae2addonlib,1.0.3-1.21.1,guis/states,review,Check GUI sheet offsets and states
+ae2addonlib,1.0.3-1.21.1,guis/states,illustrated,
 ae2netanalyser,1.21-2.1.5-neoforge,gui/color_configer,illustrated,
 ae2netanalyser,1.21-2.1.5-neoforge,item/network_analyser,illustrated,
 ae2netanalyser,1.21-2.1.5-neoforge,item/tick_analyser,illustrated,
@@ -219,7 +219,7 @@ forgeendertech,12.1.6.1,block/glass_broken,illustrated,
 forgeendertech,12.1.6.1,block/leather_dark,illustrated,
 forgeendertech,12.1.6.1,block/leather_light,illustrated,
 forgeendertech,12.1.6.1,empty,native,Empty or diagnostic resource
-forgeendertech,12.1.6.1,item/meter_indicators,review,Check GUI sheet offsets and states
+forgeendertech,12.1.6.1,item/meter_indicators,illustrated,
 framework,0.13.11,gui/sprites/widget/button/toggle_off,illustrated,
 framework,0.13.11,gui/sprites/widget/button/toggle_on,illustrated,
 framework,0.13.11,gui/sprites/widget/selection_list/background,illustrated,
@@ -236,7 +236,7 @@ ftbteams,2101.1.11,chat,illustrated,
 ftbteams,2101.1.11,members,illustrated,
 ftbteams,2101.1.11,settings,illustrated,
 ftbteams,2101.1.11,teams,illustrated,
-functionalstorage,1.21.1-1.5.8,block/indicator,review,Check original sprite metadata and geometry
+functionalstorage,1.21.1-1.5.8,block/indicator,illustrated,
 functionalstorage,1.21.1-1.5.8,block/machine_bottom,illustrated,
 functionalstorage,1.21.1-1.5.8,block/machine_divider,illustrated,
 functionalstorage,1.21.1-1.5.8,block/machine_side,illustrated,
@@ -297,13 +297,13 @@ iris,1.8.14-beta.1+mc1.21.1,gui/config-icon-mono,illustrated,
 iris,1.8.14-beta.1+mc1.21.1,gui/iris-logo,native,Preserve branding or documentation
 iris,1.8.14-beta.1+mc1.21.1,gui/widgets,illustrated,
 irisflw,2.4.0,special/checkerboard,native,"Technical data, mask or font"
-itemcollectors,1.1.10,advanced_collector,review,Check GUI sheet offsets and states
-itemcollectors,1.1.10,arrow_buttons,review,Check GUI sheet offsets and states
-itemcollectors,1.1.10,basic_collector,review,Check GUI sheet offsets and states
-itemcollectors,1.1.10,blacklist_button,review,Check GUI sheet offsets and states
-itemcollectors,1.1.10,durability_button,review,Check GUI sheet offsets and states
-itemcollectors,1.1.10,filter_screen,review,Check GUI sheet offsets and states
-itemcollectors,1.1.10,visualize_button,review,Check GUI sheet offsets and states
+itemcollectors,1.1.10,advanced_collector,illustrated,
+itemcollectors,1.1.10,arrow_buttons,illustrated,
+itemcollectors,1.1.10,basic_collector,illustrated,
+itemcollectors,1.1.10,blacklist_button,illustrated,
+itemcollectors,1.1.10,durability_button,illustrated,
+itemcollectors,1.1.10,filter_screen,illustrated,
+itemcollectors,1.1.10,visualize_button,illustrated,
 jade,15.10.6+neoforge,gui/sprites/energy,illustrated,
 jade,15.10.6+neoforge,gui/sprites/progress,illustrated,
 jade,15.10.6+neoforge,gui/sprites/progress_base,illustrated,
@@ -319,7 +319,7 @@ laserbridges,6.2,block/laser_source_block,illustrated,
 laserbridges,6.2,block/laser_source_block_powered,illustrated,
 lollipop,unknown,gui/container/misc,illustrated,
 lollipop,unknown,misc/magic/rune_circle,illustrated,
-lollipop,unknown,misc/magic/sym,review,Check original sprite metadata and geometry
+lollipop,unknown,misc/magic/sym,illustrated,
 lollipop,unknown,particles/glow_dens,native,Native particle or shader
 lollipop,unknown,particles/glow_mid,native,Native particle or shader
 lollipop,unknown,particles/glow_small,native,Native particle or shader
@@ -404,7 +404,7 @@ restrictions,1.21-7.0.3,block/pusher,illustrated,
 restrictions,1.21-7.0.3,block/side,illustrated,
 restrictions,1.21-7.0.3,block/sideone,illustrated,
 restrictions,1.21-7.0.3,item/glassboots,illustrated,
-restrictions,1.21-7.0.3,item/textureboots,review,Check mesh UV layout
+restrictions,1.21-7.0.3,item/textureboots,illustrated,
 rftoolsbase,1.21-6.0.11,manual/image_ore,native,Preserve branding or documentation
 rftoolspower,1.21-7.0.6,manual/endergenic,native,Preserve branding or documentation
 rftoolsutility,1.21-7.0.12,block/effects/blueglow,illustrated,

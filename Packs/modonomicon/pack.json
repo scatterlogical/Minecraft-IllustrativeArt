@@ -1,12 +1,12 @@
 {
   "namespace": "modonomicon",
   "version": "1.121.0",
-  "native": {},
-  "review": {
-    "font/accented": "Check interface layout and sprite bounds",
-    "font/ascii": "Check interface layout and sprite bounds",
-    "font/ascii_sga": "Check interface layout and sprite bounds",
-    "font/asciillager": "Check interface layout and sprite bounds",
-    "font/nonlatin_european": "Check interface layout and sprite bounds"
-  }
+  "native": {
+    "font/asciillager": "Font glyph sheet. Preserve metrics, code points and layout.",
+    "font/accented": "Font glyph sheet. Preserve metrics, code points and layout.",
+    "font/ascii": "Font glyph sheet. Preserve metrics, code points and layout.",
+    "font/nonlatin_european": "Font glyph sheet. Preserve metrics, code points and layout.",
+    "font/ascii_sga": "Font glyph sheet. Preserve metrics, code points and layout."
+  },
+  "review": {}
 }

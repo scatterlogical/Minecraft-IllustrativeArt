@@ -6,31 +6,5 @@
     "gui/infobook/network": "instructional_screenshot",
     "gui/infobook/meneglin_biome": "instructional_screenshot"
   },
-  "review": {
-    "block/coal_generator_front_on": "Check aspect and frame timing",
-    "block/liquid_chorus_flow": "Check aspect and frame timing",
-    "block/liquid_chorus_still": "Check aspect and frame timing",
-    "block/mechanical_drying_basin_on": "Check aspect and frame timing",
-    "block/mechanical_squeezer_x_on": "Check aspect and frame timing",
-    "customoverlay/delay": "Check shader or layer alignment and tint",
-    "customoverlay/proxy": "Check shader or layer alignment and tint",
-    "part/empty_reader_back": "Check logic diagram and part layout",
-    "part/empty_reader_front": "Check logic diagram and part layout",
-    "part/empty_writer_front": "Check logic diagram and part layout",
-    "slot/variable_empty": "Check interface layout and sprite bounds",
-    "valuetype/any": "Check logic diagram and part layout",
-    "valuetype/boolean": "Check logic diagram and part layout",
-    "valuetype/double": "Check logic diagram and part layout",
-    "valuetype/integer": "Check logic diagram and part layout",
-    "valuetype/list": "Check logic diagram and part layout",
-    "valuetype/long": "Check logic diagram and part layout",
-    "valuetype/named": "Check logic diagram and part layout",
-    "valuetype/nbt": "Check logic diagram and part layout",
-    "valuetype/nullable": "Check logic diagram and part layout",
-    "valuetype/number": "Check logic diagram and part layout",
-    "valuetype/object": "Check logic diagram and part layout",
-    "valuetype/operator": "Check logic diagram and part layout",
-    "valuetype/string": "Check logic diagram and part layout",
-    "block/facade": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

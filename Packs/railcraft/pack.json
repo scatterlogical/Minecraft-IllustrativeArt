@@ -2,7 +2,5 @@
   "namespace": "railcraft",
   "version": "1.2.16",
   "native": {},
-  "review": {
-    "item/void_dust": "Check aspect and frame timing"
-  }
+  "review": {}
 }

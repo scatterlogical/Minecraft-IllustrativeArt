@@ -2,7 +2,5 @@
   "namespace": "crystalix",
   "version": "3.0.3",
   "native": {},
-  "review": {
-    "item/crystalix_wand": "Check aspect and frame timing"
-  }
+  "review": {}
 }

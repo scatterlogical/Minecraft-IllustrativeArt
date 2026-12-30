@@ -1,0 +1,4 @@
+{
+  "block/xp_tap_east": {"kind":"alloy","grid":[64,64,1,1],"dye":"g5","poses":["88701dcb2a91ec"]},
+  "block/xp_tap_west": {"kind":"alloy","grid":[64,64,1,1],"dye":"g5","poses":["386fbaa8f531c0"]}
+}

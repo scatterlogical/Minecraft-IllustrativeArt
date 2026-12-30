@@ -4,9 +4,5 @@
   "native": {
     "gui/book/nori": "instructional_screenshot"
   },
-  "review": {
-    "block/seaweed": "Check aspect and frame timing",
-    "block/seaweed_plant": "Check aspect and frame timing",
-    "block/roller_texture": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

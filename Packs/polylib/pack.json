@@ -5,8 +5,5 @@
     "creeperhost": "Preserve original identity or technical resource",
     "minetogether": "Preserve original identity or technical resource"
   },
-  "review": {
-    "gui_sheet": "Check source layout, scaling or renderer use",
-    "toast": "Check source layout, scaling or renderer use"
-  }
+  "review": {}
 }

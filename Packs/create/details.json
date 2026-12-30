@@ -1,0 +1,7 @@
+{
+  "map/decorations/station": {"kind":"alloy","grid":[9,9,1,1],"dye":"a23","poses":["47527ff6fb8f8f"]},
+  "trims/models/armor/card_bolt": {"kind":"cloth","grid":[64,32,1,1],"dye":"g6","poses":["f50b0c224e6e4f"]},
+  "trims/models/armor/card_bolt_leggings": {"kind":"cloth","grid":[64,32,1,1],"dye":"g6","poses":["cc584a5f1134b7"]},
+  "trims/models/armor/card_flow": {"kind":"cloth","grid":[64,32,1,1],"dye":"g8","poses":["138f64f82aeafb"]},
+  "trims/models/armor/card_flow_leggings": {"kind":"cloth","grid":[64,32,1,1],"dye":"g8","poses":["9e36887234b04c"]}
+}

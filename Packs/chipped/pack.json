@@ -2,15 +2,5 @@
   "namespace": "chipped",
   "version": "4.0.2",
   "native": {},
-  "review": {
-    "block/crimson_roots/flowered_crimson_roots": "Check interface or custom model layout",
-    "block/nether_sprouts/high_nether_sprouts": "Check interface or custom model layout",
-    "block/workbench/alchemy_bench": "Check interface or custom model layout",
-    "block/workbench/botanist_workbench": "Check interface or custom model layout",
-    "block/workbench/carpenters_table": "Check interface or custom model layout",
-    "block/workbench/glassblower": "Check interface or custom model layout",
-    "block/workbench/loom_table": "Check interface or custom model layout",
-    "block/workbench/mason_table": "Check interface or custom model layout",
-    "block/workbench/tinkering_table": "Check interface or custom model layout"
-  }
+  "review": {}
 }

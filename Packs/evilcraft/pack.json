@@ -12,15 +12,5 @@
     "gui/infobook/sanguinary_pedestal": "instructional_screenshot",
     "gui/infobook/colossal_blood_chest": "instructional_screenshot"
   },
-  "review": {
-    "block/eternal_water_block": "Check aspect and frame timing",
-    "block/eternal_water_block_bottom": "Check aspect and frame timing",
-    "block/eternal_water_block_top": "Check aspect and frame timing",
-    "particle/blood_brick_activation": "Needs dedicated drawing or model verification",
-    "particle/blood_brick_activation_flipped": "Needs dedicated drawing or model verification",
-    "broom_part/cap_gem": "Needs dedicated drawing or model verification",
-    "broom_part/cap_head_player": "Needs dedicated drawing or model verification",
-    "broom_part/cap_metal": "Needs dedicated drawing or model verification",
-    "broom_part/ring": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

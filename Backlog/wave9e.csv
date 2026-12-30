@@ -146,8 +146,8 @@ brandonscore,3.2.1.309,gui/slots/filter,illustrated,
 brandonscore,3.2.1.309,gui/slots/fuel,illustrated,
 brandonscore,3.2.1.309,gui/slots/sword,illustrated,
 brandonscore,3.2.1.309,gui/slots/trash,illustrated,
-brandonscore,3.2.1.309,loading_texture,review,"Check source layout, scaling or renderer use"
-brandonscore,3.2.1.309,loading_texture_failed,review,"Check source layout, scaling or renderer use"
+brandonscore,3.2.1.309,loading_texture,illustrated,
+brandonscore,3.2.1.309,loading_texture_failed,illustrated,
 codechickenlib,4.6.1.529,gui/cursors/drag,illustrated,
 codechickenlib,4.6.1.529,gui/cursors/resize_diag_tlbr,illustrated,
 codechickenlib,4.6.1.529,gui/cursors/resize_diag_trbl,illustrated,
@@ -214,6 +214,6 @@ polylib,2100.1.0-build.183,gui/widgets/progress_arrow_full,illustrated,
 polylib,2100.1.0-build.183,gui/widgets/slot,illustrated,
 polylib,2100.1.0-build.183,gui/widgets/slot_large,illustrated,
 polylib,2100.1.0-build.183,gui/widgets/tank_window,illustrated,
-polylib,2100.1.0-build.183,gui_sheet,review,"Check source layout, scaling or renderer use"
+polylib,2100.1.0-build.183,gui_sheet,illustrated,
 polylib,2100.1.0-build.183,minetogether,native,Preserve original identity or technical resource
-polylib,2100.1.0-build.183,toast,review,"Check source layout, scaling or renderer use"
+polylib,2100.1.0-build.183,toast,illustrated,

@@ -1,14 +1,14 @@
 namespace,version,path,treatment,note
-biomesoplenty,21.1.0.14,block/anomaly,review,Needs dedicated drawing or model verification
-biomesoplenty,21.1.0.14,block/liquid_null_flow,review,Needs dedicated drawing or model verification
-biomesoplenty,21.1.0.14,block/liquid_null_still,review,Needs dedicated drawing or model verification
-biomesoplenty,21.1.0.14,block/liquid_null_underwater,review,Needs dedicated drawing or model verification
-biomesoplenty,21.1.0.14,block/null_block,review,Needs dedicated drawing or model verification
-biomesoplenty,21.1.0.14,block/null_overlay,review,Needs dedicated drawing or model verification
-biomesoplenty,21.1.0.14,block/null_overlay_alt,review,Needs dedicated drawing or model verification
-biomesoplenty,21.1.0.14,block/null_plant,review,Needs dedicated drawing or model verification
-biomesoplenty,21.1.0.14,block/null_plant_alt,review,Needs dedicated drawing or model verification
-biomesoplenty,21.1.0.14,block/wispjelly,review,Needs dedicated drawing or model verification
+biomesoplenty,21.1.0.14,block/anomaly,illustrated,
+biomesoplenty,21.1.0.14,block/liquid_null_flow,illustrated,
+biomesoplenty,21.1.0.14,block/liquid_null_still,illustrated,
+biomesoplenty,21.1.0.14,block/liquid_null_underwater,illustrated,
+biomesoplenty,21.1.0.14,block/null_block,illustrated,
+biomesoplenty,21.1.0.14,block/null_overlay,illustrated,
+biomesoplenty,21.1.0.14,block/null_overlay_alt,illustrated,
+biomesoplenty,21.1.0.14,block/null_plant,illustrated,
+biomesoplenty,21.1.0.14,block/null_plant_alt,illustrated,
+biomesoplenty,21.1.0.14,block/wispjelly,illustrated,
 biomesoplenty,21.1.0.14,item/dead_chest_boat,illustrated,
 biomesoplenty,21.1.0.14,item/dead_hanging_sign,illustrated,
 biomesoplenty,21.1.0.14,item/empyreal_chest_boat,illustrated,
@@ -95,19 +95,19 @@ biomesoplenty,21.1.0.14,item/umbran_chest_boat,illustrated,
 biomesoplenty,21.1.0.14,item/umbran_hanging_sign,illustrated,
 biomesoplenty,21.1.0.14,item/willow_chest_boat,illustrated,
 biomesoplenty,21.1.0.14,item/willow_hanging_sign,illustrated,
-biomesoplenty,21.1.0.14,particle/null_0,review,Check sprite layout
-biomesoplenty,21.1.0.14,particle/null_1,review,Check sprite layout
-biomesoplenty,21.1.0.14,particle/null_2,review,Check sprite layout
+biomesoplenty,21.1.0.14,particle/null_0,illustrated,
+biomesoplenty,21.1.0.14,particle/null_1,illustrated,
+biomesoplenty,21.1.0.14,particle/null_2,illustrated,
 blue_skies,unknown,block/track/bluebright/portal_track_bluebright,illustrated,
 blue_skies,unknown,block/track/bluebright/portal_track_mip_bluebright,illustrated,
 blue_skies,unknown,block/track/bluebright/standard_track_bluebright,illustrated,
 blue_skies,unknown,block/track/bluebright/standard_track_crossing_bluebright,illustrated,
 blue_skies,unknown,block/track/bluebright/standard_track_mip_bluebright,illustrated,
-blue_skies,unknown,block/track/dusk/portal_track_dusk,review,Check aspect and frame timing
-blue_skies,unknown,block/track/dusk/portal_track_mip_dusk,review,Check aspect and frame timing
-blue_skies,unknown,block/track/dusk/standard_track_crossing_dusk,review,Check aspect and frame timing
-blue_skies,unknown,block/track/dusk/standard_track_dusk,review,Check aspect and frame timing
-blue_skies,unknown,block/track/dusk/standard_track_mip_dusk,review,Check aspect and frame timing
+blue_skies,unknown,block/track/dusk/portal_track_dusk,illustrated,
+blue_skies,unknown,block/track/dusk/portal_track_mip_dusk,illustrated,
+blue_skies,unknown,block/track/dusk/standard_track_crossing_dusk,illustrated,
+blue_skies,unknown,block/track/dusk/standard_track_dusk,illustrated,
+blue_skies,unknown,block/track/dusk/standard_track_mip_dusk,illustrated,
 blue_skies,unknown,block/track/frostbright/portal_track_frostbright,illustrated,
 blue_skies,unknown,block/track/frostbright/portal_track_mip_frostbright,illustrated,
 blue_skies,unknown,block/track/frostbright/standard_track_crossing_frostbright,illustrated,
@@ -131,9 +131,9 @@ blue_skies,unknown,block/track/starlit/standard_track_starlit,illustrated,
 blue_skies,unknown,item/track/track_bluebright,illustrated,
 blue_skies,unknown,item/track/track_bluebright_narrow,illustrated,
 blue_skies,unknown,item/track/track_bluebright_wide,illustrated,
-blue_skies,unknown,item/track/track_dusk,review,Check aspect and frame timing
-blue_skies,unknown,item/track/track_dusk_narrow,review,Check aspect and frame timing
-blue_skies,unknown,item/track/track_dusk_wide,review,Check aspect and frame timing
+blue_skies,unknown,item/track/track_dusk,illustrated,
+blue_skies,unknown,item/track/track_dusk_narrow,illustrated,
+blue_skies,unknown,item/track/track_dusk_wide,illustrated,
 blue_skies,unknown,item/track/track_frostbright,illustrated,
 blue_skies,unknown,item/track/track_frostbright_narrow,illustrated,
 blue_skies,unknown,item/track/track_frostbright_wide,illustrated,
@@ -149,9 +149,9 @@ blue_skies,unknown,item/track/track_starlit_wide,illustrated,
 blue_skies,unknown,item/track_incomplete/track_incomplete_bluebright,illustrated,
 blue_skies,unknown,item/track_incomplete/track_incomplete_bluebright_narrow,illustrated,
 blue_skies,unknown,item/track_incomplete/track_incomplete_bluebright_wide,illustrated,
-blue_skies,unknown,item/track_incomplete/track_incomplete_dusk,review,Check aspect and frame timing
-blue_skies,unknown,item/track_incomplete/track_incomplete_dusk_narrow,review,Check aspect and frame timing
-blue_skies,unknown,item/track_incomplete/track_incomplete_dusk_wide,review,Check aspect and frame timing
+blue_skies,unknown,item/track_incomplete/track_incomplete_dusk,illustrated,
+blue_skies,unknown,item/track_incomplete/track_incomplete_dusk_narrow,illustrated,
+blue_skies,unknown,item/track_incomplete/track_incomplete_dusk_wide,illustrated,
 blue_skies,unknown,item/track_incomplete/track_incomplete_frostbright,illustrated,
 blue_skies,unknown,item/track_incomplete/track_incomplete_frostbright_narrow,illustrated,
 blue_skies,unknown,item/track_incomplete/track_incomplete_frostbright_wide,illustrated,
@@ -662,9 +662,9 @@ natures_spirit,unknown,item/track_incomplete/track_incomplete_willow_wide,illust
 natures_spirit,unknown,item/track_incomplete/track_incomplete_wisteria,illustrated,
 natures_spirit,unknown,item/track_incomplete/track_incomplete_wisteria_narrow,illustrated,
 natures_spirit,unknown,item/track_incomplete/track_incomplete_wisteria_wide,illustrated,
-railways,0.2.1+neoforge-mc1.21.1,block/bogeys/standard/radial_body,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,block/invisible,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,block/smokestack/diesel,review,Needs dedicated drawing or model verification
+railways,0.2.1+neoforge-mc1.21.1,block/bogeys/standard/radial_body,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,block/invisible,native,Verified fully transparent renderer pass.
+railways,0.2.1+neoforge-mc1.21.1,block/smokestack/diesel,illustrated,
 railways,0.2.1+neoforge-mc1.21.1,entity/custom_conductors/ithundxr,illustrated,
 railways,0.2.1+neoforge-mc1.21.1,entity/custom_conductors/littlechasiu,illustrated,
 railways,0.2.1+neoforge-mc1.21.1,entity/custom_conductors/mattentosh,illustrated,
@@ -673,21 +673,21 @@ railways,0.2.1+neoforge-mc1.21.1,entity/custom_conductors/tropheusjay,illustrate
 railways,0.2.1+neoforge-mc1.21.1,gui/journeymap_train,illustrated,
 railways,0.2.1+neoforge-mc1.21.1,item/benchcart,illustrated,
 railways,0.2.1+neoforge-mc1.21.1,item/buffer/buffer,illustrated,
-railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/bosbesballon,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/crown,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/demon,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/headphones,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/ithundxr,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/littlechasiu,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/neoncitydrifter,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/pride,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/rabbitminers,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/rileyhighline,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/stonks_hat,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/stonks_hat_blue,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/stonks_hat_red,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/tropheusjay,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/turtle,review,Needs dedicated drawing or model verification
+railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/bosbesballon,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/crown,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/demon,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/headphones,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/ithundxr,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/littlechasiu,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/neoncitydrifter,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/pride,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/rabbitminers,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/rileyhighline,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/stonks_hat,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/stonks_hat_blue,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/stonks_hat_red,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/tropheusjay,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,item/dev_caps/turtle,illustrated,
 railways,0.2.1+neoforge-mc1.21.1,item/jukeboxcart,illustrated,
 railways,0.2.1+neoforge-mc1.21.1,item/steamcart,illustrated,
 railways,0.2.1+neoforge-mc1.21.1,item/track/track_acacia,illustrated,
@@ -798,8 +798,8 @@ railways,0.2.1+neoforge-mc1.21.1,item/track_incomplete/track_incomplete_tieless_
 railways,0.2.1+neoforge-mc1.21.1,item/track_incomplete/track_incomplete_warped,illustrated,
 railways,0.2.1+neoforge-mc1.21.1,item/track_incomplete/track_incomplete_warped_narrow,illustrated,
 railways,0.2.1+neoforge-mc1.21.1,item/track_incomplete/track_incomplete_warped_wide,illustrated,
-railways,0.2.1+neoforge-mc1.21.1,misc/dev_cape,review,Check sprite layout
-railways,0.2.1+neoforge-mc1.21.1,misc/devenv_skin,review,Check sprite layout
+railways,0.2.1+neoforge-mc1.21.1,misc/dev_cape,native,"Project mark, contributor skin or commemorative cape."
+railways,0.2.1+neoforge-mc1.21.1,misc/devenv_skin,native,"Project mark, contributor skin or commemorative cape."
 railways,0.2.1+neoforge-mc1.21.1,models/armor/conductor_cap_base_layer_1,illustrated,
 railways,0.2.1+neoforge-mc1.21.1,models/armor/conductor_cap_layer_1,illustrated,
 railways,0.2.1+neoforge-mc1.21.1,models/armor/conductor_cap_stripe_layer_1,illustrated,

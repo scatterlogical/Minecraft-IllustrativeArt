@@ -1,12 +1,11 @@
 {
   "namespace": "allthemodium",
   "version": "3.2.1",
-  "native": {},
-  "review": {
-    "item/unobtainium_grinding_ball": "Check aspect and frame timing",
-    "trims/color_palettes/allthemodium": "Needs dedicated drawing or model verification",
-    "trims/color_palettes/unobtainium": "Needs dedicated drawing or model verification",
-    "trims/color_palettes/vibranium": "Needs dedicated drawing or model verification",
-    "allthemods5": "Needs dedicated drawing or model verification"
-  }
+  "native": {
+    "allthemods5": "Project mark, contributor skin or commemorative cape.",
+    "trims/color_palettes/unobtainium": "Retain indexed lookup colours for runtime swaps.",
+    "trims/color_palettes/vibranium": "Retain indexed lookup colours for runtime swaps.",
+    "trims/color_palettes/allthemodium": "Retain indexed lookup colours for runtime swaps."
+  },
+  "review": {}
 }

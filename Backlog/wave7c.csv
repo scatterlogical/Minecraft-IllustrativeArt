@@ -9,26 +9,26 @@ cataclysm,3.33,armor/ignitium_armor_legs,illustrated,
 cataclysm,3.33,armor/ignitium_elytra_chestplate,illustrated,
 cataclysm,3.33,armor/monstrous_helm,illustrated,
 cataclysm,3.33,block/abyssal_egg,illustrated,
-cataclysm,3.33,block/abyssal_egg_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/abyssal_egg_layer,illustrated,
 cataclysm,3.33,block/altar_of_abyss,illustrated,
 cataclysm,3.33,block/altar_of_amethyst,illustrated,
-cataclysm,3.33,block/altar_of_fire/altar_fire_0,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/altar_of_fire/altar_fire_1,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/altar_of_fire/altar_fire_2,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/altar_of_fire/altar_fire_3,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/altar_of_fire/altar_fire_4,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/altar_of_fire/altar_fire_5,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/altar_of_fire/altar_fire_6,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/altar_of_fire/altar_fire_7,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/altar_of_fire/altar_of_fire,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/altar_of_fire/altarfire_0,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/altar_of_fire/altarfire_1,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/altar_of_fire/altarfire_2,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/altar_of_fire/altarfire_3,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/altar_of_fire/altarfire_4,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/altar_of_fire/altarfire_5,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/altar_of_fire/altarfire_6,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/altar_of_fire/altarfire_7,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altar_fire_0,illustrated,
+cataclysm,3.33,block/altar_of_fire/altar_fire_1,illustrated,
+cataclysm,3.33,block/altar_of_fire/altar_fire_2,illustrated,
+cataclysm,3.33,block/altar_of_fire/altar_fire_3,illustrated,
+cataclysm,3.33,block/altar_of_fire/altar_fire_4,illustrated,
+cataclysm,3.33,block/altar_of_fire/altar_fire_5,illustrated,
+cataclysm,3.33,block/altar_of_fire/altar_fire_6,illustrated,
+cataclysm,3.33,block/altar_of_fire/altar_fire_7,illustrated,
+cataclysm,3.33,block/altar_of_fire/altar_of_fire,illustrated,
+cataclysm,3.33,block/altar_of_fire/altarfire_0,illustrated,
+cataclysm,3.33,block/altar_of_fire/altarfire_1,illustrated,
+cataclysm,3.33,block/altar_of_fire/altarfire_2,illustrated,
+cataclysm,3.33,block/altar_of_fire/altarfire_3,illustrated,
+cataclysm,3.33,block/altar_of_fire/altarfire_4,illustrated,
+cataclysm,3.33,block/altar_of_fire/altarfire_5,illustrated,
+cataclysm,3.33,block/altar_of_fire/altarfire_6,illustrated,
+cataclysm,3.33,block/altar_of_fire/altarfire_7,illustrated,
 cataclysm,3.33,block/altar_of_void,illustrated,
 cataclysm,3.33,block/ancient_metal_block,illustrated,
 cataclysm,3.33,block/azure_seastone,illustrated,
@@ -66,28 +66,28 @@ cataclysm,3.33,block/chorus_trapdoor,illustrated,
 cataclysm,3.33,block/cursed_tombstone_off,illustrated,
 cataclysm,3.33,block/cursed_tombstone_on,illustrated,
 cataclysm,3.33,block/cursium_block,illustrated,
-cataclysm,3.33,block/curved_seastone/cindaria_1,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/cindaria_2,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/cindaria_3,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/cindaria_4,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/clawdian_1,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/clawdian_2,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/clawdian_3,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/clawdian_4,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/hippocamtus_1,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/hippocamtus_2,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/hippocamtus_3,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/hippocamtus_4,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/scylla_1,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/scylla_2,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/scylla_3,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/scylla_4,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/scylla_5,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/scylla_6,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/scylla_7,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/scylla_8,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/scylla_9,review,Needs dedicated drawing or model verification
-cataclysm,3.33,block/curved_seastone/urchinkin,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/cindaria_1,illustrated,
+cataclysm,3.33,block/curved_seastone/cindaria_2,illustrated,
+cataclysm,3.33,block/curved_seastone/cindaria_3,illustrated,
+cataclysm,3.33,block/curved_seastone/cindaria_4,illustrated,
+cataclysm,3.33,block/curved_seastone/clawdian_1,illustrated,
+cataclysm,3.33,block/curved_seastone/clawdian_2,illustrated,
+cataclysm,3.33,block/curved_seastone/clawdian_3,illustrated,
+cataclysm,3.33,block/curved_seastone/clawdian_4,illustrated,
+cataclysm,3.33,block/curved_seastone/hippocamtus_1,illustrated,
+cataclysm,3.33,block/curved_seastone/hippocamtus_2,illustrated,
+cataclysm,3.33,block/curved_seastone/hippocamtus_3,illustrated,
+cataclysm,3.33,block/curved_seastone/hippocamtus_4,illustrated,
+cataclysm,3.33,block/curved_seastone/scylla_1,illustrated,
+cataclysm,3.33,block/curved_seastone/scylla_2,illustrated,
+cataclysm,3.33,block/curved_seastone/scylla_3,illustrated,
+cataclysm,3.33,block/curved_seastone/scylla_4,illustrated,
+cataclysm,3.33,block/curved_seastone/scylla_5,illustrated,
+cataclysm,3.33,block/curved_seastone/scylla_6,illustrated,
+cataclysm,3.33,block/curved_seastone/scylla_7,illustrated,
+cataclysm,3.33,block/curved_seastone/scylla_8,illustrated,
+cataclysm,3.33,block/curved_seastone/scylla_9,illustrated,
+cataclysm,3.33,block/curved_seastone/urchinkin,illustrated,
 cataclysm,3.33,block/door_of_seal,illustrated,
 cataclysm,3.33,block/dungeon_block,illustrated,
 cataclysm,3.33,block/emp,illustrated,
@@ -101,7 +101,7 @@ cataclysm,3.33,block/frosted_stone_bricks_top,illustrated,
 cataclysm,3.33,block/goddess_statue,illustrated,
 cataclysm,3.33,block/ignitium_block,illustrated,
 cataclysm,3.33,block/mechanical_fusion_anvil,illustrated,
-cataclysm,3.33,block/mechanical_fusion_anvil_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/mechanical_fusion_anvil_layer,illustrated,
 cataclysm,3.33,block/melting_netherrack_0,illustrated,
 cataclysm,3.33,block/melting_netherrack_1,illustrated,
 cataclysm,3.33,block/melting_netherrack_2,illustrated,
@@ -150,19 +150,19 @@ cataclysm,3.33,block/void_lantern_block,illustrated,
 cataclysm,3.33,block/void_purpur_tiles,illustrated,
 cataclysm,3.33,block/void_stone,illustrated,
 cataclysm,3.33,block/witherite_block,illustrated,
-cataclysm,3.33,curiositem/belt_of_beginner,review,Needs dedicated drawing or model verification
-cataclysm,3.33,curiositem/belt_of_monstrosity,review,Needs dedicated drawing or model verification
-cataclysm,3.33,curiositem/berserker_soul_amulet,review,Needs dedicated drawing or model verification
-cataclysm,3.33,curiositem/berserker_soul_amulet_layer,review,Needs dedicated drawing or model verification
-cataclysm,3.33,curiositem/blazing_grips,review,Needs dedicated drawing or model verification
-cataclysm,3.33,curiositem/blazing_grips_layer,review,Needs dedicated drawing or model verification
-cataclysm,3.33,curiositem/chitin_claw,review,Needs dedicated drawing or model verification
-cataclysm,3.33,curiositem/sandstorm_in_a_bottle,review,Needs dedicated drawing or model verification
-cataclysm,3.33,curiositem/sticky_gloves,review,Needs dedicated drawing or model verification
-cataclysm,3.33,curiositem/sturdy_boots,review,Needs dedicated drawing or model verification
-cataclysm,3.33,curiositem/unbreakable_skull,review,Needs dedicated drawing or model verification
-cataclysm,3.33,curiositem/unbreakable_skull2,review,Needs dedicated drawing or model verification
-cataclysm,3.33,curiositem/vitality_ankh,review,Needs dedicated drawing or model verification
+cataclysm,3.33,curiositem/belt_of_beginner,illustrated,
+cataclysm,3.33,curiositem/belt_of_monstrosity,illustrated,
+cataclysm,3.33,curiositem/berserker_soul_amulet,illustrated,
+cataclysm,3.33,curiositem/berserker_soul_amulet_layer,illustrated,
+cataclysm,3.33,curiositem/blazing_grips,illustrated,
+cataclysm,3.33,curiositem/blazing_grips_layer,illustrated,
+cataclysm,3.33,curiositem/chitin_claw,illustrated,
+cataclysm,3.33,curiositem/sandstorm_in_a_bottle,illustrated,
+cataclysm,3.33,curiositem/sticky_gloves,illustrated,
+cataclysm,3.33,curiositem/sturdy_boots,illustrated,
+cataclysm,3.33,curiositem/unbreakable_skull,illustrated,
+cataclysm,3.33,curiositem/unbreakable_skull2,illustrated,
+cataclysm,3.33,curiositem/vitality_ankh,illustrated,
 cataclysm,3.33,entity/abyss_laser_beam,illustrated,
 cataclysm,3.33,entity/amethyst_cluster_projectile,illustrated,
 cataclysm,3.33,entity/amethyst_crab,illustrated,
@@ -463,7 +463,7 @@ cataclysm,3.33,item/bloom_stone_pauldrons,illustrated,
 cataclysm,3.33,item/bone_reptile_chestplate,illustrated,
 cataclysm,3.33,item/bone_reptile_helmet,illustrated,
 cataclysm,3.33,item/brontes,illustrated,
-cataclysm,3.33,item/brontes_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/brontes_layer,illustrated,
 cataclysm,3.33,item/bulwark_of_the_flame,illustrated,
 cataclysm,3.33,item/burning_ashes,illustrated,
 cataclysm,3.33,item/ceraunus,illustrated,
@@ -477,7 +477,7 @@ cataclysm,3.33,item/coral_spear,illustrated,
 cataclysm,3.33,item/crystallized_coral,illustrated,
 cataclysm,3.33,item/crystallized_coral_fragments,illustrated,
 cataclysm,3.33,item/cursed_bow,illustrated,
-cataclysm,3.33,item/cursed_bow_ghost,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/cursed_bow_ghost,illustrated,
 cataclysm,3.33,item/cursed_eye,illustrated,
 cataclysm,3.33,item/cursed_tombstone,illustrated,
 cataclysm,3.33,item/cursium_boots,illustrated,
@@ -489,19 +489,19 @@ cataclysm,3.33,item/cursium_upgrade_smithing_template,illustrated,
 cataclysm,3.33,item/desert_eye,illustrated,
 cataclysm,3.33,item/door_of_seal,illustrated,
 cataclysm,3.33,item/dying_ember,illustrated,
-cataclysm,3.33,item/empty_ring_slot,review,Needs dedicated drawing or model verification
-cataclysm,3.33,item/empty_talisman_slot,review,Needs dedicated drawing or model verification
-cataclysm,3.33,item/empty_waist_slot,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/empty_ring_slot,illustrated,
+cataclysm,3.33,item/empty_talisman_slot,illustrated,
+cataclysm,3.33,item/empty_waist_slot,illustrated,
 cataclysm,3.33,item/enderite_ingot,illustrated,
 cataclysm,3.33,item/essence_of_the_storm,illustrated,
 cataclysm,3.33,item/final_fractal,illustrated,
 cataclysm,3.33,item/flame_eye,illustrated,
 cataclysm,3.33,item/gauntlet_of_bulwark,illustrated,
-cataclysm,3.33,item/gauntlet_of_bulwark_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/gauntlet_of_bulwark_layer,illustrated,
 cataclysm,3.33,item/gauntlet_of_guard,illustrated,
-cataclysm,3.33,item/gauntlet_of_guard_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/gauntlet_of_guard_layer,illustrated,
 cataclysm,3.33,item/gauntlet_of_maelstrom,illustrated,
-cataclysm,3.33,item/gauntlet_of_maelstrom_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/gauntlet_of_maelstrom_layer,illustrated,
 cataclysm,3.33,item/ignitium_boots,illustrated,
 cataclysm,3.33,item/ignitium_chestplate,illustrated,
 cataclysm,3.33,item/ignitium_elytra_chestplate,illustrated,
@@ -510,17 +510,17 @@ cataclysm,3.33,item/ignitium_ingot,illustrated,
 cataclysm,3.33,item/ignitium_leggings,illustrated,
 cataclysm,3.33,item/ignitium_upgrade_smithing_template,illustrated,
 cataclysm,3.33,item/infernal_forge,illustrated,
-cataclysm,3.33,item/infernal_forge_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/infernal_forge_layer,illustrated,
 cataclysm,3.33,item/khopesh,illustrated,
 cataclysm,3.33,item/koboleton_bone,illustrated,
 cataclysm,3.33,item/lacrima,illustrated,
 cataclysm,3.33,item/laser_gatling,illustrated,
-cataclysm,3.33,item/laser_gatling_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/laser_gatling_layer,illustrated,
 cataclysm,3.33,item/lava_power_cell,illustrated,
 cataclysm,3.33,item/lionfish,illustrated,
 cataclysm,3.33,item/lionfish_spike,illustrated,
 cataclysm,3.33,item/meat_shredder,illustrated,
-cataclysm,3.33,item/meat_shredder_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/meat_shredder_layer,illustrated,
 cataclysm,3.33,item/mech_eye,illustrated,
 cataclysm,3.33,item/modern_remnant_bucket,illustrated,
 cataclysm,3.33,item/monstrous_eye,illustrated,
@@ -541,44 +541,44 @@ cataclysm,3.33,item/netherforge,illustrated,
 cataclysm,3.33,item/netherite_effigy,illustrated,
 cataclysm,3.33,item/netherite_ministrosity_bucket,illustrated,
 cataclysm,3.33,item/new_gauntlet_of_bulwark,illustrated,
-cataclysm,3.33,item/new_gauntlet_of_bulwark_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/new_gauntlet_of_bulwark_layer,illustrated,
 cataclysm,3.33,item/new_gauntlet_of_guard,illustrated,
-cataclysm,3.33,item/new_gauntlet_of_guard_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/new_gauntlet_of_guard_layer,illustrated,
 cataclysm,3.33,item/overgrown_geode,illustrated,
 cataclysm,3.33,item/pointed_icicle,illustrated,
 cataclysm,3.33,item/remnant_skull,illustrated,
 cataclysm,3.33,item/ring_of_grudged,illustrated,
 cataclysm,3.33,item/sandstorm_in_a_bottle,illustrated,
 cataclysm,3.33,item/soul_render,illustrated,
-cataclysm,3.33,item/soul_render_ghost,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/soul_render_ghost,illustrated,
 cataclysm,3.33,item/sticky_gloves,illustrated,
 cataclysm,3.33,item/storm_eye,illustrated,
 cataclysm,3.33,item/strange_key,illustrated,
 cataclysm,3.33,item/sturdy_boots,illustrated,
 cataclysm,3.33,item/the_annihilator,illustrated,
-cataclysm,3.33,item/the_annihilator_ghost,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/the_annihilator_ghost,illustrated,
 cataclysm,3.33,item/the_baby_leviathan_bucket,illustrated,
 cataclysm,3.33,item/the_immolator,illustrated,
-cataclysm,3.33,item/the_immolator_ghost,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/the_immolator_ghost,illustrated,
 cataclysm,3.33,item/the_incinerator,illustrated,
 cataclysm,3.33,item/tidal_claws,illustrated,
 cataclysm,3.33,item/unbreakable_skull,illustrated,
 cataclysm,3.33,item/urchin_spike,illustrated,
 cataclysm,3.33,item/vitality_ankh,illustrated,
 cataclysm,3.33,item/void_assualt_shoulder_weapon,illustrated,
-cataclysm,3.33,item/void_assualt_shoulder_weapon_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/void_assualt_shoulder_weapon_layer,illustrated,
 cataclysm,3.33,item/void_core,illustrated,
 cataclysm,3.33,item/void_eye,illustrated,
 cataclysm,3.33,item/void_forge,illustrated,
-cataclysm,3.33,item/void_forge_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/void_forge_layer,illustrated,
 cataclysm,3.33,item/void_jaw,illustrated,
 cataclysm,3.33,item/void_scatter_arrow,illustrated,
 cataclysm,3.33,item/void_shard,illustrated,
 cataclysm,3.33,item/wither_assualt_shoulder_weapon,illustrated,
-cataclysm,3.33,item/wither_assualt_shoulder_weapon_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/wither_assualt_shoulder_weapon_layer,illustrated,
 cataclysm,3.33,item/witherite_ingot,illustrated,
 cataclysm,3.33,item/wrath_of_desert,illustrated,
-cataclysm,3.33,item/wrath_of_desert_ghost,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/wrath_of_desert_ghost,illustrated,
 cataclysm,3.33,item/zweiender,illustrated,
 cataclysm,3.33,mob_effect/abyssal_burn,illustrated,
 cataclysm,3.33,mob_effect/abyssal_curse,illustrated,
@@ -600,7 +600,7 @@ cataclysm,3.33,particle/amethyst_crash_4,illustrated,
 cataclysm,3.33,particle/amethyst_crash_5,illustrated,
 cataclysm,3.33,particle/amethyst_crash_6,illustrated,
 cataclysm,3.33,particle/amethyst_crash_7,illustrated,
-cataclysm,3.33,particle/amogus,review,Check particle transparency and timing
+cataclysm,3.33,particle/amogus,illustrated,
 cataclysm,3.33,particle/blast_dust_0,illustrated,
 cataclysm,3.33,particle/blast_dust_1,illustrated,
 cataclysm,3.33,particle/blast_dust_2,illustrated,
@@ -775,7 +775,7 @@ cataclysm,3.33,particle/scylla_swing_7,illustrated,
 cataclysm,3.33,particle/shock_wave,illustrated,
 cataclysm,3.33,particle/soul_lava,illustrated,
 cataclysm,3.33,particle/spark,illustrated,
-cataclysm,3.33,particle/storm,review,Check particle transparency and timing
+cataclysm,3.33,particle/storm,illustrated,
 cataclysm,3.33,particle/trap_flame_0,illustrated,
 cataclysm,3.33,particle/trap_flame_1,illustrated,
 cataclysm,3.33,particle/trap_flame_2,illustrated,
@@ -784,7 +784,7 @@ cataclysm,3.33,particle/trap_flame_4,illustrated,
 cataclysm,3.33,particle/trap_flame_5,illustrated,
 cataclysm,3.33,particle/trap_flame_6,illustrated,
 cataclysm,3.33,particle/trap_flame_7,illustrated,
-cataclysm,3.33,trims/color_palettes/ancient_metal,review,Check mapped mesh UVs
-cataclysm,3.33,trims/color_palettes/cursium,review,Check mapped mesh UVs
-cataclysm,3.33,trims/color_palettes/ignitium,review,Check mapped mesh UVs
-cataclysm,3.33,trims/color_palettes/witherite,review,Check mapped mesh UVs
+cataclysm,3.33,trims/color_palettes/ancient_metal,native,Retain indexed lookup colours for runtime swaps.
+cataclysm,3.33,trims/color_palettes/cursium,native,Retain indexed lookup colours for runtime swaps.
+cataclysm,3.33,trims/color_palettes/ignitium,native,Retain indexed lookup colours for runtime swaps.
+cataclysm,3.33,trims/color_palettes/witherite,native,Retain indexed lookup colours for runtime swaps.

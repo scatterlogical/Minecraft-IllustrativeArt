@@ -1,8 +1,8 @@
 {
   "namespace": "redstonepen",
   "version": "1.11.42",
-  "native": {},
-  "review": {
-    "block/track_particle": "Needs dedicated drawing or model verification"
-  }
+  "native": {
+    "block/track_overlay": "Verified fully transparent renderer pass."
+  },
+  "review": {}
 }

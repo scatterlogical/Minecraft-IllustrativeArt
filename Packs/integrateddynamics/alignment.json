@@ -1,0 +1,5 @@
+{
+  "part/panel_back_active": {"kind":"pane","grid":[16,16,1,1],"dye":"n31","poses":["c330da205ad164"]},
+  "part/panel_back_error": {"kind":"pane","grid":[16,16,1,1],"dye":"b31","poses":["773676c5b79429"]},
+  "part/panel_back_inactive": {"kind":"pane","grid":[16,16,1,1],"dye":"m30","poses":["f678ee49e8aa24"]}
+}

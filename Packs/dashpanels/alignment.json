@@ -1,0 +1,9 @@
+{
+  "block/ceiling_nostromo": {"kind":"alloy","grid":[64,64,1,8],"dye":"d50","metadata":{"animation":{"frames":[0,1,2,3,4,5,6,7],"frametime":6,"interpolate":true}},"poses":["f73dca8d36f6bd","fe02e3f087e3de","56431be3bc3d79","c3d7113b3fbdc8"],"indexes":[0,0,1,1,2,2,3,3]},
+  "block/control_link": {"kind":"alloy","grid":[32,32,1,1],"dye":"c40","poses":["b57917bee32a1d"]},
+  "block/control_panel_kipti": {"kind":"pane","grid":[64,64,1,1],"dye":"c21","poses":["8b6f00879307eb"]},
+  "block/indicator_light": {"kind":"shine","grid":[16,16,1,1],"dye":"g5","poses":["8a87383da61d3b"]},
+  "block/navball": {"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["b358946cd8c9ae"]},
+  "block/nostromo": {"kind":"alloy","grid":[64,64,1,8],"dye":"e50","metadata":{"animation":{"frames":[0,1,2,3,4,5,6,7],"frametime":6,"interpolate":true}},"poses":["ee09add23eba3b","789174f8d19512","ab28ab9847f8d1","c0f60b7a605861"],"indexes":[0,0,1,1,2,2,3,3]},
+  "block/stripped_cable": {"kind":"alloy","grid":[16,16,1,1],"dye":"b62","poses":["f3714701f06330"]}
+}

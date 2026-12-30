@@ -1,6 +1,6 @@
 namespace,version,path,treatment,note
 kubejs,2101.7.2-build.368,block/air_essence_block,illustrated,
-kubejs,2101.7.2-build.368,block/base,review,Needs dedicated drawing or model verification
+kubejs,2101.7.2-build.368,block/base,illustrated,
 kubejs,2101.7.2-build.368,block/blaze_block,illustrated,
 kubejs,2101.7.2-build.368,block/blaze_block_top,illustrated,
 kubejs,2101.7.2-build.368,block/blaze_powder_block,illustrated,
@@ -44,20 +44,20 @@ kubejs,2101.7.2-build.368,block/drive/tuff_cell,illustrated,
 kubejs,2101.7.2-build.368,block/drive/white_cell,illustrated,
 kubejs,2101.7.2-build.368,block/drive/yellow_cell,illustrated,
 kubejs,2101.7.2-build.368,block/earth_essence_block,illustrated,
-kubejs,2101.7.2-build.368,block/example_block,review,Keep original technical texture pending inspection
+kubejs,2101.7.2-build.368,block/example_block,illustrated,
 kubejs,2101.7.2-build.368,block/fire_essence_block,illustrated,
-kubejs,2101.7.2-build.368,block/magical_soil_side,review,Check aspect and frame timing
-kubejs,2101.7.2-build.368,block/magical_soil_top,review,Check aspect and frame timing
+kubejs,2101.7.2-build.368,block/magical_soil_side,illustrated,
+kubejs,2101.7.2-build.368,block/magical_soil_top,illustrated,
 kubejs,2101.7.2-build.368,block/saltpeter_block,illustrated,
-kubejs,2101.7.2-build.368,block/thick_fluid_flow,review,Check aspect and frame timing
-kubejs,2101.7.2-build.368,block/thick_fluid_still,review,Check aspect and frame timing
-kubejs,2101.7.2-build.368,block/thin_fluid_flow,review,Check aspect and frame timing
-kubejs,2101.7.2-build.368,block/thin_fluid_still,review,Check aspect and frame timing
-kubejs,2101.7.2-build.368,block/unknown,review,Needs dedicated drawing or model verification
+kubejs,2101.7.2-build.368,block/thick_fluid_flow,illustrated,
+kubejs,2101.7.2-build.368,block/thick_fluid_still,illustrated,
+kubejs,2101.7.2-build.368,block/thin_fluid_flow,illustrated,
+kubejs,2101.7.2-build.368,block/thin_fluid_still,illustrated,
+kubejs,2101.7.2-build.368,block/unknown,illustrated,
 kubejs,2101.7.2-build.368,block/water_essence_block,illustrated,
-kubejs,2101.7.2-build.368,font/icons/crafting,review,Check interface layout and sprite bounds
-kubejs,2101.7.2-build.368,font/icons/kube,review,Check interface layout and sprite bounds
-kubejs,2101.7.2-build.368,font/icons/vscode,review,Check interface layout and sprite bounds
+kubejs,2101.7.2-build.368,font/icons/crafting,native,"Font glyph sheet. Preserve metrics, code points and layout."
+kubejs,2101.7.2-build.368,font/icons/kube,native,"Font glyph sheet. Preserve metrics, code points and layout."
+kubejs,2101.7.2-build.368,font/icons/vscode,native,"Font glyph sheet. Preserve metrics, code points and layout."
 kubejs,2101.7.2-build.368,gui/container/generic_background,illustrated,
 kubejs,2101.7.2-build.368,item/allthemodium_beam_package,illustrated,
 kubejs,2101.7.2-build.368,item/allthemodium_bolt,illustrated,
@@ -89,7 +89,7 @@ kubejs,2101.7.2-build.368,item/cyan_cell,illustrated,
 kubejs,2101.7.2-build.368,item/diorite_cell,illustrated,
 kubejs,2101.7.2-build.368,item/dirt_cell,illustrated,
 kubejs,2101.7.2-build.368,item/end_stone_cell,illustrated,
-kubejs,2101.7.2-build.368,item/example_item,review,Keep original technical texture pending inspection
+kubejs,2101.7.2-build.368,item/example_item,illustrated,
 kubejs,2101.7.2-build.368,item/fire_eye,illustrated,
 kubejs,2101.7.2-build.368,item/fire_pearl,illustrated,
 kubejs,2101.7.2-build.368,item/granite_cell,illustrated,
@@ -120,7 +120,7 @@ kubejs,2101.7.2-build.368,item/silent_vibranium_plate,illustrated,
 kubejs,2101.7.2-build.368,item/sky_stone_cell,illustrated,
 kubejs,2101.7.2-build.368,item/soul_sand_cell,illustrated,
 kubejs,2101.7.2-build.368,item/starlight_prediction,illustrated,
-kubejs,2101.7.2-build.368,item/superthermal_transference_coil,review,Check aspect and frame timing
+kubejs,2101.7.2-build.368,item/superthermal_transference_coil,illustrated,
 kubejs,2101.7.2-build.368,item/tuff_cell,illustrated,
 kubejs,2101.7.2-build.368,item/universal_press,illustrated,
 kubejs,2101.7.2-build.368,item/unobtainium_bolt,illustrated,
@@ -133,9 +133,9 @@ kubejs,2101.7.2-build.368,item/vibranium_drill,illustrated,
 kubejs,2101.7.2-build.368,item/vibranium_drill_head,illustrated,
 kubejs,2101.7.2-build.368,item/white_cell,illustrated,
 kubejs,2101.7.2-build.368,item/yellow_cell,illustrated,
-kubejs,2101.7.2-build.368,kubejs_logo,review,Needs dedicated drawing or model verification
-kubejs,2101.7.2-build.368,misc/wildcard,review,Needs dedicated drawing or model verification
-kubejs,2101.7.2-build.368,scatternauts/quest_arrow,review,Needs dedicated drawing or model verification
+kubejs,2101.7.2-build.368,kubejs_logo,native,"Project mark, contributor skin or commemorative cape."
+kubejs,2101.7.2-build.368,misc/wildcard,illustrated,
+kubejs,2101.7.2-build.368,scatternauts/quest_arrow,illustrated,
 mifa,2.1.0,item/efficiency_addon_0,illustrated,
 mifa,2.1.0,item/efficiency_addon_3,illustrated,
 mifa,2.1.0,item/efficiency_addon_4,illustrated,
@@ -178,7 +178,7 @@ powah,6.2.10,gui/book/images/reactor_gui,illustrated,
 powah,6.2.10,gui/book/images/solar_panel,native,instructional_screenshot
 powah,6.2.10,gui/book/images/thermo_generator,native,instructional_screenshot
 powah,6.2.10,gui/book/images/uraninite,native,instructional_screenshot
-powah,6.2.10,misc/reactor_ov,review,Needs dedicated drawing or model verification
+powah,6.2.10,misc/reactor_ov,illustrated,
 powah,6.2.10,model/tile/beam,illustrated,
 powah,6.2.10,model/tile/energy_cable_basic_all,illustrated,
 powah,6.2.10,model/tile/energy_cable_basic_in,illustrated,
@@ -211,20 +211,20 @@ powah,6.2.10,model/tile/reactor_nitro,illustrated,
 powah,6.2.10,model/tile/reactor_on,illustrated,
 powah,6.2.10,model/tile/reactor_spirited,illustrated,
 powah,6.2.10,particle/glow_small,illustrated,
-rftoolsbuilder,1.21-7.0.8,block/effects/black,review,Needs dedicated drawing or model verification
+rftoolsbuilder,1.21-7.0.8,block/effects/black,illustrated,
 rftoolsbuilder,1.21-7.0.8,block/machinecomposer,illustrated,
-rftoolsbuilder,1.21-7.0.8,block/machineprojector,review,Check aspect and frame timing
+rftoolsbuilder,1.21-7.0.8,block/machineprojector,illustrated,
 rftoolsbuilder,1.21-7.0.8,block/machinescanner,illustrated,
-rftoolsbuilder,1.21-7.0.8,block/shield/shield0,review,Check aspect and frame timing
-rftoolsbuilder,1.21-7.0.8,block/shield/shield1,review,Check aspect and frame timing
-rftoolsbuilder,1.21-7.0.8,block/shield/shield2,review,Check aspect and frame timing
-rftoolsbuilder,1.21-7.0.8,block/shield/shield3,review,Check aspect and frame timing
+rftoolsbuilder,1.21-7.0.8,block/shield/shield0,illustrated,
+rftoolsbuilder,1.21-7.0.8,block/shield/shield1,illustrated,
+rftoolsbuilder,1.21-7.0.8,block/shield/shield2,illustrated,
+rftoolsbuilder,1.21-7.0.8,block/shield/shield3,illustrated,
 rftoolsbuilder,1.21-7.0.8,block/shield/shieldfull,illustrated,
 rftoolsbuilder,1.21-7.0.8,block/shield/shieldtransparent,illustrated,
-rftoolsbuilder,1.21-7.0.8,block/shieldstripes/shield0,review,Check aspect and frame timing
-rftoolsbuilder,1.21-7.0.8,block/shieldstripes/shield1,review,Check aspect and frame timing
-rftoolsbuilder,1.21-7.0.8,block/shieldstripes/shield2,review,Check aspect and frame timing
-rftoolsbuilder,1.21-7.0.8,block/shieldstripes/shield3,review,Check aspect and frame timing
+rftoolsbuilder,1.21-7.0.8,block/shieldstripes/shield0,illustrated,
+rftoolsbuilder,1.21-7.0.8,block/shieldstripes/shield1,illustrated,
+rftoolsbuilder,1.21-7.0.8,block/shieldstripes/shield2,illustrated,
+rftoolsbuilder,1.21-7.0.8,block/shieldstripes/shield3,illustrated,
 rftoolsbuilder,1.21-7.0.8,gui/composer,illustrated,
 rftoolsbuilder,1.21-7.0.8,gui/projector,illustrated,
 rftoolsbuilder,1.21-7.0.8,gui/scanner,illustrated,

@@ -253,14 +253,14 @@ mcwdoors,1.1.5,item/warped_swamp_door,illustrated,
 mcwdoors,1.1.5,item/warped_tropical_door,illustrated,
 mcwdoors,1.1.5,item/warped_waffle_door,illustrated,
 mcwdoors,1.1.5,item/warped_whispering_door,illustrated,
-mcwfences,1.2.1,block/acacia_leaves,review,Check foliage tint and shape
+mcwfences,1.2.1,block/acacia_leaves,illustrated,
 mcwfences,1.2.1,block/acorn_fence_bottom,illustrated,
 mcwfences,1.2.1,block/acorn_fence_top,illustrated,
 mcwfences,1.2.1,block/bastion_fence_bottom,illustrated,
 mcwfences,1.2.1,block/bastion_fence_middle,illustrated,
 mcwfences,1.2.1,block/bastion_fence_top,illustrated,
 mcwfences,1.2.1,block/bastion_gate_bottom,illustrated,
-mcwfences,1.2.1,block/birch_leaves,review,Check foliage tint and shape
+mcwfences,1.2.1,block/birch_leaves,illustrated,
 mcwfences,1.2.1,block/cathedral_fence_bottom,illustrated,
 mcwfences,1.2.1,block/cathedral_fence_middle,illustrated,
 mcwfences,1.2.1,block/cathedral_fence_top,illustrated,
@@ -268,7 +268,7 @@ mcwfences,1.2.1,block/curved_fence_bottom,illustrated,
 mcwfences,1.2.1,block/curved_fence_middle,illustrated,
 mcwfences,1.2.1,block/curved_fence_top,illustrated,
 mcwfences,1.2.1,block/curved_metal_fence_gate,illustrated,
-mcwfences,1.2.1,block/dark_oak_leaves,review,Check foliage tint and shape
+mcwfences,1.2.1,block/dark_oak_leaves,illustrated,
 mcwfences,1.2.1,block/double_curved_fence_bottom,illustrated,
 mcwfences,1.2.1,block/double_curved_fence_middle,illustrated,
 mcwfences,1.2.1,block/double_curved_fence_top,illustrated,
@@ -281,28 +281,28 @@ mcwfences,1.2.1,block/fortress_fence_top,illustrated,
 mcwfences,1.2.1,block/gothic_fence_bottom,illustrated,
 mcwfences,1.2.1,block/gothic_fence_middle,illustrated,
 mcwfences,1.2.1,block/gothic_fence_top,illustrated,
-mcwfences,1.2.1,block/grass,review,Check foliage tint and shape
-mcwfences,1.2.1,block/grass_block_top,review,Check foliage tint and shape
+mcwfences,1.2.1,block/grass,illustrated,
+mcwfences,1.2.1,block/grass_block_top,illustrated,
 mcwfences,1.2.1,block/guardian_fence_bottom,illustrated,
 mcwfences,1.2.1,block/guardian_fence_top,illustrated,
 mcwfences,1.2.1,block/iron_bar_bottom,illustrated,
 mcwfences,1.2.1,block/iron_mesh,illustrated,
-mcwfences,1.2.1,block/jungle_leaves,review,Check foliage tint and shape
+mcwfences,1.2.1,block/jungle_leaves,illustrated,
 mcwfences,1.2.1,block/majestic_metal_fence_gate_bottom,illustrated,
 mcwfences,1.2.1,block/majestic_metal_fence_gate_top,illustrated,
-mcwfences,1.2.1,block/mangrove_leaves,review,Check foliage tint and shape
+mcwfences,1.2.1,block/mangrove_leaves,illustrated,
 mcwfences,1.2.1,block/mesh_fence_bottom,illustrated,
 mcwfences,1.2.1,block/mesh_fence_top,illustrated,
 mcwfences,1.2.1,block/mesh_metal_fence_gate,illustrated,
 mcwfences,1.2.1,block/metal_mesh,illustrated,
-mcwfences,1.2.1,block/oak_leaves,review,Check foliage tint and shape
+mcwfences,1.2.1,block/oak_leaves,illustrated,
 mcwfences,1.2.1,block/ornate_fence_bottom,illustrated,
 mcwfences,1.2.1,block/ornate_fence_top,illustrated,
 mcwfences,1.2.1,block/panelled_fence_bottom,illustrated,
 mcwfences,1.2.1,block/panelled_fence_top,illustrated,
 mcwfences,1.2.1,block/panelled_metal_fence_gate,illustrated,
 mcwfences,1.2.1,block/railings_texture,illustrated,
-mcwfences,1.2.1,block/spruce_leaves,review,Check foliage tint and shape
+mcwfences,1.2.1,block/spruce_leaves,illustrated,
 mcwfences,1.2.1,block/twilight_fence_bottom,illustrated,
 mcwfences,1.2.1,block/twilight_fence_middle,illustrated,
 mcwfences,1.2.1,block/twilight_fence_top,illustrated,
@@ -323,12 +323,12 @@ mcwholidays,1.1.2,block/bell_wall_deco_3,illustrated,
 mcwholidays,1.1.2,block/bell_wall_deco_4,illustrated,
 mcwholidays,1.1.2,block/bells_wall_deco_1,illustrated,
 mcwholidays,1.1.2,block/bells_wall_deco_2,illustrated,
-mcwholidays,1.1.2,block/black_balloon,review,Confirm UV placement
-mcwholidays,1.1.2,block/black_balloon_top,review,Confirm UV placement
+mcwholidays,1.1.2,block/black_balloon,illustrated,
+mcwholidays,1.1.2,block/black_balloon_top,illustrated,
 mcwholidays,1.1.2,block/blue_candy,illustrated,
 mcwholidays,1.1.2,block/blue_candy_slim,illustrated,
 mcwholidays,1.1.2,block/blue_christmas_lights,illustrated,
-mcwholidays,1.1.2,block/blue_christmas_lights_on,review,Confirm animation timing
+mcwholidays,1.1.2,block/blue_christmas_lights_on,illustrated,
 mcwholidays,1.1.2,block/blue_garland_wall_deco_1,illustrated,
 mcwholidays,1.1.2,block/blue_garland_wall_deco_2,illustrated,
 mcwholidays,1.1.2,block/blue_ornament,illustrated,
@@ -338,28 +338,28 @@ mcwholidays,1.1.2,block/blue_ornaments,illustrated,
 mcwholidays,1.1.2,block/blue_present,illustrated,
 mcwholidays,1.1.2,block/blue_present_top,illustrated,
 mcwholidays,1.1.2,block/blue_ribbon,illustrated,
-mcwholidays,1.1.2,block/blue_shirt,review,Confirm UV placement
+mcwholidays,1.1.2,block/blue_shirt,illustrated,
 mcwholidays,1.1.2,block/bottom_garland_wall_deco_1,illustrated,
 mcwholidays,1.1.2,block/bottom_garland_wall_deco_2,illustrated,
-mcwholidays,1.1.2,block/brown_oak_leaves,review,Check foliage tint and shape
-mcwholidays,1.1.2,block/brown_shirt,review,Confirm UV placement
-mcwholidays,1.1.2,block/candy_cane_balloon,review,Confirm UV placement
-mcwholidays,1.1.2,block/candy_cane_balloon_top,review,Confirm UV placement
+mcwholidays,1.1.2,block/brown_oak_leaves,illustrated,
+mcwholidays,1.1.2,block/brown_shirt,illustrated,
+mcwholidays,1.1.2,block/candy_cane_balloon,illustrated,
+mcwholidays,1.1.2,block/candy_cane_balloon_top,illustrated,
 mcwholidays,1.1.2,block/carved_evil_pumpkin,illustrated,
 mcwholidays,1.1.2,block/carved_friendly_pumpkin,illustrated,
 mcwholidays,1.1.2,block/carved_screaming_pumpkin,illustrated,
 mcwholidays,1.1.2,block/carved_shocked_pumpkin,illustrated,
 mcwholidays,1.1.2,block/carved_smile_pumpkin,illustrated,
 mcwholidays,1.1.2,block/cat_wall_deco_1,illustrated,
-mcwholidays,1.1.2,block/chaotic_cobweb,review,Confirm UV placement
+mcwholidays,1.1.2,block/chaotic_cobweb,illustrated,
 mcwholidays,1.1.2,block/chill_snowman,illustrated,
 mcwholidays,1.1.2,block/christmas_lights,illustrated,
-mcwholidays,1.1.2,block/christmas_lights_on,review,Confirm animation timing
+mcwholidays,1.1.2,block/christmas_lights_on,illustrated,
 mcwholidays,1.1.2,block/christmas_tree,illustrated,
-mcwholidays,1.1.2,block/cobweb_triangle,review,Confirm UV placement
+mcwholidays,1.1.2,block/cobweb_triangle,illustrated,
 mcwholidays,1.1.2,block/colorful_garland_wall_deco_1,illustrated,
 mcwholidays,1.1.2,block/colorful_garland_wall_deco_2,illustrated,
-mcwholidays,1.1.2,block/cornered_cobweb,review,Confirm UV placement
+mcwholidays,1.1.2,block/cornered_cobweb,illustrated,
 mcwholidays,1.1.2,block/cyan_ornament,illustrated,
 mcwholidays,1.1.2,block/cyan_present,illustrated,
 mcwholidays,1.1.2,block/cyan_present_top,illustrated,
@@ -367,7 +367,7 @@ mcwholidays,1.1.2,block/dark_blue_present,illustrated,
 mcwholidays,1.1.2,block/dark_blue_present_top,illustrated,
 mcwholidays,1.1.2,block/fairy_garland_wall_deco,illustrated,
 mcwholidays,1.1.2,block/garland_wall_deco,illustrated,
-mcwholidays,1.1.2,block/ghost_balloon,review,Confirm UV placement
+mcwholidays,1.1.2,block/ghost_balloon,illustrated,
 mcwholidays,1.1.2,block/ghost_blank,illustrated,
 mcwholidays,1.1.2,block/ghost_boo,illustrated,
 mcwholidays,1.1.2,block/ghost_doormat,illustrated,
@@ -375,16 +375,16 @@ mcwholidays,1.1.2,block/ghost_happy,illustrated,
 mcwholidays,1.1.2,block/ghost_haunting,illustrated,
 mcwholidays,1.1.2,block/ghost_wall_deco_1,illustrated,
 mcwholidays,1.1.2,block/ghost_wall_deco_2,illustrated,
-mcwholidays,1.1.2,block/golden_balloon,review,Confirm UV placement
-mcwholidays,1.1.2,block/golden_balloon_top,review,Confirm UV placement
+mcwholidays,1.1.2,block/golden_balloon,illustrated,
+mcwholidays,1.1.2,block/golden_balloon_top,illustrated,
 mcwholidays,1.1.2,block/golden_ornaments,illustrated,
 mcwholidays,1.1.2,block/gray_ornament,illustrated,
-mcwholidays,1.1.2,block/green_balloon,review,Confirm UV placement
-mcwholidays,1.1.2,block/green_balloon_top,review,Confirm UV placement
+mcwholidays,1.1.2,block/green_balloon,illustrated,
+mcwholidays,1.1.2,block/green_balloon_top,illustrated,
 mcwholidays,1.1.2,block/green_candy,illustrated,
 mcwholidays,1.1.2,block/green_candy_slim,illustrated,
 mcwholidays,1.1.2,block/green_christmas_lights,illustrated,
-mcwholidays,1.1.2,block/green_christmas_lights_on,review,Confirm animation timing
+mcwholidays,1.1.2,block/green_christmas_lights_on,illustrated,
 mcwholidays,1.1.2,block/green_garland_wall_deco_1,illustrated,
 mcwholidays,1.1.2,block/green_garland_wall_deco_2,illustrated,
 mcwholidays,1.1.2,block/green_ornament,illustrated,
@@ -393,9 +393,9 @@ mcwholidays,1.1.2,block/green_ornament_wall_deco_2,illustrated,
 mcwholidays,1.1.2,block/green_potion,illustrated,
 mcwholidays,1.1.2,block/green_present,illustrated,
 mcwholidays,1.1.2,block/green_present_top,illustrated,
-mcwholidays,1.1.2,block/green_shirt,review,Confirm UV placement
-mcwholidays,1.1.2,block/half_cobweb,review,Confirm UV placement
-mcwholidays,1.1.2,block/hanging_cobweb,review,Confirm UV placement
+mcwholidays,1.1.2,block/green_shirt,illustrated,
+mcwholidays,1.1.2,block/half_cobweb,illustrated,
+mcwholidays,1.1.2,block/hanging_cobweb,illustrated,
 mcwholidays,1.1.2,block/horizontal_garland_wall_deco,illustrated,
 mcwholidays,1.1.2,block/icicle,illustrated,
 mcwholidays,1.1.2,block/icicle_big,illustrated,
@@ -411,28 +411,28 @@ mcwholidays,1.1.2,block/lit_smile_pumpkin,illustrated,
 mcwholidays,1.1.2,block/magenta_ornament,illustrated,
 mcwholidays,1.1.2,block/magenta_present,illustrated,
 mcwholidays,1.1.2,block/magenta_present_top,illustrated,
-mcwholidays,1.1.2,block/mistletoe,review,Check foliage tint and shape
-mcwholidays,1.1.2,block/mixed_oak_leaves,review,Check foliage tint and shape
-mcwholidays,1.1.2,block/orange_balloon,review,Confirm UV placement
+mcwholidays,1.1.2,block/mistletoe,illustrated,
+mcwholidays,1.1.2,block/mixed_oak_leaves,illustrated,
+mcwholidays,1.1.2,block/orange_balloon,illustrated,
 mcwholidays,1.1.2,block/orange_christmas_lights,illustrated,
-mcwholidays,1.1.2,block/orange_christmas_lights_on,review,Confirm animation timing
-mcwholidays,1.1.2,block/orange_oak_leaves,review,Check foliage tint and shape
+mcwholidays,1.1.2,block/orange_christmas_lights_on,illustrated,
+mcwholidays,1.1.2,block/orange_oak_leaves,illustrated,
 mcwholidays,1.1.2,block/orange_ornament,illustrated,
-mcwholidays,1.1.2,block/outlined_cobweb,review,Confirm UV placement
-mcwholidays,1.1.2,block/pine,review,Check foliage tint and shape
-mcwholidays,1.1.2,block/pine_snow_covered,review,Check foliage tint and shape
-mcwholidays,1.1.2,block/pine_snowy,review,Check foliage tint and shape
+mcwholidays,1.1.2,block/outlined_cobweb,illustrated,
+mcwholidays,1.1.2,block/pine,illustrated,
+mcwholidays,1.1.2,block/pine_snow_covered,illustrated,
+mcwholidays,1.1.2,block/pine_snowy,illustrated,
 mcwholidays,1.1.2,block/pink_ornament,illustrated,
 mcwholidays,1.1.2,block/present_doormat,illustrated,
 mcwholidays,1.1.2,block/present_wall_deco,illustrated,
-mcwholidays,1.1.2,block/pumpkin_balloon,review,Confirm UV placement
-mcwholidays,1.1.2,block/pumpkin_balloon_top,review,Confirm UV placement
+mcwholidays,1.1.2,block/pumpkin_balloon,illustrated,
+mcwholidays,1.1.2,block/pumpkin_balloon_top,illustrated,
 mcwholidays,1.1.2,block/pumpkin_doormat,illustrated,
-mcwholidays,1.1.2,block/pumpkin_greenies,review,Check foliage tint and shape
+mcwholidays,1.1.2,block/pumpkin_greenies,illustrated,
 mcwholidays,1.1.2,block/pumpkin_wall_deco_1,illustrated,
 mcwholidays,1.1.2,block/pumpkin_wall_deco_2,illustrated,
 mcwholidays,1.1.2,block/purple_christmas_lights,illustrated,
-mcwholidays,1.1.2,block/purple_christmas_lights_on,review,Confirm animation timing
+mcwholidays,1.1.2,block/purple_christmas_lights_on,illustrated,
 mcwholidays,1.1.2,block/purple_garland_wall_deco_1,illustrated,
 mcwholidays,1.1.2,block/purple_garland_wall_deco_2,illustrated,
 mcwholidays,1.1.2,block/purple_ornament,illustrated,
@@ -441,15 +441,15 @@ mcwholidays,1.1.2,block/purple_ornament_wall_deco_2,illustrated,
 mcwholidays,1.1.2,block/purple_present,illustrated,
 mcwholidays,1.1.2,block/purple_present_top,illustrated,
 mcwholidays,1.1.2,block/purple_ribbon,illustrated,
-mcwholidays,1.1.2,block/red_balloon,review,Confirm UV placement
-mcwholidays,1.1.2,block/red_balloon_top,review,Confirm UV placement
+mcwholidays,1.1.2,block/red_balloon,illustrated,
+mcwholidays,1.1.2,block/red_balloon_top,illustrated,
 mcwholidays,1.1.2,block/red_candy,illustrated,
 mcwholidays,1.1.2,block/red_candy_slim,illustrated,
 mcwholidays,1.1.2,block/red_christmas_lights,illustrated,
-mcwholidays,1.1.2,block/red_christmas_lights_on,review,Confirm animation timing
+mcwholidays,1.1.2,block/red_christmas_lights_on,illustrated,
 mcwholidays,1.1.2,block/red_garland_wall_deco_1,illustrated,
 mcwholidays,1.1.2,block/red_garland_wall_deco_2,illustrated,
-mcwholidays,1.1.2,block/red_oak_leaves,review,Check foliage tint and shape
+mcwholidays,1.1.2,block/red_oak_leaves,illustrated,
 mcwholidays,1.1.2,block/red_ornament,illustrated,
 mcwholidays,1.1.2,block/red_ornament_wall_deco_1,illustrated,
 mcwholidays,1.1.2,block/red_ornament_wall_deco_2,illustrated,
@@ -458,28 +458,28 @@ mcwholidays,1.1.2,block/red_present,illustrated,
 mcwholidays,1.1.2,block/red_present_top,illustrated,
 mcwholidays,1.1.2,block/red_ribbon,illustrated,
 mcwholidays,1.1.2,block/reindeer_doormat,illustrated,
-mcwholidays,1.1.2,block/santa_balloon,review,Confirm UV placement
+mcwholidays,1.1.2,block/santa_balloon,illustrated,
 mcwholidays,1.1.2,block/santa_hat_wall_deco,illustrated,
-mcwholidays,1.1.2,block/shirt,review,Confirm UV placement
+mcwholidays,1.1.2,block/shirt,illustrated,
 mcwholidays,1.1.2,block/silver_ornament,illustrated,
 mcwholidays,1.1.2,block/silver_ornaments,illustrated,
-mcwholidays,1.1.2,block/skeleton_balloon,review,Confirm UV placement
-mcwholidays,1.1.2,block/skeleton_balloon_top,review,Confirm UV placement
+mcwholidays,1.1.2,block/skeleton_balloon,illustrated,
+mcwholidays,1.1.2,block/skeleton_balloon_top,illustrated,
 mcwholidays,1.1.2,block/smiling_snowman,illustrated,
-mcwholidays,1.1.2,block/snowy_fern,review,Check foliage tint and shape
-mcwholidays,1.1.2,block/snowy_fern_bottom,review,Check foliage tint and shape
-mcwholidays,1.1.2,block/snowy_fern_top,review,Check foliage tint and shape
-mcwholidays,1.1.2,block/snowy_grass,review,Check foliage tint and shape
-mcwholidays,1.1.2,block/snowy_grass_bottom,review,Check foliage tint and shape
-mcwholidays,1.1.2,block/snowy_grass_top,review,Check foliage tint and shape
-mcwholidays,1.1.2,block/snowy_oak_leaves,review,Check foliage tint and shape
-mcwholidays,1.1.2,block/snowy_spruce_leaves,review,Check foliage tint and shape
+mcwholidays,1.1.2,block/snowy_fern,illustrated,
+mcwholidays,1.1.2,block/snowy_fern_bottom,illustrated,
+mcwholidays,1.1.2,block/snowy_fern_top,illustrated,
+mcwholidays,1.1.2,block/snowy_grass,illustrated,
+mcwholidays,1.1.2,block/snowy_grass_bottom,illustrated,
+mcwholidays,1.1.2,block/snowy_grass_top,illustrated,
+mcwholidays,1.1.2,block/snowy_oak_leaves,illustrated,
+mcwholidays,1.1.2,block/snowy_spruce_leaves,illustrated,
 mcwholidays,1.1.2,block/sock_doormat,illustrated,
-mcwholidays,1.1.2,block/spider_balloon,review,Confirm UV placement
+mcwholidays,1.1.2,block/spider_balloon,illustrated,
 mcwholidays,1.1.2,block/spider_wall_deco_1,illustrated,
 mcwholidays,1.1.2,block/spider_wall_deco_2,illustrated,
-mcwholidays,1.1.2,block/spooky_cobweb,review,Confirm UV placement
-mcwholidays,1.1.2,block/spruce_leaves,review,Check foliage tint and shape
+mcwholidays,1.1.2,block/spooky_cobweb,illustrated,
+mcwholidays,1.1.2,block/spruce_leaves,illustrated,
 mcwholidays,1.1.2,block/star_wall_deco,illustrated,
 mcwholidays,1.1.2,block/stars_wall_deco,illustrated,
 mcwholidays,1.1.2,block/stocking_wall_deco_1,illustrated,
@@ -488,12 +488,12 @@ mcwholidays,1.1.2,block/stone_outlined_gravestone,illustrated,
 mcwholidays,1.1.2,block/stone_plain_gravestone,illustrated,
 mcwholidays,1.1.2,block/stone_text_plain_gravestone,illustrated,
 mcwholidays,1.1.2,block/surprised_snowman,illustrated,
-mcwholidays,1.1.2,block/tree_balloon,review,Confirm UV placement
+mcwholidays,1.1.2,block/tree_balloon,illustrated,
 mcwholidays,1.1.2,block/tree_doormat,illustrated,
-mcwholidays,1.1.2,block/triangle_cobweb,review,Confirm UV placement
+mcwholidays,1.1.2,block/triangle_cobweb,illustrated,
 mcwholidays,1.1.2,block/vertical_garland_wall_deco,illustrated,
-mcwholidays,1.1.2,block/white_balloon,review,Confirm UV placement
-mcwholidays,1.1.2,block/white_balloon_top,review,Confirm UV placement
+mcwholidays,1.1.2,block/white_balloon,illustrated,
+mcwholidays,1.1.2,block/white_balloon_top,illustrated,
 mcwholidays,1.1.2,block/white_ribbon,illustrated,
 mcwholidays,1.1.2,block/witch_hat_wall_deco_1,illustrated,
 mcwholidays,1.1.2,block/witch_hat_wall_deco_2,illustrated,
@@ -502,10 +502,10 @@ mcwholidays,1.1.2,block/wreath_wall_deco_2,illustrated,
 mcwholidays,1.1.2,block/yellow_candy,illustrated,
 mcwholidays,1.1.2,block/yellow_candy_slim,illustrated,
 mcwholidays,1.1.2,block/yellow_christmas_lights,illustrated,
-mcwholidays,1.1.2,block/yellow_christmas_lights_on,review,Confirm animation timing
+mcwholidays,1.1.2,block/yellow_christmas_lights_on,illustrated,
 mcwholidays,1.1.2,block/yellow_garland_wall_deco_1,illustrated,
 mcwholidays,1.1.2,block/yellow_garland_wall_deco_2,illustrated,
-mcwholidays,1.1.2,block/yellow_oak_leaves,review,Check foliage tint and shape
+mcwholidays,1.1.2,block/yellow_oak_leaves,illustrated,
 mcwholidays,1.1.2,block/yellow_ornament,illustrated,
 mcwholidays,1.1.2,block/yellow_ornament_wall_deco_1,illustrated,
 mcwholidays,1.1.2,block/yellow_ornament_wall_deco_2,illustrated,
@@ -513,9 +513,9 @@ mcwholidays,1.1.2,block/yellow_present,illustrated,
 mcwholidays,1.1.2,block/yellow_present_top,illustrated,
 mcwholidays,1.1.2,block/yellow_ribbon,illustrated,
 mcwholidays,1.1.2,item/candy_cane,illustrated,
-mcwlights,1.1.5,block/acacia_ceiling_fan,review,Confirm animation timing
-mcwlights,1.1.5,block/bell_lantern,review,Confirm animation timing
-mcwlights,1.1.5,block/birch_ceiling_fan,review,Confirm animation timing
+mcwlights,1.1.5,block/acacia_ceiling_fan,illustrated,
+mcwlights,1.1.5,block/bell_lantern,illustrated,
+mcwlights,1.1.5,block/birch_ceiling_fan,illustrated,
 mcwlights,1.1.5,block/black_paper_side,illustrated,
 mcwlights,1.1.5,block/black_paper_top,illustrated,
 mcwlights,1.1.5,block/blue_paper_side,illustrated,
@@ -523,18 +523,18 @@ mcwlights,1.1.5,block/blue_paper_top,illustrated,
 mcwlights,1.1.5,block/brown_paper_side,illustrated,
 mcwlights,1.1.5,block/brown_paper_top,illustrated,
 mcwlights,1.1.5,block/candle,illustrated,
-mcwlights,1.1.5,block/chain_lantern,review,Confirm animation timing
-mcwlights,1.1.5,block/cherry_ceiling_fan,review,Confirm animation timing
+mcwlights,1.1.5,block/chain_lantern,illustrated,
+mcwlights,1.1.5,block/cherry_ceiling_fan,illustrated,
 mcwlights,1.1.5,block/copper_chain,illustrated,
 mcwlights,1.1.5,block/copper_chain_hanging,illustrated,
-mcwlights,1.1.5,block/covered_lantern,review,Confirm animation timing
-mcwlights,1.1.5,block/crimson_ceiling_fan,review,Confirm animation timing
-mcwlights,1.1.5,block/cross_lantern,review,Confirm animation timing
+mcwlights,1.1.5,block/covered_lantern,illustrated,
+mcwlights,1.1.5,block/crimson_ceiling_fan,illustrated,
+mcwlights,1.1.5,block/cross_lantern,illustrated,
 mcwlights,1.1.5,block/cyan_paper_side,illustrated,
 mcwlights,1.1.5,block/cyan_paper_top,illustrated,
-mcwlights,1.1.5,block/dark_oak_ceiling_fan,review,Confirm animation timing
-mcwlights,1.1.5,block/festive_lantern,review,Confirm animation timing
-mcwlights,1.1.5,block/garden_light,review,Confirm animation timing
+mcwlights,1.1.5,block/dark_oak_ceiling_fan,illustrated,
+mcwlights,1.1.5,block/festive_lantern,illustrated,
+mcwlights,1.1.5,block/garden_light,illustrated,
 mcwlights,1.1.5,block/golden_chain,illustrated,
 mcwlights,1.1.5,block/golden_chain_hanging,illustrated,
 mcwlights,1.1.5,block/gray_paper_side,illustrated,
@@ -542,7 +542,7 @@ mcwlights,1.1.5,block/gray_paper_top,illustrated,
 mcwlights,1.1.5,block/green_paper_side,illustrated,
 mcwlights,1.1.5,block/green_paper_top,illustrated,
 mcwlights,1.1.5,block/iron_chain_hanging,illustrated,
-mcwlights,1.1.5,block/jungle_ceiling_fan,review,Confirm animation timing
+mcwlights,1.1.5,block/jungle_ceiling_fan,illustrated,
 mcwlights,1.1.5,block/light_blue_paper_side,illustrated,
 mcwlights,1.1.5,block/light_blue_paper_top,illustrated,
 mcwlights,1.1.5,block/light_gray_paper_side,illustrated,
@@ -551,9 +551,9 @@ mcwlights,1.1.5,block/lime_paper_side,illustrated,
 mcwlights,1.1.5,block/lime_paper_top,illustrated,
 mcwlights,1.1.5,block/magenta_paper_side,illustrated,
 mcwlights,1.1.5,block/magenta_paper_top,illustrated,
-mcwlights,1.1.5,block/mangrove_ceiling_fan,review,Confirm animation timing
+mcwlights,1.1.5,block/mangrove_ceiling_fan,illustrated,
 mcwlights,1.1.5,block/metal,illustrated,
-mcwlights,1.1.5,block/oak_ceiling_fan,review,Confirm animation timing
+mcwlights,1.1.5,block/oak_ceiling_fan,illustrated,
 mcwlights,1.1.5,block/orange_paper_side,illustrated,
 mcwlights,1.1.5,block/orange_paper_top,illustrated,
 mcwlights,1.1.5,block/pink_paper_side,illustrated,
@@ -562,10 +562,10 @@ mcwlights,1.1.5,block/purple_paper_side,illustrated,
 mcwlights,1.1.5,block/purple_paper_top,illustrated,
 mcwlights,1.1.5,block/red_paper_side,illustrated,
 mcwlights,1.1.5,block/red_paper_top,illustrated,
-mcwlights,1.1.5,block/spruce_ceiling_fan,review,Confirm animation timing
-mcwlights,1.1.5,block/striped_lantern,review,Confirm animation timing
-mcwlights,1.1.5,block/tavern_lantern,review,Confirm animation timing
-mcwlights,1.1.5,block/warped_ceiling_fan,review,Confirm animation timing
+mcwlights,1.1.5,block/spruce_ceiling_fan,illustrated,
+mcwlights,1.1.5,block/striped_lantern,illustrated,
+mcwlights,1.1.5,block/tavern_lantern,illustrated,
+mcwlights,1.1.5,block/warped_ceiling_fan,illustrated,
 mcwlights,1.1.5,block/white_paper_side,illustrated,
 mcwlights,1.1.5,block/white_paper_top,illustrated,
 mcwlights,1.1.5,block/yellow_paper_side,illustrated,
@@ -585,8 +585,8 @@ mcwroofs,2.3.2,block/black_gutter,illustrated,
 mcwroofs,2.3.2,block/blue_gutter,illustrated,
 mcwroofs,2.3.2,block/brown_gutter,illustrated,
 mcwroofs,2.3.2,block/cyan_gutter,illustrated,
-mcwroofs,2.3.2,block/grass,review,Check foliage tint and shape
-mcwroofs,2.3.2,block/grass_block_top,review,Check foliage tint and shape
+mcwroofs,2.3.2,block/grass,illustrated,
+mcwroofs,2.3.2,block/grass_block_top,illustrated,
 mcwroofs,2.3.2,block/gray_gutter,illustrated,
 mcwroofs,2.3.2,block/green_gutter,illustrated,
 mcwroofs,2.3.2,block/gutter,illustrated,
@@ -598,7 +598,7 @@ mcwroofs,2.3.2,block/orange_gutter,illustrated,
 mcwroofs,2.3.2,block/pink_gutter,illustrated,
 mcwroofs,2.3.2,block/purple_gutter,illustrated,
 mcwroofs,2.3.2,block/red_gutter,illustrated,
-mcwroofs,2.3.2,block/water_gutter,review,Confirm animation timing
+mcwroofs,2.3.2,block/water_gutter,illustrated,
 mcwroofs,2.3.2,block/water_still_second,illustrated,
 mcwroofs,2.3.2,block/white_gutter,illustrated,
 mcwroofs,2.3.2,block/yellow_gutter,illustrated,

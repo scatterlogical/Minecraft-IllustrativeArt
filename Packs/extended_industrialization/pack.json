@@ -2,30 +2,5 @@
   "namespace": "extended_industrialization",
   "version": "1.16.4-1.21.1",
   "native": {},
-  "review": {
-    "block/machines/composter/overlay_top_active": "Check aspect and frame timing",
-    "block/machines/large_macerator/overlay_front_active": "Check aspect and frame timing",
-    "block/machines/lethal_tesla_coil/overlay_side_active": "Check aspect and frame timing",
-    "block/machines/solar_boiler/overlay_front_active": "Check aspect and frame timing",
-    "block/machines/tesla_coil/overlay_side_active": "Check aspect and frame timing",
-    "block/machines/tesla_receiver/overlay_side_active": "Check aspect and frame timing",
-    "fluid/blazing_essence_still": "Needs dedicated drawing or model verification",
-    "fluid/composted_manure_still": "Needs dedicated drawing or model verification",
-    "fluid/distilled_water_still": "Needs dedicated drawing or model verification",
-    "fluid/honey_still": "Needs dedicated drawing or model verification",
-    "fluid/manure_still": "Needs dedicated drawing or model verification",
-    "fluid/npk_fertilizer_still": "Needs dedicated drawing or model verification",
-    "fluid/phosphoric_acid_still": "Needs dedicated drawing or model verification",
-    "fluid/potassium_chloride_still": "Needs dedicated drawing or model verification",
-    "fluid/potassium_hydroxide_still": "Needs dedicated drawing or model verification",
-    "materialsets/common/tesla_top_load": "Needs dedicated drawing or model verification",
-    "shaders/nano_quantum/1": "Needs dedicated drawing or model verification",
-    "shaders/nano_quantum/2": "Needs dedicated drawing or model verification",
-    "shaders/nano_quantum/3": "Needs dedicated drawing or model verification",
-    "shaders/nano_quantum/4": "Needs dedicated drawing or model verification",
-    "shaders/nano_quantum/glint": "Needs dedicated drawing or model verification",
-    "vfx/tesla_arc": "Needs dedicated drawing or model verification",
-    "vfx/tesla_plasma": "Needs dedicated drawing or model verification",
-    "vfx/tesla_plasma_test": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

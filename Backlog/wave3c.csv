@@ -10,20 +10,20 @@ dndecor,2.2b,block/.new/wood_support_side,native,Keep template sprites
 dndecor,2.2b,block/.new/wood_support_side_connected,native,Keep template sprites
 dndecor,2.2b,block/.new/wood_support_top,native,Keep template sprites
 dndecor,2.2b,block/andesite_floor,illustrated,
-dndecor,2.2b,block/base_textures/base_boiler,native,Keep template sprites
-dndecor,2.2b,block/base_textures/base_boiler_large,native,Keep template sprites
-dndecor,2.2b,block/base_textures/base_boiler_medium,native,Keep template sprites
-dndecor,2.2b,block/base_textures/base_boiler_small,native,Keep template sprites
-dndecor,2.2b,block/base_textures/base_bolt,native,Keep template sprites
-dndecor,2.2b,block/base_textures/base_catwalk,native,Keep template sprites
-dndecor,2.2b,block/base_textures/base_catwalk_bottom,native,Keep template sprites
-dndecor,2.2b,block/base_textures/base_catwalk_bottom_connected,native,Keep template sprites
-dndecor,2.2b,block/base_textures/base_catwalk_connected,native,Keep template sprites
-dndecor,2.2b,block/base_textures/base_catwalk_inner,native,Keep template sprites
-dndecor,2.2b,block/base_textures/base_catwalk_inner_connected,native,Keep template sprites
-dndecor,2.2b,block/base_textures/base_catwalk_side,native,Keep template sprites
-dndecor,2.2b,block/base_textures/base_floor,native,Keep template sprites
-dndecor,2.2b,block/base_textures/base_large_chain,native,Keep template sprites
+dndecor,2.2b,block/base_textures/base_boiler,illustrated,
+dndecor,2.2b,block/base_textures/base_boiler_large,illustrated,
+dndecor,2.2b,block/base_textures/base_boiler_medium,illustrated,
+dndecor,2.2b,block/base_textures/base_boiler_small,illustrated,
+dndecor,2.2b,block/base_textures/base_bolt,illustrated,
+dndecor,2.2b,block/base_textures/base_catwalk,illustrated,
+dndecor,2.2b,block/base_textures/base_catwalk_bottom,illustrated,
+dndecor,2.2b,block/base_textures/base_catwalk_bottom_connected,illustrated,
+dndecor,2.2b,block/base_textures/base_catwalk_connected,illustrated,
+dndecor,2.2b,block/base_textures/base_catwalk_inner,illustrated,
+dndecor,2.2b,block/base_textures/base_catwalk_inner_connected,illustrated,
+dndecor,2.2b,block/base_textures/base_catwalk_side,illustrated,
+dndecor,2.2b,block/base_textures/base_floor,illustrated,
+dndecor,2.2b,block/base_textures/base_large_chain,illustrated,
 dndecor,2.2b,block/beam/beam,illustrated,
 dndecor,2.2b,block/beam/beam_connected,illustrated,
 dndecor,2.2b,block/beam/beam_down,illustrated,
@@ -1500,37 +1500,37 @@ dndecor,2.2b,block/girders/girder_pole/red,illustrated,
 dndecor,2.2b,block/girders/girder_pole/white,illustrated,
 dndecor,2.2b,block/girders/girder_pole/yellow,illustrated,
 dndecor,2.2b,block/girders/girder_pole_side/black,illustrated,
-dndecor,2.2b,block/girders/girder_pole_side/black_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/girders/girder_pole_side/black_connected,illustrated,
 dndecor,2.2b,block/girders/girder_pole_side/blue,illustrated,
-dndecor,2.2b,block/girders/girder_pole_side/blue_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/girders/girder_pole_side/blue_connected,illustrated,
 dndecor,2.2b,block/girders/girder_pole_side/brown,illustrated,
-dndecor,2.2b,block/girders/girder_pole_side/brown_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/girders/girder_pole_side/brown_connected,illustrated,
 dndecor,2.2b,block/girders/girder_pole_side/cyan,illustrated,
-dndecor,2.2b,block/girders/girder_pole_side/cyan_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/girders/girder_pole_side/cyan_connected,illustrated,
 dndecor,2.2b,block/girders/girder_pole_side/gray,illustrated,
-dndecor,2.2b,block/girders/girder_pole_side/gray_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/girders/girder_pole_side/gray_connected,illustrated,
 dndecor,2.2b,block/girders/girder_pole_side/green,illustrated,
-dndecor,2.2b,block/girders/girder_pole_side/green_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/girders/girder_pole_side/green_connected,illustrated,
 dndecor,2.2b,block/girders/girder_pole_side/light_blue,illustrated,
-dndecor,2.2b,block/girders/girder_pole_side/light_blue_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/girders/girder_pole_side/light_blue_connected,illustrated,
 dndecor,2.2b,block/girders/girder_pole_side/light_gray,illustrated,
-dndecor,2.2b,block/girders/girder_pole_side/light_gray_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/girders/girder_pole_side/light_gray_connected,illustrated,
 dndecor,2.2b,block/girders/girder_pole_side/lime,illustrated,
-dndecor,2.2b,block/girders/girder_pole_side/lime_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/girders/girder_pole_side/lime_connected,illustrated,
 dndecor,2.2b,block/girders/girder_pole_side/magenta,illustrated,
-dndecor,2.2b,block/girders/girder_pole_side/magenta_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/girders/girder_pole_side/magenta_connected,illustrated,
 dndecor,2.2b,block/girders/girder_pole_side/orange,illustrated,
-dndecor,2.2b,block/girders/girder_pole_side/orange_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/girders/girder_pole_side/orange_connected,illustrated,
 dndecor,2.2b,block/girders/girder_pole_side/pink,illustrated,
-dndecor,2.2b,block/girders/girder_pole_side/pink_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/girders/girder_pole_side/pink_connected,illustrated,
 dndecor,2.2b,block/girders/girder_pole_side/purple,illustrated,
-dndecor,2.2b,block/girders/girder_pole_side/purple_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/girders/girder_pole_side/purple_connected,illustrated,
 dndecor,2.2b,block/girders/girder_pole_side/red,illustrated,
-dndecor,2.2b,block/girders/girder_pole_side/red_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/girders/girder_pole_side/red_connected,illustrated,
 dndecor,2.2b,block/girders/girder_pole_side/white,illustrated,
-dndecor,2.2b,block/girders/girder_pole_side/white_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/girders/girder_pole_side/white_connected,illustrated,
 dndecor,2.2b,block/girders/girder_pole_side/yellow,illustrated,
-dndecor,2.2b,block/girders/girder_pole_side/yellow_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/girders/girder_pole_side/yellow_connected,illustrated,
 dndecor,2.2b,block/gold_floor,illustrated,
 dndecor,2.2b,block/industrial_cogwheel,illustrated,
 dndecor,2.2b,block/industrial_cogwheel/amber,illustrated,
@@ -2030,11 +2030,11 @@ dndecor,2.2b,block/palettes/wood_types/rose/stripped_rose_log_top,illustrated,
 dndecor,2.2b,block/palettes/wood_types/rubber/rubber_door_bottom,illustrated,
 dndecor,2.2b,block/palettes/wood_types/rubber/rubber_door_side,illustrated,
 dndecor,2.2b,block/palettes/wood_types/rubber/rubber_door_top,illustrated,
-dndecor,2.2b,block/palettes/wood_types/rubber/rubber_leaves,review,Check foliage tint
+dndecor,2.2b,block/palettes/wood_types/rubber/rubber_leaves,illustrated,
 dndecor,2.2b,block/palettes/wood_types/rubber/rubber_log,illustrated,
 dndecor,2.2b,block/palettes/wood_types/rubber/rubber_log_top,illustrated,
 dndecor,2.2b,block/palettes/wood_types/rubber/rubber_planks,illustrated,
-dndecor,2.2b,block/palettes/wood_types/rubber/rubber_sapling,review,Check foliage tint
+dndecor,2.2b,block/palettes/wood_types/rubber/rubber_sapling,illustrated,
 dndecor,2.2b,block/palettes/wood_types/rubber/rubber_trapdoor,illustrated,
 dndecor,2.2b,block/palettes/wood_types/rubber/stripped_rubber_log,illustrated,
 dndecor,2.2b,block/palettes/wood_types/rubber/stripped_rubber_log_top,illustrated,
@@ -2281,9 +2281,9 @@ dndecor,2.2b,block/sheet_metals/zinc,illustrated,
 dndecor,2.2b,block/sheet_metals/zinc_connected,illustrated,
 dndecor,2.2b,block/sheet_metals/zinc_top,illustrated,
 dndecor,2.2b,block/sheet_metals/zinc_top_connected,illustrated,
-dndecor,2.2b,block/sheet_metals_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/sheet_metals_connected,illustrated,
 dndecor,2.2b,block/sheet_metals_top,illustrated,
-dndecor,2.2b,block/sheet_metals_top_connected,review,Check Create connection layout and tile order
+dndecor,2.2b,block/sheet_metals_top_connected,illustrated,
 dndecor,2.2b,block/small_deepslate_tiles,illustrated,
 dndecor,2.2b,block/small_deepslate_tiles/amber,illustrated,
 dndecor,2.2b,block/small_deepslate_tiles/amber_connected,illustrated,

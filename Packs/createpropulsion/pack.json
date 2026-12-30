@@ -2,27 +2,5 @@
   "namespace": "createpropulsion",
   "version": "1.1.5",
   "native": {},
-  "review": {
-    "block/coral_flow": "Check aspect and frame timing",
-    "block/coral_still": "Check aspect and frame timing",
-    "block/solid_burner_front_on": "Check aspect and frame timing",
-    "fluid/coral_flow": "Check fluid frames and tint",
-    "fluid/coral_still": "Check fluid frames and tint",
-    "block/creative_thruster_multiblock_2x2x2": "Needs dedicated drawing or model verification",
-    "block/creative_thruster_multiblock_3x3x3": "Needs dedicated drawing or model verification",
-    "block/fluid_tank_connected": "Check connected tile layout and joins",
-    "block/fluid_tank_inner_connected": "Check connected tile layout and joins",
-    "block/fluid_tank_top_connected": "Check connected tile layout and joins",
-    "block/lodestone_overlay": "Check shader or layer alignment and tint",
-    "block/platinum_casing_connected": "Check connected tile layout and joins",
-    "block/stuff/2x2x2_ion_thruster": "Needs dedicated drawing or model verification",
-    "block/stuff/3x3x3_ion_truster": "Needs dedicated drawing or model verification",
-    "block/tempered_wing_connected": "Check connected tile layout and joins",
-    "block/thruster_multiblock_2x2x2": "Needs dedicated drawing or model verification",
-    "block/thruster_multiblock_3x3x3": "Needs dedicated drawing or model verification",
-    "block/tilt_adapter_screw_overlay": "Check shader or layer alignment and tint",
-    "block/tilt_adapter_side_overlay": "Check shader or layer alignment and tint",
-    "block/transmission_overlays": "Check shader or layer alignment and tint",
-    "block/wing_connected": "Check connected tile layout and joins"
-  }
+  "review": {}
 }

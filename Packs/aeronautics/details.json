@@ -1,0 +1,15 @@
+{
+  "block/levitite_connected": {"kind":"alloy","grid":[128,128,1,1],"dye":"m32","poses":["06da4af0f8b73a"]},
+  "block/mounted_potato_cannon/mounted_potato_cannon_1": {"kind":"alloy","grid":[32,32,1,1],"dye":"b42","poses":["10d7be7e9c8eb9"]},
+  "block/mounted_potato_cannon/mounted_potato_cannon_2": {"kind":"alloy","grid":[32,32,1,1],"dye":"b52","poses":["b7c7303c843144"]},
+  "block/pearlescent_levitite_connected": {"kind":"alloy","grid":[128,128,1,1],"dye":"y60","poses":["e8faf0b831bd93"]},
+  "block/steam_vent/steam_anim": {"kind":"alloy","grid":[16,16,1,8],"dye":"p90","metadata":{"animation":{"frametime":1}},"poses":["0abcddbe36e980","b6a50aff2e70ba","d8f42b41c0c4d2","526b7fc9abdefb","6b1681c97b40e9","74535950c7b996","feb1b5f870a6e8","f5f9c0c64414a3"],"indexes":[0,1,2,3,4,5,6,7]},
+  "fluid/levitite_blend_flow": {"kind":"liquid","grid":[32,32,1,15],"dye":"n22","metadata":{"animation":{"frametime":3}},"opacity":1.0},
+  "fluid/levitite_blend_still": {"kind":"liquid","grid":[16,16,1,15],"dye":"n22","metadata":{"animation":{"frametime":3}},"opacity":1.0},
+  "particle/levitite_splash1": {"kind":"dust","grid":[16,16,1,1],"dye":"m41","opacity":1.0},
+  "particle/levitite_splash2": {"kind":"dust","grid":[16,16,1,1],"dye":"m41","opacity":1.0},
+  "particle/levitite_splash3": {"kind":"dust","grid":[16,16,1,1],"dye":"n31","opacity":1.0},
+  "particle/levitite_splash4.": {"kind":"dust","grid":[16,16,1,1],"dye":"n22","opacity":1.0},
+  "special/heat_overlay": {"kind":"alloy","grid":[16,16,1,1],"dye":"g9","poses":["97bd2305e0a96d"]},
+  "special/lava_still": {"kind":"liquid","grid":[16,16,1,20],"dye":"g9","metadata":{"animation":{"frametime":2,"frames":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1]}},"opacity":1.0}
+}

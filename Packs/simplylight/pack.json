@@ -1,9 +1,6 @@
 {
   "namespace": "simplylight",
   "version": "1.5.3",
-  "native": {
-    "block/blankstripe": "Preserve connected texture metadata or mask",
-    "block/glow": "Preserve connected texture metadata or mask"
-  },
+  "native": {},
   "review": {}
 }

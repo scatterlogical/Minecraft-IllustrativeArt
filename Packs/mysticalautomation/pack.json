@@ -2,8 +2,5 @@
   "namespace": "mysticalautomation",
   "version": "1.0.8",
   "native": {},
-  "review": {
-    "block/fertilizer_front_on": "Check aspect and frame timing",
-    "jei/farmer": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

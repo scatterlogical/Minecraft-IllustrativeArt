@@ -1,24 +1,11 @@
 {
   "namespace": "kubejs",
   "version": "2101.7.2-build.368",
-  "native": {},
-  "review": {
-    "block/magical_soil_side": "Check aspect and frame timing",
-    "block/magical_soil_top": "Check aspect and frame timing",
-    "block/thick_fluid_flow": "Check aspect and frame timing",
-    "block/thick_fluid_still": "Check aspect and frame timing",
-    "block/thin_fluid_flow": "Check aspect and frame timing",
-    "block/thin_fluid_still": "Check aspect and frame timing",
-    "font/icons/crafting": "Check interface layout and sprite bounds",
-    "font/icons/kube": "Check interface layout and sprite bounds",
-    "font/icons/vscode": "Check interface layout and sprite bounds",
-    "item/superthermal_transference_coil": "Check aspect and frame timing",
-    "misc/wildcard": "Needs dedicated drawing or model verification",
-    "kubejs_logo": "Needs dedicated drawing or model verification",
-    "scatternauts/quest_arrow": "Needs dedicated drawing or model verification",
-    "block/base": "Needs dedicated drawing or model verification",
-    "block/example_block": "Keep original technical texture pending inspection",
-    "block/unknown": "Needs dedicated drawing or model verification",
-    "item/example_item": "Keep original technical texture pending inspection"
-  }
+  "native": {
+    "font/icons/kube": "Font glyph sheet. Preserve metrics, code points and layout.",
+    "kubejs_logo": "Project mark, contributor skin or commemorative cape.",
+    "font/icons/crafting": "Font glyph sheet. Preserve metrics, code points and layout.",
+    "font/icons/vscode": "Font glyph sheet. Preserve metrics, code points and layout."
+  },
+  "review": {}
 }

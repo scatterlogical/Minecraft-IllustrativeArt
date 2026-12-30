@@ -113,7 +113,7 @@ artifacts,13.2.5,item/warp_drive,illustrated,
 artifacts,13.2.5,item/whoopee_cushion,illustrated,
 artifacts,13.2.5,item/withered_bracelet,illustrated,
 artifacts,13.2.5,mob_effect/magnetism,illustrated,
-artifacts,13.2.5,slot/feet,review,Needs dedicated drawing or model verification
+artifacts,13.2.5,slot/feet,illustrated,
 explorerscompass,1.21.1-3.4.0-neoforge,item/explorerscompass_00,illustrated,
 explorerscompass,1.21.1-3.4.0-neoforge,item/explorerscompass_01,illustrated,
 explorerscompass,1.21.1-3.4.0-neoforge,item/explorerscompass_02,illustrated,
@@ -242,7 +242,7 @@ relics,0.12.11,abilities/villager_hat/trade_surge,illustrated,
 relics,0.12.11,abilities/warp_drive/warp,illustrated,
 relics,0.12.11,abilities/whoopee_cushion/push,illustrated,
 relics,0.12.11,abilities/withered_bracelet/withering,illustrated,
-relics,0.12.11,block/phantom_block,review,Needs dedicated drawing or model verification
+relics,0.12.11,block/phantom_block,illustrated,
 relics,0.12.11,entities/constellation_star,illustrated,
 relics,0.12.11,entities/constellation_star_flawless,illustrated,
 relics,0.12.11,entities/experience/relics/relic_experience_1,illustrated,
@@ -473,148 +473,148 @@ relics,0.12.11,gui/tooltip/frame/sphere_of_self_sacrifice/frame,illustrated,
 relics,0.12.11,gui/tooltip/frame/sphere_of_self_sacrifice/star,illustrated,
 relics,0.12.11,gui/tooltip/frame/springy_boot/frame,illustrated,
 relics,0.12.11,gui/tooltip/frame/springy_boot/star,illustrated,
-relics,0.12.11,hud/abilities/arrow_left,review,Needs dedicated drawing or model verification
-relics,0.12.11,hud/abilities/arrow_left_outline,review,Needs dedicated drawing or model verification
-relics,0.12.11,hud/abilities/arrow_right,review,Needs dedicated drawing or model verification
-relics,0.12.11,hud/abilities/arrow_right_outline,review,Needs dedicated drawing or model verification
-relics,0.12.11,hud/abilities/card_frame_active,review,Needs dedicated drawing or model verification
-relics,0.12.11,hud/abilities/card_frame_inactive,review,Needs dedicated drawing or model verification
-relics,0.12.11,hud/abilities/card_frame_outline,review,Needs dedicated drawing or model verification
-relics,0.12.11,hud/abilities/cursor,review,Needs dedicated drawing or model verification
-relics,0.12.11,hud/abilities/widgets/cyclical,review,Needs dedicated drawing or model verification
-relics,0.12.11,hud/abilities/widgets/icons/cooldown,review,Needs dedicated drawing or model verification
-relics,0.12.11,hud/abilities/widgets/icons/locked,review,Needs dedicated drawing or model verification
-relics,0.12.11,hud/abilities/widgets/icons/silence,review,Needs dedicated drawing or model verification
-relics,0.12.11,hud/abilities/widgets/toggleable,review,Needs dedicated drawing or model verification
-relics,0.12.11,hud/layer/piglin_mask/gum,review,Needs dedicated drawing or model verification
-relics,0.12.11,hud/layer/piglin_mask/tooth,review,Needs dedicated drawing or model verification
-relics,0.12.11,hud/layer/stun_effect/vignette,review,Needs dedicated drawing or model verification
-relics,0.12.11,hud/leafy_mantle_hide,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/aqua_walker,review,Check aspect and frame timing
-relics,0.12.11,item/aqua_walker_bubble,review,Check aspect and frame timing
-relics,0.12.11,item/chef_hat,review,Check aspect and frame timing
-relics,0.12.11,item/chef_hat_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/chorus_staff,review,Check aspect and frame timing
-relics,0.12.11,item/chorus_staff_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/clot_of_time_disabled,review,Check aspect and frame timing
-relics,0.12.11,item/clot_of_time_disabled_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/clot_of_time_enabled,review,Check aspect and frame timing
-relics,0.12.11,item/clot_of_time_enabled_flawless,review,Check aspect and frame timing
+relics,0.12.11,hud/abilities/arrow_left,illustrated,
+relics,0.12.11,hud/abilities/arrow_left_outline,illustrated,
+relics,0.12.11,hud/abilities/arrow_right,illustrated,
+relics,0.12.11,hud/abilities/arrow_right_outline,illustrated,
+relics,0.12.11,hud/abilities/card_frame_active,illustrated,
+relics,0.12.11,hud/abilities/card_frame_inactive,illustrated,
+relics,0.12.11,hud/abilities/card_frame_outline,illustrated,
+relics,0.12.11,hud/abilities/cursor,illustrated,
+relics,0.12.11,hud/abilities/widgets/cyclical,illustrated,
+relics,0.12.11,hud/abilities/widgets/icons/cooldown,illustrated,
+relics,0.12.11,hud/abilities/widgets/icons/locked,illustrated,
+relics,0.12.11,hud/abilities/widgets/icons/silence,illustrated,
+relics,0.12.11,hud/abilities/widgets/toggleable,illustrated,
+relics,0.12.11,hud/layer/piglin_mask/gum,illustrated,
+relics,0.12.11,hud/layer/piglin_mask/tooth,illustrated,
+relics,0.12.11,hud/layer/stun_effect/vignette,illustrated,
+relics,0.12.11,hud/leafy_mantle_hide,illustrated,
+relics,0.12.11,item/aqua_walker,illustrated,
+relics,0.12.11,item/aqua_walker_bubble,illustrated,
+relics,0.12.11,item/chef_hat,illustrated,
+relics,0.12.11,item/chef_hat_flawless,illustrated,
+relics,0.12.11,item/chorus_staff,illustrated,
+relics,0.12.11,item/chorus_staff_flawless,illustrated,
+relics,0.12.11,item/clot_of_time_disabled,illustrated,
+relics,0.12.11,item/clot_of_time_disabled_flawless,illustrated,
+relics,0.12.11,item/clot_of_time_enabled,illustrated,
+relics,0.12.11,item/clot_of_time_enabled_flawless,illustrated,
 relics,0.12.11,item/cooked_meatball,illustrated,
-relics,0.12.11,item/cut_glass_boot,review,Check aspect and frame timing
-relics,0.12.11,item/cut_glass_boot_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/experience_disperser,review,Check aspect and frame timing
-relics,0.12.11,item/experience_disperser_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/ghostly_mantle,review,Check aspect and frame timing
-relics,0.12.11,item/ghostly_mantle_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/glitchy_mantle,review,Check aspect and frame timing
-relics,0.12.11,item/glitchy_mantle_flawless,review,Check aspect and frame timing
+relics,0.12.11,item/cut_glass_boot,illustrated,
+relics,0.12.11,item/cut_glass_boot_flawless,illustrated,
+relics,0.12.11,item/experience_disperser,illustrated,
+relics,0.12.11,item/experience_disperser_flawless,illustrated,
+relics,0.12.11,item/ghostly_mantle,illustrated,
+relics,0.12.11,item/ghostly_mantle_flawless,illustrated,
+relics,0.12.11,item/glitchy_mantle,illustrated,
+relics,0.12.11,item/glitchy_mantle_flawless,illustrated,
 relics,0.12.11,item/golden_tooth,illustrated,
-relics,0.12.11,item/hunting_belt,review,Check aspect and frame timing
-relics,0.12.11,item/hunting_belt_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/jellyfish_necklace,review,Check aspect and frame timing
-relics,0.12.11,item/jellyfish_necklace_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/kinetic_belt,review,Check aspect and frame timing
-relics,0.12.11,item/kinetic_belt_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/leafy_mantle,review,Check aspect and frame timing
-relics,0.12.11,item/leafy_mantle_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/midnight_mantle_full_moon,review,Check aspect and frame timing
-relics,0.12.11,item/midnight_mantle_full_moon_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/midnight_mantle_new_moon,review,Check aspect and frame timing
-relics,0.12.11,item/midnight_mantle_new_moon_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/model/chef_hat,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/chef_hat_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/chorus_staff,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/chorus_staff_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/clot_of_time_disabled,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/clot_of_time_disabled_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/clot_of_time_enabled,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/clot_of_time_enabled_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/cut_glass_boot,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/cut_glass_boot_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/ghostly_mantle,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/ghostly_mantle_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/glitchy_mantle,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/glitchy_mantle_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/glitchy_mantle_glow,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/glitchy_mantle_glow_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/hunter_belt,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/jellyfish_necklace,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/jellyfish_necklace_arc_1,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/jellyfish_necklace_arc_1_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/jellyfish_necklace_arc_2,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/jellyfish_necklace_arc_2_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/jellyfish_necklace_arc_3,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/jellyfish_necklace_arc_3_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/jellyfish_necklace_arc_4,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/jellyfish_necklace_arc_4_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/jellyfish_necklace_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/kinetic_belt,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/kinetic_belt_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/kinetic_belt_glow,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/kinetic_belt_wings,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/kinetic_belt_wings_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/leafy_mantle,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/leafy_mantle_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/midnight_mantle_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/midnight_mantle_full_moon,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/midnight_mantle_moon_full_moon,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/midnight_mantle_moon_full_moon_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/midnight_mantle_moon_new_moon,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/midnight_mantle_moon_new_moon_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/midnight_mantle_new_moon,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/midnight_mantle_stars_full_moon,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/midnight_mantle_stars_full_moon_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/midnight_mantle_stars_new_moon,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/midnight_mantle_stars_new_moon_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/piglin_mask,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/piglin_mask_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/reflective_necklace,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/reflective_necklace_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/rider_flute,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/rider_flute_empty_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/rider_flute_full,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/rider_flute_full_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/roller_skate,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/roller_skate_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/shield_of_retaliation,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/shield_of_retaliation_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/sphere_of_self_sacrifice,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/sphere_of_self_sacrifice_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/springy_boot,review,Needs dedicated drawing or model verification
-relics,0.12.11,item/model/springy_boot_flawless,review,Needs dedicated drawing or model verification
+relics,0.12.11,item/hunting_belt,illustrated,
+relics,0.12.11,item/hunting_belt_flawless,illustrated,
+relics,0.12.11,item/jellyfish_necklace,illustrated,
+relics,0.12.11,item/jellyfish_necklace_flawless,illustrated,
+relics,0.12.11,item/kinetic_belt,illustrated,
+relics,0.12.11,item/kinetic_belt_flawless,illustrated,
+relics,0.12.11,item/leafy_mantle,illustrated,
+relics,0.12.11,item/leafy_mantle_flawless,illustrated,
+relics,0.12.11,item/midnight_mantle_full_moon,illustrated,
+relics,0.12.11,item/midnight_mantle_full_moon_flawless,illustrated,
+relics,0.12.11,item/midnight_mantle_new_moon,illustrated,
+relics,0.12.11,item/midnight_mantle_new_moon_flawless,illustrated,
+relics,0.12.11,item/model/chef_hat,illustrated,
+relics,0.12.11,item/model/chef_hat_flawless,illustrated,
+relics,0.12.11,item/model/chorus_staff,illustrated,
+relics,0.12.11,item/model/chorus_staff_flawless,illustrated,
+relics,0.12.11,item/model/clot_of_time_disabled,illustrated,
+relics,0.12.11,item/model/clot_of_time_disabled_flawless,illustrated,
+relics,0.12.11,item/model/clot_of_time_enabled,illustrated,
+relics,0.12.11,item/model/clot_of_time_enabled_flawless,illustrated,
+relics,0.12.11,item/model/cut_glass_boot,illustrated,
+relics,0.12.11,item/model/cut_glass_boot_flawless,illustrated,
+relics,0.12.11,item/model/ghostly_mantle,illustrated,
+relics,0.12.11,item/model/ghostly_mantle_flawless,illustrated,
+relics,0.12.11,item/model/glitchy_mantle,illustrated,
+relics,0.12.11,item/model/glitchy_mantle_flawless,illustrated,
+relics,0.12.11,item/model/glitchy_mantle_glow,illustrated,
+relics,0.12.11,item/model/glitchy_mantle_glow_flawless,illustrated,
+relics,0.12.11,item/model/hunter_belt,illustrated,
+relics,0.12.11,item/model/jellyfish_necklace,illustrated,
+relics,0.12.11,item/model/jellyfish_necklace_arc_1,illustrated,
+relics,0.12.11,item/model/jellyfish_necklace_arc_1_flawless,illustrated,
+relics,0.12.11,item/model/jellyfish_necklace_arc_2,illustrated,
+relics,0.12.11,item/model/jellyfish_necklace_arc_2_flawless,illustrated,
+relics,0.12.11,item/model/jellyfish_necklace_arc_3,illustrated,
+relics,0.12.11,item/model/jellyfish_necklace_arc_3_flawless,illustrated,
+relics,0.12.11,item/model/jellyfish_necklace_arc_4,illustrated,
+relics,0.12.11,item/model/jellyfish_necklace_arc_4_flawless,illustrated,
+relics,0.12.11,item/model/jellyfish_necklace_flawless,illustrated,
+relics,0.12.11,item/model/kinetic_belt,illustrated,
+relics,0.12.11,item/model/kinetic_belt_flawless,illustrated,
+relics,0.12.11,item/model/kinetic_belt_glow,illustrated,
+relics,0.12.11,item/model/kinetic_belt_wings,illustrated,
+relics,0.12.11,item/model/kinetic_belt_wings_flawless,illustrated,
+relics,0.12.11,item/model/leafy_mantle,illustrated,
+relics,0.12.11,item/model/leafy_mantle_flawless,illustrated,
+relics,0.12.11,item/model/midnight_mantle_flawless,illustrated,
+relics,0.12.11,item/model/midnight_mantle_full_moon,illustrated,
+relics,0.12.11,item/model/midnight_mantle_moon_full_moon,illustrated,
+relics,0.12.11,item/model/midnight_mantle_moon_full_moon_flawless,illustrated,
+relics,0.12.11,item/model/midnight_mantle_moon_new_moon,illustrated,
+relics,0.12.11,item/model/midnight_mantle_moon_new_moon_flawless,illustrated,
+relics,0.12.11,item/model/midnight_mantle_new_moon,illustrated,
+relics,0.12.11,item/model/midnight_mantle_stars_full_moon,illustrated,
+relics,0.12.11,item/model/midnight_mantle_stars_full_moon_flawless,illustrated,
+relics,0.12.11,item/model/midnight_mantle_stars_new_moon,illustrated,
+relics,0.12.11,item/model/midnight_mantle_stars_new_moon_flawless,illustrated,
+relics,0.12.11,item/model/piglin_mask,illustrated,
+relics,0.12.11,item/model/piglin_mask_flawless,illustrated,
+relics,0.12.11,item/model/reflective_necklace,illustrated,
+relics,0.12.11,item/model/reflective_necklace_flawless,illustrated,
+relics,0.12.11,item/model/rider_flute,illustrated,
+relics,0.12.11,item/model/rider_flute_empty_flawless,illustrated,
+relics,0.12.11,item/model/rider_flute_full,illustrated,
+relics,0.12.11,item/model/rider_flute_full_flawless,illustrated,
+relics,0.12.11,item/model/roller_skate,illustrated,
+relics,0.12.11,item/model/roller_skate_flawless,illustrated,
+relics,0.12.11,item/model/shield_of_retaliation,illustrated,
+relics,0.12.11,item/model/shield_of_retaliation_flawless,illustrated,
+relics,0.12.11,item/model/sphere_of_self_sacrifice,illustrated,
+relics,0.12.11,item/model/sphere_of_self_sacrifice_flawless,illustrated,
+relics,0.12.11,item/model/springy_boot,illustrated,
+relics,0.12.11,item/model/springy_boot_flawless,illustrated,
 relics,0.12.11,item/pet_bone,illustrated,
-relics,0.12.11,item/piglin_mask,review,Check aspect and frame timing
-relics,0.12.11,item/piglin_mask_flawless,review,Check aspect and frame timing
+relics,0.12.11,item/piglin_mask,illustrated,
+relics,0.12.11,item/piglin_mask_flawless,illustrated,
 relics,0.12.11,item/raw_meatball,illustrated,
-relics,0.12.11,item/reflective_necklace,review,Check aspect and frame timing
-relics,0.12.11,item/reflective_necklace_flawless,review,Check aspect and frame timing
+relics,0.12.11,item/reflective_necklace,illustrated,
+relics,0.12.11,item/reflective_necklace_flawless,illustrated,
 relics,0.12.11,item/relic_experience_bottle,illustrated,
-relics,0.12.11,item/rider_flute_empty,review,Check aspect and frame timing
-relics,0.12.11,item/rider_flute_empty_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/rider_flute_full,review,Check aspect and frame timing
-relics,0.12.11,item/rider_flute_full_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/ring_of_the_seven_deadly_sins,review,Check aspect and frame timing
-relics,0.12.11,item/ring_of_the_seven_deadly_sins_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/roller_skate,review,Check aspect and frame timing
-relics,0.12.11,item/roller_skate_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/shield_of_retaliation,review,Check aspect and frame timing
-relics,0.12.11,item/shield_of_retaliation_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/sphere_of_self_sacrifice_0,review,Check aspect and frame timing
-relics,0.12.11,item/sphere_of_self_sacrifice_0_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/sphere_of_self_sacrifice_1,review,Check aspect and frame timing
-relics,0.12.11,item/sphere_of_self_sacrifice_1_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/sphere_of_self_sacrifice_2,review,Check aspect and frame timing
-relics,0.12.11,item/sphere_of_self_sacrifice_2_flawless,review,Check aspect and frame timing
-relics,0.12.11,item/springy_boot,review,Check aspect and frame timing
-relics,0.12.11,item/springy_boot_flawless,review,Check aspect and frame timing
-relics,0.12.11,leveling_source/generic/spreading,review,Needs dedicated drawing or model verification
+relics,0.12.11,item/rider_flute_empty,illustrated,
+relics,0.12.11,item/rider_flute_empty_flawless,illustrated,
+relics,0.12.11,item/rider_flute_full,illustrated,
+relics,0.12.11,item/rider_flute_full_flawless,illustrated,
+relics,0.12.11,item/ring_of_the_seven_deadly_sins,illustrated,
+relics,0.12.11,item/ring_of_the_seven_deadly_sins_flawless,illustrated,
+relics,0.12.11,item/roller_skate,illustrated,
+relics,0.12.11,item/roller_skate_flawless,illustrated,
+relics,0.12.11,item/shield_of_retaliation,illustrated,
+relics,0.12.11,item/shield_of_retaliation_flawless,illustrated,
+relics,0.12.11,item/sphere_of_self_sacrifice_0,illustrated,
+relics,0.12.11,item/sphere_of_self_sacrifice_0_flawless,illustrated,
+relics,0.12.11,item/sphere_of_self_sacrifice_1,illustrated,
+relics,0.12.11,item/sphere_of_self_sacrifice_1_flawless,illustrated,
+relics,0.12.11,item/sphere_of_self_sacrifice_2,illustrated,
+relics,0.12.11,item/sphere_of_self_sacrifice_2_flawless,illustrated,
+relics,0.12.11,item/springy_boot,illustrated,
+relics,0.12.11,item/springy_boot_flawless,illustrated,
+relics,0.12.11,leveling_source/generic/spreading,illustrated,
 relics,0.12.11,mob_effect/anti_heal,illustrated,
 relics,0.12.11,mob_effect/bleeding,illustrated,
 relics,0.12.11,mob_effect/confusion,illustrated,
 relics,0.12.11,mob_effect/glitch,illustrated,
 relics,0.12.11,mob_effect/immortality,illustrated,
-relics,0.12.11,mob_effect/model/stun_star,review,Needs dedicated drawing or model verification
+relics,0.12.11,mob_effect/model/stun_star,illustrated,
 relics,0.12.11,mob_effect/paralysis,illustrated,
 relics,0.12.11,mob_effect/stun,illustrated,
 relics,0.12.11,mob_effect/vanishing,illustrated,
@@ -623,23 +623,23 @@ relics,0.12.11,particle/fog_2,illustrated,
 relics,0.12.11,particle/fog_3,illustrated,
 relics,0.12.11,particle/fog_4,illustrated,
 relics,0.12.11,particle/spark,illustrated,
-relics,0.12.11,parts/halo,review,Needs dedicated drawing or model verification
-relics,0.12.11,parts/wings,review,Needs dedicated drawing or model verification
-relics,0.12.11,sky/star_0,review,Needs dedicated drawing or model verification
-relics,0.12.11,sky/star_1,review,Needs dedicated drawing or model verification
-relics,0.12.11,sky/star_2,review,Needs dedicated drawing or model verification
-relics,0.12.11,sky/star_3,review,Needs dedicated drawing or model verification
-relics,0.12.11,sky/star_4,review,Needs dedicated drawing or model verification
-relics,0.12.11,sky/star_5,review,Needs dedicated drawing or model verification
-relics,0.12.11,slot/empty_feet_slot,review,Needs dedicated drawing or model verification
-relics,0.12.11,synergies/glitchy_mantle/electricity_disabled,review,Needs dedicated drawing or model verification
-relics,0.12.11,synergies/glitchy_mantle/electricity_enabled,review,Needs dedicated drawing or model verification
-relics,0.12.11,synergies/kinetic_belt/electricity_disabled,review,Needs dedicated drawing or model verification
-relics,0.12.11,synergies/kinetic_belt/electricity_enabled,review,Needs dedicated drawing or model verification
+relics,0.12.11,parts/halo,illustrated,
+relics,0.12.11,parts/wings,illustrated,
+relics,0.12.11,sky/star_0,illustrated,
+relics,0.12.11,sky/star_1,illustrated,
+relics,0.12.11,sky/star_2,illustrated,
+relics,0.12.11,sky/star_3,illustrated,
+relics,0.12.11,sky/star_4,illustrated,
+relics,0.12.11,sky/star_5,illustrated,
+relics,0.12.11,slot/empty_feet_slot,illustrated,
+relics,0.12.11,synergies/glitchy_mantle/electricity_disabled,illustrated,
+relics,0.12.11,synergies/glitchy_mantle/electricity_enabled,illustrated,
+relics,0.12.11,synergies/kinetic_belt/electricity_disabled,illustrated,
+relics,0.12.11,synergies/kinetic_belt/electricity_enabled,illustrated,
 tempad,3.0.4,block/chronomark,illustrated,
 tempad,3.0.4,block/metronome,illustrated,
 tempad,3.0.4,block/metronome_end,illustrated,
-tempad,3.0.4,block/metronome_side,review,Check aspect and frame timing
+tempad,3.0.4,block/metronome_side,illustrated,
 tempad,3.0.4,block/timedoor_marker,illustrated,
 tempad,3.0.4,block/timedoor_marker_gray,illustrated,
 tempad,3.0.4,block/timedoor_projector_off,illustrated,
@@ -732,7 +732,7 @@ tempad,3.0.4,gui/sprites/upgrade/new_location,illustrated,
 tempad,3.0.4,gui/sprites/upgrade/player_teleport,illustrated,
 tempad,3.0.4,item/card_wallet,illustrated,
 tempad,3.0.4,item/card_wallet_full,illustrated,
-tempad,3.0.4,item/chronometer,review,Check aspect and frame timing
+tempad,3.0.4,item/chronometer,illustrated,
 tempad,3.0.4,item/chronometer/charge_0,illustrated,
 tempad,3.0.4,item/chronometer/charge_1,illustrated,
 tempad,3.0.4,item/chronometer/charge_2,illustrated,
@@ -750,13 +750,13 @@ tempad,3.0.4,item/chronon_cell/charge_1,illustrated,
 tempad,3.0.4,item/chronon_cell/charge_2,illustrated,
 tempad,3.0.4,item/chronon_cell/charge_3,illustrated,
 tempad,3.0.4,item/chronon_cell/charge_4,illustrated,
-tempad,3.0.4,item/chronon_generator,review,Check aspect and frame timing
+tempad,3.0.4,item/chronon_generator,illustrated,
 tempad,3.0.4,item/chronon_generator/charge_0,illustrated,
 tempad,3.0.4,item/chronon_generator/charge_1,illustrated,
 tempad,3.0.4,item/chronon_generator/charge_2,illustrated,
 tempad,3.0.4,item/chronon_generator/charge_3,illustrated,
 tempad,3.0.4,item/chronon_generator/charge_4,illustrated,
-tempad,3.0.4,item/creative_chronometer,review,Check aspect and frame timing
+tempad,3.0.4,item/creative_chronometer,illustrated,
 tempad,3.0.4,item/handbook,illustrated,
 tempad,3.0.4,item/knowledge_projector,illustrated,
 tempad,3.0.4,item/knowledge_repository_upgrade,illustrated,
@@ -768,7 +768,7 @@ tempad,3.0.4,item/new_location_upgrade,illustrated,
 tempad,3.0.4,item/player_teleport_upgrade,illustrated,
 tempad,3.0.4,item/sacred_chronometer,illustrated,
 tempad,3.0.4,item/screening_device,illustrated,
-tempad,3.0.4,item/screening_device_enabled,review,Check aspect and frame timing
+tempad,3.0.4,item/screening_device_enabled,illustrated,
 tempad,3.0.4,item/tempad/base,illustrated,
 tempad,3.0.4,item/tempad/base_with_twister,illustrated,
 tempad,3.0.4,item/tempad/charge_0,illustrated,
@@ -776,19 +776,19 @@ tempad,3.0.4,item/tempad/charge_1,illustrated,
 tempad,3.0.4,item/tempad/charge_2,illustrated,
 tempad,3.0.4,item/tempad/charge_3,illustrated,
 tempad,3.0.4,item/tempad/charge_4,illustrated,
-tempad,3.0.4,item/tempad/screen_on,review,Needs dedicated drawing or model verification
+tempad,3.0.4,item/tempad/screen_on,illustrated,
 tempad,3.0.4,item/time_steel,illustrated,
 tempad,3.0.4,item/time_twister,illustrated,
-tempad,3.0.4,widget/energy_bar_full,review,Needs dedicated drawing or model verification
+tempad,3.0.4,widget/energy_bar_full,illustrated,
 waystones,21.1.46,block/fleeting_memorial,illustrated,
-waystones,21.1.46,block/mud_bricks_waystone,review,Check aspect and frame timing
-waystones,21.1.46,block/prismarine_waystone,review,Check aspect and frame timing
-waystones,21.1.46,block/purpur_waystone,review,Check aspect and frame timing
-waystones,21.1.46,block/red_nether_bricks_waystone,review,Check aspect and frame timing
-waystones,21.1.46,block/sharestone_runes,review,Check aspect and frame timing
-waystones,21.1.46,block/warp_portal,review,Check aspect and frame timing
+waystones,21.1.46,block/mud_bricks_waystone,illustrated,
+waystones,21.1.46,block/prismarine_waystone,illustrated,
+waystones,21.1.46,block/purpur_waystone,illustrated,
+waystones,21.1.46,block/red_nether_bricks_waystone,illustrated,
+waystones,21.1.46,block/sharestone_runes,illustrated,
+waystones,21.1.46,block/warp_portal,illustrated,
 waystones,21.1.46,block/warp_stone,illustrated,
-waystones,21.1.46,block/waystone_runes,review,Check aspect and frame timing
+waystones,21.1.46,block/waystone_runes,illustrated,
 waystones,21.1.46,gui/sprites/edit_waystone/modifier_button,illustrated,
 waystones,21.1.46,gui/sprites/edit_waystone/modifier_button_highlighted,illustrated,
 waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_activation,illustrated,

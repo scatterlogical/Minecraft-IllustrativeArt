@@ -4,9 +4,9 @@ allthearcanistgear,1.21.1-21.3.2,item/allthemodium_hat,illustrated,
 allthearcanistgear,1.21.1-21.3.2,item/allthemodium_leggings,illustrated,
 allthearcanistgear,1.21.1-21.3.2,item/allthemodium_robes,illustrated,
 allthearcanistgear,1.21.1-21.3.2,item/allthemodium_spell_book,illustrated,
-allthearcanistgear,1.21.1-21.3.2,item/arcanist_armor/allthemodium,review,Needs dedicated drawing or model verification
-allthearcanistgear,1.21.1-21.3.2,item/arcanist_armor/unobtainium,review,Needs dedicated drawing or model verification
-allthearcanistgear,1.21.1-21.3.2,item/arcanist_armor/vibranium,review,Needs dedicated drawing or model verification
+allthearcanistgear,1.21.1-21.3.2,item/arcanist_armor/allthemodium,illustrated,
+allthearcanistgear,1.21.1-21.3.2,item/arcanist_armor/unobtainium,illustrated,
+allthearcanistgear,1.21.1-21.3.2,item/arcanist_armor/vibranium,illustrated,
 allthearcanistgear,1.21.1-21.3.2,item/creative_spell_book,illustrated,
 allthearcanistgear,1.21.1-21.3.2,item/thread_flight,illustrated,
 allthearcanistgear,1.21.1-21.3.2,item/thread_spectral_sight,illustrated,
@@ -22,7 +22,7 @@ allthearcanistgear,1.21.1-21.3.2,item/vibranium_hat,illustrated,
 allthearcanistgear,1.21.1-21.3.2,item/vibranium_leggings,illustrated,
 allthearcanistgear,1.21.1-21.3.2,item/vibranium_robes,illustrated,
 allthearcanistgear,1.21.1-21.3.2,item/vibranium_spell_book,illustrated,
-allthemodium,3.2.1,allthemods5,review,Needs dedicated drawing or model verification
+allthemodium,3.2.1,allthemods5,native,"Project mark, contributor skin or commemorative cape."
 allthemodium,3.2.1,block/ancient_fern,illustrated,
 allthemodium,3.2.1,block/ancient_podzol_bottom,illustrated,
 allthemodium,3.2.1,block/ancient_podzol_side,illustrated,
@@ -48,13 +48,13 @@ allthemodium,3.2.1,item/demonic_door,illustrated,
 allthemodium,3.2.1,item/soul_door,illustrated,
 allthemodium,3.2.1,item/unobtainium_brush,illustrated,
 allthemodium,3.2.1,item/unobtainium_capacitor,illustrated,
-allthemodium,3.2.1,item/unobtainium_grinding_ball,review,Check aspect and frame timing
+allthemodium,3.2.1,item/unobtainium_grinding_ball,illustrated,
 allthemodium,3.2.1,item/vibranium_brush,illustrated,
 allthemodium,3.2.1,item/vibranium_capacitor,illustrated,
 allthemodium,3.2.1,item/vibranium_grinding_ball,illustrated,
-allthemodium,3.2.1,trims/color_palettes/allthemodium,review,Needs dedicated drawing or model verification
-allthemodium,3.2.1,trims/color_palettes/unobtainium,review,Needs dedicated drawing or model verification
-allthemodium,3.2.1,trims/color_palettes/vibranium,review,Needs dedicated drawing or model verification
+allthemodium,3.2.1,trims/color_palettes/allthemodium,native,Retain indexed lookup colours for runtime swaps.
+allthemodium,3.2.1,trims/color_palettes/unobtainium,native,Retain indexed lookup colours for runtime swaps.
+allthemodium,3.2.1,trims/color_palettes/vibranium,native,Retain indexed lookup colours for runtime swaps.
 alltheores,3.2.0,block/deepslate_cinnabar_ore,illustrated,
 alltheores,3.2.0,block/deepslate_salt_ore,illustrated,
 alltheores,3.2.0,block/deepslate_sulfur_ore,illustrated,
@@ -139,7 +139,7 @@ extended_industrialization,1.16.4-1.21.1,block/machines/canning_machine/overlay_
 extended_industrialization,1.16.4-1.21.1,block/machines/composter/overlay_front,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/composter/overlay_front_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/composter/overlay_top,illustrated,
-extended_industrialization,1.16.4-1.21.1,block/machines/composter/overlay_top_active,review,Check aspect and frame timing
+extended_industrialization,1.16.4-1.21.1,block/machines/composter/overlay_top_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/farmer/overlay_front,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/farmer/overlay_front_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/farmer/overlay_top,illustrated,
@@ -151,11 +151,11 @@ extended_industrialization,1.16.4-1.21.1,block/machines/honey_extractor/overlay_
 extended_industrialization,1.16.4-1.21.1,block/machines/large_furnace/overlay_front,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/large_furnace/overlay_front_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/large_macerator/overlay_front,illustrated,
-extended_industrialization,1.16.4-1.21.1,block/machines/large_macerator/overlay_front_active,review,Check aspect and frame timing
+extended_industrialization,1.16.4-1.21.1,block/machines/large_macerator/overlay_front_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/lethal_tesla_coil/overlay_front,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/lethal_tesla_coil/overlay_front_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/lethal_tesla_coil/overlay_side,illustrated,
-extended_industrialization,1.16.4-1.21.1,block/machines/lethal_tesla_coil/overlay_side_active,review,Check aspect and frame timing
+extended_industrialization,1.16.4-1.21.1,block/machines/lethal_tesla_coil/overlay_side_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/lethal_tesla_coil/overlay_top,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/lethal_tesla_coil/overlay_top_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/machine_chainer/overlay_arrow_down,illustrated,
@@ -166,7 +166,7 @@ extended_industrialization,1.16.4-1.21.1,block/machines/machine_chainer/overlay_
 extended_industrialization,1.16.4-1.21.1,block/machines/processing_array/overlay_front,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/processing_array/overlay_front_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/solar_boiler/overlay_front,illustrated,
-extended_industrialization,1.16.4-1.21.1,block/machines/solar_boiler/overlay_front_active,review,Check aspect and frame timing
+extended_industrialization,1.16.4-1.21.1,block/machines/solar_boiler/overlay_front_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/solar_boiler/overlay_top,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/solar_boiler/overlay_top_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/solar_panel/hv/overlay_side,illustrated,
@@ -178,13 +178,13 @@ extended_industrialization,1.16.4-1.21.1,block/machines/solar_panel/mv/overlay_t
 extended_industrialization,1.16.4-1.21.1,block/machines/tesla_coil/overlay_front,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/tesla_coil/overlay_front_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/tesla_coil/overlay_side,illustrated,
-extended_industrialization,1.16.4-1.21.1,block/machines/tesla_coil/overlay_side_active,review,Check aspect and frame timing
+extended_industrialization,1.16.4-1.21.1,block/machines/tesla_coil/overlay_side_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/tesla_coil/overlay_top,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/tesla_coil/overlay_top_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/tesla_receiver/overlay_front,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/tesla_receiver/overlay_front_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/tesla_receiver/overlay_side,illustrated,
-extended_industrialization,1.16.4-1.21.1,block/machines/tesla_receiver/overlay_side_active,review,Check aspect and frame timing
+extended_industrialization,1.16.4-1.21.1,block/machines/tesla_receiver/overlay_side_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/tesla_receiver/overlay_top,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/tesla_receiver/overlay_top_active,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/machines/tesla_receiver_hatch/overlay_front,illustrated,
@@ -201,15 +201,15 @@ extended_industrialization,1.16.4-1.21.1,block/superconductor_tesla_winding_end,
 extended_industrialization,1.16.4-1.21.1,block/superconductor_tesla_winding_side,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/tesla_particle_generator,illustrated,
 extended_industrialization,1.16.4-1.21.1,entity/nano_saber_sweep/nano_saber_sweep,illustrated,
-extended_industrialization,1.16.4-1.21.1,fluid/blazing_essence_still,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,fluid/composted_manure_still,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,fluid/distilled_water_still,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,fluid/honey_still,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,fluid/manure_still,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,fluid/npk_fertilizer_still,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,fluid/phosphoric_acid_still,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,fluid/potassium_chloride_still,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,fluid/potassium_hydroxide_still,review,Needs dedicated drawing or model verification
+extended_industrialization,1.16.4-1.21.1,fluid/blazing_essence_still,illustrated,
+extended_industrialization,1.16.4-1.21.1,fluid/composted_manure_still,illustrated,
+extended_industrialization,1.16.4-1.21.1,fluid/distilled_water_still,illustrated,
+extended_industrialization,1.16.4-1.21.1,fluid/honey_still,illustrated,
+extended_industrialization,1.16.4-1.21.1,fluid/manure_still,illustrated,
+extended_industrialization,1.16.4-1.21.1,fluid/npk_fertilizer_still,illustrated,
+extended_industrialization,1.16.4-1.21.1,fluid/phosphoric_acid_still,illustrated,
+extended_industrialization,1.16.4-1.21.1,fluid/potassium_chloride_still,illustrated,
+extended_industrialization,1.16.4-1.21.1,fluid/potassium_hydroxide_still,illustrated,
 extended_industrialization,1.16.4-1.21.1,gui/container/beacon_remaining_time_bar,illustrated,
 extended_industrialization,1.16.4-1.21.1,gui/container/slot_atlas,illustrated,
 extended_industrialization,1.16.4-1.21.1,gui/container/solar_state,illustrated,
@@ -283,7 +283,7 @@ extended_industrialization,1.16.4-1.21.1,item/tesla_particle_generator,illustrat
 extended_industrialization,1.16.4-1.21.1,item/tin_can,illustrated,
 extended_industrialization,1.16.4-1.21.1,item/ultimate_laser_drill,illustrated,
 extended_industrialization,1.16.4-1.21.1,item/ultimate_laser_drill_overlay,illustrated,
-extended_industrialization,1.16.4-1.21.1,materialsets/common/tesla_top_load,review,Needs dedicated drawing or model verification
+extended_industrialization,1.16.4-1.21.1,materialsets/common/tesla_top_load,illustrated,
 extended_industrialization,1.16.4-1.21.1,models/armor/nano_decorations/meow,illustrated,
 extended_industrialization,1.16.4-1.21.1,models/armor/nano_decorations/meow_overlay,illustrated,
 extended_industrialization,1.16.4-1.21.1,models/armor/nano_decorations/meow_quantum,illustrated,
@@ -300,14 +300,14 @@ extended_industrialization,1.16.4-1.21.1,models/armor/nano_quantum_layer_1,illus
 extended_industrialization,1.16.4-1.21.1,models/armor/nano_quantum_layer_1_overlay,illustrated,
 extended_industrialization,1.16.4-1.21.1,models/armor/nano_quantum_layer_2,illustrated,
 extended_industrialization,1.16.4-1.21.1,models/armor/nano_quantum_layer_2_overlay,illustrated,
-extended_industrialization,1.16.4-1.21.1,shaders/nano_quantum/1,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,shaders/nano_quantum/2,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,shaders/nano_quantum/3,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,shaders/nano_quantum/4,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,shaders/nano_quantum/glint,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,vfx/tesla_arc,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,vfx/tesla_plasma,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,vfx/tesla_plasma_test,review,Needs dedicated drawing or model verification
+extended_industrialization,1.16.4-1.21.1,shaders/nano_quantum/1,illustrated,
+extended_industrialization,1.16.4-1.21.1,shaders/nano_quantum/2,illustrated,
+extended_industrialization,1.16.4-1.21.1,shaders/nano_quantum/3,illustrated,
+extended_industrialization,1.16.4-1.21.1,shaders/nano_quantum/4,illustrated,
+extended_industrialization,1.16.4-1.21.1,shaders/nano_quantum/glint,illustrated,
+extended_industrialization,1.16.4-1.21.1,vfx/tesla_arc,illustrated,
+extended_industrialization,1.16.4-1.21.1,vfx/tesla_plasma,illustrated,
+extended_industrialization,1.16.4-1.21.1,vfx/tesla_plasma_test,illustrated,
 mekmm,1.4.1,block/ambient_gas_collector_side,illustrated,
 mekmm,1.4.1,block/ambient_gas_collector_top,illustrated,
 mekmm,1.4.1,block/chemical_tank/advanced_valve,illustrated,
@@ -318,20 +318,20 @@ mekmm,1.4.1,block/chemical_tank/elite_valve,illustrated,
 mekmm,1.4.1,block/chemical_tank/ultimate_valve,illustrated,
 mekmm,1.4.1,block/cnc_lathe/back,illustrated,
 mekmm,1.4.1,block/cnc_lathe/front,illustrated,
-mekmm,1.4.1,block/cnc_lathe/front_active,review,Check aspect and frame timing
+mekmm,1.4.1,block/cnc_lathe/front_active,illustrated,
 mekmm,1.4.1,block/cnc_lathe/side,illustrated,
 mekmm,1.4.1,block/cnc_lathe/top,illustrated,
 mekmm,1.4.1,block/cnc_rolling_mill/back,illustrated,
 mekmm,1.4.1,block/cnc_rolling_mill/front,illustrated,
-mekmm,1.4.1,block/cnc_rolling_mill/front_active,review,Check aspect and frame timing
+mekmm,1.4.1,block/cnc_rolling_mill/front_active,illustrated,
 mekmm,1.4.1,block/cnc_rolling_mill/side,illustrated,
-mekmm,1.4.1,block/cnc_rolling_mill/side_active,review,Check aspect and frame timing
+mekmm,1.4.1,block/cnc_rolling_mill/side_active,illustrated,
 mekmm,1.4.1,block/cnc_rolling_mill/top,illustrated,
 mekmm,1.4.1,block/cnc_stamper/back,illustrated,
 mekmm,1.4.1,block/cnc_stamper/front,illustrated,
-mekmm,1.4.1,block/cnc_stamper/front_active,review,Check aspect and frame timing
+mekmm,1.4.1,block/cnc_stamper/front_active,illustrated,
 mekmm,1.4.1,block/cnc_stamper/side,illustrated,
-mekmm,1.4.1,block/cnc_stamper/side_active,review,Check aspect and frame timing
+mekmm,1.4.1,block/cnc_stamper/side_active,illustrated,
 mekmm,1.4.1,block/cnc_stamper/top,illustrated,
 mekmm,1.4.1,block/deepslate_silver_ore,illustrated,
 mekmm,1.4.1,block/factory/centrifuging/centrifuging_factory_back,illustrated,
@@ -430,62 +430,62 @@ mekmm,1.4.1,block/factory/washing/washing_factory_top,illustrated,
 mekmm,1.4.1,block/large_machine/large_antiprotonic_nucleosynthesizer/base,illustrated,
 mekmm,1.4.1,block/large_machine/large_antiprotonic_nucleosynthesizer/light_off,illustrated,
 mekmm,1.4.1,block/large_machine/large_antiprotonic_nucleosynthesizer/light_on,illustrated,
-mekmm,1.4.1,block/large_machine/large_antiprotonic_nucleosynthesizer/screen_afd_text,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/large_machine/large_antiprotonic_nucleosynthesizer/screen_cmd,review,Needs dedicated drawing or model verification
+mekmm,1.4.1,block/large_machine/large_antiprotonic_nucleosynthesizer/screen_afd_text,illustrated,
+mekmm,1.4.1,block/large_machine/large_antiprotonic_nucleosynthesizer/screen_cmd,illustrated,
 mekmm,1.4.1,block/large_machine/large_chemical_infuser/base,illustrated,
 mekmm,1.4.1,block/large_machine/large_chemical_infuser/light_off,illustrated,
 mekmm,1.4.1,block/large_machine/large_chemical_infuser/light_on,illustrated,
-mekmm,1.4.1,block/large_machine/large_chemical_infuser/screen_afd_text,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/large_machine/large_chemical_infuser/screen_cmd,review,Needs dedicated drawing or model verification
+mekmm,1.4.1,block/large_machine/large_chemical_infuser/screen_afd_text,illustrated,
+mekmm,1.4.1,block/large_machine/large_chemical_infuser/screen_cmd,illustrated,
 mekmm,1.4.1,block/large_machine/large_electrolytic_separator/base,illustrated,
 mekmm,1.4.1,block/large_machine/large_electrolytic_separator/light_off,illustrated,
 mekmm,1.4.1,block/large_machine/large_electrolytic_separator/light_on,illustrated,
-mekmm,1.4.1,block/large_machine/large_electrolytic_separator/screen_afd_text,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/large_machine/large_electrolytic_separator/screen_cmd,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/large_machine/large_electrolytic_separator/screen_icon,review,Needs dedicated drawing or model verification
+mekmm,1.4.1,block/large_machine/large_electrolytic_separator/screen_afd_text,illustrated,
+mekmm,1.4.1,block/large_machine/large_electrolytic_separator/screen_cmd,illustrated,
+mekmm,1.4.1,block/large_machine/large_electrolytic_separator/screen_icon,illustrated,
 mekmm,1.4.1,block/large_machine/large_gas_burning_generator/base,illustrated,
 mekmm,1.4.1,block/large_machine/large_gas_burning_generator/fan_off,illustrated,
-mekmm,1.4.1,block/large_machine/large_gas_burning_generator/fan_on,review,Check aspect and frame timing
+mekmm,1.4.1,block/large_machine/large_gas_burning_generator/fan_on,illustrated,
 mekmm,1.4.1,block/large_machine/large_gas_burning_generator/meters_off,illustrated,
-mekmm,1.4.1,block/large_machine/large_gas_burning_generator/meters_on,review,Check aspect and frame timing
-mekmm,1.4.1,block/large_machine/large_gas_burning_generator/screen_afd_text,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/large_machine/large_gas_burning_generator/screen_cmd,review,Needs dedicated drawing or model verification
+mekmm,1.4.1,block/large_machine/large_gas_burning_generator/meters_on,illustrated,
+mekmm,1.4.1,block/large_machine/large_gas_burning_generator/screen_afd_text,illustrated,
+mekmm,1.4.1,block/large_machine/large_gas_burning_generator/screen_cmd,illustrated,
 mekmm,1.4.1,block/large_machine/large_heat_generator/base,illustrated,
 mekmm,1.4.1,block/large_machine/large_heat_generator/coil_off,illustrated,
 mekmm,1.4.1,block/large_machine/large_heat_generator/coil_on,illustrated,
 mekmm,1.4.1,block/large_machine/large_heat_generator/fan_off,illustrated,
-mekmm,1.4.1,block/large_machine/large_heat_generator/fan_on,review,Check aspect and frame timing
-mekmm,1.4.1,block/large_machine/large_heat_generator/screen_afd_text,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/large_machine/large_heat_generator/screen_cmd,review,Needs dedicated drawing or model verification
+mekmm,1.4.1,block/large_machine/large_heat_generator/fan_on,illustrated,
+mekmm,1.4.1,block/large_machine/large_heat_generator/screen_afd_text,illustrated,
+mekmm,1.4.1,block/large_machine/large_heat_generator/screen_cmd,illustrated,
 mekmm,1.4.1,block/large_machine/large_pigment_mixer/base,illustrated,
 mekmm,1.4.1,block/large_machine/large_pigment_mixer/light_off,illustrated,
 mekmm,1.4.1,block/large_machine/large_pigment_mixer/light_on,illustrated,
 mekmm,1.4.1,block/large_machine/large_pigment_mixer/rod,illustrated,
-mekmm,1.4.1,block/large_machine/large_pigment_mixer/screen_afd_text,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/large_machine/large_pigment_mixer/screen_cmd,review,Needs dedicated drawing or model verification
+mekmm,1.4.1,block/large_machine/large_pigment_mixer/screen_afd_text,illustrated,
+mekmm,1.4.1,block/large_machine/large_pigment_mixer/screen_cmd,illustrated,
 mekmm,1.4.1,block/large_machine/large_rotary_condensentrator/base,illustrated,
 mekmm,1.4.1,block/large_machine/large_rotary_condensentrator/fan_off,illustrated,
-mekmm,1.4.1,block/large_machine/large_rotary_condensentrator/fan_on,review,Check aspect and frame timing
-mekmm,1.4.1,block/large_machine/large_rotary_condensentrator/screen_afd_text,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/large_machine/large_rotary_condensentrator/screen_cmd,review,Needs dedicated drawing or model verification
+mekmm,1.4.1,block/large_machine/large_rotary_condensentrator/fan_on,illustrated,
+mekmm,1.4.1,block/large_machine/large_rotary_condensentrator/screen_afd_text,illustrated,
+mekmm,1.4.1,block/large_machine/large_rotary_condensentrator/screen_cmd,illustrated,
 mekmm,1.4.1,block/large_machine/large_solar_neutron_activator/base,illustrated,
 mekmm,1.4.1,block/large_machine/large_solar_neutron_activator/laser_off,illustrated,
 mekmm,1.4.1,block/large_machine/large_solar_neutron_activator/laser_on,illustrated,
-mekmm,1.4.1,block/large_machine/large_solar_neutron_activator/screen_afd_text,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/large_machine/large_solar_neutron_activator/screen_cmd,review,Needs dedicated drawing or model verification
+mekmm,1.4.1,block/large_machine/large_solar_neutron_activator/screen_afd_text,illustrated,
+mekmm,1.4.1,block/large_machine/large_solar_neutron_activator/screen_cmd,illustrated,
 mekmm,1.4.1,block/large_machine/large_wind_generator/base,illustrated,
-mekmm,1.4.1,block/large_machine/large_wind_generator/screen_afd_text,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/large_machine/large_wind_generator/screen_cmd,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/large_machine/large_wind_generator/screen_logo,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/large_machine/screen_logo,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/large_machine/screen_off,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/large_machine/solar_heat_generator/screen_afd_text,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/large_machine/solar_heat_generator/screen_cmd,review,Needs dedicated drawing or model verification
+mekmm,1.4.1,block/large_machine/large_wind_generator/screen_afd_text,illustrated,
+mekmm,1.4.1,block/large_machine/large_wind_generator/screen_cmd,illustrated,
+mekmm,1.4.1,block/large_machine/large_wind_generator/screen_logo,illustrated,
+mekmm,1.4.1,block/large_machine/screen_logo,illustrated,
+mekmm,1.4.1,block/large_machine/screen_off,illustrated,
+mekmm,1.4.1,block/large_machine/solar_heat_generator/screen_afd_text,illustrated,
+mekmm,1.4.1,block/large_machine/solar_heat_generator/screen_cmd,illustrated,
 mekmm,1.4.1,block/large_machine/solar_heat_generator/solar_heat_generator,illustrated,
-mekmm,1.4.1,block/models/author_doll,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/models/modeler_doll,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/models/wireless_charging_station,review,Needs dedicated drawing or model verification
-mekmm,1.4.1,block/models/wireless_transmission_station,review,Needs dedicated drawing or model verification
+mekmm,1.4.1,block/models/author_doll,illustrated,
+mekmm,1.4.1,block/models/modeler_doll,illustrated,
+mekmm,1.4.1,block/models/wireless_charging_station,illustrated,
+mekmm,1.4.1,block/models/wireless_transmission_station,illustrated,
 mekmm,1.4.1,block/planting_station/example_plant,illustrated,
 mekmm,1.4.1,block/planting_station/light_off,illustrated,
 mekmm,1.4.1,block/planting_station/light_on,illustrated,
@@ -496,13 +496,13 @@ mekmm,1.4.1,block/planting_station/top2,illustrated,
 mekmm,1.4.1,block/presser/back,illustrated,
 mekmm,1.4.1,block/presser/bottom,illustrated,
 mekmm,1.4.1,block/presser/front,illustrated,
-mekmm,1.4.1,block/presser/front_active,review,Check aspect and frame timing
+mekmm,1.4.1,block/presser/front_active,illustrated,
 mekmm,1.4.1,block/presser/side,illustrated,
-mekmm,1.4.1,block/presser/side_active,review,Check aspect and frame timing
+mekmm,1.4.1,block/presser/side_active,illustrated,
 mekmm,1.4.1,block/presser/top,illustrated,
 mekmm,1.4.1,block/recycler/back,illustrated,
 mekmm,1.4.1,block/recycler/front,illustrated,
-mekmm,1.4.1,block/recycler/front_active,review,Check aspect and frame timing
+mekmm,1.4.1,block/recycler/front_active,illustrated,
 mekmm,1.4.1,block/recycler/side,illustrated,
 mekmm,1.4.1,block/recycler/top,illustrated,
 mekmm,1.4.1,block/replicator/replicator_back,illustrated,
@@ -539,7 +539,7 @@ mekmm,1.4.1,item/reflector,illustrated,
 mekmm,1.4.1,item/scrap,illustrated,
 mekmm,1.4.1,item/scrap_box,illustrated,
 mekmm,1.4.1,item/shard_silver,illustrated,
-mekmm,1.4.1,item/uu_matter,review,Check aspect and frame timing
+mekmm,1.4.1,item/uu_matter,illustrated,
 productivemetalworks,1.21.1-1.15.1,block/black_foundry_capacitor_front,illustrated,
 productivemetalworks,1.21.1-1.15.1,block/blue_foundry_capacitor_front,illustrated,
 productivemetalworks,1.21.1-1.15.1,block/brown_foundry_capacitor_front,illustrated,
@@ -547,9 +547,9 @@ productivemetalworks,1.21.1-1.15.1,block/cyan_foundry_capacitor_front,illustrate
 productivemetalworks,1.21.1-1.15.1,block/gray_foundry_capacitor_front,illustrated,
 productivemetalworks,1.21.1-1.15.1,block/green_foundry_capacitor_front,illustrated,
 productivemetalworks,1.21.1-1.15.1,block/high_powered_heating_coil_side_off,illustrated,
-productivemetalworks,1.21.1-1.15.1,block/high_powered_heating_coil_side_on,review,Check aspect and frame timing
+productivemetalworks,1.21.1-1.15.1,block/high_powered_heating_coil_side_on,illustrated,
 productivemetalworks,1.21.1-1.15.1,block/high_powered_heating_coil_top_off,illustrated,
-productivemetalworks,1.21.1-1.15.1,block/high_powered_heating_coil_top_on,review,Check aspect and frame timing
+productivemetalworks,1.21.1-1.15.1,block/high_powered_heating_coil_top_on,illustrated,
 productivemetalworks,1.21.1-1.15.1,block/light_blue_foundry_capacitor_front,illustrated,
 productivemetalworks,1.21.1-1.15.1,block/light_gray_foundry_capacitor_front,illustrated,
 productivemetalworks,1.21.1-1.15.1,block/lime_foundry_capacitor_front,illustrated,

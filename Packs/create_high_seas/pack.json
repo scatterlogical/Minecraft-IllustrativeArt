@@ -2,11 +2,5 @@
   "namespace": "create_high_seas",
   "version": "unknown",
   "native": {},
-  "review": {
-    "block/boat_engine/boat_engine_powered": "Needs dedicated drawing or model verification",
-    "block/boat_engine/boat_engine_powered_glow": "Needs dedicated drawing or model verification",
-    "block/boat_engine/boatenginetexture": "Needs dedicated drawing or model verification",
-    "block/wind_vane/wind_vane_rotor_vanilla_chicken": "Needs dedicated drawing or model verification",
-    "item/seaglide/texture": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

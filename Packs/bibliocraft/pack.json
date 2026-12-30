@@ -2,8 +2,5 @@
   "namespace": "bibliocraft",
   "version": "1.6.6",
   "native": {},
-  "review": {
-    "block/gold_lantern": "Check aspect and frame timing",
-    "block/gold_soul_lantern": "Check aspect and frame timing"
-  }
+  "review": {}
 }

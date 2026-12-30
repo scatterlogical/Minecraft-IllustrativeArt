@@ -1,0 +1,9 @@
+{
+  "block/mud_bricks_waystone": {"kind":"stone","grid":[64,32,1,1],"dye":"c41","poses":["d3b3b914dc2de8"]},
+  "block/prismarine_waystone": {"kind":"stone","grid":[64,32,1,1],"dye":"m51","poses":["97d5b77a05faf2"]},
+  "block/purpur_waystone": {"kind":"stone","grid":[64,32,1,1],"dye":"v61","poses":["71de3e7f0e2dc5"]},
+  "block/red_nether_bricks_waystone": {"kind":"stone","grid":[64,32,1,1],"dye":"a13","poses":["0610cd6652dbfa"]},
+  "block/sharestone_runes": {"kind":"stone","grid":[128,16,1,1],"dye":"g9","poses":["8488f2965d41cc"]},
+  "block/warp_portal": {"kind":"shine","grid":[16,32,1,8],"dye":"s53","metadata":{"animation":{"frametime":3,"width":16,"height":32}},"poses":["599667c3f4f8a5","884e5eb7d1a5bc","f1f2e127f8c75f","9d1563288ce38d"],"indexes":[0,0,1,1,2,2,3,3]},
+  "block/waystone_runes": {"kind":"stone","grid":[128,32,1,1],"dye":"g9","poses":["378768e0584b6a"]}
+}

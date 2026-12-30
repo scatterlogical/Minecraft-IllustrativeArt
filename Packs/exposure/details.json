@@ -1,0 +1,9 @@
+{
+  "item/interplanar_projector_active": {"kind":"shine","grid":[16,16,1,3],"dye":"k31","metadata":{"animation":{"frametime":6,"interpolate":false,"frames":[0,0,0,0,0,0,2,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,1,1]}},"poses":["d35590c7cf6feb","9309f62f411370","0161b28f3e67c1"],"indexes":[0,1,2]},
+  "photograph/aged_photograph": {"kind":"alloy","grid":[64,64,1,1],"dye":"d90","poses":["b1461ab7a62e18"]},
+  "photograph/aged_photograph_album": {"kind":"alloy","grid":[108,108,1,1],"dye":"d90","poses":["6e4f941c748175"]},
+  "photograph/aged_photograph_album_overlay": {"kind":"alloy","grid":[108,108,1,1],"dye":"d90","poses":["8f75b84167f14d"]},
+  "photograph/aged_photograph_overlay": {"kind":"alloy","grid":[64,64,1,1],"dye":"d90","poses":["99af12507e57bd"]},
+  "photograph/photograph": {"kind":"alloy","grid":[64,64,1,1],"dye":"g9","poses":["e5890a16d4b5b9"]},
+  "photograph/photograph_album": {"kind":"alloy","grid":[108,108,1,1],"dye":"g9","poses":["b7fdd72d32ce9f"]}
+}

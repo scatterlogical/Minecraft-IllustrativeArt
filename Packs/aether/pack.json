@@ -2,15 +2,11 @@
   "namespace": "aether",
   "version": "1.5.10",
   "native": {
-    "gui/title/aether": "identity_mark"
+    "gui/title/aether": "identity_mark",
+    "trims/color_palettes/gravitite": "Retain indexed lookup colours for runtime swaps.",
+    "font/logomarks": "Font glyph sheet. Preserve metrics, code points and layout.",
+    "trims/color_palettes/golden_amber": "Retain indexed lookup colours for runtime swaps.",
+    "trims/color_palettes/zanite": "Retain indexed lookup colours for runtime swaps."
   },
-  "review": {
-    "font/logomarks": "Check interface layout and sprite bounds",
-    "trims/color_palettes/golden_amber": "Check mapped mesh UVs",
-    "trims/color_palettes/gravitite": "Check mapped mesh UVs",
-    "trims/color_palettes/zanite": "Check mapped mesh UVs",
-    "blur/inebriation_vignette": "Check renderer and layer alignment",
-    "blur/remedy_vignette": "Check renderer and layer alignment",
-    "blur/shield_of_repulsion_vignette": "Check renderer and layer alignment"
-  }
+  "review": {}
 }

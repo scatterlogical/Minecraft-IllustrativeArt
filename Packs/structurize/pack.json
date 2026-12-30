@@ -2,14 +2,7 @@
   "namespace": "structurize",
   "version": "1.0.832-1.21.1",
   "native": {
-    "block/blockfluidsubstitution": "Keep technical helper texture",
-    "block/blocksolidsubstitution": "Keep technical helper texture",
-    "block/blocksubstitution": "Keep technical helper texture",
-    "block/blocktagsubstitution": "Keep technical helper texture",
     "gui/transparent": "transparent_placeholder"
   },
-  "review": {
-    "item/barreldeco_onside": "Check aspect and frame timing",
-    "item/barreldeco_standing": "Check aspect and frame timing"
-  }
+  "review": {}
 }

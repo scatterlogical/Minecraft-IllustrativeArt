@@ -7,12 +7,10 @@
     "lightmap_palette": "Preserve original identity or technical resource",
     "reduced_color_palette": "Preserve original identity or technical resource",
     "square_mask": "Preserve original identity or technical resource",
-    "topography_palette": "Preserve original identity or technical resource"
+    "topography_palette": "Preserve original identity or technical resource",
+    "square_border": "Exact map brush footprint and boundary.",
+    "circle": "Exact map brush footprint and boundary.",
+    "circle_border": "Exact map brush footprint and boundary."
   },
-  "review": {
-    "circle": "Check source layout, scaling or renderer use",
-    "circle_border": "Check source layout, scaling or renderer use",
-    "square_border": "Check source layout, scaling or renderer use",
-    "waypoint_beam": "Check source layout, scaling or renderer use"
-  }
+  "review": {}
 }

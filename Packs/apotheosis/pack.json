@@ -14,13 +14,5 @@
     "gui/tutorial/activate": "instructional_screenshot",
     "gui/book/enchantments_window": "instructional_screenshot"
   },
-  "review": {
-    "rarity/beam": "Needs dedicated drawing or model verification",
-    "rarity/glow": "Needs dedicated drawing or model verification",
-    "rarity/shadow": "Needs dedicated drawing or model verification",
-    "rarity/shadow_t1": "Needs dedicated drawing or model verification",
-    "rarity/shadow_t2": "Needs dedicated drawing or model verification",
-    "rarity/shadow_t3": "Needs dedicated drawing or model verification",
-    "rarity/shadow_t4": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

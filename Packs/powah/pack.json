@@ -18,7 +18,5 @@
     "gui/book/images/uraninite": "instructional_screenshot",
     "gui/book/images/magmator": "instructional_screenshot"
   },
-  "review": {
-    "misc/reactor_ov": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

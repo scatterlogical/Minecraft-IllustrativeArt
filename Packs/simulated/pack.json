@@ -1,28 +1,10 @@
 {
   "namespace": "simulated",
   "version": "1.3.2",
-  "native": {},
-  "review": {
-    "block/redstone_accumulator/diode": "Check aspect and frame timing",
-    "block/rope_winch/winch_coil_scroll": "Check aspect and frame timing",
-    "particle/magnet": "Check particle transparency and timing",
-    "particle/magnet01": "Check particle transparency and timing",
-    "particle/magnet02": "Check particle transparency and timing",
-    "particle/magnet03": "Check particle transparency and timing",
-    "particle/magnet04": "Check particle transparency and timing",
-    "particle/magnet05": "Check particle transparency and timing",
-    "particle/magnet1": "Check particle transparency and timing",
-    "particle/magnet2": "Check particle transparency and timing",
-    "particle/magnet3": "Check particle transparency and timing",
-    "particle/magnet4": "Check particle transparency and timing",
-    "particle/magnet5": "Check particle transparency and timing",
-    "effects/cracks": "Check particle transparency and timing",
-    "effects/diagram_palette": "Check particle transparency and timing",
-    "effects/dither": "Check particle transparency and timing",
-    "effects/fire_palette": "Check particle transparency and timing",
-    "special/honey_glue": "Needs dedicated drawing or model verification",
-    "block/altitude_sensor/altitude_sensor_dial_linear": "Needs dedicated drawing or model verification",
-    "block/portable_engine/heated_overlay": "Check shader or layer alignment and tint",
-    "block/portable_engine/superheated_overlay": "Check shader or layer alignment and tint"
-  }
+  "native": {
+    "effects/fire_palette": "Retain indexed lookup colours for runtime swaps.",
+    "effects/dither": "Sampling input for a postprocess, tint or distortion.",
+    "effects/diagram_palette": "Retain indexed lookup colours for runtime swaps."
+  },
+  "review": {}
 }

@@ -3,11 +3,11 @@ justdirethings,1.5.7,block/blazegold_block,illustrated,
 justdirethings,1.5.7,block/blockbreakert1_bottom,illustrated,
 justdirethings,1.5.7,block/blockbreakert1_side,illustrated,
 justdirethings,1.5.7,block/blockbreakert1_top,illustrated,
-justdirethings,1.5.7,block/blockbreakert1_top_active,review,Check aspect and frame timing
+justdirethings,1.5.7,block/blockbreakert1_top_active,illustrated,
 justdirethings,1.5.7,block/blockbreakert2_bottom,illustrated,
 justdirethings,1.5.7,block/blockbreakert2_side,illustrated,
 justdirethings,1.5.7,block/blockbreakert2_top,illustrated,
-justdirethings,1.5.7,block/blockbreakert2_top_active,review,Check aspect and frame timing
+justdirethings,1.5.7,block/blockbreakert2_top_active,illustrated,
 justdirethings,1.5.7,block/blockplacert1_bottom,illustrated,
 justdirethings,1.5.7,block/blockplacert1_side,illustrated,
 justdirethings,1.5.7,block/blockplacert1_top,illustrated,
@@ -41,13 +41,13 @@ justdirethings,1.5.7,block/droppert2_top,illustrated,
 justdirethings,1.5.7,block/eclipsealloy_block,illustrated,
 justdirethings,1.5.7,block/eclipsegateblock,illustrated,
 justdirethings,1.5.7,block/energytransmitter,illustrated,
-justdirethings,1.5.7,block/energytransmitter_animation,review,Check aspect and frame timing
+justdirethings,1.5.7,block/energytransmitter_animation,illustrated,
 justdirethings,1.5.7,block/experienceholder,illustrated,
-justdirethings,1.5.7,block/experienceholder_animation,review,Check aspect and frame timing
+justdirethings,1.5.7,block/experienceholder_animation,illustrated,
 justdirethings,1.5.7,block/ferricore_block,illustrated,
-justdirethings,1.5.7,block/fluid_flowing,review,Check aspect and frame timing
-justdirethings,1.5.7,block/fluid_overlay,review,Check shader or layer alignment and tint
-justdirethings,1.5.7,block/fluid_source,review,Check aspect and frame timing
+justdirethings,1.5.7,block/fluid_flowing,illustrated,
+justdirethings,1.5.7,block/fluid_overlay,illustrated,
+justdirethings,1.5.7,block/fluid_source,illustrated,
 justdirethings,1.5.7,block/fluidcollectort1_bottom,illustrated,
 justdirethings,1.5.7,block/fluidcollectort1_side,illustrated,
 justdirethings,1.5.7,block/fluidcollectort1_top,illustrated,
@@ -66,13 +66,13 @@ justdirethings,1.5.7,block/generatorfluidt1_top,illustrated,
 justdirethings,1.5.7,block/generatort1_bottom,illustrated,
 justdirethings,1.5.7,block/generatort1_side,illustrated,
 justdirethings,1.5.7,block/generatort1_top,illustrated,
-justdirethings,1.5.7,block/gooblock_tier1,review,Check aspect and frame timing
+justdirethings,1.5.7,block/gooblock_tier1,illustrated,
 justdirethings,1.5.7,block/gooblock_tier1_dead,illustrated,
-justdirethings,1.5.7,block/gooblock_tier2,review,Check aspect and frame timing
+justdirethings,1.5.7,block/gooblock_tier2,illustrated,
 justdirethings,1.5.7,block/gooblock_tier2_dead,illustrated,
-justdirethings,1.5.7,block/gooblock_tier3,review,Check aspect and frame timing
+justdirethings,1.5.7,block/gooblock_tier3,illustrated,
 justdirethings,1.5.7,block/gooblock_tier3_dead,illustrated,
-justdirethings,1.5.7,block/gooblock_tier4,review,Check aspect and frame timing
+justdirethings,1.5.7,block/gooblock_tier4,illustrated,
 justdirethings,1.5.7,block/gooblock_tier4_dead,illustrated,
 justdirethings,1.5.7,block/goofarmland_tier1,illustrated,
 justdirethings,1.5.7,block/goofarmland_tier1_moist,illustrated,
@@ -82,19 +82,19 @@ justdirethings,1.5.7,block/goofarmland_tier3,illustrated,
 justdirethings,1.5.7,block/goofarmland_tier3_moist,illustrated,
 justdirethings,1.5.7,block/goofarmland_tier4,illustrated,
 justdirethings,1.5.7,block/goofarmland_tier4_moist,illustrated,
-justdirethings,1.5.7,block/goopatterns/goopatterblock_bottom,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,block/goopatterns/goopatterblock_top,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,block/goopatterns/goorender_blank,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,block/goopatterns/goorender_full,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,block/goopatterns/goorender_side0,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,block/goopatterns/goorender_side1,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,block/goopatterns/goorender_side2,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,block/goopatterns/goorender_side3,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,block/goopatterns/goorender_side4,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,block/goopatterns/goorender_side5,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,block/goopatterns/goorender_side6,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,block/goopatterns/goorender_side7,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,block/goopatterns/goorender_side8,review,Needs dedicated drawing or model verification
+justdirethings,1.5.7,block/goopatterns/goopatterblock_bottom,illustrated,
+justdirethings,1.5.7,block/goopatterns/goopatterblock_top,illustrated,
+justdirethings,1.5.7,block/goopatterns/goorender_blank,illustrated,
+justdirethings,1.5.7,block/goopatterns/goorender_full,illustrated,
+justdirethings,1.5.7,block/goopatterns/goorender_side0,illustrated,
+justdirethings,1.5.7,block/goopatterns/goorender_side1,illustrated,
+justdirethings,1.5.7,block/goopatterns/goorender_side2,illustrated,
+justdirethings,1.5.7,block/goopatterns/goorender_side3,illustrated,
+justdirethings,1.5.7,block/goopatterns/goorender_side4,illustrated,
+justdirethings,1.5.7,block/goopatterns/goorender_side5,illustrated,
+justdirethings,1.5.7,block/goopatterns/goorender_side6,illustrated,
+justdirethings,1.5.7,block/goopatterns/goorender_side7,illustrated,
+justdirethings,1.5.7,block/goopatterns/goorender_side8,illustrated,
 justdirethings,1.5.7,block/goosoilside_tier1,illustrated,
 justdirethings,1.5.7,block/goosoilside_tier2,illustrated,
 justdirethings,1.5.7,block/goosoilside_tier3,illustrated,
@@ -105,7 +105,7 @@ justdirethings,1.5.7,block/paradoxmachine_bottom,illustrated,
 justdirethings,1.5.7,block/paradoxmachine_side,illustrated,
 justdirethings,1.5.7,block/paradoxmachine_top,illustrated,
 justdirethings,1.5.7,block/playeraccessor,illustrated,
-justdirethings,1.5.7,block/portal_shader,review,Check shader or layer alignment and tint
+justdirethings,1.5.7,block/portal_shader,illustrated,
 justdirethings,1.5.7,block/raw_blazegold_ore,illustrated,
 justdirethings,1.5.7,block/raw_celestigem_ore,illustrated,
 justdirethings,1.5.7,block/raw_coal_t1_ore,illustrated,
@@ -114,12 +114,12 @@ justdirethings,1.5.7,block/raw_coal_t3_ore,illustrated,
 justdirethings,1.5.7,block/raw_coal_t4_ore,illustrated,
 justdirethings,1.5.7,block/raw_eclipsealloy_ore,illustrated,
 justdirethings,1.5.7,block/raw_ferricore_ore,illustrated,
-justdirethings,1.5.7,block/sensort1_bottom,review,Check aspect and frame timing
-justdirethings,1.5.7,block/sensort1_side,review,Check aspect and frame timing
-justdirethings,1.5.7,block/sensort1_top,review,Check aspect and frame timing
-justdirethings,1.5.7,block/sensort2_bottom,review,Check aspect and frame timing
-justdirethings,1.5.7,block/sensort2_side,review,Check aspect and frame timing
-justdirethings,1.5.7,block/sensort2_top,review,Check aspect and frame timing
+justdirethings,1.5.7,block/sensort1_bottom,illustrated,
+justdirethings,1.5.7,block/sensort1_side,illustrated,
+justdirethings,1.5.7,block/sensort1_top,illustrated,
+justdirethings,1.5.7,block/sensort2_bottom,illustrated,
+justdirethings,1.5.7,block/sensort2_side,illustrated,
+justdirethings,1.5.7,block/sensort2_top,illustrated,
 justdirethings,1.5.7,block/time_crystal_block,illustrated,
 justdirethings,1.5.7,block/time_crystal_budding_block,illustrated,
 justdirethings,1.5.7,block/time_crystal_budding_block_state_0,illustrated,
@@ -357,8 +357,8 @@ justdirethings,1.5.7,item/coal_t3,illustrated,
 justdirethings,1.5.7,item/coal_t4,illustrated,
 justdirethings,1.5.7,item/creaturecatcher,illustrated,
 justdirethings,1.5.7,item/creaturecatcher_base,illustrated,
-justdirethings,1.5.7,item/creaturecatcher_side_animation,review,Check aspect and frame timing
-justdirethings,1.5.7,item/creaturecatcher_top_animation,review,Check aspect and frame timing
+justdirethings,1.5.7,item/creaturecatcher_side_animation,illustrated,
+justdirethings,1.5.7,item/creaturecatcher_top_animation,illustrated,
 justdirethings,1.5.7,item/eclipsealloy_axe,illustrated,
 justdirethings,1.5.7,item/eclipsealloy_axe_active,illustrated,
 justdirethings,1.5.7,item/eclipsealloy_boots,illustrated,
@@ -421,8 +421,8 @@ justdirethings,1.5.7,item/polymorphic_catalyst,illustrated,
 justdirethings,1.5.7,item/polymorphic_wand,illustrated,
 justdirethings,1.5.7,item/polymorphic_wand_v2,illustrated,
 justdirethings,1.5.7,item/portal_fluid_catalyst,illustrated,
-justdirethings,1.5.7,item/portalgun/animation,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,item/portalgun/base,review,Needs dedicated drawing or model verification
+justdirethings,1.5.7,item/portalgun/animation,illustrated,
+justdirethings,1.5.7,item/portalgun/base,illustrated,
 justdirethings,1.5.7,item/potion_canister,illustrated,
 justdirethings,1.5.7,item/potion_canister_layer_0,illustrated,
 justdirethings,1.5.7,item/potion_canister_layer_1,illustrated,
@@ -440,16 +440,16 @@ justdirethings,1.5.7,item/time_crystal_shard,illustrated,
 justdirethings,1.5.7,item/time_wand,illustrated,
 justdirethings,1.5.7,item/totem_of_death_recall,illustrated,
 justdirethings,1.5.7,item/voidshift_wand,illustrated,
-justdirethings,1.5.7,misc/goorender0,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,misc/goorender1,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,misc/goorender2,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,misc/goorender3,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,misc/goorender4,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,misc/goorender5,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,misc/goorender6,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,misc/goorender7,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,misc/goorender8,review,Needs dedicated drawing or model verification
-justdirethings,1.5.7,misc/goorender9,review,Needs dedicated drawing or model verification
+justdirethings,1.5.7,misc/goorender0,illustrated,
+justdirethings,1.5.7,misc/goorender1,illustrated,
+justdirethings,1.5.7,misc/goorender2,illustrated,
+justdirethings,1.5.7,misc/goorender3,illustrated,
+justdirethings,1.5.7,misc/goorender4,illustrated,
+justdirethings,1.5.7,misc/goorender5,illustrated,
+justdirethings,1.5.7,misc/goorender6,illustrated,
+justdirethings,1.5.7,misc/goorender7,illustrated,
+justdirethings,1.5.7,misc/goorender8,illustrated,
+justdirethings,1.5.7,misc/goorender9,illustrated,
 justdirethings,1.5.7,models/armor/blazegold_layer_1,illustrated,
 justdirethings,1.5.7,models/armor/blazegold_layer_2,illustrated,
 justdirethings,1.5.7,models/armor/celestigem_layer_1,illustrated,
@@ -474,7 +474,7 @@ xycraft_machines,0.7.53,block/buffer_bottom,illustrated,
 xycraft_machines,0.7.53,block/buffer_side_e,illustrated,
 xycraft_machines,0.7.53,block/buffer_side_n,illustrated,
 xycraft_machines,0.7.53,block/buffer_side_s,illustrated,
-xycraft_machines,0.7.53,block/buffer_side_template,review,Needs dedicated drawing or model verification
+xycraft_machines,0.7.53,block/buffer_side_template,illustrated,
 xycraft_machines,0.7.53,block/buffer_side_w,illustrated,
 xycraft_machines,0.7.53,block/buffer_top,illustrated,
 xycraft_machines,0.7.53,block/chemical_adapter,illustrated,
@@ -482,47 +482,47 @@ xycraft_machines,0.7.53,block/coagulated_lava,illustrated,
 xycraft_machines,0.7.53,block/coagulated_water,illustrated,
 xycraft_machines,0.7.53,block/collector,illustrated,
 xycraft_machines,0.7.53,block/collector_buffered,illustrated,
-xycraft_machines,0.7.53,block/collector_on,review,Check aspect and frame timing
+xycraft_machines,0.7.53,block/collector_on,illustrated,
 xycraft_machines,0.7.53,block/collector_redstone,illustrated,
 xycraft_machines,0.7.53,block/compressed_cobblestone,illustrated,
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_decuple,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_decuple_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_double,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_double_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_duodecuple,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_duodecuple_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_hextuple,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_hextuple_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_nonuple,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_nonuple_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_octuple,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_octuple_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quadruple,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quadruple_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quattuordecuple,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quattuordecuple_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quindecuple,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quindecuple_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quintuple,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quintuple_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_septuple,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_septuple_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_tredecuple,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_tredecuple_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_triple,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_triple_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_undecuple,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/compressed_cobblestone_undecuple_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/fluid_void,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/fluid_void_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/machine_base,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/machine_base_old,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/machine_base_single,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/machine_base_single_old,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/machine_infused,review,Check connected tile layout and joins
-xycraft_machines,0.7.53,block/connected/machine_infused_single,review,Check connected tile layout and joins
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_decuple,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_decuple_single,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_double,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_double_single,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_duodecuple,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_duodecuple_single,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_hextuple,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_hextuple_single,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_nonuple,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_nonuple_single,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_octuple,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_octuple_single,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quadruple,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quadruple_single,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quattuordecuple,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quattuordecuple_single,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quindecuple,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quindecuple_single,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quintuple,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_quintuple_single,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_septuple,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_septuple_single,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_single,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_tredecuple,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_tredecuple_single,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_triple,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_triple_single,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_undecuple,illustrated,
+xycraft_machines,0.7.53,block/connected/compressed_cobblestone_undecuple_single,illustrated,
+xycraft_machines,0.7.53,block/connected/fluid_void,illustrated,
+xycraft_machines,0.7.53,block/connected/fluid_void_single,illustrated,
+xycraft_machines,0.7.53,block/connected/machine_base,illustrated,
+xycraft_machines,0.7.53,block/connected/machine_base_old,illustrated,
+xycraft_machines,0.7.53,block/connected/machine_base_single,illustrated,
+xycraft_machines,0.7.53,block/connected/machine_base_single_old,illustrated,
+xycraft_machines,0.7.53,block/connected/machine_infused,illustrated,
+xycraft_machines,0.7.53,block/connected/machine_infused_single,illustrated,
 xycraft_machines,0.7.53,block/energy_pipe,illustrated,
 xycraft_machines,0.7.53,block/energy_pipe_alt,illustrated,
 xycraft_machines,0.7.53,block/energy_pipe_encased,illustrated,
@@ -532,16 +532,16 @@ xycraft_machines,0.7.53,block/engineering_table_bottom,illustrated,
 xycraft_machines,0.7.53,block/engineering_table_side,illustrated,
 xycraft_machines,0.7.53,block/engineering_table_top,illustrated,
 xycraft_machines,0.7.53,block/extractor,illustrated,
-xycraft_machines,0.7.53,block/extractor/base,review,Check mapped mesh UVs
-xycraft_machines,0.7.53,block/extractor/inner_tube,review,Check mapped mesh UVs
-xycraft_machines,0.7.53,block/extractor/io,review,Check mapped mesh UVs
-xycraft_machines,0.7.53,block/extractor/legs,review,Check mapped mesh UVs
-xycraft_machines,0.7.53,block/extractor/mount,review,Check mapped mesh UVs
-xycraft_machines,0.7.53,block/extractor/ring,review,Check mapped mesh UVs
-xycraft_machines,0.7.53,block/extractor/tube,review,Check mapped mesh UVs
+xycraft_machines,0.7.53,block/extractor/base,illustrated,
+xycraft_machines,0.7.53,block/extractor/inner_tube,illustrated,
+xycraft_machines,0.7.53,block/extractor/io,illustrated,
+xycraft_machines,0.7.53,block/extractor/legs,illustrated,
+xycraft_machines,0.7.53,block/extractor/mount,illustrated,
+xycraft_machines,0.7.53,block/extractor/ring,illustrated,
+xycraft_machines,0.7.53,block/extractor/tube,illustrated,
 xycraft_machines,0.7.53,block/extractor_base,illustrated,
 xycraft_machines,0.7.53,block/extractor_invalid,illustrated,
-xycraft_machines,0.7.53,block/extractor_rings,review,Check aspect and frame timing
+xycraft_machines,0.7.53,block/extractor_rings,illustrated,
 xycraft_machines,0.7.53,block/fabricator_bottom,illustrated,
 xycraft_machines,0.7.53,block/fabricator_side,illustrated,
 xycraft_machines,0.7.53,block/fabricator_top,illustrated,
@@ -550,78 +550,78 @@ xycraft_machines,0.7.53,block/fluid_adapter,illustrated,
 xycraft_machines,0.7.53,block/fluid_pipe,illustrated,
 xycraft_machines,0.7.53,block/fluid_pipe_alt,illustrated,
 xycraft_machines,0.7.53,block/fluid_pipe_solid,illustrated,
-xycraft_machines,0.7.53,block/fluids/batter,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/batter_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/bio_fuel,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/bio_fuel_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/cooking_oil,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/cooking_oil_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/coolant,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/coolant_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/crude_oil,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/crude_oil_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/cryo_coolant,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/cryo_coolant_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/fuel,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/fuel_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/heavy_oil_residue,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/heavy_oil_residue_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/liquid_dye,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/liquid_dye_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/liquid_nitrogen,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/liquid_nitrogen_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/nitrogen,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/nitrogen_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/ore_slurry,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/ore_slurry_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0000,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0001,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0002,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0003,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0004,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0005,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0006,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0007,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0008,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0009,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0010,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0011,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0012,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0013,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0014,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0015,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0016,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0017,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0018,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0019,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0020,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0021,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0022,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0023,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/resin,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/resin_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/salt_water,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/salt_water_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/shaken_milk,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/shaken_milk_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/steam,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/steam_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/sulfuric_acid,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/sulfuric_acid_flowing,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/super_heated_ore,review,Check fluid frames and tint
-xycraft_machines,0.7.53,block/fluids/super_heated_ore_flowing,review,Check fluid frames and tint
+xycraft_machines,0.7.53,block/fluids/batter,illustrated,
+xycraft_machines,0.7.53,block/fluids/batter_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/bio_fuel,illustrated,
+xycraft_machines,0.7.53,block/fluids/bio_fuel_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/cooking_oil,illustrated,
+xycraft_machines,0.7.53,block/fluids/cooking_oil_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/coolant,illustrated,
+xycraft_machines,0.7.53,block/fluids/coolant_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/crude_oil,illustrated,
+xycraft_machines,0.7.53,block/fluids/crude_oil_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/cryo_coolant,illustrated,
+xycraft_machines,0.7.53,block/fluids/cryo_coolant_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/fuel,illustrated,
+xycraft_machines,0.7.53,block/fluids/fuel_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/heavy_oil_residue,illustrated,
+xycraft_machines,0.7.53,block/fluids/heavy_oil_residue_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/liquid_dye,illustrated,
+xycraft_machines,0.7.53,block/fluids/liquid_dye_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/liquid_nitrogen,illustrated,
+xycraft_machines,0.7.53,block/fluids/liquid_nitrogen_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/nitrogen,illustrated,
+xycraft_machines,0.7.53,block/fluids/nitrogen_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/ore_slurry,illustrated,
+xycraft_machines,0.7.53,block/fluids/ore_slurry_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0000,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0001,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0002,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0003,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0004,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0005,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0006,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0007,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0008,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0009,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0010,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0011,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0012,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0013,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0014,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0015,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0016,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0017,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0018,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0019,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0020,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0021,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0022,illustrated,
+xycraft_machines,0.7.53,block/fluids/redstone_slurry_kryp/frame_0023,illustrated,
+xycraft_machines,0.7.53,block/fluids/resin,illustrated,
+xycraft_machines,0.7.53,block/fluids/resin_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/salt_water,illustrated,
+xycraft_machines,0.7.53,block/fluids/salt_water_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/shaken_milk,illustrated,
+xycraft_machines,0.7.53,block/fluids/shaken_milk_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/steam,illustrated,
+xycraft_machines,0.7.53,block/fluids/steam_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/sulfuric_acid,illustrated,
+xycraft_machines,0.7.53,block/fluids/sulfuric_acid_flowing,illustrated,
+xycraft_machines,0.7.53,block/fluids/super_heated_ore,illustrated,
+xycraft_machines,0.7.53,block/fluids/super_heated_ore_flowing,illustrated,
 xycraft_machines,0.7.53,block/gas_pipe_io,illustrated,
 xycraft_machines,0.7.53,block/hardened_gravel,illustrated,
 xycraft_machines,0.7.53,block/hardened_red_sand,illustrated,
 xycraft_machines,0.7.53,block/hardened_sand,illustrated,
 xycraft_machines,0.7.53,block/heat_pipe,illustrated,
-xycraft_machines,0.7.53,block/hover_pylon,review,Check aspect and frame timing
+xycraft_machines,0.7.53,block/hover_pylon,illustrated,
 xycraft_machines,0.7.53,block/hydro_pump,illustrated,
 xycraft_machines,0.7.53,block/hydro_pump_new,illustrated,
-xycraft_machines,0.7.53,block/hydro_pump_rings,review,Check aspect and frame timing
-xycraft_machines,0.7.53,block/ico,review,Needs dedicated drawing or model verification
+xycraft_machines,0.7.53,block/hydro_pump_rings,illustrated,
+xycraft_machines,0.7.53,block/ico,illustrated,
 xycraft_machines,0.7.53,block/ignition_plate_side,illustrated,
 xycraft_machines,0.7.53,block/ignition_plate_top,illustrated,
 xycraft_machines,0.7.53,block/ignition_plate_top_powered,illustrated,
@@ -637,7 +637,7 @@ xycraft_machines,0.7.53,block/item_io,illustrated,
 xycraft_machines,0.7.53,block/item_io_port,illustrated,
 xycraft_machines,0.7.53,block/item_pipe,illustrated,
 xycraft_machines,0.7.53,block/item_pipe_alt,illustrated,
-xycraft_machines,0.7.53,block/item_pipe_color_mask,review,Check shader or layer alignment and tint
+xycraft_machines,0.7.53,block/item_pipe_color_mask,illustrated,
 xycraft_machines,0.7.53,block/item_pipe_colored,illustrated,
 xycraft_machines,0.7.53,block/item_pipe_colored_alt,illustrated,
 xycraft_machines,0.7.53,block/item_pipe_io,illustrated,
@@ -653,12 +653,12 @@ xycraft_machines,0.7.53,block/pipe_io,illustrated,
 xycraft_machines,0.7.53,block/pipe_sorter,illustrated,
 xycraft_machines,0.7.53,block/planter_side,illustrated,
 xycraft_machines,0.7.53,block/planter_top,illustrated,
-xycraft_machines,0.7.53,block/proto,review,Needs dedicated drawing or model verification
+xycraft_machines,0.7.53,block/proto,illustrated,
 xycraft_machines,0.7.53,block/resin_block,illustrated,
 xycraft_machines,0.7.53,block/resistive_item_pipe,illustrated,
 xycraft_machines,0.7.53,block/selector,illustrated,
-xycraft_machines,0.7.53,block/selector_rings,review,Check aspect and frame timing
-xycraft_machines,0.7.53,block/simple,review,Needs dedicated drawing or model verification
+xycraft_machines,0.7.53,block/selector_rings,illustrated,
+xycraft_machines,0.7.53,block/simple,illustrated,
 xycraft_machines,0.7.53,block/soaryn_box,illustrated,
 xycraft_machines,0.7.53,block/soaryn_box_io,illustrated,
 xycraft_machines,0.7.53,block/stake/rope,illustrated,
@@ -699,25 +699,25 @@ xycraft_machines,0.7.53,item/durable_cell,illustrated,
 xycraft_machines,0.7.53,item/dye_palette,illustrated,
 xycraft_machines,0.7.53,item/flare_rod,illustrated,
 xycraft_machines,0.7.53,item/foil,illustrated,
-xycraft_machines,0.7.53,item/foil_mask,review,Check shader or layer alignment and tint
+xycraft_machines,0.7.53,item/foil_mask,illustrated,
 xycraft_machines,0.7.53,item/gold_sheet,illustrated,
 xycraft_machines,0.7.53,item/incomplete_processor,illustrated,
 xycraft_machines,0.7.53,item/iron_sheet,illustrated,
 xycraft_machines,0.7.53,item/resin_ball,illustrated,
-xycraft_machines,0.7.53,item/sheet_pallette,review,Needs dedicated drawing or model verification
+xycraft_machines,0.7.53,item/sheet_pallette,native,Retain indexed lookup colours for runtime swaps.
 xycraft_machines,0.7.53,item/sulfur,illustrated,
 xycraft_machines,0.7.53,item/tablet,illustrated,
-xycraft_machines,0.7.53,item/temp,review,Needs dedicated drawing or model verification
+xycraft_machines,0.7.53,item/temp,illustrated,
 xycraft_machines,0.7.53,item/upgrade_base,illustrated,
 xycraft_machines,0.7.53,item/upgrade_legendary,illustrated,
 xycraft_machines,0.7.53,item/upgrade_mythic,illustrated,
 xycraft_machines,0.7.53,item/upgrade_specialization,illustrated,
 xycraft_machines,0.7.53,models/armor/test,illustrated,
 xycraft_machines,0.7.53,models/armor/test2,illustrated,
-xycraft_machines,0.7.53,particles/soft,review,Check particle transparency and timing
-xycraft_machines,0.7.53,shaders/finite_laserr,review,Check shader or layer alignment and tint
-xycraft_machines,0.7.53,shaders/laser_large,review,Check shader or layer alignment and tint
-xycraft_machines,0.7.53,shaders/laser_noise,review,Check shader or layer alignment and tint
+xycraft_machines,0.7.53,particles/soft,illustrated,
+xycraft_machines,0.7.53,shaders/finite_laserr,native,Scalar shader data. Preserve sampling values.
+xycraft_machines,0.7.53,shaders/laser_large,native,Scalar shader data. Preserve sampling values.
+xycraft_machines,0.7.53,shaders/laser_noise,native,Scalar shader data. Preserve sampling values.
 xycraft_override,0.7.53,block/bricks,illustrated,
 xycraft_override,0.7.53,block/chiseled_deepslate,illustrated,
 xycraft_override,0.7.53,block/chiseled_nether_bricks,illustrated,
@@ -730,63 +730,63 @@ xycraft_override,0.7.53,block/chiseled_tuff_bricks,illustrated,
 xycraft_override,0.7.53,block/chiseled_tuff_top,illustrated,
 xycraft_override,0.7.53,block/chiseled_wood_pillar_side,illustrated,
 xycraft_override,0.7.53,block/chiseled_wood_pillar_top,illustrated,
-xycraft_override,0.7.53,block/connected/black_stained_glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/black_stained_glass_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/blue_stained_glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/blue_stained_glass_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/brown_stained_glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/brown_stained_glass_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/copper_block,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/copper_block_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/cyan_stained_glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/cyan_stained_glass_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/diamond_block,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/diamond_block_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/glass_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/gold_block,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/gold_block_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/gray_stained_glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/gray_stained_glass_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/green_stained_glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/green_stained_glass_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/iron_block,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/iron_block_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/light_blue_stained_glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/light_blue_stained_glass_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/light_gray_stained_glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/light_gray_stained_glass_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/lime_stained_glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/lime_stained_glass_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/magenta_stained_glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/magenta_stained_glass_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/orange_stained_glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/orange_stained_glass_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/oxidized_copper,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/oxidized_copper_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/pink_stained_glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/pink_stained_glass_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/purple_stained_glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/purple_stained_glass_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/red_stained_glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/red_stained_glass_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/redstone_block,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/redstone_block_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/smooth_polished_tuff,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/smooth_polished_tuff_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/smooth_smooth_stone,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/smooth_smooth_stone_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/tinted_glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/tinted_glass_single,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/white_stained_glass,review,Check connected tile layout and joins
-xycraft_override,0.7.53,block/connected/white_stained_glass_single,review,Check connected tile layout and joins
+xycraft_override,0.7.53,block/connected/black_stained_glass,illustrated,
+xycraft_override,0.7.53,block/connected/black_stained_glass_single,illustrated,
+xycraft_override,0.7.53,block/connected/blue_stained_glass,illustrated,
+xycraft_override,0.7.53,block/connected/blue_stained_glass_single,illustrated,
+xycraft_override,0.7.53,block/connected/brown_stained_glass,illustrated,
+xycraft_override,0.7.53,block/connected/brown_stained_glass_single,illustrated,
+xycraft_override,0.7.53,block/connected/copper_block,illustrated,
+xycraft_override,0.7.53,block/connected/copper_block_single,illustrated,
+xycraft_override,0.7.53,block/connected/cyan_stained_glass,illustrated,
+xycraft_override,0.7.53,block/connected/cyan_stained_glass_single,illustrated,
+xycraft_override,0.7.53,block/connected/diamond_block,illustrated,
+xycraft_override,0.7.53,block/connected/diamond_block_single,illustrated,
+xycraft_override,0.7.53,block/connected/glass,illustrated,
+xycraft_override,0.7.53,block/connected/glass_single,illustrated,
+xycraft_override,0.7.53,block/connected/gold_block,illustrated,
+xycraft_override,0.7.53,block/connected/gold_block_single,illustrated,
+xycraft_override,0.7.53,block/connected/gray_stained_glass,illustrated,
+xycraft_override,0.7.53,block/connected/gray_stained_glass_single,illustrated,
+xycraft_override,0.7.53,block/connected/green_stained_glass,illustrated,
+xycraft_override,0.7.53,block/connected/green_stained_glass_single,illustrated,
+xycraft_override,0.7.53,block/connected/iron_block,illustrated,
+xycraft_override,0.7.53,block/connected/iron_block_single,illustrated,
+xycraft_override,0.7.53,block/connected/light_blue_stained_glass,illustrated,
+xycraft_override,0.7.53,block/connected/light_blue_stained_glass_single,illustrated,
+xycraft_override,0.7.53,block/connected/light_gray_stained_glass,illustrated,
+xycraft_override,0.7.53,block/connected/light_gray_stained_glass_single,illustrated,
+xycraft_override,0.7.53,block/connected/lime_stained_glass,illustrated,
+xycraft_override,0.7.53,block/connected/lime_stained_glass_single,illustrated,
+xycraft_override,0.7.53,block/connected/magenta_stained_glass,illustrated,
+xycraft_override,0.7.53,block/connected/magenta_stained_glass_single,illustrated,
+xycraft_override,0.7.53,block/connected/orange_stained_glass,illustrated,
+xycraft_override,0.7.53,block/connected/orange_stained_glass_single,illustrated,
+xycraft_override,0.7.53,block/connected/oxidized_copper,illustrated,
+xycraft_override,0.7.53,block/connected/oxidized_copper_single,illustrated,
+xycraft_override,0.7.53,block/connected/pink_stained_glass,illustrated,
+xycraft_override,0.7.53,block/connected/pink_stained_glass_single,illustrated,
+xycraft_override,0.7.53,block/connected/purple_stained_glass,illustrated,
+xycraft_override,0.7.53,block/connected/purple_stained_glass_single,illustrated,
+xycraft_override,0.7.53,block/connected/red_stained_glass,illustrated,
+xycraft_override,0.7.53,block/connected/red_stained_glass_single,illustrated,
+xycraft_override,0.7.53,block/connected/redstone_block,illustrated,
+xycraft_override,0.7.53,block/connected/redstone_block_single,illustrated,
+xycraft_override,0.7.53,block/connected/smooth_polished_tuff,illustrated,
+xycraft_override,0.7.53,block/connected/smooth_polished_tuff_single,illustrated,
+xycraft_override,0.7.53,block/connected/smooth_smooth_stone,illustrated,
+xycraft_override,0.7.53,block/connected/smooth_smooth_stone_single,illustrated,
+xycraft_override,0.7.53,block/connected/tinted_glass,illustrated,
+xycraft_override,0.7.53,block/connected/tinted_glass_single,illustrated,
+xycraft_override,0.7.53,block/connected/white_stained_glass,illustrated,
+xycraft_override,0.7.53,block/connected/white_stained_glass_single,illustrated,
 xycraft_override,0.7.53,block/crying_obsidian,illustrated,
 xycraft_override,0.7.53,block/deepslate_bricks,illustrated,
 xycraft_override,0.7.53,block/deepslate_tiles,illustrated,
 xycraft_override,0.7.53,block/end_stone_bricks,illustrated,
 xycraft_override,0.7.53,block/gilded_blackstone,illustrated,
 xycraft_override,0.7.53,block/magma,illustrated,
-xycraft_override,0.7.53,block/matte_temp,review,Check aspect and frame timing
+xycraft_override,0.7.53,block/matte_temp,illustrated,
 xycraft_override,0.7.53,block/mossy_stone_bricks,illustrated,
 xycraft_override,0.7.53,block/mud_bricks,illustrated,
 xycraft_override,0.7.53,block/nether_bricks,illustrated,
@@ -800,7 +800,7 @@ xycraft_override,0.7.53,block/purpur_pillar_top,illustrated,
 xycraft_override,0.7.53,block/quartz_bricks,illustrated,
 xycraft_override,0.7.53,block/red_nether_bricks,illustrated,
 xycraft_override,0.7.53,block/stone_bricks,illustrated,
-xycraft_override,0.7.53,environment/rain,review,Needs dedicated drawing or model verification
+xycraft_override,0.7.53,environment/rain,illustrated,
 xycraft_override,0.7.53,particle/rain,illustrated,
 xycraft_world,0.7.53,block/aluminum_bricks,illustrated,
 xycraft_world,0.7.53,block/aluminum_bricks_cloud,illustrated,
@@ -812,59 +812,59 @@ xycraft_world,0.7.53,block/aluminum_pillar_top,illustrated,
 xycraft_world,0.7.53,block/aluminum_tiles,illustrated,
 xycraft_world,0.7.53,block/aluminum_tiles_cloud,illustrated,
 xycraft_world,0.7.53,block/aluminum_torch,illustrated,
-xycraft_world,0.7.53,block/connected/aluminum_storage,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/aluminum_storage_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/aluminum_trim,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/aluminum_trim_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/aurey_cloud,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/aurey_cloud_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_dark,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_dark_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_dire,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_dire_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_glowing,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_glowing_clear,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_glowing_clear_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_glowing_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_immortal,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_immortal_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_phantom,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_phantom_dark,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_phantom_dark_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_phantom_glowing,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_phantom_glowing_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_phantom_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_reinforced,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_reinforced_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_rgb,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_rgb_base,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_rgb_frost,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_rgb_frost_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_rgb_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_silicon,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_silicon_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/glass_viewer_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/immortal_aluminum,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/immortal_aluminum_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/immortal_stone,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/immortal_stone_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/iron_plate,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/iron_plate_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/kivi_rajan,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/kivi_rajan_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/kivi_trim,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/kivi_trim_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/kivi_trimmed,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/kivi_trimmed_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/lamp_rgb_glowing,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/lamp_rgb_glowing_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/light,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/light_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/smooth_kivi,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/smooth_kivi_single,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/xychorium_storage,review,Check connected tile layout and joins
-xycraft_world,0.7.53,block/connected/xychorium_storage_single,review,Check connected tile layout and joins
+xycraft_world,0.7.53,block/connected/aluminum_storage,illustrated,
+xycraft_world,0.7.53,block/connected/aluminum_storage_single,illustrated,
+xycraft_world,0.7.53,block/connected/aluminum_trim,illustrated,
+xycraft_world,0.7.53,block/connected/aluminum_trim_single,illustrated,
+xycraft_world,0.7.53,block/connected/aurey_cloud,illustrated,
+xycraft_world,0.7.53,block/connected/aurey_cloud_single,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_dark,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_dark_single,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_dire,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_dire_single,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_glowing,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_glowing_clear,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_glowing_clear_single,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_glowing_single,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_immortal,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_immortal_single,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_phantom,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_phantom_dark,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_phantom_dark_single,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_phantom_glowing,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_phantom_glowing_single,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_phantom_single,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_reinforced,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_reinforced_single,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_rgb,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_rgb_base,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_rgb_frost,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_rgb_frost_single,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_rgb_single,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_silicon,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_silicon_single,illustrated,
+xycraft_world,0.7.53,block/connected/glass_viewer_single,illustrated,
+xycraft_world,0.7.53,block/connected/immortal_aluminum,illustrated,
+xycraft_world,0.7.53,block/connected/immortal_aluminum_single,illustrated,
+xycraft_world,0.7.53,block/connected/immortal_stone,illustrated,
+xycraft_world,0.7.53,block/connected/immortal_stone_single,illustrated,
+xycraft_world,0.7.53,block/connected/iron_plate,illustrated,
+xycraft_world,0.7.53,block/connected/iron_plate_single,illustrated,
+xycraft_world,0.7.53,block/connected/kivi_rajan,illustrated,
+xycraft_world,0.7.53,block/connected/kivi_rajan_single,illustrated,
+xycraft_world,0.7.53,block/connected/kivi_trim,illustrated,
+xycraft_world,0.7.53,block/connected/kivi_trim_single,illustrated,
+xycraft_world,0.7.53,block/connected/kivi_trimmed,illustrated,
+xycraft_world,0.7.53,block/connected/kivi_trimmed_single,illustrated,
+xycraft_world,0.7.53,block/connected/lamp_rgb_glowing,illustrated,
+xycraft_world,0.7.53,block/connected/lamp_rgb_glowing_single,illustrated,
+xycraft_world,0.7.53,block/connected/light,illustrated,
+xycraft_world,0.7.53,block/connected/light_single,illustrated,
+xycraft_world,0.7.53,block/connected/smooth_kivi,illustrated,
+xycraft_world,0.7.53,block/connected/smooth_kivi_single,illustrated,
+xycraft_world,0.7.53,block/connected/xychorium_storage,illustrated,
+xycraft_world,0.7.53,block/connected/xychorium_storage_single,illustrated,
 xycraft_world,0.7.53,block/copper_torch,illustrated,
 xycraft_world,0.7.53,block/geyser_chunks,illustrated,
 xycraft_world,0.7.53,block/geyser_side,illustrated,
@@ -910,7 +910,7 @@ xycraft_world,0.7.53,item/aluminum_dust,illustrated,
 xycraft_world,0.7.53,item/aluminum_ingot,illustrated,
 xycraft_world,0.7.53,item/aluminum_nugget,illustrated,
 xycraft_world,0.7.53,item/raw_aluminum,illustrated,
-xycraft_world,0.7.53,item/temp_item,review,Needs dedicated drawing or model verification
+xycraft_world,0.7.53,item/temp_item,illustrated,
 xycraft_world,0.7.53,item/xychorium_gem_blue,illustrated,
 xycraft_world,0.7.53,item/xychorium_gem_dark,illustrated,
 xycraft_world,0.7.53,item/xychorium_gem_green,illustrated,

@@ -2962,7 +2962,7 @@ chipped,4.0.2,block/crimson_roots/crimson_roots_bramble,illustrated,
 chipped,4.0.2,block/crimson_roots/crimson_roots_bud,illustrated,
 chipped,4.0.2,block/crimson_roots/crimson_roots_bulb,illustrated,
 chipped,4.0.2,block/crimson_roots/crimson_roots_floret,illustrated,
-chipped,4.0.2,block/crimson_roots/flowered_crimson_roots,review,Check interface or custom model layout
+chipped,4.0.2,block/crimson_roots/flowered_crimson_roots,illustrated,
 chipped,4.0.2,block/crimson_roots/flowered_crimson_roots_bulb,illustrated,
 chipped,4.0.2,block/crimson_roots/small_crimson_roots_bud,illustrated,
 chipped,4.0.2,block/crimson_roots/sprouting_crimson_roots,illustrated,
@@ -7363,7 +7363,7 @@ chipped,4.0.2,block/nether_sprouts/crusted_nether_sprouts,illustrated,
 chipped,4.0.2,block/nether_sprouts/fired_nether_sprouts,illustrated,
 chipped,4.0.2,block/nether_sprouts/flimsy_nether_sprouts,illustrated,
 chipped,4.0.2,block/nether_sprouts/grizly_nether_sprouts,illustrated,
-chipped,4.0.2,block/nether_sprouts/high_nether_sprouts,review,Check interface or custom model layout
+chipped,4.0.2,block/nether_sprouts/high_nether_sprouts,illustrated,
 chipped,4.0.2,block/nether_sprouts/large_nether_sprouts,illustrated,
 chipped,4.0.2,block/nether_sprouts/nether_sprouts_weeds,illustrated,
 chipped,4.0.2,block/nether_sprouts/seeded_nether_sprouts,illustrated,
@@ -11860,13 +11860,13 @@ chipped,4.0.2,block/white_wool/tripped_white_wool,illustrated,
 chipped,4.0.2,block/white_wool/wickered_white_wool,illustrated,
 chipped,4.0.2,block/white_wool/windmill_white_wool,illustrated,
 chipped,4.0.2,block/white_wool/woved_white_wool,illustrated,
-chipped,4.0.2,block/workbench/alchemy_bench,review,Check interface or custom model layout
-chipped,4.0.2,block/workbench/botanist_workbench,review,Check interface or custom model layout
-chipped,4.0.2,block/workbench/carpenters_table,review,Check interface or custom model layout
-chipped,4.0.2,block/workbench/glassblower,review,Check interface or custom model layout
-chipped,4.0.2,block/workbench/loom_table,review,Check interface or custom model layout
-chipped,4.0.2,block/workbench/mason_table,review,Check interface or custom model layout
-chipped,4.0.2,block/workbench/tinkering_table,review,Check interface or custom model layout
+chipped,4.0.2,block/workbench/alchemy_bench,illustrated,
+chipped,4.0.2,block/workbench/botanist_workbench,illustrated,
+chipped,4.0.2,block/workbench/carpenters_table,illustrated,
+chipped,4.0.2,block/workbench/glassblower,illustrated,
+chipped,4.0.2,block/workbench/loom_table,illustrated,
+chipped,4.0.2,block/workbench/mason_table,illustrated,
+chipped,4.0.2,block/workbench/tinkering_table,illustrated,
 chipped,4.0.2,block/yellow_concrete/bolted_yellow_concrete,illustrated,
 chipped,4.0.2,block/yellow_concrete/creeper_yellow_concrete,illustrated,
 chipped,4.0.2,block/yellow_concrete/ctm/common_textures/0,illustrated,

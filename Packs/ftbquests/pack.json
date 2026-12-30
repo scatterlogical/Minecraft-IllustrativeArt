@@ -7,7 +7,5 @@
     "shapes/none/outline": "Keep game mask or helper intact",
     "shapes/none/shape": "Keep game mask or helper intact"
   },
-  "review": {
-    "tasks/input_only": "Check interface layout and sprite bounds"
-  }
+  "review": {}
 }

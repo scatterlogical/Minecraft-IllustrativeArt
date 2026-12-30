@@ -4,7 +4,5 @@
   "native": {
     "item/error": "Keep technical helper texture"
   },
-  "review": {
-    "overlay/copycat_style_symbols": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

@@ -1,0 +1,5 @@
+{
+  "block/sal_ammoniac/flow": {"kind":"alloy","grid":[32,32,1,32],"dye":"g7","metadata":{"animation":{}},"poses":["3ca87e85901982"]},
+  "block/sal_ammoniac/overlay": {"kind":"alloy","grid":[16,16,1,1],"dye":"g6","poses":["4ebd755fa888aa"]},
+  "block/sal_ammoniac/still": {"kind":"alloy","grid":[16,16,1,32],"dye":"g7","metadata":{"animation":{"frametime":2}},"poses":["d7507976de1adb"]}
+}

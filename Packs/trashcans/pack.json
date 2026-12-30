@@ -2,14 +2,5 @@
   "namespace": "trashcans",
   "version": "1.1.2",
   "native": {},
-  "review": {
-    "arrow_buttons": "Check interface layout and sprite bounds",
-    "blacklist_button": "Check interface layout and sprite bounds",
-    "checkmarkbox": "Needs dedicated drawing or model verification",
-    "energy_screen": "Check interface layout and sprite bounds",
-    "item_screen": "Check interface layout and sprite bounds",
-    "liquid_screen": "Check interface layout and sprite bounds",
-    "toggle_tab": "Needs dedicated drawing or model verification",
-    "ultimate_screen": "Check interface layout and sprite bounds"
-  }
+  "review": {}
 }

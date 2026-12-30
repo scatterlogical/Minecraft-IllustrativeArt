@@ -1,27 +1,10 @@
 {
   "namespace": "railways",
   "version": "0.2.1+neoforge-mc1.21.1",
-  "native": {},
-  "review": {
-    "item/dev_caps/crown": "Needs dedicated drawing or model verification",
-    "item/dev_caps/ithundxr": "Needs dedicated drawing or model verification",
-    "misc/dev_cape": "Check sprite layout",
-    "misc/devenv_skin": "Check sprite layout",
-    "block/bogeys/standard/radial_body": "Needs dedicated drawing or model verification",
-    "block/invisible": "Needs dedicated drawing or model verification",
-    "block/smokestack/diesel": "Needs dedicated drawing or model verification",
-    "item/dev_caps/bosbesballon": "Needs dedicated drawing or model verification",
-    "item/dev_caps/demon": "Needs dedicated drawing or model verification",
-    "item/dev_caps/headphones": "Needs dedicated drawing or model verification",
-    "item/dev_caps/littlechasiu": "Needs dedicated drawing or model verification",
-    "item/dev_caps/neoncitydrifter": "Needs dedicated drawing or model verification",
-    "item/dev_caps/pride": "Needs dedicated drawing or model verification",
-    "item/dev_caps/rabbitminers": "Needs dedicated drawing or model verification",
-    "item/dev_caps/rileyhighline": "Needs dedicated drawing or model verification",
-    "item/dev_caps/stonks_hat": "Needs dedicated drawing or model verification",
-    "item/dev_caps/stonks_hat_blue": "Needs dedicated drawing or model verification",
-    "item/dev_caps/stonks_hat_red": "Needs dedicated drawing or model verification",
-    "item/dev_caps/tropheusjay": "Needs dedicated drawing or model verification",
-    "item/dev_caps/turtle": "Needs dedicated drawing or model verification"
-  }
+  "native": {
+    "block/invisible": "Verified fully transparent renderer pass.",
+    "misc/devenv_skin": "Project mark, contributor skin or commemorative cape.",
+    "misc/dev_cape": "Project mark, contributor skin or commemorative cape."
+  },
+  "review": {}
 }

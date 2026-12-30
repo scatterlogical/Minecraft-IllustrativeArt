@@ -1,0 +1,4 @@
+{
+  "widget/tab/focus": {"kind":"focus","grid":[16,16,1,1],"dye":"e81","opacity":1.0},
+  "widget/toggle_focus": {"kind":"focus","grid":[18,18,1,1],"dye":"e81","opacity":1.0}
+}

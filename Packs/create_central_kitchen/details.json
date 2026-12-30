@@ -1,0 +1,17 @@
+{
+  "block/chef_hat": {"kind":"cloth","grid":[16,16,1,1],"dye":"g9","poses":["12cd1612e3bd27"]},
+  "block/chef_hat_small": {"kind":"cloth","grid":[16,16,1,1],"dye":"g8","poses":["9cbbf2bc74443b"]},
+  "block/dungeon_blaze_active": {"kind":"shine","grid":[16,16,1,1],"dye":"j42","poses":["c134f22cf301d2"]},
+  "block/dungeon_blaze_burner_flame_scroll": {"kind":"alloy","grid":[32,32,1,1],"dye":"j52","poses":["3e8f9e4d2f40f9"]},
+  "block/dungeon_blaze_burner_flame_super_heated_scroll": {"kind":"alloy","grid":[32,32,1,1],"dye":"v52","poses":["144f1cec8aefc9"]},
+  "block/dungeon_blaze_idle": {"kind":"alloy","grid":[16,16,1,1],"dye":"j41","poses":["3335d34f038279"]},
+  "block/dungeon_blaze_inert": {"kind":"alloy","grid":[16,16,1,1],"dye":"i41","poses":["814d1d3b3444d2"]},
+  "block/dungeon_blaze_super": {"kind":"alloy","grid":[16,16,1,1],"dye":"v52","poses":["1bf629e51b6e34"]},
+  "block/dungeon_blaze_super_active": {"kind":"shine","grid":[16,16,1,1],"dye":"v52","poses":["182a5cb8a686ac"]},
+  "block/dungeon_chef_hat": {"kind":"cloth","grid":[16,16,1,1],"dye":"p22","poses":["9557934e4b4aee"]},
+  "block/dungeon_chef_hat_small": {"kind":"cloth","grid":[16,16,1,1],"dye":"p22","poses":["58868d3ff9a3bd"]},
+  "block/fiery_chef_hat": {"kind":"cloth","grid":[16,16,1,1],"dye":"b22","poses":["863298c15d04a5"]},
+  "block/fiery_chef_hat_small": {"kind":"cloth","grid":[16,16,1,1],"dye":"c22","poses":["dda52bae996627"]},
+  "block/pottery_chef_hat": {"kind":"cloth","grid":[16,16,1,1],"dye":"b32","poses":["841986d0bf5e34"]},
+  "block/pottery_chef_hat_small": {"kind":"cloth","grid":[16,16,1,1],"dye":"b32","poses":["11d204bb75077c"]}
+}

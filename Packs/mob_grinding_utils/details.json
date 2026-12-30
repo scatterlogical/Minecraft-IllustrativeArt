@@ -1,0 +1,20 @@
+{
+  "block/ender_inhibitor_on": {"kind":"shine","grid":[64,64,1,8],"dye":"x40","metadata":{"animation":{"interpolate":true,"frametime":8}},"poses":["ba892ea1e37349","fc356e7ee197ec","00a1635d5a0a97"],"indexes":[0,0,1,1,2,2,1,1]},
+  "block/entity_conveyor_top": {"kind":"alloy","grid":[64,64,1,9],"dye":"j40","metadata":{"animation":{"interpolate":true,"frametime":1}},"poses":["fab7e1de3140c9","0ba8894ca40124","7df6a65a826751","aa43d9f0ebbaeb","764afea7ed5655"],"indexes":[0,0,1,1,2,2,3,3,4]},
+  "block/entity_spawner_side_on": {"kind":"shine","grid":[64,64,1,10],"dye":"g3","metadata":{"animation":{"interpolate":true,"frametime":2}},"poses":["1dfe9209a046fc","8165bb8adecf06","623962241b779f","a0f686039b6b48","db8018beb090e7"],"indexes":[0,0,1,1,2,2,3,3,4,4]},
+  "block/fan_front_on": {"kind":"shine","grid":[64,64,1,4],"dye":"g3","metadata":{"animation":{"interpolate":true,"frametime":1}},"poses":["a36b11c4b0c089","493a8f26c53512","98723a1cc2c235","52dc5e660d7ea4"],"indexes":[0,1,2,3]},
+  "block/fluid_xp": {"kind":"alloy","grid":[16,16,1,16],"dye":"f53","metadata":{"animation":{"interpolate":true,"frametime":3}},"poses":["1e32445dd1059a"]},
+  "block/saw_break_particles": {"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["a0dcebfe548468"]},
+  "item/fluid_xp_bucket": {"kind":"alloy","grid":[16,16,1,4],"dye":"f50","metadata":{"animation":{"interpolate":true,"frametime":10}},"poses":["455bcc5105b00d","3631dca358919d","576299291f5291","a0250448fe7dd2"],"indexes":[0,1,2,3]},
+  "item/monocle_armour": {"kind":"alloy","grid":[512,256,1,1],"dye":"g7","poses":["f30295dd231a9e"]},
+  "item/rotten_egg": {"kind":"alloy","grid":[16,16,1,8],"dye":"d51","metadata":{"animation":{"interpolate":true,"frametime":6}},"poses":["eab0c645b54da9","985788f2c3848e","32630d4a6e563d"],"indexes":[0,0,1,1,2,2,1,1]},
+  "tiles/absorption_hopper_connects_fluids": {"kind":"alloy","grid":[128,64,1,1],"dye":"m50","poses":["9dba757875f9e6"]},
+  "tiles/absorption_hopper_connects_items": {"kind":"alloy","grid":[128,64,1,1],"dye":"p50","poses":["b02cbbb830a9dc"]},
+  "tiles/saw_base": {"kind":"alloy","grid":[256,128,1,1],"dye":"g4","poses":["13fbb469cb3cbb"]},
+  "tiles/saw_blade": {"kind":"alloy","grid":[256,128,1,1],"dye":"g3","poses":["3cd00df9eda3bd"]},
+  "tiles/tank": {"kind":"alloy","grid":[256,128,1,1],"dye":"g5","poses":["a3957397e32360"]},
+  "tiles/tank_jumbo": {"kind":"alloy","grid":[256,128,1,1],"dye":"g4","poses":["bd58d8bad6d589"]},
+  "tiles/tank_sink": {"kind":"alloy","grid":[256,128,1,1],"dye":"g5","poses":["36512e01560652"]},
+  "tiles/xp_solidifier": {"kind":"alloy","grid":[256,256,1,1],"dye":"g4","poses":["60934d90d6c3c8"]},
+  "tiles/xp_solidifier_no_push": {"kind":"alloy","grid":[256,256,1,1],"dye":"g4","poses":["084a4c44a48ed0"]}
+}

@@ -2,15 +2,5 @@
   "namespace": "mcwfences",
   "version": "1.2.1",
   "native": {},
-  "review": {
-    "block/acacia_leaves": "Check foliage tint and shape",
-    "block/birch_leaves": "Check foliage tint and shape",
-    "block/dark_oak_leaves": "Check foliage tint and shape",
-    "block/grass": "Check foliage tint and shape",
-    "block/grass_block_top": "Check foliage tint and shape",
-    "block/jungle_leaves": "Check foliage tint and shape",
-    "block/mangrove_leaves": "Check foliage tint and shape",
-    "block/oak_leaves": "Check foliage tint and shape",
-    "block/spruce_leaves": "Check foliage tint and shape"
-  }
+  "review": {}
 }

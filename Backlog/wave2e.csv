@@ -152,7 +152,7 @@ connectedglass,1.1.14,tinted_borderless_glass/tinted_borderless_glass_white_edge
 connectedglass,1.1.14,tinted_borderless_glass/tinted_borderless_glass_yellow,illustrated,
 connectedglass,1.1.14,tinted_borderless_glass/tinted_borderless_glass_yellow_edge,illustrated,
 simplylight,1.5.3,block/black,illustrated,
-simplylight,1.5.3,block/blankstripe,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/blankstripe,illustrated,
 simplylight,1.5.3,block/full_block/illuminant_black_block,illustrated,
 simplylight,1.5.3,block/full_block/illuminant_black_block_on,illustrated,
 simplylight,1.5.3,block/full_block/illuminant_block,illustrated,
@@ -185,7 +185,7 @@ simplylight,1.5.3,block/full_block/illuminant_red_block,illustrated,
 simplylight,1.5.3,block/full_block/illuminant_red_block_on,illustrated,
 simplylight,1.5.3,block/full_block/illuminant_yellow_block,illustrated,
 simplylight,1.5.3,block/full_block/illuminant_yellow_block_on,illustrated,
-simplylight,1.5.3,block/glow,native,Preserve connected texture metadata or mask
+simplylight,1.5.3,block/glow,illustrated,
 simplylight,1.5.3,block/omni,illustrated,
 simplylight,1.5.3,block/omni/omni2_black,illustrated,
 simplylight,1.5.3,block/omni/omni2_blue,illustrated,

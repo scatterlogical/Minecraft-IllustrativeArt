@@ -224,7 +224,7 @@ crittersandcompanions,2.7.1,gui/sprites/roly_poly/remove_chest,illustrated,
 crittersandcompanions,2.7.1,gui/sprites/roly_poly/remove_chest_highlighted,illustrated,
 crittersandcompanions,2.7.1,item/acorn,illustrated,
 crittersandcompanions,2.7.1,item/acorn_hat,illustrated,
-crittersandcompanions,2.7.1,item/armor/acorn,review,Check mapped mesh UVs
+crittersandcompanions,2.7.1,item/armor/acorn,illustrated,
 crittersandcompanions,2.7.1,item/bucket_content/dumbo_octopus,illustrated,
 crittersandcompanions,2.7.1,item/bucket_content/koi_fish,illustrated,
 crittersandcompanions,2.7.1,item/bucket_content/sea_bunny,illustrated,
@@ -311,7 +311,7 @@ livingthings,1.21.1-2.3.2,item/ostrich_egg,illustrated,
 livingthings,1.21.1-2.3.2,item/seahorse_bucket,illustrated,
 livingthings,1.21.1-2.3.2,item/shark_tooth,illustrated,
 livingthings,1.21.1-2.3.2,models/armor/ancient_layer_1,illustrated,
-livingthings,1.21.1-2.3.2,other/ostrich_laying_egg,review,Needs dedicated drawing or model verification
+livingthings,1.21.1-2.3.2,other/ostrich_laying_egg,illustrated,
 lootr,1.21.1-1.11.38.127,block/gold_planks,illustrated,
 lootr,1.21.1-1.11.38.127,block/old_barrel_bottom,illustrated,
 lootr,1.21.1-1.11.38.127,block/old_barrel_side,illustrated,
@@ -324,20 +324,20 @@ lootr,1.21.1-1.11.38.127,block/old_opened_barrel_top_open,illustrated,
 lootr,1.21.1-1.11.38.127,block/silver_planks,illustrated,
 lootr,1.21.1-1.11.38.127,block/suspicious_gravel_open,illustrated,
 lootr,1.21.1-1.11.38.127,block/suspicious_sand_open,illustrated,
-lootr,1.21.1-1.11.38.127,chest_trapped,review,Check mapped mesh UVs
-lootr,1.21.1-1.11.38.127,chest_trapped_opened,review,Check mapped mesh UVs
+lootr,1.21.1-1.11.38.127,chest_trapped,illustrated,
+lootr,1.21.1-1.11.38.127,chest_trapped_opened,illustrated,
 lootr,1.21.1-1.11.38.127,entity/decorated_pot/loot_pottery_pattern,illustrated,
 lootr,1.21.1-1.11.38.127,entity/loot_pot,illustrated,
 lootr,1.21.1-1.11.38.127,entity/loot_pot_open,illustrated,
 lootr,1.21.1-1.11.38.127,gui/sprites/toast/container_alert,illustrated,
 lootr,1.21.1-1.11.38.127,gui/sprites/toast/decay,illustrated,
 lootr,1.21.1-1.11.38.127,gui/sprites/toast/refresh,illustrated,
-lootr,1.21.1-1.11.38.127,old_chest,review,Check mapped mesh UVs
-lootr,1.21.1-1.11.38.127,old_chest_opened,review,Check mapped mesh UVs
-lootr,1.21.1-1.11.38.127,old_chest_trapped,review,Check mapped mesh UVs
-lootr,1.21.1-1.11.38.127,old_chest_trapped_opened,review,Check mapped mesh UVs
-lootr,1.21.1-1.11.38.127,old_shulker,review,Check mapped mesh UVs
-lootr,1.21.1-1.11.38.127,old_shulker_opened,review,Check mapped mesh UVs
+lootr,1.21.1-1.11.38.127,old_chest,illustrated,
+lootr,1.21.1-1.11.38.127,old_chest_opened,illustrated,
+lootr,1.21.1-1.11.38.127,old_chest_trapped,illustrated,
+lootr,1.21.1-1.11.38.127,old_chest_trapped_opened,illustrated,
+lootr,1.21.1-1.11.38.127,old_shulker,illustrated,
+lootr,1.21.1-1.11.38.127,old_shulker_opened,illustrated,
 modularbees,1.21.1-3.4-neoforge,block/bee_extractor,illustrated,
 modularbees,1.21.1-3.4-neoforge,block/beehive_alveary,illustrated,
 modularbees,1.21.1-3.4-neoforge,block/beehive_border,illustrated,
@@ -359,8 +359,8 @@ modularbees,1.21.1-3.4-neoforge,block/centrifuge_heater,illustrated,
 modularbees,1.21.1-3.4-neoforge,block/centrifuge_import,illustrated,
 modularbees,1.21.1-3.4-neoforge,block/centrifuge_overclocker,illustrated,
 modularbees,1.21.1-3.4-neoforge,block/centrifuge_side,illustrated,
-modularbees,1.21.1-3.4-neoforge,block/dragon_breath_flow,review,Check aspect and frame timing
-modularbees,1.21.1-3.4-neoforge,block/dragon_breath_still,review,Check aspect and frame timing
+modularbees,1.21.1-3.4-neoforge,block/dragon_breath_flow,illustrated,
+modularbees,1.21.1-3.4-neoforge,block/dragon_breath_still,illustrated,
 modularbees,1.21.1-3.4-neoforge,block/dragon_breath_under,illustrated,
 modularbees,1.21.1-3.4-neoforge,block/machine_end,illustrated,
 modularbees,1.21.1-3.4-neoforge,block/machine_side,illustrated,
@@ -420,50 +420,50 @@ quark,4.1-490,block/magnet_south_on_overlay,illustrated,
 quark,4.1-490,block/randomizer_off,illustrated,
 quark,4.1-490,block/randomizer_on_left,illustrated,
 quark,4.1-490,block/randomizer_on_right,illustrated,
-quark,4.1-490,block/tiny_potato/ace,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/agender,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/angry,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/aro,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/aureylian,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/bi,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/bob,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/bosnia,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/default,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/genderfluid,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/gray,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/halloween,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/lesbian,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/pan,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/pride,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/robo,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/sus,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/tomato,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/trans,review,Check mapped mesh UVs
-quark,4.1-490,block/tiny_potato/wire,review,Check mapped mesh UVs
-quark,4.1-490,emote/cheer,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/clap,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/custom,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/dab,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/dance,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/exorcist,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/facepalm,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/headbang,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/jet,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/no,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/patreon_t1,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/patreon_t2,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/patreon_t3,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/patreon_t4,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/patreon_t99,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/point,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/salute,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/shrug,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/think,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/tpose,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/wave,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/weep,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/yes,review,Check interface layout and sprite bounds
-quark,4.1-490,emote/zombie,review,Check interface layout and sprite bounds
+quark,4.1-490,block/tiny_potato/ace,illustrated,
+quark,4.1-490,block/tiny_potato/agender,illustrated,
+quark,4.1-490,block/tiny_potato/angry,illustrated,
+quark,4.1-490,block/tiny_potato/aro,illustrated,
+quark,4.1-490,block/tiny_potato/aureylian,illustrated,
+quark,4.1-490,block/tiny_potato/bi,illustrated,
+quark,4.1-490,block/tiny_potato/bob,illustrated,
+quark,4.1-490,block/tiny_potato/bosnia,illustrated,
+quark,4.1-490,block/tiny_potato/default,illustrated,
+quark,4.1-490,block/tiny_potato/genderfluid,illustrated,
+quark,4.1-490,block/tiny_potato/gray,illustrated,
+quark,4.1-490,block/tiny_potato/halloween,illustrated,
+quark,4.1-490,block/tiny_potato/lesbian,illustrated,
+quark,4.1-490,block/tiny_potato/pan,illustrated,
+quark,4.1-490,block/tiny_potato/pride,illustrated,
+quark,4.1-490,block/tiny_potato/robo,illustrated,
+quark,4.1-490,block/tiny_potato/sus,illustrated,
+quark,4.1-490,block/tiny_potato/tomato,illustrated,
+quark,4.1-490,block/tiny_potato/trans,illustrated,
+quark,4.1-490,block/tiny_potato/wire,illustrated,
+quark,4.1-490,emote/cheer,illustrated,
+quark,4.1-490,emote/clap,illustrated,
+quark,4.1-490,emote/custom,illustrated,
+quark,4.1-490,emote/dab,illustrated,
+quark,4.1-490,emote/dance,illustrated,
+quark,4.1-490,emote/exorcist,illustrated,
+quark,4.1-490,emote/facepalm,illustrated,
+quark,4.1-490,emote/headbang,illustrated,
+quark,4.1-490,emote/jet,illustrated,
+quark,4.1-490,emote/no,illustrated,
+quark,4.1-490,emote/patreon_t1,illustrated,
+quark,4.1-490,emote/patreon_t2,illustrated,
+quark,4.1-490,emote/patreon_t3,illustrated,
+quark,4.1-490,emote/patreon_t4,illustrated,
+quark,4.1-490,emote/patreon_t99,illustrated,
+quark,4.1-490,emote/point,illustrated,
+quark,4.1-490,emote/salute,illustrated,
+quark,4.1-490,emote/shrug,illustrated,
+quark,4.1-490,emote/think,illustrated,
+quark,4.1-490,emote/tpose,illustrated,
+quark,4.1-490,emote/wave,illustrated,
+quark,4.1-490,emote/weep,illustrated,
+quark,4.1-490,emote/yes,illustrated,
+quark,4.1-490,emote/zombie,illustrated,
 quark,4.1-490,entity_icon/crab/blue,illustrated,
 quark,4.1-490,entity_icon/crab/green,illustrated,
 quark,4.1-490,entity_icon/crab/red,illustrated,
@@ -569,24 +569,24 @@ quark,4.1-490,entity_icon/variants/pig_shiny,illustrated,
 quark,4.1-490,entity_icon/variants/rabbit_shiny,illustrated,
 quark,4.1-490,entity_icon/wraith,illustrated,
 quark,4.1-490,entity_icon/wrapped,illustrated,
-quark,4.1-490,glint/enchanted_item_glint_black,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_blank,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_blue,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_brown,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_cyan,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_gray,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_green,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_light_blue,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_light_gray,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_lime,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_magenta,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_orange,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_pink,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_purple,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_rainbow,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_red,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_white,review,Check renderer and layer alignment
-quark,4.1-490,glint/enchanted_item_glint_yellow,review,Check renderer and layer alignment
+quark,4.1-490,glint/enchanted_item_glint_black,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_blank,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_blue,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_brown,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_cyan,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_gray,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_green,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_light_blue,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_light_gray,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_lime,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_magenta,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_orange,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_pink,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_purple,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_rainbow,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_red,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_white,illustrated,
+quark,4.1-490,glint/enchanted_item_glint_yellow,illustrated,
 quark,4.1-490,gui/container/feeding_trough,illustrated,
 quark,4.1-490,gui/reacharound_overlay_horizontal,illustrated,
 quark,4.1-490,gui/reacharound_overlay_vertical,illustrated,
@@ -616,7 +616,7 @@ quark,4.1-490,item/track_incomplete/track_incomplete_azalea_wide,illustrated,
 quark,4.1-490,item/track_incomplete/track_incomplete_blossom,illustrated,
 quark,4.1-490,item/track_incomplete/track_incomplete_blossom_narrow,illustrated,
 quark,4.1-490,item/track_incomplete/track_incomplete_blossom_wide,illustrated,
-quark,4.1-490,misc/dev_cape,review,Needs dedicated drawing or model verification
+quark,4.1-490,misc/dev_cape,native,"Project mark, contributor skin or commemorative cape."
 quark,4.1-490,model/entity/foxhound/foxhound_armor,illustrated,
 quark,4.1-490,model/entity/shiba/shiba_armor,illustrated,
 quark,4.1-490,model/entity/shiba/shiba_rad,illustrated,

@@ -1,0 +1,20 @@
+{
+  "trims/entity/shield/bolt": {"kind":"cloth","grid":[64,64,1,1],"dye":"g6","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["2a389aae6bfd3c"]},
+  "trims/entity/shield/coast": {"kind":"cloth","grid":[64,64,1,1],"dye":"g6","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["ff7892b368a9df"]},
+  "trims/entity/shield/dune": {"kind":"cloth","grid":[64,64,1,1],"dye":"g6","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["bb89ac11fcffc9"]},
+  "trims/entity/shield/eye": {"kind":"cloth","grid":[64,64,1,1],"dye":"g6","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["a34f3b5e27e6ec"]},
+  "trims/entity/shield/flow": {"kind":"cloth","grid":[64,64,1,1],"dye":"g6","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["25230e66535850"]},
+  "trims/entity/shield/host": {"kind":"cloth","grid":[64,64,1,1],"dye":"g6","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["ae832e2a18ad17"]},
+  "trims/entity/shield/raiser": {"kind":"cloth","grid":[64,64,1,1],"dye":"g6","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["d163692ff4754f"]},
+  "trims/entity/shield/rib": {"kind":"cloth","grid":[64,64,1,1],"dye":"g6","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["c2c3fa136b993e"]},
+  "trims/entity/shield/sentry": {"kind":"cloth","grid":[64,64,1,1],"dye":"g6","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["ab28afb9d4a7e3"]},
+  "trims/entity/shield/shaper": {"kind":"cloth","grid":[64,64,1,1],"dye":"g7","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["273ea3a7545884"]},
+  "trims/entity/shield/silence": {"kind":"cloth","grid":[64,64,1,1],"dye":"g6","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["4eed15542464d4"]},
+  "trims/entity/shield/snout": {"kind":"cloth","grid":[64,64,1,1],"dye":"g6","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["4179463f33fc68"]},
+  "trims/entity/shield/spire": {"kind":"cloth","grid":[64,64,1,1],"dye":"g6","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["d3d52b0ee97b3a"]},
+  "trims/entity/shield/tide": {"kind":"cloth","grid":[64,64,1,1],"dye":"g6","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["d581ed64c66e65"]},
+  "trims/entity/shield/vex": {"kind":"cloth","grid":[64,64,1,1],"dye":"g7","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["1e4ff35f9790d5"]},
+  "trims/entity/shield/ward": {"kind":"cloth","grid":[64,64,1,1],"dye":"g6","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["3fc0f8f571d9a0"]},
+  "trims/entity/shield/wayfinder": {"kind":"cloth","grid":[64,64,1,1],"dye":"g7","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["d71f246d9403f8"]},
+  "trims/entity/shield/wild": {"kind":"cloth","grid":[64,64,1,1],"dye":"g6","metadata":{"palette":{"base_palette":"trim_base"}},"poses":["322799edb8f9e9"]}
+}

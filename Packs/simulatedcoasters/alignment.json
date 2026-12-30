@@ -1,0 +1,5 @@
+{
+  "block/balloon/red_balloon": {"kind":"cloth","grid":[32,32,1,1],"dye":"a62","poses":["2606711357dc14"]},
+  "block/coaster_cart/bearing_support": {"kind":"alloy","grid":[32,32,1,1],"dye":"g2","poses":["ae543e5e26ad7c"]},
+  "block/coaster_cart/wheel": {"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["204bfe924956f6"]}
+}

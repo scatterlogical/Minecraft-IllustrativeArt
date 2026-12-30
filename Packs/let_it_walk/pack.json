@@ -2,16 +2,5 @@
   "namespace": "let_it_walk",
   "version": "1.0.0",
   "native": {},
-  "review": {
-    "block/klaxium_casing_connected": "Check connected tile layout and joins",
-    "block/walker/attach": "Check mapped mesh UVs",
-    "block/walker/claw_foot": "Check mapped mesh UVs",
-    "block/walker/claw_foot_multi3": "Check mapped mesh UVs",
-    "block/walker/claw_foot_multiblock": "Check mapped mesh UVs",
-    "block/walker/engine": "Check mapped mesh UVs",
-    "block/walker/hinge": "Check mapped mesh UVs",
-    "block/walker/jet_foot": "Check mapped mesh UVs",
-    "block/walker/leg_joint": "Check mapped mesh UVs",
-    "block/walker/spiked_foot": "Check mapped mesh UVs"
-  }
+  "review": {}
 }

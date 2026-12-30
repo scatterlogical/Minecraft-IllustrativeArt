@@ -1,0 +1,5 @@
+{
+  "item/arcanist_armor/allthemodium": {"kind":"cloth","grid":[128,128,1,1],"dye":"d62","poses":["e10d854965d62d"]},
+  "item/arcanist_armor/unobtainium": {"kind":"cloth","grid":[128,128,1,1],"dye":"u62","poses":["e6c655f294f21b"]},
+  "item/arcanist_armor/vibranium": {"kind":"cloth","grid":[128,128,1,1],"dye":"m52","poses":["5843d2ba959ac3"]}
+}

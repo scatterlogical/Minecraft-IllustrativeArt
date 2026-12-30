@@ -1,0 +1,7 @@
+{
+  "painting/large_painting_frame": {"kind":"join","grid":[128,128,1,1],"dye":"c32","poses":["8cb1af22a1c580"]},
+  "painting/medium_painting_frame": {"kind":"join","grid":[128,128,1,1],"dye":"c32","poses":["eed9671f7376f6"]},
+  "painting/small_painting_frame": {"kind":"join","grid":[128,128,1,1],"dye":"c32","poses":["21616065b82b30"]},
+  "painting/tall_painting_frame": {"kind":"join","grid":[128,128,1,1],"dye":"c32","poses":["4281fae513d368"]},
+  "painting/wide_painting_frame": {"kind":"join","grid":[128,128,1,1],"dye":"c32","poses":["db5c2932fbcbe3"]}
+}

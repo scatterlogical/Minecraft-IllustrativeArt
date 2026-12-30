@@ -1,0 +1,5 @@
+{
+  "part/exp_encoding_terminal_bright": {"kind":"alloy","grid":[16,16,1,1],"dye":"g9","poses":["f12dfa1ec0d5e0"]},
+  "part/exp_encoding_terminal_dark": {"kind":"alloy","grid":[16,16,1,1],"dye":"g9","poses":["63da4c9a30c490"]},
+  "part/exp_encoding_terminal_medium": {"kind":"alloy","grid":[16,16,1,1],"dye":"g9","poses":["4519f78c8976a3"]}
+}

@@ -2,29 +2,5 @@
   "namespace": "ars_elemental",
   "version": "0.7.10.4",
   "native": {},
-  "review": {
-    "block/air_upstream_top": "Check aspect and frame timing",
-    "block/everfull_urn_0": "Check aspect and frame timing",
-    "block/magma_upstream_top": "Check aspect and frame timing",
-    "block/magma_upstream_top_e": "Needs dedicated drawing or model verification",
-    "block/water_upstream": "Check aspect and frame timing",
-    "block/water_upstream_top": "Check aspect and frame timing",
-    "block/yellow_archwood_log": "Check aspect and frame timing",
-    "block/yellow_archwood_log_1": "Check aspect and frame timing",
-    "block/yellow_archwood_log_2": "Check aspect and frame timing",
-    "block/yellow_archwood_log_3": "Check aspect and frame timing",
-    "item/debug": "Needs dedicated drawing or model verification",
-    "item/flashjack_shards": "Check aspect and frame timing",
-    "item/siren_shards": "Check aspect and frame timing",
-    "block/magma_upstream_e": "Needs dedicated drawing or model verification",
-    "block/source_vines_lit_e": "Needs dedicated drawing or model verification",
-    "block/source_vines_lit_s": "Needs dedicated drawing or model verification",
-    "block/source_vines_plant_lit_e": "Needs dedicated drawing or model verification",
-    "block/source_vines_plant_lit_s": "Needs dedicated drawing or model verification",
-    "block/sparkflower_e": "Needs dedicated drawing or model verification",
-    "item/_glyph_template_augment": "Needs dedicated drawing or model verification",
-    "item/_glyph_template_component": "Needs dedicated drawing or model verification",
-    "item/_glyph_template_form": "Needs dedicated drawing or model verification",
-    "item/air_focus_3d": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

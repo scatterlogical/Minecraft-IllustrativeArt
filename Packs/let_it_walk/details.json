@@ -1,0 +1,12 @@
+{
+  "block/klaxium_casing_connected": {"kind":"alloy","grid":[128,128,1,1],"dye":"p20","poses":["017d2efa36421c"]},
+  "block/walker/attach": {"kind":"alloy","grid":[32,32,1,1],"dye":"g3","poses":["d38258e03459c8"]},
+  "block/walker/claw_foot": {"kind":"alloy","grid":[64,64,1,1],"dye":"c41","poses":["ce901e2fa55a66"]},
+  "block/walker/claw_foot_multi3": {"kind":"alloy","grid":[64,64,1,1],"dye":"c41","poses":["87bdc762195c71"]},
+  "block/walker/claw_foot_multiblock": {"kind":"alloy","grid":[64,64,1,1],"dye":"c41","poses":["e1fd8717d7954a"]},
+  "block/walker/engine": {"kind":"alloy","grid":[48,48,1,1],"dye":"g3","poses":["84105db273300a"]},
+  "block/walker/hinge": {"kind":"alloy","grid":[64,64,1,1],"dye":"g3","poses":["55787313b44281"]},
+  "block/walker/jet_foot": {"kind":"alloy","grid":[64,64,1,1],"dye":"g3","poses":["55787313b44281"]},
+  "block/walker/leg_joint": {"kind":"alloy","grid":[64,64,1,1],"dye":"c41","poses":["1846445f9f1897"]},
+  "block/walker/spiked_foot": {"kind":"alloy","grid":[64,64,1,1],"dye":"g3","poses":["8652c4a340a1f9"]}
+}

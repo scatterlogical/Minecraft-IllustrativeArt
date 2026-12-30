@@ -1,0 +1,4 @@
+{
+  "block/modular_router_front_active": {"kind":"shine","grid":[16,16,1,12],"dye":"g5","metadata":{"animation":{"frametime":2,"frames":[0,1,2,3,4,5,6,7,8,9,10,11]}},"poses":["2bfed3f916c7ac","e01b24b9451da5","e505e2fa29a650","f1c7a23fd37fe9"],"indexes":[0,0,0,1,1,1,2,2,2,3,3,3]},
+  "misc/particleblob": {"kind":"alloy","grid":[16,16,1,1],"dye":"g9","metadata":{"texture":{"blur":true}},"poses":["9b5f8615ae5ade"]}
+}

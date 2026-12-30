@@ -1,0 +1,5 @@
+{
+  "block/ceiling_nostromo_tint": {"kind":"alloy","grid":[64,64,1,1],"dye":"d50","poses":["0e2c06ee9310c9"]},
+  "block/nostromo_tint": {"kind":"alloy","grid":[64,64,1,1],"dye":"d50","poses":["cfd95e7ded5892"]},
+  "block/seven_segment": {"kind":"alloy","grid":[16,16,1,1],"dye":"g2","poses":["aa27c03415ca52"]}
+}

@@ -1,8 +1,8 @@
 namespace,version,path,treatment,note
 twilightforest,4.8.3345,block/arctic_fur_block,illustrated,
-twilightforest,4.8.3345,block/arctic_fur_block_ctm,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/arctic_fur_block_ctm,illustrated,
 twilightforest,4.8.3345,block/auroralized_glass,illustrated,
-twilightforest,4.8.3345,block/auroralized_glass_ct,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/auroralized_glass_ct,illustrated,
 twilightforest,4.8.3345,block/blackberry_bush,illustrated,
 twilightforest,4.8.3345,block/blackberry_bush_ripe,illustrated,
 twilightforest,4.8.3345,block/blank,native,Intentionally empty
@@ -18,16 +18,16 @@ twilightforest,4.8.3345,block/boss_spawner,illustrated,
 twilightforest,4.8.3345,block/candelabra,illustrated,
 twilightforest,4.8.3345,block/canopy_window,illustrated,
 twilightforest,4.8.3345,block/carminite_block,illustrated,
-twilightforest,4.8.3345,block/carminite_block_overlay,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/castle_brick_frame_edge2,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/castle_brick_frame_edge_v2,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/carminite_block_overlay,illustrated,
+twilightforest,4.8.3345,block/castle_brick_frame_edge2,illustrated,
+twilightforest,4.8.3345,block/castle_brick_frame_edge_v2,illustrated,
 twilightforest,4.8.3345,block/castle_brick_stairs,illustrated,
 twilightforest,4.8.3345,block/castle_door,illustrated,
 twilightforest,4.8.3345,block/castle_door_active,illustrated,
-twilightforest,4.8.3345,block/castle_door_rune_corners,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/castle_door_rune_ctm,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/castle_door_vanished,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/castle_door_vanished_active,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/castle_door_rune_corners,illustrated,
+twilightforest,4.8.3345,block/castle_door_rune_ctm,illustrated,
+twilightforest,4.8.3345,block/castle_door_vanished,native,Verified fully transparent renderer pass.
+twilightforest,4.8.3345,block/castle_door_vanished_active,native,Verified fully transparent renderer pass.
 twilightforest,4.8.3345,block/castle_roof_tile,illustrated,
 twilightforest,4.8.3345,block/castleblock_magic_0,illustrated,
 twilightforest,4.8.3345,block/castleblock_magic_1,illustrated,
@@ -46,7 +46,7 @@ twilightforest,4.8.3345,block/cinder_top,illustrated,
 twilightforest,4.8.3345,block/copper_oreberry,illustrated,
 twilightforest,4.8.3345,block/copper_oreberry_ripe,illustrated,
 twilightforest,4.8.3345,block/coronation_carpet,illustrated,
-twilightforest,4.8.3345,block/coronation_carpet_ctm,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/coronation_carpet_ctm,illustrated,
 twilightforest,4.8.3345,block/cracked_castle_brick,illustrated,
 twilightforest,4.8.3345,block/cracked_castle_brick_stairs,illustrated,
 twilightforest,4.8.3345,block/cracked_deadrock,illustrated,
@@ -63,7 +63,7 @@ twilightforest,4.8.3345,block/encased_castle_brick_pillar_h,illustrated,
 twilightforest,4.8.3345,block/encased_castle_brick_pillar_side,illustrated,
 twilightforest,4.8.3345,block/encased_towerwood,illustrated,
 twilightforest,4.8.3345,block/essence_oreberry,illustrated,
-twilightforest,4.8.3345,block/essence_oreberry_ripe,review,Check aspect and frame timing
+twilightforest,4.8.3345,block/essence_oreberry_ripe,illustrated,
 twilightforest,4.8.3345,block/etched_nagastone_down,illustrated,
 twilightforest,4.8.3345,block/etched_nagastone_down_mossy,illustrated,
 twilightforest,4.8.3345,block/etched_nagastone_down_weathered,illustrated,
@@ -76,37 +76,37 @@ twilightforest,4.8.3345,block/etched_nagastone_right_weathered,illustrated,
 twilightforest,4.8.3345,block/etched_nagastone_up,illustrated,
 twilightforest,4.8.3345,block/etched_nagastone_up_mossy,illustrated,
 twilightforest,4.8.3345,block/etched_nagastone_up_weathered,illustrated,
-twilightforest,4.8.3345,block/experiment115/experiment115_bottom,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/experiment115/experiment115_inner,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/experiment115/experiment115_side,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/experiment115/experiment115_sprinkle,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/experiment115/experiment115_top,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/experiment115/experiment115_bottom,illustrated,
+twilightforest,4.8.3345,block/experiment115/experiment115_inner,illustrated,
+twilightforest,4.8.3345,block/experiment115/experiment115_side,illustrated,
+twilightforest,4.8.3345,block/experiment115/experiment115_sprinkle,illustrated,
+twilightforest,4.8.3345,block/experiment115/experiment115_top,illustrated,
 twilightforest,4.8.3345,block/fiery_block,illustrated,
 twilightforest,4.8.3345,block/fiery_block_inner,illustrated,
-twilightforest,4.8.3345,block/fiery_block_inner_ctm,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/fiery_block_inner_ctm,illustrated,
 twilightforest,4.8.3345,block/fiery_pattern,illustrated,
 twilightforest,4.8.3345,block/firefly_jar_cork,illustrated,
 twilightforest,4.8.3345,block/fluffy_cloud,illustrated,
-twilightforest,4.8.3345,block/forcefield_tint,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/forcefield_tint_ct,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/forcefield_tint,illustrated,
+twilightforest,4.8.3345,block/forcefield_tint_ct,illustrated,
 twilightforest,4.8.3345,block/forcefield_top,illustrated,
 twilightforest,4.8.3345,block/forcefield_white,illustrated,
 twilightforest,4.8.3345,block/gold_oreberry,illustrated,
 twilightforest,4.8.3345,block/gold_oreberry_ripe,illustrated,
 twilightforest,4.8.3345,block/green_force_field,illustrated,
 twilightforest,4.8.3345,block/hedge_rose,illustrated,
-twilightforest,4.8.3345,block/huge_lily_pad,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/huge_lily_pad_0,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/huge_lily_pad_1,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/huge_lily_pad_2,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/huge_lily_pad_3,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/huge_lily_pad,illustrated,
+twilightforest,4.8.3345,block/huge_lily_pad_0,illustrated,
+twilightforest,4.8.3345,block/huge_lily_pad_1,illustrated,
+twilightforest,4.8.3345,block/huge_lily_pad_2,illustrated,
+twilightforest,4.8.3345,block/huge_lily_pad_3,illustrated,
 twilightforest,4.8.3345,block/huge_water_lily,illustrated,
 twilightforest,4.8.3345,block/infested_towerwood,illustrated,
 twilightforest,4.8.3345,block/iron_oreberry,illustrated,
 twilightforest,4.8.3345,block/iron_oreberry_ripe,illustrated,
 twilightforest,4.8.3345,block/ironwood_block,illustrated,
 twilightforest,4.8.3345,block/ironwood_frame,illustrated,
-twilightforest,4.8.3345,block/ironwood_frame_ctm,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/ironwood_frame_ctm,illustrated,
 twilightforest,4.8.3345,block/ironwood_pattern,illustrated,
 twilightforest,4.8.3345,block/jar_bottom,illustrated,
 twilightforest,4.8.3345,block/jar_side,illustrated,
@@ -122,12 +122,12 @@ twilightforest,4.8.3345,block/mazestone_border,illustrated,
 twilightforest,4.8.3345,block/mazestone_brick,illustrated,
 twilightforest,4.8.3345,block/mazestone_large_brick,illustrated,
 twilightforest,4.8.3345,block/mazestone_mosaic,illustrated,
-twilightforest,4.8.3345,block/mining_leaves,review,Check aspect and frame timing
+twilightforest,4.8.3345,block/mining_leaves,illustrated,
 twilightforest,4.8.3345,block/mining_log,illustrated,
 twilightforest,4.8.3345,block/mining_log_core,illustrated,
 twilightforest,4.8.3345,block/mining_log_core_on,illustrated,
 twilightforest,4.8.3345,block/mining_log_top,illustrated,
-twilightforest,4.8.3345,block/moss_overhang,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/moss_overhang,illustrated,
 twilightforest,4.8.3345,block/mossy_castle_brick,illustrated,
 twilightforest,4.8.3345,block/mossy_castle_brick_stairs,illustrated,
 twilightforest,4.8.3345,block/mossy_mazestone,illustrated,
@@ -149,37 +149,37 @@ twilightforest,4.8.3345,block/nagastone_pillar_side_weathered,illustrated,
 twilightforest,4.8.3345,block/nagastone_pillar_side_weathered_alt,illustrated,
 twilightforest,4.8.3345,block/nagastone_tip_down,illustrated,
 twilightforest,4.8.3345,block/nagastone_tip_up,illustrated,
-twilightforest,4.8.3345,block/ominous_fire_0,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/ominous_fire_1,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/ominous_fire_0,illustrated,
+twilightforest,4.8.3345,block/ominous_fire_1,illustrated,
 twilightforest,4.8.3345,block/orange_force_field,illustrated,
 twilightforest,4.8.3345,block/patch/clover,illustrated,
 twilightforest,4.8.3345,block/patch/moss,illustrated,
 twilightforest,4.8.3345,block/pedestal/hydra,illustrated,
-twilightforest,4.8.3345,block/pedestal/hydra_flat,review,Check aspect and frame timing
-twilightforest,4.8.3345,block/pedestal/hydra_glow,review,Check aspect and frame timing
+twilightforest,4.8.3345,block/pedestal/hydra_flat,illustrated,
+twilightforest,4.8.3345,block/pedestal/hydra_glow,illustrated,
 twilightforest,4.8.3345,block/pedestal/hydra_latent,illustrated,
 twilightforest,4.8.3345,block/pedestal/lich,illustrated,
-twilightforest,4.8.3345,block/pedestal/lich_flat,review,Check aspect and frame timing
-twilightforest,4.8.3345,block/pedestal/lich_glow,review,Check aspect and frame timing
+twilightforest,4.8.3345,block/pedestal/lich_flat,illustrated,
+twilightforest,4.8.3345,block/pedestal/lich_glow,illustrated,
 twilightforest,4.8.3345,block/pedestal/lich_latent,illustrated,
 twilightforest,4.8.3345,block/pedestal/naga,illustrated,
-twilightforest,4.8.3345,block/pedestal/naga_flat,review,Check aspect and frame timing
-twilightforest,4.8.3345,block/pedestal/naga_glow,review,Check aspect and frame timing
+twilightforest,4.8.3345,block/pedestal/naga_flat,illustrated,
+twilightforest,4.8.3345,block/pedestal/naga_glow,illustrated,
 twilightforest,4.8.3345,block/pedestal/naga_latent,illustrated,
 twilightforest,4.8.3345,block/pedestal/snow_queen,illustrated,
-twilightforest,4.8.3345,block/pedestal/snow_queen_flat,review,Check aspect and frame timing
-twilightforest,4.8.3345,block/pedestal/snow_queen_glow,review,Check aspect and frame timing
+twilightforest,4.8.3345,block/pedestal/snow_queen_flat,illustrated,
+twilightforest,4.8.3345,block/pedestal/snow_queen_glow,illustrated,
 twilightforest,4.8.3345,block/pedestal/snow_queen_latent,illustrated,
 twilightforest,4.8.3345,block/pedestal/top,illustrated,
-twilightforest,4.8.3345,block/pedestal/top_flat,review,Check aspect and frame timing
+twilightforest,4.8.3345,block/pedestal/top_flat,illustrated,
 twilightforest,4.8.3345,block/pedestal/top_glow,illustrated,
 twilightforest,4.8.3345,block/pedestal/ur-ghast,illustrated,
-twilightforest,4.8.3345,block/pedestal/ur-ghast_flat,review,Check aspect and frame timing
-twilightforest,4.8.3345,block/pedestal/ur-ghast_glow,review,Check aspect and frame timing
+twilightforest,4.8.3345,block/pedestal/ur-ghast_flat,illustrated,
+twilightforest,4.8.3345,block/pedestal/ur-ghast_glow,illustrated,
 twilightforest,4.8.3345,block/pedestal/ur-ghast_latent,illustrated,
 twilightforest,4.8.3345,block/pink_force_field,illustrated,
-twilightforest,4.8.3345,block/portal_barrier,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/portal_gradient,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/portal_barrier,illustrated,
+twilightforest,4.8.3345,block/portal_gradient,illustrated,
 twilightforest,4.8.3345,block/potted_fiddlehead,illustrated,
 twilightforest,4.8.3345,block/potted_mushgloom,illustrated,
 twilightforest,4.8.3345,block/rainbow_oak_sapling,illustrated,
@@ -195,7 +195,7 @@ twilightforest,4.8.3345,block/slider_h,illustrated,
 twilightforest,4.8.3345,block/slider_h_90,illustrated,
 twilightforest,4.8.3345,block/slider_top,illustrated,
 twilightforest,4.8.3345,block/slider_v,illustrated,
-twilightforest,4.8.3345,block/snow_overhang,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/snow_overhang,illustrated,
 twilightforest,4.8.3345,block/snowy_cloud,illustrated,
 twilightforest,4.8.3345,block/sorting_log,illustrated,
 twilightforest,4.8.3345,block/sorting_log_core,illustrated,
@@ -205,8 +205,8 @@ twilightforest,4.8.3345,block/spiral_inner_down,illustrated,
 twilightforest,4.8.3345,block/spiral_inner_left,illustrated,
 twilightforest,4.8.3345,block/spiral_inner_right,illustrated,
 twilightforest,4.8.3345,block/spiral_inner_up,illustrated,
-twilightforest,4.8.3345,block/spiral_shadow_x,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/spiral_shadow_z,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/spiral_shadow_x,illustrated,
+twilightforest,4.8.3345,block/spiral_shadow_z,illustrated,
 twilightforest,4.8.3345,block/steeleaf_block,illustrated,
 twilightforest,4.8.3345,block/stingberry_bush,illustrated,
 twilightforest,4.8.3345,block/stingberry_bush_ripe,illustrated,
@@ -242,7 +242,7 @@ twilightforest,4.8.3345,block/terrorcotta_curves_d,illustrated,
 twilightforest,4.8.3345,block/terrorcotta_lines_a,illustrated,
 twilightforest,4.8.3345,block/terrorcotta_lines_b,illustrated,
 twilightforest,4.8.3345,block/thick_castle_brick,illustrated,
-twilightforest,4.8.3345,block/thick_castle_brick_ct,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/thick_castle_brick_ct,illustrated,
 twilightforest,4.8.3345,block/time_log,illustrated,
 twilightforest,4.8.3345,block/time_log_core,illustrated,
 twilightforest,4.8.3345,block/time_log_core_on,illustrated,
@@ -295,12 +295,12 @@ twilightforest,4.8.3345,block/twisted_stone_pillar,illustrated,
 twilightforest,4.8.3345,block/twisted_stone_side,illustrated,
 twilightforest,4.8.3345,block/uberous_soil,illustrated,
 twilightforest,4.8.3345,block/uberous_soil_glow,illustrated,
-twilightforest,4.8.3345,block/uncrafting_glow,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/uncrafting_glow_side,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,block/uncrafting_particle,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/uncrafting_glow,illustrated,
+twilightforest,4.8.3345,block/uncrafting_glow_side,illustrated,
+twilightforest,4.8.3345,block/uncrafting_particle,illustrated,
 twilightforest,4.8.3345,block/underbrick,illustrated,
 twilightforest,4.8.3345,block/underbrick_floor,illustrated,
-twilightforest,4.8.3345,block/untitled,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,block/untitled,illustrated,
 twilightforest,4.8.3345,block/violet_force_field,illustrated,
 twilightforest,4.8.3345,block/weathered_deadrock,illustrated,
 twilightforest,4.8.3345,block/wispy_cloud,illustrated,
@@ -551,12 +551,12 @@ twilightforest,4.8.3345,entity/winterwolf,illustrated,
 twilightforest,4.8.3345,entity/wraith,illustrated,
 twilightforest,4.8.3345,entity/yeti2,illustrated,
 twilightforest,4.8.3345,entity/yetialpha,illustrated,
-twilightforest,4.8.3345,environment/ashes,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,environment/bigrain,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,environment/blizzard,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,environment/darkstream,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,environment/mosquitoes,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,environment/sparkles,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,environment/ashes,illustrated,
+twilightforest,4.8.3345,environment/bigrain,illustrated,
+twilightforest,4.8.3345,environment/blizzard,illustrated,
+twilightforest,4.8.3345,environment/darkstream,illustrated,
+twilightforest,4.8.3345,environment/mosquitoes,illustrated,
+twilightforest,4.8.3345,environment/sparkles,illustrated,
 twilightforest,4.8.3345,gui/big_slot,illustrated,
 twilightforest,4.8.3345,gui/big_slot_dark,illustrated,
 twilightforest,4.8.3345,gui/glow_overlay,illustrated,
@@ -598,7 +598,7 @@ twilightforest,4.8.3345,item/block_and_chain,illustrated,
 twilightforest,4.8.3345,item/block_and_chain_thrown,illustrated,
 twilightforest,4.8.3345,item/blueberry,illustrated,
 twilightforest,4.8.3345,item/borer_essence,illustrated,
-twilightforest,4.8.3345,item/borer_essence_particles,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,item/borer_essence_particles,illustrated,
 twilightforest,4.8.3345,item/brittle_potion_flask,illustrated,
 twilightforest,4.8.3345,item/brittle_potion_flask_1,illustrated,
 twilightforest,4.8.3345,item/brittle_potion_flask_2,illustrated,
@@ -620,9 +620,9 @@ twilightforest,4.8.3345,item/charm_of_keeping_3,illustrated,
 twilightforest,4.8.3345,item/charm_of_life_1,illustrated,
 twilightforest,4.8.3345,item/charm_of_life_2,illustrated,
 twilightforest,4.8.3345,item/chicken_jerky,illustrated,
-twilightforest,4.8.3345,item/clock_display,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,item/clock_display,illustrated,
 twilightforest,4.8.3345,item/cod_jerky,illustrated,
-twilightforest,4.8.3345,item/compass_display,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,item/compass_display,illustrated,
 twilightforest,4.8.3345,item/cooked_meef,illustrated,
 twilightforest,4.8.3345,item/cooked_venison,illustrated,
 twilightforest,4.8.3345,item/copper_berry,illustrated,
@@ -723,7 +723,7 @@ twilightforest,4.8.3345,item/mangrove_chest_boat,illustrated,
 twilightforest,4.8.3345,item/mangrove_door,illustrated,
 twilightforest,4.8.3345,item/mangrove_hanging_sign,illustrated,
 twilightforest,4.8.3345,item/mangrove_sign,illustrated,
-twilightforest,4.8.3345,item/map_display,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,item/map_display,illustrated,
 twilightforest,4.8.3345,item/maze_map,illustrated,
 twilightforest,4.8.3345,item/maze_map_focus,illustrated,
 twilightforest,4.8.3345,item/maze_slime_ball,illustrated,
@@ -745,7 +745,7 @@ twilightforest,4.8.3345,item/moon_dial/waning_cresent,illustrated,
 twilightforest,4.8.3345,item/moon_dial/waning_gibbous,illustrated,
 twilightforest,4.8.3345,item/moon_dial/waxing_cresent,illustrated,
 twilightforest,4.8.3345,item/moon_dial/waxing_gibbous,illustrated,
-twilightforest,4.8.3345,item/moon_dial_display,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,item/moon_dial_display,illustrated,
 twilightforest,4.8.3345,item/moonworm_queen,illustrated,
 twilightforest,4.8.3345,item/moonworm_queen_alt,illustrated,
 twilightforest,4.8.3345,item/moss_soup,illustrated,
@@ -875,58 +875,58 @@ twilightforest,4.8.3345,item/transformation_powder,illustrated,
 twilightforest,4.8.3345,item/transformation_sign,illustrated,
 twilightforest,4.8.3345,item/travellers_belt,illustrated,
 twilightforest,4.8.3345,item/travellers_boots,illustrated,
-twilightforest,4.8.3345,item/travellers_boots_broken,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,item/travellers_boots_broken,illustrated,
 twilightforest,4.8.3345,item/travellers_gloves,illustrated,
 twilightforest,4.8.3345,item/travellers_goggles,illustrated,
-twilightforest,4.8.3345,item/travellers_goggles_broken,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/boots/auto_repair,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/boots/broken/auto_repair,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/boots/broken/slimy_soles,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/boots/broken/straight_ahead,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/boots/broken/unrestrained,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/boots/broken/water_walk,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/boots/slimy_soles,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/boots/straight_ahead,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/boots/unrestrained,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/boots/water_walk,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/goggles/all_night_goggles,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/goggles/aquatic_agility,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/goggles/auto_repair,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/goggles/broken/all_night_goggles,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/goggles/broken/aquatic_agility,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/goggles/broken/auto_repair,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/goggles/broken/item_display,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/goggles/broken/red_thread_vision,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/goggles/item_display,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/goggles/red_thread_vision,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/vest/arrow_magnetism,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/vest/auto_repair,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/vest/broken/auto_repair,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/vest/broken/efficient_eater,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/vest/broken/gloves,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/vest/broken/perfect_dodge,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/vest/broken/stealth,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/vest/efficient_eater,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/vest/gloves,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/vest/haste,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/vest/perfect_dodge,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/vest/stealth,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/wings/agile_ranger,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/wings/auto_repair,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/wings/broken/agile_ranger,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/wings/broken/auto_repair,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/wings/broken/double_jump,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/wings/broken/gradual_glide,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/wings/broken/side_step,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/wings/broken/swap_hotbar,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/wings/double_jump,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/wings/gradual_glide,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/wings/side_step,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,item/travellers_modifiers/wings/swap_hotbar,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,item/travellers_goggles_broken,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/boots/auto_repair,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/boots/broken/auto_repair,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/boots/broken/slimy_soles,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/boots/broken/straight_ahead,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/boots/broken/unrestrained,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/boots/broken/water_walk,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/boots/slimy_soles,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/boots/straight_ahead,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/boots/unrestrained,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/boots/water_walk,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/goggles/all_night_goggles,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/goggles/aquatic_agility,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/goggles/auto_repair,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/goggles/broken/all_night_goggles,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/goggles/broken/aquatic_agility,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/goggles/broken/auto_repair,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/goggles/broken/item_display,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/goggles/broken/red_thread_vision,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/goggles/item_display,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/goggles/red_thread_vision,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/vest/arrow_magnetism,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/vest/auto_repair,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/vest/broken/auto_repair,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/vest/broken/efficient_eater,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/vest/broken/gloves,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/vest/broken/perfect_dodge,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/vest/broken/stealth,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/vest/efficient_eater,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/vest/gloves,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/vest/haste,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/vest/perfect_dodge,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/vest/stealth,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/wings/agile_ranger,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/wings/auto_repair,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/wings/broken/agile_ranger,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/wings/broken/auto_repair,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/wings/broken/double_jump,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/wings/broken/gradual_glide,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/wings/broken/side_step,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/wings/broken/swap_hotbar,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/wings/double_jump,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/wings/gradual_glide,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/wings/side_step,illustrated,
+twilightforest,4.8.3345,item/travellers_modifiers/wings/swap_hotbar,illustrated,
 twilightforest,4.8.3345,item/travellers_vest,illustrated,
-twilightforest,4.8.3345,item/travellers_vest_broken,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,item/travellers_vest_broken,illustrated,
 twilightforest,4.8.3345,item/travellers_wings,illustrated,
-twilightforest,4.8.3345,item/travellers_wings_broken,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,item/travellers_wings_broken,illustrated,
 twilightforest,4.8.3345,item/treated_leather,illustrated,
 twilightforest,4.8.3345,item/triple_bow,illustrated,
 twilightforest,4.8.3345,item/triple_bow_pulling_0,illustrated,
@@ -950,65 +950,65 @@ twilightforest,4.8.3345,item/yeti_chestplate,illustrated,
 twilightforest,4.8.3345,item/yeti_helmet,illustrated,
 twilightforest,4.8.3345,item/yeti_leggings,illustrated,
 twilightforest,4.8.3345,item/zombie_scepter,illustrated,
-twilightforest,4.8.3345,magic_paintings/back,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/castaway_paradise/background,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/castaway_paradise/deckchair,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/castaway_paradise/faraway_palm,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/castaway_paradise/frame,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/castaway_paradise/frame_bamboo,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/castaway_paradise/ocean,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/castaway_paradise/palm_tree,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/castaway_paradise/sun,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/castaway_paradise/sunset,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/darkness/background,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/darkness/frame,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/darkness/gems,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/darkness/lightning,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/darkness/sky,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/darkness/terrain,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/frame,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/agate_jungle,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/background,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/background_corrupt,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/background_gold,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/clouds,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/clouds_corrupt,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/clouds_gold,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/crystal_plains,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/frame,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/golden_forest,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/golden_hills,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/golden_sands,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/goldstone_forest,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/goldstone_peaks,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/goldstone_peaks_overlay,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/goldstone_plains,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/lucid_lands/mookaite_mesa,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_fog,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_foreground,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_foreground_lightning,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_frame,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_greeblings,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_greeblings_lightning,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_lightning,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_mid,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_mid_lightning,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_roots,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_sky,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/10_flowers_par,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/11_fog_4_opa,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/12_clouds_par,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/13_frame,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/1_background,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/2_distant_islands_par,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/3_gold_dungeon_par,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/4_fog_1_opa,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/5_silver_dungeon_par,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/6_fog_2_opa,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/7_portal_par,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/8_fog_3_opa,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/9_field_par,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,magic_paintings/tropical,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,magic_paintings/back,illustrated,
+twilightforest,4.8.3345,magic_paintings/castaway_paradise/background,illustrated,
+twilightforest,4.8.3345,magic_paintings/castaway_paradise/deckchair,illustrated,
+twilightforest,4.8.3345,magic_paintings/castaway_paradise/faraway_palm,illustrated,
+twilightforest,4.8.3345,magic_paintings/castaway_paradise/frame,illustrated,
+twilightforest,4.8.3345,magic_paintings/castaway_paradise/frame_bamboo,illustrated,
+twilightforest,4.8.3345,magic_paintings/castaway_paradise/ocean,illustrated,
+twilightforest,4.8.3345,magic_paintings/castaway_paradise/palm_tree,illustrated,
+twilightforest,4.8.3345,magic_paintings/castaway_paradise/sun,illustrated,
+twilightforest,4.8.3345,magic_paintings/castaway_paradise/sunset,illustrated,
+twilightforest,4.8.3345,magic_paintings/darkness/background,illustrated,
+twilightforest,4.8.3345,magic_paintings/darkness/frame,illustrated,
+twilightforest,4.8.3345,magic_paintings/darkness/gems,illustrated,
+twilightforest,4.8.3345,magic_paintings/darkness/lightning,illustrated,
+twilightforest,4.8.3345,magic_paintings/darkness/sky,illustrated,
+twilightforest,4.8.3345,magic_paintings/darkness/terrain,illustrated,
+twilightforest,4.8.3345,magic_paintings/frame,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/agate_jungle,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/background,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/background_corrupt,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/background_gold,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/clouds,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/clouds_corrupt,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/clouds_gold,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/crystal_plains,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/frame,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/golden_forest,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/golden_hills,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/golden_sands,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/goldstone_forest,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/goldstone_peaks,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/goldstone_peaks_overlay,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/goldstone_plains,illustrated,
+twilightforest,4.8.3345,magic_paintings/lucid_lands/mookaite_mesa,illustrated,
+twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_fog,illustrated,
+twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_foreground,illustrated,
+twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_foreground_lightning,illustrated,
+twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_frame,illustrated,
+twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_greeblings,illustrated,
+twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_greeblings_lightning,illustrated,
+twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_lightning,illustrated,
+twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_mid,illustrated,
+twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_mid_lightning,illustrated,
+twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_roots,illustrated,
+twilightforest,4.8.3345,magic_paintings/music_in_the_mire/bl_sky,illustrated,
+twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/10_flowers_par,illustrated,
+twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/11_fog_4_opa,illustrated,
+twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/12_clouds_par,illustrated,
+twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/13_frame,illustrated,
+twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/1_background,illustrated,
+twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/2_distant_islands_par,illustrated,
+twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/3_gold_dungeon_par,illustrated,
+twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/4_fog_1_opa,illustrated,
+twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/5_silver_dungeon_par,illustrated,
+twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/6_fog_2_opa,illustrated,
+twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/7_portal_par,illustrated,
+twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/8_fog_3_opa,illustrated,
+twilightforest,4.8.3345,magic_paintings/the_hostile_paradise/9_field_par,illustrated,
+twilightforest,4.8.3345,magic_paintings/tropical,illustrated,
 twilightforest,4.8.3345,map/decorations/aurora_palace,illustrated,
 twilightforest,4.8.3345,map/decorations/dark_tower,illustrated,
 twilightforest,4.8.3345,map/decorations/final_castle,illustrated,
@@ -1025,7 +1025,7 @@ twilightforest,4.8.3345,map/decorations/questing_grove,illustrated,
 twilightforest,4.8.3345,map/decorations/small_hollow_hill,illustrated,
 twilightforest,4.8.3345,map/decorations/troll_caves,illustrated,
 twilightforest,4.8.3345,map/decorations/yeti_lair,illustrated,
-twilightforest,4.8.3345,map/mapicons,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,map/mapicons,illustrated,
 twilightforest,4.8.3345,mob_effect/frosted,illustrated,
 twilightforest,4.8.3345,models/armor/arctic_layer_1,illustrated,
 twilightforest,4.8.3345,models/armor/arctic_layer_1_dyed,illustrated,
@@ -1052,15 +1052,15 @@ twilightforest,4.8.3345,models/armor/yeti_layer_2,illustrated,
 twilightforest,4.8.3345,particle/dim_flame,illustrated,
 twilightforest,4.8.3345,particle/fallen_leaf,illustrated,
 twilightforest,4.8.3345,particle/firefly,illustrated,
-twilightforest,4.8.3345,particle/log_core,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,particle/log_core,illustrated,
 twilightforest,4.8.3345,particle/ominous_flame,illustrated,
-twilightforest,4.8.3345,particle/shield_break,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,particle/twilight_bomb,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,particle/shield_break,illustrated,
+twilightforest,4.8.3345,particle/twilight_bomb,illustrated,
 twilightforest,4.8.3345,particle/twilight_orb,illustrated,
 twilightforest,4.8.3345,particle/twilight_orb_swirl,illustrated,
-twilightforest,4.8.3345,trims/color_palettes/carminite,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,trims/color_palettes/fiery,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,trims/color_palettes/ironwood,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,trims/color_palettes/knightmetal,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,trims/color_palettes/naga_scale,review,Needs dedicated drawing or model verification
-twilightforest,4.8.3345,trims/color_palettes/steeleaf,review,Needs dedicated drawing or model verification
+twilightforest,4.8.3345,trims/color_palettes/carminite,native,Retain indexed lookup colours for runtime swaps.
+twilightforest,4.8.3345,trims/color_palettes/fiery,native,Retain indexed lookup colours for runtime swaps.
+twilightforest,4.8.3345,trims/color_palettes/ironwood,native,Retain indexed lookup colours for runtime swaps.
+twilightforest,4.8.3345,trims/color_palettes/knightmetal,native,Retain indexed lookup colours for runtime swaps.
+twilightforest,4.8.3345,trims/color_palettes/naga_scale,native,Retain indexed lookup colours for runtime swaps.
+twilightforest,4.8.3345,trims/color_palettes/steeleaf,native,Retain indexed lookup colours for runtime swaps.

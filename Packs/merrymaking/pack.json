@@ -14,39 +14,8 @@
     "gui/kinara": "instructional_screenshot",
     "gui/door": "instructional_screenshot",
     "gui/fence": "instructional_screenshot",
-    "gui/menorah": "instructional_screenshot"
+    "gui/menorah": "instructional_screenshot",
+    "block/nullblocktex": "Verified fully transparent renderer pass."
   },
-  "review": {
-    "block/lights/icicle_bulbs_blink1_blue": "Check aspect and frame timing",
-    "block/lights/icicle_bulbs_blink1_green": "Check aspect and frame timing",
-    "block/lights/icicle_bulbs_blink1_red": "Check aspect and frame timing",
-    "block/lights/icicle_bulbs_blink1_white": "Check aspect and frame timing",
-    "block/lights/icicle_bulbs_blink1_yellow": "Check aspect and frame timing",
-    "block/lights/icicle_bulbs_blink2_blue": "Check aspect and frame timing",
-    "block/lights/icicle_bulbs_blink2_green": "Check aspect and frame timing",
-    "block/lights/icicle_bulbs_blink2_red": "Check aspect and frame timing",
-    "block/lights/icicle_bulbs_blink2_white": "Check aspect and frame timing",
-    "block/lights/icicle_bulbs_blink2_yellow": "Check aspect and frame timing",
-    "block/lights/icicle_bulbs_blink3_white": "Check aspect and frame timing",
-    "block/lights/icicle_bulbs_blink4_white": "Check aspect and frame timing",
-    "block/lights/twinkling_icicle_lights_multi": "Check aspect and frame timing",
-    "block/lights/twinkling_icicle_lights_multi_opposite": "Check aspect and frame timing",
-    "item/left_corner_template": "Check aspect and frame timing",
-    "item/left_diag_template": "Needs dedicated drawing or model verification",
-    "item/left_vert_template": "Check aspect and frame timing",
-    "item/right_corner_template": "Check aspect and frame timing",
-    "item/right_vert_template": "Check aspect and frame timing",
-    "block/deco/5x5photo": "Needs dedicated drawing or model verification",
-    "block/deco/8x7photo": "Needs dedicated drawing or model verification",
-    "block/deco/photo5x7": "Needs dedicated drawing or model verification",
-    "block/deco/water": "Needs dedicated drawing or model verification",
-    "block/deco/white": "Needs dedicated drawing or model verification",
-    "block/nullblocktex": "Needs dedicated drawing or model verification",
-    "item/armor/antlers_armor": "Needs dedicated drawing or model verification",
-    "item/armor/antlers_armor_glowmask": "Check shader or layer alignment and tint",
-    "item/armor/santa_armor": "Needs dedicated drawing or model verification",
-    "item/armor/santa_armor_glowmask": "Check shader or layer alignment and tint",
-    "item/mob_in_hat_item": "Needs dedicated drawing or model verification",
-    "item/right_diag_template": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

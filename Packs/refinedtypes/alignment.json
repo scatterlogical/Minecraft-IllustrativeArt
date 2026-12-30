@@ -1,0 +1,5 @@
+{
+  "block/disk/energy_disk": {"kind":"shine","grid":[16,16,1,1],"dye":"a53","poses":["67447e426793b8"]},
+  "block/disk/soul_disk": {"kind":"alloy","grid":[16,16,1,1],"dye":"p32","poses":["5a9a6abaa7ff06"]},
+  "block/disk/source_disk": {"kind":"alloy","grid":[16,16,1,1],"dye":"u53","poses":["7aae4d8477bc14"]}
+}

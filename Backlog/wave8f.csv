@@ -1,14 +1,14 @@
 namespace,version,path,treatment,note
-actuallyadditions,1.3.26,block/bioreactor_top_animation,review,Check aspect and frame timing
-actuallyadditions,1.3.26,block/crusher_rotation_animation,review,Check aspect and frame timing
-actuallyadditions,1.3.26,block/farmer_front_animation,review,Check aspect and frame timing
-actuallyadditions,1.3.26,block/farmer_top_animation,review,Check aspect and frame timing
-actuallyadditions,1.3.26,block/heat_collector_glow_animated,review,Check aspect and frame timing
-actuallyadditions,1.3.26,block/leaf_gen_animated,review,Check aspect and frame timing
-actuallyadditions,1.3.26,block/oil_generator_top_animation,review,Check aspect and frame timing
-actuallyadditions,1.3.26,block/powered_furnace_front_animation,review,Check aspect and frame timing
-actuallyadditions,1.3.26,block/ranged_collector_glow,review,Check aspect and frame timing
-actuallyadditions,1.3.26,block/vertical_digger_top_animation,review,Check aspect and frame timing
+actuallyadditions,1.3.26,block/bioreactor_top_animation,illustrated,
+actuallyadditions,1.3.26,block/crusher_rotation_animation,illustrated,
+actuallyadditions,1.3.26,block/farmer_front_animation,illustrated,
+actuallyadditions,1.3.26,block/farmer_top_animation,illustrated,
+actuallyadditions,1.3.26,block/heat_collector_glow_animated,illustrated,
+actuallyadditions,1.3.26,block/leaf_gen_animated,illustrated,
+actuallyadditions,1.3.26,block/oil_generator_top_animation,illustrated,
+actuallyadditions,1.3.26,block/powered_furnace_front_animation,illustrated,
+actuallyadditions,1.3.26,block/ranged_collector_glow,illustrated,
+actuallyadditions,1.3.26,block/vertical_digger_top_animation,illustrated,
 actuallyadditions,1.3.26,gui/booklet/page_atomic_reconstructor,native,instructional_screenshot
 actuallyadditions,1.3.26,gui/booklet/page_coffee_machine,native,instructional_screenshot
 actuallyadditions,1.3.26,gui/booklet/page_empowerer,native,instructional_screenshot
@@ -29,10 +29,10 @@ actuallyadditions,1.3.26,gui/booklet/page_patreon,native,instructional_screensho
 actuallyadditions,1.3.26,gui/booklet/page_treasure_chest,native,instructional_screenshot
 actuallyadditions,1.3.26,gui/booklet/page_worms,native,instructional_screenshot
 actuallyadditions,1.3.26,item/youtube,native,"Keep native branding, noise or technical helper"
-actuallyadditions,1.3.26,logo,review,Needs dedicated drawing or model verification
-aether,1.5.10,blur/inebriation_vignette,review,Check renderer and layer alignment
-aether,1.5.10,blur/remedy_vignette,review,Check renderer and layer alignment
-aether,1.5.10,blur/shield_of_repulsion_vignette,review,Check renderer and layer alignment
+actuallyadditions,1.3.26,logo,native,"Project mark, contributor skin or commemorative cape."
+aether,1.5.10,blur/inebriation_vignette,illustrated,
+aether,1.5.10,blur/remedy_vignette,illustrated,
+aether,1.5.10,blur/shield_of_repulsion_vignette,illustrated,
 aether,1.5.10,entity/mobs/aerwhale/aerwhale_classic,illustrated,
 aether,1.5.10,entity/mobs/moa/skins/arctic_moa/arctic_moa,illustrated,
 aether,1.5.10,entity/mobs/moa/skins/arctic_moa/arctic_moa_saddle,illustrated,
@@ -116,7 +116,7 @@ aether,1.5.10,entity/mobs/moa/skins/valkyrie_moa/valkyrie_moa_hat,illustrated,
 aether,1.5.10,entity/mobs/moa/skins/valkyrie_moa/valkyrie_moa_saddle,illustrated,
 aether,1.5.10,entity/mobs/zephyr/zephyr_classic,illustrated,
 aether,1.5.10,entity/projectile/crystals/electric_ball,illustrated,
-aether,1.5.10,font/logomarks,review,Check interface layout and sprite bounds
+aether,1.5.10,font/logomarks,native,"Font glyph sheet. Preserve metrics, code points and layout."
 aether,1.5.10,gui/menu_api/menu_icon_aether,illustrated,
 aether,1.5.10,gui/sprites/boss_bar/slider,illustrated,
 aether,1.5.10,gui/sprites/boss_bar/slider_background,illustrated,
@@ -253,59 +253,59 @@ aether,1.5.10,models/accessory/capes/white_cape_accessory,illustrated,
 aether,1.5.10,models/accessory/capes/yellow_cape_accessory,illustrated,
 aether,1.5.10,models/perks/halo,illustrated,
 aether,1.5.10,models/perks/halo_grayscale,illustrated,
-aether,1.5.10,trims/color_palettes/golden_amber,review,Check mapped mesh UVs
-aether,1.5.10,trims/color_palettes/gravitite,review,Check mapped mesh UVs
-aether,1.5.10,trims/color_palettes/zanite,review,Check mapped mesh UVs
-buildinggadgets2,1.3.9,book/icons/paste_replace,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/anchor1,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/bindinv,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/bindinv_ae,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/copy,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/copy_adjustment,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/cut,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/destruction1,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/destruction2,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/fluidhandling1,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/fluidhandling2,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/fluidhandling3,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/ghost_render,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/ghost_render_exchange,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/horzrow1,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/horzrow2,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/horzrow3,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/horzrow4,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/horzwall1,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/horzwall2,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/horzwall3,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/materiallist,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/mode_grid,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/mode_grid2,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/paste,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/paste_adjustment,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/placeontop1,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/placeontop2,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/raytracefluids,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/rotate1,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/rotate2,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/rotate3,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/stairs1,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/stairs2,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/surface1,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/surface2,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/surface3,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/surface4,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/surface5,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/templatemanager1,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/templatemanager2,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/templatemanager3,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/templatemanager4,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/vertcolumn1,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/vertcolumn2,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/vertcolumn3,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/vertwall1,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/vertwall2,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/vertwall3,review,Check book page and illustration layout
-buildinggadgets2,1.3.9,book/images/vertwall4,review,Check book page and illustration layout
+aether,1.5.10,trims/color_palettes/golden_amber,native,Retain indexed lookup colours for runtime swaps.
+aether,1.5.10,trims/color_palettes/gravitite,native,Retain indexed lookup colours for runtime swaps.
+aether,1.5.10,trims/color_palettes/zanite,native,Retain indexed lookup colours for runtime swaps.
+buildinggadgets2,1.3.9,book/icons/paste_replace,illustrated,
+buildinggadgets2,1.3.9,book/images/anchor1,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/bindinv,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/bindinv_ae,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/copy,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/copy_adjustment,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/cut,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/destruction1,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/destruction2,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/fluidhandling1,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/fluidhandling2,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/fluidhandling3,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/ghost_render,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/ghost_render_exchange,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/horzrow1,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/horzrow2,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/horzrow3,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/horzrow4,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/horzwall1,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/horzwall2,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/horzwall3,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/materiallist,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/mode_grid,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/mode_grid2,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/paste,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/paste_adjustment,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/placeontop1,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/placeontop2,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/raytracefluids,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/rotate1,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/rotate2,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/rotate3,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/stairs1,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/stairs2,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/surface1,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/surface2,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/surface3,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/surface4,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/surface5,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/templatemanager1,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/templatemanager2,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/templatemanager3,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/templatemanager4,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/vertcolumn1,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/vertcolumn2,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/vertcolumn3,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/vertwall1,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/vertwall2,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/vertwall3,native,Guide reference screenshot of an actual interface or build.
+buildinggadgets2,1.3.9,book/images/vertwall4,native,Guide reference screenshot of an actual interface or build.
 buildinggadgets2,1.3.9,gui/setting/affecttiles,illustrated,
 buildinggadgets2,1.3.9,gui/setting/affecttiles_selected,illustrated,
 buildinggadgets2,1.3.9,gui/setting/paste_replace,illustrated,
@@ -327,47 +327,47 @@ exposure,1.9.21,block/photograph_frame_large,illustrated,
 exposure,1.9.21,block/photograph_frame_large_back,illustrated,
 exposure,1.9.21,block/photograph_frame_medium,illustrated,
 exposure,1.9.21,block/photograph_frame_small,illustrated,
-exposure,1.9.21,empty,review,Needs dedicated drawing or model verification
-exposure,1.9.21,exposure/dungeon/skull_on_fire,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/mineshaft/skeleton,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/mineshaft/skeleton_smirk,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/mineshaft/tunnel,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/pack,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/cargo_crates_b,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/cargo_crates_g,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/cargo_crates_r,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/cargo_gold_1_b,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/cargo_gold_1_g,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/cargo_gold_1_r,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/cargo_gold_2_b,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/cargo_gold_2_g,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/cargo_gold_2_r,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_1_b,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_1_g,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_1_r,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_2_b,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_2_g,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_2_r,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_3_b,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_3_g,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_3_r,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_4_b,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_4_g,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_4_r,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/ship_dock_1,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/ship_dock_2,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/ship_dock_3,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/shipwreck/ship_dock_4,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/stronghold/corridor_1,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/stronghold/corridor_2,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/stronghold/corridor_3,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/stronghold/corridor_4,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/village/attack_1,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/village/attack_2,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/village/village_1,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/village/village_2,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/village/village_3,review,Check renderer and layer alignment
-exposure,1.9.21,exposure/village/village_4,review,Check renderer and layer alignment
+exposure,1.9.21,empty,native,Verified fully transparent renderer pass.
+exposure,1.9.21,exposure/dungeon/skull_on_fire,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/mineshaft/skeleton,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/mineshaft/skeleton_smirk,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/mineshaft/tunnel,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/pack,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/cargo_crates_b,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/cargo_crates_g,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/cargo_crates_r,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/cargo_gold_1_b,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/cargo_gold_1_g,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/cargo_gold_1_r,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/cargo_gold_2_b,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/cargo_gold_2_g,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/cargo_gold_2_r,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_1_b,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_1_g,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_1_r,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_2_b,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_2_g,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_2_r,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_3_b,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_3_g,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_3_r,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_4_b,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_4_g,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/chromatic/deck_sunset_4_r,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/ship_dock_1,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/ship_dock_2,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/ship_dock_3,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/shipwreck/ship_dock_4,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/stronghold/corridor_1,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/stronghold/corridor_2,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/stronghold/corridor_3,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/stronghold/corridor_4,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/village/attack_1,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/village/attack_2,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/village/village_1,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/village/village_2,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/village/village_3,native,Embedded in-world photograph used as photographic content.
+exposure,1.9.21,exposure/village/village_4,native,Embedded in-world photograph used as photographic content.
 exposure,1.9.21,gui/album,illustrated,
 exposure,1.9.21,gui/camera_attachments,illustrated,
 exposure,1.9.21,gui/film_frame_inspect,illustrated,
@@ -511,18 +511,18 @@ exposure,1.9.21,item/glass_photograph_frame,illustrated,
 exposure,1.9.21,item/high_sensitivity_black_and_white_film,illustrated,
 exposure,1.9.21,item/high_sensitivity_color_film,illustrated,
 exposure,1.9.21,item/interplanar_projector,illustrated,
-exposure,1.9.21,item/interplanar_projector_active,review,Check aspect and frame timing
+exposure,1.9.21,item/interplanar_projector_active,illustrated,
 exposure,1.9.21,item/photograph,illustrated,
 exposure,1.9.21,item/photograph_frame,illustrated,
 exposure,1.9.21,item/signed_album,illustrated,
 exposure,1.9.21,item/stacked_photographs_three,illustrated,
 exposure,1.9.21,item/stacked_photographs_two,illustrated,
-exposure,1.9.21,photograph/aged_photograph,review,Check renderer and layer alignment
-exposure,1.9.21,photograph/aged_photograph_album,review,Check renderer and layer alignment
-exposure,1.9.21,photograph/aged_photograph_album_overlay,review,Check shader or layer alignment and tint
-exposure,1.9.21,photograph/aged_photograph_overlay,review,Check shader or layer alignment and tint
-exposure,1.9.21,photograph/photograph,review,Check renderer and layer alignment
-exposure,1.9.21,photograph/photograph_album,review,Check renderer and layer alignment
+exposure,1.9.21,photograph/aged_photograph,illustrated,
+exposure,1.9.21,photograph/aged_photograph_album,illustrated,
+exposure,1.9.21,photograph/aged_photograph_album_overlay,illustrated,
+exposure,1.9.21,photograph/aged_photograph_overlay,illustrated,
+exposure,1.9.21,photograph/photograph,illustrated,
+exposure,1.9.21,photograph/photograph_album,illustrated,
 ftblibrary,2101.1.37,faces/alexsmobs/cachalot_whale,illustrated,
 ftblibrary,2101.1.37,faces/alexsmobs/capuchin_monkey,illustrated,
 ftblibrary,2101.1.37,faces/alexsmobs/crocodile,illustrated,
@@ -673,8 +673,8 @@ ftblibrary,2101.1.37,icons/art,illustrated,
 ftblibrary,2101.1.37,icons/back,illustrated,
 ftblibrary,2101.1.37,icons/beacon,illustrated,
 ftblibrary,2101.1.37,icons/bin,illustrated,
-ftblibrary,2101.1.37,icons/blank,review,Check interface layout and sprite bounds
-ftblibrary,2101.1.37,icons/blank_blue,review,Check interface layout and sprite bounds
+ftblibrary,2101.1.37,icons/blank,native,"Solid fill, empty sentinel or renderer utility."
+ftblibrary,2101.1.37,icons/blank_blue,native,"Solid fill, empty sentinel or renderer utility."
 ftblibrary,2101.1.37,icons/blue_grid,illustrated,
 ftblibrary,2101.1.37,icons/bug,illustrated,
 ftblibrary,2101.1.37,icons/camera,illustrated,
@@ -682,7 +682,7 @@ ftblibrary,2101.1.37,icons/cancel,illustrated,
 ftblibrary,2101.1.37,icons/chat,illustrated,
 ftblibrary,2101.1.37,icons/check,illustrated,
 ftblibrary,2101.1.37,icons/collapse,illustrated,
-ftblibrary,2101.1.37,icons/color_blank,review,Check interface layout and sprite bounds
+ftblibrary,2101.1.37,icons/color_blank,native,"Solid fill, empty sentinel or renderer utility."
 ftblibrary,2101.1.37,icons/color_hsb,illustrated,
 ftblibrary,2101.1.37,icons/color_rgb,illustrated,
 ftblibrary,2101.1.37,icons/controller,illustrated,
@@ -801,60 +801,60 @@ ftbquests,2101.1.30,shapes/rsquare/shape,illustrated,
 ftbquests,2101.1.30,shapes/square/background,illustrated,
 ftbquests,2101.1.30,shapes/square/outline,illustrated,
 ftbquests,2101.1.30,shapes/square/shape,illustrated,
-ftbquests,2101.1.30,tasks/input_only,review,Check interface layout and sprite bounds
-gatezero,1.1.0,again,review,Needs dedicated drawing or model verification
+ftbquests,2101.1.30,tasks/input_only,illustrated,
+gatezero,1.1.0,again,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
 gatezero,1.1.0,block/air_mail,illustrated,
 gatezero,1.1.0,block/enamel,illustrated,
 gatezero,1.1.0,block/shipping_forecast,illustrated,
-gatezero,1.1.0,bowl_back,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,bowl_front,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,cirrus,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,city,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,cumulus,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,exit,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,ferry,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,fly,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,frame,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,goldfish,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,goldfish_ticket,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,goose,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,goose_ticket,review,Needs dedicated drawing or model verification
+gatezero,1.1.0,bowl_back,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,bowl_front,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,cirrus,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,city,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,cumulus,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,exit,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,ferry,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,fly,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,frame,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,goldfish,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,goldfish_ticket,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,goose,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,goose_ticket,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
 gatezero,1.1.0,item/backwards_foghorn,illustrated,
 gatezero,1.1.0,item/loose_minute,illustrated,
 gatezero,1.1.0,item/tidal_spool,illustrated,
-gatezero,1.1.0,ivory,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,jelly,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,jelly_ticket,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,lamp_lit,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,lamp_mint,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,lamp_red,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,next,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,night,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,pear,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,pear_ticket,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,record_3,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,record_4,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,result_0,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,result_1,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,result_2,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,result_3,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,result_4,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,result_5,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,sky,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,sol,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,sol_ticket,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,soup,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,stamp_mint,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,stamp_red,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,star,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,steam,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,sun,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,teapot,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,teapot_ticket,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,toast,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,toast_ticket,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,trail,review,Needs dedicated drawing or model verification
-gatezero,1.1.0,undo,review,Needs dedicated drawing or model verification
+gatezero,1.1.0,ivory,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,jelly,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,jelly_ticket,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,lamp_lit,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,lamp_mint,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,lamp_red,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,next,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,night,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,pear,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,pear_ticket,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,record_3,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,record_4,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,result_0,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,result_1,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,result_2,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,result_3,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,result_4,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,result_5,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,sky,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,sol,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,sol_ticket,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,soup,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,stamp_mint,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,stamp_red,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,star,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,steam,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,sun,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,teapot,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,teapot_ticket,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,toast,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,toast_ticket,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,trail,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
+gatezero,1.1.0,undo,native,"Original Scatternauts Gate Zero illustration. Preserve ticket text, button states and flight strips."
 guideme,21.1.19,block/noise,native,"Keep native branding, noise or technical helper"
 guideme,21.1.19,gui/sprites/background,illustrated,
 guideme,21.1.19,gui/sprites/large_slot,illustrated,
@@ -866,8 +866,8 @@ guideme,21.1.19,gui/sprites/window,illustrated,
 guideme,21.1.19,gui/sprites/window_darkmode,illustrated,
 guideme,21.1.19,gui/sprites/window_inner,illustrated,
 guideme,21.1.19,gui/sprites/window_inner_darkmode,illustrated,
-guideme,21.1.19,guide/buttons,review,Check interface layout and sprite bounds
-guideme,21.1.19,guide/diamond,review,Check book page and illustration layout
+guideme,21.1.19,guide/buttons,illustrated,
+guideme,21.1.19,guide/diamond,illustrated,
 guideme,21.1.19,item/guide,illustrated,
 ldlib2,2.2.44,block/machine_coil_cupronickel,illustrated,
 ldlib2,2.2.44,block/machine_coil_cupronickel_bloom,illustrated,
@@ -994,11 +994,11 @@ ldlib2,2.2.44,gui/selected,illustrated,
 ldlib2,2.2.44,gui/slot,illustrated,
 ldlib2,2.2.44,gui/tabs_left,illustrated,
 ldlib2,2.2.44,gui/up,illustrated,
-modonomicon,1.121.0,font/accented,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,font/ascii,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,font/ascii_sga,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,font/asciillager,review,Check interface layout and sprite bounds
-modonomicon,1.121.0,font/nonlatin_european,review,Check interface layout and sprite bounds
+modonomicon,1.121.0,font/accented,native,"Font glyph sheet. Preserve metrics, code points and layout."
+modonomicon,1.121.0,font/ascii,native,"Font glyph sheet. Preserve metrics, code points and layout."
+modonomicon,1.121.0,font/ascii_sga,native,"Font glyph sheet. Preserve metrics, code points and layout."
+modonomicon,1.121.0,font/asciillager,native,"Font glyph sheet. Preserve metrics, code points and layout."
+modonomicon,1.121.0,font/nonlatin_european,native,"Font glyph sheet. Preserve metrics, code points and layout."
 modonomicon,1.121.0,gui/big_test_icon,illustrated,
 modonomicon,1.121.0,gui/book_content,illustrated,
 modonomicon,1.121.0,gui/book_frame,illustrated,
@@ -1025,16 +1025,16 @@ modonomicon,1.121.0,item/modonomicon_blue,illustrated,
 modonomicon,1.121.0,item/modonomicon_green,illustrated,
 modonomicon,1.121.0,item/modonomicon_purple,illustrated,
 modonomicon,1.121.0,item/modonomicon_red,illustrated,
-moonlight,1.21.1-3.7.2,block/soft_fluids/dragon_breath_liquid,review,Check aspect and frame timing
-moonlight,1.21.1-3.7.2,block/soft_fluids/honey_liquid,review,Check aspect and frame timing
-moonlight,1.21.1-3.7.2,block/soft_fluids/magma_flow,review,Check aspect and frame timing
-moonlight,1.21.1-3.7.2,block/soft_fluids/magma_still,review,Check aspect and frame timing
-moonlight,1.21.1-3.7.2,block/soft_fluids/milk_liquid,review,Check aspect and frame timing
-moonlight,1.21.1-3.7.2,block/soft_fluids/potion_flow,review,Check aspect and frame timing
-moonlight,1.21.1-3.7.2,block/soft_fluids/potion_still,review,Check aspect and frame timing
-moonlight,1.21.1-3.7.2,block/soft_fluids/soup_liquid,review,Check aspect and frame timing
-moonlight,1.21.1-3.7.2,block/soft_fluids/xp_flow,review,Check aspect and frame timing
-moonlight,1.21.1-3.7.2,block/soft_fluids/xp_still,review,Check aspect and frame timing
+moonlight,1.21.1-3.7.2,block/soft_fluids/dragon_breath_liquid,illustrated,
+moonlight,1.21.1-3.7.2,block/soft_fluids/honey_liquid,illustrated,
+moonlight,1.21.1-3.7.2,block/soft_fluids/magma_flow,illustrated,
+moonlight,1.21.1-3.7.2,block/soft_fluids/magma_still,illustrated,
+moonlight,1.21.1-3.7.2,block/soft_fluids/milk_liquid,illustrated,
+moonlight,1.21.1-3.7.2,block/soft_fluids/potion_flow,illustrated,
+moonlight,1.21.1-3.7.2,block/soft_fluids/potion_still,illustrated,
+moonlight,1.21.1-3.7.2,block/soft_fluids/soup_liquid,illustrated,
+moonlight,1.21.1-3.7.2,block/soft_fluids/xp_flow,illustrated,
+moonlight,1.21.1-3.7.2,block/soft_fluids/xp_still,illustrated,
 moonlight,1.21.1-3.7.2,block/spawn_box_block,illustrated,
 moonlight,1.21.1-3.7.2,block/spawn_box_block_off,illustrated,
 moonlight,1.21.1-3.7.2,block/spawn_box_block_on,illustrated,
@@ -1085,9 +1085,9 @@ moonlight,1.21.1-3.7.2,item/gui_slots/empty_slot_banner,illustrated,
 moonlight,1.21.1-3.7.2,item/gui_slots/empty_slot_filled_map,illustrated,
 moonlight,1.21.1-3.7.2,item/gui_slots/empty_slot_glass_pane,illustrated,
 moonlight,1.21.1-3.7.2,item/gui_slots/empty_slot_paper,illustrated,
-moonlight,1.21.1-3.7.2,map/decorations/dummy1,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,map/decorations/dummy2,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,map/decorations/generic_structure,review,Check interface layout and sprite bounds
+moonlight,1.21.1-3.7.2,map/decorations/dummy1,native,Verified fully transparent renderer pass.
+moonlight,1.21.1-3.7.2,map/decorations/dummy2,native,Verified fully transparent renderer pass.
+moonlight,1.21.1-3.7.2,map/decorations/generic_structure,illustrated,
 not_enough_glyphs,4.6.2,gui/spell_binder,illustrated,
 not_enough_glyphs,4.6.2,item/spell_binder,illustrated,
 not_enough_glyphs,4.6.2,item/spell_binder_black,illustrated,
@@ -1134,24 +1134,24 @@ rearm,2.6.1,item/netherite_crossbow_pulling_1,illustrated,
 rearm,2.6.1,item/netherite_crossbow_pulling_2,illustrated,
 rearm,2.6.1,item/netherite_crossbow_standby,illustrated,
 rearm,2.6.1,mob_effect/bleeding,illustrated,
-rearm,2.6.1,trims/entity/shield/bolt,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/coast,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/dune,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/eye,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/flow,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/host,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/raiser,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/rib,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/sentry,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/shaper,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/silence,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/snout,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/spire,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/tide,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/vex,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/ward,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/wayfinder,review,Check mapped mesh UVs
-rearm,2.6.1,trims/entity/shield/wild,review,Check mapped mesh UVs
+rearm,2.6.1,trims/entity/shield/bolt,illustrated,
+rearm,2.6.1,trims/entity/shield/coast,illustrated,
+rearm,2.6.1,trims/entity/shield/dune,illustrated,
+rearm,2.6.1,trims/entity/shield/eye,illustrated,
+rearm,2.6.1,trims/entity/shield/flow,illustrated,
+rearm,2.6.1,trims/entity/shield/host,illustrated,
+rearm,2.6.1,trims/entity/shield/raiser,illustrated,
+rearm,2.6.1,trims/entity/shield/rib,illustrated,
+rearm,2.6.1,trims/entity/shield/sentry,illustrated,
+rearm,2.6.1,trims/entity/shield/shaper,illustrated,
+rearm,2.6.1,trims/entity/shield/silence,illustrated,
+rearm,2.6.1,trims/entity/shield/snout,illustrated,
+rearm,2.6.1,trims/entity/shield/spire,illustrated,
+rearm,2.6.1,trims/entity/shield/tide,illustrated,
+rearm,2.6.1,trims/entity/shield/vex,illustrated,
+rearm,2.6.1,trims/entity/shield/ward,illustrated,
+rearm,2.6.1,trims/entity/shield/wayfinder,illustrated,
+rearm,2.6.1,trims/entity/shield/wild,illustrated,
 utilitarian,1.21.1-0.19.2,block/cursed_grrass_side,illustrated,
 utilitarian,1.21.1-0.19.2,block/cursed_grrass_top,illustrated,
 utilitarian,1.21.1-0.19.2,block/lapis_lamp,illustrated,
@@ -1164,7 +1164,7 @@ utilitarian,1.21.1-0.19.2,block/no_raider_block,illustrated,
 utilitarian,1.21.1-0.19.2,block/sound_muffler,illustrated,
 utilitarian,1.21.1-0.19.2,block/well_behaved_dropper_side,illustrated,
 utilitarian,1.21.1-0.19.2,item/fluid_hopper,illustrated,
-utilitarian,1.21.1-0.19.2,item/slime_bucket/active,review,Check aspect and frame timing
+utilitarian,1.21.1-0.19.2,item/slime_bucket/active,illustrated,
 utilitarian,1.21.1-0.19.2,item/slime_bucket/inactive,illustrated,
 utilitarian,1.21.1-0.19.2,item/tiny_charcoal,illustrated,
 utilitarian,1.21.1-0.19.2,item/tiny_coal,illustrated,

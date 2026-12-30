@@ -4,14 +4,14 @@ neovitae,1.1.48,block/altar,illustrated,
 neovitae,1.1.48,block/altar_corner,illustrated,
 neovitae,1.1.48,block/altar_corner_decoration,illustrated,
 neovitae,1.1.48,block/altar_edge,illustrated,
-neovitae,1.1.48,block/altar_glow,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,block/altar_glow,illustrated,
 neovitae,1.1.48,block/altar_inside,illustrated,
 neovitae,1.1.48,block/altar_side,illustrated,
-neovitae,1.1.48,block/animated_spiritus_flowing,review,Check aspect and frame timing
-neovitae,1.1.48,block/animated_spiritus_still,review,Check aspect and frame timing
+neovitae,1.1.48,block/animated_spiritus_flowing,illustrated,
+neovitae,1.1.48,block/animated_spiritus_still,illustrated,
 neovitae,1.1.48,block/athanor,illustrated,
 neovitae,1.1.48,block/athanor_bottom,illustrated,
-neovitae,1.1.48,block/athanor_door_glow,review,Check aspect and frame timing
+neovitae,1.1.48,block/athanor_door_glow,illustrated,
 neovitae,1.1.48,block/athanor_front_invictus,illustrated,
 neovitae,1.1.48,block/athanor_front_invictus_lit,illustrated,
 neovitae,1.1.48,block/athanor_front_nihilum,illustrated,
@@ -22,7 +22,7 @@ neovitae,1.1.48,block/athanor_front_ruina,illustrated,
 neovitae,1.1.48,block/athanor_front_ruina_lit,illustrated,
 neovitae,1.1.48,block/athanor_front_vindicta,illustrated,
 neovitae,1.1.48,block/athanor_front_vindicta_lit,illustrated,
-neovitae,1.1.48,block/athanor_grill_glow,review,Check aspect and frame timing
+neovitae,1.1.48,block/athanor_grill_glow,illustrated,
 neovitae,1.1.48,block/athanor_side_invictus,illustrated,
 neovitae,1.1.48,block/athanor_side_invictus_lit,illustrated,
 neovitae,1.1.48,block/athanor_side_nihilum,illustrated,
@@ -39,9 +39,9 @@ neovitae,1.1.48,block/athanor_top_raw,illustrated,
 neovitae,1.1.48,block/athanor_top_ruina,illustrated,
 neovitae,1.1.48,block/athanor_top_vindicta,illustrated,
 neovitae,1.1.48,block/blankrune,illustrated,
-neovitae,1.1.48,block/blood_lantern,review,Check aspect and frame timing
+neovitae,1.1.48,block/blood_lantern,illustrated,
 neovitae,1.1.48,block/blood_stained_glass,illustrated,
-neovitae,1.1.48,block/blood_stained_glass_pane_top,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,block/blood_stained_glass_pane_top,illustrated,
 neovitae,1.1.48,block/blood_tank,illustrated,
 neovitae,1.1.48,block/bloodstone,illustrated,
 neovitae,1.1.48,block/bloodstone_brick,illustrated,
@@ -50,9 +50,9 @@ neovitae,1.1.48,block/crystal_cluster,illustrated,
 neovitae,1.1.48,block/crystal_cluster_brick,illustrated,
 neovitae,1.1.48,block/crystallarium_maleficum,illustrated,
 neovitae,1.1.48,block/defaultcrystal,illustrated,
-neovitae,1.1.48,block/demon_lantern,review,Check aspect and frame timing
+neovitae,1.1.48,block/demon_lantern,illustrated,
 neovitae,1.1.48,block/deus_ritual_stone,illustrated,
-neovitae,1.1.48,block/dungeon/dungeon_alternator,review,Check aspect and frame timing
+neovitae,1.1.48,block/dungeon/dungeon_alternator,illustrated,
 neovitae,1.1.48,block/dungeon/dungeon_alternator_static,illustrated,
 neovitae,1.1.48,block/dungeon/dungeon_brick1,illustrated,
 neovitae,1.1.48,block/dungeon/dungeon_brick1_c,illustrated,
@@ -136,25 +136,25 @@ neovitae,1.1.48,block/dungeon/dungeon_tilespecial_c,illustrated,
 neovitae,1.1.48,block/dungeon/dungeon_tilespecial_d,illustrated,
 neovitae,1.1.48,block/dungeon/dungeon_tilespecial_st,illustrated,
 neovitae,1.1.48,block/dungeon/dungeon_tilespecial_v,illustrated,
-neovitae,1.1.48,block/dungeon/prismatic_demonite,review,Check aspect and frame timing
-neovitae,1.1.48,block/dungeon/prismatic_demonite_e,review,Check aspect and frame timing
+neovitae,1.1.48,block/dungeon/prismatic_demonite,illustrated,
+neovitae,1.1.48,block/dungeon/prismatic_demonite_e,illustrated,
 neovitae,1.1.48,block/dungeon/spikes,illustrated,
 neovitae,1.1.48,block/earth_ritual_stone,illustrated,
-neovitae,1.1.48,block/essentia_vitae_flowing,review,Check aspect and frame timing
-neovitae,1.1.48,block/essentia_vitae_still,review,Check aspect and frame timing
+neovitae,1.1.48,block/essentia_vitae_flowing,illustrated,
+neovitae,1.1.48,block/essentia_vitae_still,illustrated,
 neovitae,1.1.48,block/fire_ritual_stone,illustrated,
 neovitae,1.1.48,block/hellfireforge,illustrated,
 neovitae,1.1.48,block/hellforged_block,illustrated,
 neovitae,1.1.48,block/hellforged_sanguine_casing,illustrated,
 neovitae,1.1.48,block/incense_altar,illustrated,
 neovitae,1.1.48,block/largebloodstonebrick,illustrated,
-neovitae,1.1.48,block/liquified_experience_flowing,review,Check aspect and frame timing
-neovitae,1.1.48,block/liquified_experience_still,review,Check aspect and frame timing
+neovitae,1.1.48,block/liquified_experience_flowing,illustrated,
+neovitae,1.1.48,block/liquified_experience_still,illustrated,
 neovitae,1.1.48,block/master_ritual_stone,illustrated,
-neovitae,1.1.48,block/modelinputroutingnode,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,block/modelmasterroutingnode,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,block/modeloutputroutingnode,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,block/modelroutingnode,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,block/modelinputroutingnode,illustrated,
+neovitae,1.1.48,block/modelmasterroutingnode,illustrated,
+neovitae,1.1.48,block/modeloutputroutingnode,illustrated,
+neovitae,1.1.48,block/modelroutingnode,illustrated,
 neovitae,1.1.48,block/obsidian_brick_path,illustrated,
 neovitae,1.1.48,block/obsidian_tile_path,illustrated,
 neovitae,1.1.48,block/orb_link_center,illustrated,
@@ -165,7 +165,7 @@ neovitae,1.1.48,block/pillar_mid_accent,illustrated,
 neovitae,1.1.48,block/raw_demonite_block,illustrated,
 neovitae,1.1.48,block/raw_spiritus_crystal,illustrated,
 neovitae,1.1.48,block/ritual_anchor,illustrated,
-neovitae,1.1.48,block/ritual_anchor_glow,review,Check aspect and frame timing
+neovitae,1.1.48,block/ritual_anchor_glow,illustrated,
 neovitae,1.1.48,block/ritual_stone,illustrated,
 neovitae,1.1.48,block/rune_2_acceleration,illustrated,
 neovitae,1.1.48,block/rune_2_acceleration_e,illustrated,
@@ -258,7 +258,7 @@ neovitae,1.1.48,block/sanguine_crafter/swift_sanguine_casing_tr_bl,illustrated,
 neovitae,1.1.48,block/sanguine_crafter_front,illustrated,
 neovitae,1.1.48,block/sanguine_crafter_front_active,illustrated,
 neovitae,1.1.48,block/sanguine_crafter_front_formed,illustrated,
-neovitae,1.1.48,block/sanguine_crafter_front_glow,review,Check aspect and frame timing
+neovitae,1.1.48,block/sanguine_crafter_front_glow,illustrated,
 neovitae,1.1.48,block/sanguine_crafter_front_lit,illustrated,
 neovitae,1.1.48,block/sanguine_crafter_top_formed,illustrated,
 neovitae,1.1.48,block/sanguine_deus_block,illustrated,
@@ -393,7 +393,7 @@ neovitae,1.1.48,gui/sprites/container/ghost_selected,illustrated,
 neovitae,1.1.48,gui/sprites/container/trainer/allow_others,illustrated,
 neovitae,1.1.48,gui/sprites/container/trainer/deny_others,illustrated,
 neovitae,1.1.48,gui/teleposer,illustrated,
-neovitae,1.1.48,hud/bars,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,hud/bars,illustrated,
 neovitae,1.1.48,item/activation_crystal_awakened,illustrated,
 neovitae,1.1.48,item/activation_crystal_creative,illustrated,
 neovitae,1.1.48,item/activation_crystal_divinus,illustrated,
@@ -490,7 +490,7 @@ neovitae,1.1.48,item/copper_fragment,illustrated,
 neovitae,1.1.48,item/copper_gravel,illustrated,
 neovitae,1.1.48,item/corrupted_dust,illustrated,
 neovitae,1.1.48,item/corrupted_tiny_dust,illustrated,
-neovitae,1.1.48,item/curios_empty_sentient_armour_socket,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,item/curios_empty_sentient_armour_socket,illustrated,
 neovitae,1.1.48,item/cycling_catalyst,illustrated,
 neovitae,1.1.48,item/daemonium_animaris_spawn_egg,illustrated,
 neovitae,1.1.48,item/daemonium_corrodis_spawn_egg,illustrated,
@@ -513,8 +513,8 @@ neovitae,1.1.48,item/deus_hydration_cell,illustrated,
 neovitae,1.1.48,item/deus_resonator,illustrated,
 neovitae,1.1.48,item/deus_reverter,illustrated,
 neovitae,1.1.48,item/deus_scribe_tool,illustrated,
-neovitae,1.1.48,item/deus_shard,review,Check aspect and frame timing
-neovitae,1.1.48,item/dungeon_tester,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,item/deus_shard,illustrated,
+neovitae,1.1.48,item/dungeon_tester,illustrated,
 neovitae,1.1.48,item/earth_scribe_tool,illustrated,
 neovitae,1.1.48,item/ectoplasmic_residue,illustrated,
 neovitae,1.1.48,item/enhancedteleposerfocus,illustrated,
@@ -646,14 +646,14 @@ neovitae,1.1.48,item/netherite_scrap_gravel,illustrated,
 neovitae,1.1.48,item/node_router,illustrated,
 neovitae,1.1.48,item/permafrost_core,illustrated,
 neovitae,1.1.48,item/plant_oil,illustrated,
-neovitae,1.1.48,item/potionflask_outline,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,item/potionflask_outline_lingering,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,item/potionflask_outline_throwable,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,item/potionflask_overlay,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,item/potionflask_overlay_lingering,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,item/potionflask_overlay_throwable,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,item/potionflask_underlay,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,item/potionflask_underlay_top,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,item/potionflask_outline,illustrated,
+neovitae,1.1.48,item/potionflask_outline_lingering,illustrated,
+neovitae,1.1.48,item/potionflask_outline_throwable,illustrated,
+neovitae,1.1.48,item/potionflask_overlay,illustrated,
+neovitae,1.1.48,item/potionflask_overlay_lingering,illustrated,
+neovitae,1.1.48,item/potionflask_overlay_throwable,illustrated,
+neovitae,1.1.48,item/potionflask_underlay,illustrated,
+neovitae,1.1.48,item/potionflask_underlay_top,illustrated,
 neovitae,1.1.48,item/primitive_crystalline_resonator,illustrated,
 neovitae,1.1.48,item/primitive_hydration_cell,illustrated,
 neovitae,1.1.48,item/prismatic_spiritus_gem,illustrated,
@@ -831,10 +831,10 @@ neovitae,1.1.48,item/weapon_repair_anointment_3,illustrated,
 neovitae,1.1.48,item/weapon_repair_anointment_l,illustrated,
 neovitae,1.1.48,item/weapon_repair_anointment_xl,illustrated,
 neovitae,1.1.48,item/will_power_anointment,illustrated,
-neovitae,1.1.48,misc/animated_spiritus_overlay,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,misc/essentia_vitae_overlay,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,misc/liquified_experience_overlay,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,misc/stream,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,misc/animated_spiritus_overlay,illustrated,
+neovitae,1.1.48,misc/essentia_vitae_overlay,illustrated,
+neovitae,1.1.48,misc/liquified_experience_overlay,illustrated,
+neovitae,1.1.48,misc/stream,illustrated,
 neovitae,1.1.48,mob_effect/blessed_sacrifice,illustrated,
 neovitae,1.1.48,mob_effect/bloom_cloak,illustrated,
 neovitae,1.1.48,mob_effect/bounce,illustrated,
@@ -923,4 +923,4 @@ neovitae,1.1.48,particle/blood_flame_7,illustrated,
 neovitae,1.1.48,particle/blood_glow,illustrated,
 neovitae,1.1.48,particle/ritual,illustrated,
 neovitae,1.1.48,particle/rune_glow,illustrated,
-neovitae,1.1.48,trims/color_palettes/neovitae_demonite,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,trims/color_palettes/neovitae_demonite,native,Retain indexed lookup colours for runtime swaps.

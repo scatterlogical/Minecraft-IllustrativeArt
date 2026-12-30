@@ -1,24 +1,8 @@
 {
   "namespace": "simulatedcoasters",
   "version": "0.1.6",
-  "native": {},
-  "review": {
-    "ui/bezier_handle": "Check interface layout and sprite bounds",
-    "ui/bezier_handle_drag": "Check interface layout and sprite bounds",
-    "ui/bezier_handle_hover": "Check interface layout and sprite bounds",
-    "ui/endpoint_handle": "Check interface layout and sprite bounds",
-    "ui/endpoint_handle_drag": "Check interface layout and sprite bounds",
-    "ui/endpoint_handle_hover": "Check interface layout and sprite bounds",
-    "ui/handle_arm": "Check interface layout and sprite bounds",
-    "ui/handle_arm_drag": "Check interface layout and sprite bounds",
-    "ui/handle_arm_hover": "Check interface layout and sprite bounds",
-    "ui/lift_handle": "Check interface layout and sprite bounds",
-    "ui/lift_handle_drag": "Check interface layout and sprite bounds",
-    "ui/lift_handle_hover": "Check interface layout and sprite bounds",
-    "ui/tilt_handle": "Check interface layout and sprite bounds",
-    "ui/tilt_handle_drag": "Check interface layout and sprite bounds",
-    "ui/tilt_handle_hover": "Check interface layout and sprite bounds",
-    "block/coaster_track/portal_track_mip": "Needs dedicated drawing or model verification",
-    "block/coaster_track/standard_track_mip": "Needs dedicated drawing or model verification"
-  }
+  "native": {
+    "block/coaster_track/standard_track_mip": "Verified fully transparent renderer pass."
+  },
+  "review": {}
 }

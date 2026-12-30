@@ -1,0 +1,19 @@
+{
+  "block/interdimensional_wireless_transmitter/cutouts/black": {"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["944e6e06d81c60"]},
+  "block/interdimensional_wireless_transmitter/cutouts/blue": {"kind":"alloy","grid":[16,16,1,1],"dye":"q52","poses":["d6d961826c9db9"]},
+  "block/interdimensional_wireless_transmitter/cutouts/brown": {"kind":"alloy","grid":[16,16,1,1],"dye":"c42","poses":["eed7f11cea08c1"]},
+  "block/interdimensional_wireless_transmitter/cutouts/cyan": {"kind":"alloy","grid":[16,16,1,1],"dye":"o42","poses":["75c26d9b052865"]},
+  "block/interdimensional_wireless_transmitter/cutouts/gray": {"kind":"shine","grid":[16,16,1,1],"dye":"g6","poses":["2392952a3de6b9"]},
+  "block/interdimensional_wireless_transmitter/cutouts/green": {"kind":"alloy","grid":[16,16,1,1],"dye":"h32","poses":["8d5f57568172d4"]},
+  "block/interdimensional_wireless_transmitter/cutouts/inactive": {"kind":"alloy","grid":[16,16,1,1],"dye":"g1","poses":["15df946eeea103"]},
+  "block/interdimensional_wireless_transmitter/cutouts/light_blue": {"kind":"shine","grid":[16,16,1,1],"dye":"p72","poses":["73d4bc9dcb8608"]},
+  "block/interdimensional_wireless_transmitter/cutouts/light_gray": {"kind":"shine","grid":[16,16,1,1],"dye":"g8","poses":["24cc02d6424862"]},
+  "block/interdimensional_wireless_transmitter/cutouts/lime": {"kind":"alloy","grid":[16,16,1,1],"dye":"h43","poses":["fd1df6bcd88792"]},
+  "block/interdimensional_wireless_transmitter/cutouts/magenta": {"kind":"alloy","grid":[16,16,1,1],"dye":"v61","poses":["acb7d89a0252a6"]},
+  "block/interdimensional_wireless_transmitter/cutouts/orange": {"kind":"alloy","grid":[16,16,1,1],"dye":"c53","poses":["ae2c98b405ef7e"]},
+  "block/interdimensional_wireless_transmitter/cutouts/pink": {"kind":"alloy","grid":[16,16,1,1],"dye":"x81","poses":["c30c68b385edfd"]},
+  "block/interdimensional_wireless_transmitter/cutouts/purple": {"kind":"alloy","grid":[16,16,1,1],"dye":"u62","poses":["5b31f154c88391"]},
+  "block/interdimensional_wireless_transmitter/cutouts/red": {"kind":"alloy","grid":[16,16,1,1],"dye":"a52","poses":["51c440c280742a"]},
+  "block/interdimensional_wireless_transmitter/cutouts/white": {"kind":"alloy","grid":[16,16,1,1],"dye":"g9","poses":["ed86d493444bfc"]},
+  "block/interdimensional_wireless_transmitter/cutouts/yellow": {"kind":"alloy","grid":[16,16,1,1],"dye":"d63","poses":["ff0ac1c807b742"]}
+}

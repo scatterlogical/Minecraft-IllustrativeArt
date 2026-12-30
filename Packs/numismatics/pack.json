@@ -2,17 +2,5 @@
   "namespace": "numismatics",
   "version": "1.1.0+neoforge-mc1.21.1",
   "native": {},
-  "review": {
-    "item/any_card_outline": "Check aspect and frame timing",
-    "item/coin/outline/animated": "Check shader or layer alignment and tint",
-    "item/authorized_card/outline": "Check shader or layer alignment and tint",
-    "item/card/outline": "Check shader or layer alignment and tint",
-    "item/coin/outline/bevel": "Check shader or layer alignment and tint",
-    "item/coin/outline/cog": "Check shader or layer alignment and tint",
-    "item/coin/outline/crown": "Check shader or layer alignment and tint",
-    "item/coin/outline/sprocket": "Check shader or layer alignment and tint",
-    "item/coin/outline/spur": "Check shader or layer alignment and tint",
-    "item/coin/outline/sun": "Check shader or layer alignment and tint",
-    "item/id_card/outline": "Check shader or layer alignment and tint"
-  }
+  "review": {}
 }

@@ -1,0 +1,4 @@
+{
+  "block/blankstripe": {"kind":"alloy","grid":[16,16,1,1],"dye":"g1","poses":["c736ad61c4e702"]},
+  "block/glow": {"kind":"shine","grid":[16,16,1,1],"dye":"g9","poses":["b2f618752ff333"]}
+}

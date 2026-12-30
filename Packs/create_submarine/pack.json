@@ -6,16 +6,5 @@
     "gui/options/deep_seas": "identity_mark",
     "gui/options/high_seas": "identity_mark"
   },
-  "review": {
-    "block/rockcutting_base": "Check aspect and frame timing",
-    "block/steel_cable/winch_steel_coil_scroll": "Check aspect and frame timing",
-    "block/arresting_hook/arresting_hook_0": "Needs dedicated drawing or model verification",
-    "block/arresting_hook/arresting_hook_1": "Needs dedicated drawing or model verification",
-    "block/ballast/above_connected": "Check connected tile layout and joins",
-    "block/ballast/ballast_all_connected": "Check connected tile layout and joins",
-    "block/ballast/below_connected": "Check connected tile layout and joins",
-    "block/barometer/barometer_details": "Needs dedicated drawing or model verification",
-    "block/sonar/emissive": "Needs dedicated drawing or model verification",
-    "item/pressure_goggles_model": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

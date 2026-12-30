@@ -1,0 +1,5 @@
+{
+  "block/brazier": {"kind":"alloy","grid":[16,16,1,1],"dye":"l31","poses":["bad0016580a79b"]},
+  "block/incense_pouch": {"kind":"cloth","grid":[16,16,1,1],"dye":"c32","poses":["c6d10bce19d117"]},
+  "block/mortar": {"kind":"alloy","grid":[16,16,1,1],"dye":"g2","poses":["f81998b5ab3dd1"]}
+}

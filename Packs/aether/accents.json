@@ -1,0 +1,5 @@
+{
+  "blur/inebriation_vignette": {"kind":"vignette","grid":[256,256,1,1],"dye":"t32","opacity":0.41},
+  "blur/remedy_vignette": {"kind":"vignette","grid":[256,256,1,1],"dye":"j42","opacity":0.4},
+  "blur/shield_of_repulsion_vignette": {"kind":"vignette","grid":[256,256,1,1],"dye":"q72","opacity":0.16}
+}

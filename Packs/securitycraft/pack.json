@@ -2,25 +2,5 @@
   "namespace": "securitycraft",
   "version": "1.10.2.1",
   "native": {},
-  "review": {
-    "block/ani_laser": "Check aspect and frame timing",
-    "block/block_change_detector_top": "Check aspect and frame timing",
-    "block/laser": "Check aspect and frame timing",
-    "block/username_logger_front": "Check aspect and frame timing",
-    "block/username_logger_top": "Check aspect and frame timing",
-    "item/block_mine_overlay": "Check aspect and frame timing",
-    "item/camera_monitor_idle": "Check aspect and frame timing",
-    "item/codebreaker_decoding": "Check aspect and frame timing",
-    "item/remote_access_mine_idle": "Check aspect and frame timing",
-    "item/remote_access_sentry_idle": "Check aspect and frame timing",
-    "item/sonic_security_system_idle": "Check aspect and frame timing",
-    "block/alarm_particle_texture": "Needs dedicated drawing or model verification",
-    "block/electrified_iron_fence_particle": "Needs dedicated drawing or model verification",
-    "block/protecto_active_particle": "Needs dedicated drawing or model verification",
-    "block/protecto_deactivated_particle": "Needs dedicated drawing or model verification",
-    "block/reinforced_fence_gate_particle": "Needs dedicated drawing or model verification",
-    "block/security_camera_particle_texture": "Needs dedicated drawing or model verification",
-    "block/trophy_system_particle": "Needs dedicated drawing or model verification",
-    "item/briefcase_tint": "Check shader or layer alignment and tint"
-  }
+  "review": {}
 }

@@ -1,8 +1,8 @@
 {
   "namespace": "rftoolsstorage",
   "version": "1.21-6.0.5",
-  "native": {},
-  "review": {
-    "block/overlaynone": "Needs dedicated drawing or model verification"
-  }
+  "native": {
+    "block/overlaynone": "Solid fill, empty sentinel or renderer utility."
+  },
+  "review": {}
 }

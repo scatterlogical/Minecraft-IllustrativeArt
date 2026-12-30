@@ -2,7 +2,5 @@
   "namespace": "creategeoresonance",
   "version": "1.21.1-1.2.0",
   "native": {},
-  "review": {
-    "block/seismic_wave_clear": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

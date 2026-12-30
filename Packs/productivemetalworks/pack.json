@@ -2,8 +2,5 @@
   "namespace": "productivemetalworks",
   "version": "1.21.1-1.15.1",
   "native": {},
-  "review": {
-    "block/high_powered_heating_coil_side_on": "Check aspect and frame timing",
-    "block/high_powered_heating_coil_top_on": "Check aspect and frame timing"
-  }
+  "review": {}
 }

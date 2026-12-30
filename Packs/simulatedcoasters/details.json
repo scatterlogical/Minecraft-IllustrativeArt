@@ -1,0 +1,18 @@
+{
+  "block/coaster_track/portal_track_mip": {"kind":"shine","grid":[32,32,1,1],"dye":"s50","poses":["302898169e8437"]},
+  "ui/bezier_handle": {"kind":"alloy","grid":[9,9,1,1],"dye":"d53","poses":["b04e5256f47f0f"]},
+  "ui/bezier_handle_drag": {"kind":"alloy","grid":[9,9,1,1],"dye":"o90","poses":["44266703fc8f6f"]},
+  "ui/bezier_handle_hover": {"kind":"alloy","grid":[9,9,1,1],"dye":"c72","poses":["d0e6789b05554f"]},
+  "ui/endpoint_handle": {"kind":"alloy","grid":[9,9,1,1],"dye":"d53","poses":["df27af888abc8c"]},
+  "ui/endpoint_handle_drag": {"kind":"alloy","grid":[9,9,1,1],"dye":"o81","poses":["514a63d62a66db"]},
+  "ui/endpoint_handle_hover": {"kind":"alloy","grid":[9,9,1,1],"dye":"c81","poses":["eaf215e4c099bb"]},
+  "ui/handle_arm": {"kind":"alloy","grid":[1,1,1,1],"dye":"c43","poses":["caeb5d19f9e7a2"]},
+  "ui/handle_arm_drag": {"kind":"alloy","grid":[1,1,1,1],"dye":"g9","poses":["4807b6ead12f22"]},
+  "ui/handle_arm_hover": {"kind":"alloy","grid":[1,1,1,1],"dye":"c62","poses":["d51f59986bf5e9"]},
+  "ui/lift_handle": {"kind":"alloy","grid":[13,13,1,1],"dye":"d53","poses":["9300285fc8fdc0"]},
+  "ui/lift_handle_drag": {"kind":"alloy","grid":[13,13,1,1],"dye":"o81","poses":["d471fdc3a5e32f"]},
+  "ui/lift_handle_hover": {"kind":"alloy","grid":[13,13,1,1],"dye":"c81","poses":["f12d891dc738c6"]},
+  "ui/tilt_handle": {"kind":"alloy","grid":[15,15,1,1],"dye":"d53","poses":["25e8643d6bd615"]},
+  "ui/tilt_handle_drag": {"kind":"alloy","grid":[15,15,1,1],"dye":"o80","poses":["fbe2d68d48c388"]},
+  "ui/tilt_handle_hover": {"kind":"alloy","grid":[15,15,1,1],"dye":"c71","poses":["648c9106dfdb9d"]}
+}

@@ -2,7 +2,5 @@
   "namespace": "potionsmaster",
   "version": "1.0.1",
   "native": {},
-  "review": {
-    "blue-potion": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

@@ -2,7 +2,5 @@
   "namespace": "naturesaura",
   "version": "41.10",
   "native": {},
-  "review": {
-    "particles/magic_round": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

@@ -2,15 +2,5 @@
   "namespace": "coasterfins",
   "version": "0.2.2",
   "native": {},
-  "review": {
-    "block/bm_inverted_cart": "Needs dedicated drawing or model verification",
-    "block/toutatis_cart": "Needs dedicated drawing or model verification",
-    "block/toutatis_cart_floor": "Needs dedicated drawing or model verification",
-    "block/toutatis_cart_trim": "Needs dedicated drawing or model verification",
-    "block/toutatis_front": "Needs dedicated drawing or model verification",
-    "block/toutatis_front_detail": "Needs dedicated drawing or model verification",
-    "block/toutatis_front_trim": "Needs dedicated drawing or model verification",
-    "item/drink_cup": "Needs dedicated drawing or model verification",
-    "item/drink_liquid": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

@@ -1,0 +1,4 @@
+{
+  "block/coaster_casing_connected": {"kind":"alloy","grid":[128,128,1,1],"dye":"a30","poses":["50d2405e3d35eb"]},
+  "block/coaster_casing_side_connected": {"kind":"alloy","grid":[128,128,1,1],"dye":"a30","poses":["991fd3bdb4059c"]}
+}

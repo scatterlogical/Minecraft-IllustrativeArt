@@ -2,27 +2,5 @@
   "namespace": "extendedae",
   "version": "1.21-2.2.35-neoforge",
   "native": {},
-  "review": {
-    "block/circuit_cutter/saw_on": "Check aspect and frame timing",
-    "block/crystal_assembler/on": "Check aspect and frame timing",
-    "part/active_formation_plane_on": "Check aspect and frame timing",
-    "part/smart_annihilation_plane_on": "Check aspect and frame timing",
-    "block/fishbig/arm": "Needs dedicated drawing or model verification",
-    "block/fishbig/body": "Needs dedicated drawing or model verification",
-    "block/fishbig/button": "Needs dedicated drawing or model verification",
-    "block/fishbig/hair": "Needs dedicated drawing or model verification",
-    "block/fishbig/hair2": "Needs dedicated drawing or model verification",
-    "block/fishbig/head": "Needs dedicated drawing or model verification",
-    "block/fishbig/leg": "Needs dedicated drawing or model verification",
-    "block/fishbig/leg2": "Needs dedicated drawing or model verification",
-    "block/mddyue/arm": "Needs dedicated drawing or model verification",
-    "block/mddyue/body": "Needs dedicated drawing or model verification",
-    "block/mddyue/button": "Needs dedicated drawing or model verification",
-    "block/mddyue/hair": "Needs dedicated drawing or model verification",
-    "block/mddyue/hair2": "Needs dedicated drawing or model verification",
-    "block/mddyue/head": "Needs dedicated drawing or model verification",
-    "block/mddyue/leg": "Needs dedicated drawing or model verification",
-    "block/mddyue/leg2": "Needs dedicated drawing or model verification",
-    "guis/nicons": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

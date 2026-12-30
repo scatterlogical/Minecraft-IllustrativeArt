@@ -1,0 +1,6 @@
+{
+  "block/blockfluidsubstitution": {"kind":"alloy","grid":[16,16,1,1],"dye":"q51","poses":["e59d5c46494227"]},
+  "block/blocksolidsubstitution": {"kind":"alloy","grid":[16,16,1,1],"dye":"c31","poses":["472f9bc5e406c0"]},
+  "block/blocksubstitution": {"kind":"alloy","grid":[16,16,1,1],"dye":"d42","poses":["3f681235b0caee"]},
+  "block/blocktagsubstitution": {"kind":"alloy","grid":[16,16,1,1],"dye":"t41","poses":["e14c4c82437439"]}
+}

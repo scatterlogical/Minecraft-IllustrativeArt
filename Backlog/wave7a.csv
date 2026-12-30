@@ -11,8 +11,8 @@ merrymaking,1.21.1-17,block/cake/holly_full,illustrated,
 merrymaking,1.21.1-17,block/cake/holly_leaves,illustrated,
 merrymaking,1.21.1-17,block/cake/pudding_side,illustrated,
 merrymaking,1.21.1-17,block/cake/pudding_top,illustrated,
-merrymaking,1.21.1-17,block/deco/5x5photo,review,Needs dedicated drawing or model verification
-merrymaking,1.21.1-17,block/deco/8x7photo,review,Needs dedicated drawing or model verification
+merrymaking,1.21.1-17,block/deco/5x5photo,illustrated,
+merrymaking,1.21.1-17,block/deco/8x7photo,illustrated,
 merrymaking,1.21.1-17,block/deco/cobblestone,illustrated,
 merrymaking,1.21.1-17,block/deco/cocoa,illustrated,
 merrymaking,1.21.1-17,block/deco/eggnog,illustrated,
@@ -26,13 +26,13 @@ merrymaking,1.21.1-17,block/deco/metal_ornaments,illustrated,
 merrymaking,1.21.1-17,block/deco/mug,illustrated,
 merrymaking,1.21.1-17,block/deco/ornaments,illustrated,
 merrymaking,1.21.1-17,block/deco/ornaments_white,illustrated,
-merrymaking,1.21.1-17,block/deco/photo5x7,review,Needs dedicated drawing or model verification
+merrymaking,1.21.1-17,block/deco/photo5x7,illustrated,
 merrymaking,1.21.1-17,block/deco/poinsettia_2,illustrated,
 merrymaking,1.21.1-17,block/deco/topper/bow,illustrated,
 merrymaking,1.21.1-17,block/deco/topper/christmas_star,illustrated,
 merrymaking,1.21.1-17,block/deco/torch,illustrated,
-merrymaking,1.21.1-17,block/deco/water,review,Needs dedicated drawing or model verification
-merrymaking,1.21.1-17,block/deco/white,review,Needs dedicated drawing or model verification
+merrymaking,1.21.1-17,block/deco/water,illustrated,
+merrymaking,1.21.1-17,block/deco/white,illustrated,
 merrymaking,1.21.1-17,block/deco/white_concrete,illustrated,
 merrymaking,1.21.1-17,block/dreidel/all,illustrated,
 merrymaking,1.21.1-17,block/dreidel/dreidel_blue,illustrated,
@@ -113,18 +113,18 @@ merrymaking,1.21.1-17,block/lights/diagonal_lights_mini_white,illustrated,
 merrymaking,1.21.1-17,block/lights/green_wire,illustrated,
 merrymaking,1.21.1-17,block/lights/green_wire_cap_flat,illustrated,
 merrymaking,1.21.1-17,block/lights/green_wire_flat,illustrated,
-merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink1_blue,review,Check aspect and frame timing
-merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink1_green,review,Check aspect and frame timing
-merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink1_red,review,Check aspect and frame timing
-merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink1_white,review,Check aspect and frame timing
-merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink1_yellow,review,Check aspect and frame timing
-merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink2_blue,review,Check aspect and frame timing
-merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink2_green,review,Check aspect and frame timing
-merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink2_red,review,Check aspect and frame timing
-merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink2_white,review,Check aspect and frame timing
-merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink2_yellow,review,Check aspect and frame timing
-merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink3_white,review,Check aspect and frame timing
-merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink4_white,review,Check aspect and frame timing
+merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink1_blue,illustrated,
+merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink1_green,illustrated,
+merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink1_red,illustrated,
+merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink1_white,illustrated,
+merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink1_yellow,illustrated,
+merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink2_blue,illustrated,
+merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink2_green,illustrated,
+merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink2_red,illustrated,
+merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink2_white,illustrated,
+merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink2_yellow,illustrated,
+merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink3_white,illustrated,
+merrymaking,1.21.1-17,block/lights/icicle_bulbs_blink4_white,illustrated,
 merrymaking,1.21.1-17,block/lights/icicle_bulbs_blue,illustrated,
 merrymaking,1.21.1-17,block/lights/icicle_bulbs_green,illustrated,
 merrymaking,1.21.1-17,block/lights/icicle_bulbs_red,illustrated,
@@ -145,8 +145,8 @@ merrymaking,1.21.1-17,block/lights/multi_bulbs_flat,illustrated,
 merrymaking,1.21.1-17,block/lights/multi_lights_diagonal_turn,illustrated,
 merrymaking,1.21.1-17,block/lights/multi_lights_diagonal_turn_2,illustrated,
 merrymaking,1.21.1-17,block/lights/multi_mini_flat,illustrated,
-merrymaking,1.21.1-17,block/lights/twinkling_icicle_lights_multi,review,Check aspect and frame timing
-merrymaking,1.21.1-17,block/lights/twinkling_icicle_lights_multi_opposite,review,Check aspect and frame timing
+merrymaking,1.21.1-17,block/lights/twinkling_icicle_lights_multi,illustrated,
+merrymaking,1.21.1-17,block/lights/twinkling_icicle_lights_multi_opposite,illustrated,
 merrymaking,1.21.1-17,block/lights/white_bulbs,illustrated,
 merrymaking,1.21.1-17,block/lights/white_bulbs_flat,illustrated,
 merrymaking,1.21.1-17,block/lights/white_lights_diagonal_turn,illustrated,
@@ -157,7 +157,7 @@ merrymaking,1.21.1-17,block/lights/white_wire,illustrated,
 merrymaking,1.21.1-17,block/lights/white_wire_cap_flat,illustrated,
 merrymaking,1.21.1-17,block/lights/white_wire_flat,illustrated,
 merrymaking,1.21.1-17,block/mkeka/mkeka,illustrated,
-merrymaking,1.21.1-17,block/nullblocktex,review,Needs dedicated drawing or model verification
+merrymaking,1.21.1-17,block/nullblocktex,native,Verified fully transparent renderer pass.
 merrymaking,1.21.1-17,block/pie/pie_bottom,illustrated,
 merrymaking,1.21.1-17,block/pie/pie_side,illustrated,
 merrymaking,1.21.1-17,block/pie/pumpkin_top,illustrated,
@@ -219,10 +219,10 @@ merrymaking,1.21.1-17,item/acacia_wreath_lights_white_door,illustrated,
 merrymaking,1.21.1-17,item/aged_pine_mantel,illustrated,
 merrymaking,1.21.1-17,item/apple,illustrated,
 merrymaking,1.21.1-17,item/apple_cider,illustrated,
-merrymaking,1.21.1-17,item/armor/antlers_armor,review,Needs dedicated drawing or model verification
-merrymaking,1.21.1-17,item/armor/antlers_armor_glowmask,review,Check shader or layer alignment and tint
-merrymaking,1.21.1-17,item/armor/santa_armor,review,Needs dedicated drawing or model verification
-merrymaking,1.21.1-17,item/armor/santa_armor_glowmask,review,Check shader or layer alignment and tint
+merrymaking,1.21.1-17,item/armor/antlers_armor,illustrated,
+merrymaking,1.21.1-17,item/armor/antlers_armor_glowmask,illustrated,
+merrymaking,1.21.1-17,item/armor/santa_armor,illustrated,
+merrymaking,1.21.1-17,item/armor/santa_armor_glowmask,illustrated,
 merrymaking,1.21.1-17,item/bamboo_mantel,illustrated,
 merrymaking,1.21.1-17,item/bamboo_wreath_door,illustrated,
 merrymaking,1.21.1-17,item/bamboo_wreath_lights_multi_door,illustrated,
@@ -303,9 +303,9 @@ merrymaking,1.21.1-17,item/jungle_wreath_door,illustrated,
 merrymaking,1.21.1-17,item/jungle_wreath_lights_multi_door,illustrated,
 merrymaking,1.21.1-17,item/jungle_wreath_lights_white_door,illustrated,
 merrymaking,1.21.1-17,item/latke,illustrated,
-merrymaking,1.21.1-17,item/left_corner_template,review,Check aspect and frame timing
-merrymaking,1.21.1-17,item/left_diag_template,review,Needs dedicated drawing or model verification
-merrymaking,1.21.1-17,item/left_vert_template,review,Check aspect and frame timing
+merrymaking,1.21.1-17,item/left_corner_template,illustrated,
+merrymaking,1.21.1-17,item/left_diag_template,illustrated,
+merrymaking,1.21.1-17,item/left_vert_template,illustrated,
 merrymaking,1.21.1-17,item/mangrove_mantel,illustrated,
 merrymaking,1.21.1-17,item/mangrove_wreath_door,illustrated,
 merrymaking,1.21.1-17,item/mangrove_wreath_lights_multi_door,illustrated,
@@ -317,7 +317,7 @@ merrymaking,1.21.1-17,item/mini_lights_white,illustrated,
 merrymaking,1.21.1-17,item/mint_cocoa,illustrated,
 merrymaking,1.21.1-17,item/mint_leaf,illustrated,
 merrymaking,1.21.1-17,item/mint_seeds,illustrated,
-merrymaking,1.21.1-17,item/mob_in_hat_item,review,Needs dedicated drawing or model verification
+merrymaking,1.21.1-17,item/mob_in_hat_item,illustrated,
 merrymaking,1.21.1-17,item/mug,illustrated,
 merrymaking,1.21.1-17,item/multi_bulbs,illustrated,
 merrymaking,1.21.1-17,item/oak_mantel,illustrated,
@@ -335,9 +335,9 @@ merrymaking,1.21.1-17,item/red_santa_hat,illustrated,
 merrymaking,1.21.1-17,item/red_ugly_christmas_sweater,illustrated,
 merrymaking,1.21.1-17,item/reindeer_ears,illustrated,
 merrymaking,1.21.1-17,item/reindeer_slippers,illustrated,
-merrymaking,1.21.1-17,item/right_corner_template,review,Check aspect and frame timing
-merrymaking,1.21.1-17,item/right_diag_template,review,Needs dedicated drawing or model verification
-merrymaking,1.21.1-17,item/right_vert_template,review,Check aspect and frame timing
+merrymaking,1.21.1-17,item/right_corner_template,illustrated,
+merrymaking,1.21.1-17,item/right_diag_template,illustrated,
+merrymaking,1.21.1-17,item/right_vert_template,illustrated,
 merrymaking,1.21.1-17,item/roof_tiles,illustrated,
 merrymaking,1.21.1-17,item/rugelach,illustrated,
 merrymaking,1.21.1-17,item/santa_slippers,illustrated,

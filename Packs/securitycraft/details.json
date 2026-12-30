@@ -1,0 +1,21 @@
+{
+  "block/alarm_particle_texture": {"kind":"alloy","grid":[16,16,1,1],"dye":"y32","poses":["a0171f4a07801a"]},
+  "block/ani_laser": {"kind":"alloy","grid":[16,16,1,8],"dye":"g9","metadata":{"animation":{"frametime":2}},"poses":["16370e46933f89"]},
+  "block/block_change_detector_top": {"kind":"alloy","grid":[16,16,1,2],"dye":"g4","metadata":{"animation":{"frames":[0,1,{"index":0,"time":9}],"frametime":4}},"poses":["15ab2879ae914f","ca99e73dc76581"],"indexes":[0,1]},
+  "block/electrified_iron_fence_particle": {"kind":"join","grid":[16,16,1,1],"dye":"g7","poses":["b32d3a0d00d6b5"]},
+  "block/laser": {"kind":"alloy","grid":[16,16,1,8],"dye":"g9","metadata":{"animation":{"frametime":3}},"poses":["416b8a2cdd977e"]},
+  "block/protecto_active_particle": {"kind":"shine","grid":[16,16,1,1],"dye":"r31","poses":["0478998433cf11"]},
+  "block/protecto_deactivated_particle": {"kind":"alloy","grid":[16,16,1,1],"dye":"w22","poses":["9795a9925f2819"]},
+  "block/reinforced_fence_gate_particle": {"kind":"join","grid":[16,16,1,1],"dye":"g7","poses":["b32d3a0d00d6b5"]},
+  "block/security_camera_particle_texture": {"kind":"alloy","grid":[16,16,1,1],"dye":"g7","poses":["a5eab4d63a25d9"]},
+  "block/trophy_system_particle": {"kind":"alloy","grid":[16,16,1,1],"dye":"i31","poses":["86bae604d45086"]},
+  "block/username_logger_front": {"kind":"join","grid":[16,16,1,2],"dye":"r30","metadata":{"animation":{"frames":[0,1,{"index":0,"time":9}],"frametime":4}},"poses":["575a66e83724e4","98170c36283b83"],"indexes":[0,1]},
+  "block/username_logger_top": {"kind":"join","grid":[16,16,1,6],"dye":"g3","metadata":{"animation":{"frametime":2}},"poses":["0c413b07e5c235","752e190d065114"],"indexes":[0,0,1,1,1,1]},
+  "item/block_mine_overlay": {"kind":"alloy","grid":[16,16,1,2],"dye":"a22","metadata":{"animation":{"frametime":20}},"poses":["683e164d7ece14"],"indexes":[0,-1]},
+  "item/briefcase_tint": {"kind":"alloy","grid":[32,32,1,1],"dye":"g6","poses":["bfc363ed321eee"]},
+  "item/camera_monitor_idle": {"kind":"alloy","grid":[16,16,1,2],"dye":"p41","metadata":{"animation":{"frametime":20}},"poses":["a08c3e2bc3f79f","a7f41903b759e4"],"indexes":[0,1]},
+  "item/codebreaker_decoding": {"kind":"alloy","grid":[16,16,1,9],"dye":"o41","metadata":{"animation":{"frametime":3}},"poses":["240c1a3c170d7d","c50b2252667fcc","1bbb607d83fb89","b528f054ce803e","42b5e9bef16f45"],"indexes":[0,0,1,1,2,2,3,3,4]},
+  "item/remote_access_mine_idle": {"kind":"alloy","grid":[16,16,1,2],"dye":"p40","metadata":{"animation":{"frametime":20}},"poses":["20f25f12eedf4f","bda3d9f96ae772"],"indexes":[0,1]},
+  "item/remote_access_sentry_idle": {"kind":"alloy","grid":[16,16,1,2],"dye":"o41","metadata":{"animation":{"frametime":20}},"poses":["c3b3cbd469fac5","b8b8b91bdcdc2f"],"indexes":[0,1]},
+  "item/sonic_security_system_idle": {"kind":"alloy","grid":[16,16,1,2],"dye":"g4","metadata":{"animation":{"frametime":20}},"poses":["5d7767ee589bb7","d656e44be495ac"],"indexes":[0,1]}
+}

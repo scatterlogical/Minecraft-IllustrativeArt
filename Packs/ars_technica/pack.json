@@ -2,16 +2,5 @@
   "namespace": "ars_technica",
   "version": "2.7.6",
   "native": {},
-  "review": {
-    "item/glyph_fuse": "Check aspect and frame timing",
-    "item/glyph_obliterate": "Check aspect and frame timing",
-    "item/glyph_pack": "Check aspect and frame timing",
-    "item/glyph_polish": "Check aspect and frame timing",
-    "item/glyph_press": "Check aspect and frame timing",
-    "item/glyph_whirl": "Check aspect and frame timing",
-    "sounds/example_sound": "Needs dedicated drawing or model verification",
-    "item/_glyph_template_augment": "Needs dedicated drawing or model verification",
-    "item/_glyph_template_component": "Needs dedicated drawing or model verification",
-    "item/_glyph_template_form": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

@@ -1,0 +1,5 @@
+{
+  "item/amethyst_link": {"kind":"alloy","grid":[16,16,1,1],"dye":"x60","poses":["ae394b9866c9d5"]},
+  "item/positioner": {"kind":"alloy","grid":[16,16,1,1],"dye":"g4","poses":["eb1662dd8d81f8"]},
+  "item/remote_pilot_controller": {"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["e01602aa2c4748"]}
+}

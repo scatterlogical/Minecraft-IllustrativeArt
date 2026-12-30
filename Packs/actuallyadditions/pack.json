@@ -21,19 +21,8 @@
     "gui/booklet/page_empowerer": "instructional_screenshot",
     "gui/booklet/page_farmer_crops": "instructional_screenshot",
     "gui/booklet/page_farmer_reeds": "instructional_screenshot",
-    "gui/booklet/page_farmer_melons": "instructional_screenshot"
+    "gui/booklet/page_farmer_melons": "instructional_screenshot",
+    "logo": "Project mark, contributor skin or commemorative cape."
   },
-  "review": {
-    "block/bioreactor_top_animation": "Check aspect and frame timing",
-    "block/crusher_rotation_animation": "Check aspect and frame timing",
-    "block/farmer_front_animation": "Check aspect and frame timing",
-    "block/farmer_top_animation": "Check aspect and frame timing",
-    "block/heat_collector_glow_animated": "Check aspect and frame timing",
-    "block/leaf_gen_animated": "Check aspect and frame timing",
-    "block/oil_generator_top_animation": "Check aspect and frame timing",
-    "block/powered_furnace_front_animation": "Check aspect and frame timing",
-    "block/ranged_collector_glow": "Check aspect and frame timing",
-    "block/vertical_digger_top_animation": "Check aspect and frame timing",
-    "logo": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

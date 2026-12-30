@@ -1,0 +1,5 @@
+{
+  "item/replica": {"kind":"alloy","grid":[16,16,1,1],"dye":"q13","poses":["f9caeb608cf124"]},
+  "item/replica_ridge": {"kind":"alloy","grid":[16,16,1,1],"dye":"a43","poses":["7336fbd2f0890b"]},
+  "item/rhongomyniad": {"kind":"alloy","grid":[64,64,1,1],"dye":"q71","poses":["056a7526c05391"]}
+}

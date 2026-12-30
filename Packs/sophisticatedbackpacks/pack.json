@@ -2,7 +2,5 @@
   "namespace": "sophisticatedbackpacks",
   "version": "3.26.17",
   "native": {},
-  "review": {
-    "block/backpack_display_item_anchor": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

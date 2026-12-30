@@ -2,7 +2,5 @@
   "namespace": "aeroworks",
   "version": "1.5.0",
   "native": {},
-  "review": {
-    "block/joystick/brass/indicator_empty": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

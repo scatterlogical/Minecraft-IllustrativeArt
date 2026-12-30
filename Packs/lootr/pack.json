@@ -2,14 +2,5 @@
   "namespace": "lootr",
   "version": "1.21.1-1.11.38.127",
   "native": {},
-  "review": {
-    "chest_trapped": "Check mapped mesh UVs",
-    "chest_trapped_opened": "Check mapped mesh UVs",
-    "old_chest": "Check mapped mesh UVs",
-    "old_chest_opened": "Check mapped mesh UVs",
-    "old_chest_trapped": "Check mapped mesh UVs",
-    "old_chest_trapped_opened": "Check mapped mesh UVs",
-    "old_shulker": "Check mapped mesh UVs",
-    "old_shulker_opened": "Check mapped mesh UVs"
-  }
+  "review": {}
 }

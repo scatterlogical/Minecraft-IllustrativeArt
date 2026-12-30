@@ -1,0 +1,4 @@
+{
+  "block/gold_lantern": {"kind":"shine","grid":[16,16,1,3],"dye":"d53","metadata":{"animation":{"frametime":8}},"poses":["66fa747186a3d7","2a01df101b69c8","982a5899cdb206"],"indexes":[0,1,2]},
+  "block/gold_soul_lantern": {"kind":"shine","grid":[16,16,1,3],"dye":"d52","metadata":{"animation":{"frametime":8}},"poses":["f11cb2a822088b"]}
+}

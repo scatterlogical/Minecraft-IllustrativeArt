@@ -1,0 +1,16 @@
+{
+  "block/cheese/cauldron_states/cream": {"kind":"alloy","grid":[16,16,1,20],"dye":"g9","metadata":{"animation":{"frametime":2,"frames":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1]}},"poses":["b38cc32bbe83be"]},
+  "block/cheese/cauldron_states/curdling": {"kind":"alloy","grid":[16,16,1,20],"dye":"e90","metadata":{"animation":{"frametime":2,"frames":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1]}},"poses":["40ae975134293a"]},
+  "block/cheese/cauldron_states/curds": {"kind":"alloy","grid":[16,16,1,20],"dye":"e81","metadata":{"animation":{"frametime":2,"frames":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1]}},"poses":["5e8724362cef21"]},
+  "block/dessert/pudding/holly_leaves": {"kind":"garden","grid":[16,16,1,1],"dye":"h32","poses":["1dd877ec2c6d1e"]},
+  "block/fruit_leaves": {"kind":"garden","grid":[16,16,1,1],"dye":"i23","poses":["64d0f6dfa7b5b1"]},
+  "block/leaves/oak_leaves": {"kind":"garden","grid":[16,16,1,1],"dye":"i23","poses":["64d0f6dfa7b5b1"]},
+  "block/salt_basin/water_still": {"kind":"liquid","grid":[16,16,1,32],"dye":"q42","metadata":{"animation":{"frametime":2}},"opacity":0.71},
+  "block/salt_basin/water_still_light": {"kind":"shine","grid":[16,16,1,32],"dye":"q61","metadata":{"animation":{"frametime":2}},"poses":["d0a4cef6f54ff4"]},
+  "block/tree/cinnamon/cinnamon_leaves_side": {"kind":"garden","grid":[32,32,1,1],"dye":"h23","poses":["302a00530f3a3a"]},
+  "block/water_still": {"kind":"liquid","grid":[16,16,1,32],"dye":"q42","metadata":{"animation":{"frametime":2}},"opacity":0.71},
+  "block/water_still_light": {"kind":"shine","grid":[16,16,1,32],"dye":"q61","metadata":{"animation":{"frametime":2}},"poses":["d0a4cef6f54ff4"]},
+  "block_entities/churn/stick": {"kind":"alloy","grid":[32,32,1,1],"dye":"c32","poses":["a94dbd5e2b9171"]},
+  "block_entities/stick": {"kind":"alloy","grid":[32,32,1,1],"dye":"c32","poses":["a94dbd5e2b9171"]},
+  "item/plum": {"kind":"alloy","grid":[16,16,1,1],"dye":"t20","poses":["0f4fb862640cbf"]}
+}

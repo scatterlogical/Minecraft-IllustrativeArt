@@ -2,24 +2,5 @@
   "namespace": "rearm",
   "version": "2.6.1",
   "native": {},
-  "review": {
-    "trims/entity/shield/bolt": "Check mapped mesh UVs",
-    "trims/entity/shield/coast": "Check mapped mesh UVs",
-    "trims/entity/shield/dune": "Check mapped mesh UVs",
-    "trims/entity/shield/eye": "Check mapped mesh UVs",
-    "trims/entity/shield/flow": "Check mapped mesh UVs",
-    "trims/entity/shield/host": "Check mapped mesh UVs",
-    "trims/entity/shield/raiser": "Check mapped mesh UVs",
-    "trims/entity/shield/rib": "Check mapped mesh UVs",
-    "trims/entity/shield/sentry": "Check mapped mesh UVs",
-    "trims/entity/shield/shaper": "Check mapped mesh UVs",
-    "trims/entity/shield/silence": "Check mapped mesh UVs",
-    "trims/entity/shield/snout": "Check mapped mesh UVs",
-    "trims/entity/shield/spire": "Check mapped mesh UVs",
-    "trims/entity/shield/tide": "Check mapped mesh UVs",
-    "trims/entity/shield/vex": "Check mapped mesh UVs",
-    "trims/entity/shield/ward": "Check mapped mesh UVs",
-    "trims/entity/shield/wayfinder": "Check mapped mesh UVs",
-    "trims/entity/shield/wild": "Check mapped mesh UVs"
-  }
+  "review": {}
 }

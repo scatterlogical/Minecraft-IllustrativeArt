@@ -1,30 +1,12 @@
 {
   "namespace": "undergarden",
   "version": "0.9.6",
-  "native": {},
-  "review": {
-    "block/glitterkelp": "Check aspect and frame timing",
-    "block/glitterkelp_plant": "Check aspect and frame timing",
-    "block/undergarden_portal": "Needs dedicated drawing or model verification",
-    "fluid/virulent_mix_flow": "Needs dedicated drawing or model verification",
-    "fluid/virulent_mix_still": "Needs dedicated drawing or model verification",
-    "misc/gloomgourd_overlay": "Needs dedicated drawing or model verification",
-    "misc/utheric_infection_overlay": "Needs dedicated drawing or model verification",
-    "trims/color_palettes/cloggrum": "Needs dedicated drawing or model verification",
-    "trims/color_palettes/forgotten": "Needs dedicated drawing or model verification",
-    "trims/color_palettes/froststeel": "Needs dedicated drawing or model verification",
-    "trims/color_palettes/regalium": "Needs dedicated drawing or model verification",
-    "trims/color_palettes/utherium": "Needs dedicated drawing or model verification",
-    "environment/otherside_vortex": "Needs dedicated drawing or model verification",
-    "block/depthrock_bed": "Needs dedicated drawing or model verification",
-    "block/gloom_o_lantern_shard": "Needs dedicated drawing or model verification",
-    "block/sediment_glass_pane_top": "Needs dedicated drawing or model verification",
-    "block/seeping_ink": "Needs dedicated drawing or model verification",
-    "block/shard_torch": "Needs dedicated drawing or model verification",
-    "item/bucket_content/fallback": "Needs dedicated drawing or model verification",
-    "item/bucket_content/gwibling": "Needs dedicated drawing or model verification",
-    "item/empty_slot_battleaxe": "Needs dedicated drawing or model verification",
-    "item/rogdorium_slot": "Needs dedicated drawing or model verification",
-    "item/utherium_slot": "Needs dedicated drawing or model verification"
-  }
+  "native": {
+    "trims/color_palettes/cloggrum": "Retain indexed lookup colours for runtime swaps.",
+    "trims/color_palettes/froststeel": "Retain indexed lookup colours for runtime swaps.",
+    "trims/color_palettes/forgotten": "Retain indexed lookup colours for runtime swaps.",
+    "trims/color_palettes/regalium": "Retain indexed lookup colours for runtime swaps.",
+    "trims/color_palettes/utherium": "Retain indexed lookup colours for runtime swaps."
+  },
+  "review": {}
 }

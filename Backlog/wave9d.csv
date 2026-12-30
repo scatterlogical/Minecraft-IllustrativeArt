@@ -1,7 +1,7 @@
 namespace,version,path,treatment,note
 ftbchunks,2101.1.22,checkered,native,Preserve original identity or technical resource
-ftbchunks,2101.1.22,circle,review,"Check source layout, scaling or renderer use"
-ftbchunks,2101.1.22,circle_border,review,"Check source layout, scaling or renderer use"
+ftbchunks,2101.1.22,circle,native,Exact map brush footprint and boundary.
+ftbchunks,2101.1.22,circle_border,native,Exact map brush footprint and boundary.
 ftbchunks,2101.1.22,circle_mask,native,Preserve original identity or technical resource
 ftbchunks,2101.1.22,compass_e,illustrated,
 ftbchunks,2101.1.22,compass_n,illustrated,
@@ -14,10 +14,10 @@ ftbchunks,2101.1.22,minimap_info,illustrated,
 ftbchunks,2101.1.22,player,illustrated,
 ftbchunks,2101.1.22,rectangle,illustrated,
 ftbchunks,2101.1.22,reduced_color_palette,native,Preserve original identity or technical resource
-ftbchunks,2101.1.22,square_border,review,"Check source layout, scaling or renderer use"
+ftbchunks,2101.1.22,square_border,native,Exact map brush footprint and boundary.
 ftbchunks,2101.1.22,square_mask,native,Preserve original identity or technical resource
 ftbchunks,2101.1.22,topography_palette,native,Preserve original identity or technical resource
-ftbchunks,2101.1.22,waypoint_beam,review,"Check source layout, scaling or renderer use"
+ftbchunks,2101.1.22,waypoint_beam,illustrated,
 ftbchunks,2101.1.22,waypoint_death,illustrated,
 ftbchunks,2101.1.22,waypoint_death_old,illustrated,
 ftbchunks,2101.1.22,waypoint_default,illustrated,

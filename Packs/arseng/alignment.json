@@ -1,0 +1,5 @@
+{
+  "block/me_source_jar": {"kind":"alloy","grid":[32,32,1,1],"dye":"r60","poses":["fbe6b3eec0ab64"]},
+  "part/p2p_tunnel_source": {"kind":"alloy","grid":[16,16,1,1],"dye":"a81","poses":["e0a3e0144cb0d5"]},
+  "part/p2p_tunnel_spell": {"kind":"alloy","grid":[16,16,1,1],"dye":"e81","poses":["4d131711cb5f41"]}
+}

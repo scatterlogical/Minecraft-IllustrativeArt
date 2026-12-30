@@ -2,7 +2,5 @@
   "namespace": "restrictions",
   "version": "1.21-7.0.3",
   "native": {},
-  "review": {
-    "item/textureboots": "Check mesh UV layout"
-  }
+  "review": {}
 }

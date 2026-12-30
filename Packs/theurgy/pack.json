@@ -17,13 +17,9 @@
     "gui/book/256": "reference_dimensions",
     "gui/book/vat_automation_1": "instructional_screenshot",
     "gui/book/vat_automation_2": "instructional_screenshot",
-    "gui/book/furnace_automation": "instructional_screenshot"
+    "gui/book/furnace_automation": "instructional_screenshot",
+    "block/overlay/white": "Solid fill, empty sentinel or renderer utility.",
+    "misc/blank": "Solid fill, empty sentinel or renderer utility."
   },
-  "review": {
-    "block/sal_ammoniac/flow": "Check aspect and frame timing",
-    "block/sal_ammoniac/still": "Check aspect and frame timing",
-    "misc/blank": "Needs dedicated drawing or model verification",
-    "block/overlay/white": "Needs dedicated drawing or model verification",
-    "block/sal_ammoniac/overlay": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

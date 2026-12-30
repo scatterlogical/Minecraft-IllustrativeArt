@@ -2,15 +2,11 @@
   "namespace": "modularrouters",
   "version": "13.2.7",
   "native": {
-    "block/template_frame": "Keep technical helper texture"
+    "patchouli/bulk_filter": "Guide reference screenshot of an actual interface or build.",
+    "patchouli/router_gui": "Guide reference screenshot of an actual interface or build.",
+    "patchouli/augments": "Guide reference screenshot of an actual interface or build.",
+    "patchouli/module_gui": "Guide reference screenshot of an actual interface or build.",
+    "patchouli/modular_router": "Guide reference screenshot of an actual interface or build."
   },
-  "review": {
-    "block/modular_router_front_active": "Check aspect and frame timing",
-    "misc/particleblob": "Needs dedicated drawing or model verification",
-    "patchouli/augments": "Needs dedicated drawing or model verification",
-    "patchouli/bulk_filter": "Needs dedicated drawing or model verification",
-    "patchouli/modular_router": "Needs dedicated drawing or model verification",
-    "patchouli/module_gui": "Needs dedicated drawing or model verification",
-    "patchouli/router_gui": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

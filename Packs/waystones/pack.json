@@ -2,13 +2,5 @@
   "namespace": "waystones",
   "version": "21.1.46",
   "native": {},
-  "review": {
-    "block/mud_bricks_waystone": "Check aspect and frame timing",
-    "block/prismarine_waystone": "Check aspect and frame timing",
-    "block/purpur_waystone": "Check aspect and frame timing",
-    "block/red_nether_bricks_waystone": "Check aspect and frame timing",
-    "block/sharestone_runes": "Check aspect and frame timing",
-    "block/warp_portal": "Check aspect and frame timing",
-    "block/waystone_runes": "Check aspect and frame timing"
-  }
+  "review": {}
 }

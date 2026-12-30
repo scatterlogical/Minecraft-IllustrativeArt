@@ -1,0 +1,18 @@
+{
+  "block/base_textures/base_boiler": {"kind":"alloy","grid":[64,64,1,1],"dye":"g7","poses":["141f781b063e01"]},
+  "block/base_textures/base_boiler_large": {"kind":"alloy","grid":[64,64,1,1],"dye":"g7","poses":["5d7d9242511540"]},
+  "block/base_textures/base_boiler_medium": {"kind":"alloy","grid":[64,64,1,1],"dye":"g7","poses":["d356f8440770bd"]},
+  "block/base_textures/base_boiler_small": {"kind":"alloy","grid":[64,64,1,1],"dye":"g7","poses":["9804320a6f404c"]},
+  "block/base_textures/base_bolt": {"kind":"alloy","grid":[32,32,1,1],"dye":"g6","poses":["adfd03efa67459"]},
+  "block/base_textures/base_catwalk": {"kind":"alloy","grid":[16,16,1,1],"dye":"g6","poses":["6730f2b3810837"]},
+  "block/base_textures/base_catwalk_bottom": {"kind":"alloy","grid":[16,16,1,1],"dye":"g6","poses":["ec5dd65e37f955"]},
+  "block/base_textures/base_catwalk_bottom_connected": {"kind":"alloy","grid":[128,128,1,1],"dye":"g6","poses":["2004102787029a"]},
+  "block/base_textures/base_catwalk_connected": {"kind":"alloy","grid":[128,128,1,1],"dye":"g6","poses":["2fb4a0ee7ef936"]},
+  "block/base_textures/base_catwalk_inner": {"kind":"alloy","grid":[16,16,1,1],"dye":"g6","poses":["7f64f7b70ef0a0"]},
+  "block/base_textures/base_catwalk_inner_connected": {"kind":"alloy","grid":[128,128,1,1],"dye":"g6","poses":["71cc42aee79fec"]},
+  "block/base_textures/base_catwalk_side": {"kind":"alloy","grid":[16,16,1,1],"dye":"g6","poses":["0a94271ee07239"]},
+  "block/base_textures/base_floor": {"kind":"alloy","grid":[16,16,1,1],"dye":"g6","poses":["5cfa2a34e9865c"]},
+  "block/base_textures/base_large_chain": {"kind":"alloy","grid":[16,16,1,1],"dye":"g6","poses":["3791def0663bb1"]},
+  "block/palettes/wood_types/rubber/rubber_leaves": {"kind":"garden","grid":[16,16,1,1],"dye":"k32","poses":["76a05ebfe6cd23"]},
+  "block/palettes/wood_types/rubber/rubber_sapling": {"kind":"join","grid":[16,16,1,1],"dye":"k31","poses":["70cdda4265e850"]}
+}

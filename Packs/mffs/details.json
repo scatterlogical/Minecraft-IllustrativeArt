@@ -1,0 +1,4 @@
+{
+  "block/force_field": {"kind":"alloy","grid":[32,32,1,24],"dye":"g9","metadata":{"animation":{"frametime":1}},"poses":["f5c56e32d9b138"]},
+  "fluid/fortron": {"kind":"liquid","grid":[64,64,1,48],"dye":"p42","metadata":{"animation":{"frametime":1}},"opacity":0.87}
+}

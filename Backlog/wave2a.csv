@@ -1,8 +1,8 @@
 namespace,version,path,treatment,note
 coasterssimulatedextratypes,1.2.0,block/track/bm_steel_center_beam,illustrated,
 coasterssimulatedextratypes,1.2.0,block/track/bm_steel_rail,illustrated,
-coasterssimulatedextratypes,1.2.0,block/track/bobseld_track_s,review,Check mesh UV layout
-coasterssimulatedextratypes,1.2.0,block/track/bobsled_track,review,Check mesh UV layout
+coasterssimulatedextratypes,1.2.0,block/track/bobseld_track_s,illustrated,
+coasterssimulatedextratypes,1.2.0,block/track/bobsled_track,illustrated,
 coasterssimulatedextratypes,1.2.0,block/track/standard_track_dyed,illustrated,
 coasterssimulatedextratypes,1.2.0,block/track/standard_track_dyed - Copy,native,Empty or diagnostic resource
 coasterssimulatedextratypes,1.2.0,block/track/standard_track_dyed_s,illustrated,
@@ -35,12 +35,12 @@ create_abyss,unknown,block/burning_wood_side,illustrated,
 create_abyss,unknown,block/burning_wood_top,illustrated,
 create_abyss,unknown,block/creepvine_seed,illustrated,
 create_abyss,unknown,block/crown_stone,illustrated,
-create_abyss,unknown,block/geothermal/foam_rock,review,Check original sprite metadata and geometry
-create_abyss,unknown,block/geothermal/geothermal_deepslate,review,Check original sprite metadata and geometry
-create_abyss,unknown,block/geothermal/geothermal_vent,review,Check original sprite metadata and geometry
-create_abyss,unknown,block/magma,review,Check original sprite metadata and geometry
-create_abyss,unknown,block/magma_glow,review,Check original sprite metadata and geometry
-create_abyss,unknown,block/volcanic_vent,review,Check original sprite metadata and geometry
+create_abyss,unknown,block/geothermal/foam_rock,illustrated,
+create_abyss,unknown,block/geothermal/geothermal_deepslate,illustrated,
+create_abyss,unknown,block/geothermal/geothermal_vent,illustrated,
+create_abyss,unknown,block/magma,illustrated,
+create_abyss,unknown,block/magma_glow,illustrated,
+create_abyss,unknown,block/volcanic_vent,illustrated,
 create_abyss,unknown,entity/abyssal_cuttlefish,illustrated,
 create_abyss,unknown,entity/abyssal_cuttlefish_glowing,illustrated,
 create_abyss,unknown,entity/amphistium,illustrated,
@@ -63,21 +63,21 @@ create_aquatic_ambitions,2.0.4,item/prismarine_alloy,illustrated,
 create_aquatic_ambitions,2.0.4,item/prismarine_alloy_rod,illustrated,
 create_aquatic_ambitions,2.0.4,item/spiky_shell,illustrated,
 create_aquatic_ambitions,2.0.4,item/suspicious_rock,illustrated,
-create_central_kitchen,2.6.2b,block/chef_hat,review,Check mesh UV layout
-create_central_kitchen,2.6.2b,block/chef_hat_small,review,Check mesh UV layout
-create_central_kitchen,2.6.2b,block/dungeon_blaze_active,review,Check mesh UV layout
-create_central_kitchen,2.6.2b,block/dungeon_blaze_burner_flame_scroll,review,Check mesh UV layout
-create_central_kitchen,2.6.2b,block/dungeon_blaze_burner_flame_super_heated_scroll,review,Check mesh UV layout
-create_central_kitchen,2.6.2b,block/dungeon_blaze_idle,review,Check mesh UV layout
-create_central_kitchen,2.6.2b,block/dungeon_blaze_inert,review,Check mesh UV layout
-create_central_kitchen,2.6.2b,block/dungeon_blaze_super,review,Check mesh UV layout
-create_central_kitchen,2.6.2b,block/dungeon_blaze_super_active,review,Check mesh UV layout
-create_central_kitchen,2.6.2b,block/dungeon_chef_hat,review,Check mesh UV layout
-create_central_kitchen,2.6.2b,block/dungeon_chef_hat_small,review,Check mesh UV layout
-create_central_kitchen,2.6.2b,block/fiery_chef_hat,review,Check mesh UV layout
-create_central_kitchen,2.6.2b,block/fiery_chef_hat_small,review,Check mesh UV layout
-create_central_kitchen,2.6.2b,block/pottery_chef_hat,review,Check mesh UV layout
-create_central_kitchen,2.6.2b,block/pottery_chef_hat_small,review,Check mesh UV layout
+create_central_kitchen,2.6.2b,block/chef_hat,illustrated,
+create_central_kitchen,2.6.2b,block/chef_hat_small,illustrated,
+create_central_kitchen,2.6.2b,block/dungeon_blaze_active,illustrated,
+create_central_kitchen,2.6.2b,block/dungeon_blaze_burner_flame_scroll,illustrated,
+create_central_kitchen,2.6.2b,block/dungeon_blaze_burner_flame_super_heated_scroll,illustrated,
+create_central_kitchen,2.6.2b,block/dungeon_blaze_idle,illustrated,
+create_central_kitchen,2.6.2b,block/dungeon_blaze_inert,illustrated,
+create_central_kitchen,2.6.2b,block/dungeon_blaze_super,illustrated,
+create_central_kitchen,2.6.2b,block/dungeon_blaze_super_active,illustrated,
+create_central_kitchen,2.6.2b,block/dungeon_chef_hat,illustrated,
+create_central_kitchen,2.6.2b,block/dungeon_chef_hat_small,illustrated,
+create_central_kitchen,2.6.2b,block/fiery_chef_hat,illustrated,
+create_central_kitchen,2.6.2b,block/fiery_chef_hat_small,illustrated,
+create_central_kitchen,2.6.2b,block/pottery_chef_hat,illustrated,
+create_central_kitchen,2.6.2b,block/pottery_chef_hat_small,illustrated,
 create_central_kitchen,2.6.2b,particle/super_dungeon_flame,illustrated,
 create_dragons_plus,1.11.9,block/fluid_hatch,illustrated,
 create_dragons_plus,1.11.9,block/fluid_hatch_open,illustrated,
@@ -95,24 +95,24 @@ create_dragons_plus,1.11.9,item/dye_bucket,illustrated,
 create_dragons_plus,1.11.9,item/dye_bucket_overlay,illustrated,
 create_dragons_plus,1.11.9,item/package/rare_blaze,illustrated,
 create_dragons_plus,1.11.9,item/package/rare_marble_gate,illustrated,
-createaddition,1.7.2,block/accumulator/accumulator_old,native,Preserve native behaviour
-createaddition,1.7.2,block/alternator/alternator_old,native,Preserve native behaviour
-createaddition,1.7.2,block/connector/bulb_old_lit,native,Preserve native behaviour
-createaddition,1.7.2,block/electric_motor/brass_electric_motor_old,native,Preserve native behaviour
+createaddition,1.7.2,block/accumulator/accumulator_old,illustrated,
+createaddition,1.7.2,block/alternator/alternator_old,illustrated,
+createaddition,1.7.2,block/connector/bulb_old_lit,illustrated,
+createaddition,1.7.2,block/electric_motor/brass_electric_motor_old,illustrated,
 createaddition,1.7.2,block/electric_pump/block,illustrated,
-createaddition,1.7.2,block/modular_accumulator/block_connected_old,native,Preserve native behaviour
-createaddition,1.7.2,block/modular_accumulator/block_connected_old2,native,Preserve native behaviour
-createaddition,1.7.2,block/modular_accumulator/block_top_connected_old,native,Preserve native behaviour
+createaddition,1.7.2,block/modular_accumulator/block_connected_old,illustrated,
+createaddition,1.7.2,block/modular_accumulator/block_connected_old2,illustrated,
+createaddition,1.7.2,block/modular_accumulator/block_top_connected_old,illustrated,
 createaddition,1.7.2,block/servo_motor/block,illustrated,
-createaddition,1.7.2,block/tesla_coil/tesla_coil_old,native,Preserve native behaviour
+createaddition,1.7.2,block/tesla_coil/tesla_coil_old,illustrated,
 createaddition,1.7.2,entity/liquid_hat,illustrated,
-createaddition,1.7.2,entity/overcharged_hammer_old,native,Preserve native behaviour
+createaddition,1.7.2,entity/overcharged_hammer_old,illustrated,
 createaddition,1.7.2,entity/soda_can,illustrated,
-createaddition,1.7.2,entity/soda_can_old,native,Preserve native behaviour
+createaddition,1.7.2,entity/soda_can_old,illustrated,
 createaddition,1.7.2,item/chocolate_cake,illustrated,
 createaddition,1.7.2,item/connector,illustrated,
 createaddition,1.7.2,item/connector_gold,illustrated,
-createaddition,1.7.2,item/connector_old,native,Preserve native behaviour
+createaddition,1.7.2,item/connector_old,illustrated,
 createaddition,1.7.2,item/honey_cake,illustrated,
 createaddition,1.7.2,item/large_connector,illustrated,
 createaddition,1.7.2,item/small_light_connector,illustrated,

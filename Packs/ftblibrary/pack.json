@@ -3,11 +3,10 @@
   "version": "2101.1.37",
   "native": {
     "item/missing_item": "Keep native branding, noise or technical helper",
-    "gui/rgbcolorwheel": "calibration_reference"
+    "gui/rgbcolorwheel": "calibration_reference",
+    "icons/blank_blue": "Solid fill, empty sentinel or renderer utility.",
+    "icons/blank": "Solid fill, empty sentinel or renderer utility.",
+    "icons/color_blank": "Solid fill, empty sentinel or renderer utility."
   },
-  "review": {
-    "icons/blank": "Check interface layout and sprite bounds",
-    "icons/blank_blue": "Check interface layout and sprite bounds",
-    "icons/color_blank": "Check interface layout and sprite bounds"
-  }
+  "review": {}
 }

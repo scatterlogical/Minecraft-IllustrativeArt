@@ -40,8 +40,8 @@ supplementaries,1.21.1-4.0.2,block/awnings/awning_yellow_side,illustrated,
 supplementaries,1.21.1-4.0.2,block/bamboo_spikes,illustrated,
 supplementaries,1.21.1-4.0.2,block/bamboo_spikes_base,illustrated,
 supplementaries,1.21.1-4.0.2,block/bamboo_spikes_base_tipped,illustrated,
-supplementaries,1.21.1-4.0.2,block/bamboo_spikes_overlay,review,Check shader or layer alignment and tint
-supplementaries,1.21.1-4.0.2,block/bamboo_spikes_overlay_2,review,Check shader or layer alignment and tint
+supplementaries,1.21.1-4.0.2,block/bamboo_spikes_overlay,illustrated,
+supplementaries,1.21.1-4.0.2,block/bamboo_spikes_overlay_2,illustrated,
 supplementaries,1.21.1-4.0.2,block/bamboo_spikes_tipped,illustrated,
 supplementaries,1.21.1-4.0.2,block/barnacles,illustrated,
 supplementaries,1.21.1-4.0.2,block/bellows,illustrated,
@@ -133,29 +133,29 @@ supplementaries,1.21.1-4.0.2,block/cage_side,illustrated,
 supplementaries,1.21.1-4.0.2,block/cage_top,illustrated,
 supplementaries,1.21.1-4.0.2,block/candle_holder,illustrated,
 supplementaries,1.21.1-4.0.2,block/candle_holder_ceiling,illustrated,
-supplementaries,1.21.1-4.0.2,block/candle_holder_ceiling_old,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/candle_holder_old,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,block/candle_holder_ceiling_old,illustrated,
+supplementaries,1.21.1-4.0.2,block/candle_holder_old,illustrated,
 supplementaries,1.21.1-4.0.2,block/cannon,illustrated,
 supplementaries,1.21.1-4.0.2,block/cannon_arrow,illustrated,
 supplementaries,1.21.1-4.0.2,block/cannon_gunpowder,illustrated,
 supplementaries,1.21.1-4.0.2,block/cannon_lit,illustrated,
 supplementaries,1.21.1-4.0.2,block/cannon_particle,illustrated,
-supplementaries,1.21.1-4.0.2,block/cannon_target,review,Check aspect and frame timing
-supplementaries,1.21.1-4.0.2,block/cannon_target_charging,review,Check aspect and frame timing
+supplementaries,1.21.1-4.0.2,block/cannon_target,illustrated,
+supplementaries,1.21.1-4.0.2,block/cannon_target_charging,illustrated,
 supplementaries,1.21.1-4.0.2,block/cannonball,illustrated,
 supplementaries,1.21.1-4.0.2,block/checkerboard,illustrated,
 supplementaries,1.21.1-4.0.2,block/checkerboard2,illustrated,
-supplementaries,1.21.1-4.0.2,block/clock_back,review,Check aspect and frame timing
+supplementaries,1.21.1-4.0.2,block/clock_back,illustrated,
 supplementaries,1.21.1-4.0.2,block/clock_front,illustrated,
-supplementaries,1.21.1-4.0.2,block/clock_hand,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,block/clock_hand,illustrated,
 supplementaries,1.21.1-4.0.2,block/clock_side,illustrated,
 supplementaries,1.21.1-4.0.2,block/clock_side_2,illustrated,
 supplementaries,1.21.1-4.0.2,block/cog_block_off,illustrated,
-supplementaries,1.21.1-4.0.2,block/cog_block_on,review,Check aspect and frame timing
-supplementaries,1.21.1-4.0.2,block/cog_block_on_overlay,review,Check shader or layer alignment and tint
-supplementaries,1.21.1-4.0.2,block/cog_block_semi_on,review,Check aspect and frame timing
+supplementaries,1.21.1-4.0.2,block/cog_block_on,illustrated,
+supplementaries,1.21.1-4.0.2,block/cog_block_on_overlay,illustrated,
+supplementaries,1.21.1-4.0.2,block/cog_block_semi_on,illustrated,
 supplementaries,1.21.1-4.0.2,block/confetti_litter,illustrated,
-supplementaries,1.21.1-4.0.2,block/copper_lantern1,review,Check aspect and frame timing
+supplementaries,1.21.1-4.0.2,block/copper_lantern1,illustrated,
 supplementaries,1.21.1-4.0.2,block/copper_lantern_off1,illustrated,
 supplementaries,1.21.1-4.0.2,block/cracked_bell_bottom,illustrated,
 supplementaries,1.21.1-4.0.2,block/cracked_bell_side,illustrated,
@@ -210,7 +210,7 @@ supplementaries,1.21.1-4.0.2,block/end_lamps/end_stone_lamp_a,illustrated,
 supplementaries,1.21.1-4.0.2,block/end_lamps/end_stone_lamp_b,illustrated,
 supplementaries,1.21.1-4.0.2,block/end_lamps/end_stone_lamp_c,illustrated,
 supplementaries,1.21.1-4.0.2,block/end_lamps/end_stone_lamp_d,illustrated,
-supplementaries,1.21.1-4.0.2,block/end_lamps/end_stone_lamp_e,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,block/end_lamps/end_stone_lamp_e,illustrated,
 supplementaries,1.21.1-4.0.2,block/end_lamps/end_stone_lamp_f,illustrated,
 supplementaries,1.21.1-4.0.2,block/end_lamps/end_stone_lamp_g,illustrated,
 supplementaries,1.21.1-4.0.2,block/end_lamps/end_stone_lamp_h,illustrated,
@@ -233,14 +233,14 @@ supplementaries,1.21.1-4.0.2,block/end_lamps/end_stone_lamp_x,illustrated,
 supplementaries,1.21.1-4.0.2,block/end_lamps/end_stone_lamp_y,illustrated,
 supplementaries,1.21.1-4.0.2,block/end_lamps/end_stone_lamp_z,illustrated,
 supplementaries,1.21.1-4.0.2,block/faucet,illustrated,
-supplementaries,1.21.1-4.0.2,block/faucet_old,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,block/faucet_old,illustrated,
 supplementaries,1.21.1-4.0.2,block/feather_block,illustrated,
 supplementaries,1.21.1-4.0.2,block/fire_pit_bottom,illustrated,
-supplementaries,1.21.1-4.0.2,block/fire_pit_fire,review,Check aspect and frame timing
+supplementaries,1.21.1-4.0.2,block/fire_pit_fire,illustrated,
 supplementaries,1.21.1-4.0.2,block/fire_pit_side,illustrated,
-supplementaries,1.21.1-4.0.2,block/fire_pit_top,review,Check aspect and frame timing
+supplementaries,1.21.1-4.0.2,block/fire_pit_top,illustrated,
 supplementaries,1.21.1-4.0.2,block/fire_pit_top_off,illustrated,
-supplementaries,1.21.1-4.0.2,block/fishies,review,Check aspect and frame timing
+supplementaries,1.21.1-4.0.2,block/fishies,illustrated,
 supplementaries,1.21.1-4.0.2,block/flag_post,illustrated,
 supplementaries,1.21.1-4.0.2,block/flax_block,illustrated,
 supplementaries,1.21.1-4.0.2,block/flax_block_bottom,illustrated,
@@ -269,9 +269,9 @@ supplementaries,1.21.1-4.0.2,block/gold_bars,illustrated,
 supplementaries,1.21.1-4.0.2,block/gold_door_bottom,illustrated,
 supplementaries,1.21.1-4.0.2,block/gold_door_top,illustrated,
 supplementaries,1.21.1-4.0.2,block/gold_gate_bottom,illustrated,
-supplementaries,1.21.1-4.0.2,block/gold_gate_bottom_old,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,block/gold_gate_bottom_old,illustrated,
 supplementaries,1.21.1-4.0.2,block/gold_gate_top,illustrated,
-supplementaries,1.21.1-4.0.2,block/gold_gate_top_old,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,block/gold_gate_top_old,illustrated,
 supplementaries,1.21.1-4.0.2,block/gold_lantern,illustrated,
 supplementaries,1.21.1-4.0.2,block/gold_trapdoor,illustrated,
 supplementaries,1.21.1-4.0.2,block/golden_urn,illustrated,
@@ -296,8 +296,8 @@ supplementaries,1.21.1-4.0.2,block/hourglass_redstone,illustrated,
 supplementaries,1.21.1-4.0.2,block/iron_gate_bottom,illustrated,
 supplementaries,1.21.1-4.0.2,block/iron_gate_top,illustrated,
 supplementaries,1.21.1-4.0.2,block/item_shelf,illustrated,
-supplementaries,1.21.1-4.0.2,block/jar_boat,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/jar_boat_base,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,block/jar_boat,illustrated,
+supplementaries,1.21.1-4.0.2,block/jar_boat_base,illustrated,
 supplementaries,1.21.1-4.0.2,block/jar_bottom,illustrated,
 supplementaries,1.21.1-4.0.2,block/jar_cork,illustrated,
 supplementaries,1.21.1-4.0.2,block/jar_side,illustrated,
@@ -309,46 +309,46 @@ supplementaries,1.21.1-4.0.2,block/laser_bottom,illustrated,
 supplementaries,1.21.1-4.0.2,block/laser_side_off,illustrated,
 supplementaries,1.21.1-4.0.2,block/laser_side_on,illustrated,
 supplementaries,1.21.1-4.0.2,block/laser_top_off,illustrated,
-supplementaries,1.21.1-4.0.2,block/laser_top_on,review,Check aspect and frame timing
+supplementaries,1.21.1-4.0.2,block/laser_top_on,illustrated,
 supplementaries,1.21.1-4.0.2,block/lock_block,illustrated,
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_0,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_1,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_10,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_11,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_12,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_13,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_14,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_15,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_2,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_3,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_4,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_5,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_6,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_7,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_8,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_9,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_fire_0,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_fire_1,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_fire_2,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_fire_3,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_fire_4,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_flowing,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_flowing_0,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_flowing_1,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_flowing_2,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_flowing_3,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_overlay,review,Check shader or layer alignment and tint
-supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_underwater,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,block/lumisene_fire_0,review,Check aspect and frame timing
-supplementaries,1.21.1-4.0.2,block/lumisene_fire_1,review,Check aspect and frame timing
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_0,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_1,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_10,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_11,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_12,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_13,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_14,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_15,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_2,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_3,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_4,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_5,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_6,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_7,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_8,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_9,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_fire_0,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_fire_1,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_fire_2,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_fire_3,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_fire_4,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_flowing,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_flowing_0,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_flowing_1,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_flowing_2,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_flowing_3,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_overlay,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene/lumisene_underwater,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene_fire_0,illustrated,
+supplementaries,1.21.1-4.0.2,block/lumisene_fire_1,illustrated,
 supplementaries,1.21.1-4.0.2,block/lunch_basket_bottom,illustrated,
 supplementaries,1.21.1-4.0.2,block/lunch_basket_cloth,illustrated,
 supplementaries,1.21.1-4.0.2,block/lunch_basket_side,illustrated,
-supplementaries,1.21.1-4.0.2,block/lunch_basket_side_overlay,review,Check shader or layer alignment and tint
+supplementaries,1.21.1-4.0.2,block/lunch_basket_side_overlay,illustrated,
 supplementaries,1.21.1-4.0.2,block/lunch_basket_top,illustrated,
-supplementaries,1.21.1-4.0.2,block/lunch_basket_top_overlay,review,Check shader or layer alignment and tint
-supplementaries,1.21.1-4.0.2,block/lunch_basket_top_overlay_open,review,Check shader or layer alignment and tint
+supplementaries,1.21.1-4.0.2,block/lunch_basket_top_overlay,illustrated,
+supplementaries,1.21.1-4.0.2,block/lunch_basket_top_overlay_open,illustrated,
 supplementaries,1.21.1-4.0.2,block/netherite_door_bottom,illustrated,
 supplementaries,1.21.1-4.0.2,block/netherite_door_top,illustrated,
 supplementaries,1.21.1-4.0.2,block/netherite_trapdoor,illustrated,
@@ -557,12 +557,12 @@ supplementaries,1.21.1-4.0.2,block/salt/salt_lamp_white,illustrated,
 supplementaries,1.21.1-4.0.2,block/salt/salt_lamp_yellow,illustrated,
 supplementaries,1.21.1-4.0.2,block/sconce,illustrated,
 supplementaries,1.21.1-4.0.2,block/sconce_ender,illustrated,
-supplementaries,1.21.1-4.0.2,block/sconce_fire,review,Check aspect and frame timing
-supplementaries,1.21.1-4.0.2,block/sconce_fire_ender,review,Check aspect and frame timing
-supplementaries,1.21.1-4.0.2,block/sconce_fire_glow,review,Check aspect and frame timing
-supplementaries,1.21.1-4.0.2,block/sconce_fire_green,review,Check aspect and frame timing
-supplementaries,1.21.1-4.0.2,block/sconce_fire_nether_brass,review,Check aspect and frame timing
-supplementaries,1.21.1-4.0.2,block/sconce_fire_soul,review,Check aspect and frame timing
+supplementaries,1.21.1-4.0.2,block/sconce_fire,illustrated,
+supplementaries,1.21.1-4.0.2,block/sconce_fire_ender,illustrated,
+supplementaries,1.21.1-4.0.2,block/sconce_fire_glow,illustrated,
+supplementaries,1.21.1-4.0.2,block/sconce_fire_green,illustrated,
+supplementaries,1.21.1-4.0.2,block/sconce_fire_nether_brass,illustrated,
+supplementaries,1.21.1-4.0.2,block/sconce_fire_soul,illustrated,
 supplementaries,1.21.1-4.0.2,block/sconce_glow,illustrated,
 supplementaries,1.21.1-4.0.2,block/sconce_green,illustrated,
 supplementaries,1.21.1-4.0.2,block/sconce_nether_brass,illustrated,
@@ -570,7 +570,7 @@ supplementaries,1.21.1-4.0.2,block/sconce_soul,illustrated,
 supplementaries,1.21.1-4.0.2,block/slidy_block,illustrated,
 supplementaries,1.21.1-4.0.2,block/soap_block,illustrated,
 supplementaries,1.21.1-4.0.2,block/speaker_bottom,illustrated,
-supplementaries,1.21.1-4.0.2,block/speaker_bottom_olde,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,block/speaker_bottom_olde,illustrated,
 supplementaries,1.21.1-4.0.2,block/speaker_front,illustrated,
 supplementaries,1.21.1-4.0.2,block/speaker_side,illustrated,
 supplementaries,1.21.1-4.0.2,block/spring_launcher_arm,illustrated,
@@ -582,9 +582,9 @@ supplementaries,1.21.1-4.0.2,block/statue_base,illustrated,
 supplementaries,1.21.1-4.0.2,block/stick,illustrated,
 supplementaries,1.21.1-4.0.2,block/stick_cross,illustrated,
 supplementaries,1.21.1-4.0.2,block/stone_lamp,illustrated,
-supplementaries,1.21.1-4.0.2,block/stone_lamp_e,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,block/stone_lamp_e,illustrated,
 supplementaries,1.21.1-4.0.2,block/stone_lamp_top,illustrated,
-supplementaries,1.21.1-4.0.2,block/stone_lamp_top_e,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,block/stone_lamp_top_e,illustrated,
 supplementaries,1.21.1-4.0.2,block/stone_tiles,illustrated,
 supplementaries,1.21.1-4.0.2,block/sugar,illustrated,
 supplementaries,1.21.1-4.0.2,block/suspicious_gravel_bricks,illustrated,
@@ -592,7 +592,7 @@ supplementaries,1.21.1-4.0.2,block/timber_brace,illustrated,
 supplementaries,1.21.1-4.0.2,block/timber_brace_f,illustrated,
 supplementaries,1.21.1-4.0.2,block/timber_cross_brace,illustrated,
 supplementaries,1.21.1-4.0.2,block/timber_frame,illustrated,
-supplementaries,1.21.1-4.0.2,block/transparent,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,block/transparent,native,Verified fully transparent renderer pass.
 supplementaries,1.21.1-4.0.2,block/turn_table_bottom,illustrated,
 supplementaries,1.21.1-4.0.2,block/turn_table_side_left,illustrated,
 supplementaries,1.21.1-4.0.2,block/turn_table_side_left_on,illustrated,
@@ -625,7 +625,7 @@ supplementaries,1.21.1-4.0.2,block/way_signs/way_sign_oak,illustrated,
 supplementaries,1.21.1-4.0.2,block/way_signs/way_sign_spruce,illustrated,
 supplementaries,1.21.1-4.0.2,block/way_signs/way_sign_warped,illustrated,
 supplementaries,1.21.1-4.0.2,block/wicker_fence_side,illustrated,
-supplementaries,1.21.1-4.0.2,block/wicker_fence_side_old,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,block/wicker_fence_side_old,illustrated,
 supplementaries,1.21.1-4.0.2,block/wicker_fence_top,illustrated,
 supplementaries,1.21.1-4.0.2,block/wild_flax,illustrated,
 supplementaries,1.21.1-4.0.2,block/wind_vane,illustrated,
@@ -789,9 +789,9 @@ supplementaries,1.21.1-4.0.2,entity/spider_head_eyes,illustrated,
 supplementaries,1.21.1-4.0.2,entity/statue,illustrated,
 supplementaries,1.21.1-4.0.2,entity/vampire,illustrated,
 supplementaries,1.21.1-4.0.2,entity/vampire_bat,illustrated,
-supplementaries,1.21.1-4.0.2,font/antiquable,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,font/antiquable_accented,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,font/antiquable_cyrillic,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,font/antiquable,native,"Font glyph sheet. Preserve metrics, code points and layout."
+supplementaries,1.21.1-4.0.2,font/antiquable_accented,native,"Font glyph sheet. Preserve metrics, code points and layout."
+supplementaries,1.21.1-4.0.2,font/antiquable_cyrillic,native,"Font glyph sheet. Preserve metrics, code points and layout."
 supplementaries,1.21.1-4.0.2,gui/blackboard,illustrated,
 supplementaries,1.21.1-4.0.2,gui/cannon_gui,illustrated,
 supplementaries,1.21.1-4.0.2,gui/cannon_overlay,illustrated,
@@ -853,17 +853,17 @@ supplementaries,1.21.1-4.0.2,gui/sprites/trapped_present/button_selected,illustr
 supplementaries,1.21.1-4.0.2,gui/tattered_book,illustrated,
 supplementaries,1.21.1-4.0.2,gui/trapped_present_gui,illustrated,
 supplementaries,1.21.1-4.0.2,item/altimeter/altimeter,illustrated,
-supplementaries,1.21.1-4.0.2,item/altimeter/minecraft_overworld,review,Check aspect and frame timing
-supplementaries,1.21.1-4.0.2,item/altimeter/minecraft_the_end,review,Check aspect and frame timing
-supplementaries,1.21.1-4.0.2,item/altimeter/minecraft_the_nether,review,Check aspect and frame timing
-supplementaries,1.21.1-4.0.2,item/altimeter/todo_am_nether,review,Check aspect and frame timing
+supplementaries,1.21.1-4.0.2,item/altimeter/minecraft_overworld,illustrated,
+supplementaries,1.21.1-4.0.2,item/altimeter/minecraft_the_end,illustrated,
+supplementaries,1.21.1-4.0.2,item/altimeter/minecraft_the_nether,illustrated,
+supplementaries,1.21.1-4.0.2,item/altimeter/todo_am_nether,illustrated,
 supplementaries,1.21.1-4.0.2,item/antique_ink,illustrated,
 supplementaries,1.21.1-4.0.2,item/antique_map,illustrated,
 supplementaries,1.21.1-4.0.2,item/ash,illustrated,
 supplementaries,1.21.1-4.0.2,item/ash_brick,illustrated,
 supplementaries,1.21.1-4.0.2,item/bamboo_spikes,illustrated,
-supplementaries,1.21.1-4.0.2,item/bamboo_spikes_overlay,review,Check shader or layer alignment and tint
-supplementaries,1.21.1-4.0.2,item/bamboo_spikes_overlay_2,review,Check shader or layer alignment and tint
+supplementaries,1.21.1-4.0.2,item/bamboo_spikes_overlay,illustrated,
+supplementaries,1.21.1-4.0.2,item/bamboo_spikes_overlay_2,illustrated,
 supplementaries,1.21.1-4.0.2,item/bamboo_spikes_tipped,illustrated,
 supplementaries,1.21.1-4.0.2,item/bamboo_spikes_tipped1,illustrated,
 supplementaries,1.21.1-4.0.2,item/bandage,illustrated,
@@ -894,7 +894,7 @@ supplementaries,1.21.1-4.0.2,item/buntings/bunting_white,illustrated,
 supplementaries,1.21.1-4.0.2,item/buntings/bunting_yellow,illustrated,
 supplementaries,1.21.1-4.0.2,item/candle_holders/base,illustrated,
 supplementaries,1.21.1-4.0.2,item/candle_holders/base_m,illustrated,
-supplementaries,1.21.1-4.0.2,item/candle_holders/base_old,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,item/candle_holders/base_old,illustrated,
 supplementaries,1.21.1-4.0.2,item/candle_holders/black,illustrated,
 supplementaries,1.21.1-4.0.2,item/candle_holders/blue,illustrated,
 supplementaries,1.21.1-4.0.2,item/candle_holders/brown,illustrated,
@@ -929,7 +929,7 @@ supplementaries,1.21.1-4.0.2,item/cannon_boat/cannon_boat_mangrove,illustrated,
 supplementaries,1.21.1-4.0.2,item/cannon_boat/cannon_boat_oak,illustrated,
 supplementaries,1.21.1-4.0.2,item/cannon_boat/cannon_boat_spruce,illustrated,
 supplementaries,1.21.1-4.0.2,item/cannon_boat/cannon_raft_bamboo,illustrated,
-supplementaries,1.21.1-4.0.2,item/cannon_boat/mask,review,Check shader or layer alignment and tint
+supplementaries,1.21.1-4.0.2,item/cannon_boat/mask,illustrated,
 supplementaries,1.21.1-4.0.2,item/cannonball,illustrated,
 supplementaries,1.21.1-4.0.2,item/cartographers_quill,illustrated,
 supplementaries,1.21.1-4.0.2,item/confetti_popper,illustrated,
@@ -952,43 +952,43 @@ supplementaries,1.21.1-4.0.2,item/flax,illustrated,
 supplementaries,1.21.1-4.0.2,item/flax_seeds,illustrated,
 supplementaries,1.21.1-4.0.2,item/flower_box,illustrated,
 supplementaries,1.21.1-4.0.2,item/flute,illustrated,
-supplementaries,1.21.1-4.0.2,item/flute_model,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,item/flute_model,illustrated,
 supplementaries,1.21.1-4.0.2,item/globe,illustrated,
 supplementaries,1.21.1-4.0.2,item/globe_sepia,illustrated,
-supplementaries,1.21.1-4.0.2,item/globes/globe_agrona,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_artkek,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_caketaco,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_chu,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_dausora,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_e_y_e_,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_fishsupreme,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_flat,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_leftchaotix,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_little_pianist,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_moon,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_plantkillable,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_sun,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_sylvetichearts,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_the_world,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_thugpug43,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_toffanelly,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_wais,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/globes/globe_zam,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,item/globes/globe_agrona,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_artkek,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_caketaco,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_chu,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_dausora,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_e_y_e_,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_fishsupreme,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_flat,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_leftchaotix,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_little_pianist,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_moon,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_plantkillable,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_sun,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_sylvetichearts,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_the_world,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_thugpug43,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_toffanelly,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_wais,illustrated,
+supplementaries,1.21.1-4.0.2,item/globes/globe_zam,illustrated,
 supplementaries,1.21.1-4.0.2,item/goblet,illustrated,
 supplementaries,1.21.1-4.0.2,item/goblet_silver,illustrated,
 supplementaries,1.21.1-4.0.2,item/gold_door,illustrated,
-supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_altimeter,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_antique_ink,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_banner,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_banner_pattern,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_book,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_chain,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_flag,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_glass_pane,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_map,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_map_atlas,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_paper,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_rope,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_altimeter,illustrated,
+supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_antique_ink,illustrated,
+supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_banner,illustrated,
+supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_banner_pattern,illustrated,
+supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_book,illustrated,
+supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_chain,illustrated,
+supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_flag,illustrated,
+supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_glass_pane,illustrated,
+supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_map,illustrated,
+supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_map_atlas,illustrated,
+supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_paper,illustrated,
+supplementaries,1.21.1-4.0.2,item/gui_slots/empty_slot_rope,illustrated,
 supplementaries,1.21.1-4.0.2,item/hat_stand,illustrated,
 supplementaries,1.21.1-4.0.2,item/hourglass,illustrated,
 supplementaries,1.21.1-4.0.2,item/item_shelf,illustrated,
@@ -1006,11 +1006,11 @@ supplementaries,1.21.1-4.0.2,item/party_hat,illustrated,
 supplementaries,1.21.1-4.0.2,item/party_hat_christmas,illustrated,
 supplementaries,1.21.1-4.0.2,item/pignata,illustrated,
 supplementaries,1.21.1-4.0.2,item/quiver_full,illustrated,
-supplementaries,1.21.1-4.0.2,item/quiver_model,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/quiver_model_overlay,review,Check shader or layer alignment and tint
-supplementaries,1.21.1-4.0.2,item/quiver_model_overlay_dyed,review,Check shader or layer alignment and tint
-supplementaries,1.21.1-4.0.2,item/quiver_overlay,review,Check shader or layer alignment and tint
-supplementaries,1.21.1-4.0.2,item/quiver_overlay_dyed,review,Check shader or layer alignment and tint
+supplementaries,1.21.1-4.0.2,item/quiver_model,illustrated,
+supplementaries,1.21.1-4.0.2,item/quiver_model_overlay,illustrated,
+supplementaries,1.21.1-4.0.2,item/quiver_model_overlay_dyed,illustrated,
+supplementaries,1.21.1-4.0.2,item/quiver_overlay,illustrated,
+supplementaries,1.21.1-4.0.2,item/quiver_overlay_dyed,illustrated,
 supplementaries,1.21.1-4.0.2,item/rope,illustrated,
 supplementaries,1.21.1-4.0.2,item/rope_arrow,illustrated,
 supplementaries,1.21.1-4.0.2,item/salt,illustrated,
@@ -1033,11 +1033,11 @@ supplementaries,1.21.1-4.0.2,item/timber_brace,illustrated,
 supplementaries,1.21.1-4.0.2,item/timber_cross_brace,illustrated,
 supplementaries,1.21.1-4.0.2,item/timber_frame,illustrated,
 supplementaries,1.21.1-4.0.2,item/warding_bell,illustrated,
-supplementaries,1.21.1-4.0.2,item/way_signs/mask,review,Check shader or layer alignment and tint
-supplementaries,1.21.1-4.0.2,item/way_signs/scribbles_template,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,item/way_signs/sign_board_mask,review,Check shader or layer alignment and tint
-supplementaries,1.21.1-4.0.2,item/way_signs/sign_scribbles_mask,review,Check shader or layer alignment and tint
-supplementaries,1.21.1-4.0.2,item/way_signs/template,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,item/way_signs/mask,illustrated,
+supplementaries,1.21.1-4.0.2,item/way_signs/scribbles_template,illustrated,
+supplementaries,1.21.1-4.0.2,item/way_signs/sign_board_mask,illustrated,
+supplementaries,1.21.1-4.0.2,item/way_signs/sign_scribbles_mask,illustrated,
+supplementaries,1.21.1-4.0.2,item/way_signs/template,illustrated,
 supplementaries,1.21.1-4.0.2,item/way_signs/way_sign_acacia,illustrated,
 supplementaries,1.21.1-4.0.2,item/way_signs/way_sign_bamboo,illustrated,
 supplementaries,1.21.1-4.0.2,item/way_signs/way_sign_birch,illustrated,
@@ -1092,8 +1092,8 @@ supplementaries,1.21.1-4.0.2,mob_effect/bleeding,illustrated,
 supplementaries,1.21.1-4.0.2,mob_effect/flammable,illustrated,
 supplementaries,1.21.1-4.0.2,mob_effect/overencumbered,illustrated,
 supplementaries,1.21.1-4.0.2,models/armor/shulker_shell_layer_1,illustrated,
-supplementaries,1.21.1-4.0.2,painting/bombs,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,painting/jar,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,painting/bombs,illustrated,
+supplementaries,1.21.1-4.0.2,painting/jar,illustrated,
 supplementaries,1.21.1-4.0.2,particle/air_burst_0,illustrated,
 supplementaries,1.21.1-4.0.2,particle/air_burst_1,illustrated,
 supplementaries,1.21.1-4.0.2,particle/air_burst_2,illustrated,
@@ -1140,7 +1140,7 @@ supplementaries,1.21.1-4.0.2,particle/confetti_2,illustrated,
 supplementaries,1.21.1-4.0.2,particle/confetti_3,illustrated,
 supplementaries,1.21.1-4.0.2,particle/confetti_gray,illustrated,
 supplementaries,1.21.1-4.0.2,particle/ember_spark,illustrated,
-supplementaries,1.21.1-4.0.2,particle/empty,review,Check particle transparency and timing
+supplementaries,1.21.1-4.0.2,particle/empty,native,Verified fully transparent renderer pass.
 supplementaries,1.21.1-4.0.2,particle/feather_0,illustrated,
 supplementaries,1.21.1-4.0.2,particle/feather_1,illustrated,
 supplementaries,1.21.1-4.0.2,particle/feather_2,illustrated,
@@ -1185,7 +1185,7 @@ supplementaries,1.21.1-4.0.2,particle/wind_stream_1,illustrated,
 supplementaries,1.21.1-4.0.2,particle/wind_stream_2,illustrated,
 supplementaries,1.21.1-4.0.2,particle/wind_stream_3,illustrated,
 supplementaries,1.21.1-4.0.2,particle/wind_swirl,illustrated,
-supplementaries,1.21.1-4.0.2,plus,review,Needs dedicated drawing or model verification
-supplementaries,1.21.1-4.0.2,trims/models/armor/blast,review,Check mapped mesh UVs
-supplementaries,1.21.1-4.0.2,trims/models/armor/blast_leggings,review,Check mapped mesh UVs
-supplementaries,1.21.1-4.0.2,unseen,review,Needs dedicated drawing or model verification
+supplementaries,1.21.1-4.0.2,plus,illustrated,
+supplementaries,1.21.1-4.0.2,trims/models/armor/blast,illustrated,
+supplementaries,1.21.1-4.0.2,trims/models/armor/blast_leggings,illustrated,
+supplementaries,1.21.1-4.0.2,unseen,native,"Solid fill, empty sentinel or renderer utility."

@@ -1,0 +1,13 @@
+{
+  "item/any_card_outline": {"kind":"alloy","grid":[16,16,1,2],"dye":"o11","metadata":{"animation":{"frametime":16,"frames":[0,1]}},"poses":["f3453884d1ab6d","4fd4baea38bdac"],"indexes":[0,1]},
+  "item/authorized_card/outline": {"kind":"alloy","grid":[16,16,1,1],"dye":"o11","poses":["4fd4baea38bdac"]},
+  "item/card/outline": {"kind":"alloy","grid":[16,16,1,1],"dye":"o11","poses":["f3453884d1ab6d"]},
+  "item/coin/outline/animated": {"kind":"alloy","grid":[16,16,1,6],"dye":"o11","metadata":{"animation":{"frametime":8,"frames":[0,1,2,3,4,5,4,3,2,1]}},"poses":["79ae5d637d56b9","e51f664c3f3119","044c878fc27065","7efee0f0635945","e207c8675a56c0","6f0b90a76f0369"],"indexes":[0,1,2,3,4,5]},
+  "item/coin/outline/bevel": {"kind":"alloy","grid":[16,16,1,1],"dye":"o11","poses":["e51f664c3f3119"]},
+  "item/coin/outline/cog": {"kind":"alloy","grid":[16,16,1,1],"dye":"o11","poses":["7efee0f0635945"]},
+  "item/coin/outline/crown": {"kind":"alloy","grid":[16,16,1,1],"dye":"o11","poses":["e207c8675a56c0"]},
+  "item/coin/outline/sprocket": {"kind":"stone","grid":[16,16,1,1],"dye":"o11","poses":["044c878fc27065"]},
+  "item/coin/outline/spur": {"kind":"alloy","grid":[16,16,1,1],"dye":"o11","poses":["79ae5d637d56b9"]},
+  "item/coin/outline/sun": {"kind":"alloy","grid":[16,16,1,1],"dye":"o11","poses":["6f0b90a76f0369"]},
+  "item/id_card/outline": {"kind":"alloy","grid":[16,16,1,1],"dye":"p10","poses":["89fcc6296e5ab7"]}
+}

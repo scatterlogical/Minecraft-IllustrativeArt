@@ -1,0 +1,4 @@
+{
+  "block/dark_ceiling_light": {"kind":"shine","grid":[16,16,1,1],"dye":"c41","poses":["45c70e28227a03"]},
+  "block/light_ceiling_light": {"kind":"shine","grid":[16,16,1,1],"dye":"c60","poses":["d76ffad2accfcc"]}
+}

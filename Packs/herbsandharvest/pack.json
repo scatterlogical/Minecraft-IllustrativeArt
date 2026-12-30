@@ -32,20 +32,5 @@
     "gui/guide/chapters/grapes/grapes": "instructional_screenshot",
     "gui/guide/chapters/cheese/wheel1": "instructional_screenshot"
   },
-  "review": {
-    "block/cheese/cauldron_states/cream": "Check aspect and frame timing",
-    "block/cheese/cauldron_states/curdling": "Check aspect and frame timing",
-    "block/cheese/cauldron_states/curds": "Check aspect and frame timing",
-    "block/salt_basin/water_still": "Check aspect and frame timing",
-    "block/salt_basin/water_still_light": "Check aspect and frame timing",
-    "block/water_still": "Check aspect and frame timing",
-    "block/water_still_light": "Check aspect and frame timing",
-    "block_entities/churn/stick": "Check mapped mesh UVs",
-    "block_entities/stick": "Check mapped mesh UVs",
-    "item/plum": "Check aspect and frame timing",
-    "block/dessert/pudding/holly_leaves": "Needs dedicated drawing or model verification",
-    "block/fruit_leaves": "Needs dedicated drawing or model verification",
-    "block/leaves/oak_leaves": "Needs dedicated drawing or model verification",
-    "block/tree/cinnamon/cinnamon_leaves_side": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }
