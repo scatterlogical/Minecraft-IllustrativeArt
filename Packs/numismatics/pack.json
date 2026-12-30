@@ -1,0 +1,32 @@
+{
+  "namespace": "numismatics",
+  "version": "1.1.0+neoforge-mc1.21.1",
+  "native": {},
+  "review": {
+    "entity/tophat": "Needs dedicated drawing or model verification",
+    "gui/advancements": "Needs dedicated drawing or model verification",
+    "gui/andesite_depositor": "Needs dedicated drawing or model verification",
+    "gui/bank_terminal": "Needs dedicated drawing or model verification",
+    "gui/bank_terminal_sub_account_list": "Needs dedicated drawing or model verification",
+    "gui/bank_terminal_sub_account_list_popup": "Needs dedicated drawing or model verification",
+    "gui/blaze_banker": "Needs dedicated drawing or model verification",
+    "gui/brass_depositor": "Needs dedicated drawing or model verification",
+    "gui/creative_vendor": "Needs dedicated drawing or model verification",
+    "gui/icons": "Needs dedicated drawing or model verification",
+    "gui/salepoint": "Needs dedicated drawing or model verification",
+    "gui/salepoint_config": "Needs dedicated drawing or model verification",
+    "gui/trust_list": "Needs dedicated drawing or model verification",
+    "gui/vendor": "Needs dedicated drawing or model verification",
+    "item/any_card_outline": "Check aspect and frame timing",
+    "item/coin/outline/animated": "Needs dedicated drawing or model verification",
+    "item/authorized_card/outline": "Needs dedicated drawing or model verification",
+    "item/card/outline": "Needs dedicated drawing or model verification",
+    "item/coin/outline/bevel": "Needs dedicated drawing or model verification",
+    "item/coin/outline/cog": "Needs dedicated drawing or model verification",
+    "item/coin/outline/crown": "Needs dedicated drawing or model verification",
+    "item/coin/outline/sprocket": "Needs dedicated drawing or model verification",
+    "item/coin/outline/spur": "Needs dedicated drawing or model verification",
+    "item/coin/outline/sun": "Needs dedicated drawing or model verification",
+    "item/id_card/outline": "Needs dedicated drawing or model verification"
+  }
+}
