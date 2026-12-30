@@ -539,8 +539,10 @@
     "scale": 2,
     "parts": [
       ["book", 0, 0, 256, 181],
-      ["revert:blue", 3, 194, 23, 11],
-      ["reset:blue", 26, 194, 23, 11]
+      ["revert:light", 3, 194, 23, 11],
+      ["revert:blue", 26, 194, 23, 11],
+      ["reset:light", 3, 207, 23, 11],
+      ["reset:blue", 26, 207, 23, 11]
     ]
   },
   "gui/large_window": {

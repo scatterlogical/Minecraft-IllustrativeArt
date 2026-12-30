@@ -110,6 +110,41 @@ def cases():
         add('mysticalagriculture:jei/' + name, (25 + dx, 5, 22, 15), (85 + dx, 0, 24, 17),
             slots=[(0, 4)] + ([(22, 4)] if dx else []))
     add('mysticalautomation:jei/farmer', (26, 23, 22, 15), slots=[(0, 0), (0, 22), (0, 44), (56, 4, 3, 3)])
+    # Pinned ChunkLoaderMenu and TurretMenu supply player slot coordinates including one inset pixel.
+    add('immersiveengineering:gui/chunk_loader', (155, 93, 11, 51), (6, 52, 100, 86),
+        slots=[(123, 93), *inventory(159)])
+    add('immersiveengineering:gui/sprites/turret/tank_background', (7, 8, 64, 76), (156, 14, 11, 50),
+        slots=inventory(108))
+    add('immersiveengineering:gui/machine_interface', (0, 0, 23, 186), (25, 0, 16, 186),
+        (43, 0, 41, 186), (112, 80, 144, 106), clear=[(23, 0, 2, 186), (41, 0, 2, 186)])
+
+    # CTCreateScreenHelper, ShipDockScreen, ContraptionNetworkLinkerScreen and Create's schedule UVs.
+    base = 'createthrusters:gui/'
+    frequencies = [(x, y) for x in (64, 88, 149, 173) for y in (83, 102)]
+    for name in ('aileron_bearing_gui', 'aileron_bearing_gui_backup'):
+        add(base + name, (59, 49, 52, 10), (144, 49, 52, 10), slots=[*frequencies, *inventory(163, 47)])
+    add(base + 'bi_directional_gearshift_gui', *((x, 48, 13, 13) for x in (63, 94, 148, 179)),
+        slots=[*frequencies, *inventory(163, 47)])
+    add(base + 'linker_gui', (238, 238, 18, 18), (85, 242, 91, 2), (0, 240, 13, 13), (16, 240, 13, 13),
+        (231, 102, 21, 18), (231, 120, 21, 19), (231, 139, 21, 18), clear=[(29, 240, 47, 13)])
+    add(base + 'ship_port_gui', (0, 240, 16, 16), (16, 240, 16, 16), (198, 199, 23, 22),
+        *((55, y, 146, 30) for y in (79, 117, 155)))
+    add(base + 'shipping_schedule', (214, 196, 18, 18), (185, 239, 21, 16), (171, 239, 13, 16),
+        *((x, y, 12, 12) for x in (51, 65) for y in (230, 243)), slots=[(21, 196)])
+    for name in ('ship_dock', 'shipping_schedule_2'):
+        add(base + name, (55, 25, 145, 17), (55, 47, 32, 18), (0, 91, 18, 18), (167, 214, 18, 18))
+    add(base + 'sprite_map', (69, 5, 224, 21), (77, 33, 208, 20), (77, 61, 208, 16), (37, 141, 256, 3),
+        (236, 219, 57, 105), (9, 90, 14, 14), (38, 90, 1, 14), (56, 90, 15, 14),
+        *((x, 177, 14, 14) for x in (80, 101, 122)), slots=inventory(234, 15), size=(298, 328))
+    add(base + 'sprites', (56, 18, 39, 10), (112, 91, 65, 11), (114, 17, 9, 9), (28, 58, 9, 56),
+        (13, 127, 52, 5), (156, 50, 11, 11), (171, 51, 9, 10), (185, 56, 9, 5), (200, 54, 11, 5),
+        *((x, y, 17, 6) for x in (8, 26) for y in (2, 9, 16, 23, 30)))
+    add(base + 'vector_bearing', (18, 21, 25, 5), (5, 30, 38, 5), (5, 39, 38, 5), (16, 65, 15, 10),
+        (220, 46, 17, 10), *((224, y, 22 if y < 152 else 28, 5) for y in range(128, 169, 8)),
+        (49, 54, 26, 5), (149, 53, 43, 5), (144, 135, 56, 13),
+        *((x, y, 9, 5) for x, y in [(108, 61), (108, 139), (63, 99), (147, 99)]),
+        slots=[*inventory(169, 47), *((x, y) for x in (89, 119) for y in (53, 133)),
+               *((x, y) for x in (60, 144) for y in (78, 108))])
     return {k: (dimensions[k], controls[k], grids[k], holes[k]) for k in dimensions}
 
 
@@ -140,6 +175,22 @@ def verify(data, key, spec):
     for x, y, width, height in holes:
         if native.getchannel('A').crop((x, y, x + width, y + height)).getextrema()[1] > 32:
             raise ValueError(f'{key} covered transparent window at {(x, y, width, height)}')
+    if key == 'createthrusters:gui/sprites':
+        # The slider separately samples the two handles and the one-pixel-wide fill.
+        for x in (66, 69, 72):
+            if native.getchannel('A').crop((x, 128, x + 1, 131)).getextrema()[0] < 192:
+                raise ValueError(f'{key} empty slider strip at {x}')
+    states = {
+        'createthrusters:gui/linker_gui': [(0, 240), (16, 240)],
+        'createthrusters:gui/ship_port_gui': [(0, 240), (16, 240)],
+        'createthrusters:gui/sprites': [(x, y) for x in (8, 26) for y in (2, 9, 16, 23, 30)],
+        'createthrusters:gui/vector_bearing': [(224, y) for y in range(128, 169, 8)],
+    }
+    if key in states:
+        w, h = (17, 6) if key.endswith('/sprites') else (22, 5) if key.endswith('/vector_bearing') else (13, 13)
+        cells = {native.crop((x, y, x + w, y + h)).tobytes() for x, y in states[key]}
+        if len(cells) != len(states[key]):
+            raise ValueError(f'{key} collapsed control states')
     total = 0
     for grid in grids:
         x, y, columns, rows = grid if len(grid) == 4 else (*grid, 1, 1)

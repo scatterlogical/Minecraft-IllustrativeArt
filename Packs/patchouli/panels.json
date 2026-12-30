@@ -280,8 +280,6 @@
       ["border:off", 21, 40, 20, 20],
       ["border:off", 40, 40, 20, 20],
       ["arrow:off", 64, 26, 10, 12],
-      ["arrow:off", 64, 77, 10, 12],
-      ["arrow:off", 64, 152, 10, 12],
       ["border:off", 79, 21, 21, 21],
       ["reset", 0, 64, 11, 11],
       ["border:off", 13, 73, 21, 21],
@@ -289,7 +287,15 @@
       ["border:off", 22, 104, 21, 21],
       ["border:off", 13, 136, 21, 21],
       ["border:off", 13, 156, 21, 21],
-      ["border:off", 84, 145, 21, 21]
+      ["border:off", 84, 145, 21, 21],
+      ["arrow:off", 38, 79, 9, 9],
+      ["arrow:off", 38, 152, 9, 9],
+      ["arrow:off", 71, 79, 9, 9],
+      ["arrow:off", 71, 152, 9, 9],
+      ["bar:dark", 1, 113, 14, 4],
+      ["bar:dark", 16, 111, 4, 8],
+      ["bar:dark", 46, 111, 4, 8],
+      ["bar:dark", 51, 113, 14, 4]
     ]
   },
   "gui/inventory_button": {

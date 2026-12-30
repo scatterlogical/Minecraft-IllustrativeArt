@@ -36,7 +36,9 @@
     "h": 64,
     "scale": 2,
     "parts": [
-      ["dust+arrow", 2, 0, 62, 64]
+      ["box:steel", 1, 35, 28, 28],
+      ["upRight:dark", 16, 14, 32, 32],
+      ["dust:light", 39, 0, 24, 19]
     ]
   },
   "gui/book/conversion": {

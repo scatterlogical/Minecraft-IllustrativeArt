@@ -35,7 +35,9 @@
       ["down:gold", 389, 12, 9, 14],
       ["clock", 398, 12, 14, 20],
       ["clock:gold", 412, 12, 14, 20],
-      ["padlock", 500, 2, 9, 11]
+      ["padlock", 500, 2, 9, 11],
+      ["strip:dark", 2, 253, 49, 3],
+      ["strip:dark", 60, 253, 48, 3]
     ]
   },
   "gui/book_frame": {

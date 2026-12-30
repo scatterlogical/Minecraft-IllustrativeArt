@@ -258,12 +258,20 @@
     "h": 58,
     "scale": 2,
     "parts": [
-      ["border", 0, 20, 22, 22],
-      ["border", 43, 0, 22, 22],
-      ["border", 26, 33, 22, 22],
-      ["border", 48, 33, 22, 22],
-      ["border", 70, 33, 22, 22],
-      ["arrow", 95, 20, 16, 20]
+      ["bubbles", 0, 0, 20, 15],
+      ["border", 24, 0, 20, 20],
+      ["bar", 10, 15, 14, 2],
+      ["bar", 11, 22, 46, 2],
+      ["bar", 33, 19, 2, 13],
+      ["bar", 10, 23, 2, 10],
+      ["bar", 32, 23, 2, 10],
+      ["bar", 54, 23, 2, 10],
+      ["border", 2, 33, 20, 20],
+      ["border", 24, 33, 20, 20],
+      ["border", 46, 33, 20, 20],
+      ["bar", 0, 54, 68, 2],
+      ["right", 70, 19, 16, 20],
+      ["border", 90, 19, 22, 22]
     ]
   },
   "gui/documentation/doc_detail_chapter_header": {
@@ -361,7 +369,8 @@
     "h": 64,
     "scale": 2,
     "parts": [
-      ["circle", 0, 0, 64, 64]
+      ["circle", 0, 0, 64, 64],
+      ["circle", 28, 28, 8, 8]
     ]
   },
   "gui/documentation/doc_detail_scribes_table": {
@@ -389,7 +398,12 @@
     "h": 46,
     "scale": 2,
     "parts": [
-      ["border", 0, 0, 64, 46]
+      ["border", 0, 0, 26, 46],
+      ["border", 3, 2, 20, 20],
+      ["border", 3, 24, 20, 20],
+      ["fire:off", 5, 26, 16, 16],
+      ["right", 29, 14, 11, 18],
+      ["border", 42, 11, 22, 22]
     ]
   },
   "gui/documentation/doc_detail_underline": {
@@ -413,7 +427,18 @@
     "h": 162,
     "scale": 2,
     "parts": [
-      ["border:gold", 0, 0, 124, 162]
+      ["border:gold", 0, 0, 124, 162],
+      ["tab:umber", 23, 4, 78, 15],
+      ["textARSNOUVEAU:gold", 26, 7, 72, 8],
+      ["!atom:gold", 1, 1, 19, 19],
+      ["!eye:teal", 104, 1, 19, 19],
+      ["!sun:gold", 1, 141, 19, 19],
+      ["!reset:violet", 104, 141, 19, 19],
+      ["!fire:gold", 1, 71, 18, 16],
+      ["!eye:teal", 105, 71, 18, 16],
+      ["!hand:gold", 54, 143, 16, 18],
+      ["strip:gold", 23, 148, 28, 5],
+      ["strip:gold", 73, 148, 28, 5]
     ]
   },
   "gui/documentation/doc_frame_threads": {
