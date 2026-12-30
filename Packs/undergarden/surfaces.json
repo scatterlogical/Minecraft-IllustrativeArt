@@ -8,5 +8,13 @@
   "entity/signs/hanging/smogstem": "wood 745574",
   "entity/signs/hanging/wigglewood": "wood a688a7",
   "entity/signs/smogstem": "wood 745574",
-  "entity/signs/wigglewood": "wood a688a7"
+  "entity/signs/wigglewood": "wood a688a7",
+  "entity/boat/ancient_root": "skiff 786665",
+  "entity/boat/grongle": "skiff 926b47",
+  "entity/boat/smogstem": "skiff 745574",
+  "entity/boat/wigglewood": "skiff a688a7",
+  "entity/chest_boat/ancient_root": "cargo 786665",
+  "entity/chest_boat/grongle": "cargo 926b47",
+  "entity/chest_boat/smogstem": "cargo 745574",
+  "entity/chest_boat/wigglewood": "cargo a688a7"
 }

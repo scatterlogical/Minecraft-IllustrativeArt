@@ -12,5 +12,10 @@
     "entity/chest/ghost_chest",
     "entity/chest/ghost_chest_left",
     "entity/chest/ghost_chest_right"
+  ],
+  [
+    "entity/misc/elytra_beta",
+    "entity/misc/elytra_fire",
+    "entity/misc/elytra_ice"
   ]
 ]

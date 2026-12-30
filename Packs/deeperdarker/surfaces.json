@@ -2,5 +2,10 @@
   "models/armor/resonarium_layer_1": "coil 44738d 86ffff",
   "models/armor/resonarium_layer_2": "coil 44738d 86ffff",
   "models/armor/warden_layer_1": "coil 183641 22dcc9",
-  "models/armor/warden_layer_2": "coil 183641 22dcc9"
+  "models/armor/warden_layer_2": "coil 183641 22dcc9",
+  "entity/boat/bloom": "skiff 945483",
+  "entity/boat/echo": "skiff 345775",
+  "entity/chest_boat/bloom": "cargo 945483",
+  "entity/chest_boat/echo": "cargo 345775",
+  "entity/soul_elytra": "glider 2ae5d6"
 }

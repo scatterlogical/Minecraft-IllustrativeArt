@@ -44,5 +44,15 @@
     "entity/signs/hanging/wigglewood",
     "entity/signs/smogstem",
     "entity/signs/wigglewood"
+  ],
+  [
+    "entity/boat/ancient_root",
+    "entity/boat/grongle",
+    "entity/boat/smogstem",
+    "entity/boat/wigglewood",
+    "entity/chest_boat/ancient_root",
+    "entity/chest_boat/grongle",
+    "entity/chest_boat/smogstem",
+    "entity/chest_boat/wigglewood"
   ]
 ]

@@ -866,3 +866,35 @@ aquaculture,entity/fish/tuna,wave8b,large
 aquaculture,entity/turtle/arrau_turtle,wave8b,turtle
 aquaculture,entity/turtle/box_turtle,wave8b,turtle
 aquaculture,entity/turtle/starshell_turtle,wave8b,turtle
+twilightforest,entity/boat/canopy,wave5f,skiff 87633a
+twilightforest,entity/boat/dark,wave5f,skiff 674142
+twilightforest,entity/boat/mangrove,wave5f,skiff 9b594a
+twilightforest,entity/boat/mining,wave5f,skiff afa897
+twilightforest,entity/boat/sorting,wave5f,skiff bb8868
+twilightforest,entity/boat/time,wave5f,skiff 88745c
+twilightforest,entity/boat/transformation,wave5f,skiff 87b6bd
+twilightforest,entity/boat/twilight_oak,wave5f,skiff ae7748
+twilightforest,entity/chest_boat/canopy,wave5f,open 87633a
+twilightforest,entity/chest_boat/dark,wave5f,open 674142
+twilightforest,entity/chest_boat/mangrove,wave5f,open 9b594a
+twilightforest,entity/chest_boat/mining,wave5f,open afa897
+twilightforest,entity/chest_boat/sorting,wave5f,open bb8868
+twilightforest,entity/chest_boat/time,wave5f,open 88745c
+twilightforest,entity/chest_boat/transformation,wave5f,open 87b6bd
+twilightforest,entity/chest_boat/twilight_oak,wave5f,open ae7748
+iceandfire,entity/misc/elytra_beta,wave4f,glider 9554b5
+iceandfire,entity/misc/elytra_fire,wave4f,glider ee502e
+iceandfire,entity/misc/elytra_ice,wave4f,glider 75d5fc
+deeperdarker,entity/boat/bloom,wave4i,skiff 945483
+deeperdarker,entity/boat/echo,wave4i,skiff 345775
+deeperdarker,entity/chest_boat/bloom,wave4i,cargo 945483
+deeperdarker,entity/chest_boat/echo,wave4i,cargo 345775
+deeperdarker,entity/soul_elytra,wave4i,glider 2ae5d6
+undergarden,entity/boat/ancient_root,wave4i,skiff 786665
+undergarden,entity/boat/grongle,wave4i,skiff 926b47
+undergarden,entity/boat/smogstem,wave4i,skiff 745574
+undergarden,entity/boat/wigglewood,wave4i,skiff a688a7
+undergarden,entity/chest_boat/ancient_root,wave4i,cargo 786665
+undergarden,entity/chest_boat/grongle,wave4i,cargo 926b47
+undergarden,entity/chest_boat/smogstem,wave4i,cargo 745574
+undergarden,entity/chest_boat/wigglewood,wave4i,cargo a688a7

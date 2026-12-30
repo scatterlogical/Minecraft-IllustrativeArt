@@ -40,5 +40,12 @@
   [
     "models/armor/resonarium_layer_2",
     "models/armor/warden_layer_2"
+  ],
+  [
+    "entity/boat/bloom",
+    "entity/boat/echo",
+    "entity/chest_boat/bloom",
+    "entity/chest_boat/echo",
+    "entity/soul_elytra"
   ]
 ]

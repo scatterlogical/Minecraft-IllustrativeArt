@@ -99,10 +99,10 @@ deeperdarker,1.4.1,block/stripped_echo_log_top,illustrated,
 deeperdarker,1.4.1,entity/anger_pot,review,Needs dedicated drawing or model verification
 deeperdarker,1.4.1,entity/angler_fish,review,Needs dedicated drawing or model verification
 deeperdarker,1.4.1,entity/angler_fish_glow,review,Needs dedicated drawing or model verification
-deeperdarker,1.4.1,entity/boat/bloom,review,Needs dedicated drawing or model verification
-deeperdarker,1.4.1,entity/boat/echo,review,Needs dedicated drawing or model verification
-deeperdarker,1.4.1,entity/chest_boat/bloom,review,Needs dedicated drawing or model verification
-deeperdarker,1.4.1,entity/chest_boat/echo,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/boat/bloom,illustrated,
+deeperdarker,1.4.1,entity/boat/echo,illustrated,
+deeperdarker,1.4.1,entity/chest_boat/bloom,illustrated,
+deeperdarker,1.4.1,entity/chest_boat/echo,illustrated,
 deeperdarker,1.4.1,entity/fear_pot,review,Needs dedicated drawing or model verification
 deeperdarker,1.4.1,entity/gloomslate_pot/brittle_pottery_pattern,review,Needs dedicated drawing or model verification
 deeperdarker,1.4.1,entity/gloomslate_pot/dark_heart_pottery_pattern,review,Needs dedicated drawing or model verification
@@ -122,7 +122,7 @@ deeperdarker,1.4.1,entity/shattered,review,Needs dedicated drawing or model veri
 deeperdarker,1.4.1,entity/shriek_worm,review,Needs dedicated drawing or model verification
 deeperdarker,1.4.1,entity/sludge,review,Needs dedicated drawing or model verification
 deeperdarker,1.4.1,entity/sorrow_pot,review,Needs dedicated drawing or model verification
-deeperdarker,1.4.1,entity/soul_elytra,review,Needs dedicated drawing or model verification
+deeperdarker,1.4.1,entity/soul_elytra,illustrated,
 deeperdarker,1.4.1,entity/stalker,review,Needs dedicated drawing or model verification
 deeperdarker,1.4.1,gui/advancements/root,review,Needs dedicated drawing or model verification
 deeperdarker,1.4.1,item/ancient_compass_00,illustrated,
@@ -446,16 +446,16 @@ undergarden,0.9.6,block/wigglewood_log_side,illustrated,
 undergarden,0.9.6,block/wigglewood_planks,illustrated,
 undergarden,0.9.6,block/wigglewood_sapling,illustrated,
 undergarden,0.9.6,block/wigglewood_trapdoor,illustrated,
-undergarden,0.9.6,entity/boat/ancient_root,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,entity/boat/grongle,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,entity/boat/smogstem,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,entity/boat/wigglewood,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/boat/ancient_root,illustrated,
+undergarden,0.9.6,entity/boat/grongle,illustrated,
+undergarden,0.9.6,entity/boat/smogstem,illustrated,
+undergarden,0.9.6,entity/boat/wigglewood,illustrated,
 undergarden,0.9.6,entity/brute,review,Needs dedicated drawing or model verification
 undergarden,0.9.6,entity/brute_eyes,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,entity/chest_boat/ancient_root,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,entity/chest_boat/grongle,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,entity/chest_boat/smogstem,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,entity/chest_boat/wigglewood,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,entity/chest_boat/ancient_root,illustrated,
+undergarden,0.9.6,entity/chest_boat/grongle,illustrated,
+undergarden,0.9.6,entity/chest_boat/smogstem,illustrated,
+undergarden,0.9.6,entity/chest_boat/wigglewood,illustrated,
 undergarden,0.9.6,entity/denizen,review,Needs dedicated drawing or model verification
 undergarden,0.9.6,entity/denizen2,review,Needs dedicated drawing or model verification
 undergarden,0.9.6,entity/denizen2_eyes,review,Needs dedicated drawing or model verification

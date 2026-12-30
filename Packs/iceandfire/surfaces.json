@@ -1,5 +1,8 @@
 {
   "entity/chest/ghost_chest": "case 709aa4",
   "entity/chest/ghost_chest_left": "case 709aa4",
-  "entity/chest/ghost_chest_right": "case 709aa4"
+  "entity/chest/ghost_chest_right": "case 709aa4",
+  "entity/misc/elytra_beta": "glider 9554b5",
+  "entity/misc/elytra_fire": "glider ee502e",
+  "entity/misc/elytra_ice": "glider 75d5fc"
 }

@@ -191,5 +191,23 @@
     "entity/signs/time",
     "entity/signs/transformation",
     "entity/signs/twilight_oak"
+  ],
+  [
+    "entity/boat/canopy",
+    "entity/boat/dark",
+    "entity/boat/mangrove",
+    "entity/boat/mining",
+    "entity/boat/sorting",
+    "entity/boat/time",
+    "entity/boat/transformation",
+    "entity/boat/twilight_oak",
+    "entity/chest_boat/canopy",
+    "entity/chest_boat/dark",
+    "entity/chest_boat/mangrove",
+    "entity/chest_boat/mining",
+    "entity/chest_boat/sorting",
+    "entity/chest_boat/time",
+    "entity/chest_boat/transformation",
+    "entity/chest_boat/twilight_oak"
   ]
 ]

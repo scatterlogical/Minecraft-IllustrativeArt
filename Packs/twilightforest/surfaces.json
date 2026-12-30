@@ -70,5 +70,21 @@
   "entity/signs/sorting": "wood bb8868",
   "entity/signs/time": "wood 88745c",
   "entity/signs/transformation": "wood 87b6bd",
-  "entity/signs/twilight_oak": "wood ae7748"
+  "entity/signs/twilight_oak": "wood ae7748",
+  "entity/boat/canopy": "skiff 87633a",
+  "entity/boat/dark": "skiff 674142",
+  "entity/boat/mangrove": "skiff 9b594a",
+  "entity/boat/mining": "skiff afa897",
+  "entity/boat/sorting": "skiff bb8868",
+  "entity/boat/time": "skiff 88745c",
+  "entity/boat/transformation": "skiff 87b6bd",
+  "entity/boat/twilight_oak": "skiff ae7748",
+  "entity/chest_boat/canopy": "open 87633a",
+  "entity/chest_boat/dark": "open 674142",
+  "entity/chest_boat/mangrove": "open 9b594a",
+  "entity/chest_boat/mining": "open afa897",
+  "entity/chest_boat/sorting": "open bb8868",
+  "entity/chest_boat/time": "open 88745c",
+  "entity/chest_boat/transformation": "open 87b6bd",
+  "entity/chest_boat/twilight_oak": "open ae7748"
 }
