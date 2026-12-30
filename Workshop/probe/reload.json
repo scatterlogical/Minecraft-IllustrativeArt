@@ -1,6 +1,6 @@
 [
   {
-    "targets": ["journeymap", "modern_industrialization", "potionsmaster"],
+    "targets": ["journeymap", "modern_industrialization", "oracle_index", "potionsmaster"],
     "mods": [],
     "heap_mib": 1450,
     "reloads": 2

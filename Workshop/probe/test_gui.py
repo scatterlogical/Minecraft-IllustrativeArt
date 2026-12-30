@@ -16,8 +16,8 @@ class GuiPlanTests(unittest.TestCase):
     def test_frozen_cases(self):
         cases, panels = selection()
         counts = Counter(group for row in table(FROZEN) for group in row["cases"].split(","))
-        self.assertEqual(counts, {"screen": 268, "scaling": 101, "panel": 1146})
-        self.assertEqual(len(cases), 1458)
+        self.assertEqual(counts, {"screen": 268, "scaling": 170, "panel": 1146, "control": 111})
+        self.assertEqual(len(cases), 1607)
         for key, size in cases.items():
             asset(key)
             for row in draws(key, size, {}, panels.get(key)):

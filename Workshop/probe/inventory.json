@@ -65,5 +65,30 @@
     "generated_packs": [
       "moonlight:merged_pack"
     ]
+  },
+  {
+    "targets": [
+      "ars_technica",
+      "crystalix",
+      "exposure",
+      "relics",
+      "tiab"
+    ],
+    "mods": [
+      "OctoLib-NEOFORGE-0.6.2+1.21.jar",
+      "Patchouli-1.21.1-93-NEOFORGE.jar",
+      "SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
+      "architectury-13.0.11-neoforge.jar",
+      "ars_nouveau-1.21.1-5.13.3.jar",
+      "ars_technica-1.21.1-2.7.6.jar",
+      "create-1.21.1-6.0.10.jar",
+      "crystalix-3.0.3.jar",
+      "curios-neoforge-9.5.1+1.21.1.jar",
+      "exposure-neoforge-1.21.1-1.9.21.jar",
+      "geckolib-neoforge-1.21.1-4.9.3.jar",
+      "relics-1.21.1-0.12.11.jar",
+      "tiab-neoforge-6.5.4.jar"
+    ],
+    "heap_mib": 1900
   }
 ]

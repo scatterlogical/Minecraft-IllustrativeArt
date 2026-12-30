@@ -7,6 +7,11 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 TARGETS = {
+    'ars_technica:glyph_fuse': 'item/glyph_fuse',
+    'crystalix:crystalix_wand': 'item/crystalix_wand',
+    'exposure:interplanar_projector': 'item/interplanar_projector_active',
+    'relics:midnight_mantle': 'item/midnight_mantle_full_moon',
+    'tiab:time_in_a_bottle': 'item/time_in_a_bottle',
     'ars_additions:undying_charm': 'item/undying_charm',
     'enderio:big_advanced_item_filter': 'item/big_advanced_item_filter',
     'forbidden_arcanus:enchanted_soul': 'item/enchanted_soul',
@@ -93,17 +98,23 @@ def compare(plans, release, output):
                 if ns not in targets:
                     continue
                 row = cells['item', item]
-                if row['result'] != 'quads':
-                    raise ValueError('Missing rendered model ' + item)
                 if name != 'stock':
                     resource = ns + ':textures/' + texture + '.png'
                     if resources[resource]['atlas'] != 'true':
                         raise ValueError('Missing sprite ' + resource)
                     counters['atlas_targets'] += 1
+                if row['result'] != 'quads':
+                    # This item reads a world config. It must be rendered by the separate in-world run.
+                    if (item == 'exposure:interplanar_projector'
+                            and row['result'] == original['item', item]['result']
+                            and row['result'] == 'render_error:IllegalStateException'):
+                        totals.setdefault('requires_world', []).append([item, name])
+                        continue
+                    raise ValueError('Missing rendered model ' + item)
                 page = folder / 'probe' / row['page']
                 digest = sha256(page.read_bytes()).hexdigest()
                 report.append([item, name, str(page.resolve()), row['x'], row['y'], digest])
-    if len(report) != 3 * len(TARGETS):
+    if len(report) + len(totals.get('requires_world', [])) != 3 * len(TARGETS):
         raise ValueError('Incomplete target list')
     output.mkdir(parents=True, exist_ok=True)
     with (output / 'cells.tsv').open('w', encoding='utf8', newline='') as stream:
