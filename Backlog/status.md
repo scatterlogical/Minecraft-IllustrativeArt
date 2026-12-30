@@ -338,3 +338,36 @@ lanterns, tube transparency, doors, iron bars, vines and plant placement in game
 The incremental master build reused 303 unchanged packs and rebuilt Chipped. Existing Chipped
 files matched the prior release byte for byte. The combined archives passed CRC checks, matched
 all individual assets and preserved 922 atlas entries with 46762 PNG paths per resolution.
+
+## Wave 10 - cross-mod artwork and refinement
+
+Seven batches added 2032 texture paths across 40 namespaces. Better Combat and Integrated
+Tunnels are new standalone packs in wave10g. Existing packs retain their original batches.
+
+| Batch | Paths | Work |
+| --- | ---: | --- |
+| 10e | 456 | Design n' Decor, 390 connected sheets and 66 scrolling belt strips |
+| 10f | 617 | Particle sprites across 32 mods |
+| 10g | 271 | Better Combat trails, Integrated Tunnels parts and aspects, Apothic Enchanting glyphs |
+| 10h | 360 | Draconic Evolution modules, Integrated Dynamics parts and aspects, FTB Library icons |
+| 10i | 73 | Animated items with 365 physical frames across five mods |
+| 10j | 53 | Twilight Forest and Supplementaries map decorations |
+| 10k | 202 | HUD, filter and portrait sprites across five mods |
+
+Both resolutions were rendered and reviewed in batches. ObservedAtlas matched 980 new paths
+with zero mismatches. The other 1052 were absent from the capture. Check particle sequences,
+trails, glyphs, map markers and HUD alignment in game. Ordinary particles assume square cells.
+HUD dimensions preserve upstream ratios. Half sprites and the cannon reticle passed alpha checks.
+Explicit animation sequences count repeated playback steps while indices address physical cells.
+
+Connected sheets use 64px tiles in the 128x build and 32px tiles in the 64x build to limit memory.
+Check corners, seams and belt motion in game. Added decoded RGBA totals are 431.49 MiB at 128x
+and 107.87 MiB at 64x before mipmaps, compression and atlas packing. VRAM impact is unmeasured.
+
+The incremental master build rebuilt 40 packs and reused 266 unchanged packs. Each resolution
+passed CRC checks and matched all standalone assets, with 922 atlas sources and 48794 PNG paths
+across 306 packs. Previously shipped assets in rebuilt packs were byte-identical.
+
+Run python -m unittest discover -s Workshop and node Workshop/test_connections.cjs for regression checks.
+Queued namespaces remain allthetweaks, atm, laserio, placebo and shiny. Individual pack review
+lists still include model-specific artwork, overlays and interface sheets.

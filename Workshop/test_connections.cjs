@@ -1,0 +1,11 @@
+const assert = require('node:assert/strict')
+const {layouts} = require('./connections.cjs')
+
+assert.deepEqual(layouts.across, [0, 12, 8, 4])
+assert.deepEqual(layouts.vertical, [0, 1, 2, 3])
+assert.deepEqual(layouts.rectangle, [2, 10, 14, 6, 3, 11, 15, 7, 1, 9, 13, 5, 0, 8, 12, 4])
+assert.equal(new Set(layouts.omni).size, 47)
+assert.equal(layouts.omni[54], 255)
+assert.equal(layouts.omni[27], 15)
+assert.equal(layouts.omni[9], 5)
+assert.equal(layouts.omni[12], 37)
