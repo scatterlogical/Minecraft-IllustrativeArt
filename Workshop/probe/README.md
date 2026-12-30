@@ -111,3 +111,14 @@ draw texture sheets and GUI sprites, including scaled variants. Inspect probe/gu
 in each batch. It does not open the mod-specific screens or simulate clicks. To keep only the reports,
 captures and hashes after a batch, add --clean-inputs. Add --compact for low-memory environments.
 Run python -B -m unittest discover -s Workshop/probe for the offline tests.
+
+## Full native decode
+
+Run the following before live sampling. This opens both complete standalone sets through Minecraft's
+NativeImage stream reader, compares decoded dimensions to each PNG header, rejects duplicate keys,
+checks equal texture sets, and frees every native buffer. It needs the client libraries but no display.
+Use --ecj with the bootstrap compiler on a JRE.
+
+~~~bat
+python Workshop\probe\decode.py C:\ProbeClient out\all --ecj C:\ProbeClient\ecj.jar
+~~~
