@@ -1,0 +1,18 @@
+{
+  "namespace": "laserio",
+  "version": "1.9.11",
+  "native": {
+    "book/entries/basics-extract": "Retain original branding or reference material",
+    "book/entries/basics-stock": "Retain original branding or reference material",
+    "book/entries/basics1": "Retain original branding or reference material",
+    "book/entries/filter_basic": "Retain original branding or reference material",
+    "book/entries/filter_tag": "Retain original branding or reference material",
+    "book/entries/laser_connector_advanced2": "Retain original branding or reference material",
+    "book/entries/laser_node_gui1": "Retain original branding or reference material",
+    "book/entries/nbt_filter": "Retain original branding or reference material",
+    "book/entries/overclocker_node1": "Retain original branding or reference material",
+    "book/entries/overclocker_node2": "Retain original branding or reference material",
+    "book/entries/settings1": "Retain original branding or reference material"
+  },
+  "review": {}
+}

@@ -1,0 +1,240 @@
+namespace,version,path,treatment,note
+laserio,1.9.11,book/entries/basics-extract,native,Retain original branding or reference material
+laserio,1.9.11,book/entries/basics-stock,native,Retain original branding or reference material
+laserio,1.9.11,book/entries/basics1,native,Retain original branding or reference material
+laserio,1.9.11,book/entries/filter_basic,native,Retain original branding or reference material
+laserio,1.9.11,book/entries/filter_tag,native,Retain original branding or reference material
+laserio,1.9.11,book/entries/laser_connector1,illustrated,
+laserio,1.9.11,book/entries/laser_connector_advanced1,illustrated,
+laserio,1.9.11,book/entries/laser_connector_advanced2,native,Retain original branding or reference material
+laserio,1.9.11,book/entries/laser_node1,illustrated,
+laserio,1.9.11,book/entries/laser_node2,illustrated,
+laserio,1.9.11,book/entries/laser_node3,illustrated,
+laserio,1.9.11,book/entries/laser_node_gui1,native,Retain original branding or reference material
+laserio,1.9.11,book/entries/laser_wrench,illustrated,
+laserio,1.9.11,book/entries/nbt_filter,native,Retain original branding or reference material
+laserio,1.9.11,book/entries/overclocker_node1,native,Retain original branding or reference material
+laserio,1.9.11,book/entries/overclocker_node2,native,Retain original branding or reference material
+laserio,1.9.11,book/entries/settings1,native,Retain original branding or reference material
+shiny,1.21.1-1.3.0,entity/allay/allay,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/armadillo,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/armorstand/wood,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/axolotl/axolotl_blue,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/axolotl/axolotl_cyan,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/axolotl/axolotl_gold,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/axolotl/axolotl_lucy,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/axolotl/axolotl_wild,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/bat,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/bear/polarbear,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/bee/bee,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/bee/bee_angry,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/bee/bee_angry_nectar,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/bee/bee_nectar,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/blaze,illustrated,
+shiny,1.21.1-1.3.0,entity/breeze/breeze,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/camel/camel,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/cat/all_black,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/cat/black,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/cat/british_shorthair,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/cat/calico,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/cat/jellie,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/cat/ocelot,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/cat/persian,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/cat/ragdoll,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/cat/red,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/cat/siamese,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/cat/tabby,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/cat/white,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/chicken,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/cow/brown_mooshroom,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/cow/cow,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/cow/red_mooshroom,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/creeper/creeper,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/dolphin,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/enderman/enderman,illustrated,
+shiny,1.21.1-1.3.0,entity/enderman/enderman_eyes,illustrated,
+shiny,1.21.1-1.3.0,entity/endermite,illustrated,
+shiny,1.21.1-1.3.0,entity/fish/cod,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fish/pufferfish,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fish/salmon,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fish/tropical_a,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fish/tropical_a_pattern_1,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fish/tropical_a_pattern_2,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fish/tropical_a_pattern_3,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fish/tropical_a_pattern_4,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fish/tropical_a_pattern_5,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fish/tropical_a_pattern_6,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fish/tropical_b,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fish/tropical_b_pattern_1,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fish/tropical_b_pattern_2,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fish/tropical_b_pattern_3,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fish/tropical_b_pattern_4,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fish/tropical_b_pattern_5,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fish/tropical_b_pattern_6,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fox/fox,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fox/fox_sleep,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fox/snow_fox,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/fox/snow_fox_sleep,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/frog/cold_frog,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/frog/temperate_frog,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/frog/warm_frog,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/ghast/ghast,illustrated,
+shiny,1.21.1-1.3.0,entity/ghast/ghast_shooting,illustrated,
+shiny,1.21.1-1.3.0,entity/goat/goat,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/guardian,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/guardian_elder,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/hoglin/hoglin,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/hoglin/zoglin,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/horse/donkey,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/horse/horse_black,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/horse/horse_brown,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/horse/horse_chestnut,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/horse/horse_creamy,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/horse/horse_darkbrown,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/horse/horse_gray,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/horse/horse_skeleton,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/horse/horse_white,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/horse/horse_zombie,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/horse/mule,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/illager/evoker,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/illager/illusioner,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/illager/pillager,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/illager/ravager,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/illager/vex,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/illager/vex_charging,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/illager/vindicator,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/iron_golem/iron_golem,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/llama/brown,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/llama/creamy,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/llama/gray,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/llama/white,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/panda/aggressive_panda,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/panda/brown_panda,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/panda/lazy_panda,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/panda/panda,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/panda/playful_panda,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/panda/weak_panda,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/panda/worried_panda,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/parrot/parrot_blue,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/parrot/parrot_green,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/parrot/parrot_grey,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/parrot/parrot_red_blue,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/parrot/parrot_yellow_blue,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/phantom,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/phantom_eyes,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/pig/pig,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/piglin/piglin,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/piglin/piglin_brute,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/piglin/zombified_piglin,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/rabbit/black,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/rabbit/brown,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/rabbit/caerbannog,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/rabbit/gold,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/rabbit/salt,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/rabbit/toast,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/rabbit/white,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/rabbit/white_splotched,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/sheep/sheep,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/shulker/shulker,illustrated,
+shiny,1.21.1-1.3.0,entity/shulker/shulker_black,illustrated,
+shiny,1.21.1-1.3.0,entity/shulker/shulker_blue,illustrated,
+shiny,1.21.1-1.3.0,entity/shulker/shulker_brown,illustrated,
+shiny,1.21.1-1.3.0,entity/shulker/shulker_cyan,illustrated,
+shiny,1.21.1-1.3.0,entity/shulker/shulker_gray,illustrated,
+shiny,1.21.1-1.3.0,entity/shulker/shulker_green,illustrated,
+shiny,1.21.1-1.3.0,entity/shulker/shulker_light_blue,illustrated,
+shiny,1.21.1-1.3.0,entity/shulker/shulker_light_gray,illustrated,
+shiny,1.21.1-1.3.0,entity/shulker/shulker_lime,illustrated,
+shiny,1.21.1-1.3.0,entity/shulker/shulker_magenta,illustrated,
+shiny,1.21.1-1.3.0,entity/shulker/shulker_orange,illustrated,
+shiny,1.21.1-1.3.0,entity/shulker/shulker_pink,illustrated,
+shiny,1.21.1-1.3.0,entity/shulker/shulker_purple,illustrated,
+shiny,1.21.1-1.3.0,entity/shulker/shulker_red,illustrated,
+shiny,1.21.1-1.3.0,entity/shulker/shulker_white,illustrated,
+shiny,1.21.1-1.3.0,entity/shulker/shulker_yellow,illustrated,
+shiny,1.21.1-1.3.0,entity/silverfish,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/skeleton/bogged,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/skeleton/bogged_overlay,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/skeleton/skeleton,illustrated,
+shiny,1.21.1-1.3.0,entity/skeleton/stray,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/skeleton/stray_overlay,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/skeleton/wither_skeleton,illustrated,
+shiny,1.21.1-1.3.0,entity/slime/magmacube,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/slime/slime,illustrated,
+shiny,1.21.1-1.3.0,entity/sniffer/sniffer,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/snow_golem,illustrated,
+shiny,1.21.1-1.3.0,entity/spider/cave_spider,illustrated,
+shiny,1.21.1-1.3.0,entity/spider/spider,illustrated,
+shiny,1.21.1-1.3.0,entity/spider_eyes,illustrated,
+shiny,1.21.1-1.3.0,entity/squid/glow_squid,illustrated,
+shiny,1.21.1-1.3.0,entity/squid/squid,illustrated,
+shiny,1.21.1-1.3.0,entity/strider/strider,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/strider/strider_cold,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/tadpole/tadpole,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/turtle/big_sea_turtle,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession/armorer,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession/butcher,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession/cartographer,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession/cleric,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession/farmer,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession/fisherman,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession/fletcher,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession/leatherworker,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession/librarian,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession/mason,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession/nitwit,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession/shepherd,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession/toolsmith,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession/weaponsmith,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession_level/diamond,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession_level/emerald,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession_level/gold,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession_level/iron,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/profession_level/stone,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/type/desert,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/type/jungle,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/type/plains,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/type/savanna,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/type/snow,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/type/swamp,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/type/taiga,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/villager/villager,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/wandering_trader,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/warden/warden,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/witch,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/wither/wither,illustrated,
+shiny,1.21.1-1.3.0,entity/wither/wither_invulnerable,illustrated,
+shiny,1.21.1-1.3.0,entity/wolf/wolf,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/wolf/wolf_angry,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/wolf/wolf_tame,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie/drowned,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie/drowned_outer_layer,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie/husk,illustrated,
+shiny,1.21.1-1.3.0,entity/zombie/zombie,illustrated,
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession/armorer,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession/butcher,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession/cartographer,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession/cleric,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession/farmer,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession/fisherman,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession/fletcher,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession/leatherworker,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession/librarian,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession/mason,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession/nitwit,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession/shepherd,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession/toolsmith,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession/weaponsmith,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession_level/diamond,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession_level/emerald,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession_level/gold,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession_level/iron,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/profession_level/stone,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/type/desert,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/type/jungle,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/type/plains,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/type/savanna,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/type/snow,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/type/swamp,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/type/taiga,review,Check model-specific UVs and alternate layers
+shiny,1.21.1-1.3.0,entity/zombie_villager/zombie_villager,review,Check model-specific UVs and alternate layers
