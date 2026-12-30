@@ -176,3 +176,17 @@ The per-mod archives were checked against the combined build at both sizes.
 | [wave7c](wave7c.csv) | 1 | 226 | 0 | 563 | 214 | 12 |
 | [wave7d](wave7d.csv) | 1 | 216 | 0 | 138 | 216 | 0 |
 | [wave7e](wave7e.csv) | 1 | 157 | 0 | 229 | 157 | 0 |
+
+Wave 7 adds 1623 illustrated paths across five mods. Of 3103 candidates, 1479 retain their original
+resources pending review. MerryMaking's intentionally blank texture remains native. The remaining
+queue has 6216 candidates across 69 namespaces, excluding review work. The new images total 101.44 MiB
+at 128x and 25.36 MiB at 64x as raw RGBA before mipmaps and compression. Client VRAM usage is unmeasured.
+
+The master build produced 244 packs and 42628 PNG paths at each resolution. All ten Wave 7 independent
+archives matched the batch and master copies byte for byte. Both combined archives preserved the
+individual assets and all 922 atlas source entries.
+
+Of 1623 new paths, 1608 matched the captured frame count and aspect ratio. The remaining 15 are status
+effects from Supplementaries and Cataclysm absent from the capture. In-game checks should also cover
+MerryMaking garland and wreath alignment, Supplementaries displays and turntables, Cataclysm trap states,
+SecurityCraft glass and scanners, and Draconic Evolution bow layers. No in-game checks have been run here.
