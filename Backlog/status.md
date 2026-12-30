@@ -241,3 +241,31 @@ The per-mod archives were checked against the combined build at both sizes.
 | [wave9c](wave9c.csv) | 3 | 112 | 4 | 58 | 0 | 112 |
 | [wave9d](wave9d.csv) | 2 | 106 | 6 | 4 | 0 | 106 |
 | [wave9e](wave9e.csv) | 5 | 105 | 14 | 99 | 10 | 95 |
+
+The five new batches add 659 paths across 17 packs. Another [420 controls](controls.csv) ship inside
+21 existing packs. Those paths moved from review to illustrated in their original batch CSV files.
+Earlier wave summaries record the counts at the time of each release. Build-All.cmd includes both
+groups. Workshop/Run.cmd wave9 rebuilds the five new batches only. Use the listed mod or original
+batch ID for an existing pack.
+
+The 1079 new sprites were visually reviewed in pairs at 128x and 64x. They total 66.875 MiB and
+16.719 MiB respectively as raw RGBA before mipmaps, packing or compression. Client VRAM is unmeasured.
+Both sizes passed 226 groups of state checks. All 170 nine-slice panels have an opaque, uniform
+centre and scaling metadata. The atlas capture includes only ten of the new sprites, all matching.
+The other 1069 paths were not observed. No Minecraft client was run.
+
+Client checks should cover JEI and Olympus panel scaling, light and dark text contrast, tooltip font
+spacing, voice mute status, camera timers, waypoint tinting and equipment slot placement. Uncertain
+sheets and overlays remain in review. Original brand marks and technical helpers remain native.
+
+Seven unassigned namespaces have 1474 candidates, including 1002 ATM quest pictures. This count
+excludes review paths in assigned packs, including 188 in the five batches above.
+
+Across all assigned waves, 522 paths under gui/sprites/ remain in review. These include HUD meters,
+progress animations, skin portraits, camera overlays and machine-specific controls.
+
+The master build produced 304 packs and 45005 PNG paths at each size. After the hover and padding
+pass, the 38 affected packs were built independently and the combined archives regenerated with the
+master combiner. Every pre-existing asset was checked against the previous release by content.
+Silent Gear and Metalworks regenerate ZIP timestamps. Their contents were unchanged.
+Both combined archives passed CRC checks and preserved all 922 atlas source entries.
