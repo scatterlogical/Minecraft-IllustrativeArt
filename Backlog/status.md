@@ -161,3 +161,14 @@ Of 2535 new paths, 2476 matched the captured frame count and aspect ratio. The 5
 include all 30 Dash Panels textures, all 27 Let It Walk textures and the Incognito and Suffocation icons.
 Client checks should cover those first, then Railcraft gauge joins, Just Dire Things canister layers,
 Create control surfaces and the transitions between illustrated machine faces and original active animations.
+
+## Wave 7
+
+Each row links to the path decisions for one batch. Run Workshop/Run.cmd with the batch ID.
+Atlas counts compare frame count and aspect ratio against Full ObservedAtlas v1.7.
+Unobserved artwork needs client verification. Timing and UV alignment are unverified in game.
+The per-mod archives were checked against the combined build at both sizes.
+
+| Batch | Packs | Illustrated | Native | Review | Atlas matches | Unobserved |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [wave7a](wave7a.csv) | 1 | 312 | 1 | 71 | 312 | 0 |
