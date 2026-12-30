@@ -1,0 +1,18 @@
+{
+  "namespace": "blue_skies",
+  "version": "unknown",
+  "native": {},
+  "review": {
+    "block/track/dusk/portal_track_dusk": "Check aspect and frame timing",
+    "block/track/dusk/portal_track_mip_dusk": "Check aspect and frame timing",
+    "block/track/dusk/standard_track_crossing_dusk": "Check aspect and frame timing",
+    "block/track/dusk/standard_track_dusk": "Check aspect and frame timing",
+    "block/track/dusk/standard_track_mip_dusk": "Check aspect and frame timing",
+    "item/track/track_dusk": "Check aspect and frame timing",
+    "item/track/track_dusk_narrow": "Check aspect and frame timing",
+    "item/track/track_dusk_wide": "Check aspect and frame timing",
+    "item/track_incomplete/track_incomplete_dusk": "Check aspect and frame timing",
+    "item/track_incomplete/track_incomplete_dusk_narrow": "Check aspect and frame timing",
+    "item/track_incomplete/track_incomplete_dusk_wide": "Check aspect and frame timing"
+  }
+}
