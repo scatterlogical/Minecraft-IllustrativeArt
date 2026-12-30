@@ -216,8 +216,6 @@
     "gui/sprites/flask_bar_border": "Needs dedicated drawing or model verification",
     "gui/sprites/flask_dose_bar": "Needs dedicated drawing or model verification",
     "gui/sprites/fortification_shield": "Needs dedicated drawing or model verification",
-    "gui/sprites/questing_ram_check": "Needs dedicated drawing or model verification",
-    "gui/sprites/questing_ram_x": "Needs dedicated drawing or model verification",
     "gui/time": "Needs dedicated drawing or model verification",
     "gui/transformation_arrow": "Needs dedicated drawing or model verification",
     "gui/transformation_double_arrow": "Needs dedicated drawing or model verification",

@@ -7,8 +7,6 @@
     "block/golden_lantern": "Check aspect and frame timing",
     "block/polished_sourcestone_lantern": "Check aspect and frame timing",
     "block/sourcestone_lantern": "Check aspect and frame timing",
-    "gui/sprites/widget/button": "Needs dedicated drawing or model verification",
-    "gui/sprites/widget/button_highlighted": "Needs dedicated drawing or model verification",
     "item/dispel_protection_charm": "Check aspect and frame timing",
     "item/exploration_warp_scroll": "Check aspect and frame timing",
     "item/fire_resistance_charm": "Check aspect and frame timing",

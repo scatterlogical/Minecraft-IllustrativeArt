@@ -1,0 +1,13 @@
+{
+  "gui/sprites/container/filter/blacklist": "list normal cross",
+  "gui/sprites/container/filter/enchant": "book normal",
+  "gui/sprites/container/filter/enchant_any": "book normal question",
+  "gui/sprites/container/filter/enchant_every": "book normal check",
+  "gui/sprites/container/filter/enchant_level_any": "book normal up",
+  "gui/sprites/container/filter/enchant_level_exact": "book normal one",
+  "gui/sprites/container/filter/tag": "tag normal",
+  "gui/sprites/container/filter/tag_all": "tag normal check",
+  "gui/sprites/container/filter/whitelist": "list normal check",
+  "gui/sprites/container/trainer/allow_others": "person normal check",
+  "gui/sprites/container/trainer/deny_others": "person normal cross"
+}

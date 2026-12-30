@@ -380,18 +380,18 @@ neovitae,1.1.48,gui/sigil_holding,review,Needs dedicated drawing or model verifi
 neovitae,1.1.48,gui/spirit_cache,review,Needs dedicated drawing or model verification
 neovitae,1.1.48,gui/sprites/container/athanor/gauge,review,Needs dedicated drawing or model verification
 neovitae,1.1.48,gui/sprites/container/athanor/progress,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/sprites/container/filter/blacklist,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/sprites/container/filter/enchant,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/sprites/container/filter/enchant_any,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/sprites/container/filter/enchant_every,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/sprites/container/filter/enchant_level_any,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/sprites/container/filter/enchant_level_exact,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/sprites/container/filter/tag,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/sprites/container/filter/tag_all,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/sprites/container/filter/whitelist,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/filter/blacklist,illustrated,
+neovitae,1.1.48,gui/sprites/container/filter/enchant,illustrated,
+neovitae,1.1.48,gui/sprites/container/filter/enchant_any,illustrated,
+neovitae,1.1.48,gui/sprites/container/filter/enchant_every,illustrated,
+neovitae,1.1.48,gui/sprites/container/filter/enchant_level_any,illustrated,
+neovitae,1.1.48,gui/sprites/container/filter/enchant_level_exact,illustrated,
+neovitae,1.1.48,gui/sprites/container/filter/tag,illustrated,
+neovitae,1.1.48,gui/sprites/container/filter/tag_all,illustrated,
+neovitae,1.1.48,gui/sprites/container/filter/whitelist,illustrated,
 neovitae,1.1.48,gui/sprites/container/ghost_selected,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/sprites/container/trainer/allow_others,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,gui/sprites/container/trainer/deny_others,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/trainer/allow_others,illustrated,
+neovitae,1.1.48,gui/sprites/container/trainer/deny_others,illustrated,
 neovitae,1.1.48,gui/teleposer,review,Needs dedicated drawing or model verification
 neovitae,1.1.48,hud/bars,review,Needs dedicated drawing or model verification
 neovitae,1.1.48,item/activation_crystal_awakened,illustrated,

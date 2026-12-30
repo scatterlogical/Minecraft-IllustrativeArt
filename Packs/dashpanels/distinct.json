@@ -1,0 +1,14 @@
+[
+  [
+    "gui/sprites/container/panel/exit",
+    "gui/sprites/container/panel/exit_highlighted"
+  ],
+  [
+    "gui/sprites/container/panel/save",
+    "gui/sprites/container/panel/save_highlighted"
+  ],
+  [
+    "gui/sprites/container/panel/write_name",
+    "gui/sprites/container/panel/write_name_highlighted"
+  ]
+]

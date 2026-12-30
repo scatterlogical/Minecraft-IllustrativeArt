@@ -1,0 +1,8 @@
+{
+  "gui/sprites/large_slot": "slot dark",
+  "gui/sprites/slot": "slot dark",
+  "gui/sprites/window": "panel paper",
+  "gui/sprites/window_darkmode": "slot dark",
+  "gui/sprites/window_inner": "slot paper",
+  "gui/sprites/window_inner_darkmode": "slot dark"
+}

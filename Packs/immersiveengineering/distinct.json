@@ -104,5 +104,29 @@
     "block/stone_decoration/slag_gravel/slag_gravel5",
     "block/stone_decoration/slag_gravel/slag_gravel6",
     "block/stone_decoration/slag_gravel/slag_gravel7"
+  ],
+  [
+    "gui/sprites/arc_furnace/distribute",
+    "gui/sprites/arc_furnace/distribute_hover"
+  ],
+  [
+    "gui/sprites/assembler/clear",
+    "gui/sprites/assembler/clear_hovered"
+  ],
+  [
+    "gui/sprites/machine_interface/delete",
+    "gui/sprites/machine_interface/delete_hovered"
+  ],
+  [
+    "gui/sprites/machine_interface/down",
+    "gui/sprites/machine_interface/down_hovered"
+  ],
+  [
+    "gui/sprites/machine_interface/up",
+    "gui/sprites/machine_interface/up_hovered"
+  ],
+  [
+    "gui/sprites/radio_tower/save",
+    "gui/sprites/radio_tower/save_hovered"
   ]
 ]

@@ -25,5 +25,13 @@
     "item/blood_test_tube/blood_test_tube_3",
     "item/blood_test_tube/blood_test_tube_4",
     "item/blood_test_tube/blood_test_tube_5"
+  ],
+  [
+    "gui/sprites/research/cancel",
+    "gui/sprites/research/cancel_highlighted"
+  ],
+  [
+    "gui/sprites/research/confirm",
+    "gui/sprites/research/confirm_highlighted"
   ]
 ]

@@ -1,0 +1,15 @@
+[
+  [
+    "gui/sprites/big_scroller",
+    "gui/sprites/big_scroller_disabled"
+  ],
+  [
+    "gui/sprites/button",
+    "gui/sprites/button_disabled",
+    "gui/sprites/button_highlighted"
+  ],
+  [
+    "gui/sprites/small_scroller",
+    "gui/sprites/small_scroller_disabled"
+  ]
+]

@@ -124,14 +124,14 @@ aether,1.5.10,gui/sprites/boss_bar/sun_spirit,review,Check interface layout and 
 aether,1.5.10,gui/sprites/boss_bar/sun_spirit_background,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/boss_bar/valkyrie_queen,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/boss_bar/valkyrie_queen_background,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/customization/customization_button,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/customization/customization_button_highlighted,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/customization/save_button,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/customization/save_button_disabled,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/customization/save_button_highlighted,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/customization/undo_button,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/customization/undo_button_disabled,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/customization/undo_button_highlighted,review,Check interface layout and sprite bounds
+aether,1.5.10,gui/sprites/customization/customization_button,illustrated,
+aether,1.5.10,gui/sprites/customization/customization_button_highlighted,illustrated,
+aether,1.5.10,gui/sprites/customization/save_button,illustrated,
+aether,1.5.10,gui/sprites/customization/save_button_disabled,illustrated,
+aether,1.5.10,gui/sprites/customization/save_button_highlighted,illustrated,
+aether,1.5.10,gui/sprites/customization/undo_button,illustrated,
+aether,1.5.10,gui/sprites/customization/undo_button_disabled,illustrated,
+aether,1.5.10,gui/sprites/customization/undo_button_highlighted,illustrated,
 aether,1.5.10,gui/sprites/hud/cooldown,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/hud/cooldown_background,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/hud/heart/shard_absorbing_full,review,Check interface layout and sprite bounds
@@ -152,17 +152,17 @@ aether,1.5.10,gui/sprites/hud/heart/shard_withered_half,review,Check interface l
 aether,1.5.10,gui/sprites/hud/heart/shard_withered_half_blinking,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/hud/jumps,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/hud/jumps_background,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/inventory/accessories_button,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/inventory/accessories_button_highlighted,review,Check interface layout and sprite bounds
+aether,1.5.10,gui/sprites/inventory/accessories_button,illustrated,
+aether,1.5.10,gui/sprites/inventory/accessories_button_highlighted,illustrated,
 aether,1.5.10,gui/sprites/menu/burn_progress,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/menu/incubation_progress,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/menu/incubation_progress_background,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/menu/lit_progress,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/menu/lit_progress_background,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/menu/lit_progress_transparent,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/menu/lore_button,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/menu/lore_button_disabled,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/menu/lore_button_highlighted,review,Check interface layout and sprite bounds
+aether,1.5.10,gui/sprites/menu/lore_button,illustrated,
+aether,1.5.10,gui/sprites/menu/lore_button_disabled,illustrated,
+aether,1.5.10,gui/sprites/menu/lore_button_highlighted,illustrated,
 aether,1.5.10,gui/sprites/recipe_book/altar_filter_disabled,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/recipe_book/altar_filter_disabled_highlighted,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/recipe_book/altar_filter_enabled,review,Check interface layout and sprite bounds
@@ -175,9 +175,9 @@ aether,1.5.10,gui/sprites/recipe_book/incubator_filter_disabled,review,Check int
 aether,1.5.10,gui/sprites/recipe_book/incubator_filter_disabled_highlighted,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/recipe_book/incubator_filter_enabled,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/recipe_book/incubator_filter_enabled_highlighted,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/apply_button,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/apply_button_disabled,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/apply_button_highlighted,review,Check interface layout and sprite bounds
+aether,1.5.10,gui/sprites/skins/apply_button,illustrated,
+aether,1.5.10,gui/sprites/skins/apply_button_disabled,illustrated,
+aether,1.5.10,gui/sprites/skins/apply_button_highlighted,illustrated,
 aether,1.5.10,gui/sprites/skins/icons/arctic_moa_icon,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/skins/icons/battle_sentry_moa_icon,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/skins/icons/black_moa_icon,review,Check interface layout and sprite bounds
@@ -214,30 +214,30 @@ aether,1.5.10,gui/sprites/skins/icons/tivalier_green_icon,review,Check interface
 aether,1.5.10,gui/sprites/skins/icons/undead_moa_icon,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/skins/icons/valkyrie_moa_icon,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/skins/icons/white_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/large_button,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/large_button_highlighted,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/lock,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/permanent,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/permanent_highlighted,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/refresh_button,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/refresh_button_highlighted,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/remove_button,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/remove_button_disabled,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/remove_button_highlighted,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/scroll,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/scroll_disabled,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/skins_button,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/skins_button_highlighted,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/slot,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/slot_disabled,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/slot_highlighted,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/slot_selected,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/small_button,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/small_button_highlighted,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/temporary,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/temporary_highlighted,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/title/button,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/title/button_highlighted,review,Check interface layout and sprite bounds
+aether,1.5.10,gui/sprites/skins/large_button,illustrated,
+aether,1.5.10,gui/sprites/skins/large_button_highlighted,illustrated,
+aether,1.5.10,gui/sprites/skins/lock,illustrated,
+aether,1.5.10,gui/sprites/skins/permanent,illustrated,
+aether,1.5.10,gui/sprites/skins/permanent_highlighted,illustrated,
+aether,1.5.10,gui/sprites/skins/refresh_button,illustrated,
+aether,1.5.10,gui/sprites/skins/refresh_button_highlighted,illustrated,
+aether,1.5.10,gui/sprites/skins/remove_button,illustrated,
+aether,1.5.10,gui/sprites/skins/remove_button_disabled,illustrated,
+aether,1.5.10,gui/sprites/skins/remove_button_highlighted,illustrated,
+aether,1.5.10,gui/sprites/skins/scroll,illustrated,
+aether,1.5.10,gui/sprites/skins/scroll_disabled,illustrated,
+aether,1.5.10,gui/sprites/skins/skins_button,illustrated,
+aether,1.5.10,gui/sprites/skins/skins_button_highlighted,illustrated,
+aether,1.5.10,gui/sprites/skins/slot,illustrated,
+aether,1.5.10,gui/sprites/skins/slot_disabled,illustrated,
+aether,1.5.10,gui/sprites/skins/slot_highlighted,illustrated,
+aether,1.5.10,gui/sprites/skins/slot_selected,illustrated,
+aether,1.5.10,gui/sprites/skins/small_button,illustrated,
+aether,1.5.10,gui/sprites/skins/small_button_highlighted,illustrated,
+aether,1.5.10,gui/sprites/skins/temporary,illustrated,
+aether,1.5.10,gui/sprites/skins/temporary_highlighted,illustrated,
+aether,1.5.10,gui/sprites/title/button,illustrated,
+aether,1.5.10,gui/sprites/title/button_highlighted,illustrated,
 aether,1.5.10,gui/sprites/title/button_highlighted_small,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/title/aether,review,Check interface layout and sprite bounds
 aether,1.5.10,item/miscellaneous/skyroot_chest_boat,illustrated,
@@ -381,20 +381,20 @@ exposure,1.9.21,gui/jei/photograph_printing,review,Check interface layout and sp
 exposure,1.9.21,gui/jei/photograph_stacking,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/lightroom,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/lightroom_film_overlays,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/album/cancel,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/album/cancel_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/album/cancel_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/album/next_page,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/album/next_page_highlighted,review,Check interface layout and sprite bounds
+exposure,1.9.21,gui/sprites/album/cancel,illustrated,
+exposure,1.9.21,gui/sprites/album/cancel_disabled,illustrated,
+exposure,1.9.21,gui/sprites/album/cancel_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/album/next_page,illustrated,
+exposure,1.9.21,gui/sprites/album/next_page_highlighted,illustrated,
 exposure,1.9.21,gui/sprites/album/photograph_slot,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/album/photograph_slot_empty,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/album/photograph_slot_empty_highlighted,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/album/photograph_slot_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/album/previous_page,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/album/previous_page_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/album/sign,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/album/sign_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/album/sign_highlighted,review,Check interface layout and sprite bounds
+exposure,1.9.21,gui/sprites/album/previous_page,illustrated,
+exposure,1.9.21,gui/sprites/album/previous_page_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/album/sign,illustrated,
+exposure,1.9.21,gui/sprites/album/sign_disabled,illustrated,
+exposure,1.9.21,gui/sprites/album/sign_highlighted,illustrated,
 exposure,1.9.21,gui/sprites/camera_attachments/gold,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/camera_attachments/gold_disabled,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/camera_attachments/gold_highlighted,review,Check interface layout and sprite bounds
@@ -402,55 +402,55 @@ exposure,1.9.21,gui/sprites/camera_attachments/regular,review,Check interface la
 exposure,1.9.21,gui/sprites/camera_attachments/regular_disabled,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/camera_attachments/regular_highlighted,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/camera_controls/button_separator,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/composition_guide/crosshair,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/composition_guide/crosshair_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/composition_guide/crosshair_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/composition_guide/none,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/composition_guide/none_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/composition_guide/none_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/composition_guide/quads,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/composition_guide/quads_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/composition_guide/quads_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/composition_guide/rule_of_thirds,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/composition_guide/rule_of_thirds_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/composition_guide/rule_of_thirds_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_auto,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_auto_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_auto_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_off,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_off_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_off_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_on,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_on_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_on_highlighted,review,Check interface layout and sprite bounds
+exposure,1.9.21,gui/sprites/camera_controls/composition_guide/crosshair,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/composition_guide/crosshair_disabled,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/composition_guide/crosshair_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/composition_guide/none,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/composition_guide/none_disabled,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/composition_guide/none_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/composition_guide/quads,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/composition_guide/quads_disabled,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/composition_guide/quads_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/composition_guide/rule_of_thirds,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/composition_guide/rule_of_thirds_disabled,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/composition_guide/rule_of_thirds_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_auto,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_auto_disabled,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_auto_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_off,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_off_disabled,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_off_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_on,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_on_disabled,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/flash_mode/flash_on_highlighted,illustrated,
 exposure,1.9.21,gui/sprites/camera_controls/focal_length,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/camera_controls/focal_length_disalbed,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/camera_controls/focal_length_highlighted,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/camera_controls/frame_counter,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/camera_controls/frame_counter_disalbed,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/camera_controls/frame_counter_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_five,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_five_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_five_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_off,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_off_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_off_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_one,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_one_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_one_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_ten,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_ten_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_ten_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_two,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_two_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_two_highlighted,review,Check interface layout and sprite bounds
+exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_five,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_five_disabled,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_five_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_off,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_off_disabled,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_off_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_one,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_one_disabled,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_one_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_ten,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_ten_disabled,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_ten_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_two,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_two_disabled,illustrated,
+exposure,1.9.21,gui/sprites/camera_controls/self_timer/timer_two_highlighted,illustrated,
 exposure,1.9.21,gui/sprites/camera_controls/shutter_speed_dial,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/camera_controls/shutter_speed_dial_disabled,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/camera_controls/shutter_speed_dial_highlighted,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/empty,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/lightroom/print_button,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/lightroom/print_button_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/lightroom/print_button_highlighted,review,Check interface layout and sprite bounds
+exposure,1.9.21,gui/sprites/lightroom/print_button,illustrated,
+exposure,1.9.21,gui/sprites/lightroom/print_button_disabled,illustrated,
+exposure,1.9.21,gui/sprites/lightroom/print_button_highlighted,illustrated,
 exposure,1.9.21,gui/sprites/lightroom/printing_mode_chromatic,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/lightroom/printing_mode_chromatic_disabled,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/lightroom/printing_mode_chromatic_highlighted,review,Check interface layout and sprite bounds
@@ -460,18 +460,18 @@ exposure,1.9.21,gui/sprites/lightroom/printing_mode_regular_highlighted,review,C
 exposure,1.9.21,gui/sprites/toast/f1,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/toast/heads_up,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/sprites/toast/hover,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/widgets/cancel_button,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/widgets/cancel_button_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/widgets/cancel_button_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/widgets/confirm_button,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/widgets/confirm_button_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/widgets/confirm_button_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/widgets/next_button,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/widgets/next_button_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/widgets/next_button_highlighted,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/widgets/previous_button,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/widgets/previous_button_disabled,review,Check interface layout and sprite bounds
-exposure,1.9.21,gui/sprites/widgets/previous_button_highlighted,review,Check interface layout and sprite bounds
+exposure,1.9.21,gui/sprites/widgets/cancel_button,illustrated,
+exposure,1.9.21,gui/sprites/widgets/cancel_button_disabled,illustrated,
+exposure,1.9.21,gui/sprites/widgets/cancel_button_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/widgets/confirm_button,illustrated,
+exposure,1.9.21,gui/sprites/widgets/confirm_button_disabled,illustrated,
+exposure,1.9.21,gui/sprites/widgets/confirm_button_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/widgets/next_button,illustrated,
+exposure,1.9.21,gui/sprites/widgets/next_button_disabled,illustrated,
+exposure,1.9.21,gui/sprites/widgets/next_button_highlighted,illustrated,
+exposure,1.9.21,gui/sprites/widgets/previous_button,illustrated,
+exposure,1.9.21,gui/sprites/widgets/previous_button_disabled,illustrated,
+exposure,1.9.21,gui/sprites/widgets/previous_button_highlighted,illustrated,
 exposure,1.9.21,gui/viewfinder/bsod_qr_code,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/viewfinder/bsod_sad_face,review,Check interface layout and sprite bounds
 exposure,1.9.21,gui/viewfinder/composition_guide/crosshair,review,Check interface layout and sprite bounds
@@ -857,15 +857,15 @@ gatezero,1.1.0,trail,review,Needs dedicated drawing or model verification
 gatezero,1.1.0,undo,review,Needs dedicated drawing or model verification
 guideme,21.1.19,block/noise,native,"Keep native branding, noise or technical helper"
 guideme,21.1.19,gui/sprites/background,review,Check interface layout and sprite bounds
-guideme,21.1.19,gui/sprites/large_slot,review,Check interface layout and sprite bounds
+guideme,21.1.19,gui/sprites/large_slot,illustrated,
 guideme,21.1.19,gui/sprites/recipe_arrow,review,Check interface layout and sprite bounds
 guideme,21.1.19,gui/sprites/recipe_arrow_filled,review,Check interface layout and sprite bounds
-guideme,21.1.19,gui/sprites/slot,review,Check interface layout and sprite bounds
+guideme,21.1.19,gui/sprites/slot,illustrated,
 guideme,21.1.19,gui/sprites/slot_cross,review,Check interface layout and sprite bounds
-guideme,21.1.19,gui/sprites/window,review,Check interface layout and sprite bounds
-guideme,21.1.19,gui/sprites/window_darkmode,review,Check interface layout and sprite bounds
-guideme,21.1.19,gui/sprites/window_inner,review,Check interface layout and sprite bounds
-guideme,21.1.19,gui/sprites/window_inner_darkmode,review,Check interface layout and sprite bounds
+guideme,21.1.19,gui/sprites/window,illustrated,
+guideme,21.1.19,gui/sprites/window_darkmode,illustrated,
+guideme,21.1.19,gui/sprites/window_inner,illustrated,
+guideme,21.1.19,gui/sprites/window_inner_darkmode,illustrated,
 guideme,21.1.19,guide/buttons,review,Check interface layout and sprite bounds
 guideme,21.1.19,guide/diamond,review,Check book page and illustration layout
 guideme,21.1.19,item/guide,illustrated,
@@ -1039,18 +1039,18 @@ moonlight,1.21.1-3.7.2,block/spawn_box_block,illustrated,
 moonlight,1.21.1-3.7.2,block/spawn_box_block_off,illustrated,
 moonlight,1.21.1-3.7.2,block/spawn_box_block_on,illustrated,
 moonlight,1.21.1-3.7.2,block/spawn_box_block_top,illustrated,
-moonlight,1.21.1-3.7.2,gui/sprites/calendar,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/clock,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/config,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/config_client,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/config_common,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/config_server,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/delete,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/discover_mods,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/edit,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/folder,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/game_restart,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/heart,review,Check interface layout and sprite bounds
+moonlight,1.21.1-3.7.2,gui/sprites/calendar,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/clock,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/config,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/config_client,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/config_common,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/config_server,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/delete,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/discover_mods,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/edit,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/folder,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/game_restart,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/heart,illustrated,
 moonlight,1.21.1-3.7.2,gui/sprites/media/akliz,review,Check interface layout and sprite bounds
 moonlight,1.21.1-3.7.2,gui/sprites/media/bisect_hosting,review,Check interface layout and sprite bounds
 moonlight,1.21.1-3.7.2,gui/sprites/media/curseforge,review,Check interface layout and sprite bounds
@@ -1058,29 +1058,29 @@ moonlight,1.21.1-3.7.2,gui/sprites/media/discord,review,Check interface layout a
 moonlight,1.21.1-3.7.2,gui/sprites/media/generic_server,review,Check interface layout and sprite bounds
 moonlight,1.21.1-3.7.2,gui/sprites/media/github,review,Check interface layout and sprite bounds
 moonlight,1.21.1-3.7.2,gui/sprites/media/ko_fi,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/media/link,review,Check interface layout and sprite bounds
+moonlight,1.21.1-3.7.2,gui/sprites/media/link,illustrated,
 moonlight,1.21.1-3.7.2,gui/sprites/media/marketplace,review,Check interface layout and sprite bounds
 moonlight,1.21.1-3.7.2,gui/sprites/media/modrinth,review,Check interface layout and sprite bounds
 moonlight,1.21.1-3.7.2,gui/sprites/media/patreon,review,Check interface layout and sprite bounds
 moonlight,1.21.1-3.7.2,gui/sprites/media/twitter,review,Check interface layout and sprite bounds
 moonlight,1.21.1-3.7.2,gui/sprites/media/youtube,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/no,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/reset,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/reset_off,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/save,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/search,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/sort_ascending,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/sort_descending,review,Check interface layout and sprite bounds
+moonlight,1.21.1-3.7.2,gui/sprites/no,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/reset,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/reset_off,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/save,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/search,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/sort_ascending,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/sort_descending,illustrated,
 moonlight,1.21.1-3.7.2,gui/sprites/star,review,Check interface layout and sprite bounds
 moonlight,1.21.1-3.7.2,gui/sprites/star_empty,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/warning,review,Check interface layout and sprite bounds
+moonlight,1.21.1-3.7.2,gui/sprites/warning,illustrated,
 moonlight,1.21.1-3.7.2,gui/sprites/widget/chat_bubble_body,review,Check interface layout and sprite bounds
 moonlight,1.21.1-3.7.2,gui/sprites/widget/chat_bubble_tail,review,Check interface layout and sprite bounds
 moonlight,1.21.1-3.7.2,gui/sprites/widget/clock_face,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/widget/section_collapsed,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/widget/section_expanded,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/world_reload,review,Check interface layout and sprite bounds
-moonlight,1.21.1-3.7.2,gui/sprites/yes,review,Check interface layout and sprite bounds
+moonlight,1.21.1-3.7.2,gui/sprites/widget/section_collapsed,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/widget/section_expanded,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/world_reload,illustrated,
+moonlight,1.21.1-3.7.2,gui/sprites/yes,illustrated,
 moonlight,1.21.1-3.7.2,item/gui_slots/empty_slot_banner,illustrated,
 moonlight,1.21.1-3.7.2,item/gui_slots/empty_slot_filled_map,illustrated,
 moonlight,1.21.1-3.7.2,item/gui_slots/empty_slot_glass_pane,illustrated,

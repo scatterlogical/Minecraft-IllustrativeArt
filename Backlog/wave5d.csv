@@ -648,88 +648,88 @@ tempad,3.0.4,block/timedoor_projector_on,illustrated,
 tempad,3.0.4,block/timedoor_projector_on_with_card,illustrated,
 tempad,3.0.4,block/workbench,illustrated,
 tempad,3.0.4,block/workbench_with_tape,illustrated,
-tempad,3.0.4,gui/sprites/app/fuel/disabled,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/fuel/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/fuel/normal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/knowledge_repository/disabled,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/knowledge_repository/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/knowledge_repository/normal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/new_location/disabled,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/new_location/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/new_location/normal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/portal_setup/disabled,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/portal_setup/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/portal_setup/normal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/settings/disabled,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/settings/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/settings/normal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/teleport/disabled,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/teleport/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/teleport/normal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/timeline/disabled,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/timeline/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/timeline/normal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/tp_to/disabled,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/tp_to/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/app/tp_to/normal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/button/dimension/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/button/dimension/normal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/button/disabled,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/button/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/button/normal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/button/steel/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/button/steel/normal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/button/teleport/disabled,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/button/teleport/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/button/teleport/normal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/element/disabled,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/element/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/element/normal,review,Needs dedicated drawing or model verification
+tempad,3.0.4,gui/sprites/app/fuel/disabled,illustrated,
+tempad,3.0.4,gui/sprites/app/fuel/hover,illustrated,
+tempad,3.0.4,gui/sprites/app/fuel/normal,illustrated,
+tempad,3.0.4,gui/sprites/app/knowledge_repository/disabled,illustrated,
+tempad,3.0.4,gui/sprites/app/knowledge_repository/hover,illustrated,
+tempad,3.0.4,gui/sprites/app/knowledge_repository/normal,illustrated,
+tempad,3.0.4,gui/sprites/app/new_location/disabled,illustrated,
+tempad,3.0.4,gui/sprites/app/new_location/hover,illustrated,
+tempad,3.0.4,gui/sprites/app/new_location/normal,illustrated,
+tempad,3.0.4,gui/sprites/app/portal_setup/disabled,illustrated,
+tempad,3.0.4,gui/sprites/app/portal_setup/hover,illustrated,
+tempad,3.0.4,gui/sprites/app/portal_setup/normal,illustrated,
+tempad,3.0.4,gui/sprites/app/settings/disabled,illustrated,
+tempad,3.0.4,gui/sprites/app/settings/hover,illustrated,
+tempad,3.0.4,gui/sprites/app/settings/normal,illustrated,
+tempad,3.0.4,gui/sprites/app/teleport/disabled,illustrated,
+tempad,3.0.4,gui/sprites/app/teleport/hover,illustrated,
+tempad,3.0.4,gui/sprites/app/teleport/normal,illustrated,
+tempad,3.0.4,gui/sprites/app/timeline/disabled,illustrated,
+tempad,3.0.4,gui/sprites/app/timeline/hover,illustrated,
+tempad,3.0.4,gui/sprites/app/timeline/normal,illustrated,
+tempad,3.0.4,gui/sprites/app/tp_to/disabled,illustrated,
+tempad,3.0.4,gui/sprites/app/tp_to/hover,illustrated,
+tempad,3.0.4,gui/sprites/app/tp_to/normal,illustrated,
+tempad,3.0.4,gui/sprites/button/dimension/hover,illustrated,
+tempad,3.0.4,gui/sprites/button/dimension/normal,illustrated,
+tempad,3.0.4,gui/sprites/button/disabled,illustrated,
+tempad,3.0.4,gui/sprites/button/hover,illustrated,
+tempad,3.0.4,gui/sprites/button/normal,illustrated,
+tempad,3.0.4,gui/sprites/button/steel/hover,illustrated,
+tempad,3.0.4,gui/sprites/button/steel/normal,illustrated,
+tempad,3.0.4,gui/sprites/button/teleport/disabled,illustrated,
+tempad,3.0.4,gui/sprites/button/teleport/hover,illustrated,
+tempad,3.0.4,gui/sprites/button/teleport/normal,illustrated,
+tempad,3.0.4,gui/sprites/element/disabled,illustrated,
+tempad,3.0.4,gui/sprites/element/hover,illustrated,
+tempad,3.0.4,gui/sprites/element/normal,illustrated,
 tempad,3.0.4,gui/sprites/guide/images/tva,review,Needs dedicated drawing or model verification
 tempad,3.0.4,gui/sprites/icons/alphabetical,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/icons/dimension,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/icons/mini/lock,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/icons/mini/pin,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/icons/mini/unlock,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/icons/mini/unpin,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/icons/mini/x,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/icons/type,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/list/entry/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/list/entry/normal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/list/modal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/list/scrollbar_bg,review,Needs dedicated drawing or model verification
+tempad,3.0.4,gui/sprites/icons/dimension,illustrated,
+tempad,3.0.4,gui/sprites/icons/mini/lock,illustrated,
+tempad,3.0.4,gui/sprites/icons/mini/pin,illustrated,
+tempad,3.0.4,gui/sprites/icons/mini/unlock,illustrated,
+tempad,3.0.4,gui/sprites/icons/mini/unpin,illustrated,
+tempad,3.0.4,gui/sprites/icons/mini/x,illustrated,
+tempad,3.0.4,gui/sprites/icons/type,illustrated,
+tempad,3.0.4,gui/sprites/list/entry/hover,illustrated,
+tempad,3.0.4,gui/sprites/list/entry/normal,illustrated,
+tempad,3.0.4,gui/sprites/list/modal,illustrated,
+tempad,3.0.4,gui/sprites/list/scrollbar_bg,illustrated,
 tempad,3.0.4,gui/sprites/marker/death,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/marker/dimension_enter,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/marker/dimension_exit,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/marker/respawn,review,Needs dedicated drawing or model verification
+tempad,3.0.4,gui/sprites/marker/dimension_enter,illustrated,
+tempad,3.0.4,gui/sprites/marker/dimension_exit,illustrated,
+tempad,3.0.4,gui/sprites/marker/respawn,illustrated,
 tempad,3.0.4,gui/sprites/misc/bar,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/misc/chevron_down/disabled,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/misc/chevron_down/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/misc/chevron_down/normal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/misc/chevron_up/disabled,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/misc/chevron_up/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/misc/chevron_up/normal,review,Needs dedicated drawing or model verification
+tempad,3.0.4,gui/sprites/misc/chevron_down/disabled,illustrated,
+tempad,3.0.4,gui/sprites/misc/chevron_down/hover,illustrated,
+tempad,3.0.4,gui/sprites/misc/chevron_down/normal,illustrated,
+tempad,3.0.4,gui/sprites/misc/chevron_up/disabled,illustrated,
+tempad,3.0.4,gui/sprites/misc/chevron_up/hover,illustrated,
+tempad,3.0.4,gui/sprites/misc/chevron_up/normal,illustrated,
 tempad,3.0.4,gui/sprites/power/background,review,Needs dedicated drawing or model verification
 tempad,3.0.4,gui/sprites/power/overlay,review,Needs dedicated drawing or model verification
 tempad,3.0.4,gui/sprites/power/overlay_vertical,review,Needs dedicated drawing or model verification
 tempad,3.0.4,gui/sprites/screen/metronome,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/screen/new_location,review,Needs dedicated drawing or model verification
+tempad,3.0.4,gui/sprites/screen/new_location,review,Check original screen layout
 tempad,3.0.4,gui/sprites/screen/spatial_anchor,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/screen/teleport,review,Needs dedicated drawing or model verification
+tempad,3.0.4,gui/sprites/screen/teleport,review,Check original screen layout
 tempad,3.0.4,gui/sprites/screen/tempad,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/screen/timeline,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/screen/tp_to,review,Needs dedicated drawing or model verification
+tempad,3.0.4,gui/sprites/screen/timeline,review,Check original screen layout
+tempad,3.0.4,gui/sprites/screen/tp_to,review,Check original screen layout
 tempad,3.0.4,gui/sprites/screen/wallet,review,Needs dedicated drawing or model verification
 tempad,3.0.4,gui/sprites/screen/wallet_slot,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/toggle/disabled/disabled,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/toggle/disabled/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/toggle/disabled/normal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/toggle/enabled/disabled,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/toggle/enabled/hover,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/toggle/enabled/normal,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/upgrade/knowledge_repository,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/upgrade/new_location,review,Needs dedicated drawing or model verification
-tempad,3.0.4,gui/sprites/upgrade/player_teleport,review,Needs dedicated drawing or model verification
+tempad,3.0.4,gui/sprites/toggle/disabled/disabled,illustrated,
+tempad,3.0.4,gui/sprites/toggle/disabled/hover,illustrated,
+tempad,3.0.4,gui/sprites/toggle/disabled/normal,illustrated,
+tempad,3.0.4,gui/sprites/toggle/enabled/disabled,illustrated,
+tempad,3.0.4,gui/sprites/toggle/enabled/hover,illustrated,
+tempad,3.0.4,gui/sprites/toggle/enabled/normal,illustrated,
+tempad,3.0.4,gui/sprites/upgrade/knowledge_repository,illustrated,
+tempad,3.0.4,gui/sprites/upgrade/new_location,illustrated,
+tempad,3.0.4,gui/sprites/upgrade/player_teleport,illustrated,
 tempad,3.0.4,item/card_wallet,illustrated,
 tempad,3.0.4,item/card_wallet_full,illustrated,
 tempad,3.0.4,item/chronometer,review,Check aspect and frame timing
@@ -789,58 +789,58 @@ waystones,21.1.46,block/sharestone_runes,review,Check aspect and frame timing
 waystones,21.1.46,block/warp_portal,review,Check aspect and frame timing
 waystones,21.1.46,block/warp_stone,illustrated,
 waystones,21.1.46,block/waystone_runes,review,Check aspect and frame timing
-waystones,21.1.46,gui/sprites/edit_waystone/modifier_button,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/edit_waystone/modifier_button_highlighted,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_activation,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_activation_highlighted,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_global,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_global_highlighted,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_shard_only,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_shard_only_highlighted,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_sharestone,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_sharestone_highlighted,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_team_button,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_team_button_highlighted,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/groups/community_hubs,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/groups/dimension,review,Needs dedicated drawing or model verification
+waystones,21.1.46,gui/sprites/edit_waystone/modifier_button,illustrated,
+waystones,21.1.46,gui/sprites/edit_waystone/modifier_button_highlighted,illustrated,
+waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_activation,illustrated,
+waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_activation_highlighted,illustrated,
+waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_global,illustrated,
+waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_global_highlighted,illustrated,
+waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_shard_only,illustrated,
+waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_shard_only_highlighted,illustrated,
+waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_sharestone,illustrated,
+waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_button_sharestone_highlighted,illustrated,
+waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_team_button,illustrated,
+waystones,21.1.46,gui/sprites/edit_waystone/visibility/visibility_team_button_highlighted,illustrated,
+waystones,21.1.46,gui/sprites/groups/community_hubs,illustrated,
+waystones,21.1.46,gui/sprites/groups/dimension,illustrated,
 waystones,21.1.46,gui/sprites/groups/dimension/minecraft/overworld,review,Needs dedicated drawing or model verification
 waystones,21.1.46,gui/sprites/groups/dimension/minecraft/the_end,review,Needs dedicated drawing or model verification
 waystones,21.1.46,gui/sprites/groups/dimension/minecraft/the_nether,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/groups/dungeons,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/groups/favorites,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/groups/global,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/groups/player_homes,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/groups/players,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/groups/resource_sites,review,Needs dedicated drawing or model verification
+waystones,21.1.46,gui/sprites/groups/dungeons,illustrated,
+waystones,21.1.46,gui/sprites/groups/favorites,illustrated,
+waystones,21.1.46,gui/sprites/groups/global,illustrated,
+waystones,21.1.46,gui/sprites/groups/player_homes,illustrated,
+waystones,21.1.46,gui/sprites/groups/players,illustrated,
+waystones,21.1.46,gui/sprites/groups/resource_sites,illustrated,
 waystones,21.1.46,gui/sprites/groups/sable,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/groups/teams,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/groups/villages,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/inventory/inventory_button,review,Needs dedicated drawing or model verification
+waystones,21.1.46,gui/sprites/groups/teams,illustrated,
+waystones,21.1.46,gui/sprites/groups/villages,illustrated,
+waystones,21.1.46,gui/sprites/inventory/inventory_button,illustrated,
 waystones,21.1.46,gui/sprites/waystone_selection/dimension/minecraft/the_end,review,Needs dedicated drawing or model verification
 waystones,21.1.46,gui/sprites/waystone_selection/dimension/minecraft/the_nether,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/waystone_selection/manage_groups,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/waystone_selection/manage_waystones,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/waystone_selection/sort_distance,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/waystone_selection/sort_manual,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/waystone_selection/sort_name,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/alias,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/alias_button,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/alias_button_highlighted,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/back,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/delete,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/drag_handle,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/drag_handle_highlighted,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/edit,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/edit_button,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/edit_button_highlighted,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/hidden,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/save_button,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/save_button_highlighted,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/shown,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/small_button,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/small_button_blank,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/small_button_blank_highlighted,review,Needs dedicated drawing or model verification
-waystones,21.1.46,gui/sprites/widgets/small_button_highlighted,review,Needs dedicated drawing or model verification
+waystones,21.1.46,gui/sprites/waystone_selection/manage_groups,illustrated,
+waystones,21.1.46,gui/sprites/waystone_selection/manage_waystones,illustrated,
+waystones,21.1.46,gui/sprites/waystone_selection/sort_distance,illustrated,
+waystones,21.1.46,gui/sprites/waystone_selection/sort_manual,illustrated,
+waystones,21.1.46,gui/sprites/waystone_selection/sort_name,illustrated,
+waystones,21.1.46,gui/sprites/widgets/alias,illustrated,
+waystones,21.1.46,gui/sprites/widgets/alias_button,illustrated,
+waystones,21.1.46,gui/sprites/widgets/alias_button_highlighted,illustrated,
+waystones,21.1.46,gui/sprites/widgets/back,illustrated,
+waystones,21.1.46,gui/sprites/widgets/delete,illustrated,
+waystones,21.1.46,gui/sprites/widgets/drag_handle,illustrated,
+waystones,21.1.46,gui/sprites/widgets/drag_handle_highlighted,illustrated,
+waystones,21.1.46,gui/sprites/widgets/edit,illustrated,
+waystones,21.1.46,gui/sprites/widgets/edit_button,illustrated,
+waystones,21.1.46,gui/sprites/widgets/edit_button_highlighted,illustrated,
+waystones,21.1.46,gui/sprites/widgets/hidden,illustrated,
+waystones,21.1.46,gui/sprites/widgets/save_button,illustrated,
+waystones,21.1.46,gui/sprites/widgets/save_button_highlighted,illustrated,
+waystones,21.1.46,gui/sprites/widgets/shown,illustrated,
+waystones,21.1.46,gui/sprites/widgets/small_button,illustrated,
+waystones,21.1.46,gui/sprites/widgets/small_button_blank,illustrated,
+waystones,21.1.46,gui/sprites/widgets/small_button_blank_highlighted,illustrated,
+waystones,21.1.46,gui/sprites/widgets/small_button_highlighted,illustrated,
 waystones,21.1.46,item/epitaph,illustrated,
 waystones,21.1.46,item/portal_scroll,illustrated,
 waystones,21.1.46,item/twinbound_feather,illustrated,

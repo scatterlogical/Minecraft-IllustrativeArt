@@ -145,8 +145,6 @@
     "entity/stick_bug_3": "Check mapped mesh UVs",
     "entity/weevil": "Check mapped mesh UVs",
     "gui/roly_poly_chest": "Check interface layout and sprite bounds",
-    "gui/sprites/roly_poly/remove_chest": "Check interface layout and sprite bounds",
-    "gui/sprites/roly_poly/remove_chest_highlighted": "Check interface layout and sprite bounds",
     "item/armor/acorn": "Check mapped mesh UVs"
   }
 }

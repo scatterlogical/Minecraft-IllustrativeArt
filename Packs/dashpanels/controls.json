@@ -1,0 +1,8 @@
+{
+  "gui/sprites/container/panel/exit": "cross normal",
+  "gui/sprites/container/panel/exit_highlighted": "cross hot",
+  "gui/sprites/container/panel/save": "save normal",
+  "gui/sprites/container/panel/save_highlighted": "save hot",
+  "gui/sprites/container/panel/write_name": "edit normal",
+  "gui/sprites/container/panel/write_name_highlighted": "edit hot"
+}

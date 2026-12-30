@@ -209,33 +209,33 @@ securitycraft,1.10.2.1,gui/container/universal_block_reinforcer,review,Check int
 securitycraft,1.10.2.1,gui/info_book_texture,review,Check interface layout and sprite bounds
 securitycraft,1.10.2.1,gui/info_book_texture_special,review,Check interface layout and sprite bounds
 securitycraft,1.10.2.1,gui/info_book_title_page,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/alarm/play_sound,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/alarm/play_sound_highlighted,review,Check interface layout and sprite bounds
+securitycraft,1.10.2.1,gui/sprites/alarm/play_sound,illustrated,
+securitycraft,1.10.2.1,gui/sprites/alarm/play_sound_highlighted,illustrated,
 securitycraft,1.10.2.1,gui/sprites/hud/camera/background,review,Check interface layout and sprite bounds
 securitycraft,1.10.2.1,gui/sprites/hud/camera/live,review,Check interface layout and sprite bounds
 securitycraft,1.10.2.1,gui/sprites/hud/camera/night_vision_inactive,review,Check interface layout and sprite bounds
 securitycraft,1.10.2.1,gui/sprites/hud/camera/redstone_module_not_present,review,Check interface layout and sprite bounds
 securitycraft,1.10.2.1,gui/sprites/hud/camera/redstone_module_present,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/projector/horizontal,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/projector/vertical,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/customizable,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/customizable_highlighted,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/explosive,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/explosive_highlighted,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/has_modules,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/has_modules_highlighted,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/has_options,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/has_options_highlighted,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/link_out,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/link_out_highlighted,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/lockable,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/lockable_highlighted,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/ownable,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/ownable_highlighted,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/passcode_protected,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/passcode_protected_highlighted,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/view_activated,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sc_manual/view_activated_highlighted,review,Check interface layout and sprite bounds
+securitycraft,1.10.2.1,gui/sprites/projector/horizontal,illustrated,
+securitycraft,1.10.2.1,gui/sprites/projector/vertical,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/customizable,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/customizable_highlighted,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/explosive,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/explosive_highlighted,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/has_modules,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/has_modules_highlighted,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/has_options,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/has_options_highlighted,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/link_out,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/link_out_highlighted,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/lockable,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/lockable_highlighted,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/ownable,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/ownable_highlighted,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/passcode_protected,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/passcode_protected_highlighted,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/view_activated,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sc_manual/view_activated_highlighted,illustrated,
 securitycraft,1.10.2.1,gui/sprites/sentry/aggressive,review,Check interface layout and sprite bounds
 securitycraft,1.10.2.1,gui/sprites/sentry/attack_hostile,review,Check interface layout and sprite bounds
 securitycraft,1.10.2.1,gui/sprites/sentry/attack_hostile_and_players,review,Check interface layout and sprite bounds
@@ -243,19 +243,19 @@ securitycraft,1.10.2.1,gui/sprites/sentry/attack_players,review,Check interface 
 securitycraft,1.10.2.1,gui/sprites/sentry/camouflage,review,Check interface layout and sprite bounds
 securitycraft,1.10.2.1,gui/sprites/sentry/idle,review,Check interface layout and sprite bounds
 securitycraft,1.10.2.1,gui/sprites/slot/lens,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sonic_security_system/no_sound,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/sonic_security_system/sound,review,Check interface layout and sprite bounds
+securitycraft,1.10.2.1,gui/sprites/sonic_security_system/no_sound,illustrated,
+securitycraft,1.10.2.1,gui/sprites/sonic_security_system/sound,illustrated,
 securitycraft,1.10.2.1,gui/sprites/widget/color_chooser/field_selector,review,Check interface layout and sprite bounds
 securitycraft,1.10.2.1,gui/sprites/widget/color_chooser/field_selector_highlighted,review,Check interface layout and sprite bounds
 securitycraft,1.10.2.1,gui/sprites/widget/color_chooser/hue_slider,review,Check interface layout and sprite bounds
 securitycraft,1.10.2.1,gui/sprites/widget/color_chooser/hue_slider_highlighted,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/widget/random,review,Check interface layout and sprite bounds
+securitycraft,1.10.2.1,gui/sprites/widget/random,illustrated,
 securitycraft,1.10.2.1,gui/sprites/widget/random_inactive,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/widget/reset,review,Check interface layout and sprite bounds
+securitycraft,1.10.2.1,gui/sprites/widget/reset,illustrated,
 securitycraft,1.10.2.1,gui/sprites/widget/reset_inactive,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/widget/return,review,Check interface layout and sprite bounds
+securitycraft,1.10.2.1,gui/sprites/widget/return,illustrated,
 securitycraft,1.10.2.1,gui/sprites/widget/return_inactive,review,Check interface layout and sprite bounds
-securitycraft,1.10.2.1,gui/sprites/widget/save,review,Check interface layout and sprite bounds
+securitycraft,1.10.2.1,gui/sprites/widget/save,illustrated,
 securitycraft,1.10.2.1,gui/sprites/widget/save_inactive,review,Check interface layout and sprite bounds
 securitycraft,1.10.2.1,item/acacia_security_sea_boat,illustrated,
 securitycraft,1.10.2.1,item/admin_tool,illustrated,

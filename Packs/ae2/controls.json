@@ -1,0 +1,10 @@
+{
+  "gui/sprites/big_scroller": "panel normal",
+  "gui/sprites/big_scroller_disabled": "panel off",
+  "gui/sprites/button": "panel normal",
+  "gui/sprites/button_disabled": "panel off",
+  "gui/sprites/button_highlighted": "panel hot",
+  "gui/sprites/small_scroller": "panel normal",
+  "gui/sprites/small_scroller_disabled": "panel off",
+  "gui/sprites/vertical_buttons_bg": "slot dark"
+}

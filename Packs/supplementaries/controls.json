@@ -1,0 +1,16 @@
+{
+  "gui/sprites/book/page_backward": "left normal",
+  "gui/sprites/book/page_backward_highlighted": "left hot",
+  "gui/sprites/book/page_forward": "right normal",
+  "gui/sprites/book/page_forward_highlighted": "right hot",
+  "gui/sprites/config": "config normal",
+  "gui/sprites/present/button": "panel normal",
+  "gui/sprites/present/button_disabled": "panel off",
+  "gui/sprites/present/button_highlighted": "panel hot",
+  "gui/sprites/present/button_selected": "panel primary",
+  "gui/sprites/slot": "slot dark",
+  "gui/sprites/trapped_present/button": "panel normal",
+  "gui/sprites/trapped_present/button_disabled": "panel off",
+  "gui/sprites/trapped_present/button_highlighted": "panel hot",
+  "gui/sprites/trapped_present/button_selected": "panel primary"
+}

@@ -12,14 +12,14 @@ ae2,19.2.17,block/fluix_block_v,review,Check aspect and frame timing
 ae2,19.2.17,block/glass/quartz_glass_item,illustrated,
 ae2,19.2.17,block/mysterious_cube_side,review,Check aspect and frame timing
 ae2,19.2.17,block/mysterious_cube_top,review,Check aspect and frame timing
-ae2,19.2.17,gui/sprites/big_scroller,review,Needs dedicated drawing or model verification
-ae2,19.2.17,gui/sprites/big_scroller_disabled,review,Needs dedicated drawing or model verification
-ae2,19.2.17,gui/sprites/button,review,Needs dedicated drawing or model verification
-ae2,19.2.17,gui/sprites/button_disabled,review,Needs dedicated drawing or model verification
-ae2,19.2.17,gui/sprites/button_highlighted,review,Needs dedicated drawing or model verification
-ae2,19.2.17,gui/sprites/small_scroller,review,Needs dedicated drawing or model verification
-ae2,19.2.17,gui/sprites/small_scroller_disabled,review,Needs dedicated drawing or model verification
-ae2,19.2.17,gui/sprites/vertical_buttons_bg,review,Needs dedicated drawing or model verification
+ae2,19.2.17,gui/sprites/big_scroller,illustrated,
+ae2,19.2.17,gui/sprites/big_scroller_disabled,illustrated,
+ae2,19.2.17,gui/sprites/button,illustrated,
+ae2,19.2.17,gui/sprites/button_disabled,illustrated,
+ae2,19.2.17,gui/sprites/button_highlighted,illustrated,
+ae2,19.2.17,gui/sprites/small_scroller,illustrated,
+ae2,19.2.17,gui/sprites/small_scroller_disabled,illustrated,
+ae2,19.2.17,gui/sprites/vertical_buttons_bg,illustrated,
 ae2,19.2.17,guis/assembler_matrix,review,Needs dedicated drawing or model verification
 ae2,19.2.17,guis/circuit_cutter,review,Needs dedicated drawing or model verification
 ae2,19.2.17,guis/config_modifier,review,Needs dedicated drawing or model verification

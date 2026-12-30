@@ -1,0 +1,12 @@
+{
+  "gui/sprites/check": "check normal",
+  "gui/sprites/delete": "delete normal",
+  "gui/sprites/delete_highlighted": "delete hot",
+  "gui/sprites/edit": "edit normal",
+  "gui/sprites/edit_highlighted": "edit hot",
+  "gui/sprites/locate": "find normal",
+  "gui/sprites/locate_highlighted": "find hot",
+  "gui/sprites/remove": "minus normal",
+  "gui/sprites/remove_highlighted": "minus hot",
+  "gui/sprites/x": "cross normal"
+}

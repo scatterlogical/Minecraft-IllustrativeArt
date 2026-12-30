@@ -6,9 +6,11 @@ const entries=JSON.parse(fs.readFileSync(path.join(out,'selection.json'),'utf8')
 const rows=[]
 for(const {ns,name,keys} of entries){
   const render=require('../Packs/'+ns+'/art.cjs')(kit)
+  const mapping=path.join(__dirname,'..','Packs',ns,'controls.json')
+  const controls=fs.existsSync(mapping)?require(mapping):{}
   for(const key of keys){
     if(!/^[a-z0-9_./-]+$/.test(key)||key.includes('..')||key.startsWith('/'))throw Error(key)
-    const art=render(key)
+    const art=Object.hasOwn(controls,key)?require('./actions.cjs')(controls[key]):render(key)
     if(!art)throw Error('Missing '+ns+':'+key)
     const {body,w=128,h=w,mcmeta}=typeof art==='string'?{body:art}:art
     if(!body||/NaN|undefined|Infinity|<script|<image/.test(body))throw Error(ns+' '+key)

@@ -276,5 +276,25 @@
     "block/turn_table_side_left_on",
     "block/turn_table_side_right",
     "block/turn_table_side_right_on"
+  ],
+  [
+    "gui/sprites/book/page_backward",
+    "gui/sprites/book/page_backward_highlighted"
+  ],
+  [
+    "gui/sprites/book/page_forward",
+    "gui/sprites/book/page_forward_highlighted"
+  ],
+  [
+    "gui/sprites/present/button",
+    "gui/sprites/present/button_disabled",
+    "gui/sprites/present/button_highlighted",
+    "gui/sprites/present/button_selected"
+  ],
+  [
+    "gui/sprites/trapped_present/button",
+    "gui/sprites/trapped_present/button_disabled",
+    "gui/sprites/trapped_present/button_highlighted",
+    "gui/sprites/trapped_present/button_selected"
   ]
 ]

@@ -255,19 +255,19 @@ enderio,8.2.12-beta,gui/screens/filter_1x9,review,Check interface layout and spr
 enderio,8.2.12-beta,gui/screens/filter_2x9,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/screens/filter_3x9,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/screens/filter_4x9,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/buttons/io_config,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/sprites/buttons/io_config,illustrated,
 enderio,8.2.12-beta,gui/sprites/buttons/io_config_overlay,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/buttons/minus_small,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/buttons/move_fluid,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/buttons/neighbour,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/buttons/plus_small,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/buttons/void_fluid,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/buttons/xp_add_all,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/buttons/xp_add_multi,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/buttons/xp_add_one,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/buttons/xp_remove_all,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/buttons/xp_remove_multi,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/buttons/xp_remove_one,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/sprites/buttons/minus_small,illustrated,
+enderio,8.2.12-beta,gui/sprites/buttons/move_fluid,illustrated,
+enderio,8.2.12-beta,gui/sprites/buttons/neighbour,illustrated,
+enderio,8.2.12-beta,gui/sprites/buttons/plus_small,illustrated,
+enderio,8.2.12-beta,gui/sprites/buttons/void_fluid,illustrated,
+enderio,8.2.12-beta,gui/sprites/buttons/xp_add_all,illustrated,
+enderio,8.2.12-beta,gui/sprites/buttons/xp_add_multi,illustrated,
+enderio,8.2.12-beta,gui/sprites/buttons/xp_add_one,illustrated,
+enderio,8.2.12-beta,gui/sprites/buttons/xp_remove_all,illustrated,
+enderio,8.2.12-beta,gui/sprites/buttons/xp_remove_multi,illustrated,
+enderio,8.2.12-beta,gui/sprites/buttons/xp_remove_one,illustrated,
 enderio,8.2.12-beta,gui/sprites/conduit_icon/chemical,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/conduit_icon/dense_me,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/conduit_icon/ender_chemical,review,Check interface layout and sprite bounds
@@ -285,12 +285,12 @@ enderio,8.2.12-beta,gui/sprites/conduit_icon/pressurized_chemical,review,Check i
 enderio,8.2.12-beta,gui/sprites/conduit_icon/pressurized_fluid,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/conduit_icon/redstone,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/conduit_icon/rs,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/allow_list,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/sprites/icon/allow_list,illustrated,
 enderio,8.2.12-beta,gui/sprites/icon/alloy_smelter_mode/all,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/icon/alloy_smelter_mode/alloys,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/icon/alloy_smelter_mode/furnace,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/back,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/configure,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/sprites/icon/back,illustrated,
+enderio,8.2.12-beta,gui/sprites/icon/configure,illustrated,
 enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/ignore,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/is_damageable,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/more_than_25,review,Check interface layout and sprite bounds
@@ -302,8 +302,8 @@ enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/only_damaged,review,Chec
 enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/up_to_25,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/up_to_50,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/up_to_75,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/decrease,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/deny_list,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/sprites/icon/decrease,illustrated,
+enderio,8.2.12-beta,gui/sprites/icon/deny_list,illustrated,
 enderio,8.2.12-beta,gui/sprites/icon/dye_color/black,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/icon/dye_color/blue,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/icon/dye_color/brown,review,Check interface layout and sprite bounds
@@ -328,8 +328,8 @@ enderio,8.2.12-beta,gui/sprites/icon/glass_collision/players_block,review,Check 
 enderio,8.2.12-beta,gui/sprites/icon/glass_collision/players_pass,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/icon/glass_lighting/blocking,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/icon/glass_lighting/emitting,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/ignore_components,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/increase,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/sprites/icon/ignore_components,illustrated,
+enderio,8.2.12-beta,gui/sprites/icon/increase,illustrated,
 enderio,8.2.12-beta,gui/sprites/icon/machine_state_type/active,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/icon/machine_state_type/disabled,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/icon/machine_state_type/error,review,Check interface layout and sprite bounds
@@ -338,19 +338,19 @@ enderio,8.2.12-beta,gui/sprites/icon/machine_state_type_new/active,review,Check 
 enderio,8.2.12-beta,gui/sprites/icon/machine_state_type_new/disabled,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/icon/machine_state_type_new/error,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/icon/machine_state_type_new/idle,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/match_components,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/powered_spawner_mode/capture,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/powered_spawner_mode/spawn,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/range_disable,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/range_enable,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/redstone_control/active_with_signal,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/redstone_control/active_without_signal,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/redstone_control/always_active,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/redstone_control/never_active,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/round_robin_disabled,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/round_robin_enabled,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/self_feed_disabled,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/icon/self_feed_enabled,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/sprites/icon/match_components,illustrated,
+enderio,8.2.12-beta,gui/sprites/icon/powered_spawner_mode/capture,illustrated,
+enderio,8.2.12-beta,gui/sprites/icon/powered_spawner_mode/spawn,illustrated,
+enderio,8.2.12-beta,gui/sprites/icon/range_disable,illustrated,
+enderio,8.2.12-beta,gui/sprites/icon/range_enable,illustrated,
+enderio,8.2.12-beta,gui/sprites/icon/redstone_control/active_with_signal,illustrated,
+enderio,8.2.12-beta,gui/sprites/icon/redstone_control/active_without_signal,illustrated,
+enderio,8.2.12-beta,gui/sprites/icon/redstone_control/always_active,illustrated,
+enderio,8.2.12-beta,gui/sprites/icon/redstone_control/never_active,illustrated,
+enderio,8.2.12-beta,gui/sprites/icon/round_robin_disabled,illustrated,
+enderio,8.2.12-beta,gui/sprites/icon/round_robin_enabled,illustrated,
+enderio,8.2.12-beta,gui/sprites/icon/self_feed_disabled,illustrated,
+enderio,8.2.12-beta,gui/sprites/icon/self_feed_enabled,illustrated,
 enderio,8.2.12-beta,gui/sprites/screen/alloy_smelter/lit_progress,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/screen/painting_machine/progress,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/screen/powered_spawner/capture_progress,review,Check interface layout and sprite bounds
@@ -358,8 +358,8 @@ enderio,8.2.12-beta,gui/sprites/screen/powered_spawner/spawn_progress,review,Che
 enderio,8.2.12-beta,gui/sprites/screen/sag_mill/grinding_ball_durability,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/screen/sag_mill/progress,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/screen/slice_and_splice/progress,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/screen/travel_anchor/not_visible,review,Check interface layout and sprite bounds
-enderio,8.2.12-beta,gui/sprites/screen/travel_anchor/visible,review,Check interface layout and sprite bounds
+enderio,8.2.12-beta,gui/sprites/screen/travel_anchor/not_visible,illustrated,
+enderio,8.2.12-beta,gui/sprites/screen/travel_anchor/visible,illustrated,
 enderio,8.2.12-beta,gui/sprites/vat_cover,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/widget/energy_bar_error,review,Check interface layout and sprite bounds
 enderio,8.2.12-beta,gui/sprites/widget/energy_bar_fill,review,Check interface layout and sprite bounds

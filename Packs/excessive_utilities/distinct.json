@@ -1,0 +1,18 @@
+[
+  [
+    "gui/sprites/filter/ignore_all_components_off",
+    "gui/sprites/filter/ignore_all_components_on"
+  ],
+  [
+    "gui/sprites/filter/ignore_damage_off",
+    "gui/sprites/filter/ignore_damage_on"
+  ],
+  [
+    "gui/sprites/filter/invert_off",
+    "gui/sprites/filter/invert_on"
+  ],
+  [
+    "gui/sprites/filter/use_tags_off",
+    "gui/sprites/filter/use_tags_on"
+  ]
+]

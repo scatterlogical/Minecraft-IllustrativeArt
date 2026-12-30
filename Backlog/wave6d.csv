@@ -536,13 +536,13 @@ dashpanels,2.1,gui/module_config/module_config,review,Check interface layout and
 dashpanels,2.1,gui/paint_brush/paint_brush,review,Check interface layout and sprite bounds
 dashpanels,2.1,gui/paint_brush/paint_wheel,review,Check interface layout and sprite bounds
 dashpanels,2.1,gui/sprites/container/panel/backdrop,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/sprites/container/panel/exit,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/sprites/container/panel/exit_highlighted,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/container/panel/exit,illustrated,
+dashpanels,2.1,gui/sprites/container/panel/exit_highlighted,illustrated,
 dashpanels,2.1,gui/sprites/container/panel/module_outline,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/sprites/container/panel/save,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/sprites/container/panel/save_highlighted,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/sprites/container/panel/write_name,review,Check interface layout and sprite bounds
-dashpanels,2.1,gui/sprites/container/panel/write_name_highlighted,review,Check interface layout and sprite bounds
+dashpanels,2.1,gui/sprites/container/panel/save,illustrated,
+dashpanels,2.1,gui/sprites/container/panel/save_highlighted,illustrated,
+dashpanels,2.1,gui/sprites/container/panel/write_name,illustrated,
+dashpanels,2.1,gui/sprites/container/panel/write_name_highlighted,illustrated,
 dashpanels,2.1,gui/sprites/icons/key_background,review,Check interface layout and sprite bounds
 dashpanels,2.1,gui/sprites/icons/mouse_left,review,Check interface layout and sprite bounds
 dashpanels,2.1,gui/sprites/icons/mouse_middle,review,Check interface layout and sprite bounds

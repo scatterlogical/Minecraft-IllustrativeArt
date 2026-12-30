@@ -220,8 +220,8 @@ crittersandcompanions,2.7.1,entity/stick_bug_2,review,Check mapped mesh UVs
 crittersandcompanions,2.7.1,entity/stick_bug_3,review,Check mapped mesh UVs
 crittersandcompanions,2.7.1,entity/weevil,review,Check mapped mesh UVs
 crittersandcompanions,2.7.1,gui/roly_poly_chest,review,Check interface layout and sprite bounds
-crittersandcompanions,2.7.1,gui/sprites/roly_poly/remove_chest,review,Check interface layout and sprite bounds
-crittersandcompanions,2.7.1,gui/sprites/roly_poly/remove_chest_highlighted,review,Check interface layout and sprite bounds
+crittersandcompanions,2.7.1,gui/sprites/roly_poly/remove_chest,illustrated,
+crittersandcompanions,2.7.1,gui/sprites/roly_poly/remove_chest_highlighted,illustrated,
 crittersandcompanions,2.7.1,item/acorn,illustrated,
 crittersandcompanions,2.7.1,item/acorn_hat,illustrated,
 crittersandcompanions,2.7.1,item/armor/acorn,review,Check mapped mesh UVs
@@ -329,9 +329,9 @@ lootr,1.21.1-1.11.38.127,chest_trapped_opened,review,Check mapped mesh UVs
 lootr,1.21.1-1.11.38.127,entity/decorated_pot/loot_pottery_pattern,review,Check mapped mesh UVs
 lootr,1.21.1-1.11.38.127,entity/loot_pot,review,Check mapped mesh UVs
 lootr,1.21.1-1.11.38.127,entity/loot_pot_open,review,Check mapped mesh UVs
-lootr,1.21.1-1.11.38.127,gui/sprites/toast/container_alert,review,Check interface layout and sprite bounds
-lootr,1.21.1-1.11.38.127,gui/sprites/toast/decay,review,Check interface layout and sprite bounds
-lootr,1.21.1-1.11.38.127,gui/sprites/toast/refresh,review,Check interface layout and sprite bounds
+lootr,1.21.1-1.11.38.127,gui/sprites/toast/container_alert,illustrated,
+lootr,1.21.1-1.11.38.127,gui/sprites/toast/decay,illustrated,
+lootr,1.21.1-1.11.38.127,gui/sprites/toast/refresh,illustrated,
 lootr,1.21.1-1.11.38.127,old_chest,review,Check mapped mesh UVs
 lootr,1.21.1-1.11.38.127,old_chest_opened,review,Check mapped mesh UVs
 lootr,1.21.1-1.11.38.127,old_chest_trapped,review,Check mapped mesh UVs

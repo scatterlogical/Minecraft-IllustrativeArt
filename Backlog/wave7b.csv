@@ -812,10 +812,10 @@ supplementaries,1.21.1-4.0.2,gui/slots/quiver,review,Check interface layout and 
 supplementaries,1.21.1-4.0.2,gui/sprites/blackboard/dye_button,review,Check interface layout and sprite bounds
 supplementaries,1.21.1-4.0.2,gui/sprites/blackboard/dye_outline,review,Check interface layout and sprite bounds
 supplementaries,1.21.1-4.0.2,gui/sprites/blackboard/outline,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/book/page_backward,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/book/page_backward_highlighted,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/book/page_forward,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/book/page_forward_highlighted,review,Check interface layout and sprite bounds
+supplementaries,1.21.1-4.0.2,gui/sprites/book/page_backward,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/book/page_backward_highlighted,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/book/page_forward,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/book/page_forward_highlighted,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/cannon/depleted,review,Check interface layout and sprite bounds
 supplementaries,1.21.1-4.0.2,gui/sprites/cannon/depleted_highlighted,review,Check interface layout and sprite bounds
 supplementaries,1.21.1-4.0.2,gui/sprites/cannon/empty,review,Check interface layout and sprite bounds
@@ -825,7 +825,7 @@ supplementaries,1.21.1-4.0.2,gui/sprites/cannon/maneuver_disabled,review,Check i
 supplementaries,1.21.1-4.0.2,gui/sprites/cannon/maneuver_highlighted,review,Check interface layout and sprite bounds
 supplementaries,1.21.1-4.0.2,gui/sprites/cannon/power,review,Check interface layout and sprite bounds
 supplementaries,1.21.1-4.0.2,gui/sprites/cannon/power_highlighted,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/config,review,Check interface layout and sprite bounds
+supplementaries,1.21.1-4.0.2,gui/sprites/config,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_charge_background,review,Check interface layout and sprite bounds
 supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_charge_progress,review,Check interface layout and sprite bounds
 supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_crosshair_aim,review,Check interface layout and sprite bounds
@@ -840,16 +840,16 @@ supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_trajectory_shown,review,Chec
 supplementaries,1.21.1-4.0.2,gui/sprites/hud/selectable_item_bar,review,Check interface layout and sprite bounds
 supplementaries,1.21.1-4.0.2,gui/sprites/hud/selectable_item_overlay,review,Check interface layout and sprite bounds
 supplementaries,1.21.1-4.0.2,gui/sprites/notice_board/paper,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/present/button,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/present/button_disabled,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/present/button_highlighted,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/present/button_selected,review,Check interface layout and sprite bounds
+supplementaries,1.21.1-4.0.2,gui/sprites/present/button,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/present/button_disabled,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/present/button_highlighted,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/present/button_selected,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/present/overlay,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/slot,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/trapped_present/button,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/trapped_present/button_disabled,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/trapped_present/button_highlighted,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/trapped_present/button_selected,review,Check interface layout and sprite bounds
+supplementaries,1.21.1-4.0.2,gui/sprites/slot,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/trapped_present/button,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/trapped_present/button_disabled,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/trapped_present/button_highlighted,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/trapped_present/button_selected,illustrated,
 supplementaries,1.21.1-4.0.2,gui/tattered_book,review,Check interface layout and sprite bounds
 supplementaries,1.21.1-4.0.2,gui/trapped_present_gui,review,Check interface layout and sprite bounds
 supplementaries,1.21.1-4.0.2,item/altimeter/altimeter,illustrated,

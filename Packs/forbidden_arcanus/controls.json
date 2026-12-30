@@ -1,0 +1,6 @@
+{
+  "gui/sprites/research/cancel": "cross normal",
+  "gui/sprites/research/cancel_highlighted": "cross hot",
+  "gui/sprites/research/confirm": "check normal",
+  "gui/sprites/research/confirm_highlighted": "check hot"
+}

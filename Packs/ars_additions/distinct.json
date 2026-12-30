@@ -33,5 +33,9 @@
     "item/wayfinder/wayfinder_30",
     "item/wayfinder/wayfinder_31",
     "item/wayfinder/wayfinder_blank"
+  ],
+  [
+    "gui/sprites/widget/button",
+    "gui/sprites/widget/button_highlighted"
   ]
 ]

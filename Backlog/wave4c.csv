@@ -744,20 +744,20 @@ excessive_utilities,1.11.0,gui/simple_machine,review,Check sprite layout
 excessive_utilities,1.11.0,gui/single_fluid_generator,review,Check sprite layout
 excessive_utilities,1.11.0,gui/single_item_generator,review,Check sprite layout
 excessive_utilities,1.11.0,gui/single_slot,review,Check sprite layout
-excessive_utilities,1.11.0,gui/sprites/arrow_right,review,Check sprite layout
-excessive_utilities,1.11.0,gui/sprites/button_down,review,Check sprite layout
-excessive_utilities,1.11.0,gui/sprites/button_up,review,Check sprite layout
+excessive_utilities,1.11.0,gui/sprites/arrow_right,illustrated,
+excessive_utilities,1.11.0,gui/sprites/button_down,illustrated,
+excessive_utilities,1.11.0,gui/sprites/button_up,illustrated,
 excessive_utilities,1.11.0,gui/sprites/enchanter_arrow_right,review,Check sprite layout
 excessive_utilities,1.11.0,gui/sprites/energy,review,Check sprite layout
 excessive_utilities,1.11.0,gui/sprites/energy_small,review,Check sprite layout
-excessive_utilities,1.11.0,gui/sprites/filter/ignore_all_components_off,review,Check sprite layout
-excessive_utilities,1.11.0,gui/sprites/filter/ignore_all_components_on,review,Check sprite layout
-excessive_utilities,1.11.0,gui/sprites/filter/ignore_damage_off,review,Check sprite layout
-excessive_utilities,1.11.0,gui/sprites/filter/ignore_damage_on,review,Check sprite layout
-excessive_utilities,1.11.0,gui/sprites/filter/invert_off,review,Check sprite layout
-excessive_utilities,1.11.0,gui/sprites/filter/invert_on,review,Check sprite layout
-excessive_utilities,1.11.0,gui/sprites/filter/use_tags_off,review,Check sprite layout
-excessive_utilities,1.11.0,gui/sprites/filter/use_tags_on,review,Check sprite layout
+excessive_utilities,1.11.0,gui/sprites/filter/ignore_all_components_off,illustrated,
+excessive_utilities,1.11.0,gui/sprites/filter/ignore_all_components_on,illustrated,
+excessive_utilities,1.11.0,gui/sprites/filter/ignore_damage_off,illustrated,
+excessive_utilities,1.11.0,gui/sprites/filter/ignore_damage_on,illustrated,
+excessive_utilities,1.11.0,gui/sprites/filter/invert_off,illustrated,
+excessive_utilities,1.11.0,gui/sprites/filter/invert_on,illustrated,
+excessive_utilities,1.11.0,gui/sprites/filter/use_tags_off,illustrated,
+excessive_utilities,1.11.0,gui/sprites/filter/use_tags_on,illustrated,
 excessive_utilities,1.11.0,gui/sprites/label/blue,review,Check sprite layout
 excessive_utilities,1.11.0,gui/sprites/label/bright_teal,review,Check sprite layout
 excessive_utilities,1.11.0,gui/sprites/label/dark_red,review,Check sprite layout
@@ -768,10 +768,10 @@ excessive_utilities,1.11.0,gui/sprites/label/quantum_quarry,review,Check sprite 
 excessive_utilities,1.11.0,gui/sprites/label/red,review,Check sprite layout
 excessive_utilities,1.11.0,gui/sprites/label/teal,review,Check sprite layout
 excessive_utilities,1.11.0,gui/sprites/label/yellow,review,Check sprite layout
-excessive_utilities,1.11.0,gui/sprites/redstone_mode/always_on,review,Check sprite layout
-excessive_utilities,1.11.0,gui/sprites/redstone_mode/redstone_off,review,Check sprite layout
-excessive_utilities,1.11.0,gui/sprites/redstone_mode/redstone_on,review,Check sprite layout
-excessive_utilities,1.11.0,gui/sprites/redstone_mode/redstone_pulse,review,Check sprite layout
+excessive_utilities,1.11.0,gui/sprites/redstone_mode/always_on,illustrated,
+excessive_utilities,1.11.0,gui/sprites/redstone_mode/redstone_off,illustrated,
+excessive_utilities,1.11.0,gui/sprites/redstone_mode/redstone_on,illustrated,
+excessive_utilities,1.11.0,gui/sprites/redstone_mode/redstone_pulse,illustrated,
 excessive_utilities,1.11.0,gui/sprites/resonator_arrow_right,review,Check sprite layout
 excessive_utilities,1.11.0,item/advanced_item_filter,illustrated,
 excessive_utilities,1.11.0,item/angel_ring/bat,illustrated,

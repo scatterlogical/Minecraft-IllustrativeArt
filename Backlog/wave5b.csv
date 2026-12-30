@@ -282,10 +282,10 @@ forbidden_arcanus,2.6.2,gui/sprites/icon/aureal,review,Needs dedicated drawing o
 forbidden_arcanus,2.6.2,gui/sprites/icon/blood,review,Needs dedicated drawing or model verification
 forbidden_arcanus,2.6.2,gui/sprites/icon/experience,review,Needs dedicated drawing or model verification
 forbidden_arcanus,2.6.2,gui/sprites/icon/souls,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/cancel,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/cancel_highlighted,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/confirm,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/confirm_highlighted,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/cancel,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/cancel_highlighted,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/confirm,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/confirm_highlighted,illustrated,
 forbidden_arcanus,2.6.2,gui/sprites/research/frame/advanced,review,Needs dedicated drawing or model verification
 forbidden_arcanus,2.6.2,gui/sprites/research/frame/advanced_locked,review,Needs dedicated drawing or model verification
 forbidden_arcanus,2.6.2,gui/sprites/research/frame/advanced_locked_highlighted,review,Needs dedicated drawing or model verification

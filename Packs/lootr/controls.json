@@ -1,0 +1,5 @@
+{
+  "gui/sprites/toast/container_alert": "box normal alert",
+  "gui/sprites/toast/decay": "clock normal",
+  "gui/sprites/toast/refresh": "reset normal"
+}

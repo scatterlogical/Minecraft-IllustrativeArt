@@ -61,5 +61,13 @@
     "block/item_conduit_in_out_in",
     "block/item_conduit_in_out_out",
     "block/item_conduit_out"
+  ],
+  [
+    "gui/sprites/icon/round_robin_disabled",
+    "gui/sprites/icon/round_robin_enabled"
+  ],
+  [
+    "gui/sprites/icon/self_feed_disabled",
+    "gui/sprites/icon/self_feed_enabled"
   ]
 ]

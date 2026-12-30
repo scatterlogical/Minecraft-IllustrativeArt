@@ -249,13 +249,13 @@ immersiveengineering,12.4.2-194,gui/chunk_loader,review,Check interface layout a
 immersiveengineering,12.4.2-194,gui/machine_interface,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/radio_tower,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/shelf,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/arc_furnace/distribute,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/arc_furnace/distribute_hover,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/arc_furnace/distribute,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/arc_furnace/distribute_hover,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/arc_furnace/progress,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/assembler/clear,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/assembler/clear_hovered,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/assembler/no_recursive,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/assembler/recursive,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/assembler/clear,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/assembler/clear_hovered,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/assembler/no_recursive,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/assembler/recursive,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/assembler/tank_overlay,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/circuit_table/register_button,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/cloche/progress,review,Check interface layout and sprite bounds
@@ -290,33 +290,33 @@ immersiveengineering,12.4.2-194,gui/sprites/hud/toast_manual,review,Check interf
 immersiveengineering,12.4.2-194,gui/sprites/hud/with_flame,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/item_batcher/mode_all,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/item_batcher/mode_single,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/add_button,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/add_button,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/machine_interface/color_button,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/delete,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/delete_hovered,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/down,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/down_hovered,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/delete,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/delete_hovered,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/down,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/down_hovered,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/machine_interface/select_box,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/machine_interface/select_button,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/up,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/machine_interface/up_hovered,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/up,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/machine_interface/up_hovered,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/mixer/output_all,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/mixer/output_bottom,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/mixer/progress,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/mod_workbench/page_left,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/mod_workbench/page_right,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/radio_tower/save,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/mod_workbench/page_left,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/mod_workbench/page_right,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/radio_tower/save,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/radio_tower/save_color,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/radio_tower/save_hovered,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/radio_tower/save_hovered,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/color_false,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/color_true,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/input,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/output,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/input,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/redstone_configuration/output,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/refinery/tank_overlay,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/revolver/drum_extend,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/revolver/drum_second,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/revolver/drum_single,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/shelf/swap,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/shelf/swap,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/center,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/left,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/slider_horizontal/right,review,Check interface layout and sprite bounds
@@ -327,12 +327,12 @@ immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/button_center,review
 immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/button_top,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/center,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/slider_vertical/top,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/sorter/components,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/sorter/damage,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/sorter/no_components,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/sorter/no_damage,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/sorter/no_tags,review,Check interface layout and sprite bounds
-immersiveengineering,12.4.2-194,gui/sprites/sorter/tags,review,Check interface layout and sprite bounds
+immersiveengineering,12.4.2-194,gui/sprites/sorter/components,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/sorter/damage,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/sorter/no_components,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/sorter/no_damage,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/sorter/no_tags,illustrated,
+immersiveengineering,12.4.2-194,gui/sprites/sorter/tags,illustrated,
 immersiveengineering,12.4.2-194,gui/sprites/squeezer/tank_overlay,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/switchboard/empty,review,Check interface layout and sprite bounds
 immersiveengineering,12.4.2-194,gui/sprites/switchboard/ident,review,Check interface layout and sprite bounds

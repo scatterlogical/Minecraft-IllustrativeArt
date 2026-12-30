@@ -96,5 +96,45 @@
     "item/universal_block_remover",
     "item/universal_key_changer",
     "item/universal_owner_changer"
+  ],
+  [
+    "gui/sprites/alarm/play_sound",
+    "gui/sprites/alarm/play_sound_highlighted"
+  ],
+  [
+    "gui/sprites/sc_manual/customizable",
+    "gui/sprites/sc_manual/customizable_highlighted"
+  ],
+  [
+    "gui/sprites/sc_manual/explosive",
+    "gui/sprites/sc_manual/explosive_highlighted"
+  ],
+  [
+    "gui/sprites/sc_manual/has_modules",
+    "gui/sprites/sc_manual/has_modules_highlighted"
+  ],
+  [
+    "gui/sprites/sc_manual/has_options",
+    "gui/sprites/sc_manual/has_options_highlighted"
+  ],
+  [
+    "gui/sprites/sc_manual/link_out",
+    "gui/sprites/sc_manual/link_out_highlighted"
+  ],
+  [
+    "gui/sprites/sc_manual/lockable",
+    "gui/sprites/sc_manual/lockable_highlighted"
+  ],
+  [
+    "gui/sprites/sc_manual/ownable",
+    "gui/sprites/sc_manual/ownable_highlighted"
+  ],
+  [
+    "gui/sprites/sc_manual/passcode_protected",
+    "gui/sprites/sc_manual/passcode_protected_highlighted"
+  ],
+  [
+    "gui/sprites/sc_manual/view_activated",
+    "gui/sprites/sc_manual/view_activated_highlighted"
   ]
 ]

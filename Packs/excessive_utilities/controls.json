@@ -1,0 +1,17 @@
+{
+  "gui/sprites/arrow_right": "arrow normal",
+  "gui/sprites/button_down": "!down normal",
+  "gui/sprites/button_up": "!up normal",
+  "gui/sprites/filter/ignore_all_components_off": "box off cross",
+  "gui/sprites/filter/ignore_all_components_on": "box primary check",
+  "gui/sprites/filter/ignore_damage_off": "sword off cross",
+  "gui/sprites/filter/ignore_damage_on": "sword primary check",
+  "gui/sprites/filter/invert_off": "shuffle off cross",
+  "gui/sprites/filter/invert_on": "shuffle primary check",
+  "gui/sprites/filter/use_tags_off": "tag off cross",
+  "gui/sprites/filter/use_tags_on": "tag primary check",
+  "gui/sprites/redstone_mode/always_on": "infinity normal",
+  "gui/sprites/redstone_mode/redstone_off": "power normal cross",
+  "gui/sprites/redstone_mode/redstone_on": "power normal check",
+  "gui/sprites/redstone_mode/redstone_pulse": "pulse normal"
+}

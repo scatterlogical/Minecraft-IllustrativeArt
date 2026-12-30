@@ -5,6 +5,15 @@ const trace=(d,c,w,fill='none')=>'<path stroke-linejoin="round" stroke-linecap="
 const group=(t,b)=>'<g transform="'+t+'">'+b+'</g>'
 const box=(x,y,w,h,c,r=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+c+'"/>'
 const signs={
+ horizontal:'M3 6H21V18H3ZM12 6V18',vertical:'M6 3H18V21H6ZM6 12H18',
+ unlock:'M4 10H20V21H4ZM7 10V7Q8 1 14 4M12 14V17',
+ pin:'M12 22Q-5 3 12 3Q29 3 12 22ZM12 10v.3',pulse:'M2 16H7V6H15V16H22',
+ one:'M8 8L13 4V20M8 20H18',two:'M5 6Q15 0 18 8L5 20H19',five:'M19 4H6V11H18V20H5',
+ ten:'M3 7L6 4V20M12 4H21V20H12Z',auto:'M4 20L12 3 20 20M8 14H16',
+ thirds:'M3 8H21M3 16H21M8 3V21M16 3V21',printer:'M7 9V3H17V9M6 17H3V9H21V17H18M7 14H17V21H7Z',
+ team:'M11 8A4 4 0 1 1 3 8A4 4 0 1 1 11 8M2 20Q6 9 13 20ZM15 5Q23 8 15 12M16 14L21 20H17',
+ house:'M3 11L12 3 21 11H19V21H5V11ZM10 21V14H14V21',infinity:'M12 12C0-6 0 30 12 12C24-6 24 30 12 12Z',
+ explosion:'M3 3L10 7 14 2 15 9 22 7 18 13 22 19 14 17 9 22 8 16 2 16 6 11Z',
  sword:'M3 21L9 15M4 12L12 20M7 13L16 4 21 3 20 8 11 17Z',bucket:'M3 6H21L18 20H6ZM5 8Q12 20 19 8',
  energy:'M14 2L4 14H11L9 22 20 9H13Z',filter:'M3 4H21L14 12V19L10 21V12Z',dust:'M3 20L9 10 15 12 21 20ZM14 4h.1M5 7h.1',
  move:'M3 12H21M12 3V21M6 9L3 12 6 15M18 9L21 12 18 15M9 6L12 3 15 6M9 18L12 21 15 18',

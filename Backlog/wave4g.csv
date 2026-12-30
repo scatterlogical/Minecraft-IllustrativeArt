@@ -90,20 +90,20 @@ bibliocraft,1.6.6,gui/potion_shelf,review,Needs dedicated drawing or model verif
 bibliocraft,1.6.6,gui/printing_table,review,Needs dedicated drawing or model verification
 bibliocraft,1.6.6,gui/shelf,review,Needs dedicated drawing or model verification
 bibliocraft,1.6.6,gui/slotted_book,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/sprites/check,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/sprites/delete,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/sprites/delete_highlighted,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/sprites/edit,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/sprites/edit_highlighted,review,Needs dedicated drawing or model verification
+bibliocraft,1.6.6,gui/sprites/check,illustrated,
+bibliocraft,1.6.6,gui/sprites/delete,illustrated,
+bibliocraft,1.6.6,gui/sprites/delete_highlighted,illustrated,
+bibliocraft,1.6.6,gui/sprites/edit,illustrated,
+bibliocraft,1.6.6,gui/sprites/edit_highlighted,illustrated,
 bibliocraft,1.6.6,gui/sprites/experience_bar_background,review,Needs dedicated drawing or model verification
 bibliocraft,1.6.6,gui/sprites/experience_bar_progress,review,Needs dedicated drawing or model verification
 bibliocraft,1.6.6,gui/sprites/level,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/sprites/locate,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/sprites/locate_highlighted,review,Needs dedicated drawing or model verification
+bibliocraft,1.6.6,gui/sprites/locate,illustrated,
+bibliocraft,1.6.6,gui/sprites/locate_highlighted,illustrated,
 bibliocraft,1.6.6,gui/sprites/printing_table_progress,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/sprites/remove,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/sprites/remove_highlighted,review,Needs dedicated drawing or model verification
-bibliocraft,1.6.6,gui/sprites/x,review,Needs dedicated drawing or model verification
+bibliocraft,1.6.6,gui/sprites/remove,illustrated,
+bibliocraft,1.6.6,gui/sprites/remove_highlighted,illustrated,
+bibliocraft,1.6.6,gui/sprites/x,illustrated,
 bibliocraft,1.6.6,gui/stockroom_catalog,review,Needs dedicated drawing or model verification
 bibliocraft,1.6.6,gui/typewriter_page,review,Needs dedicated drawing or model verification
 bibliocraft,1.6.6,item/big_book,illustrated,

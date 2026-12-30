@@ -1,0 +1,18 @@
+[
+  [
+    "gui/sprites/delete",
+    "gui/sprites/delete_highlighted"
+  ],
+  [
+    "gui/sprites/edit",
+    "gui/sprites/edit_highlighted"
+  ],
+  [
+    "gui/sprites/locate",
+    "gui/sprites/locate_highlighted"
+  ],
+  [
+    "gui/sprites/remove",
+    "gui/sprites/remove_highlighted"
+  ]
+]
