@@ -41,14 +41,14 @@ create_abyss,unknown,block/geothermal/geothermal_vent,review,Check original spri
 create_abyss,unknown,block/magma,review,Check original sprite metadata and geometry
 create_abyss,unknown,block/magma_glow,review,Check original sprite metadata and geometry
 create_abyss,unknown,block/volcanic_vent,review,Check original sprite metadata and geometry
-create_abyss,unknown,entity/abyssal_cuttlefish,review,Check mesh UV layout
-create_abyss,unknown,entity/abyssal_cuttlefish_glowing,review,Check mesh UV layout
-create_abyss,unknown,entity/amphistium,review,Check mesh UV layout
-create_abyss,unknown,entity/amphistium_glowing,review,Check mesh UV layout
-create_abyss,unknown,entity/cookiecutter_shark_texture,review,Check mesh UV layout
-create_abyss,unknown,entity/giant_isopod,review,Check mesh UV layout
-create_abyss,unknown,entity/magmatic_snail,review,Check mesh UV layout
-create_abyss,unknown,entity/pelican_eel,review,Check mesh UV layout
+create_abyss,unknown,entity/abyssal_cuttlefish,illustrated,
+create_abyss,unknown,entity/abyssal_cuttlefish_glowing,illustrated,
+create_abyss,unknown,entity/amphistium,illustrated,
+create_abyss,unknown,entity/amphistium_glowing,illustrated,
+create_abyss,unknown,entity/cookiecutter_shark_texture,illustrated,
+create_abyss,unknown,entity/giant_isopod,illustrated,
+create_abyss,unknown,entity/magmatic_snail,illustrated,
+create_abyss,unknown,entity/pelican_eel,illustrated,
 create_abyss,unknown,gui/pda,review,Check GUI sheet offsets and states
 create_abyss,unknown,item/music_disc_seafoam,illustrated,
 create_abyss,unknown,item/music_disc_snells_window,illustrated,
@@ -105,9 +105,9 @@ createaddition,1.7.2,block/modular_accumulator/block_connected_old2,native,Prese
 createaddition,1.7.2,block/modular_accumulator/block_top_connected_old,native,Preserve native behaviour
 createaddition,1.7.2,block/servo_motor/block,illustrated,
 createaddition,1.7.2,block/tesla_coil/tesla_coil_old,native,Preserve native behaviour
-createaddition,1.7.2,entity/liquid_hat,review,Check mesh UV layout
+createaddition,1.7.2,entity/liquid_hat,illustrated,
 createaddition,1.7.2,entity/overcharged_hammer_old,native,Preserve native behaviour
-createaddition,1.7.2,entity/soda_can,review,Check mesh UV layout
+createaddition,1.7.2,entity/soda_can,illustrated,
 createaddition,1.7.2,entity/soda_can_old,native,Preserve native behaviour
 createaddition,1.7.2,item/chocolate_cake,illustrated,
 createaddition,1.7.2,item/connector,illustrated,
@@ -179,8 +179,8 @@ sawmill,1.21-1.8.1,block/sawmill_front,illustrated,
 sawmill,1.21-1.8.1,block/sawmill_middle,illustrated,
 sawmill,1.21-1.8.1,block/sawmill_side,illustrated,
 sawmill,1.21-1.8.1,block/sawmill_top,illustrated,
-sawmill,1.21-1.8.1,entity/villager/profession/carpenter,review,Check mesh UV layout
-sawmill,1.21-1.8.1,entity/zombie_villager/profession/carpenter,review,Check mesh UV layout
+sawmill,1.21-1.8.1,entity/villager/profession/carpenter,illustrated,
+sawmill,1.21-1.8.1,entity/zombie_villager/profession/carpenter,illustrated,
 sawmill,1.21-1.8.1,gui/container/sawmill,review,Check GUI sheet offsets and states
 sawmill,1.21-1.8.1,gui/container/sawmill_search,review,Check GUI sheet offsets and states
 sawmill,1.21-1.8.1,gui/container/sawmill_search_wide,review,Check GUI sheet offsets and states

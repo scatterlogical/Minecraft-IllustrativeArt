@@ -57,8 +57,6 @@
     "gui/icons/buffer_square": "Check interface layout and sprite bounds",
     "gui/icons/generic_cube": "Check interface layout and sprite bounds",
     "gui/icons/liquid": "Check interface layout and sprite bounds",
-    "models/armor/test": "Check mapped mesh UVs",
-    "models/armor/test2": "Check mapped mesh UVs",
     "particles/soft": "Check particle transparency and timing",
     "shaders/finite_laserr": "Check shader or layer alignment and tint",
     "shaders/laser_large": "Check shader or layer alignment and tint",

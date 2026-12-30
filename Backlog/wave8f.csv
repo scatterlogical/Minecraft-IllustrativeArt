@@ -33,89 +33,89 @@ actuallyadditions,1.3.26,logo,review,Needs dedicated drawing or model verificati
 aether,1.5.10,blur/inebriation_vignette,review,Check renderer and layer alignment
 aether,1.5.10,blur/remedy_vignette,review,Check renderer and layer alignment
 aether,1.5.10,blur/shield_of_repulsion_vignette,review,Check renderer and layer alignment
-aether,1.5.10,entity/mobs/aerwhale/aerwhale_classic,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/arctic_moa/arctic_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/arctic_moa/arctic_moa_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/battle_sentry_moa/battle_sentry_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/battle_sentry_moa/battle_sentry_moa_emissive,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/battle_sentry_moa/battle_sentry_moa_hat,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/battle_sentry_moa/battle_sentry_moa_hat_emissive,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/battle_sentry_moa/battle_sentry_moa_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/battle_sentry_moa/battle_sentry_moa_saddle_emissive,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/boko_yellow/boko_yellow,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/boko_yellow/boko_yellow_hat,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/boko_yellow/boko_yellow_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/bronze_moa/bronze_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/brown_moa/brown_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/chicken_moa/chicken_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/chicken_moa/chicken_moa_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/cockatrice_moa/cockatrice_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/cockatrice_moa/cockatrice_moa_emissive,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/cockatrice_moa/cockatrice_moa_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/construction_bot/construction_bot,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/construction_bot/construction_bot_emissive,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/construction_bot/construction_bot_hat,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/construction_bot/construction_bot_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/crookjaw_purple/crookjaw_purple,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/crookjaw_purple/crookjaw_purple_emissive,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/crookjaw_purple/crookjaw_purple_hat,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/crookjaw_purple/crookjaw_purple_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/frozen_phoenix/frozen_phoenix,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/frozen_phoenix/frozen_phoenix_emissive,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/frozen_phoenix/frozen_phoenix_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/gargoyle_moa/gargoyle_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/gargoyle_moa/gargoyle_moa_hat,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/gargoyle_moa/gargoyle_moa_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/gharrix_red/gharrix_red,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/gharrix_red/gharrix_red_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/gilded_gharrix/gilded_gharrix,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/gilded_gharrix/gilded_gharrix_hat,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/gilded_gharrix/gilded_gharrix_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/gold_moa/gold_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/green_moa/green_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/halcian_pink/halcian_pink,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/halcian_pink/halcian_pink_hat,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/halcian_pink/halcian_pink_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/medical_bot/medical_bot,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/medical_bot/medical_bot_emissive,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/medical_bot/medical_bot_hat,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/medical_bot/medical_bot_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/molten_moa/molten_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/molten_moa/molten_moa_emissive,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/molten_moa/molten_moa_hat,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/molten_moa/molten_moa_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/mossy_statue_moa/mossy_statue_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/mossy_statue_moa/mossy_statue_moa_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/orange_moa/orange_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/peacock_moa/peacock_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/peacock_moa/peacock_moa_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/phoenix_moa/phoenix_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/phoenix_moa/phoenix_moa_emissive,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/phoenix_moa/phoenix_moa_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/pink_moa/pink_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/prehistoric_moa/prehistoric_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/prehistoric_moa/prehistoric_moa_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/purple_moa/purple_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/red_moa/red_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/sentry_moa/sentry_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/sentry_moa/sentry_moa_emissive,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/sentry_moa/sentry_moa_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/silver_moa/silver_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/skeleton_moa/skeleton_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/skeleton_moa/skeleton_moa_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/stratus/stratus,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/stratus/stratus_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/tivalier_green/tivalier_green,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/tivalier_green/tivalier_green_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/undead_moa/undead_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/undead_moa/undead_moa_emissive,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/undead_moa/undead_moa_hat,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/undead_moa/undead_moa_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/valkyrie_moa/valkyrie_moa,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/valkyrie_moa/valkyrie_moa_hat,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/moa/skins/valkyrie_moa/valkyrie_moa_saddle,review,Check mapped mesh UVs
-aether,1.5.10,entity/mobs/zephyr/zephyr_classic,review,Check mapped mesh UVs
-aether,1.5.10,entity/projectile/crystals/electric_ball,review,Check mapped mesh UVs
+aether,1.5.10,entity/mobs/aerwhale/aerwhale_classic,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/arctic_moa/arctic_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/arctic_moa/arctic_moa_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/battle_sentry_moa/battle_sentry_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/battle_sentry_moa/battle_sentry_moa_emissive,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/battle_sentry_moa/battle_sentry_moa_hat,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/battle_sentry_moa/battle_sentry_moa_hat_emissive,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/battle_sentry_moa/battle_sentry_moa_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/battle_sentry_moa/battle_sentry_moa_saddle_emissive,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/boko_yellow/boko_yellow,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/boko_yellow/boko_yellow_hat,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/boko_yellow/boko_yellow_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/bronze_moa/bronze_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/brown_moa/brown_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/chicken_moa/chicken_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/chicken_moa/chicken_moa_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/cockatrice_moa/cockatrice_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/cockatrice_moa/cockatrice_moa_emissive,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/cockatrice_moa/cockatrice_moa_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/construction_bot/construction_bot,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/construction_bot/construction_bot_emissive,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/construction_bot/construction_bot_hat,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/construction_bot/construction_bot_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/crookjaw_purple/crookjaw_purple,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/crookjaw_purple/crookjaw_purple_emissive,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/crookjaw_purple/crookjaw_purple_hat,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/crookjaw_purple/crookjaw_purple_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/frozen_phoenix/frozen_phoenix,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/frozen_phoenix/frozen_phoenix_emissive,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/frozen_phoenix/frozen_phoenix_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/gargoyle_moa/gargoyle_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/gargoyle_moa/gargoyle_moa_hat,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/gargoyle_moa/gargoyle_moa_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/gharrix_red/gharrix_red,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/gharrix_red/gharrix_red_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/gilded_gharrix/gilded_gharrix,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/gilded_gharrix/gilded_gharrix_hat,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/gilded_gharrix/gilded_gharrix_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/gold_moa/gold_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/green_moa/green_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/halcian_pink/halcian_pink,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/halcian_pink/halcian_pink_hat,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/halcian_pink/halcian_pink_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/medical_bot/medical_bot,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/medical_bot/medical_bot_emissive,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/medical_bot/medical_bot_hat,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/medical_bot/medical_bot_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/molten_moa/molten_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/molten_moa/molten_moa_emissive,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/molten_moa/molten_moa_hat,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/molten_moa/molten_moa_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/mossy_statue_moa/mossy_statue_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/mossy_statue_moa/mossy_statue_moa_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/orange_moa/orange_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/peacock_moa/peacock_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/peacock_moa/peacock_moa_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/phoenix_moa/phoenix_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/phoenix_moa/phoenix_moa_emissive,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/phoenix_moa/phoenix_moa_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/pink_moa/pink_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/prehistoric_moa/prehistoric_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/prehistoric_moa/prehistoric_moa_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/purple_moa/purple_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/red_moa/red_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/sentry_moa/sentry_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/sentry_moa/sentry_moa_emissive,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/sentry_moa/sentry_moa_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/silver_moa/silver_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/skeleton_moa/skeleton_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/skeleton_moa/skeleton_moa_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/stratus/stratus,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/stratus/stratus_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/tivalier_green/tivalier_green,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/tivalier_green/tivalier_green_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/undead_moa/undead_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/undead_moa/undead_moa_emissive,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/undead_moa/undead_moa_hat,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/undead_moa/undead_moa_saddle,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/valkyrie_moa/valkyrie_moa,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/valkyrie_moa/valkyrie_moa_hat,illustrated,
+aether,1.5.10,entity/mobs/moa/skins/valkyrie_moa/valkyrie_moa_saddle,illustrated,
+aether,1.5.10,entity/mobs/zephyr/zephyr_classic,illustrated,
+aether,1.5.10,entity/projectile/crystals/electric_ball,illustrated,
 aether,1.5.10,font/logomarks,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/menu_api/menu_icon_aether,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/sprites/boss_bar/slider,illustrated,
@@ -243,16 +243,16 @@ aether,1.5.10,gui/title/aether,review,Check interface layout and sprite bounds
 aether,1.5.10,item/miscellaneous/skyroot_chest_boat,illustrated,
 aether,1.5.10,item/miscellaneous/skyroot_door,illustrated,
 aether,1.5.10,item/miscellaneous/skyroot_hanging_sign,illustrated,
-aether,1.5.10,models/accessory/capes/agility_cape_accessory,review,Check mapped mesh UVs
-aether,1.5.10,models/accessory/capes/blue_cape_accessory,review,Check mapped mesh UVs
-aether,1.5.10,models/accessory/capes/red_cape_accessory,review,Check mapped mesh UVs
-aether,1.5.10,models/accessory/capes/swet_cape_accessory,review,Check mapped mesh UVs
-aether,1.5.10,models/accessory/capes/swuff_accessory,review,Check mapped mesh UVs
-aether,1.5.10,models/accessory/capes/valkyrie_cape_accessory,review,Check mapped mesh UVs
-aether,1.5.10,models/accessory/capes/white_cape_accessory,review,Check mapped mesh UVs
-aether,1.5.10,models/accessory/capes/yellow_cape_accessory,review,Check mapped mesh UVs
-aether,1.5.10,models/perks/halo,review,Check mapped mesh UVs
-aether,1.5.10,models/perks/halo_grayscale,review,Check mapped mesh UVs
+aether,1.5.10,models/accessory/capes/agility_cape_accessory,illustrated,
+aether,1.5.10,models/accessory/capes/blue_cape_accessory,illustrated,
+aether,1.5.10,models/accessory/capes/red_cape_accessory,illustrated,
+aether,1.5.10,models/accessory/capes/swet_cape_accessory,illustrated,
+aether,1.5.10,models/accessory/capes/swuff_accessory,illustrated,
+aether,1.5.10,models/accessory/capes/valkyrie_cape_accessory,illustrated,
+aether,1.5.10,models/accessory/capes/white_cape_accessory,illustrated,
+aether,1.5.10,models/accessory/capes/yellow_cape_accessory,illustrated,
+aether,1.5.10,models/perks/halo,illustrated,
+aether,1.5.10,models/perks/halo_grayscale,illustrated,
 aether,1.5.10,trims/color_palettes/golden_amber,review,Check mapped mesh UVs
 aether,1.5.10,trims/color_palettes/gravitite,review,Check mapped mesh UVs
 aether,1.5.10,trims/color_palettes/zanite,review,Check mapped mesh UVs
@@ -871,8 +871,8 @@ guideme,21.1.19,guide/diamond,review,Check book page and illustration layout
 guideme,21.1.19,item/guide,illustrated,
 ldlib2,2.2.44,block/machine_coil_cupronickel,illustrated,
 ldlib2,2.2.44,block/machine_coil_cupronickel_bloom,illustrated,
-ldlib2,2.2.44,block/machine_coil_cupronickel_bloom_ctm,review,Check connected tile layout and joins
-ldlib2,2.2.44,block/machine_coil_cupronickel_ctm,review,Check connected tile layout and joins
+ldlib2,2.2.44,block/machine_coil_cupronickel_bloom_ctm,illustrated,
+ldlib2,2.2.44,block/machine_coil_cupronickel_ctm,illustrated,
 ldlib2,2.2.44,gui/background,review,Check interface layout and sprite bounds
 ldlib2,2.2.44,gui/background_inverse,review,Check interface layout and sprite bounds
 ldlib2,2.2.44,gui/bordered_background,review,Check interface layout and sprite bounds
@@ -1110,8 +1110,8 @@ not_enough_glyphs,4.6.2,mob_effect/contingency,illustrated,
 not_enough_glyphs,4.6.2,mob_effect/grow,illustrated,
 not_enough_glyphs,4.6.2,mob_effect/shrink,illustrated,
 not_enough_glyphs,4.6.2,mob_effect/stuffed,illustrated,
-rearm,2.6.1,entity/netherite_shield_base,review,Check mapped mesh UVs
-rearm,2.6.1,entity/netherite_shield_base_nopattern,review,Check mapped mesh UVs
+rearm,2.6.1,entity/netherite_shield_base,illustrated,
+rearm,2.6.1,entity/netherite_shield_base_nopattern,illustrated,
 rearm,2.6.1,gui/sprites/hud/heart/bleeding_full,review,Check interface layout and sprite bounds
 rearm,2.6.1,gui/sprites/hud/heart/bleeding_full_blinking,review,Check interface layout and sprite bounds
 rearm,2.6.1,gui/sprites/hud/heart/bleeding_half,review,Check interface layout and sprite bounds

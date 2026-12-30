@@ -256,9 +256,9 @@ simulated,1.3.2,effects/cracks,review,Check particle transparency and timing
 simulated,1.3.2,effects/diagram_palette,review,Check particle transparency and timing
 simulated,1.3.2,effects/dither,review,Check particle transparency and timing
 simulated,1.3.2,effects/fire_palette,review,Check particle transparency and timing
-simulated,1.3.2,entity/diagram_large,review,Check mapped mesh UVs
-simulated,1.3.2,entity/diagram_medium,review,Check mapped mesh UVs
-simulated,1.3.2,entity/diagram_small,review,Check mapped mesh UVs
+simulated,1.3.2,entity/diagram_large,illustrated,
+simulated,1.3.2,entity/diagram_medium,illustrated,
+simulated,1.3.2,entity/diagram_small,illustrated,
 simulated,1.3.2,gui/advancement,review,Check interface layout and sprite bounds
 simulated,1.3.2,gui/altitude_sensor,review,Check interface layout and sprite bounds
 simulated,1.3.2,gui/assembler,review,Check interface layout and sprite bounds

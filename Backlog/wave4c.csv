@@ -715,13 +715,13 @@ excessive_utilities,1.11.0,block/wireless_fe_battery/top,illustrated,
 excessive_utilities,1.11.0,block/wireless_fe_transmitter/bottom,illustrated,
 excessive_utilities,1.11.0,block/wireless_fe_transmitter/side,illustrated,
 excessive_utilities,1.11.0,block/wireless_fe_transmitter/top,illustrated,
-excessive_utilities,1.11.0,entity/angel_wing/angel,review,Check mapped mesh UVs
-excessive_utilities,1.11.0,entity/angel_wing/bat,review,Check mapped mesh UVs
-excessive_utilities,1.11.0,entity/angel_wing/butterfly,review,Check mapped mesh UVs
-excessive_utilities,1.11.0,entity/angel_wing/chicken,review,Check mapped mesh UVs
-excessive_utilities,1.11.0,entity/angel_wing/demon,review,Check mapped mesh UVs
-excessive_utilities,1.11.0,entity/angel_wing/feather,review,Check mapped mesh UVs
-excessive_utilities,1.11.0,entity/angel_wing/gold,review,Check mapped mesh UVs
+excessive_utilities,1.11.0,entity/angel_wing/angel,illustrated,
+excessive_utilities,1.11.0,entity/angel_wing/bat,illustrated,
+excessive_utilities,1.11.0,entity/angel_wing/butterfly,illustrated,
+excessive_utilities,1.11.0,entity/angel_wing/chicken,illustrated,
+excessive_utilities,1.11.0,entity/angel_wing/demon,illustrated,
+excessive_utilities,1.11.0,entity/angel_wing/feather,illustrated,
+excessive_utilities,1.11.0,entity/angel_wing/gold,illustrated,
 excessive_utilities,1.11.0,gui/crusher,review,Check sprite layout
 excessive_utilities,1.11.0,gui/double_item_generator,review,Check sprite layout
 excessive_utilities,1.11.0,gui/enchanter,review,Check sprite layout

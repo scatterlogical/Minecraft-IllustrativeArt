@@ -3,13 +3,6 @@
   "version": "2.7.22",
   "native": {},
   "review": {
-    "entity/fish/largemouth_bass": "Check mapped mesh UVs",
-    "entity/rod/hook/double_obsidian_hook": "Check mapped mesh UVs",
-    "entity/rod/hook/glowstone_hook": "Check mapped mesh UVs",
-    "entity/rod/hook/obsidian_hook": "Check mapped mesh UVs",
-    "entity/rod/hook/obsidian_note_hook": "Check mapped mesh UVs",
-    "entity/rod/hook/quartz_hook": "Check mapped mesh UVs",
-    "entity/rod/hook/soul_sand_hook": "Check mapped mesh UVs",
     "gui/container/fish_trap": "Check interface layout and sprite bounds",
     "gui/container/tackle_box": "Check interface layout and sprite bounds"
   }

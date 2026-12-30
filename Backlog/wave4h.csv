@@ -326,7 +326,7 @@ extradisks,1.21.1-4.0.15,item/infinite_item_storage_disk,illustrated,
 extradisks,1.21.1-4.0.15,item/infinite_item_storage_part,illustrated,
 logisticsnetworks,1.17.2,block/desktop,illustrated,
 logisticsnetworks,1.17.2,block/server_rack,illustrated,
-logisticsnetworks,1.17.2,entity/node,review,Needs dedicated drawing or model verification
+logisticsnetworks,1.17.2,entity/node,illustrated,
 logisticsnetworks,1.17.2,gui/filter_copy,review,Needs dedicated drawing or model verification
 logisticsnetworks,1.17.2,gui/filter_paste,review,Needs dedicated drawing or model verification
 logisticsnetworks,1.17.2,gui/filter_resource_rotation,review,Needs dedicated drawing or model verification

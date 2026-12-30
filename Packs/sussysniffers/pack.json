@@ -2,15 +2,5 @@
   "namespace": "sussysniffers",
   "version": "1.21.1-0.1.3",
   "native": {},
-  "review": {
-    "entity/sniffer/azalea": "Check mesh UV layout",
-    "entity/sniffer/bedrock": "Check mesh UV layout",
-    "entity/sniffer/cherry": "Check mesh UV layout",
-    "entity/sniffer/dark": "Check mesh UV layout",
-    "entity/sniffer/end": "Check mesh UV layout",
-    "entity/sniffer/nether": "Check mesh UV layout",
-    "entity/sniffer/purple": "Check mesh UV layout",
-    "entity/sniffer/saddle": "Check mesh UV layout",
-    "entity/sniffer/sculk": "Check mesh UV layout"
-  }
+  "review": {}
 }

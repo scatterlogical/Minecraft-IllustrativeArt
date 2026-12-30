@@ -2,24 +2,5 @@
   "namespace": "dyenamicsandfriends",
   "version": "1.21.1-2.2.2",
   "native": {},
-  "review": {
-    "entity/sleep_tight/hammocks/amber": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/aquamarine": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/bubblegum": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/cherenkov": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/conifer": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/fluorescent": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/honey": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/icy_blue": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/lavender": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/maroon": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/mint": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/navy": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/peach": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/persimmon": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/rose": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/spring_green": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/ultramarine": "Check hammock mesh UV layout",
-    "entity/sleep_tight/hammocks/wine": "Check hammock mesh UV layout"
-  }
+  "review": {}
 }

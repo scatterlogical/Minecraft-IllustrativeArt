@@ -665,11 +665,11 @@ natures_spirit,unknown,item/track_incomplete/track_incomplete_wisteria_wide,illu
 railways,0.2.1+neoforge-mc1.21.1,block/bogeys/standard/radial_body,review,Needs dedicated drawing or model verification
 railways,0.2.1+neoforge-mc1.21.1,block/invisible,review,Needs dedicated drawing or model verification
 railways,0.2.1+neoforge-mc1.21.1,block/smokestack/diesel,review,Needs dedicated drawing or model verification
-railways,0.2.1+neoforge-mc1.21.1,entity/custom_conductors/ithundxr,review,Check mapped mesh UVs
-railways,0.2.1+neoforge-mc1.21.1,entity/custom_conductors/littlechasiu,review,Check mapped mesh UVs
-railways,0.2.1+neoforge-mc1.21.1,entity/custom_conductors/mattentosh,review,Check mapped mesh UVs
-railways,0.2.1+neoforge-mc1.21.1,entity/custom_conductors/rileyhighline,review,Check mapped mesh UVs
-railways,0.2.1+neoforge-mc1.21.1,entity/custom_conductors/tropheusjay,review,Check mapped mesh UVs
+railways,0.2.1+neoforge-mc1.21.1,entity/custom_conductors/ithundxr,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,entity/custom_conductors/littlechasiu,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,entity/custom_conductors/mattentosh,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,entity/custom_conductors/rileyhighline,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,entity/custom_conductors/tropheusjay,illustrated,
 railways,0.2.1+neoforge-mc1.21.1,gui/journeymap_train,review,Check sprite layout
 railways,0.2.1+neoforge-mc1.21.1,item/benchcart,illustrated,
 railways,0.2.1+neoforge-mc1.21.1,item/buffer/buffer,illustrated,
@@ -800,9 +800,9 @@ railways,0.2.1+neoforge-mc1.21.1,item/track_incomplete/track_incomplete_warped_n
 railways,0.2.1+neoforge-mc1.21.1,item/track_incomplete/track_incomplete_warped_wide,illustrated,
 railways,0.2.1+neoforge-mc1.21.1,misc/dev_cape,review,Check sprite layout
 railways,0.2.1+neoforge-mc1.21.1,misc/devenv_skin,review,Check sprite layout
-railways,0.2.1+neoforge-mc1.21.1,models/armor/conductor_cap_base_layer_1,review,Check mapped mesh UVs
-railways,0.2.1+neoforge-mc1.21.1,models/armor/conductor_cap_layer_1,review,Check mapped mesh UVs
-railways,0.2.1+neoforge-mc1.21.1,models/armor/conductor_cap_stripe_layer_1,review,Check mapped mesh UVs
+railways,0.2.1+neoforge-mc1.21.1,models/armor/conductor_cap_base_layer_1,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,models/armor/conductor_cap_layer_1,illustrated,
+railways,0.2.1+neoforge-mc1.21.1,models/armor/conductor_cap_stripe_layer_1,illustrated,
 tfc,unknown,block/track/acacia/portal_track_acacia,illustrated,
 tfc,unknown,block/track/acacia/portal_track_mip_acacia,illustrated,
 tfc,unknown,block/track/acacia/standard_track_acacia,illustrated,

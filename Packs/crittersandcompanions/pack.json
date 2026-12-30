@@ -3,9 +3,6 @@
   "version": "2.7.1",
   "native": {},
   "review": {
-    "entity/bubble": "Check mapped mesh UVs",
-    "entity/grappling_hook": "Check mapped mesh UVs",
-    "entity/mud_ball": "Check mapped mesh UVs",
     "gui/roly_poly_chest": "Check interface layout and sprite bounds",
     "item/armor/acorn": "Check mapped mesh UVs"
   }

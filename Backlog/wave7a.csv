@@ -1,7 +1,7 @@
 namespace,version,path,treatment,note
-merrymaking,1.21.1-17,armor/bunny_hood,review,Needs dedicated drawing or model verification
-merrymaking,1.21.1-17,armor/red_santa_hat,review,Needs dedicated drawing or model verification
-merrymaking,1.21.1-17,armor/reindeer_ears,review,Needs dedicated drawing or model verification
+merrymaking,1.21.1-17,armor/bunny_hood,illustrated,
+merrymaking,1.21.1-17,armor/red_santa_hat,illustrated,
+merrymaking,1.21.1-17,armor/reindeer_ears,illustrated,
 merrymaking,1.21.1-17,block/blank,native,Intentionally empty
 merrymaking,1.21.1-17,block/cake/cake_inside,illustrated,
 merrymaking,1.21.1-17,block/cake/fruitcake_bottom,illustrated,
@@ -196,9 +196,9 @@ merrymaking,1.21.1-17,block/wreath/overlay/white,illustrated,
 merrymaking,1.21.1-17,block/wreath/wreath,illustrated,
 merrymaking,1.21.1-17,block/wreath/wreath_multi,illustrated,
 merrymaking,1.21.1-17,block/wreath/wreath_white,illustrated,
-merrymaking,1.21.1-17,entity/christmas_creeper,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,entity/christmas_creeper_glowmask,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,entity/christmas_creeper_lightning,review,Check mapped mesh UVs
+merrymaking,1.21.1-17,entity/christmas_creeper,illustrated,
+merrymaking,1.21.1-17,entity/christmas_creeper_glowmask,illustrated,
+merrymaking,1.21.1-17,entity/christmas_creeper_lightning,illustrated,
 merrymaking,1.21.1-17,gui/change,review,Check interface layout and sprite bounds
 merrymaking,1.21.1-17,gui/door,review,Check interface layout and sprite bounds
 merrymaking,1.21.1-17,gui/fence,review,Check interface layout and sprite bounds
@@ -362,24 +362,24 @@ merrymaking,1.21.1-17,item/warped_wreath_lights_white_door,illustrated,
 merrymaking,1.21.1-17,item/weathered_pine_mantel,illustrated,
 merrymaking,1.21.1-17,item/white_bulbs,illustrated,
 merrymaking,1.21.1-17,item/white_wires,illustrated,
-merrymaking,1.21.1-17,models/armor/green_christmas_iron_layer_1,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/green_christmas_iron_layer_2,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/green_christmas_layer_1,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/green_christmas_layer_2,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/green_christmas_leather_layer_1,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/green_christmas_leather_layer_2,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/mob_santa_hat_layer_1,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/mob_santa_hat_layer_2,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/red_christmas_iron_layer_1,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/red_christmas_iron_layer_2,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/red_christmas_layer_1,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/red_christmas_layer_2,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/red_christmas_leather_layer_1,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/red_christmas_leather_layer_2,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/red_santa_hat,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/red_santa_hat_leather_layer_1,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/reinforced_green_christmas_layer_1,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/reinforced_green_christmas_layer_2,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/reinforced_red_christmas_layer_1,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/reinforced_red_christmas_layer_2,review,Check mapped mesh UVs
-merrymaking,1.21.1-17,models/armor/reinforced_red_santa_hat,review,Check mapped mesh UVs
+merrymaking,1.21.1-17,models/armor/green_christmas_iron_layer_1,illustrated,
+merrymaking,1.21.1-17,models/armor/green_christmas_iron_layer_2,illustrated,
+merrymaking,1.21.1-17,models/armor/green_christmas_layer_1,illustrated,
+merrymaking,1.21.1-17,models/armor/green_christmas_layer_2,illustrated,
+merrymaking,1.21.1-17,models/armor/green_christmas_leather_layer_1,illustrated,
+merrymaking,1.21.1-17,models/armor/green_christmas_leather_layer_2,illustrated,
+merrymaking,1.21.1-17,models/armor/mob_santa_hat_layer_1,illustrated,
+merrymaking,1.21.1-17,models/armor/mob_santa_hat_layer_2,illustrated,
+merrymaking,1.21.1-17,models/armor/red_christmas_iron_layer_1,illustrated,
+merrymaking,1.21.1-17,models/armor/red_christmas_iron_layer_2,illustrated,
+merrymaking,1.21.1-17,models/armor/red_christmas_layer_1,illustrated,
+merrymaking,1.21.1-17,models/armor/red_christmas_layer_2,illustrated,
+merrymaking,1.21.1-17,models/armor/red_christmas_leather_layer_1,illustrated,
+merrymaking,1.21.1-17,models/armor/red_christmas_leather_layer_2,illustrated,
+merrymaking,1.21.1-17,models/armor/red_santa_hat,illustrated,
+merrymaking,1.21.1-17,models/armor/red_santa_hat_leather_layer_1,illustrated,
+merrymaking,1.21.1-17,models/armor/reinforced_green_christmas_layer_1,illustrated,
+merrymaking,1.21.1-17,models/armor/reinforced_green_christmas_layer_2,illustrated,
+merrymaking,1.21.1-17,models/armor/reinforced_red_christmas_layer_1,illustrated,
+merrymaking,1.21.1-17,models/armor/reinforced_red_christmas_layer_2,illustrated,
+merrymaking,1.21.1-17,models/armor/reinforced_red_santa_hat,illustrated,

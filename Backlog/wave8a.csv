@@ -64,7 +64,7 @@ farmingforblockheads,21.1.14,block/fertilized_farmland_stable,illustrated,
 farmingforblockheads,21.1.14,block/fertilized_farmland_stable_moist,illustrated,
 farmingforblockheads,21.1.14,block/market_roof,illustrated,
 farmingforblockheads,21.1.14,block/market_top,illustrated,
-farmingforblockheads,21.1.14,entity/merchant,review,Check mapped mesh UVs
+farmingforblockheads,21.1.14,entity/merchant,illustrated,
 farmingforblockheads,21.1.14,gui/jei_market,review,Check interface layout and sprite bounds
 farmingforblockheads,21.1.14,gui/market,review,Check interface layout and sprite bounds
 farmingforblockheads,21.1.14,item/green_fertilizer,illustrated,
@@ -105,7 +105,7 @@ sauce,0.0.61.100,block/source_jar_core,illustrated,
 sauce,0.0.61.100,block/source_jar_frame,illustrated,
 sauce,0.0.61.100,block/source_jar_valve,illustrated,
 sauce,0.0.61.100,block/source_still,review,Needs dedicated drawing or model verification
-sauce,0.0.61.100,entity/banner/anima,review,Check mapped mesh UVs
+sauce,0.0.61.100,entity/banner/anima,illustrated,
 sauce,0.0.61.100,item/_glyph_template_augment,illustrated,
 sauce,0.0.61.100,item/_glyph_template_component,illustrated,
 sauce,0.0.61.100,item/_glyph_template_form,illustrated,
@@ -155,8 +155,8 @@ sushigocrafting,0.6.7,block/wasabi_stage_0,illustrated,
 sushigocrafting,0.6.7,block/wasabi_stage_1,illustrated,
 sushigocrafting,0.6.7,block/wasabi_stage_2,illustrated,
 sushigocrafting,0.6.7,block/wasabi_stage_3,illustrated,
-sushigocrafting,0.6.7,entity/shrimp,review,Check mapped mesh UVs
-sushigocrafting,0.6.7,entity/tuna,review,Check mapped mesh UVs
+sushigocrafting,0.6.7,entity/shrimp,illustrated,
+sushigocrafting,0.6.7,entity/tuna,illustrated,
 sushigocrafting,0.6.7,gui/background,review,Check interface layout and sprite bounds
 sushigocrafting,0.6.7,gui/book/nori,review,Check interface layout and sprite bounds
 sushigocrafting,0.6.7,gui/jei,review,Check interface layout and sprite bounds

@@ -443,7 +443,7 @@ numismatics,1.1.0+neoforge-mc1.21.1,block/shop/vendor/creative_display_case_plat
 numismatics,1.1.0+neoforge-mc1.21.1,block/shop/vendor/display_case_front,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,block/shop/vendor/display_case_plate,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,block/shop/vendor/framed_glass_small,illustrated,
-numismatics,1.1.0+neoforge-mc1.21.1,entity/tophat,review,Check mapped mesh UVs
+numismatics,1.1.0+neoforge-mc1.21.1,entity/tophat,illustrated,
 numismatics,1.1.0+neoforge-mc1.21.1,gui/advancements,review,Check interface layout and sprite bounds
 numismatics,1.1.0+neoforge-mc1.21.1,gui/andesite_depositor,review,Check interface layout and sprite bounds
 numismatics,1.1.0+neoforge-mc1.21.1,gui/bank_terminal,review,Check interface layout and sprite bounds

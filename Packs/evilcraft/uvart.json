@@ -1,0 +1,10 @@
+{
+"model/gem":["stone",64,64,[["g9",100,"40b4565e1a"]]],
+"model/portal_bases":[
+"shine",
+256,
+256,
+[["g9",31,"3da613804c"],["g8",31,"16490af6d5"],["g9",92,"df9617d251"]],
+{"texture":{"blur":true}}
+]
+}

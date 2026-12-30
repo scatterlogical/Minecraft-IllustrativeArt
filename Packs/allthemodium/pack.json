@@ -3,9 +3,6 @@
   "version": "3.2.1",
   "native": {},
   "review": {
-    "entity/alloy_trident": "Needs dedicated drawing or model verification",
-    "entity/alloy_trident_alt": "Needs dedicated drawing or model verification",
-    "entity/piglich_glow": "Needs dedicated drawing or model verification",
     "gui/sprites/conduit_icon/allthemodium_energy": "Needs dedicated drawing or model verification",
     "gui/sprites/conduit_icon/allthemodium_fluid": "Needs dedicated drawing or model verification",
     "gui/sprites/conduit_icon/allthemodium_item": "Needs dedicated drawing or model verification",

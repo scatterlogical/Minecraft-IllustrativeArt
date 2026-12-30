@@ -1,0 +1,15 @@
+{
+"entity/netherite_shield_base":[
+"alloy",
+64,
+64,
+[
+["y10",100,"e090bc676c"],
+["g2",100,"86668aec82"],
+["g3",100,"5f08f2edc2"],
+["g4",100,"ce939fd5a8"]
+]
+],
+"entity/netherite_shield_base_nopattern":
+["alloy",64,64,[["y10",100,"5d52f1b755"],["g2",100,"86668aec82"],["y20",100,"36d810c5d8"]]]
+}

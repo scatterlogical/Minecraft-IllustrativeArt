@@ -2,16 +2,5 @@
   "namespace": "ars_arsenal",
   "version": "unknown",
   "native": {},
-  "review": {
-    "models/armor/air_layer_1": "Needs dedicated drawing or model verification",
-    "models/armor/air_layer_2": "Needs dedicated drawing or model verification",
-    "models/armor/earth_layer_1": "Needs dedicated drawing or model verification",
-    "models/armor/earth_layer_2": "Needs dedicated drawing or model verification",
-    "models/armor/fire_layer_1": "Needs dedicated drawing or model verification",
-    "models/armor/fire_layer_2": "Needs dedicated drawing or model verification",
-    "models/armor/sourcesteel_layer_1": "Needs dedicated drawing or model verification",
-    "models/armor/sourcesteel_layer_2": "Needs dedicated drawing or model verification",
-    "models/armor/water_layer_1": "Needs dedicated drawing or model verification",
-    "models/armor/water_layer_2": "Needs dedicated drawing or model verification"
-  }
+  "review": {}
 }

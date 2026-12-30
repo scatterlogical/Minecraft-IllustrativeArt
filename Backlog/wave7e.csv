@@ -67,12 +67,12 @@ draconicevolution,3.1.4.633,block/reactor/reactor_injector_old,review,Check aspe
 draconicevolution,3.1.4.633,block/reactor/reactor_shield,illustrated,
 draconicevolution,3.1.4.633,block/reactor/reactor_stabilizer,illustrated,
 draconicevolution,3.1.4.633,block/stabilized_spawner,illustrated,
-draconicevolution,3.1.4.633,entity/chaos_guardian,review,Check mapped mesh UVs
-draconicevolution,3.1.4.633,entity/de_dragon,review,Check mapped mesh UVs
-draconicevolution,3.1.4.633,entity/guardian_crystal,review,Check mapped mesh UVs
-draconicevolution,3.1.4.633,entity/guardian_crystal_beam,review,Check mapped mesh UVs
-draconicevolution,3.1.4.633,entity/guardian_fireball,review,Check mapped mesh UVs
-draconicevolution,3.1.4.633,entity/projectile_trail,review,Check mapped mesh UVs
+draconicevolution,3.1.4.633,entity/chaos_guardian,illustrated,
+draconicevolution,3.1.4.633,entity/de_dragon,illustrated,
+draconicevolution,3.1.4.633,entity/guardian_crystal,illustrated,
+draconicevolution,3.1.4.633,entity/guardian_crystal_beam,illustrated,
+draconicevolution,3.1.4.633,entity/guardian_fireball,illustrated,
+draconicevolution,3.1.4.633,entity/projectile_trail,illustrated,
 draconicevolution,3.1.4.633,gui/bars,review,Check interface layout and sprite bounds
 draconicevolution,3.1.4.633,gui/celestial_manipulator/clear,review,Check interface layout and sprite bounds
 draconicevolution,3.1.4.633,gui/celestial_manipulator/midnight,review,Check interface layout and sprite bounds
@@ -273,8 +273,8 @@ draconicevolution,3.1.4.633,item/tools/wyvern_pickaxe,illustrated,
 draconicevolution,3.1.4.633,item/tools/wyvern_shovel,illustrated,
 draconicevolution,3.1.4.633,item/tools/wyvern_sword,illustrated,
 draconicevolution,3.1.4.633,item/un_bound_dislocator,illustrated,
-draconicevolution,3.1.4.633,models/crystal_base,review,Check mapped mesh UVs
-draconicevolution,3.1.4.633,models/crystal_no_shader,review,Check mapped mesh UVs
+draconicevolution,3.1.4.633,models/crystal_base,illustrated,
+draconicevolution,3.1.4.633,models/crystal_no_shader,illustrated,
 draconicevolution,3.1.4.633,module/chaotic_aoe,illustrated,
 draconicevolution,3.1.4.633,module/chaotic_damage,illustrated,
 draconicevolution,3.1.4.633,module/chaotic_energy,illustrated,

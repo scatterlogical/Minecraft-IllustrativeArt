@@ -4,7 +4,5 @@
   "native": {
     "particle/glow": "Native particle or shader"
   },
-  "review": {
-    "entity/gateway": "Check mesh UV layout"
-  }
+  "review": {}
 }

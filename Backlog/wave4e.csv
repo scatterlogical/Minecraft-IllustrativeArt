@@ -32,9 +32,9 @@ allthemodium,3.2.1,block/conduit/allthemodium_fluid,illustrated,
 allthemodium,3.2.1,block/conduit/allthemodium_item,illustrated,
 allthemodium,3.2.1,block/suspicious_clay_open,illustrated,
 allthemodium,3.2.1,block/suspicious_soul_sand_open,illustrated,
-allthemodium,3.2.1,entity/alloy_trident,review,Needs dedicated drawing or model verification
-allthemodium,3.2.1,entity/alloy_trident_alt,review,Needs dedicated drawing or model verification
-allthemodium,3.2.1,entity/piglich_glow,review,Needs dedicated drawing or model verification
+allthemodium,3.2.1,entity/alloy_trident,illustrated,
+allthemodium,3.2.1,entity/alloy_trident_alt,illustrated,
+allthemodium,3.2.1,entity/piglich_glow,illustrated,
 allthemodium,3.2.1,gui/sprites/conduit_icon/allthemodium_energy,review,Needs dedicated drawing or model verification
 allthemodium,3.2.1,gui/sprites/conduit_icon/allthemodium_fluid,review,Needs dedicated drawing or model verification
 allthemodium,3.2.1,gui/sprites/conduit_icon/allthemodium_item,review,Needs dedicated drawing or model verification
@@ -200,7 +200,7 @@ extended_industrialization,1.16.4-1.21.1,block/steel_plated_bricks,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/superconductor_tesla_winding_end,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/superconductor_tesla_winding_side,illustrated,
 extended_industrialization,1.16.4-1.21.1,block/tesla_particle_generator,illustrated,
-extended_industrialization,1.16.4-1.21.1,entity/nano_saber_sweep/nano_saber_sweep,review,Needs dedicated drawing or model verification
+extended_industrialization,1.16.4-1.21.1,entity/nano_saber_sweep/nano_saber_sweep,illustrated,
 extended_industrialization,1.16.4-1.21.1,fluid/blazing_essence_still,review,Needs dedicated drawing or model verification
 extended_industrialization,1.16.4-1.21.1,fluid/composted_manure_still,review,Needs dedicated drawing or model verification
 extended_industrialization,1.16.4-1.21.1,fluid/distilled_water_still,review,Needs dedicated drawing or model verification
@@ -284,22 +284,22 @@ extended_industrialization,1.16.4-1.21.1,item/tin_can,illustrated,
 extended_industrialization,1.16.4-1.21.1,item/ultimate_laser_drill,illustrated,
 extended_industrialization,1.16.4-1.21.1,item/ultimate_laser_drill_overlay,illustrated,
 extended_industrialization,1.16.4-1.21.1,materialsets/common/tesla_top_load,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,models/armor/nano_decorations/meow,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,models/armor/nano_decorations/meow_overlay,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,models/armor/nano_decorations/meow_quantum,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,models/armor/nano_decorations/meow_quantum_overlay,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,models/armor/nano_decorations/wing,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,models/armor/nano_decorations/wing_overlay,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,models/armor/nano_gravichestplate_layer_1,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,models/armor/nano_gravichestplate_layer_1_overlay,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,models/armor/nano_layer_1,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,models/armor/nano_layer_1_overlay,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,models/armor/nano_layer_2,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,models/armor/nano_layer_2_overlay,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,models/armor/nano_quantum_layer_1,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,models/armor/nano_quantum_layer_1_overlay,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,models/armor/nano_quantum_layer_2,review,Needs dedicated drawing or model verification
-extended_industrialization,1.16.4-1.21.1,models/armor/nano_quantum_layer_2_overlay,review,Needs dedicated drawing or model verification
+extended_industrialization,1.16.4-1.21.1,models/armor/nano_decorations/meow,illustrated,
+extended_industrialization,1.16.4-1.21.1,models/armor/nano_decorations/meow_overlay,illustrated,
+extended_industrialization,1.16.4-1.21.1,models/armor/nano_decorations/meow_quantum,illustrated,
+extended_industrialization,1.16.4-1.21.1,models/armor/nano_decorations/meow_quantum_overlay,illustrated,
+extended_industrialization,1.16.4-1.21.1,models/armor/nano_decorations/wing,illustrated,
+extended_industrialization,1.16.4-1.21.1,models/armor/nano_decorations/wing_overlay,illustrated,
+extended_industrialization,1.16.4-1.21.1,models/armor/nano_gravichestplate_layer_1,illustrated,
+extended_industrialization,1.16.4-1.21.1,models/armor/nano_gravichestplate_layer_1_overlay,illustrated,
+extended_industrialization,1.16.4-1.21.1,models/armor/nano_layer_1,illustrated,
+extended_industrialization,1.16.4-1.21.1,models/armor/nano_layer_1_overlay,illustrated,
+extended_industrialization,1.16.4-1.21.1,models/armor/nano_layer_2,illustrated,
+extended_industrialization,1.16.4-1.21.1,models/armor/nano_layer_2_overlay,illustrated,
+extended_industrialization,1.16.4-1.21.1,models/armor/nano_quantum_layer_1,illustrated,
+extended_industrialization,1.16.4-1.21.1,models/armor/nano_quantum_layer_1_overlay,illustrated,
+extended_industrialization,1.16.4-1.21.1,models/armor/nano_quantum_layer_2,illustrated,
+extended_industrialization,1.16.4-1.21.1,models/armor/nano_quantum_layer_2_overlay,illustrated,
 extended_industrialization,1.16.4-1.21.1,shaders/nano_quantum/1,review,Needs dedicated drawing or model verification
 extended_industrialization,1.16.4-1.21.1,shaders/nano_quantum/2,review,Needs dedicated drawing or model verification
 extended_industrialization,1.16.4-1.21.1,shaders/nano_quantum/3,review,Needs dedicated drawing or model verification
@@ -594,10 +594,10 @@ solargeneration,7.0.3,item/solar_helmet_redstone,illustrated,
 solargeneration,7.0.3,item/solar_helmet_resonant,illustrated,
 solargeneration,7.0.3,item/solar_helmet_signalum,illustrated,
 solargeneration,7.0.3,item/solar_helmet_ultimate,illustrated,
-solargeneration,7.0.3,model/armor/solar_helmet_advanced,review,Needs dedicated drawing or model verification
-solargeneration,7.0.3,model/armor/solar_helmet_hardened,review,Needs dedicated drawing or model verification
-solargeneration,7.0.3,model/armor/solar_helmet_leadstone,review,Needs dedicated drawing or model verification
-solargeneration,7.0.3,model/armor/solar_helmet_redstone,review,Needs dedicated drawing or model verification
-solargeneration,7.0.3,model/armor/solar_helmet_resonant,review,Needs dedicated drawing or model verification
-solargeneration,7.0.3,model/armor/solar_helmet_signalum,review,Needs dedicated drawing or model verification
-solargeneration,7.0.3,model/armor/solar_helmet_ultimate,review,Needs dedicated drawing or model verification
+solargeneration,7.0.3,model/armor/solar_helmet_advanced,illustrated,
+solargeneration,7.0.3,model/armor/solar_helmet_hardened,illustrated,
+solargeneration,7.0.3,model/armor/solar_helmet_leadstone,illustrated,
+solargeneration,7.0.3,model/armor/solar_helmet_redstone,illustrated,
+solargeneration,7.0.3,model/armor/solar_helmet_resonant,illustrated,
+solargeneration,7.0.3,model/armor/solar_helmet_signalum,illustrated,
+solargeneration,7.0.3,model/armor/solar_helmet_ultimate,illustrated,

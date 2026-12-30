@@ -115,8 +115,8 @@ apothic_enchanting,1.6.4,blocks/tables/raven_side,illustrated,
 apothic_enchanting,1.6.4,blocks/tables/raven_top,illustrated,
 apothic_enchanting,1.6.4,blocks/treasure_shelf_side,illustrated,
 apothic_enchanting,1.6.4,blocks/treasure_shelf_top,illustrated,
-apothic_enchanting,1.6.4,entity/apothic_book,review,Needs dedicated drawing or model verification
-apothic_enchanting,1.6.4,entity/raven_book,review,Needs dedicated drawing or model verification
+apothic_enchanting,1.6.4,entity/apothic_book,illustrated,
+apothic_enchanting,1.6.4,entity/raven_book,illustrated,
 apothic_enchanting,1.6.4,gui/book/ench_info_scn,review,Needs dedicated drawing or model verification
 apothic_enchanting,1.6.4,gui/book/enchantments_window,review,Needs dedicated drawing or model verification
 apothic_enchanting,1.6.4,gui/book/power_slider,review,Needs dedicated drawing or model verification
@@ -290,8 +290,8 @@ evilcraft,1.2.99,gui/infobook/undead_tree,review,Needs dedicated drawing or mode
 evilcraft,1.2.99,gui/infobook/vengeance_spirit,review,Needs dedicated drawing or model verification
 evilcraft,1.2.99,gui/infobook/werewolf_villager,review,Needs dedicated drawing or model verification
 evilcraft,1.2.99,item/large_door_item,illustrated,
-evilcraft,1.2.99,model/gem,review,Needs dedicated drawing or model verification
-evilcraft,1.2.99,model/portal_bases,review,Needs dedicated drawing or model verification
+evilcraft,1.2.99,model/gem,illustrated,
+evilcraft,1.2.99,model/portal_bases,illustrated,
 evilcraft,1.2.99,particle/blood_brick_activation,review,Needs dedicated drawing or model verification
 evilcraft,1.2.99,particle/blood_brick_activation_flipped,review,Needs dedicated drawing or model verification
 mahoutsukai,1.21.1-v1.36.29,advancements/background-advancements,review,Needs dedicated drawing or model verification
@@ -323,39 +323,39 @@ mahoutsukai,1.21.1-v1.36.29,block/murky_still,review,Check aspect and frame timi
 mahoutsukai,1.21.1-v1.36.29,block/runes,review,Check aspect and frame timing
 mahoutsukai,1.21.1-v1.36.29,block/spell_cloth,illustrated,
 mahoutsukai,1.21.1-v1.36.29,block/white,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/butterfly1,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/butterfly2,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/butterfly3,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/butterfly4,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/butterfly5,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/butterfly6,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/butterfly7,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/fae,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/kodoku,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/0,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/1,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/10,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/11,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/12,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/13,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/14,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/15,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/16,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/17,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/18,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/19,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/2,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/20,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/21,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/22,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/23,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/3,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/4,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/5,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/6,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/7,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/8,review,Needs dedicated drawing or model verification
-mahoutsukai,1.21.1-v1.36.29,entity/runefont/9,review,Needs dedicated drawing or model verification
+mahoutsukai,1.21.1-v1.36.29,entity/butterfly1,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/butterfly2,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/butterfly3,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/butterfly4,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/butterfly5,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/butterfly6,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/butterfly7,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/fae,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/kodoku,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/0,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/1,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/10,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/11,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/12,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/13,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/14,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/15,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/16,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/17,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/18,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/19,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/2,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/20,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/21,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/22,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/23,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/3,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/4,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/5,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/6,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/7,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/8,illustrated,
+mahoutsukai,1.21.1-v1.36.29,entity/runefont/9,illustrated,
 mahoutsukai,1.21.1-v1.36.29,gui/guidebook,review,Needs dedicated drawing or model verification
 mahoutsukai,1.21.1-v1.36.29,gui/hopper,review,Needs dedicated drawing or model verification
 mahoutsukai,1.21.1-v1.36.29,gui/insight,review,Needs dedicated drawing or model verification
@@ -614,8 +614,8 @@ rootsclassic,1.21.1-1.5.10,block/poisoner_standing_stone,illustrated,
 rootsclassic,1.21.1-1.5.10,block/radiant_daisy,illustrated,
 rootsclassic,1.21.1-1.5.10,block/repulsor_standing_stone,illustrated,
 rootsclassic,1.21.1-1.5.10,block/vacuum_standing_stone,illustrated,
-rootsclassic,1.21.1-1.5.10,entity/magic,review,Needs dedicated drawing or model verification
-rootsclassic,1.21.1-1.5.10,entity/skeleton_ghost,review,Needs dedicated drawing or model verification
+rootsclassic,1.21.1-1.5.10,entity/magic,illustrated,
+rootsclassic,1.21.1-1.5.10,entity/skeleton_ghost,illustrated,
 rootsclassic,1.21.1-1.5.10,gui/jei/compat,review,Needs dedicated drawing or model verification
 rootsclassic,1.21.1-1.5.10,gui/manabar,review,Needs dedicated drawing or model verification
 rootsclassic,1.21.1-1.5.10,gui/sprites/hud/mana/almost_empty,review,Needs dedicated drawing or model verification
@@ -679,8 +679,8 @@ rootsclassic,1.21.1-1.5.10,item/wildwood_boots,illustrated,
 rootsclassic,1.21.1-1.5.10,item/wildwood_leggings,illustrated,
 rootsclassic,1.21.1-1.5.10,item/wildwood_mask,illustrated,
 rootsclassic,1.21.1-1.5.10,item/wildwood_plate,illustrated,
-rootsclassic,1.21.1-1.5.10,models/armor/sylvan,review,Needs dedicated drawing or model verification
-rootsclassic,1.21.1-1.5.10,models/armor/wildwood,review,Needs dedicated drawing or model verification
+rootsclassic,1.21.1-1.5.10,models/armor/sylvan,illustrated,
+rootsclassic,1.21.1-1.5.10,models/armor/wildwood,illustrated,
 rootsclassic,1.21.1-1.5.10,particle/magic,illustrated,
 theurgy,1.78.0,block/calcination_oven,illustrated,
 theurgy,1.78.0,block/caloric_flux_emitter,illustrated,
@@ -722,11 +722,11 @@ theurgy,1.78.0,block/sal_ammoniac_accumulator,illustrated,
 theurgy,1.78.0,block/sal_ammoniac_ore,illustrated,
 theurgy,1.78.0,block/sal_ammoniac_tank,illustrated,
 theurgy,1.78.0,block/sulfuric_flux_emitter,illustrated,
-theurgy,1.78.0,entity/digestion_vat/digestion_vat_base,review,Needs dedicated drawing or model verification
-theurgy,1.78.0,entity/digestion_vat/digestion_vat_base_open,review,Needs dedicated drawing or model verification
-theurgy,1.78.0,entity/digestion_vat/digestion_vat_side,review,Needs dedicated drawing or model verification
-theurgy,1.78.0,entity/digestion_vat/digestion_vat_side_front,review,Needs dedicated drawing or model verification
-theurgy,1.78.0,entity/digestion_vat/digestion_vat_side_front_active,review,Needs dedicated drawing or model verification
+theurgy,1.78.0,entity/digestion_vat/digestion_vat_base,illustrated,
+theurgy,1.78.0,entity/digestion_vat/digestion_vat_base_open,illustrated,
+theurgy,1.78.0,entity/digestion_vat/digestion_vat_side,illustrated,
+theurgy,1.78.0,entity/digestion_vat/digestion_vat_side_front,illustrated,
+theurgy,1.78.0,entity/digestion_vat/digestion_vat_side_front_active,illustrated,
 theurgy,1.78.0,gui/book/256,review,Needs dedicated drawing or model verification
 theurgy,1.78.0,gui/book/apparatus_howto,review,Needs dedicated drawing or model verification
 theurgy,1.78.0,gui/book/bg_nightsky,review,Needs dedicated drawing or model verification

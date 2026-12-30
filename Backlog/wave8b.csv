@@ -15,7 +15,7 @@ aquaculture,2.7.22,entity/fish/carp,illustrated,
 aquaculture,2.7.22,entity/fish/catfish,illustrated,
 aquaculture,2.7.22,entity/fish/gar,illustrated,
 aquaculture,2.7.22,entity/fish/jellyfish,illustrated,
-aquaculture,2.7.22,entity/fish/largemouth_bass,review,Check mapped mesh UVs
+aquaculture,2.7.22,entity/fish/largemouth_bass,illustrated,
 aquaculture,2.7.22,entity/fish/minnow,illustrated,
 aquaculture,2.7.22,entity/fish/muskellunge,illustrated,
 aquaculture,2.7.22,entity/fish/pacific_halibut,illustrated,
@@ -30,12 +30,12 @@ aquaculture,2.7.22,entity/fish/smallmouth_bass,illustrated,
 aquaculture,2.7.22,entity/fish/synodontis,illustrated,
 aquaculture,2.7.22,entity/fish/tambaqui,illustrated,
 aquaculture,2.7.22,entity/fish/tuna,illustrated,
-aquaculture,2.7.22,entity/rod/hook/double_obsidian_hook,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/rod/hook/glowstone_hook,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/rod/hook/obsidian_hook,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/rod/hook/obsidian_note_hook,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/rod/hook/quartz_hook,review,Check mapped mesh UVs
-aquaculture,2.7.22,entity/rod/hook/soul_sand_hook,review,Check mapped mesh UVs
+aquaculture,2.7.22,entity/rod/hook/double_obsidian_hook,illustrated,
+aquaculture,2.7.22,entity/rod/hook/glowstone_hook,illustrated,
+aquaculture,2.7.22,entity/rod/hook/obsidian_hook,illustrated,
+aquaculture,2.7.22,entity/rod/hook/obsidian_note_hook,illustrated,
+aquaculture,2.7.22,entity/rod/hook/quartz_hook,illustrated,
+aquaculture,2.7.22,entity/rod/hook/soul_sand_hook,illustrated,
 aquaculture,2.7.22,entity/turtle/arrau_turtle,illustrated,
 aquaculture,2.7.22,entity/turtle/box_turtle,illustrated,
 aquaculture,2.7.22,entity/turtle/starshell_turtle,illustrated,
@@ -127,7 +127,7 @@ crittersandcompanions,2.7.1,entity/baby_stick_bug_1,illustrated,
 crittersandcompanions,2.7.1,entity/baby_stick_bug_2,illustrated,
 crittersandcompanions,2.7.1,entity/baby_stick_bug_3,illustrated,
 crittersandcompanions,2.7.1,entity/baby_weevil,illustrated,
-crittersandcompanions,2.7.1,entity/bubble,review,Check mapped mesh UVs
+crittersandcompanions,2.7.1,entity/bubble,illustrated,
 crittersandcompanions,2.7.1,entity/dragonfly,illustrated,
 crittersandcompanions,2.7.1,entity/dragonfly_armor_diamond,illustrated,
 crittersandcompanions,2.7.1,entity/dragonfly_armor_gold,illustrated,
@@ -155,7 +155,7 @@ crittersandcompanions,2.7.1,entity/ferret_tamed_overlay_purple,illustrated,
 crittersandcompanions,2.7.1,entity/ferret_tamed_overlay_red,illustrated,
 crittersandcompanions,2.7.1,entity/ferret_tamed_overlay_white,illustrated,
 crittersandcompanions,2.7.1,entity/ferret_tamed_overlay_yellow,illustrated,
-crittersandcompanions,2.7.1,entity/grappling_hook,review,Check mapped mesh UVs
+crittersandcompanions,2.7.1,entity/grappling_hook,illustrated,
 crittersandcompanions,2.7.1,entity/jumping_spider_1,illustrated,
 crittersandcompanions,2.7.1,entity/jumping_spider_2,illustrated,
 crittersandcompanions,2.7.1,entity/jumping_spider_3,illustrated,
@@ -189,7 +189,7 @@ crittersandcompanions,2.7.1,entity/ladybug,illustrated,
 crittersandcompanions,2.7.1,entity/leaf_insect_1,illustrated,
 crittersandcompanions,2.7.1,entity/leaf_insect_2,illustrated,
 crittersandcompanions,2.7.1,entity/leaf_insect_3,illustrated,
-crittersandcompanions,2.7.1,entity/mud_ball,review,Check mapped mesh UVs
+crittersandcompanions,2.7.1,entity/mud_ball,illustrated,
 crittersandcompanions,2.7.1,entity/otter,illustrated,
 crittersandcompanions,2.7.1,entity/red_panda,illustrated,
 crittersandcompanions,2.7.1,entity/red_panda_sleeping,illustrated,
@@ -253,46 +253,46 @@ crittersandcompanions,2.7.1,item/snail_slime_bottle,illustrated,
 livingthings,1.21.1-2.3.2,block/ostrich_nest_egg_cracked_0,illustrated,
 livingthings,1.21.1-2.3.2,block/ostrich_nest_egg_cracked_1,illustrated,
 livingthings,1.21.1-2.3.2,block/ostrich_nest_egg_cracked_2,illustrated,
-livingthings,1.21.1-2.3.2,entity/ancient_blaze/ancient_blaze,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/ancient_blaze/ancient_blaze_charge,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/baby_ender_dragon/baby_ender_dragon,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/baby_ender_dragon/baby_ender_dragon_collar,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/crab/crab_blue,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/crab/crab_red,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/crab/crab_white,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/elephant/elephant,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/flamingo/flamingo,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/giraffe/giraffe_1,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/giraffe/giraffe_2,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/giraffe/giraffe_white,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/koala/koala,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/lion/lion,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/lion/lion_white,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/mantaray/mantaray_blue,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/mantaray/mantaray_brown,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/monkey/monkey,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/nether_knight/nether_knight,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/ostrich/ostrich,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/owl/owl_black,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/owl/owl_brown,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/owl/owl_white,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/peacock/peacock,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/penguin/penguin,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/penguin/penguin_baby,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/raccoon/raccoon,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/seahorse/seahorse_blue,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/seahorse/seahorse_green,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/seahorse/seahorse_purple,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/seahorse/seahorse_red,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/seahorse/seahorse_yellow,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/shark/shark,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/shroomie/shroomie_brown,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/shroomie/shroomie_red,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/snail/snail_body_1,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/snail/snail_shell_b1,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/snail/snail_shell_b2,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/snail/snail_shell_f1,review,Check mapped mesh UVs
-livingthings,1.21.1-2.3.2,entity/snail/snail_shell_f2,review,Check mapped mesh UVs
+livingthings,1.21.1-2.3.2,entity/ancient_blaze/ancient_blaze,illustrated,
+livingthings,1.21.1-2.3.2,entity/ancient_blaze/ancient_blaze_charge,illustrated,
+livingthings,1.21.1-2.3.2,entity/baby_ender_dragon/baby_ender_dragon,illustrated,
+livingthings,1.21.1-2.3.2,entity/baby_ender_dragon/baby_ender_dragon_collar,illustrated,
+livingthings,1.21.1-2.3.2,entity/crab/crab_blue,illustrated,
+livingthings,1.21.1-2.3.2,entity/crab/crab_red,illustrated,
+livingthings,1.21.1-2.3.2,entity/crab/crab_white,illustrated,
+livingthings,1.21.1-2.3.2,entity/elephant/elephant,illustrated,
+livingthings,1.21.1-2.3.2,entity/flamingo/flamingo,illustrated,
+livingthings,1.21.1-2.3.2,entity/giraffe/giraffe_1,illustrated,
+livingthings,1.21.1-2.3.2,entity/giraffe/giraffe_2,illustrated,
+livingthings,1.21.1-2.3.2,entity/giraffe/giraffe_white,illustrated,
+livingthings,1.21.1-2.3.2,entity/koala/koala,illustrated,
+livingthings,1.21.1-2.3.2,entity/lion/lion,illustrated,
+livingthings,1.21.1-2.3.2,entity/lion/lion_white,illustrated,
+livingthings,1.21.1-2.3.2,entity/mantaray/mantaray_blue,illustrated,
+livingthings,1.21.1-2.3.2,entity/mantaray/mantaray_brown,illustrated,
+livingthings,1.21.1-2.3.2,entity/monkey/monkey,illustrated,
+livingthings,1.21.1-2.3.2,entity/nether_knight/nether_knight,illustrated,
+livingthings,1.21.1-2.3.2,entity/ostrich/ostrich,illustrated,
+livingthings,1.21.1-2.3.2,entity/owl/owl_black,illustrated,
+livingthings,1.21.1-2.3.2,entity/owl/owl_brown,illustrated,
+livingthings,1.21.1-2.3.2,entity/owl/owl_white,illustrated,
+livingthings,1.21.1-2.3.2,entity/peacock/peacock,illustrated,
+livingthings,1.21.1-2.3.2,entity/penguin/penguin,illustrated,
+livingthings,1.21.1-2.3.2,entity/penguin/penguin_baby,illustrated,
+livingthings,1.21.1-2.3.2,entity/raccoon/raccoon,illustrated,
+livingthings,1.21.1-2.3.2,entity/seahorse/seahorse_blue,illustrated,
+livingthings,1.21.1-2.3.2,entity/seahorse/seahorse_green,illustrated,
+livingthings,1.21.1-2.3.2,entity/seahorse/seahorse_purple,illustrated,
+livingthings,1.21.1-2.3.2,entity/seahorse/seahorse_red,illustrated,
+livingthings,1.21.1-2.3.2,entity/seahorse/seahorse_yellow,illustrated,
+livingthings,1.21.1-2.3.2,entity/shark/shark,illustrated,
+livingthings,1.21.1-2.3.2,entity/shroomie/shroomie_brown,illustrated,
+livingthings,1.21.1-2.3.2,entity/shroomie/shroomie_red,illustrated,
+livingthings,1.21.1-2.3.2,entity/snail/snail_body_1,illustrated,
+livingthings,1.21.1-2.3.2,entity/snail/snail_shell_b1,illustrated,
+livingthings,1.21.1-2.3.2,entity/snail/snail_shell_b2,illustrated,
+livingthings,1.21.1-2.3.2,entity/snail/snail_shell_f1,illustrated,
+livingthings,1.21.1-2.3.2,entity/snail/snail_shell_f2,illustrated,
 livingthings,1.21.1-2.3.2,item/ancient_helmet,illustrated,
 livingthings,1.21.1-2.3.2,item/banana,illustrated,
 livingthings,1.21.1-2.3.2,item/cooked_crab,illustrated,
@@ -310,7 +310,7 @@ livingthings,1.21.1-2.3.2,item/ostrich,illustrated,
 livingthings,1.21.1-2.3.2,item/ostrich_egg,illustrated,
 livingthings,1.21.1-2.3.2,item/seahorse_bucket,illustrated,
 livingthings,1.21.1-2.3.2,item/shark_tooth,illustrated,
-livingthings,1.21.1-2.3.2,models/armor/ancient_layer_1,review,Check mapped mesh UVs
+livingthings,1.21.1-2.3.2,models/armor/ancient_layer_1,illustrated,
 livingthings,1.21.1-2.3.2,other/ostrich_laying_egg,review,Needs dedicated drawing or model verification
 lootr,1.21.1-1.11.38.127,block/gold_planks,illustrated,
 lootr,1.21.1-1.11.38.127,block/old_barrel_bottom,illustrated,
@@ -326,9 +326,9 @@ lootr,1.21.1-1.11.38.127,block/suspicious_gravel_open,illustrated,
 lootr,1.21.1-1.11.38.127,block/suspicious_sand_open,illustrated,
 lootr,1.21.1-1.11.38.127,chest_trapped,review,Check mapped mesh UVs
 lootr,1.21.1-1.11.38.127,chest_trapped_opened,review,Check mapped mesh UVs
-lootr,1.21.1-1.11.38.127,entity/decorated_pot/loot_pottery_pattern,review,Check mapped mesh UVs
-lootr,1.21.1-1.11.38.127,entity/loot_pot,review,Check mapped mesh UVs
-lootr,1.21.1-1.11.38.127,entity/loot_pot_open,review,Check mapped mesh UVs
+lootr,1.21.1-1.11.38.127,entity/decorated_pot/loot_pottery_pattern,illustrated,
+lootr,1.21.1-1.11.38.127,entity/loot_pot,illustrated,
+lootr,1.21.1-1.11.38.127,entity/loot_pot_open,illustrated,
 lootr,1.21.1-1.11.38.127,gui/sprites/toast/container_alert,illustrated,
 lootr,1.21.1-1.11.38.127,gui/sprites/toast/decay,illustrated,
 lootr,1.21.1-1.11.38.127,gui/sprites/toast/refresh,illustrated,
@@ -617,28 +617,28 @@ quark,4.1-490,item/track_incomplete/track_incomplete_blossom,illustrated,
 quark,4.1-490,item/track_incomplete/track_incomplete_blossom_narrow,illustrated,
 quark,4.1-490,item/track_incomplete/track_incomplete_blossom_wide,illustrated,
 quark,4.1-490,misc/dev_cape,review,Needs dedicated drawing or model verification
-quark,4.1-490,model/entity/foxhound/foxhound_armor,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/shiba/shiba_armor,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/shiba/shiba_rad,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/allay1,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/allay2,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/allay3,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/allay4,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/allay5,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/allay_shiny,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/armadillo_shiny,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/bees/mlbeem/angry,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/bees/mlbeem/angry_nectar,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/bees/mlbeem/nectar,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/bees/mlbeem/normal,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/bees/polyamorbee/angry,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/bees/polyamorbee/angry_nectar,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/bees/polyamorbee/nectar,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/bees/polyamorbee/normal,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/bees/salmacibee/angry,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/bees/salmacibee/angry_nectar,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/bees/salmacibee/nectar,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/bees/salmacibee/normal,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/frog_shiny,review,Check mapped mesh UVs
-quark,4.1-490,model/entity/variants/kotobirb,review,Check mapped mesh UVs
-quark,4.1-490,models/armor/backpack_layer_1,review,Check mapped mesh UVs
+quark,4.1-490,model/entity/foxhound/foxhound_armor,illustrated,
+quark,4.1-490,model/entity/shiba/shiba_armor,illustrated,
+quark,4.1-490,model/entity/shiba/shiba_rad,illustrated,
+quark,4.1-490,model/entity/variants/allay1,illustrated,
+quark,4.1-490,model/entity/variants/allay2,illustrated,
+quark,4.1-490,model/entity/variants/allay3,illustrated,
+quark,4.1-490,model/entity/variants/allay4,illustrated,
+quark,4.1-490,model/entity/variants/allay5,illustrated,
+quark,4.1-490,model/entity/variants/allay_shiny,illustrated,
+quark,4.1-490,model/entity/variants/armadillo_shiny,illustrated,
+quark,4.1-490,model/entity/variants/bees/mlbeem/angry,illustrated,
+quark,4.1-490,model/entity/variants/bees/mlbeem/angry_nectar,illustrated,
+quark,4.1-490,model/entity/variants/bees/mlbeem/nectar,illustrated,
+quark,4.1-490,model/entity/variants/bees/mlbeem/normal,illustrated,
+quark,4.1-490,model/entity/variants/bees/polyamorbee/angry,illustrated,
+quark,4.1-490,model/entity/variants/bees/polyamorbee/angry_nectar,illustrated,
+quark,4.1-490,model/entity/variants/bees/polyamorbee/nectar,illustrated,
+quark,4.1-490,model/entity/variants/bees/polyamorbee/normal,illustrated,
+quark,4.1-490,model/entity/variants/bees/salmacibee/angry,illustrated,
+quark,4.1-490,model/entity/variants/bees/salmacibee/angry_nectar,illustrated,
+quark,4.1-490,model/entity/variants/bees/salmacibee/nectar,illustrated,
+quark,4.1-490,model/entity/variants/bees/salmacibee/normal,illustrated,
+quark,4.1-490,model/entity/variants/frog_shiny,illustrated,
+quark,4.1-490,model/entity/variants/kotobirb,illustrated,
+quark,4.1-490,models/armor/backpack_layer_1,native,Native transparent pass. Every texel has zero alpha.

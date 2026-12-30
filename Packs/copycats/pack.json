@@ -2,7 +2,5 @@
   "namespace": "copycats",
   "version": "3.0.11+mc.1.21.1-neoforge",
   "native": {},
-  "review": {
-    "entity/cat/copy_cat": "Check mesh UV layout"
-  }
+  "review": {}
 }

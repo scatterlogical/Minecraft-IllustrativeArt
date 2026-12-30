@@ -100,7 +100,7 @@ compactmachines,7.0.81,block/workbench/sides,illustrated,
 compactmachines,7.0.81,block/workbench/top,illustrated,
 cookingforblockheads,21.1.24,block/toaster_feet,illustrated,
 copycats,3.0.11+mc.1.21.1-neoforge,block/identifiable_texture,illustrated,
-copycats,3.0.11+mc.1.21.1-neoforge,entity/cat/copy_cat,review,Check mesh UV layout
+copycats,3.0.11+mc.1.21.1-neoforge,entity/cat/copy_cat,illustrated,
 crafting_on_a_stick,1.21.0.6,item/curios_on_a_stick,illustrated,
 crashutilities,9.0.4,gui/cuscreen,review,Check GUI sheet offsets and states
 crashutilities,9.0.4,gui/doubleinv,review,Check GUI sheet offsets and states
@@ -150,13 +150,13 @@ distanthorizons,3.5.0,clouds-original,native,Native particle or shader
 distanthorizons,3.5.0,gui/button,review,Check GUI sheet offsets and states
 distanthorizons,3.5.0,gui/changelog,native,Preserve branding or documentation
 distanthorizons,3.5.0,test-grid,native,Empty or diagnostic resource
-dummmmmmy,1.21-2.1.2,entity/dummy,review,Check mesh UV layout
-dummmmmmy,1.21-2.1.2,entity/dummy_1,review,Check mesh UV layout
-dummmmmmy,1.21-2.1.2,entity/dummy_2,review,Check mesh UV layout
-dummmmmmy,1.21-2.1.2,entity/dummy_2_h,review,Check mesh UV layout
-dummmmmmy,1.21-2.1.2,entity/dummy_3,review,Check mesh UV layout
-dummmmmmy,1.21-2.1.2,entity/dummy_3_h,review,Check mesh UV layout
-dummmmmmy,1.21-2.1.2,entity/dummy_h,review,Check mesh UV layout
+dummmmmmy,1.21-2.1.2,entity/dummy,illustrated,
+dummmmmmy,1.21-2.1.2,entity/dummy_1,illustrated,
+dummmmmmy,1.21-2.1.2,entity/dummy_2,illustrated,
+dummmmmmy,1.21-2.1.2,entity/dummy_2_h,illustrated,
+dummmmmmy,1.21-2.1.2,entity/dummy_3,illustrated,
+dummmmmmy,1.21-2.1.2,entity/dummy_3_h,illustrated,
+dummmmmmy,1.21-2.1.2,entity/dummy_h,illustrated,
 dummmmmmy,1.21-2.1.2,item/target_dummy,illustrated,
 dummmmmmy,1.21-2.1.2,particle/straw_0,illustrated,
 dummmmmmy,1.21-2.1.2,particle/straw_1,illustrated,
@@ -251,7 +251,7 @@ fusion,1.3.15+a,resourcepacks/fusion_icon_blurred,native,Preserve branding or do
 gadgetsngizmos,2.0.0-Beta-4,particle/metaball_billboard,native,Native particle or shader
 gadgetsngizmos,2.0.0-Beta-4,particle/plume_streak,native,Native particle or shader
 gadgetsngizmos,2.0.0-Beta-4,particle/soft_billboard,native,Native particle or shader
-gateways,5.1.0,entity/gateway,review,Check mesh UV layout
+gateways,5.1.0,entity/gateway,illustrated,
 gateways,5.1.0,item/gate_pearl_large,illustrated,
 gateways,5.1.0,item/gate_pearl_med,illustrated,
 gateways,5.1.0,item/gate_pearl_small,illustrated,
@@ -446,15 +446,15 @@ supermartijn642corelib,1.1.26,gui/buttons,review,Check GUI sheet offsets and sta
 supermartijn642corelib,1.1.26,gui/scrollbar_background,illustrated,
 supermartijn642corelib,1.1.26,gui/scroller,illustrated,
 supermartijn642corelib,1.1.26,gui/slot,illustrated,
-sussysniffers,1.21.1-0.1.3,entity/sniffer/azalea,review,Check mesh UV layout
-sussysniffers,1.21.1-0.1.3,entity/sniffer/bedrock,review,Check mesh UV layout
-sussysniffers,1.21.1-0.1.3,entity/sniffer/cherry,review,Check mesh UV layout
-sussysniffers,1.21.1-0.1.3,entity/sniffer/dark,review,Check mesh UV layout
-sussysniffers,1.21.1-0.1.3,entity/sniffer/end,review,Check mesh UV layout
-sussysniffers,1.21.1-0.1.3,entity/sniffer/nether,review,Check mesh UV layout
-sussysniffers,1.21.1-0.1.3,entity/sniffer/purple,review,Check mesh UV layout
-sussysniffers,1.21.1-0.1.3,entity/sniffer/saddle,review,Check mesh UV layout
-sussysniffers,1.21.1-0.1.3,entity/sniffer/sculk,review,Check mesh UV layout
+sussysniffers,1.21.1-0.1.3,entity/sniffer/azalea,illustrated,
+sussysniffers,1.21.1-0.1.3,entity/sniffer/bedrock,illustrated,
+sussysniffers,1.21.1-0.1.3,entity/sniffer/cherry,illustrated,
+sussysniffers,1.21.1-0.1.3,entity/sniffer/dark,illustrated,
+sussysniffers,1.21.1-0.1.3,entity/sniffer/end,illustrated,
+sussysniffers,1.21.1-0.1.3,entity/sniffer/nether,illustrated,
+sussysniffers,1.21.1-0.1.3,entity/sniffer/purple,illustrated,
+sussysniffers,1.21.1-0.1.3,entity/sniffer/saddle,illustrated,
+sussysniffers,1.21.1-0.1.3,entity/sniffer/sculk,illustrated,
 tesseract_api,1.12.19-1.21.1,block/cube_overlay,illustrated,
 toastcontrol,9.0.1,gui/sprites/toast/translucent/advancement,illustrated,
 toastcontrol,9.0.1,gui/sprites/toast/translucent/recipe,illustrated,

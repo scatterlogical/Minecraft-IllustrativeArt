@@ -30,7 +30,6 @@
     "gui/proxy": "Check interface layout and sprite bounds",
     "gui/sub_gui": "Check interface layout and sprite bounds",
     "gui/wrench_config": "Check interface layout and sprite bounds",
-    "models/squeezer": "Check mapped mesh UVs",
     "customoverlay/delay": "Check shader or layer alignment and tint",
     "customoverlay/proxy": "Check shader or layer alignment and tint",
     "part/empty_reader_back": "Check logic diagram and part layout",

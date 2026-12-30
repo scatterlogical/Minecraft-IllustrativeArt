@@ -140,7 +140,7 @@ securitycraft,1.10.2.1,block/trophy_system_particle,review,Needs dedicated drawi
 securitycraft,1.10.2.1,block/username_logger_front,review,Check aspect and frame timing
 securitycraft,1.10.2.1,block/username_logger_side,illustrated,
 securitycraft,1.10.2.1,block/username_logger_top,review,Check aspect and frame timing
-securitycraft,1.10.2.1,entity/bullet,review,Check mapped mesh UVs
+securitycraft,1.10.2.1,entity/bullet,illustrated,
 securitycraft,1.10.2.1,entity/chest/active,illustrated,
 securitycraft,1.10.2.1,entity/chest/christmas,illustrated,
 securitycraft,1.10.2.1,entity/chest/christmas_left,illustrated,
@@ -150,26 +150,26 @@ securitycraft,1.10.2.1,entity/chest/left_active,illustrated,
 securitycraft,1.10.2.1,entity/chest/left_inactive,illustrated,
 securitycraft,1.10.2.1,entity/chest/right_active,illustrated,
 securitycraft,1.10.2.1,entity/chest/right_inactive,illustrated,
-securitycraft,1.10.2.1,entity/display_case,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/frame/camera_not_found,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/frame/inactive,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/frame/no_redstone_signal,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/frame/noise_background,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/frame/select_camera,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/glow_display_case,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/ims_bomb,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/security_camera/security_camera,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/security_camera/security_camera_viewing,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/security_sea_boat/acacia,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/security_sea_boat/bamboo,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/security_sea_boat/birch,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/security_sea_boat/cherry,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/security_sea_boat/dark_oak,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/security_sea_boat/jungle,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/security_sea_boat/mangrove,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/security_sea_boat/oak,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/security_sea_boat/spruce,review,Check mapped mesh UVs
-securitycraft,1.10.2.1,entity/sentry,review,Check mapped mesh UVs
+securitycraft,1.10.2.1,entity/display_case,illustrated,
+securitycraft,1.10.2.1,entity/frame/camera_not_found,illustrated,
+securitycraft,1.10.2.1,entity/frame/inactive,illustrated,
+securitycraft,1.10.2.1,entity/frame/no_redstone_signal,illustrated,
+securitycraft,1.10.2.1,entity/frame/noise_background,illustrated,
+securitycraft,1.10.2.1,entity/frame/select_camera,illustrated,
+securitycraft,1.10.2.1,entity/glow_display_case,illustrated,
+securitycraft,1.10.2.1,entity/ims_bomb,illustrated,
+securitycraft,1.10.2.1,entity/security_camera/security_camera,illustrated,
+securitycraft,1.10.2.1,entity/security_camera/security_camera_viewing,illustrated,
+securitycraft,1.10.2.1,entity/security_sea_boat/acacia,illustrated,
+securitycraft,1.10.2.1,entity/security_sea_boat/bamboo,illustrated,
+securitycraft,1.10.2.1,entity/security_sea_boat/birch,illustrated,
+securitycraft,1.10.2.1,entity/security_sea_boat/cherry,illustrated,
+securitycraft,1.10.2.1,entity/security_sea_boat/dark_oak,illustrated,
+securitycraft,1.10.2.1,entity/security_sea_boat/jungle,illustrated,
+securitycraft,1.10.2.1,entity/security_sea_boat/mangrove,illustrated,
+securitycraft,1.10.2.1,entity/security_sea_boat/oak,illustrated,
+securitycraft,1.10.2.1,entity/security_sea_boat/spruce,illustrated,
+securitycraft,1.10.2.1,entity/sentry,illustrated,
 securitycraft,1.10.2.1,gui/container/alarm,review,Check interface layout and sprite bounds
 securitycraft,1.10.2.1,gui/container/alarm_options,review,Check interface layout and sprite bounds
 securitycraft,1.10.2.1,gui/container/blank,review,Check interface layout and sprite bounds
@@ -351,5 +351,5 @@ securitycraft,1.10.2.1,item/universal_key_changer,illustrated,
 securitycraft,1.10.2.1,item/universal_owner_changer,illustrated,
 securitycraft,1.10.2.1,item/whitelist_module,illustrated,
 securitycraft,1.10.2.1,item/wire_cutters,illustrated,
-securitycraft,1.10.2.1,models/armor/incognito_mask_layer_1,review,Check mapped mesh UVs
+securitycraft,1.10.2.1,models/armor/incognito_mask_layer_1,illustrated,
 securitycraft,1.10.2.1,particle/floor_trap_cloud,illustrated,

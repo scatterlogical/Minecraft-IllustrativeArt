@@ -599,10 +599,10 @@ productivebees,1.21.1-13.14.0,block/petrified_honey/white_top,illustrated,
 productivebees,1.21.1-13.14.0,block/petrified_honey/yellow_bottom,illustrated,
 productivebees,1.21.1-13.14.0,block/petrified_honey/yellow_side,illustrated,
 productivebees,1.21.1-13.14.0,block/petrified_honey/yellow_top,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/actinium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/actinium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/actinium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/actinium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/actinium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/actinium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/actinium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/actinium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/adamant/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/adamant/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/adamant/bee_angry_nectar,illustrated,
@@ -611,14 +611,14 @@ productivebees,1.21.1-13.14.0,entity/bee/air_essence/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/air_essence/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/air_essence/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/air_essence/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/amaramber/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/amaramber/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/amaramber/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/amaramber/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/americium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/americium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/americium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/americium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/amaramber/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/amaramber/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/amaramber/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/amaramber/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/americium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/americium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/americium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/americium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/antimony/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/antimony/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/antimony/bee_angry_nectar,illustrated,
@@ -627,67 +627,67 @@ productivebees,1.21.1-13.14.0,entity/bee/arcane_crystal/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/arcane_crystal/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/arcane_crystal/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/arcane_crystal/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/arcane_debris/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/arcane_debris/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/arcane_debris/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/arcane_debris/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/arcane_essence/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/arcane_essence/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/arcane_essence/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/arcane_essence/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/arcane_gold/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/arcane_gold/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/arcane_gold/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/arcane_gold/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/argon/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/argon/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/argon/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/argon/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/arsenic/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/arsenic/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/arsenic/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/arsenic/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/astatine/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/astatine/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/astatine/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/astatine/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/astral/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/astral/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/astral/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/astral/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/arcane_debris/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/arcane_debris/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/arcane_debris/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/arcane_debris/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/arcane_essence/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/arcane_essence/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/arcane_essence/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/arcane_essence/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/arcane_gold/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/arcane_gold/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/arcane_gold/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/arcane_gold/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/argon/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/argon/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/argon/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/argon/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/arsenic/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/arsenic/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/arsenic/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/arsenic/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/astatine/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/astatine/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/astatine/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/astatine/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/astral/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/astral/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/astral/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/astral/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/azure_silver/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/azure_silver/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/azure_silver/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/azure_silver/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/barite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/barite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/barite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/barite/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/barium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/barium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/barium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/barium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/base/translucent_with_center/santa_hat,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bastnasite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bastnasite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bastnasite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bastnasite/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bauxite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bauxite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bauxite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bauxite/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/beebee/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/beebee/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/beebee/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/beebee/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/beebee/old/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/beebee/old/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/beebee/old/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/beebee/old/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/berkelium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/berkelium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/berkelium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/berkelium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/barite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/barite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/barite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/barite/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/barium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/barium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/barium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/barium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/base/translucent_with_center/santa_hat,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bastnasite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bastnasite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bastnasite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bastnasite/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bauxite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bauxite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bauxite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bauxite/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/beebee/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/beebee/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/beebee/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/beebee/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/beebee/old/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/beebee/old/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/beebee/old/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/beebee/old/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/berkelium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/berkelium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/berkelium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/berkelium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/beryllium/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/beryllium/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/beryllium/bee_angry_nectar,illustrated,
@@ -700,71 +700,71 @@ productivebees,1.21.1-13.14.0,entity/bee/blazegold/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/blazegold/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/blazegold/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/blazegold/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/bohrium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bohrium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bohrium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bohrium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/boron/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/boron/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/boron/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/boron/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/bohrium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bohrium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bohrium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bohrium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/boron/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/boron/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/boron/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/boron/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/breeze/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/breeze/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/breeze/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/breeze/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/bromine/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bromine/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bromine/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bromine/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bumble_bleh/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bumble_bleh/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bumble_bleh/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bumble_bleh/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/bumble_bleh/saddle,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/butcher/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/butcher/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/butcher/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/butcher/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cadmium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cadmium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cadmium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cadmium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/calcium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/calcium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/calcium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/calcium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/californium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/californium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/californium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/californium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/bromine/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bromine/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bromine/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bromine/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bumble_bleh/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bumble_bleh/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bumble_bleh/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bumble_bleh/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/bumble_bleh/saddle,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/butcher/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/butcher/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/butcher/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/butcher/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cadmium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cadmium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cadmium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cadmium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/calcium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/calcium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/calcium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/calcium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/californium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/californium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/californium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/californium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/celestigem/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/celestigem/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/celestigem/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/celestigem/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/cerium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cerium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cerium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cerium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cesium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cesium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cesium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cesium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/chaotic/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/chaotic/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/chaotic/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/chaotic/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cheese/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cheese/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cheese/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cheese/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/chlorine/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/chlorine/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/chlorine/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/chlorine/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/chromite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/chromite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/chromite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/chromite/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/cerium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cerium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cerium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cerium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cesium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cesium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cesium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cesium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/chaotic/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/chaotic/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/chaotic/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/chaotic/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cheese/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cheese/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cheese/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cheese/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/chlorine/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/chlorine/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/chlorine/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/chlorine/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/chromite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/chromite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/chromite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/chromite/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/chromium/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/chromium/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/chromium/bee_angry_nectar,illustrated,
@@ -773,34 +773,34 @@ productivebees,1.21.1-13.14.0,entity/bee/cloggrum/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/cloggrum/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/cloggrum/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/cloggrum/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/cobaltite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cobaltite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cobaltite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/cobaltite/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/copernicium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/copernicium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/copernicium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/copernicium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/cobaltite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cobaltite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cobaltite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/cobaltite/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/copernicium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/copernicium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/copernicium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/copernicium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/crimson_iron/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/crimson_iron/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/crimson_iron/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/crimson_iron/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/curium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/curium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/curium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/curium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/darmstadtium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/darmstadtium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/darmstadtium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/darmstadtium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/deepsilver/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/deepsilver/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/deepsilver/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/deepsilver/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/deorum/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/deorum/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/deorum/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/deorum/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/curium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/curium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/curium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/curium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/darmstadtium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/darmstadtium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/darmstadtium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/darmstadtium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/deepsilver/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/deepsilver/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/deepsilver/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/deepsilver/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/deorum/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/deorum/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/deorum/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/deorum/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/depth_ingot/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/depth_ingot/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/depth_ingot/bee_angry_nectar,illustrated,
@@ -809,18 +809,18 @@ productivebees,1.21.1-13.14.0,entity/bee/dimensional_shard/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/dimensional_shard/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/dimensional_shard/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/dimensional_shard/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/dubnium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/dubnium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/dubnium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/dubnium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/dubnium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/dubnium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/dubnium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/dubnium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/duratium/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/duratium/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/duratium/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/duratium/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/dysprosium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/dysprosium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/dysprosium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/dysprosium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/dysprosium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/dysprosium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/dysprosium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/dysprosium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/earth_essence/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/earth_essence/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/earth_essence/bee_angry_nectar,illustrated,
@@ -829,14 +829,14 @@ productivebees,1.21.1-13.14.0,entity/bee/eclipsealloy/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/eclipsealloy/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/eclipsealloy/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/eclipsealloy/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/einsteinium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/einsteinium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/einsteinium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/einsteinium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/electrotine/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/electrotine/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/electrotine/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/electrotine/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/einsteinium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/einsteinium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/einsteinium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/einsteinium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/electrotine/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/electrotine/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/electrotine/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/electrotine/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/energite/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/energite/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/energite/bee_angry_nectar,illustrated,
@@ -845,30 +845,30 @@ productivebees,1.21.1-13.14.0,entity/bee/entro/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/entro/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/entro/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/entro/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/erbium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/erbium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/erbium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/erbium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/erbium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/erbium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/erbium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/erbium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/ether_gas/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/ether_gas/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/ether_gas/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/ether_gas/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/etherium_ore/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/etherium_ore/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/etherium_ore/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/etherium_ore/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/europium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/europium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/europium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/europium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/fbi/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/fbi/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/fbi/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/fbi/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/fermium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/fermium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/fermium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/fermium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/etherium_ore/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/etherium_ore/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/etherium_ore/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/etherium_ore/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/europium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/europium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/europium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/europium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/fbi/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/fbi/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/fbi/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/fbi/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/fermium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/fermium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/fermium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/fermium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/ferricore/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/ferricore/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/ferricore/bee_angry_nectar,illustrated,
@@ -877,14 +877,14 @@ productivebees,1.21.1-13.14.0,entity/bee/fire_essence/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/fire_essence/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/fire_essence/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/fire_essence/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/flerovium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/flerovium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/flerovium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/flerovium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/fluorine/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/fluorine/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/fluorine/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/fluorine/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/flerovium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/flerovium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/flerovium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/flerovium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/fluorine/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/fluorine/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/fluorine/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/fluorine/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/flux/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/flux/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/flux/bee_angry_nectar,illustrated,
@@ -897,362 +897,362 @@ productivebees,1.21.1-13.14.0,entity/bee/forgotten/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/forgotten/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/forgotten/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/forgotten/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/francium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/francium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/francium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/francium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/francium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/francium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/francium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/francium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/froststeel/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/froststeel/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/froststeel/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/froststeel/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/gadolinium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/gadolinium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/gadolinium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/gadolinium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/galena/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/galena/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/galena/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/galena/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/gallium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/gallium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/gallium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/gallium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/germanium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/germanium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/germanium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/germanium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/glacite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/glacite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/glacite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/glacite/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/gadolinium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/gadolinium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/gadolinium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/gadolinium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/galena/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/galena/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/galena/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/galena/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/gallium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/gallium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/gallium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/gallium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/germanium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/germanium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/germanium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/germanium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/glacite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/glacite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/glacite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/glacite/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/graphite/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/graphite/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/graphite/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/graphite/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/gregstar/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/gregstar/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/gregstar/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/gregstar/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/hafnium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/hafnium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/hafnium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/hafnium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/hassium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/hassium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/hassium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/hassium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/helium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/helium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/helium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/helium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/gregstar/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/gregstar/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/gregstar/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/gregstar/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/hafnium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/hafnium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/hafnium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/hafnium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/hassium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/hassium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/hassium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/hassium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/helium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/helium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/helium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/helium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/hellfire/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/hellfire/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/hellfire/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/hellfire/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/holmium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/holmium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/holmium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/holmium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/hydrogen/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/hydrogen/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/hydrogen/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/hydrogen/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/ilmenite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/ilmenite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/ilmenite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/ilmenite/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/imperial/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/imperial/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/imperial/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/imperial/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/indium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/indium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/indium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/indium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/holmium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/holmium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/holmium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/holmium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/hydrogen/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/hydrogen/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/hydrogen/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/hydrogen/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/ilmenite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/ilmenite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/ilmenite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/ilmenite/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/imperial/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/imperial/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/imperial/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/imperial/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/indium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/indium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/indium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/indium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/infused_iron/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/infused_iron/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/infused_iron/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/infused_iron/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/iodine/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/iodine/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/iodine/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/iodine/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/krypton/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/krypton/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/krypton/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/krypton/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/lanthanum/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/lanthanum/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/lanthanum/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/lanthanum/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/iodine/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/iodine/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/iodine/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/iodine/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/krypton/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/krypton/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/krypton/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/krypton/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/lanthanum/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/lanthanum/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/lanthanum/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/lanthanum/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/lava/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/lava/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/lava/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/lava/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/lawrencium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/lawrencium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/lawrencium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/lawrencium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/lepidolite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/lepidolite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/lepidolite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/lepidolite/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/lawrencium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/lawrencium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/lawrencium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/lawrencium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/lepidolite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/lepidolite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/lepidolite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/lepidolite/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/lithium/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/lithium/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/lithium/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/lithium/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/livermorium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/livermorium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/livermorium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/livermorium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/lutetium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/lutetium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/lutetium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/lutetium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/magnesium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/magnesium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/magnesium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/magnesium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/malarite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/malarite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/malarite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/malarite/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/livermorium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/livermorium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/livermorium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/livermorium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/lutetium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/lutetium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/lutetium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/lutetium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/magnesium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/magnesium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/magnesium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/magnesium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/malarite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/malarite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/malarite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/malarite/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/manganese/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/manganese/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/manganese/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/manganese/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/meitnerium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/meitnerium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/meitnerium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/meitnerium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/melodium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/melodium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/melodium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/melodium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/mendelevium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/mendelevium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/mendelevium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/mendelevium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/mercury/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/mercury/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/mercury/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/mercury/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/miracle/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/miracle/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/miracle/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/miracle/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/mithril/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/mithril/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/mithril/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/mithril/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/molybdenum/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/molybdenum/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/molybdenum/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/molybdenum/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/meitnerium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/meitnerium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/meitnerium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/meitnerium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/melodium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/melodium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/melodium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/melodium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/mendelevium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/mendelevium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/mendelevium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/mendelevium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/mercury/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/mercury/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/mercury/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/mercury/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/miracle/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/miracle/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/miracle/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/miracle/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/mithril/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/mithril/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/mithril/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/mithril/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/molybdenum/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/molybdenum/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/molybdenum/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/molybdenum/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/monazite/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/monazite/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/monazite/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/monazite/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/moscovium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/moscovium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/moscovium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/moscovium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/naquadah/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/naquadah/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/naquadah/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/naquadah/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/neodymium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/neodymium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/neodymium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/neodymium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/neon/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/neon/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/neon/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/neon/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/moscovium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/moscovium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/moscovium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/moscovium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/naquadah/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/naquadah/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/naquadah/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/naquadah/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/neodymium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/neodymium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/neodymium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/neodymium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/neon/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/neon/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/neon/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/neon/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/neptunium/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/neptunium/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/neptunium/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/neptunium/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/neutronium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/neutronium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/neutronium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/neutronium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/nihonium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/nihonium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/nihonium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/nihonium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/niobium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/niobium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/niobium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/niobium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/nitrogen/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/nitrogen/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/nitrogen/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/nitrogen/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/nobelium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/nobelium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/nobelium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/nobelium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/nomad/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/nomad/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/nomad/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/nomad/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/oganesson/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/oganesson/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/oganesson/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/oganesson/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/oilsands/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/oilsands/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/oilsands/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/oilsands/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/oxygen/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/oxygen/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/oxygen/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/oxygen/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/palladium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/palladium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/palladium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/palladium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/neutronium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/neutronium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/neutronium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/neutronium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/nihonium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/nihonium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/nihonium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/nihonium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/niobium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/niobium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/niobium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/niobium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/nitrogen/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/nitrogen/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/nitrogen/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/nitrogen/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/nobelium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/nobelium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/nobelium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/nobelium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/nomad/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/nomad/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/nomad/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/nomad/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/oganesson/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/oganesson/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/oganesson/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/oganesson/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/oilsands/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/oilsands/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/oilsands/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/oilsands/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/oxygen/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/oxygen/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/oxygen/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/oxygen/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/palladium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/palladium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/palladium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/palladium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/phil/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/phil/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/phil/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/phil/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/phosphorus/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/phosphorus/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/phosphorus/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/phosphorus/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/plutonium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/plutonium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/plutonium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/plutonium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/polonium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/polonium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/polonium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/polonium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/potassium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/potassium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/potassium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/potassium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/praseodymium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/praseodymium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/praseodymium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/praseodymium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/prismalium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/prismalium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/prismalium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/prismalium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/phosphorus/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/phosphorus/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/phosphorus/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/phosphorus/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/plutonium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/plutonium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/plutonium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/plutonium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/polonium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/polonium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/polonium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/polonium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/potassium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/potassium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/potassium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/potassium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/praseodymium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/praseodymium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/praseodymium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/praseodymium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/prismalium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/prismalium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/prismalium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/prismalium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/prometheum/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/prometheum/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/prometheum/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/prometheum/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/promethium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/promethium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/promethium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/promethium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/protactinium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/protactinium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/protactinium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/protactinium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/pyrochlore/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/pyrochlore/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/pyrochlore/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/pyrochlore/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/pyrolusite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/pyrolusite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/pyrolusite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/pyrolusite/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/radium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/radium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/radium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/radium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/radon/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/radon/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/radon/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/radon/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/realgar/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/realgar/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/realgar/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/realgar/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/redstone_crystal/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/redstone_crystal/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/redstone_crystal/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/redstone_crystal/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/promethium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/promethium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/promethium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/promethium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/protactinium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/protactinium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/protactinium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/protactinium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/pyrochlore/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/pyrochlore/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/pyrochlore/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/pyrochlore/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/pyrolusite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/pyrolusite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/pyrolusite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/pyrolusite/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/radium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/radium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/radium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/radium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/radon/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/radon/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/radon/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/radon/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/realgar/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/realgar/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/realgar/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/realgar/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/redstone_crystal/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/redstone_crystal/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/redstone_crystal/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/redstone_crystal/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/regalium/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/regalium/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/regalium/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/regalium/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/rhenium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/rhenium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/rhenium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/rhenium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/rhodium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/rhodium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/rhodium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/rhodium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/rhenium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/rhenium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/rhenium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/rhenium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/rhodium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/rhodium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/rhodium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/rhodium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/ribbeet/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/ribbeet/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/ribbeet/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/ribbeet/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/roentgenium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/roentgenium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/roentgenium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/roentgenium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/royal/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/royal/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/royal/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/royal/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/rubidium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/rubidium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/rubidium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/rubidium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/roentgenium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/roentgenium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/roentgenium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/roentgenium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/royal/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/royal/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/royal/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/royal/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/rubidium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/rubidium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/rubidium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/rubidium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/rune/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/rune/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/rune/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/rune/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/ruthenium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/ruthenium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/ruthenium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/ruthenium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/rutherfordium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/rutherfordium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/rutherfordium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/rutherfordium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/samarium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/samarium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/samarium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/samarium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/scandium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/scandium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/scandium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/scandium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/scheelite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/scheelite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/scheelite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/scheelite/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/ruthenium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/ruthenium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/ruthenium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/ruthenium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/rutherfordium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/rutherfordium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/rutherfordium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/rutherfordium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/samarium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/samarium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/samarium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/samarium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/scandium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/scandium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/scandium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/scandium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/scheelite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/scheelite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/scheelite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/scheelite/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sculk/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sculk/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sculk/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sculk/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/seaborgium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/seaborgium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/seaborgium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/seaborgium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/selenium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/selenium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/selenium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/selenium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/sheldonite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/sheldonite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/sheldonite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/sheldonite/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/seaborgium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/seaborgium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/seaborgium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/seaborgium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/selenium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/selenium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/selenium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/selenium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/sheldonite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/sheldonite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/sheldonite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/sheldonite/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sheol_fire/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sheol_fire/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sheol_fire/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sheol_fire/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/silicium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/silicium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/silicium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/silicium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/silicium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/silicium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/silicium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/silicium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sky_bronze/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sky_bronze/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sky_bronze/bee_angry_nectar,illustrated,
@@ -1269,54 +1269,54 @@ productivebees,1.21.1-13.14.0,entity/bee/sky_steel/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sky_steel/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sky_steel/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sky_steel/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/sodium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/sodium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/sodium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/sodium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/soul_shard/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/soul_shard/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/soul_shard/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/soul_shard/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/sphalerite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/sphalerite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/sphalerite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/sphalerite/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/sodium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/sodium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/sodium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/sodium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/soul_shard/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/soul_shard/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/soul_shard/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/soul_shard/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/sphalerite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/sphalerite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/sphalerite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/sphalerite/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sponge/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sponge/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sponge/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sponge/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/starcore/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/starcore/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/starcore/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/starcore/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/starlit_diamond/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/starlit_diamond/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/starlit_diamond/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/starlit_diamond/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/starcore/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/starcore/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/starcore/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/starcore/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/starlit_diamond/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/starlit_diamond/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/starlit_diamond/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/starlit_diamond/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/starry/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/starry/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/starry/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/starry/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/stellarite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/stellarite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/stellarite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/stellarite/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/stellarium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/stellarium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/stellarium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/stellarium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/stibnite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/stibnite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/stibnite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/stibnite/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/stellarite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/stellarite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/stellarite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/stellarite/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/stellarium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/stellarium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/stellarium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/stellarium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/stibnite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/stibnite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/stibnite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/stibnite/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/strange_matter/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/strange_matter/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/strange_matter/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/strange_matter/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/strontium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/strontium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/strontium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/strontium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/strontium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/strontium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/strontium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/strontium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sulfuric_acid/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sulfuric_acid/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/sulfuric_acid/bee_angry_nectar,illustrated,
@@ -1333,62 +1333,62 @@ productivebees,1.21.1-13.14.0,entity/bee/tainted_gold/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/tainted_gold/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/tainted_gold/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/tainted_gold/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/tantalite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tantalite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tantalite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tantalite/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tantalum/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tantalum/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tantalum/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tantalum/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/technetium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/technetium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/technetium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/technetium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tellurium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tellurium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tellurium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tellurium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tennessine/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tennessine/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tennessine/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tennessine/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/terbium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/terbium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/terbium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/terbium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tetrahedrite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tetrahedrite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tetrahedrite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tetrahedrite/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/thallium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/thallium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/thallium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/thallium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/thermal/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/thermal/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/thermal/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/thermal/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/thorium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/thorium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/thorium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/thorium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/thulium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/thulium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/thulium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/thulium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/tantalite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tantalite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tantalite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tantalite/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tantalum/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tantalum/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tantalum/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tantalum/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/technetium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/technetium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/technetium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/technetium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tellurium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tellurium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tellurium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tellurium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tennessine/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tennessine/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tennessine/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tennessine/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/terbium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/terbium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/terbium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/terbium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tetrahedrite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tetrahedrite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tetrahedrite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tetrahedrite/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/thallium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/thallium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/thallium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/thallium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/thermal/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/thermal/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/thermal/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/thermal/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/thorium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/thorium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/thorium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/thorium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/thulium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/thulium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/thulium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/thulium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/time_crystal/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/time_crystal/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/time_crystal/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/time_crystal/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/tricalcium_phosphate/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tricalcium_phosphate/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tricalcium_phosphate/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tricalcium_phosphate/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tungstate/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tungstate/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tungstate/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/tungstate/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/tricalcium_phosphate/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tricalcium_phosphate/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tricalcium_phosphate/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tricalcium_phosphate/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tungstate/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tungstate/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tungstate/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/tungstate/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/uranite_crystal/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/uranite_crystal/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/uranite_crystal/bee_angry_nectar,illustrated,
@@ -1401,18 +1401,18 @@ productivebees,1.21.1-13.14.0,entity/bee/utheric/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/utheric/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/utheric/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/utheric/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/vanadium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/vanadium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/vanadium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/vanadium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/vanadium_magnetite/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/vanadium_magnetite/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/vanadium_magnetite/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/vanadium_magnetite/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/villager/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/villager/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/villager/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/villager/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/vanadium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/vanadium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/vanadium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/vanadium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/vanadium_magnetite/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/vanadium_magnetite/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/vanadium_magnetite/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/vanadium_magnetite/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/villager/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/villager/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/villager/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/villager/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/wanna/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/wanna/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/wanna/bee_angry_nectar,illustrated,
@@ -1421,22 +1421,22 @@ productivebees,1.21.1-13.14.0,entity/bee/water_essence/bee,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/water_essence/bee_angry,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/water_essence/bee_angry_nectar,illustrated,
 productivebees,1.21.1-13.14.0,entity/bee/water_essence/bee_nectar,illustrated,
-productivebees,1.21.1-13.14.0,entity/bee/xenon/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/xenon/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/xenon/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/xenon/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/ytterbium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/ytterbium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/ytterbium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/ytterbium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/yttrium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/yttrium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/yttrium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/yttrium/bee_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/zirconium/bee,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/zirconium/bee_angry,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/zirconium/bee_angry_nectar,review,Check mapped mesh UVs
-productivebees,1.21.1-13.14.0,entity/bee/zirconium/bee_nectar,review,Check mapped mesh UVs
+productivebees,1.21.1-13.14.0,entity/bee/xenon/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/xenon/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/xenon/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/xenon/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/ytterbium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/ytterbium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/ytterbium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/ytterbium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/yttrium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/yttrium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/yttrium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/yttrium/bee_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/zirconium/bee,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/zirconium/bee_angry,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/zirconium/bee_angry_nectar,illustrated,
+productivebees,1.21.1-13.14.0,entity/bee/zirconium/bee_nectar,illustrated,
 productivebees,1.21.1-13.14.0,gui/container/cryo_stasis,review,Check sprite layout
 productivebees,1.21.1-13.14.0,gui/emi/icon/bee_breeding,review,Check sprite layout
 productivebees,1.21.1-13.14.0,gui/emi/icon/bee_conversion,review,Check sprite layout

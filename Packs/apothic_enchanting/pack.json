@@ -4,8 +4,6 @@
   "native": {},
   "review": {
     "blocks/blazing_hellshelf": "Check aspect and frame timing",
-    "entity/apothic_book": "Needs dedicated drawing or model verification",
-    "entity/raven_book": "Needs dedicated drawing or model verification",
     "gui/book/ench_info_scn": "Needs dedicated drawing or model verification",
     "gui/book/enchantments_window": "Needs dedicated drawing or model verification",
     "gui/book/power_slider": "Needs dedicated drawing or model verification",

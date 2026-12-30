@@ -282,7 +282,7 @@ integrateddynamics,1.38.1,item/wrench_config_aspect,illustrated,
 integrateddynamics,1.38.1,item/wrench_config_settings,illustrated,
 integrateddynamics,1.38.1,item/wrench_offset,illustrated,
 integrateddynamics,1.38.1,item/wrench_offset_side,illustrated,
-integrateddynamics,1.38.1,models/squeezer,review,Check mapped mesh UVs
+integrateddynamics,1.38.1,models/squeezer,illustrated,
 integrateddynamics,1.38.1,part/audio_reader_back,illustrated,
 integrateddynamics,1.38.1,part/audio_reader_front,illustrated,
 integrateddynamics,1.38.1,part/audio_writer_front_active,illustrated,
@@ -422,17 +422,17 @@ mffs,5.4.44,item/steel_ingot,illustrated,
 mffs,5.4.44,item/translation_module,illustrated,
 mffs,5.4.44,item/tube_mode,illustrated,
 mffs,5.4.44,item/warn_module,illustrated,
-mffs,5.4.44,model/biometric_identifier_off,review,Check mapped mesh UVs
-mffs,5.4.44,model/biometric_identifier_on,review,Check mapped mesh UVs
-mffs,5.4.44,model/coercion_deriver_off,review,Check mapped mesh UVs
-mffs,5.4.44,model/coercion_deriver_on,review,Check mapped mesh UVs
-mffs,5.4.44,model/force_cube,review,Check mapped mesh UVs
-mffs,5.4.44,model/fortron_capacitor_off,review,Check mapped mesh UVs
-mffs,5.4.44,model/fortron_capacitor_on,review,Check mapped mesh UVs
-mffs,5.4.44,model/holo_screen,review,Check mapped mesh UVs
-mffs,5.4.44,model/noise,review,Check mapped mesh UVs
-mffs,5.4.44,model/projector_off,review,Check mapped mesh UVs
-mffs,5.4.44,model/projector_on,review,Check mapped mesh UVs
+mffs,5.4.44,model/biometric_identifier_off,illustrated,
+mffs,5.4.44,model/biometric_identifier_on,illustrated,
+mffs,5.4.44,model/coercion_deriver_off,illustrated,
+mffs,5.4.44,model/coercion_deriver_on,illustrated,
+mffs,5.4.44,model/force_cube,illustrated,
+mffs,5.4.44,model/fortron_capacitor_off,illustrated,
+mffs,5.4.44,model/fortron_capacitor_on,illustrated,
+mffs,5.4.44,model/holo_screen,illustrated,
+mffs,5.4.44,model/noise,illustrated,
+mffs,5.4.44,model/projector_off,illustrated,
+mffs,5.4.44,model/projector_on,illustrated,
 mffs,5.4.44,particle/fortron,illustrated,
 mob_grinding_utils,1.1.10+mc1.21.1,block/absorption_hopper,illustrated,
 mob_grinding_utils,1.1.10+mc1.21.1,block/dark_oak_stone,illustrated,
@@ -572,7 +572,7 @@ pneumaticcraft,8.2.23,block/pressure_chamber/interface_internal,illustrated,
 pneumaticcraft,8.2.23,block/pressure_chamber/reinforced_valve,illustrated,
 pneumaticcraft,8.2.23,block/pressure_chamber/reinforced_valve_formed,illustrated,
 pneumaticcraft,8.2.23,block/pressure_chamber/window,illustrated,
-pneumaticcraft,8.2.23,block/pressure_chamber/window_ctm,review,Check connected tile layout and joins
+pneumaticcraft,8.2.23,block/pressure_chamber/window_ctm,illustrated,
 pneumaticcraft,8.2.23,block/pressurized_spawner,illustrated,
 pneumaticcraft,8.2.23,block/programmable_controller_front,illustrated,
 pneumaticcraft,8.2.23,block/programmable_controller_top,illustrated,
@@ -587,14 +587,14 @@ pneumaticcraft,8.2.23,block/reinforced_stone_slab_side,illustrated,
 pneumaticcraft,8.2.23,block/reinforced_stone_slab_top,illustrated,
 pneumaticcraft,8.2.23,block/reinforced_stone_top,illustrated,
 pneumaticcraft,8.2.23,block/thermal_lagging,illustrated,
-pneumaticcraft,8.2.23,entity/drone/amadrone,review,Check mapped mesh UVs
-pneumaticcraft,8.2.23,entity/drone/collector_drone,review,Check mapped mesh UVs
-pneumaticcraft,8.2.23,entity/drone/default_drone,review,Check mapped mesh UVs
-pneumaticcraft,8.2.23,entity/drone/guard_drone,review,Check mapped mesh UVs
-pneumaticcraft,8.2.23,entity/drone/harvesting_drone,review,Check mapped mesh UVs
-pneumaticcraft,8.2.23,entity/drone/logistics_drone,review,Check mapped mesh UVs
-pneumaticcraft,8.2.23,entity/micromissile,review,Check mapped mesh UVs
-pneumaticcraft,8.2.23,entity/vortex,review,Check mapped mesh UVs
+pneumaticcraft,8.2.23,entity/drone/amadrone,illustrated,
+pneumaticcraft,8.2.23,entity/drone/collector_drone,illustrated,
+pneumaticcraft,8.2.23,entity/drone/default_drone,illustrated,
+pneumaticcraft,8.2.23,entity/drone/guard_drone,illustrated,
+pneumaticcraft,8.2.23,entity/drone/harvesting_drone,illustrated,
+pneumaticcraft,8.2.23,entity/drone/logistics_drone,illustrated,
+pneumaticcraft,8.2.23,entity/micromissile,illustrated,
+pneumaticcraft,8.2.23,entity/vortex,illustrated,
 pneumaticcraft,8.2.23,gui/blank256,review,Check interface layout and sprite bounds
 pneumaticcraft,8.2.23,gui/gui_amadron_add_trade,review,Check interface layout and sprite bounds
 pneumaticcraft,8.2.23,gui/gui_buildcraft_energy,review,Check interface layout and sprite bounds
@@ -736,14 +736,14 @@ pneumaticcraft,8.2.23,item/wheat_flour,illustrated,
 pneumaticcraft,8.2.23,item/wip,review,Needs dedicated drawing or model verification
 pneumaticcraft,8.2.23,models/armor/compressed_iron_layer_1,illustrated,
 pneumaticcraft,8.2.23,models/armor/compressed_iron_layer_2,illustrated,
-pneumaticcraft,8.2.23,models/armor/pneumatic_layer_1_eyepiece,review,Check mapped mesh UVs
-pneumaticcraft,8.2.23,models/armor/pneumatic_layer_1_primary,review,Check mapped mesh UVs
-pneumaticcraft,8.2.23,models/armor/pneumatic_layer_1_secondary,review,Check mapped mesh UVs
-pneumaticcraft,8.2.23,models/armor/pneumatic_layer_1_translucent,review,Check mapped mesh UVs
-pneumaticcraft,8.2.23,models/armor/pneumatic_layer_2_eyepiece,review,Check mapped mesh UVs
-pneumaticcraft,8.2.23,models/armor/pneumatic_layer_2_primary,review,Check mapped mesh UVs
-pneumaticcraft,8.2.23,models/armor/pneumatic_layer_2_secondary,review,Check mapped mesh UVs
-pneumaticcraft,8.2.23,models/armor/pneumatic_layer_2_translucent,review,Check mapped mesh UVs
+pneumaticcraft,8.2.23,models/armor/pneumatic_layer_1_eyepiece,illustrated,
+pneumaticcraft,8.2.23,models/armor/pneumatic_layer_1_primary,illustrated,
+pneumaticcraft,8.2.23,models/armor/pneumatic_layer_1_secondary,illustrated,
+pneumaticcraft,8.2.23,models/armor/pneumatic_layer_1_translucent,illustrated,
+pneumaticcraft,8.2.23,models/armor/pneumatic_layer_2_eyepiece,native,Native transparent pass. Every texel has zero alpha.
+pneumaticcraft,8.2.23,models/armor/pneumatic_layer_2_primary,illustrated,
+pneumaticcraft,8.2.23,models/armor/pneumatic_layer_2_secondary,illustrated,
+pneumaticcraft,8.2.23,models/armor/pneumatic_layer_2_translucent,native,Native transparent pass. Every texel has zero alpha.
 pneumaticcraft,8.2.23,particle/air_particle,illustrated,
 pneumaticcraft,8.2.23,particle/air_particle_2,illustrated,
 pneumaticcraft,8.2.23,particle/bullet_particle,review,Check particle transparency and timing

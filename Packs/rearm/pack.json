@@ -3,8 +3,6 @@
   "version": "2.6.1",
   "native": {},
   "review": {
-    "entity/netherite_shield_base": "Check mapped mesh UVs",
-    "entity/netherite_shield_base_nopattern": "Check mapped mesh UVs",
     "gui/sprites/hud/heart/bleeding_full": "Check interface layout and sprite bounds",
     "gui/sprites/hud/heart/bleeding_full_blinking": "Check interface layout and sprite bounds",
     "gui/sprites/hud/heart/bleeding_half": "Check interface layout and sprite bounds",

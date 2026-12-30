@@ -528,11 +528,11 @@ herbsandharvest,1.21.1-24,block/zucchini_crop_stage2,illustrated,
 herbsandharvest,1.21.1-24,block/zucchini_crop_stage3,illustrated,
 herbsandharvest,1.21.1-24,block_entities/churn/stick,review,Check mapped mesh UVs
 herbsandharvest,1.21.1-24,block_entities/stick,review,Check mapped mesh UVs
-herbsandharvest,1.21.1-24,entity/churn/stick,review,Check mapped mesh UVs
-herbsandharvest,1.21.1-24,entity/churn_top_open,review,Check mapped mesh UVs
-herbsandharvest,1.21.1-24,entity/plunger,review,Check mapped mesh UVs
-herbsandharvest,1.21.1-24,entity/stick,review,Check mapped mesh UVs
-herbsandharvest,1.21.1-24,entity/stripped_spruce_log,review,Check mapped mesh UVs
+herbsandharvest,1.21.1-24,entity/churn/stick,illustrated,
+herbsandharvest,1.21.1-24,entity/churn_top_open,illustrated,
+herbsandharvest,1.21.1-24,entity/plunger,illustrated,
+herbsandharvest,1.21.1-24,entity/stick,illustrated,
+herbsandharvest,1.21.1-24,entity/stripped_spruce_log,illustrated,
 herbsandharvest,1.21.1-24,gui/cheese_shelf_arrow_bg,review,Check sprite layout
 herbsandharvest,1.21.1-24,gui/cheese_shelf_arrow_fill,review,Check sprite layout
 herbsandharvest,1.21.1-24,gui/cheese_shelf_gui,review,Check sprite layout

@@ -3,7 +3,6 @@
   "version": "0.0.48",
   "native": {},
   "review": {
-    "entity/amethystfish": "Check mesh UV layout",
     "gui/frame_placer": "Check GUI sheet offsets and states",
     "gui/speed_sensor": "Check GUI sheet offsets and states"
   }

@@ -67,8 +67,8 @@ aeronautics,1.3.2,item/aviators_goggles,illustrated,
 aeronautics,1.3.2,item/end_stone_powder,illustrated,
 aeronautics,1.3.2,item/levitite_blend_bucket,illustrated,
 aeronautics,1.3.2,item/music_disc_cloud_skipper,illustrated,
-aeronautics,1.3.2,models/armor/aviators_goggles_layer_1,review,Check mapped mesh UVs
-aeronautics,1.3.2,models/armor/aviators_goggles_layer_2,review,Check mapped mesh UVs
+aeronautics,1.3.2,models/armor/aviators_goggles_layer_1,illustrated,
+aeronautics,1.3.2,models/armor/aviators_goggles_layer_2,native,Native transparent pass. Every texel has zero alpha.
 aeronautics,1.3.2,particle/gust_0,illustrated,
 aeronautics,1.3.2,particle/gust_1,illustrated,
 aeronautics,1.3.2,particle/gust_2,illustrated,
@@ -331,8 +331,8 @@ create_submarine,3.4.8,item/steel_cable,illustrated,
 create_submarine,3.4.8,item/submarine_staff/submarine_crystal_staff,illustrated,
 create_submarine,3.4.8,item/submarine_staff/submarine_main_staff,illustrated,
 create_submarine,3.4.8,mob_effect/suffocation,illustrated,
-create_submarine,3.4.8,models/armor/copper_diving_chestplate,review,Check mapped mesh UVs
-create_submarine,3.4.8,models/armor/copper_diving_leggings,review,Check mapped mesh UVs
+create_submarine,3.4.8,models/armor/copper_diving_chestplate,illustrated,
+create_submarine,3.4.8,models/armor/copper_diving_leggings,illustrated,
 createdeliveryrequired,1.0.2,block/contractor_back,illustrated,
 createdeliveryrequired,1.0.2,block/contractor_front,illustrated,
 createdeliveryrequired,1.0.2,block/contractor_side,illustrated,
@@ -359,7 +359,7 @@ createdeliveryrequired,1.0.2,block/price_creative_top,illustrated,
 createdeliveryrequired,1.0.2,item/delivery_marker,illustrated,
 createdeliveryrequired,1.0.2,item/numismatic_monocle,illustrated,
 createdeliveryrequired,1.0.2,item/numismatics_monocle,illustrated,
-createdeliveryrequired,1.0.2,models/armor/numismatics_monocle_layer_1,review,Check mapped mesh UVs
+createdeliveryrequired,1.0.2,models/armor/numismatics_monocle_layer_1,native,Native transparent pass. Every texel has zero alpha.
 creategeoresonance,1.21.1-1.2.0,block/compat/new_age/magnetite_block,illustrated,
 creategeoresonance,1.21.1-1.2.0,block/compat/tfmg/bauxite,illustrated,
 creategeoresonance,1.21.1-1.2.0,block/compat/tfmg/galena,illustrated,

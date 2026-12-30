@@ -1,13 +1,13 @@
 namespace,version,path,treatment,note
-cataclysm,3.33,armor/bloom_stone_pauldrons,review,Needs dedicated drawing or model verification
-cataclysm,3.33,armor/bone_reptile_armor,review,Needs dedicated drawing or model verification
-cataclysm,3.33,armor/cursium_armor,review,Needs dedicated drawing or model verification
-cataclysm,3.33,armor/cursium_armor_ghost,review,Needs dedicated drawing or model verification
-cataclysm,3.33,armor/cursium_armor_legs,review,Needs dedicated drawing or model verification
-cataclysm,3.33,armor/ignitium_armor,review,Needs dedicated drawing or model verification
-cataclysm,3.33,armor/ignitium_armor_legs,review,Needs dedicated drawing or model verification
-cataclysm,3.33,armor/ignitium_elytra_chestplate,review,Needs dedicated drawing or model verification
-cataclysm,3.33,armor/monstrous_helm,review,Needs dedicated drawing or model verification
+cataclysm,3.33,armor/bloom_stone_pauldrons,illustrated,
+cataclysm,3.33,armor/bone_reptile_armor,illustrated,
+cataclysm,3.33,armor/cursium_armor,illustrated,
+cataclysm,3.33,armor/cursium_armor_ghost,illustrated,
+cataclysm,3.33,armor/cursium_armor_legs,illustrated,
+cataclysm,3.33,armor/ignitium_armor,illustrated,
+cataclysm,3.33,armor/ignitium_armor_legs,illustrated,
+cataclysm,3.33,armor/ignitium_elytra_chestplate,illustrated,
+cataclysm,3.33,armor/monstrous_helm,illustrated,
 cataclysm,3.33,block/abyssal_egg,illustrated,
 cataclysm,3.33,block/abyssal_egg_layer,review,Needs dedicated drawing or model verification
 cataclysm,3.33,block/altar_of_abyss,illustrated,
@@ -163,243 +163,243 @@ cataclysm,3.33,curiositem/sturdy_boots,review,Needs dedicated drawing or model v
 cataclysm,3.33,curiositem/unbreakable_skull,review,Needs dedicated drawing or model verification
 cataclysm,3.33,curiositem/unbreakable_skull2,review,Needs dedicated drawing or model verification
 cataclysm,3.33,curiositem/vitality_ankh,review,Needs dedicated drawing or model verification
-cataclysm,3.33,entity/abyss_laser_beam,review,Check mapped mesh UVs
-cataclysm,3.33,entity/amethyst_cluster_projectile,review,Check mapped mesh UVs
-cataclysm,3.33,entity/amethyst_crab,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ancient_desert_stele,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ancient_remnant/ancient_remnant,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ancient_remnant/ancient_remnant_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ancient_remnant/modern_remnant,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ancient_remnant/sandstorm,review,Check mapped mesh UVs
-cataclysm,3.33,entity/coral_bardiche,review,Check mapped mesh UVs
-cataclysm,3.33,entity/coral_spear,review,Check mapped mesh UVs
-cataclysm,3.33,entity/cursed_sandstorm,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/coral_golem,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/coralssus_fire,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/coralssus_horn,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/coralssus_sponge_horn,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/coralssus_tube,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/deepling_1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/deepling_angler,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/deepling_angler_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/deepling_brute,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/deepling_brute_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/deepling_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/deepling_priest,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/deepling_priest_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/deepling_warlock,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/deepling_warlock_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/deepling_warlock_mark,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/deepling_warlock_mark1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/deepling_warlock_mark2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/lionfish,review,Check mapped mesh UVs
-cataclysm,3.33,entity/deepling/lionfish_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/draugar/aptrgangr,review,Check mapped mesh UVs
-cataclysm,3.33,entity/draugar/aptrgangr_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/draugar/axe_blade_0,review,Check mapped mesh UVs
-cataclysm,3.33,entity/draugar/axe_blade_1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/draugar/axe_blade_2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/draugar/axe_blade_3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/draugar/axe_blade_4,review,Check mapped mesh UVs
-cataclysm,3.33,entity/draugar/draugr,review,Check mapped mesh UVs
-cataclysm,3.33,entity/draugar/draugr_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/draugar/elite_draugr,review,Check mapped mesh UVs
-cataclysm,3.33,entity/draugar/elite_draugr_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/draugar/royal_draugr,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ender_golem,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ender_golem_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ender_guardian,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ender_guardian/new_ender_guardian,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ender_guardian/new_ender_guardian_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ender_guardian_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ender_ssap_bug,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ender_ssap_bug_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/factory/the_prowler,review,Check mapped mesh UVs
-cataclysm,3.33,entity/factory/the_prowler_0,review,Check mapped mesh UVs
-cataclysm,3.33,entity/factory/the_prowler_1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/factory/the_prowler_2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/factory/the_prowler_3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/factory/the_prowler_animated_0,review,Check mapped mesh UVs
-cataclysm,3.33,entity/factory/the_prowler_animated_1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/factory/the_prowler_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/factory/the_prowler_layer_0,review,Check mapped mesh UVs
-cataclysm,3.33,entity/factory/the_prowler_layer_1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/factory/the_prowler_layer_2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/factory/the_prowler_layer_3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/factory/the_watcher,review,Check mapped mesh UVs
-cataclysm,3.33,entity/factory/the_watcher_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/fire_bomb,review,Check mapped mesh UVs
-cataclysm,3.33,entity/flame_strike_sigil,review,Check mapped mesh UVs
-cataclysm,3.33,entity/harbinger/death_laser_beam,review,Check mapped mesh UVs
-cataclysm,3.33,entity/harbinger/harbinger_jet_0,review,Check mapped mesh UVs
-cataclysm,3.33,entity/harbinger/harbinger_jet_1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/harbinger/harbinger_jet_2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/harbinger/harbinger_jet_3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/harbinger/laser_beam,review,Check mapped mesh UVs
-cataclysm,3.33,entity/harbinger/the_harbinger,review,Check mapped mesh UVs
-cataclysm,3.33,entity/harbinger/the_harbinger_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/harbinger/the_harbinger_shield_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/harbinger/wither_homing_missile,review,Check mapped mesh UVs
-cataclysm,3.33,entity/harbinger/wither_howitzer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/harbinger/wither_missile,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_armor_crack1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_armor_crack2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_armor_crack3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_idle_0,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_idle_1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_idle_2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_idle_3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_idle_4,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_idle_5,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_idle_6,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_idle_7,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_shield,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_shield_crack1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_shield_crack2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_shield_crack3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_soul_idle_0,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_soul_idle_1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_soul_idle_2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_soul_idle_3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_soul_idle_4,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_soul_idle_5,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_soul_idle_6,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_soul_idle_7,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis/ignis_soul_shield,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis_fireball,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis_fireball_abyss,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignis_fireball_soul,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignited_berserker,review,Check mapped mesh UVs
-cataclysm,3.33,entity/ignited_berserker_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/koboleton/kobolediator,review,Check mapped mesh UVs
-cataclysm,3.33,entity/koboleton/kobolediator_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/koboleton/koboleton,review,Check mapped mesh UVs
-cataclysm,3.33,entity/koboleton/koboleton_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/koboleton/sandstorm,review,Check mapped mesh UVs
-cataclysm,3.33,entity/koboleton/wadjet,review,Check mapped mesh UVs
-cataclysm,3.33,entity/koboleton/wadjet_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/lava_bomb,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/abyss_mine,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/abyss_orb,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_grow_0,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_grow_1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_grow_2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_grow_3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_idle1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_idle2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_idle3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_idle4,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_grow_0,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_grow_1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_grow_2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_grow_3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_idle1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_idle2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_idle3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_idle4,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/portal/abyss_blast_portal,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/portal/abyss_blast_portal_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_0,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_4,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_5,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_6,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_7,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/portal/abyss_portal_idle_0,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/portal/abyss_portal_idle_1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/portal/abyss_portal_idle_2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/portal/abyss_portal_idle_3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/the_baby_leviathan,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/the_burning_leviathan,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/the_burning_leviathan_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/the_leviathan,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/the_leviathan_eye,review,Check mapped mesh UVs
-cataclysm,3.33,entity/leviathan/the_leviathan_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/maledictus/maledictus_armor,review,Check mapped mesh UVs
-cataclysm,3.33,entity/maledictus/maledictus_ghost,review,Check mapped mesh UVs
-cataclysm,3.33,entity/maledictus/phantom_arrow,review,Check mapped mesh UVs
-cataclysm,3.33,entity/maledictus/phantom_halberd,review,Check mapped mesh UVs
-cataclysm,3.33,entity/maledictus/phantom_halberd_discard,review,Check mapped mesh UVs
-cataclysm,3.33,entity/monstrosity/flare_bomb_inner,review,Check mapped mesh UVs
-cataclysm,3.33,entity/monstrosity/flare_bomb_outer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/monstrosity/netherite_ministrosity,review,Check mapped mesh UVs
-cataclysm,3.33,entity/monstrosity/netherite_ministrosity_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/monstrosity/netherite_monstrosity,review,Check mapped mesh UVs
-cataclysm,3.33,entity/monstrosity/netherite_monstrosity_flare_outer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/monstrosity/netherite_monstrosity_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/monstrosity/netherite_monstrosity_layer2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/monstrosity/new_flare_bomb,review,Check mapped mesh UVs
-cataclysm,3.33,entity/mr_amethyst_krabs,review,Check mapped mesh UVs
-cataclysm,3.33,entity/nameless_sorcerer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/netherite_monstrosity,review,Check mapped mesh UVs
-cataclysm,3.33,entity/netherite_monstrosity_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/player_ceraunus,review,Check mapped mesh UVs
-cataclysm,3.33,entity/poison_dart,review,Check mapped mesh UVs
-cataclysm,3.33,entity/revenant_body,review,Check mapped mesh UVs
-cataclysm,3.33,entity/revenant_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/revenant_shield,review,Check mapped mesh UVs
-cataclysm,3.33,entity/scylla/ceraunus,review,Check mapped mesh UVs
-cataclysm,3.33,entity/scylla/scylla,review,Check mapped mesh UVs
-cataclysm,3.33,entity/scylla/scylla_chain,review,Check mapped mesh UVs
-cataclysm,3.33,entity/scylla/scylla_eye,review,Check mapped mesh UVs
-cataclysm,3.33,entity/scylla/scylla_no_snake,review,Check mapped mesh UVs
-cataclysm,3.33,entity/scylla/scylla_snake,review,Check mapped mesh UVs
-cataclysm,3.33,entity/scylla/storm_serpent,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/cindaria,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/cindaria_armor,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/cindaria_body,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/cindaria_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/drowned_host,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/drowned_host_outer_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/hippocamtus,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/hippocamtus_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/jellyfish_armor,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/meat_boy,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/meat_boy_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/octo_ink,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/shrimp,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/shrimp_glow,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/spear/lightning_spear_0,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/spear/lightning_spear_1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/spear/lightning_spear_2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/spear/lightning_spear_3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/spear/lightning_spear_4,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/spear/lightning_spear_5,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/spear/water_spear_0,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/spear/water_spear_1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/spear/water_spear_2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/spear/water_spear_3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/spear/water_spear_4,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/spear/water_spear_5,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/symbiocto_close,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/symbiocto_open,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/urchinkin,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/urchinkin_layer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/wave,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/wave/wave_0,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/wave/wave_1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/wave/wave_2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/wave/wave_3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/sea/wave/wave_4,review,Check mapped mesh UVs
-cataclysm,3.33,entity/shulkerbullet,review,Check mapped mesh UVs
-cataclysm,3.33,entity/soul_flame_strike_sigil,review,Check mapped mesh UVs
-cataclysm,3.33,entity/tidal_hook,review,Check mapped mesh UVs
-cataclysm,3.33,entity/tidal_hook_chain,review,Check mapped mesh UVs
-cataclysm,3.33,entity/tidal_tentacle,review,Check mapped mesh UVs
-cataclysm,3.33,entity/tidal_tentacle_claws,review,Check mapped mesh UVs
-cataclysm,3.33,entity/void_howitzer,review,Check mapped mesh UVs
-cataclysm,3.33,entity/void_rune,review,Check mapped mesh UVs
-cataclysm,3.33,entity/void_scatter_arrow,review,Check mapped mesh UVs
-cataclysm,3.33,entity/void_vortex/void_vortex_grow_0,review,Check mapped mesh UVs
-cataclysm,3.33,entity/void_vortex/void_vortex_grow_1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/void_vortex/void_vortex_grow_2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/void_vortex/void_vortex_grow_3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/void_vortex/void_vortex_idle1,review,Check mapped mesh UVs
-cataclysm,3.33,entity/void_vortex/void_vortex_idle2,review,Check mapped mesh UVs
-cataclysm,3.33,entity/void_vortex/void_vortex_idle3,review,Check mapped mesh UVs
-cataclysm,3.33,entity/void_vortex/void_vortex_idle4,review,Check mapped mesh UVs
+cataclysm,3.33,entity/abyss_laser_beam,illustrated,
+cataclysm,3.33,entity/amethyst_cluster_projectile,illustrated,
+cataclysm,3.33,entity/amethyst_crab,illustrated,
+cataclysm,3.33,entity/ancient_desert_stele,illustrated,
+cataclysm,3.33,entity/ancient_remnant/ancient_remnant,illustrated,
+cataclysm,3.33,entity/ancient_remnant/ancient_remnant_layer,illustrated,
+cataclysm,3.33,entity/ancient_remnant/modern_remnant,illustrated,
+cataclysm,3.33,entity/ancient_remnant/sandstorm,illustrated,
+cataclysm,3.33,entity/coral_bardiche,illustrated,
+cataclysm,3.33,entity/coral_spear,illustrated,
+cataclysm,3.33,entity/cursed_sandstorm,illustrated,
+cataclysm,3.33,entity/deepling/coral_golem,illustrated,
+cataclysm,3.33,entity/deepling/coralssus_fire,illustrated,
+cataclysm,3.33,entity/deepling/coralssus_horn,illustrated,
+cataclysm,3.33,entity/deepling/coralssus_sponge_horn,illustrated,
+cataclysm,3.33,entity/deepling/coralssus_tube,illustrated,
+cataclysm,3.33,entity/deepling/deepling_1,illustrated,
+cataclysm,3.33,entity/deepling/deepling_angler,illustrated,
+cataclysm,3.33,entity/deepling/deepling_angler_layer,illustrated,
+cataclysm,3.33,entity/deepling/deepling_brute,illustrated,
+cataclysm,3.33,entity/deepling/deepling_brute_layer,illustrated,
+cataclysm,3.33,entity/deepling/deepling_layer,illustrated,
+cataclysm,3.33,entity/deepling/deepling_priest,illustrated,
+cataclysm,3.33,entity/deepling/deepling_priest_layer,illustrated,
+cataclysm,3.33,entity/deepling/deepling_warlock,illustrated,
+cataclysm,3.33,entity/deepling/deepling_warlock_layer,illustrated,
+cataclysm,3.33,entity/deepling/deepling_warlock_mark,illustrated,
+cataclysm,3.33,entity/deepling/deepling_warlock_mark1,illustrated,
+cataclysm,3.33,entity/deepling/deepling_warlock_mark2,illustrated,
+cataclysm,3.33,entity/deepling/lionfish,illustrated,
+cataclysm,3.33,entity/deepling/lionfish_layer,illustrated,
+cataclysm,3.33,entity/draugar/aptrgangr,illustrated,
+cataclysm,3.33,entity/draugar/aptrgangr_layer,illustrated,
+cataclysm,3.33,entity/draugar/axe_blade_0,illustrated,
+cataclysm,3.33,entity/draugar/axe_blade_1,illustrated,
+cataclysm,3.33,entity/draugar/axe_blade_2,illustrated,
+cataclysm,3.33,entity/draugar/axe_blade_3,illustrated,
+cataclysm,3.33,entity/draugar/axe_blade_4,illustrated,
+cataclysm,3.33,entity/draugar/draugr,illustrated,
+cataclysm,3.33,entity/draugar/draugr_layer,illustrated,
+cataclysm,3.33,entity/draugar/elite_draugr,illustrated,
+cataclysm,3.33,entity/draugar/elite_draugr_layer,illustrated,
+cataclysm,3.33,entity/draugar/royal_draugr,illustrated,
+cataclysm,3.33,entity/ender_golem,illustrated,
+cataclysm,3.33,entity/ender_golem_layer,illustrated,
+cataclysm,3.33,entity/ender_guardian,illustrated,
+cataclysm,3.33,entity/ender_guardian/new_ender_guardian,illustrated,
+cataclysm,3.33,entity/ender_guardian/new_ender_guardian_layer,illustrated,
+cataclysm,3.33,entity/ender_guardian_layer,illustrated,
+cataclysm,3.33,entity/ender_ssap_bug,illustrated,
+cataclysm,3.33,entity/ender_ssap_bug_layer,illustrated,
+cataclysm,3.33,entity/factory/the_prowler,illustrated,
+cataclysm,3.33,entity/factory/the_prowler_0,illustrated,
+cataclysm,3.33,entity/factory/the_prowler_1,illustrated,
+cataclysm,3.33,entity/factory/the_prowler_2,illustrated,
+cataclysm,3.33,entity/factory/the_prowler_3,illustrated,
+cataclysm,3.33,entity/factory/the_prowler_animated_0,illustrated,
+cataclysm,3.33,entity/factory/the_prowler_animated_1,illustrated,
+cataclysm,3.33,entity/factory/the_prowler_layer,illustrated,
+cataclysm,3.33,entity/factory/the_prowler_layer_0,illustrated,
+cataclysm,3.33,entity/factory/the_prowler_layer_1,illustrated,
+cataclysm,3.33,entity/factory/the_prowler_layer_2,illustrated,
+cataclysm,3.33,entity/factory/the_prowler_layer_3,illustrated,
+cataclysm,3.33,entity/factory/the_watcher,illustrated,
+cataclysm,3.33,entity/factory/the_watcher_layer,illustrated,
+cataclysm,3.33,entity/fire_bomb,illustrated,
+cataclysm,3.33,entity/flame_strike_sigil,illustrated,
+cataclysm,3.33,entity/harbinger/death_laser_beam,illustrated,
+cataclysm,3.33,entity/harbinger/harbinger_jet_0,illustrated,
+cataclysm,3.33,entity/harbinger/harbinger_jet_1,illustrated,
+cataclysm,3.33,entity/harbinger/harbinger_jet_2,illustrated,
+cataclysm,3.33,entity/harbinger/harbinger_jet_3,illustrated,
+cataclysm,3.33,entity/harbinger/laser_beam,illustrated,
+cataclysm,3.33,entity/harbinger/the_harbinger,illustrated,
+cataclysm,3.33,entity/harbinger/the_harbinger_layer,illustrated,
+cataclysm,3.33,entity/harbinger/the_harbinger_shield_layer,illustrated,
+cataclysm,3.33,entity/harbinger/wither_homing_missile,illustrated,
+cataclysm,3.33,entity/harbinger/wither_howitzer,illustrated,
+cataclysm,3.33,entity/harbinger/wither_missile,illustrated,
+cataclysm,3.33,entity/ignis/ignis_armor_crack1,illustrated,
+cataclysm,3.33,entity/ignis/ignis_armor_crack2,illustrated,
+cataclysm,3.33,entity/ignis/ignis_armor_crack3,illustrated,
+cataclysm,3.33,entity/ignis/ignis_idle_0,illustrated,
+cataclysm,3.33,entity/ignis/ignis_idle_1,illustrated,
+cataclysm,3.33,entity/ignis/ignis_idle_2,illustrated,
+cataclysm,3.33,entity/ignis/ignis_idle_3,illustrated,
+cataclysm,3.33,entity/ignis/ignis_idle_4,illustrated,
+cataclysm,3.33,entity/ignis/ignis_idle_5,illustrated,
+cataclysm,3.33,entity/ignis/ignis_idle_6,illustrated,
+cataclysm,3.33,entity/ignis/ignis_idle_7,illustrated,
+cataclysm,3.33,entity/ignis/ignis_shield,illustrated,
+cataclysm,3.33,entity/ignis/ignis_shield_crack1,illustrated,
+cataclysm,3.33,entity/ignis/ignis_shield_crack2,illustrated,
+cataclysm,3.33,entity/ignis/ignis_shield_crack3,illustrated,
+cataclysm,3.33,entity/ignis/ignis_soul_idle_0,illustrated,
+cataclysm,3.33,entity/ignis/ignis_soul_idle_1,illustrated,
+cataclysm,3.33,entity/ignis/ignis_soul_idle_2,illustrated,
+cataclysm,3.33,entity/ignis/ignis_soul_idle_3,illustrated,
+cataclysm,3.33,entity/ignis/ignis_soul_idle_4,illustrated,
+cataclysm,3.33,entity/ignis/ignis_soul_idle_5,illustrated,
+cataclysm,3.33,entity/ignis/ignis_soul_idle_6,illustrated,
+cataclysm,3.33,entity/ignis/ignis_soul_idle_7,illustrated,
+cataclysm,3.33,entity/ignis/ignis_soul_shield,illustrated,
+cataclysm,3.33,entity/ignis_fireball,illustrated,
+cataclysm,3.33,entity/ignis_fireball_abyss,illustrated,
+cataclysm,3.33,entity/ignis_fireball_soul,illustrated,
+cataclysm,3.33,entity/ignited_berserker,illustrated,
+cataclysm,3.33,entity/ignited_berserker_layer,illustrated,
+cataclysm,3.33,entity/koboleton/kobolediator,illustrated,
+cataclysm,3.33,entity/koboleton/kobolediator_layer,illustrated,
+cataclysm,3.33,entity/koboleton/koboleton,illustrated,
+cataclysm,3.33,entity/koboleton/koboleton_layer,illustrated,
+cataclysm,3.33,entity/koboleton/sandstorm,illustrated,
+cataclysm,3.33,entity/koboleton/wadjet,illustrated,
+cataclysm,3.33,entity/koboleton/wadjet_layer,illustrated,
+cataclysm,3.33,entity/lava_bomb,illustrated,
+cataclysm,3.33,entity/leviathan/abyss_mine,illustrated,
+cataclysm,3.33,entity/leviathan/abyss_orb,illustrated,
+cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_grow_0,illustrated,
+cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_grow_1,illustrated,
+cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_grow_2,illustrated,
+cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_grow_3,illustrated,
+cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_idle1,illustrated,
+cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_idle2,illustrated,
+cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_idle3,illustrated,
+cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_idle4,illustrated,
+cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_grow_0,illustrated,
+cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_grow_1,illustrated,
+cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_grow_2,illustrated,
+cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_grow_3,illustrated,
+cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_idle1,illustrated,
+cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_idle2,illustrated,
+cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_idle3,illustrated,
+cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_idle4,illustrated,
+cataclysm,3.33,entity/leviathan/portal/abyss_blast_portal,illustrated,
+cataclysm,3.33,entity/leviathan/portal/abyss_blast_portal_layer,illustrated,
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_0,illustrated,
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_1,illustrated,
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_2,illustrated,
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_3,illustrated,
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_4,illustrated,
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_5,illustrated,
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_6,illustrated,
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_7,illustrated,
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_idle_0,illustrated,
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_idle_1,illustrated,
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_idle_2,illustrated,
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_idle_3,illustrated,
+cataclysm,3.33,entity/leviathan/the_baby_leviathan,illustrated,
+cataclysm,3.33,entity/leviathan/the_burning_leviathan,illustrated,
+cataclysm,3.33,entity/leviathan/the_burning_leviathan_layer,illustrated,
+cataclysm,3.33,entity/leviathan/the_leviathan,illustrated,
+cataclysm,3.33,entity/leviathan/the_leviathan_eye,illustrated,
+cataclysm,3.33,entity/leviathan/the_leviathan_layer,illustrated,
+cataclysm,3.33,entity/maledictus/maledictus_armor,illustrated,
+cataclysm,3.33,entity/maledictus/maledictus_ghost,illustrated,
+cataclysm,3.33,entity/maledictus/phantom_arrow,illustrated,
+cataclysm,3.33,entity/maledictus/phantom_halberd,illustrated,
+cataclysm,3.33,entity/maledictus/phantom_halberd_discard,illustrated,
+cataclysm,3.33,entity/monstrosity/flare_bomb_inner,illustrated,
+cataclysm,3.33,entity/monstrosity/flare_bomb_outer,illustrated,
+cataclysm,3.33,entity/monstrosity/netherite_ministrosity,illustrated,
+cataclysm,3.33,entity/monstrosity/netherite_ministrosity_layer,illustrated,
+cataclysm,3.33,entity/monstrosity/netherite_monstrosity,illustrated,
+cataclysm,3.33,entity/monstrosity/netherite_monstrosity_flare_outer,illustrated,
+cataclysm,3.33,entity/monstrosity/netherite_monstrosity_layer,illustrated,
+cataclysm,3.33,entity/monstrosity/netherite_monstrosity_layer2,illustrated,
+cataclysm,3.33,entity/monstrosity/new_flare_bomb,illustrated,
+cataclysm,3.33,entity/mr_amethyst_krabs,illustrated,
+cataclysm,3.33,entity/nameless_sorcerer,illustrated,
+cataclysm,3.33,entity/netherite_monstrosity,illustrated,
+cataclysm,3.33,entity/netherite_monstrosity_layer,illustrated,
+cataclysm,3.33,entity/player_ceraunus,illustrated,
+cataclysm,3.33,entity/poison_dart,illustrated,
+cataclysm,3.33,entity/revenant_body,illustrated,
+cataclysm,3.33,entity/revenant_layer,illustrated,
+cataclysm,3.33,entity/revenant_shield,illustrated,
+cataclysm,3.33,entity/scylla/ceraunus,illustrated,
+cataclysm,3.33,entity/scylla/scylla,illustrated,
+cataclysm,3.33,entity/scylla/scylla_chain,illustrated,
+cataclysm,3.33,entity/scylla/scylla_eye,illustrated,
+cataclysm,3.33,entity/scylla/scylla_no_snake,illustrated,
+cataclysm,3.33,entity/scylla/scylla_snake,illustrated,
+cataclysm,3.33,entity/scylla/storm_serpent,illustrated,
+cataclysm,3.33,entity/sea/cindaria,illustrated,
+cataclysm,3.33,entity/sea/cindaria_armor,illustrated,
+cataclysm,3.33,entity/sea/cindaria_body,illustrated,
+cataclysm,3.33,entity/sea/cindaria_layer,illustrated,
+cataclysm,3.33,entity/sea/drowned_host,illustrated,
+cataclysm,3.33,entity/sea/drowned_host_outer_layer,illustrated,
+cataclysm,3.33,entity/sea/hippocamtus,illustrated,
+cataclysm,3.33,entity/sea/hippocamtus_layer,illustrated,
+cataclysm,3.33,entity/sea/jellyfish_armor,illustrated,
+cataclysm,3.33,entity/sea/meat_boy,illustrated,
+cataclysm,3.33,entity/sea/meat_boy_layer,illustrated,
+cataclysm,3.33,entity/sea/octo_ink,illustrated,
+cataclysm,3.33,entity/sea/shrimp,illustrated,
+cataclysm,3.33,entity/sea/shrimp_glow,illustrated,
+cataclysm,3.33,entity/sea/spear/lightning_spear_0,illustrated,
+cataclysm,3.33,entity/sea/spear/lightning_spear_1,illustrated,
+cataclysm,3.33,entity/sea/spear/lightning_spear_2,illustrated,
+cataclysm,3.33,entity/sea/spear/lightning_spear_3,illustrated,
+cataclysm,3.33,entity/sea/spear/lightning_spear_4,illustrated,
+cataclysm,3.33,entity/sea/spear/lightning_spear_5,illustrated,
+cataclysm,3.33,entity/sea/spear/water_spear_0,illustrated,
+cataclysm,3.33,entity/sea/spear/water_spear_1,illustrated,
+cataclysm,3.33,entity/sea/spear/water_spear_2,illustrated,
+cataclysm,3.33,entity/sea/spear/water_spear_3,illustrated,
+cataclysm,3.33,entity/sea/spear/water_spear_4,illustrated,
+cataclysm,3.33,entity/sea/spear/water_spear_5,illustrated,
+cataclysm,3.33,entity/sea/symbiocto_close,illustrated,
+cataclysm,3.33,entity/sea/symbiocto_open,illustrated,
+cataclysm,3.33,entity/sea/urchinkin,illustrated,
+cataclysm,3.33,entity/sea/urchinkin_layer,illustrated,
+cataclysm,3.33,entity/sea/wave,illustrated,
+cataclysm,3.33,entity/sea/wave/wave_0,illustrated,
+cataclysm,3.33,entity/sea/wave/wave_1,illustrated,
+cataclysm,3.33,entity/sea/wave/wave_2,illustrated,
+cataclysm,3.33,entity/sea/wave/wave_3,illustrated,
+cataclysm,3.33,entity/sea/wave/wave_4,illustrated,
+cataclysm,3.33,entity/shulkerbullet,illustrated,
+cataclysm,3.33,entity/soul_flame_strike_sigil,illustrated,
+cataclysm,3.33,entity/tidal_hook,illustrated,
+cataclysm,3.33,entity/tidal_hook_chain,illustrated,
+cataclysm,3.33,entity/tidal_tentacle,illustrated,
+cataclysm,3.33,entity/tidal_tentacle_claws,illustrated,
+cataclysm,3.33,entity/void_howitzer,illustrated,
+cataclysm,3.33,entity/void_rune,illustrated,
+cataclysm,3.33,entity/void_scatter_arrow,illustrated,
+cataclysm,3.33,entity/void_vortex/void_vortex_grow_0,illustrated,
+cataclysm,3.33,entity/void_vortex/void_vortex_grow_1,illustrated,
+cataclysm,3.33,entity/void_vortex/void_vortex_grow_2,illustrated,
+cataclysm,3.33,entity/void_vortex/void_vortex_grow_3,illustrated,
+cataclysm,3.33,entity/void_vortex/void_vortex_idle1,illustrated,
+cataclysm,3.33,entity/void_vortex/void_vortex_idle2,illustrated,
+cataclysm,3.33,entity/void_vortex/void_vortex_idle3,illustrated,
+cataclysm,3.33,entity/void_vortex/void_vortex_idle4,illustrated,
 cataclysm,3.33,gui/altar_of_amethyst_jei,review,Check interface layout and sprite bounds
 cataclysm,3.33,gui/boss_bar/ender_guardian_bar_base,review,Check interface layout and sprite bounds
 cataclysm,3.33,gui/boss_bar/ender_guardian_bar_overlay,review,Check interface layout and sprite bounds

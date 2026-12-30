@@ -25,12 +25,6 @@
     "gui/return": "Check interface layout and sprite bounds",
     "gui/tetris": "Check interface layout and sprite bounds",
     "gui/trackgame": "Check interface layout and sprite bounds",
-    "gui/trackgamemenu": "Check interface layout and sprite bounds",
-    "models/chestmodeleaster": "Check mapped mesh UVs",
-    "models/pigtailmodel": "Check mapped mesh UVs",
-    "models/portalmodel": "Check mapped mesh UVs",
-    "models/santa": "Check mapped mesh UVs",
-    "models/sidegunsmodel": "Check mapped mesh UVs",
-    "models/woodcuttermodelnetherite": "Check mapped mesh UVs"
+    "gui/trackgamemenu": "Check interface layout and sprite bounds"
   }
 }

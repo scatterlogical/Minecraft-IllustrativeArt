@@ -5,9 +5,6 @@
   "review": {
     "block/redstone_accumulator/diode": "Check aspect and frame timing",
     "block/rope_winch/winch_coil_scroll": "Check aspect and frame timing",
-    "entity/diagram_large": "Check mapped mesh UVs",
-    "entity/diagram_medium": "Check mapped mesh UVs",
-    "entity/diagram_small": "Check mapped mesh UVs",
     "gui/advancement": "Check interface layout and sprite bounds",
     "gui/altitude_sensor": "Check interface layout and sprite bounds",
     "gui/assembler": "Check interface layout and sprite bounds",

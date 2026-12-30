@@ -298,37 +298,37 @@ neovitae,1.1.48,block/wood_brick_path,illustrated,
 neovitae,1.1.48,block/wood_tile_path,illustrated,
 neovitae,1.1.48,block/worn_stone_brick_path,illustrated,
 neovitae,1.1.48,block/worn_stone_tile_path,illustrated,
-neovitae,1.1.48,entity/blood_shield_overlay,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_animaris,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_animaris_charging,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_animaris_e,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_corrodis,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_corrodis_e,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_cruoris,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_cruoris_e,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_doloris,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_doloris_e,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_fervidis,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_fervidis_e,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_glaciaris,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_glaciaris_e,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_ignis,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze_core,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze_core_e,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze_e,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze_sword,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze_sword_e,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_ignis_e,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_pestis,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_pestis_e,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_rancoris,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_rancoris_e,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_voraxis,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/daemonium_voraxis_e,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/meteor,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/sentient_elytra,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,entity/slime_vitae,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/blood_shield_overlay,illustrated,
+neovitae,1.1.48,entity/daemonium_animaris,illustrated,
+neovitae,1.1.48,entity/daemonium_animaris_charging,illustrated,
+neovitae,1.1.48,entity/daemonium_animaris_e,illustrated,
+neovitae,1.1.48,entity/daemonium_corrodis,illustrated,
+neovitae,1.1.48,entity/daemonium_corrodis_e,illustrated,
+neovitae,1.1.48,entity/daemonium_cruoris,illustrated,
+neovitae,1.1.48,entity/daemonium_cruoris_e,illustrated,
+neovitae,1.1.48,entity/daemonium_doloris,illustrated,
+neovitae,1.1.48,entity/daemonium_doloris_e,illustrated,
+neovitae,1.1.48,entity/daemonium_fervidis,illustrated,
+neovitae,1.1.48,entity/daemonium_fervidis_e,illustrated,
+neovitae,1.1.48,entity/daemonium_glaciaris,illustrated,
+neovitae,1.1.48,entity/daemonium_glaciaris_e,illustrated,
+neovitae,1.1.48,entity/daemonium_ignis,illustrated,
+neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze,illustrated,
+neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze_core,illustrated,
+neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze_core_e,illustrated,
+neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze_e,illustrated,
+neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze_sword,illustrated,
+neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze_sword_e,illustrated,
+neovitae,1.1.48,entity/daemonium_ignis_e,illustrated,
+neovitae,1.1.48,entity/daemonium_pestis,illustrated,
+neovitae,1.1.48,entity/daemonium_pestis_e,illustrated,
+neovitae,1.1.48,entity/daemonium_rancoris,illustrated,
+neovitae,1.1.48,entity/daemonium_rancoris_e,illustrated,
+neovitae,1.1.48,entity/daemonium_voraxis,illustrated,
+neovitae,1.1.48,entity/daemonium_voraxis_e,illustrated,
+neovitae,1.1.48,entity/meteor,illustrated,
+neovitae,1.1.48,entity/sentient_elytra,illustrated,
+neovitae,1.1.48,entity/slime_vitae,illustrated,
 neovitae,1.1.48,gui/alchemytable,review,Needs dedicated drawing or model verification
 neovitae,1.1.48,gui/book_content,review,Needs dedicated drawing or model verification
 neovitae,1.1.48,gui/book_frame,review,Needs dedicated drawing or model verification
@@ -854,62 +854,62 @@ neovitae,1.1.48,mob_effect/soulfray,illustrated,
 neovitae,1.1.48,mob_effect/soulsnare,illustrated,
 neovitae,1.1.48,mob_effect/spectral_sight,illustrated,
 neovitae,1.1.48,mob_effect/suspended,illustrated,
-neovitae,1.1.48,models/alchemyarrays/airsigil,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/basearray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/bindingarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/bloodlightsigil,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/bouncearray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/collectionarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/defaultarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/deflectionarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/divinationsigil,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/elevatorarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/enderseverarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/fastminersigil,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/fountainarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/freezearray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/furnacearray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/growtharray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/growthsigil,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/holdingsigil,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/imprisonmentarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/lavasigil,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/lightarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/liquifiedexperiencearray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/magnetismsigil,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/minerarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/moonarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/movementarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/phantombridgesigil,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/rainarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/repulsionarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/sightsigil,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/signalarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/spikearray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/spiritsiphonarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/sunarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/suppressionsigil,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/teleportation,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/telepositionsigil,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/triggerarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/undertowarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/updraftarray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/voidsigil,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/vortexsigil,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/watersigil,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemyarrays/wiparray,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/alchemytable,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/armor/sentient_layer_1,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/armor/sentient_layer_2,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/copper_trim,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/defaultcrystal,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/incensealtar,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/modelinputroutingnode,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/modelmasterroutingnode,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/modeloutputroutingnode,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/modelroutingnode,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/pillar_base,review,Needs dedicated drawing or model verification
-neovitae,1.1.48,models/pillar_mid,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/airsigil,illustrated,
+neovitae,1.1.48,models/alchemyarrays/basearray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/bindingarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/bloodlightsigil,illustrated,
+neovitae,1.1.48,models/alchemyarrays/bouncearray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/collectionarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/defaultarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/deflectionarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/divinationsigil,illustrated,
+neovitae,1.1.48,models/alchemyarrays/elevatorarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/enderseverarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/fastminersigil,illustrated,
+neovitae,1.1.48,models/alchemyarrays/fountainarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/freezearray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/furnacearray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/growtharray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/growthsigil,illustrated,
+neovitae,1.1.48,models/alchemyarrays/holdingsigil,illustrated,
+neovitae,1.1.48,models/alchemyarrays/imprisonmentarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/lavasigil,illustrated,
+neovitae,1.1.48,models/alchemyarrays/lightarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/liquifiedexperiencearray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/magnetismsigil,illustrated,
+neovitae,1.1.48,models/alchemyarrays/minerarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/moonarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/movementarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/phantombridgesigil,illustrated,
+neovitae,1.1.48,models/alchemyarrays/rainarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/repulsionarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/sightsigil,illustrated,
+neovitae,1.1.48,models/alchemyarrays/signalarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/spikearray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/spiritsiphonarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/sunarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/suppressionsigil,illustrated,
+neovitae,1.1.48,models/alchemyarrays/teleportation,illustrated,
+neovitae,1.1.48,models/alchemyarrays/telepositionsigil,illustrated,
+neovitae,1.1.48,models/alchemyarrays/triggerarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/undertowarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/updraftarray,illustrated,
+neovitae,1.1.48,models/alchemyarrays/voidsigil,illustrated,
+neovitae,1.1.48,models/alchemyarrays/vortexsigil,illustrated,
+neovitae,1.1.48,models/alchemyarrays/watersigil,illustrated,
+neovitae,1.1.48,models/alchemyarrays/wiparray,illustrated,
+neovitae,1.1.48,models/alchemytable,illustrated,
+neovitae,1.1.48,models/armor/sentient_layer_1,illustrated,
+neovitae,1.1.48,models/armor/sentient_layer_2,illustrated,
+neovitae,1.1.48,models/copper_trim,illustrated,
+neovitae,1.1.48,models/defaultcrystal,illustrated,
+neovitae,1.1.48,models/incensealtar,illustrated,
+neovitae,1.1.48,models/modelinputroutingnode,illustrated,
+neovitae,1.1.48,models/modelmasterroutingnode,illustrated,
+neovitae,1.1.48,models/modeloutputroutingnode,illustrated,
+neovitae,1.1.48,models/modelroutingnode,illustrated,
+neovitae,1.1.48,models/pillar_base,illustrated,
+neovitae,1.1.48,models/pillar_mid,illustrated,
 neovitae,1.1.48,particle/blood_bubble,illustrated,
 neovitae,1.1.48,particle/blood_drip,illustrated,
 neovitae,1.1.48,particle/blood_flame_0,illustrated,

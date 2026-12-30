@@ -3,7 +3,6 @@
   "version": "1.17.2",
   "native": {},
   "review": {
-    "entity/node": "Needs dedicated drawing or model verification",
     "gui/filter_copy": "Needs dedicated drawing or model verification",
     "gui/filter_paste": "Needs dedicated drawing or model verification",
     "gui/filter_resource_rotation": "Needs dedicated drawing or model verification",

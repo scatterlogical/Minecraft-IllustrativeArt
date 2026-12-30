@@ -129,8 +129,8 @@ justdirethings,1.5.7,block/time_crystal_cluster,illustrated,
 justdirethings,1.5.7,block/time_crystal_cluster_large,illustrated,
 justdirethings,1.5.7,block/time_crystal_cluster_medium,illustrated,
 justdirethings,1.5.7,block/time_crystal_cluster_small,illustrated,
-justdirethings,1.5.7,entity/portal_projectile,review,Check mapped mesh UVs
-justdirethings,1.5.7,entity/vortex1,review,Check mapped mesh UVs
+justdirethings,1.5.7,entity/portal_projectile,illustrated,
+justdirethings,1.5.7,entity/vortex1,illustrated,
 justdirethings,1.5.7,gui/blockbreakert1,review,Check interface layout and sprite bounds
 justdirethings,1.5.7,gui/buttons/active,review,Check interface layout and sprite bounds
 justdirethings,1.5.7,gui/buttons/add,review,Check interface layout and sprite bounds
@@ -712,8 +712,8 @@ xycraft_machines,0.7.53,item/upgrade_base,illustrated,
 xycraft_machines,0.7.53,item/upgrade_legendary,illustrated,
 xycraft_machines,0.7.53,item/upgrade_mythic,illustrated,
 xycraft_machines,0.7.53,item/upgrade_specialization,illustrated,
-xycraft_machines,0.7.53,models/armor/test,review,Check mapped mesh UVs
-xycraft_machines,0.7.53,models/armor/test2,review,Check mapped mesh UVs
+xycraft_machines,0.7.53,models/armor/test,illustrated,
+xycraft_machines,0.7.53,models/armor/test2,illustrated,
 xycraft_machines,0.7.53,particles/soft,review,Check particle transparency and timing
 xycraft_machines,0.7.53,shaders/finite_laserr,review,Check shader or layer alignment and tint
 xycraft_machines,0.7.53,shaders/laser_large,review,Check shader or layer alignment and tint

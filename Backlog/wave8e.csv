@@ -179,37 +179,37 @@ powah,6.2.10,gui/book/images/solar_panel,review,Check interface layout and sprit
 powah,6.2.10,gui/book/images/thermo_generator,review,Check interface layout and sprite bounds
 powah,6.2.10,gui/book/images/uraninite,review,Check interface layout and sprite bounds
 powah,6.2.10,misc/reactor_ov,review,Needs dedicated drawing or model verification
-powah,6.2.10,model/tile/beam,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_basic_all,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_basic_in,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_basic_out,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_blazing_all,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_blazing_in,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_blazing_out,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_hardened_all,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_hardened_in,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_hardened_out,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_niotic_all,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_niotic_in,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_niotic_out,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_nitro_all,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_nitro_in,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_nitro_out,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_spirited_all,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_spirited_in,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_spirited_out,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_starter_all,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_starter_in,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_cable_starter_out,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/energy_charge,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/reactor_basic,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/reactor_blazing,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/reactor_filled,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/reactor_hardened,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/reactor_niotic,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/reactor_nitro,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/reactor_on,review,Check mapped mesh UVs
-powah,6.2.10,model/tile/reactor_spirited,review,Check mapped mesh UVs
+powah,6.2.10,model/tile/beam,illustrated,
+powah,6.2.10,model/tile/energy_cable_basic_all,illustrated,
+powah,6.2.10,model/tile/energy_cable_basic_in,illustrated,
+powah,6.2.10,model/tile/energy_cable_basic_out,illustrated,
+powah,6.2.10,model/tile/energy_cable_blazing_all,illustrated,
+powah,6.2.10,model/tile/energy_cable_blazing_in,illustrated,
+powah,6.2.10,model/tile/energy_cable_blazing_out,illustrated,
+powah,6.2.10,model/tile/energy_cable_hardened_all,illustrated,
+powah,6.2.10,model/tile/energy_cable_hardened_in,illustrated,
+powah,6.2.10,model/tile/energy_cable_hardened_out,illustrated,
+powah,6.2.10,model/tile/energy_cable_niotic_all,illustrated,
+powah,6.2.10,model/tile/energy_cable_niotic_in,illustrated,
+powah,6.2.10,model/tile/energy_cable_niotic_out,illustrated,
+powah,6.2.10,model/tile/energy_cable_nitro_all,illustrated,
+powah,6.2.10,model/tile/energy_cable_nitro_in,illustrated,
+powah,6.2.10,model/tile/energy_cable_nitro_out,illustrated,
+powah,6.2.10,model/tile/energy_cable_spirited_all,illustrated,
+powah,6.2.10,model/tile/energy_cable_spirited_in,illustrated,
+powah,6.2.10,model/tile/energy_cable_spirited_out,illustrated,
+powah,6.2.10,model/tile/energy_cable_starter_all,illustrated,
+powah,6.2.10,model/tile/energy_cable_starter_in,illustrated,
+powah,6.2.10,model/tile/energy_cable_starter_out,illustrated,
+powah,6.2.10,model/tile/energy_charge,illustrated,
+powah,6.2.10,model/tile/reactor_basic,illustrated,
+powah,6.2.10,model/tile/reactor_blazing,illustrated,
+powah,6.2.10,model/tile/reactor_filled,illustrated,
+powah,6.2.10,model/tile/reactor_hardened,illustrated,
+powah,6.2.10,model/tile/reactor_niotic,illustrated,
+powah,6.2.10,model/tile/reactor_nitro,illustrated,
+powah,6.2.10,model/tile/reactor_on,illustrated,
+powah,6.2.10,model/tile/reactor_spirited,illustrated,
 powah,6.2.10,particle/glow_small,illustrated,
 rftoolsbuilder,1.21-7.0.8,block/effects/black,review,Needs dedicated drawing or model verification
 rftoolsbuilder,1.21-7.0.8,block/machinecomposer,illustrated,
@@ -258,12 +258,12 @@ stevescarts,1.2.18,item/netherite_wood_cutter_icon,illustrated,
 stevescarts,1.2.18,item/solar_panel_component_icon,illustrated,
 stevescarts,1.2.18,item/treetap_icon,illustrated,
 stevescarts,1.2.18,item/tri_torch_icon,illustrated,
-stevescarts,1.2.18,models/chestmodeleaster,review,Check mapped mesh UVs
-stevescarts,1.2.18,models/pigtailmodel,review,Check mapped mesh UVs
-stevescarts,1.2.18,models/portalmodel,review,Check mapped mesh UVs
-stevescarts,1.2.18,models/santa,review,Check mapped mesh UVs
-stevescarts,1.2.18,models/sidegunsmodel,review,Check mapped mesh UVs
-stevescarts,1.2.18,models/woodcuttermodelnetherite,review,Check mapped mesh UVs
+stevescarts,1.2.18,models/chestmodeleaster,illustrated,
+stevescarts,1.2.18,models/pigtailmodel,illustrated,
+stevescarts,1.2.18,models/portalmodel,illustrated,
+stevescarts,1.2.18,models/santa,illustrated,
+stevescarts,1.2.18,models/sidegunsmodel,illustrated,
+stevescarts,1.2.18,models/woodcuttermodelnetherite,illustrated,
 titanium,4.0.51,block/creative/bottom,illustrated,
 titanium,4.0.51,block/creative/side_fe,illustrated,
 titanium,4.0.51,block/creative/top,illustrated,

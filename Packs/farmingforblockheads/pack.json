@@ -3,7 +3,6 @@
   "version": "21.1.14",
   "native": {},
   "review": {
-    "entity/merchant": "Check mapped mesh UVs",
     "gui/jei_market": "Check interface layout and sprite bounds",
     "gui/market": "Check interface layout and sprite bounds"
   }

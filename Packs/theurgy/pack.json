@@ -5,11 +5,6 @@
   "review": {
     "block/sal_ammoniac/flow": "Check aspect and frame timing",
     "block/sal_ammoniac/still": "Check aspect and frame timing",
-    "entity/digestion_vat/digestion_vat_base": "Needs dedicated drawing or model verification",
-    "entity/digestion_vat/digestion_vat_base_open": "Needs dedicated drawing or model verification",
-    "entity/digestion_vat/digestion_vat_side": "Needs dedicated drawing or model verification",
-    "entity/digestion_vat/digestion_vat_side_front": "Needs dedicated drawing or model verification",
-    "entity/digestion_vat/digestion_vat_side_front_active": "Needs dedicated drawing or model verification",
     "gui/book/256": "Needs dedicated drawing or model verification",
     "gui/book/apparatus_howto": "Needs dedicated drawing or model verification",
     "gui/book/bg_nightsky": "Needs dedicated drawing or model verification",

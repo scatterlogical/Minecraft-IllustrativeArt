@@ -1,67 +1,67 @@
 namespace,version,path,treatment,note
-artifacts,13.2.5,entity/mimic,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/anglers_hat,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/antidote_vessel,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/aqua_dashers,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/bunny_hoppers,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/charm_of_shrinking,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/charm_of_sinking,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/chorus_totem,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/cloud_in_a_bottle,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/cowboy_hat,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/cross_necklace,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/crystal_heart,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/digging_claws,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/feral_claws,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/fire_gauntlet/fire_gauntlet_slim,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/fire_gauntlet/fire_gauntlet_slim_overlay,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/fire_gauntlet/fire_gauntlet_wide,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/fire_gauntlet/fire_gauntlet_wide_overlay,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/flame_pendant,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/flippers,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/golden_hook/golden_hook_slim,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/golden_hook/golden_hook_wide,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/helium_flamingo,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/kitty_slippers,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/lucky_scarf,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/night_vision_goggles/night_vision_goggles,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/night_vision_goggles/night_vision_goggles_overlay,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/novelty_drinking_hat,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/obsidian_skull,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/onion_ring/onion_ring_slim,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/onion_ring/onion_ring_wide,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/panic_necklace,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/pickaxe_heater/pickaxe_heater_slim,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/pickaxe_heater/pickaxe_heater_slim_overlay,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/pickaxe_heater/pickaxe_heater_wide,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/pickaxe_heater/pickaxe_heater_wide_overlay,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/plastic_drinking_hat,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/pocket_piston/pocket_piston_slim,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/pocket_piston/pocket_piston_wide,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/power_glove/power_glove_slim,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/power_glove/power_glove_wide,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/rooted_boots,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/running_shoes,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/scarf_of_invisibility,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/shock_pendant,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/snorkel,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/snowshoes,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/steadfast_spikes,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/strider_shoes,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/superstitious_hat,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/thorn_pendant,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/universal_attractor,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/vampiric_glove/vampiric_glove_slim,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/vampiric_glove/vampiric_glove_wide,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/villager_hat,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/warp_drive/warp_drive,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/warp_drive/warp_drive_overlay0,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/warp_drive/warp_drive_overlay1,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/warp_drive/warp_drive_overlay2,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/warp_drive/warp_drive_overlay3,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/whoopee_cushion,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/withered_bracelet/withered_bracelet_slim,review,Needs dedicated drawing or model verification
-artifacts,13.2.5,entity/wearable/withered_bracelet/withered_bracelet_wide,review,Needs dedicated drawing or model verification
+artifacts,13.2.5,entity/mimic,illustrated,
+artifacts,13.2.5,entity/wearable/anglers_hat,illustrated,
+artifacts,13.2.5,entity/wearable/antidote_vessel,illustrated,
+artifacts,13.2.5,entity/wearable/aqua_dashers,illustrated,
+artifacts,13.2.5,entity/wearable/bunny_hoppers,illustrated,
+artifacts,13.2.5,entity/wearable/charm_of_shrinking,illustrated,
+artifacts,13.2.5,entity/wearable/charm_of_sinking,illustrated,
+artifacts,13.2.5,entity/wearable/chorus_totem,illustrated,
+artifacts,13.2.5,entity/wearable/cloud_in_a_bottle,illustrated,
+artifacts,13.2.5,entity/wearable/cowboy_hat,illustrated,
+artifacts,13.2.5,entity/wearable/cross_necklace,illustrated,
+artifacts,13.2.5,entity/wearable/crystal_heart,illustrated,
+artifacts,13.2.5,entity/wearable/digging_claws,illustrated,
+artifacts,13.2.5,entity/wearable/feral_claws,illustrated,
+artifacts,13.2.5,entity/wearable/fire_gauntlet/fire_gauntlet_slim,illustrated,
+artifacts,13.2.5,entity/wearable/fire_gauntlet/fire_gauntlet_slim_overlay,illustrated,
+artifacts,13.2.5,entity/wearable/fire_gauntlet/fire_gauntlet_wide,illustrated,
+artifacts,13.2.5,entity/wearable/fire_gauntlet/fire_gauntlet_wide_overlay,illustrated,
+artifacts,13.2.5,entity/wearable/flame_pendant,illustrated,
+artifacts,13.2.5,entity/wearable/flippers,illustrated,
+artifacts,13.2.5,entity/wearable/golden_hook/golden_hook_slim,illustrated,
+artifacts,13.2.5,entity/wearable/golden_hook/golden_hook_wide,illustrated,
+artifacts,13.2.5,entity/wearable/helium_flamingo,illustrated,
+artifacts,13.2.5,entity/wearable/kitty_slippers,illustrated,
+artifacts,13.2.5,entity/wearable/lucky_scarf,illustrated,
+artifacts,13.2.5,entity/wearable/night_vision_goggles/night_vision_goggles,illustrated,
+artifacts,13.2.5,entity/wearable/night_vision_goggles/night_vision_goggles_overlay,illustrated,
+artifacts,13.2.5,entity/wearable/novelty_drinking_hat,illustrated,
+artifacts,13.2.5,entity/wearable/obsidian_skull,illustrated,
+artifacts,13.2.5,entity/wearable/onion_ring/onion_ring_slim,illustrated,
+artifacts,13.2.5,entity/wearable/onion_ring/onion_ring_wide,illustrated,
+artifacts,13.2.5,entity/wearable/panic_necklace,illustrated,
+artifacts,13.2.5,entity/wearable/pickaxe_heater/pickaxe_heater_slim,illustrated,
+artifacts,13.2.5,entity/wearable/pickaxe_heater/pickaxe_heater_slim_overlay,illustrated,
+artifacts,13.2.5,entity/wearable/pickaxe_heater/pickaxe_heater_wide,illustrated,
+artifacts,13.2.5,entity/wearable/pickaxe_heater/pickaxe_heater_wide_overlay,illustrated,
+artifacts,13.2.5,entity/wearable/plastic_drinking_hat,illustrated,
+artifacts,13.2.5,entity/wearable/pocket_piston/pocket_piston_slim,illustrated,
+artifacts,13.2.5,entity/wearable/pocket_piston/pocket_piston_wide,illustrated,
+artifacts,13.2.5,entity/wearable/power_glove/power_glove_slim,illustrated,
+artifacts,13.2.5,entity/wearable/power_glove/power_glove_wide,illustrated,
+artifacts,13.2.5,entity/wearable/rooted_boots,illustrated,
+artifacts,13.2.5,entity/wearable/running_shoes,illustrated,
+artifacts,13.2.5,entity/wearable/scarf_of_invisibility,illustrated,
+artifacts,13.2.5,entity/wearable/shock_pendant,illustrated,
+artifacts,13.2.5,entity/wearable/snorkel,illustrated,
+artifacts,13.2.5,entity/wearable/snowshoes,illustrated,
+artifacts,13.2.5,entity/wearable/steadfast_spikes,illustrated,
+artifacts,13.2.5,entity/wearable/strider_shoes,illustrated,
+artifacts,13.2.5,entity/wearable/superstitious_hat,illustrated,
+artifacts,13.2.5,entity/wearable/thorn_pendant,illustrated,
+artifacts,13.2.5,entity/wearable/universal_attractor,illustrated,
+artifacts,13.2.5,entity/wearable/vampiric_glove/vampiric_glove_slim,illustrated,
+artifacts,13.2.5,entity/wearable/vampiric_glove/vampiric_glove_wide,illustrated,
+artifacts,13.2.5,entity/wearable/villager_hat,illustrated,
+artifacts,13.2.5,entity/wearable/warp_drive/warp_drive,illustrated,
+artifacts,13.2.5,entity/wearable/warp_drive/warp_drive_overlay0,illustrated,
+artifacts,13.2.5,entity/wearable/warp_drive/warp_drive_overlay1,illustrated,
+artifacts,13.2.5,entity/wearable/warp_drive/warp_drive_overlay2,illustrated,
+artifacts,13.2.5,entity/wearable/warp_drive/warp_drive_overlay3,illustrated,
+artifacts,13.2.5,entity/wearable/whoopee_cushion,illustrated,
+artifacts,13.2.5,entity/wearable/withered_bracelet/withered_bracelet_slim,illustrated,
+artifacts,13.2.5,entity/wearable/withered_bracelet/withered_bracelet_wide,illustrated,
 artifacts,13.2.5,gui/icons,review,Needs dedicated drawing or model verification
 artifacts,13.2.5,item/anglers_hat,illustrated,
 artifacts,13.2.5,item/antidote_vessel,illustrated,
@@ -243,22 +243,22 @@ relics,0.12.11,abilities/warp_drive/warp,illustrated,
 relics,0.12.11,abilities/whoopee_cushion/push,illustrated,
 relics,0.12.11,abilities/withered_bracelet/withering,illustrated,
 relics,0.12.11,block/phantom_block,review,Needs dedicated drawing or model verification
-relics,0.12.11,entities/constellation_star,review,Needs dedicated drawing or model verification
-relics,0.12.11,entities/constellation_star_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,entities/experience/relics/relic_experience_1,review,Needs dedicated drawing or model verification
-relics,0.12.11,entities/experience/relics/relic_experience_2,review,Needs dedicated drawing or model verification
-relics,0.12.11,entities/experience/relics/relic_experience_3,review,Needs dedicated drawing or model verification
-relics,0.12.11,entities/experience/relics/relic_experience_4,review,Needs dedicated drawing or model verification
-relics,0.12.11,entities/experience/relics/relic_experience_5,review,Needs dedicated drawing or model verification
-relics,0.12.11,entities/golden_tooth,review,Needs dedicated drawing or model verification
-relics,0.12.11,entities/leaf_core,review,Needs dedicated drawing or model verification
-relics,0.12.11,entities/leaf_core_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,entities/life_essence,review,Needs dedicated drawing or model verification
-relics,0.12.11,entities/reflective_orb,review,Needs dedicated drawing or model verification
-relics,0.12.11,entities/reflective_orb_flawless,review,Needs dedicated drawing or model verification
-relics,0.12.11,entities/shadow_glaive,review,Needs dedicated drawing or model verification
-relics,0.12.11,entities/solid_snowball,review,Needs dedicated drawing or model verification
-relics,0.12.11,entities/spore,review,Needs dedicated drawing or model verification
+relics,0.12.11,entities/constellation_star,illustrated,
+relics,0.12.11,entities/constellation_star_flawless,illustrated,
+relics,0.12.11,entities/experience/relics/relic_experience_1,illustrated,
+relics,0.12.11,entities/experience/relics/relic_experience_2,illustrated,
+relics,0.12.11,entities/experience/relics/relic_experience_3,illustrated,
+relics,0.12.11,entities/experience/relics/relic_experience_4,illustrated,
+relics,0.12.11,entities/experience/relics/relic_experience_5,illustrated,
+relics,0.12.11,entities/golden_tooth,illustrated,
+relics,0.12.11,entities/leaf_core,illustrated,
+relics,0.12.11,entities/leaf_core_flawless,illustrated,
+relics,0.12.11,entities/life_essence,illustrated,
+relics,0.12.11,entities/reflective_orb,illustrated,
+relics,0.12.11,entities/reflective_orb_flawless,illustrated,
+relics,0.12.11,entities/shadow_glaive,illustrated,
+relics,0.12.11,entities/solid_snowball,illustrated,
+relics,0.12.11,entities/spore,illustrated,
 relics,0.12.11,gui/description/ability/ability_mode_arrow_left,review,Needs dedicated drawing or model verification
 relics,0.12.11,gui/description/ability/ability_mode_arrow_right,review,Needs dedicated drawing or model verification
 relics,0.12.11,gui/description/ability/ability_mode_arrow_selection,review,Needs dedicated drawing or model verification

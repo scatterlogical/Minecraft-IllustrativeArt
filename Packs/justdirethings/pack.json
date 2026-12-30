@@ -19,8 +19,6 @@
     "block/sensort2_bottom": "Check aspect and frame timing",
     "block/sensort2_side": "Check aspect and frame timing",
     "block/sensort2_top": "Check aspect and frame timing",
-    "entity/portal_projectile": "Check mapped mesh UVs",
-    "entity/vortex1": "Check mapped mesh UVs",
     "gui/blockbreakert1": "Check interface layout and sprite bounds",
     "gui/buttons/active": "Check interface layout and sprite bounds",
     "gui/buttons/add": "Check interface layout and sprite bounds",

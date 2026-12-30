@@ -15,8 +15,6 @@
     "gui/options/high_seas": "Check interface layout and sprite bounds",
     "gui/options/vortex": "Check interface layout and sprite bounds",
     "gui/sprites/banner": "Check interface layout and sprite bounds",
-    "models/armor/copper_diving_chestplate": "Check mapped mesh UVs",
-    "models/armor/copper_diving_leggings": "Check mapped mesh UVs",
     "block/arresting_hook/arresting_hook_0": "Needs dedicated drawing or model verification",
     "block/arresting_hook/arresting_hook_1": "Needs dedicated drawing or model verification",
     "block/ballast/above_connected": "Check connected tile layout and joins",

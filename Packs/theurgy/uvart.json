@@ -1,0 +1,7 @@
+{
+"entity/digestion_vat/digestion_vat_base":["alloy",32,32,[["o31",100,"8b5b8abfb5"],["o41",100,"14bcc09ba0"]]],
+"entity/digestion_vat/digestion_vat_base_open":["alloy",32,32,[["o31",100,"8b5b8abfb5"],["o41",100,"14bcc09ba0"]]],
+"entity/digestion_vat/digestion_vat_side":["alloy",16,16,[["o31",100,"6ee56dd6af"]]],
+"entity/digestion_vat/digestion_vat_side_front":["alloy",16,16,[["o31",100,"6ee56dd6af"]]],
+"entity/digestion_vat/digestion_vat_side_front_active":["alloy",16,16,[["p31",100,"6ee56dd6af"]]]
+}

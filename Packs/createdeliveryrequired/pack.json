@@ -1,8 +1,8 @@
 {
   "namespace": "createdeliveryrequired",
   "version": "1.0.2",
-  "native": {},
-  "review": {
-    "models/armor/numismatics_monocle_layer_1": "Check mapped mesh UVs"
-  }
+  "native": {
+    "models/armor/numismatics_monocle_layer_1": "Native transparent pass. Every texel has zero alpha."
+  },
+  "review": {}
 }
