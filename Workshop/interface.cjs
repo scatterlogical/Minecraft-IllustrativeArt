@@ -89,8 +89,10 @@ const signs={
 function glyph(name,color='#fff2b0'){
  const d=signs[name]
  if(!d)throw Error('Unknown glyph '+name)
- return group('translate(0 .65)',trace(d,ink,4.2))+trace(d,ink,3.7)+trace(d,color,2.2)+
+ const art=group('translate(0 .65)',trace(d,ink,4.2))+trace(d,ink,3.7)+trace(d,color,2.2)+
    group('translate(0 -.52)',trace(d,'#ffffff66',.65))
+ const tall=['crop','charm','mic','gear','pin','power','explosion'].includes(name)
+ return tall?group('translate(.72 .72) scale(.94)',art):art
 }
 function plate(state,style){
  const [rim,face,shade]=({
@@ -108,9 +110,9 @@ function tile(body){
  return {body,mcmeta:{gui:{scaling:{type:'nine_slice',width:16,height:16,border:3}}}}
 }
 function control(name,state='normal',button=false,badge){
- const color=({off:'#aba8b7',hot:'#fffac0'})[state]||
+ const color=({off:'#aba8b7',hot:button?'#fffac0':'#4af7ff'})[state]||
    ({check:'#6bffd2',cross:'#ff7866',alert:'#ffb346',delete:'#ff9880',info:'#81f4ff'})[name]||'#ffe6a5'
- const symbol=glyph(name,color)
+ const symbol=state==='hot'&&!button?trace(signs[name],'#007c97',4.6)+glyph(name,color):glyph(name,color)
  const art=badge?group('translate(1 1) scale(.77)',symbol)+
    group('translate(12 12) scale(.49)',glyph(badge,badge==='cross'?'#ff7866':'#7fffe9')):symbol
  return (button?plate(state):'')+group(button?'translate(17 16) scale(3.92)':'translate(4 4) scale(5)',art)

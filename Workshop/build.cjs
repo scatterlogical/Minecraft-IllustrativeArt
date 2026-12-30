@@ -8,6 +8,10 @@ for(const {ns,name,keys} of entries){
   const render=require('../Packs/'+ns+'/art.cjs')(kit)
   const mapping=path.join(__dirname,'..','Packs',ns,'controls.json')
   const controls=fs.existsSync(mapping)?require(mapping):{}
+  const available=new Set(keys)
+  for(const key of Object.keys(controls)){
+    if(!key.startsWith('gui/sprites/')||!available.has(key))throw Error('Unexpected GUI control '+ns+':'+key)
+  }
   for(const key of keys){
     if(!/^[a-z0-9_./-]+$/.test(key)||key.includes('..')||key.startsWith('/'))throw Error(key)
     const art=Object.hasOwn(controls,key)?require('./actions.cjs')(controls[key]):render(key)
