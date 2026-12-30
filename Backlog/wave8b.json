@@ -1678,6 +1678,14 @@
     "quark_variant_chests/warped/right",
     "quark_variant_chests/warped/trap",
     "quark_variant_chests/warped/trap_left",
-    "quark_variant_chests/warped/trap_right"
+    "quark_variant_chests/warped/trap_right",
+    "gui/container/crafter",
+    "gui/crate",
+    "gui/general_icons",
+    "gui/hanging_signs/ancient",
+    "gui/hanging_signs/azalea",
+    "gui/hanging_signs/blossom",
+    "gui/jei_influence",
+    "gui/social_icons"
   ]
 }

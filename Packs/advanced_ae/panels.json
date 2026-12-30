@@ -1,0 +1,152 @@
+{
+  "guis/any_button": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!cross", 0, 0, 12, 14]
+    ]
+  },
+  "guis/any_button_selected": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!cross:hot", 0, 1, 12, 13]
+    ]
+  },
+  "guis/down_button": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!down+charD", 0, 0, 12, 14]
+    ]
+  },
+  "guis/down_button_selected": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!down+charD:hot", 0, 1, 12, 13]
+    ]
+  },
+  "guis/east_button": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!right", 0, 0, 12, 14]
+    ]
+  },
+  "guis/east_button_selected": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!right:hot", 0, 1, 12, 13]
+    ]
+  },
+  "guis/emi": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["energy:hot", 0, 0, 10, 12]
+    ]
+  },
+  "guis/north_button": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!up", 0, 0, 12, 14]
+    ]
+  },
+  "guis/north_button_selected": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!up:hot", 0, 1, 12, 13]
+    ]
+  },
+  "guis/south_button": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!down", 0, 0, 12, 14]
+    ]
+  },
+  "guis/south_button_selected": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!down:hot", 0, 1, 12, 13]
+    ]
+  },
+  "guis/states": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["book", 0, 0, 16, 16],
+      ["reset", 16, 0, 16, 16],
+      ["gear", 32, 0, 16, 16],
+      ["!check", 48, 0, 16, 16],
+      ["!cross", 64, 0, 16, 16],
+      ["cross", 80, 0, 16, 16],
+      ["cross:off", 96, 0, 16, 16],
+      ["copy", 112, 0, 16, 16],
+      ["file", 128, 0, 16, 16],
+      ["filter", 144, 0, 16, 16],
+      ["save", 160, 0, 16, 16],
+      ["edit:gold", 176, 0, 16, 16],
+      ["edit:off", 192, 0, 16, 16],
+      ["eye", 0, 16, 16, 16],
+      ["eye:hot", 16, 16, 16, 16],
+      ["eye:off", 32, 16, 16, 16],
+      ["check", 48, 16, 16, 16],
+      ["check:off", 64, 16, 16, 16],
+      ["download", 0, 32, 16, 16],
+      ["monitor", 16, 32, 16, 16],
+      ["up", 32, 32, 16, 16],
+      ["down", 48, 32, 16, 16],
+      ["well", 176, 128, 18, 18]
+    ]
+  },
+  "guis/up_button": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!up+charU", 0, 0, 12, 14]
+    ]
+  },
+  "guis/up_button_selected": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!up+charU:hot", 0, 1, 12, 13]
+    ]
+  },
+  "guis/west_button": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!left", 0, 0, 12, 14]
+    ]
+  },
+  "guis/west_button_selected": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!left:hot", 0, 1, 12, 13]
+    ]
+  }
+}

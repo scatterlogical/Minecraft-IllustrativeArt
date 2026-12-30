@@ -1,0 +1,23 @@
+{
+  "gui/container/weathering_station": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["spark", 139, 18, 6, 6],
+      ["panel:red", 176, 16, 16, 54],
+      ["strip:paper", 176, 0, 14, 14],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/jei/weathering_recipe": {
+    "w": 126,
+    "h": 70,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 126, 70]
+    ]
+  }
+}

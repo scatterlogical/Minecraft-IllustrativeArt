@@ -1,0 +1,203 @@
+{
+  "gui/jei/fluidizer": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["bucket", 2, 0, 14, 15],
+      ["meter:steel", 0, 17, 18, 66],
+      ["bucket", 67, 0, 14, 15],
+      ["meter:steel", 65, 17, 18, 66],
+      ["bucket", 130, 0, 14, 15],
+      ["meter:steel", 128, 17, 18, 66],
+      ["bucket", 195, 0, 14, 15],
+      ["meter:steel", 193, 17, 18, 66],
+      ["bucket", 2, 88, 14, 15],
+      ["meter:steel", 0, 105, 18, 66],
+      ["bucket", 67, 88, 14, 15],
+      ["meter:steel", 65, 105, 18, 66],
+      ["slots", 20, 41, 18, 18],
+      ["slots", 148, 41, 18, 18],
+      ["slots", 238, 41, 18, 18],
+      ["meter", 20, 105, 18, 66],
+      ["meter", 110, 105, 18, 66],
+      ["progress:right", 40, 42, 24, 16],
+      ["progress:right", 168, 42, 24, 16],
+      ["progress:left", 212, 42, 24, 16],
+      ["progress:right", 40, 130, 24, 16],
+      ["progress:left", 84, 130, 24, 16],
+      ["progress:rightHot", 0, 176, 24, 16],
+      ["progress:leftHot", 0, 192, 24, 16]
+    ]
+  },
+  "gui/jei/mapping": {
+    "w": 144,
+    "h": 56,
+    "scale": 2,
+    "parts": [
+      ["slots", 32, 19, 18, 18],
+      ["progress:right", 57, 20, 24, 16],
+      ["slots", 94, 19, 18, 18]
+    ]
+  },
+  "gui/jei/reprocessor": {
+    "w": 96,
+    "h": 96,
+    "scale": 2,
+    "parts": [
+      ["bucket", 2, 0, 14, 15],
+      ["meter:steel", 0, 17, 18, 66],
+      ["bucket", 30, 0, 14, 15],
+      ["meter:steel", 28, 17, 18, 66],
+      ["slots", 78, 0, 18, 18],
+      ["slots", 78, 65, 18, 18],
+      ["progress:down", 78, 25, 18, 32]
+    ]
+  },
+  "gui/multiblock/basic_background": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 224, 166],
+      ["panel:paper", 0, 202, 162, 54],
+      ["slots", 0, 202, 162, 54]
+    ]
+  },
+  "gui/multiblock/basic_background_half": {
+    "w": 256,
+    "h": 98,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 224, 98]
+    ]
+  },
+  "gui/multiblock/common_icons": {
+    "w": 192,
+    "h": 192,
+    "scale": 2,
+    "parts": [
+      ["power:off", 0, 0, 32, 32],
+      ["power:gold", 32, 0, 32, 32],
+      ["hazard", 64, 0, 32, 32],
+      ["atom", 96, 0, 32, 32],
+      ["thermometer", 128, 0, 32, 32],
+      ["energy", 160, 0, 32, 32],
+      ["cable:green", 0, 32, 16, 32],
+      ["cable:gold", 16, 32, 16, 32],
+      ["cable:red", 32, 32, 16, 32],
+      ["cable:teal", 48, 32, 16, 32],
+      ["ingot", 64, 32, 16, 16],
+      ["ingot:steel", 64, 48, 16, 16],
+      ["delete", 80, 48, 16, 16],
+      ["up:red", 96, 48, 16, 16],
+      ["up:green", 112, 48, 16, 16],
+      ["meter:steel", 0, 64, 16, 16],
+      ["ingot", 16, 64, 16, 16],
+      ["cable", 32, 64, 16, 16],
+      ["ingot", 48, 64, 16, 16],
+      ["ingot", 64, 64, 16, 16],
+      ["ingot", 80, 64, 16, 16],
+      ["bucket", 96, 64, 16, 16],
+      ["stack", 112, 64, 16, 16],
+      ["gear", 128, 64, 16, 16],
+      ["gear", 144, 64, 16, 16],
+      ["gear", 160, 64, 16, 16],
+      ["box", 176, 64, 16, 16],
+      ["meter:navy", 0, 80, 16, 16],
+      ["ingot", 16, 80, 16, 16],
+      ["cable", 32, 80, 16, 16],
+      ["ingot", 48, 80, 16, 16],
+      ["ingot", 64, 80, 16, 16],
+      ["ingot", 80, 80, 16, 16],
+      ["bucket", 96, 80, 16, 16],
+      ["stack", 112, 80, 16, 16],
+      ["gear", 128, 80, 16, 16],
+      ["gear", 144, 80, 16, 16],
+      ["gear", 160, 80, 16, 16],
+      ["box", 176, 80, 16, 16],
+      ["spark:red", 0, 96, 16, 16],
+      ["spark:gold", 16, 96, 16, 16],
+      ["spark:teal", 32, 96, 16, 16],
+      ["spark:green", 48, 96, 16, 16],
+      ["ingot", 64, 96, 16, 16],
+      ["ingot", 80, 96, 16, 16],
+      ["ingot", 96, 96, 16, 16],
+      ["ingot", 112, 96, 16, 16],
+      ["bucket", 128, 96, 16, 16],
+      ["ingot", 144, 96, 16, 16],
+      ["axes", 160, 96, 16, 16],
+      ["atom", 176, 96, 16, 16],
+      ["meter:green", 0, 112, 16, 64],
+      ["meter:red", 16, 112, 16, 64],
+      ["ticks", 32, 112, 16, 64],
+      ["gauge", 48, 112, 16, 64],
+      ["orb", 0, 176, 16, 16],
+      ["stud:red", 16, 176, 16, 16],
+      ["stud:gold", 32, 176, 16, 16],
+      ["stud:yellow", 48, 176, 16, 16],
+      ["thermometer", 64, 176, 16, 16],
+      ["snow", 80, 176, 16, 16],
+      ["fire", 96, 176, 16, 16],
+      ["slots", 118, 156, 18, 36],
+      ["meter", 174, 126, 18, 66],
+      ["slots", 146, 126, 18, 18],
+      ["slots", 146, 165, 18, 18],
+      ["down:red", 148, 114, 12, 10],
+      ["up:red", 148, 145, 12, 10],
+      ["down:green", 148, 155, 12, 10],
+      ["up:green", 148, 183, 12, 9],
+      ["right:red", 135, 128, 10, 13],
+      ["left:red", 165, 128, 9, 13],
+      ["right:green", 135, 167, 10, 13],
+      ["left:green", 165, 167, 9, 13]
+    ]
+  },
+  "gui/multiblock/fluidizer": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 224, 166],
+      ["panel:paper", 224, 0, 24, 64],
+      ["meter", 228, 4, 16, 56],
+      ["panel:paper", 0, 202, 162, 54],
+      ["slots", 0, 202, 162, 54],
+      ["meter", 87, 40, 18, 66]
+    ]
+  },
+  "gui/multiblock/reinforced_background": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 224, 166],
+      ["panel:paper", 0, 202, 162, 54],
+      ["slots", 0, 202, 162, 54]
+    ]
+  },
+  "gui/multiblock/reinforced_background_half": {
+    "w": 256,
+    "h": 98,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 224, 98]
+    ]
+  },
+  "gui/multiblock/reprocessor_controller_arrow": {
+    "w": 16,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["progress:down", 0, 0, 16, 32]
+    ]
+  },
+  "gui/multiblock/reprocessor_controller_arrow_filled": {
+    "w": 16,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["progress:downHot", 0, 0, 16, 32]
+    ]
+  }
+}

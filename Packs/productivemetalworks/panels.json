@@ -1,0 +1,72 @@
+{
+  "gui/container/foundry_controller": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 7, 16, 44, 54],
+      ["meter", 155, 16, 14, 54],
+      ["panel:paper", 176, 0, 26, 86],
+      ["panel:orange", 203, 19, 16, 16],
+      ["panel:paper", 202, 0, 18, 18],
+      ["panel:blue", 203, 37, 16, 16],
+      ["panel:paper", 238, 0, 18, 56],
+      ["spark", 244, 5, 6, 6],
+      ["panel:orange", 203, 19, 16, 16],
+      ["panel:blue", 203, 37, 16, 16],
+      ["panel:red", 239, 59, 16, 52],
+      ["slots", 202, 0, 18, 18],
+      ["slots", 176, 6, 18, 72],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/jei/block_casting": {
+    "w": 165,
+    "h": 68,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 165, 68],
+      ["tank", 10, 10, 48, 48],
+      ["strip:dark", 52, 14, 16, 6],
+      ["well", 63, 42, 16, 16],
+      ["progress:right", 84, 18, 22, 16]
+    ]
+  },
+  "gui/jei/fluid_alloying": {
+    "w": 165,
+    "h": 68,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 165, 68],
+      ["tank", 11, 7, 44, 54],
+      ["progress:right", 71, 18, 22, 16],
+      ["tank", 111, 7, 44, 54]
+    ]
+  },
+  "gui/jei/item_casting": {
+    "w": 165,
+    "h": 68,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 165, 68],
+      ["tank", 10, 10, 48, 48],
+      ["strip:dark", 52, 14, 16, 6],
+      ["border", 63, 42, 16, 16],
+      ["progress:right", 84, 18, 22, 16]
+    ]
+  },
+  "gui/jei/item_melting": {
+    "w": 165,
+    "h": 68,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 165, 68],
+      ["tank", 10, 7, 18, 54],
+      ["slots", 37, 25, 18, 18],
+      ["progress:right", 71, 18, 22, 16],
+      ["tank", 111, 7, 44, 54]
+    ]
+  }
+}

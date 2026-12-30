@@ -1,0 +1,40 @@
+{
+  "gui/book": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 146, 189]
+    ]
+  },
+  "gui/jei/backgrounds": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["slots", 0, 0, 36, 36],
+      ["progress:right", 42, 12, 20, 13],
+      ["well", 68, 4, 28, 28],
+      ["progress:down", 11, 38, 14, 20],
+      ["progress:down", 143, 19, 13, 13],
+      ["progress:right", 117, 35, 20, 13],
+      ["progress:right", 161, 35, 20, 13],
+      ["fire", 49, 76, 13, 13],
+      ["strip:dark", 0, 96, 110, 5],
+      ["strip:green", 0, 101, 110, 5]
+    ]
+  },
+  "gui/mob_charm_belt": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 176, 0, 16, 16],
+      ["panel:paper", 79, 14, 18, 18],
+      ["panel:paper", 0, 132, 176, 90],
+      ["slots", 79, 14, 18, 18],
+      ["slots", 7, 139, 162, 54],
+      ["slots", 7, 197, 162, 18]
+    ]
+  }
+}

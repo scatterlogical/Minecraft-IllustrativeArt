@@ -1,0 +1,12 @@
+{
+  "gui/button_sprites": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["!minus", 0, 0, 18, 31],
+      ["!plus:green", 0, 31, 18, 28],
+      ["strip", 18, 0, 35, 1]
+    ]
+  }
+}

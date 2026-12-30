@@ -1,0 +1,294 @@
+{
+  "gui/material_list": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 256, 200]
+    ]
+  },
+  "gui/mode/build_to_me": {
+    "w": 15,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["pointer", 0, 0, 15, 15]
+    ]
+  },
+  "gui/mode/copy": {
+    "w": 15,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["copy", 1, 1, 13, 14]
+    ]
+  },
+  "gui/mode/cut": {
+    "w": 15,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["cut", 2, 2, 12, 12]
+    ]
+  },
+  "gui/mode/grid": {
+    "w": 15,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["grid", 0, 0, 15, 15]
+    ]
+  },
+  "gui/mode/horizontal_row": {
+    "w": 15,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["arrows", 0, 3, 15, 9]
+    ]
+  },
+  "gui/mode/horizontal_wall": {
+    "w": 15,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["horizontal", 0, 0, 15, 15]
+    ]
+  },
+  "gui/mode/paste": {
+    "w": 15,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["clipboard", 2, 0, 11, 14]
+    ]
+  },
+  "gui/mode/stairs": {
+    "w": 15,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["stairs", 0, 0, 15, 15]
+    ]
+  },
+  "gui/mode/surface": {
+    "w": 15,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["stop", 0, 0, 15, 15]
+    ]
+  },
+  "gui/mode/vertical_column": {
+    "w": 15,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["vertical", 3, 0, 9, 15]
+    ]
+  },
+  "gui/mode/vertical_wall": {
+    "w": 15,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["vertical", 0, 0, 15, 15]
+    ]
+  },
+  "gui/setting/anchor": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["anchor", 9, 5, 25, 33]
+    ]
+  },
+  "gui/setting/anchor_selected": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["anchor:hot", 9, 5, 25, 33]
+    ]
+  },
+  "gui/setting/building_place_atop": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["dashed", 13, 13, 18, 18]
+    ]
+  },
+  "gui/setting/building_place_atop_selected": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["dashed:hot", 14, 4, 18, 36]
+    ]
+  },
+  "gui/setting/connected_area": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["link", 4, 4, 36, 36]
+    ]
+  },
+  "gui/setting/connected_area_selected": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["link:hot", 4, 4, 36, 36]
+    ]
+  },
+  "gui/setting/copypaste_materiallist": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["list", 7, 10, 30, 23]
+    ]
+  },
+  "gui/setting/copypaste_opengui": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["edit", 7, 6, 30, 32]
+    ]
+  },
+  "gui/setting/cut": {
+    "w": 15,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["cut", 2, 2, 12, 12]
+    ]
+  },
+  "gui/setting/destroy_overlay": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["checker:paper", 4, 4, 36, 36]
+    ]
+  },
+  "gui/setting/destroy_overlay_selected": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["checker:red", 4, 4, 36, 36]
+    ]
+  },
+  "gui/setting/fluid_only": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["fluid", 5, 6, 34, 31]
+    ]
+  },
+  "gui/setting/fluid_only_selected": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["fluid:hot", 0, 0, 44, 44]
+    ]
+  },
+  "gui/setting/fuzzy": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["dashed", 4, 4, 36, 36]
+    ]
+  },
+  "gui/setting/fuzzy_selected": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["dashed:hot", 4, 4, 36, 36]
+    ]
+  },
+  "gui/setting/mirror": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["mirror", 4, 14, 36, 17]
+    ]
+  },
+  "gui/setting/raytrace_fluid": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["arrow+box", 3, 14, 38, 18]
+    ]
+  },
+  "gui/setting/raytrace_fluid_selected": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["arrow+box:blue", 3, 14, 38, 18]
+    ]
+  },
+  "gui/setting/rotate": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["reset", 7, 3, 30, 35]
+    ]
+  },
+  "gui/setting/undo": {
+    "w": 44,
+    "h": 44,
+    "scale": 4,
+    "parts": [
+      ["revert", 8, 12, 28, 20]
+    ]
+  },
+  "gui/slot_copy_paste_gadget": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["save", 3, 0, 10, 16]
+    ]
+  },
+  "gui/slot_template": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["frame", 0, 2, 15, 12]
+    ]
+  },
+  "gui/template_manager": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 30, 251, 111],
+      ["well", 151, 34, 18, 13],
+      ["bar", 173, 34, 3, 103],
+      ["well", 7, 127, 162, 10],
+      ["panel:paper", 0, 0, 176, 30],
+      ["panel:paper", 0, 141, 176, 51],
+      ["strip:paper", 199, 0, 3, 21],
+      ["strip:paper", 182, 1, 3, 21],
+      ["progress:down", 193, 0, 15, 22],
+      ["slots", 151, 29, 18, 18],
+      ["slots", 151, 74, 18, 18],
+      ["slots", 7, 109, 162, 54],
+      ["slots", 7, 167, 162, 18]
+    ]
+  }
+}

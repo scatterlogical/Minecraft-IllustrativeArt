@@ -1,0 +1,112 @@
+{
+  "gui/gui_background": {
+    "w": 688,
+    "h": 688,
+    "scale": 1,
+    "parts": [
+      ["panel:dark", 4, 4, 680, 680]
+    ],
+    "mcmeta": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "gui/gui_creating_flux_recipe": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["well", 4, 0, 26, 26],
+      ["well", 98, 0, 26, 26],
+      ["progress:right", 32, 5, 14, 15],
+      ["progress:right", 82, 5, 14, 15]
+    ]
+  },
+  "gui/gui_frame": {
+    "w": 688,
+    "h": 688,
+    "scale": 1,
+    "parts": [
+      ["border:steel", 1, 1, 686, 686]
+    ],
+    "mcmeta": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "gui/gui_icon": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["!house:off", 0, 0, 32, 32],
+      ["!list:off", 32, 0, 32, 32],
+      ["!battery:off", 64, 0, 32, 32],
+      ["!broadcast:off", 96, 0, 32, 32],
+      ["!list:off", 128, 0, 32, 32],
+      ["!reset:off", 160, 0, 32, 32],
+      ["!gear:off", 192, 0, 32, 32],
+      ["!plus:off", 224, 0, 32, 32],
+      ["!house:paper", 0, 32, 32, 32],
+      ["!list:paper", 32, 32, 32, 32],
+      ["!battery:paper", 64, 32, 32, 32],
+      ["!broadcast:paper", 96, 32, 32, 32],
+      ["!list:paper", 128, 32, 32, 32],
+      ["!reset:paper", 160, 32, 32, 32],
+      ["!gear:paper", 192, 32, 32, 32],
+      ["!plus:paper", 224, 32, 32, 32],
+      ["!house:light", 0, 192, 64, 64],
+      ["!list:light", 64, 192, 64, 64],
+      ["!battery:light", 128, 192, 64, 64],
+      ["!broadcast:light", 192, 192, 64, 64],
+      ["!list:light", 256, 192, 64, 64],
+      ["!reset:light", 320, 192, 64, 64],
+      ["!gear:light", 384, 192, 64, 64],
+      ["!plus:light", 448, 192, 64, 64],
+      ["strip", 0, 64, 32, 16],
+      ["strip:off", 32, 64, 32, 16],
+      ["strip:green", 64, 64, 32, 16],
+      ["orb", 0, 80, 16, 16],
+      ["orb:off", 16, 80, 16, 16],
+      ["cross:off", 0, 96, 32, 32],
+      ["file:off", 32, 96, 32, 32],
+      ["logout:off", 64, 96, 32, 32],
+      ["cross", 0, 128, 32, 32],
+      ["file", 32, 128, 32, 32],
+      ["logout", 64, 128, 32, 32],
+      ["logout", 0, 256, 64, 64],
+      ["check", 64, 256, 64, 64],
+      ["cross", 128, 256, 64, 64],
+      ["edit", 192, 256, 64, 64],
+      ["strip", 256, 256, 64, 64],
+      ["strip:off", 320, 256, 64, 64],
+      ["locked", 384, 256, 64, 64],
+      ["border", 0, 320, 268, 24],
+      ["border", 0, 350, 292, 24],
+      ["border", 0, 384, 292, 34],
+      ["border", 0, 447, 292, 38]
+    ],
+    "mcmeta": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "gui/inventory_configuration": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["cellgrid:off", 0, 0, 224, 80],
+      ["cellgrid:off", 224, 0, 224, 32],
+      ["cellgrid:light", 224, 32, 224, 32],
+      ["cellgrid:light", 0, 80, 224, 80],
+      ["cellgrid:off", 0, 160, 104, 32],
+      ["cellgrid:off", 104, 160, 32, 32],
+      ["cellgrid:light", 0, 192, 104, 32],
+      ["cellgrid:light", 104, 192, 32, 32]
+    ]
+  }
+}

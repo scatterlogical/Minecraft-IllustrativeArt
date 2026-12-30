@@ -129,7 +129,14 @@
     "block/disk_interface/side",
     "block/disk_interface/top",
     "block/disk_interface/ultra_front",
-    "block/disk_interface/ultra_front_inactive"
+    "block/disk_interface/ultra_front_inactive",
+    "gui/advanced_filter",
+    "gui/elite_disk_interface",
+    "gui/elite_generic",
+    "gui/mega_disk_interface",
+    "gui/mega_generic",
+    "gui/ultra_disk_interface",
+    "gui/ultra_generic"
   ],
   "extrastorage": [
     "block/storage/1048576b_fluid_storage_block",
@@ -171,7 +178,12 @@
     "item/parts/16384k",
     "item/parts/256k",
     "item/parts/4096k",
-    "item/raw_neural_processor"
+    "item/raw_neural_processor",
+    "gui/advanced_exporter_importer",
+    "gui/diamond_crafter",
+    "gui/gold_crafter",
+    "gui/iron_crafter",
+    "gui/netherite_crafter"
   ],
   "hostilenetworks": [
     "block/data_center_io_port_energy",
@@ -207,7 +219,12 @@
     "item/prediction_matrix",
     "item/twilight_prediction",
     "jei/loot_fabricator",
-    "jei/sim_chamber"
+    "jei/sim_chamber",
+    "gui/deep_learner",
+    "gui/deep_learner_hud",
+    "gui/default_gui",
+    "gui/loot_fabricator",
+    "gui/sim_chamber"
   ],
   "integratedcrafting": [
     "aspect/read/list/network/craftingingredients",

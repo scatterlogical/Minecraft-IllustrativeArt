@@ -3,7 +3,8 @@
   "version": "5.13.3",
   "native": {
     "block/empty": "Intentionally empty",
-    "gui/documentation/doc_spellstyle_button_test": "transparent_placeholder"
+    "gui/documentation/doc_spellstyle_button_test": "transparent_placeholder",
+    "gui/discord_tab": "Discord brand mark on a social link"
   },
   "review": {}
 }

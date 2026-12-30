@@ -1,0 +1,49 @@
+{
+  "gui/attribute_component": {
+    "w": 18,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["corners:off", 0, 0, 9, 9],
+      ["corners:paper", 9, 0, 9, 9]
+    ]
+  },
+  "gui/attributes_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:steel", 0, 0, 131, 166],
+      ["border", 7, 7, 117, 152],
+      ["strip:paper", 131, 20, 10, 40],
+      ["panel:paper", 142, 0, 100, 44],
+      ["well", 146, 4, 92, 36],
+      ["strip:paper", 244, 0, 12, 30]
+    ]
+  },
+  "gui/ghost_health": {
+    "w": 18,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["heart:teal", 0, 0, 9, 9],
+      ["heart:half", 9, 0, 5, 9]
+    ]
+  },
+  "gui/sprites/sword": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["sword:steel", 0, 0, 10, 10]
+    ]
+  },
+  "gui/sprites/sword_highlighted": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["sword:gold", 0, 0, 10, 10]
+    ]
+  }
+}

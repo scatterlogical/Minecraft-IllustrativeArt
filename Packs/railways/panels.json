@@ -1,0 +1,340 @@
+{
+  "gui/bogey_icons/archbar_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 3, 16, 11]
+    ]
+  },
+  "gui/bogey_icons/blomberg_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 3, 16, 11]
+    ]
+  },
+  "gui/bogey_icons/coilspring_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 4, 3, 8, 11]
+    ]
+  },
+  "gui/bogey_icons/default_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 3, 16, 11]
+    ]
+  },
+  "gui/bogey_icons/freight_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 3, 16, 11]
+    ]
+  },
+  "gui/bogey_icons/heavyweight_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 3, 16, 11]
+    ]
+  },
+  "gui/bogey_icons/invisible_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["strip:muted", 5, 3, 6, 4]
+    ]
+  },
+  "gui/bogey_icons/large_create_style_0_10_0_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 0, 16, 14]
+    ]
+  },
+  "gui/bogey_icons/large_create_style_0_12_0_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 0, 16, 14]
+    ]
+  },
+  "gui/bogey_icons/large_create_style_0_4_0_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 1, 3, 14, 11]
+    ]
+  },
+  "gui/bogey_icons/large_create_style_0_6_0_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 3, 16, 11]
+    ]
+  },
+  "gui/bogey_icons/large_create_style_0_8_0_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 0, 16, 14]
+    ]
+  },
+  "gui/bogey_icons/leafspring_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 4, 3, 8, 11]
+    ]
+  },
+  "gui/bogey_icons/medium_10_0_10_tender_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 0, 16, 14]
+    ]
+  },
+  "gui/bogey_icons/medium_10_0_10_trailing_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 0, 16, 14]
+    ]
+  },
+  "gui/bogey_icons/medium_12_0_12_tender_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 0, 16, 14]
+    ]
+  },
+  "gui/bogey_icons/medium_12_0_12_trailing_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 0, 16, 14]
+    ]
+  },
+  "gui/bogey_icons/medium_2_0_2_trailing_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 4, 3, 8, 10]
+    ]
+  },
+  "gui/bogey_icons/medium_4_0_4_trailing_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 3, 16, 11]
+    ]
+  },
+  "gui/bogey_icons/medium_6_0_6_tender_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 3, 16, 11]
+    ]
+  },
+  "gui/bogey_icons/medium_6_0_6_trailing_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 3, 16, 11]
+    ]
+  },
+  "gui/bogey_icons/medium_8_0_8_tender_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 0, 16, 14]
+    ]
+  },
+  "gui/bogey_icons/medium_8_0_8_trailing_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 0, 16, 14]
+    ]
+  },
+  "gui/bogey_icons/medium_quadruple_wheel_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 3, 16, 10]
+    ]
+  },
+  "gui/bogey_icons/medium_quintuple_wheel_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 0, 16, 13]
+    ]
+  },
+  "gui/bogey_icons/medium_single_wheel_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 4, 3, 8, 10]
+    ]
+  },
+  "gui/bogey_icons/medium_standard_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 3, 16, 11]
+    ]
+  },
+  "gui/bogey_icons/modern_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 3, 16, 11]
+    ]
+  },
+  "gui/bogey_icons/narrow_double_scotch_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 3, 16, 11]
+    ]
+  },
+  "gui/bogey_icons/passenger_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 3, 16, 11]
+    ]
+  },
+  "gui/bogey_icons/radial_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 3, 16, 11]
+    ]
+  },
+  "gui/bogey_icons/singleaxle_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 5, 3, 6, 11]
+    ]
+  },
+  "gui/bogey_icons/wide_comically_large_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 0, 16, 16]
+    ]
+  },
+  "gui/bogey_icons/y25_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bogie", 0, 3, 16, 11]
+    ]
+  },
+  "gui/bogeymenu": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["panel:paper", 0, 0, 279, 184],
+      ["well", 123, 56, 134, 66],
+      ["strip:paper", 280, 0, 16, 15],
+      ["spark", 284, 4, 5, 7],
+      ["slots", 118, 38, 126, 18],
+      ["slots", 19, 41, 18, 108],
+      ["slots", 244, 49, 18, 18],
+      ["slots", 129, 122, 18, 18],
+      ["slots", 216, 122, 36, 18],
+      ["slots", 163, 135, 36, 18],
+      ["slots", 246, 160, 18, 18]
+    ]
+  },
+  "gui/icons": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["flag", 1, 1, 15, 14],
+      ["flag", 19, 1, 15, 14],
+      ["feather:red", 0, 16, 15, 16],
+      ["feather:green", 16, 16, 15, 16],
+      ["feather:red", 35, 16, 15, 16],
+      ["left", 0, 34, 12, 12],
+      ["right", 15, 34, 12, 12],
+      ["down", 33, 34, 12, 12],
+      ["up", 49, 34, 12, 12],
+      ["arrows", 0, 49, 16, 16],
+      ["tag", 17, 49, 15, 15],
+      ["mirror", 0, 66, 16, 11],
+      ["north", 0, 81, 13, 13],
+      ["southward", 16, 81, 13, 13],
+      ["book", 31, 81, 13, 13],
+      ["heart:outline", 48, 81, 15, 13],
+      ["heart:light", 64, 81, 15, 13]
+    ]
+  },
+  "gui/widgets": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["strip:umber", 0, 0, 41, 16],
+      ["strip:cork", 0, 16, 41, 16],
+      ["panel:red", 0, 32, 12, 12],
+      ["panel:blue", 12, 32, 12, 12],
+      ["panel:green", 24, 32, 12, 12],
+      ["panel:red", 0, 44, 12, 12],
+      ["panel:blue", 12, 44, 12, 12],
+      ["panel:green", 24, 44, 12, 12],
+      ["panel:teal", 36, 44, 12, 12],
+      ["planks", 48, 32, 16, 16],
+      ["panel:off", 64, 32, 16, 16],
+      ["planks", 48, 0, 16, 32],
+      ["up", 66, 20, 8, 8],
+      ["down", 74, 20, 8, 8],
+      ["hammer:pink", 100, 8, 34, 24],
+      ["gear:gold", 163, 1, 21, 14],
+      ["wand:pink", 192, 15, 50, 21]
+    ]
+  }
+}

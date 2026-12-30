@@ -4,12 +4,15 @@ const {ink,box,group,trace,palette,shine,dim,on,scale,rot,repeat,fill,alpha,ring
 const {button,icon}=require('./signs.cjs')
 const illustration=require('./illustrations.cjs')
 const patterns=require('./patterns.cjs')
+const panelArt=require('./panel_art.cjs')
 function widget(type,w,h,key){
   const [name,state]=type.split(':'),c=palette(state)
   const local=body=>full(w,h,body)
   const swatch=state?c:palette('paper')
   const m=Math.min(w,h)
   const label=(glyph,style)=>on((w-m)/2,(h-m)/2,full(m,m,button(glyph,style)))
+  const panel=panelArt(name,state,c,w,h,key)
+  if(panel!==null)return panel
   switch(name){
     case 'slots':{
       const cell=well(18,18,'#877d81')

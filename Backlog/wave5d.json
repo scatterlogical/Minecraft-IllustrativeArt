@@ -875,6 +875,7 @@
     "item/return_scroll",
     "item/warp_dust",
     "item/warp_scroll",
-    "item/warp_stone"
+    "item/warp_stone",
+    "gui/menu/waystone_modifiers"
   ]
 }

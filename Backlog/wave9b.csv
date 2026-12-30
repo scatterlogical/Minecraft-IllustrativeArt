@@ -50,6 +50,7 @@ jei,unknown,gui/sprites/slot,illustrated,
 jei,unknown,gui/sprites/tab_selected,illustrated,
 jei,unknown,gui/sprites/tab_unselected,illustrated,
 jei,unknown,jei/gui/debug,native,Preserve original identity or technical resource
+jei,unknown,gui/sprites/brewing_stand_background,illustrated,
 olympus,1.0.18,gui/sprites/buttons/danger/hovered,illustrated,
 olympus,1.0.18,gui/sprites/buttons/danger/normal,illustrated,
 olympus,1.0.18,gui/sprites/buttons/dark/hovered,illustrated,

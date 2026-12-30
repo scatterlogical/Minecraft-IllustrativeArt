@@ -1,0 +1,77 @@
+{
+  "gui/blazing_agitator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 180, 152],
+      ["slots", 27, 6, 54, 54],
+      ["slots", 116, 6, 54, 54],
+      ["slots", 9, 69, 162, 54],
+      ["slots", 9, 127, 162, 18]
+    ]
+  },
+  "gui/blazing_generator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 180, 152],
+      ["slots", 9, 6, 18, 18],
+      ["slots", 81, 6, 18, 18],
+      ["slots", 9, 42, 18, 18],
+      ["slots", 81, 42, 18, 18],
+      ["slots", 9, 69, 162, 54],
+      ["slots", 9, 127, 162, 18]
+    ]
+  },
+  "gui/blazing_infuser": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 180, 152],
+      ["slots", 45, 6, 18, 36],
+      ["slots", 99, 6, 18, 18],
+      ["slots", 9, 69, 162, 54],
+      ["slots", 9, 127, 162, 18]
+    ]
+  },
+  "gui/coalgenerator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 180, 152],
+      ["slots", 81, 23, 18, 18],
+      ["slots", 117, 23, 18, 18],
+      ["slots", 9, 69, 162, 54],
+      ["slots", 9, 127, 162, 18]
+    ]
+  },
+  "gui/dimensionalcell": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 180, 152],
+      ["slots", 27, 7, 18, 18],
+      ["slots", 63, 7, 18, 18],
+      ["slots", 63, 29, 18, 18],
+      ["slots", 9, 69, 162, 54],
+      ["slots", 9, 127, 162, 18]
+    ]
+  },
+  "gui/pearlinjector": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 180, 152],
+      ["spark:teal", 11, 7, 13, 13],
+      ["slots", 9, 24, 162, 36],
+      ["slots", 9, 69, 162, 54],
+      ["slots", 9, 127, 162, 18]
+    ]
+  }
+}

@@ -1,10 +1,10 @@
 namespace,name,version,gaps,route
 accessories,Accessories,unknown,81,wave9c
-actuallyadditions,Actually Additions,1.3.26,347,wave8f
+actuallyadditions,Actually Additions,1.3.26,386,wave8f
 additional_lights,Additional Lights,2.1.10,7,wave1
 addon_gancho,Create Grappling Hooks,1.3.0,8,wave1
-advanced_ae,Advanced AE,1.6.12-1.21.1,113,wave1
-ae2,Applied Energistics 2,19.2.17,596,wave4h
+advanced_ae,Advanced AE,1.6.12-1.21.1,129,wave1
+ae2,Applied Energistics 2,19.2.17,667,wave4h
 ae2addonlib,AE2AddonLib,1.0.3-1.21.1,4,wave1
 ae2importexportcard,AE2 Import Export Card,1.21.1-1.9.1,15,wave2b
 ae2netanalyser,AE2NetworkAnalyzer,1.21-2.1.5-neoforge,3,wave1
@@ -12,7 +12,7 @@ ae2wtlib,AE2WTLib,19.5.1,5,wave12a
 aeinfinitybooster,AEInfinityBooster,1.21.1-1.0.0.58,2,wave12a
 aeronautics,Create Aeronautics,1.3.2,89,wave6d
 aeroworks,Create: Aeroworks,1.5.0,72,wave6d
-aether,The Aether,1.5.10,562,wave8f
+aether,The Aether,1.5.10,579,wave8f
 akashictome,Akashic Tome,1.8-30,2,wave12a
 allthearcanistgear,All The Arcanist Gear,1.21.1-21.3.2,23,wave4e
 allthecompressed,AllTheCompressed,4.4.0,14,wave1
@@ -23,11 +23,11 @@ almostunified,AlmostUnified,1.21.1-1.4.2,1,wave1
 amendments,Amendments,unknown,4,wave1
 another_furniture,Another Furniture,unknown,18,wave2d
 apollib,Apollib,1.2.0,1,wave1
-apotheosis,Apotheosis,8.9.0,124,wave5c
-apothic_attributes,Apothic Attributes,2.11.0,7,wave12a
+apotheosis,Apotheosis,8.9.0,150,wave5c
+apothic_attributes,Apothic Attributes,2.11.0,12,wave12a
 apothic_enchanting,Apothic Enchanting,1.6.4,228,wave5c
-apothic_spawners,Apothic Spawners,1.4.0,1,wave1
-appleskin,AppleSkin,3.0.9+mc1.21,1,wave12a
+apothic_spawners,Apothic Spawners,1.4.0,2,wave1
+appleskin,AppleSkin,3.0.9+mc1.21,2,wave12a
 appmek,Applied Mekanistics,1.6.3,14,wave2b
 aquaculture,Aquaculture 2,2.7.22,195,wave8b
 ars_additions,Ars Additions,1.21.1-21.3.0,115,wave5a
@@ -35,7 +35,7 @@ ars_arsenal,Ars Arsenal,unknown,18,wave5a
 ars_creo,Ars Creo,5.4.0,1,wave1
 ars_elemancy,Ars Elemancy,1.18.3,142,wave5a
 ars_elemental,Ars Elemental,0.7.10.4,229,wave5a
-ars_nouveau,Ars Nouveau,5.13.3,902,wave5a
+ars_nouveau,Ars Nouveau,5.13.3,1022,wave5a
 ars_ocultas,Ars Ocultas,2.6.2,6,wave1
 ars_polymorphia,Ars Polymorphia,1.0.3,6,wave1
 ars_technica,Ars Technica,2.7.6,117,wave5a
@@ -49,25 +49,25 @@ bellsandwhistles,Create: Bells & Whistles,0.4.7-1.21.1,54,wave1
 betteradvancedtooltips,Better Advanced Tooltips,2101.1.0-build.1,24,wave9e
 betteradvancements,Better Advancements,0.4.3.21,3,wave1
 bettercombat,Better Combat,2.4.0+1.21.1,76,wave10g
-bhc,Baubley Heart Canisters,1.21.1-1.5.0,37,wave1
+bhc,Baubley Heart Canisters,1.21.1-1.5.0,40,wave1
 bibliocraft,Bibliocraft Legacy,1.6.6,118,wave4g
-bigreactors,Extreme Reactors,1.21.1-2.4.28,306,wave1
-biomesoplenty,Biomes O' Plenty,21.1.0.14,656,wave4d
+bigreactors,Extreme Reactors,1.21.1-2.4.28,317,wave1
+biomesoplenty,Biomes O' Plenty,21.1.0.14,670,wave4d
 bits_n_bobs,Create Bits 'n' Bobs,2.3.5,405,wave6e
 blockui,UI Library Mod,1.0.212-1.21.1-snapshot,6,wave1
 blue_skies,Blue Skies,unknown,66,wave4d
 botanypots,BotanyPots,21.1.44,65,wave4g
 brandonscore,Brandon's Core,3.2.1.309,125,wave9e
 bridgingmod,Bridging Mod,2.6.2+1.21.1,7,wave1
-buildinggadgets2,Building Gadgets 2,1.3.9,107,wave8f
+buildinggadgets2,Building Gadgets 2,1.3.9,142,wave8f
 byg,Byg,unknown,308,wave4d
-cabletiers,Cable Tiers,1.21.1-0.6.15,83,wave2b
+cabletiers,Cable Tiers,1.21.1-0.6.15,90,wave2b
 camol,Camol,1.21.1-0.4.0,1,wave1
 cataclysm,L_Ender's Cataclysm 1.21.1,3.33,789,wave7c
 charginggadgets,Charging Gadgets,1.14.1,6,wave1
 chipped,Chipped,4.0.2,12311,wave2g
 chisel,Chisel Reborn,2.0.1+mc1.21.1,5054,wave2f
-cloth-config2,Cloth-Config2,unknown,2,wave1
+cloth-config2,Cloth-Config2,unknown,3,wave1
 cloudglass,Cloud Glass,1.1.0,32,wave4g
 coasterfins,Create: Coasters Simulated Additions,0.2.2,46,wave6f
 coastersengineered,Coasters: Engineered,1.1.1,31,wave6f
@@ -76,15 +76,15 @@ cobblegengalore,Cobblegen Galore,1.21.1-0.2.9,23,wave4e
 codechickenlib,CodeChicken Lib,4.6.1.529,21,wave9e
 colorfulhearts,Colorful Hearts,10.5.9,110,wave12a
 comforts,Comforts,9.0.5+1.21.1,67,wave12a
-compactmachines,Compact Machines,7.0.81,37,wave1
+compactmachines,Compact Machines,7.0.81,42,wave1
 connectedglass,Connected Glass,1.1.14,152,wave2e
 constructionstick,Construction Sticks,1.5.0,13,wave2a
-cookingforblockheads,Cooking for Blockheads,21.1.24,198,wave1
+cookingforblockheads,Cooking for Blockheads,21.1.24,202,wave1
 copycats,Create: Copycats+,3.0.11+mc.1.21.1-neoforge,9,wave1
-cosmeticarmorreworked,CosmeticArmorReworked,1.21.1-v1-neoforge,0,direct
+cosmeticarmorreworked,CosmeticArmorReworked,1.21.1-v1-neoforge,1,wave12a
 crafting_on_a_stick,Crafting On A Stick,1.21.0.6,10,wave1
 crashutilities,Crash Utilities,9.0.4,6,wave1
-create,Create,6.0.10,1275,wave6d
+create,Create,6.0.10,1309,wave6d
 create_abyss,Create Abyss,unknown,22,wave2a
 create_aeronautics_ftb_chunks,Create Aeronautics: FTB Chunks,1.2.1,1,wave1
 create_aeronautics_toolgun,Create Aeronautics: Toolgun,0.4.0,7,wave1
@@ -109,8 +109,8 @@ crittersandcompanions,Critters and Companions,2.7.1,174,wave8b
 crystalix,Crystalix,3.0.3,25,wave4g
 cucumber,Cucumber Library,8.0.16,2,wave1
 cumulus_menus,Cumulus,2.0.8,1,wave1
-curios,Curios API,9.5.1+1.21.1,17,wave1
-cyclopscore,Cyclops Core,1.30.0,2,wave1
+curios,Curios API,9.5.1+1.21.1,26,wave1
+cyclopscore,Cyclops Core,1.30.0,5,wave1
 dashpanels,Dashpanels,2.1,62,wave6d
 deeperdarker,Deeper and Darker,1.4.1,268,wave4i
 disenchanting_table,Dis-Enchanting Table,5.0.2,3,wave1
@@ -123,17 +123,17 @@ dyenamics,Dyenamics,1.21.1-3.5.0,270,wave2d
 dyenamicsandfriends,Dyenamics and Friends,1.21.1-2.2.2,1539,wave2d
 dysoncubeproject,Dyson Cube Project,1.0.5,10,wave1
 easy_villagers,Easy Villagers,1.21.1-1.1.49,8,wave1
-elevatorid,ElevatorMod,1.21.1-1.11.4,17,wave12a
-emi,EMI,1.1.24+1.21.1+neoforge,1,wave1
+elevatorid,ElevatorMod,1.21.1-1.11.4,18,wave12a
+emi,EMI,1.1.24+1.21.1+neoforge,8,wave1
 emi_ores,EMI Ores,1.3+1.21.1+neoforge,2,wave1
 endercore,Ender Core,8.2.12-beta,1,wave1
-enderio,Ender IO,8.2.12-beta,608,wave6a
+enderio,Ender IO,8.2.12-beta,630,wave6a
 enderrf,Ender Storage: Energy,1.1.3,4,wave1
 enderstorage,EnderStorage,2.13.0.191,57,wave12a
 energymeter,Energy Meter,1.21.1-0.5.3,37,wave8c
 entangled,Entangled,1.3.21,3,wave12a
-everythingcopper,Everything is Copper,1.21.1-2.4.5,180,wave2a
-evilcraft,EvilCraft,1.2.99,212,wave5c
+everythingcopper,Everything is Copper,1.21.1-2.4.5,182,wave2a
+evilcraft,EvilCraft,1.2.99,225,wave5c
 evilcraftcompat,Evilcraftcompat,unknown,5,wave1
 excessive_utilities,Excessive Utilities,1.11.0,926,wave4c
 expandedae,Expanded AE,2.1.1,84,wave4h
@@ -142,24 +142,24 @@ exposure,Exposure,1.9.21,212,wave8f
 extended_industrialization,Extended Industrialization,1.16.4-1.21.1,195,wave4e
 extendedae,ExtendedAE,1.21-2.2.35-neoforge,166,wave4h
 extradisks,Extra Disks,1.21.1-4.0.15,62,wave4h
-extrastorage,ExtraStorage,5.1.0,40,wave2b
+extrastorage,ExtraStorage,5.1.0,45,wave2b
 extremesoundmuffler,Extreme Sound Muffler,3.57,2,wave1
 ezactions,EZActions,2.0.3.5,6,wave1
 fabric,Fabric,unknown,1,wave1
 fancytabsections,Fancy Tab Sections,6.0-NEOFORGE-1.21.1,10,wave1
-farmersdelight,Farmer's Delight,1.3.4,403,wave8a
+farmersdelight,Farmer's Delight,1.3.4,428,wave8a
 farmingforblockheads,Farming for Blockheads,21.1.14,18,wave8a
 fireproofboats,Fireproof Boats,1.21.1-1.0.4,4,wave1
-fluxnetworks,Flux Networks,8.0.0,36,wave12a
+fluxnetworks,Flux Networks,8.0.0,41,wave12a
 flywheel,Flywheel,1.0.6,1,wave1
 forbidden_arcanus,Forbidden Arcanus,2.6.2,574,wave5b
 forgeendertech,ForgeEndertech,12.1.6.1,5,wave1
-framedblocks,FramedBlocks,10.6.3,61,wave4g
+framedblocks,FramedBlocks,10.6.3,64,wave4g
 framework,Framework,0.13.11,4,wave1
 ftbchunks,FTB Chunks,2101.1.22,26,wave9d
 ftbfiltersystem,FTB Filter System,21.1.4,5,wave1
 ftblibrary,FTB Library,2101.1.37,243,wave8f
-ftbquests,FTB Quests,2101.1.30,63,wave8f
+ftbquests,FTB Quests,2101.1.30,86,wave8f
 ftbteams,FTB Teams,2101.1.11,7,wave1
 functionalstorage,Functional Storage,1.21.1-1.5.8,89,wave1
 fusion,Fusion,1.3.15+a,2,wave1
@@ -173,13 +173,13 @@ guideme,GuideME,21.1.19,14,wave8f
 handcrafted,Handcrafted,4.0.3,1009,wave3b
 herbsandharvest,Mama's Herbs and Harvest,1.21.1-24,991,wave4b
 hexcasting,Hexcasting,unknown,11,wave4d
-hostilenetworks,Hostile Neural Networks,6.5.1,34,wave2b
+hostilenetworks,Hostile Neural Networks,6.5.1,39,wave2b
 iceandfire,Ice And Fire Community Edition,2.1.3,1230,wave4f
 ichunutil,iChunUtil,1.0.3,8,wave1
 idas,Integrated Dungeons and Structures,1.14.0+1.21.1-neoforge,4,wave1
-immersiveengineering,Immersive Engineering,12.4.2-194,1130,wave6b
+immersiveengineering,Immersive Engineering,12.4.2-194,1159,wave6b
 immersivelanterns,Immersive Lanterns (Unofficial Fix),1.0.7,1,wave1
-industrialforegoing,Industrial Foregoing,1.21-3.6.39,359,wave1
+industrialforegoing,Industrial Foregoing,1.21-3.6.39,365,wave1
 industrialization_overdrive,Industrialization Overdrive,1.14.0+1.21.1,10,wave1
 integratedcrafting,IntegratedCrafting,1.8.0,22,wave2b
 integrateddynamics,IntegratedDynamics,1.38.1,369,wave8d
@@ -189,27 +189,27 @@ integratedterminals,IntegratedTerminals,1.11.1,12,wave2b
 integratedtunnels,IntegratedTunnels,1.13.0,97,wave10g
 interdimensionalwirelesstransmitter,Interdimensional Wireless Transmitter,1.21.1-0.1.5,18,wave2b
 interiors,Create: Interiors,0.6.1,23,wave12a
-invtweaks,Inventory Tweaks Refoxed,1.21.1-1.3.2,0,direct
+invtweaks,Inventory Tweaks Refoxed,1.21.1-1.3.2,1,wave12a
 iris,Iris,1.8.14-beta.1+mc1.21.1,4,wave1
 irisflw,Iris Flywheel Compat,2.4.0,1,wave1
-ironfurnaces,Iron Furnaces,4.3.2,153,wave12a
-ironjetpacks,Iron Jetpacks,8.0.11,12,wave12a
+ironfurnaces,Iron Furnaces,4.3.2,168,wave12a
+ironjetpacks,Iron Jetpacks,8.0.11,13,wave12a
 itemcollectors,Item Collectors,1.1.10,7,wave1
 jade,Jade,15.10.6+neoforge,3,wave1
 jearchaeology,Just Enough Archaeology,1.21.1-1.2.0,2,wave1
-jei,Jei,unknown,51,wave9b
+jei,Jei,unknown,52,wave9b
 jei_mekanism_multiblocks,Just Enough Mekanism Multiblocks,7.23,2,wave1
 journeymap,Journeymap,1.21.1-6.0.9,90,wave9d
 justdirethings,Just Dire Things,1.5.7,468,wave6c
 kubejs,KubeJS,2101.7.2-build.368,137,wave8e
 laserbridges,Laser Bridges,6.2,6,wave1
-laserio,LaserIO,1.9.11,47,wave11b
+laserio,LaserIO,1.9.11,96,wave11b
 ldlib2,LowDragLib2,2.2.44,125,wave8f
 let_it_walk,Let it Walk!,1.0.0,44,wave6d
 little_big_redstone,Little Big Redstone,1.9.13-1.21.1,249,wave8c
 livingthings,Living Things,1.21.1-2.3.2,62,wave8b
 logisticsnetworks,LogisticsNetworks,1.17.2,35,wave4h
-lollipop,Lollipop,unknown,6,wave1
+lollipop,Lollipop,unknown,25,wave1
 lootr,Lootr,1.21.1-1.11.38.127,39,wave8b
 luminax,Luminax,1.3.1,16,wave2c
 mahoutsukai,Mahou Tsukai,1.21.1-v1.36.29,180,wave5c
@@ -228,15 +228,15 @@ measurements,Measurements,3.0.3,2,wave1
 megacells,MEGA Cells,4.11.0,90,wave4h
 mekanism,Mekanism,10.7.19,840,wave12b
 mekanismcovers,Mekanism Covers,1.3-BETA+1.21,2,wave12b
-mekanismgenerators,Mekanism: Generators,10.7.19,58,wave12b
-mekanismtools,Mekanism: Tools,10.7.19,84,wave12b
+mekanismgenerators,Mekanism: Generators,10.7.19,59,wave12b
+mekanismtools,Mekanism: Tools,10.7.19,85,wave12b
 mekanisticrouters,Mekanistic Routers,1.2.0,4,wave1
 mekmm,Mekanism: MoreMachine,1.4.1,232,wave4e
 merequester,ME Requester,1.21.1-1.5.0,11,wave2b
 merrymaking,Mama's MerryMaking,1.21.1-17,384,wave7a
 mffs,Modular Force Field System,5.4.44,81,wave8d
 mifa,More Industrial Foregoing Addons,2.1.0,22,wave8e
-mininggadgets,Mining Gadgets,1.18.8,78,wave12b
+mininggadgets,Mining Gadgets,1.18.8,79,wave12b
 mob_grinding_utils,Mob Grinding Utils,1.1.10+mc1.21.1,94,wave8d
 modern_industrialization,Modern Industrialization,2.5.11,1098,existing
 moderndynamics,Modern Dynamics,0.9.6,46,existing
@@ -249,7 +249,7 @@ moreoverlays,More Overlays Updated,1.24.2,1,wave1
 morered,More Red,6.0.0.3,83,wave8c
 musicnotification,Musicnotification,unknown,2,wave1
 mysticalagradditions,Mystical Agradditions,8.0.15,62,wave12b
-mysticalagriculture,Mystical Agriculture,8.0.29,774,wave5c
+mysticalagriculture,Mystical Agriculture,8.0.29,780,wave5c
 mysticalautomation,Mystical Automation,1.0.8,22,wave5c
 nameplates,Nameplates,0.1.0-alpha.2,8,wave1
 natures_spirit,Natures Spirit,unknown,155,wave4d
@@ -268,50 +268,50 @@ oracle_index,Oracle Index,1.4.0,12,wave9b
 oritech,Oritech,1.2.13,638,existing
 oritechthings,Oritech Things,0.0.48,12,wave2b
 owo,oωo,0.12.15.6-beta.1+1.21,11,wave9e
-parcool,Parcool,unknown,43,wave12b
-patchouli,Patchouli,1.21.1-93-NEOFORGE,7,wave1
-pipez,Pipez,unknown,13,wave12b
+parcool,Parcool,unknown,93,wave12b
+patchouli,Patchouli,1.21.1-93-NEOFORGE,17,wave1
+pipez,Pipez,unknown,15,wave12b
 placebo,Placebo,9.9.4,17,wave11a
 plasmovoice,Plasmo Voice,2.2.1,44,wave9c
-pneumaticcraft,PneumaticCraft: Repressurized,8.2.23,489,wave8d
+pneumaticcraft,PneumaticCraft: Repressurized,8.2.23,531,wave8d
 pocketstorage,Pocket Storage,1.2.5,4,wave1
 polyeng,Polymorphic Energistics,0.4.1,6,wave1
 polylib,PolyLib,2100.1.0-build.183,37,wave9e
 polymorph,Polymorph,1.1.0+1.21.1,6,wave1
 ponder,Ponder,1.0.82+mc1.21.1,4,wave1
 potionsmaster,PotionsMaster,1.0.1,74,wave5c
-powah,Powah,6.2.10,211,wave8e
-productivebees,Productive Bees,1.21.1-13.14.0,1828,wave4a
+powah,Powah,6.2.10,223,wave8e
+productivebees,Productive Bees,1.21.1-13.14.0,1854,wave4a
 productivelib,Productive Lib,1.21.1-0.2.0,17,wave8b
-productivemetalworks,Productive Metalworks,1.21.1-1.15.1,107,wave4e
+productivemetalworks,Productive Metalworks,1.21.1-1.15.1,112,wave4e
 productivetrees,Productive Trees,1.21.1-1.1.1,3392,wave3a
 pylons,Pylons,5.4.2,7,wave1
-quark,Quark,4.1-490,1126,wave8b
-railcraft,Railcraft Reborn,1.2.16,1051,wave6b
-railways,Create: Steam 'n' Rails 1.21.1,0.2.1+neoforge-mc1.21.1,947,wave4d
+quark,Quark,4.1-490,1134,wave8b
+railcraft,Railcraft Reborn,1.2.16,1087,wave6b
+railways,Create: Steam 'n' Rails 1.21.1,0.2.1+neoforge-mc1.21.1,984,wave4d
 rangedpumps,Ranged Pumps,1.3.0,3,wave1
 rearm,ReArm,2.6.1,42,wave8f
 rechiseled,Rechiseled,1.2.6,682,existing
 rechiseledcreate,Rechiseled: Create,1.1.1,200,wave4g
 redstone_computer,Redstone Computer,0.1.0,1,wave1
 redstonepen,Redstone Pen,1.11.42,33,wave8c
-refinedstorage,Refined Storage,2.0.9,514,wave4h
+refinedstorage,Refined Storage,2.0.9,684,wave4h
 refinedstorage_curios_integration,Refined Storage - Curios Integration,1.0.0,1,wave1
 refinedstorage_mekanism_integration,Refined Storage - Mekanism Integration,1.2.0,16,wave2b
 refinedstorage_quartz_arsenal,Refined Storage - Quartz Arsenal,1.0.8,2,wave12b
 refinedtypes,Refined Types,1.21.1-0.3.2,97,wave2b
-refurbished_furniture,MrCrayfish's Furniture Mod: Refurbished,1.0.22,545,wave3b
+refurbished_furniture,MrCrayfish's Furniture Mod: Refurbished,1.0.22,548,wave3b
 relics,Relics,0.12.11,490,wave5d
-reliquary,Reliquary Reincarnations,2.0.81,160,wave1
+reliquary,Reliquary Reincarnations,2.0.81,163,wave1
 reliquified_artifacts,reliquified_artifacts,1.0.9,1,wave1
 renderscale,RenderScale,2.0.0-beta.1,2,wave1
 resourcefulconfig,Resourcefulconfig,3.0.11,26,wave9a
 restrictions,Restrictions,1.21-7.0.3,8,wave1
-rftoolsbase,RFToolsBase,1.21-6.0.11,24,wave1
-rftoolsbuilder,RFToolsBuilder,1.21-7.0.8,57,wave8e
-rftoolspower,RFToolsPower,1.21-7.0.6,69,wave1
+rftoolsbase,RFToolsBase,1.21-6.0.11,29,wave1
+rftoolsbuilder,RFToolsBuilder,1.21-7.0.8,62,wave8e
+rftoolspower,RFToolsPower,1.21-7.0.6,75,wave1
 rftoolsstorage,RFToolsStorage,1.21-6.0.5,30,wave4h
-rftoolsutility,RFToolsUtility,1.21-7.0.12,127,wave1
+rftoolsutility,RFToolsUtility,1.21-7.0.12,139,wave1
 rootsclassic,Roots Classic,1.21.1-1.5.10,89,wave5c
 sable_kardanwelle,Create Cardan Shafts,0.1.6,1,wave1
 sabletrees,Sable Trees,0.8.2,6,wave1
@@ -335,11 +335,11 @@ sodium,Sodium,0.8.13+mc1.21.1,4,wave1
 sodium-extra,Sodium-Extra,unknown,2,wave1
 solargeneration,SolarGeneration,7.0.3,39,wave4e
 sophisticatedbackpacks,Sophisticated Backpacks,3.26.17,93,wave4h
-sophisticatedcore,Sophisticated Core,1.5.19,11,wave1
+sophisticatedcore,Sophisticated Core,1.5.19,18,wave1
 sophisticateditemactions,Sophisticated Item Actions,0.5.18,3,wave1
 sophisticatedstorage,Sophisticated Storage,1.6.10,68,existing
 starbunclemania,Starbunclemania,1.5.9,43,wave5a
-stevescarts,StevesCarts2,1.2.18,374,wave8e
+stevescarts,StevesCarts2,1.2.18,420,wave8e
 storagedelight,Storage Delight,26.09.17-1.21-neoforge,398,wave2c
 structurize,Structurize,1.0.832-1.21.1,287,wave4g
 supermartijn642corelib,SuperMartijn642's Core Lib,1.1.26,5,wave1
@@ -353,10 +353,10 @@ theurgy,Theurgy,1.78.0,204,wave5c
 tiab,Time In A Bottle,6.5.4,1,wave12b
 titanium,Titanium,4.0.51,67,wave8e
 toastcontrol,Toast Control,9.0.1,5,wave1
-toolbelt,Tool Belt,2.2.10,7,wave1
+toolbelt,Tool Belt,2.2.10,10,wave1
 torchmaster,Torchmaster,21.1.13,5,wave1
 trashcans,Trash Cans,1.1.2,12,wave8g
-trashslot,TrashSlot,21.1.11,1,wave12b
+trashslot,TrashSlot,21.1.11,2,wave12b
 treetap,Tree Tap,1.21.1-0.4.6,11,wave2a
 trender,TRender,1.0.18,47,wave9b
 trophymanager,Jonn's Trophies,1.21.1-3.0.0,1,wave1
@@ -367,15 +367,15 @@ utilitarian,Utilitarian,1.21.1-0.19.2,28,wave8f
 utilityvest,Utility vest,1.3.1,5,wave1
 vegandelight,Vegan Delight,1.4.4,46,wave8a
 veil,Veil,4.3.2,8,wave1
-waystones,Waystones,21.1.46,87,wave5d
+waystones,Waystones,21.1.46,88,wave5d
 wirelesschargers,Wireless Chargers,1.0.9+a,9,wave12b
 wstweaks,Wither Skeleton Tweaks,10.1.1,2,wave1
-xnet,XNet,1.21-7.0.7,58,wave12b
+xnet,XNet,1.21-7.0.7,62,wave12b
 xtonesreworked,XTones Reworked,1.1.1-1.21.1,549,wave2e
 xycraft_core,XyCraft Core,0.7.53,31,wave8f
 xycraft_machines,XyCraft Machines,0.7.53,251,wave6c
 xycraft_override,XyCraft Override,0.7.53,84,wave6c
 xycraft_world,XyCraft World,0.7.53,116,wave6c
 yet_another_config_lib_v3,YetAnotherConfigLib,3.8.2+1.21.1-neoforge,3,wave1
-zerocore,Zero CORE 2,1.21.1-2.4.21,2,wave1
-zeta,Zeta,1.1-41,0,direct
+zerocore,Zero CORE 2,1.21.1-2.4.21,3,wave1
+zeta,Zeta,1.1-41,1,wave12b

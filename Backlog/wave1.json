@@ -131,7 +131,23 @@
     "part/stock_export_bus_back",
     "part/stock_export_bus_sides",
     "part/throughput_monitor_down",
-    "part/throughput_monitor_up"
+    "part/throughput_monitor_up",
+    "guis/any_button",
+    "guis/any_button_selected",
+    "guis/down_button",
+    "guis/down_button_selected",
+    "guis/east_button",
+    "guis/east_button_selected",
+    "guis/emi",
+    "guis/north_button",
+    "guis/north_button_selected",
+    "guis/south_button",
+    "guis/south_button_selected",
+    "guis/states",
+    "guis/up_button",
+    "guis/up_button_selected",
+    "guis/west_button",
+    "guis/west_button_selected"
   ],
   "ae2addonlib": [
     "block/water_flowing",
@@ -173,7 +189,8 @@
     "gui/sprites/background"
   ],
   "apothic_spawners": [
-    "advancements/bg/apoth"
+    "advancements/bg/apoth",
+    "gui/spawner_jei"
   ],
   "ars_creo": [
     "block/starbuncle_wheel"
@@ -302,7 +319,10 @@
     "item/yellow_heart_canister",
     "item/yellow_heart_melted",
     "item/yellow_heart_patch",
-    "slot/empty_heartamulet"
+    "slot/empty_heartamulet",
+    "gui/blade_of_vitality",
+    "gui/heart_amulet",
+    "gui/soul_heart_amulet"
   ],
   "bigreactors": [
     "block/energizer/powerportfe_active_assembled_input",
@@ -610,7 +630,18 @@
     "item/raw_yellorium",
     "item/ridiculite_ingot",
     "item/wrench",
-    "item/yellorium_ingot"
+    "item/yellorium_ingot",
+    "gui/jei/fluidizer",
+    "gui/jei/mapping",
+    "gui/jei/reprocessor",
+    "gui/multiblock/basic_background",
+    "gui/multiblock/basic_background_half",
+    "gui/multiblock/common_icons",
+    "gui/multiblock/fluidizer",
+    "gui/multiblock/reinforced_background",
+    "gui/multiblock/reinforced_background_half",
+    "gui/multiblock/reprocessor_controller_arrow",
+    "gui/multiblock/reprocessor_controller_arrow_filled"
   ],
   "blockui": [
     "gui/blockui_sprites/button",
@@ -642,7 +673,8 @@
   ],
   "cloth-config2": [
     "gui/vertical_footer_separator",
-    "gui/vertical_header_separator"
+    "gui/vertical_header_separator",
+    "gui/cloth_config"
   ],
   "compactmachines": [
     "block/workbench/sides",
@@ -681,7 +713,12 @@
     "item/room_core",
     "particles/blockmarker",
     "slot/empty_psd",
-    "upgrades/chunkloader"
+    "upgrades/chunkloader",
+    "gui/psd_screen_9slice",
+    "gui/sprites/personal_shrinking_device",
+    "gui/sprites/personal_shrinking_device_disabled",
+    "gui/sprites/personal_shrinking_device_highlighted",
+    "gui/sprites/upgrade_btn"
   ],
   "cookingforblockheads": [
     "block/toaster_feet",
@@ -881,7 +918,11 @@
     "item/slot_bakeware",
     "item/slot_pot",
     "item/slot_saucepan",
-    "item/slot_skillet"
+    "item/slot_skillet",
+    "gui/gui",
+    "gui/jei_cow_jar",
+    "gui/oven",
+    "gui/spice_rack"
   ],
   "copycats": [
     "block/identifiable_texture",
@@ -978,11 +1019,23 @@
     "slot/empty_hands_slot",
     "slot/empty_head_slot",
     "slot/empty_necklace_slot",
-    "slot/empty_ring_slot"
+    "slot/empty_ring_slot",
+    "gui/curios/button",
+    "gui/curios/button_highlighted",
+    "gui/curios/button_small",
+    "gui/curios/button_small_highlighted",
+    "gui/curios/cosmetic_off",
+    "gui/curios/cosmetic_off_highlighted",
+    "gui/curios/cosmetic_on",
+    "gui/curios/cosmetic_on_highlighted",
+    "gui/curios/inventory"
   ],
   "cyclopscore": [
     "block/empty",
-    "particle/blur"
+    "particle/blur",
+    "gui/buttons",
+    "gui/icons",
+    "gui/widgets"
   ],
   "disenchanting_table": [
     "block/disenchanting_table_side",
@@ -1031,7 +1084,14 @@
     "gui/container/villager_inventory"
   ],
   "emi": [
-    "gui/microfont"
+    "gui/microfont",
+    "gui/background",
+    "gui/buttons",
+    "gui/config",
+    "gui/dash",
+    "gui/grid",
+    "gui/pieces",
+    "gui/widgets"
   ],
   "emi_ores": [
     "biome/missing",
@@ -1606,7 +1666,13 @@
     "item/transfer/itemstack_addon_push_north",
     "item/transfer/itemstack_addon_push_south",
     "item/transfer/itemstack_addon_push_up",
-    "item/transfer/itemstack_addon_push_west"
+    "item/transfer/itemstack_addon_push_west",
+    "gui/book_back",
+    "gui/conveyor",
+    "gui/extras",
+    "gui/jei",
+    "gui/machines",
+    "gui/machines_extra"
   ],
   "industrialization_overdrive": [
     "block/machines/multi_processing_array/overlay_front",
@@ -1670,7 +1736,26 @@
     "misc/magic/sym",
     "particles/glow_dens",
     "particles/glow_mid",
-    "particles/glow_small"
+    "particles/glow_small",
+    "gui/container/background",
+    "gui/container/blank",
+    "gui/container/blank_right_gauge",
+    "gui/container/buffer",
+    "gui/container/button_ov",
+    "gui/container/ender_blank",
+    "gui/container/ender_widget",
+    "gui/container/energy",
+    "gui/container/energy_blank",
+    "gui/container/slot/ov_bucket_up",
+    "gui/container/slot/ov_card",
+    "gui/container/slot/ov_discharge",
+    "gui/container/slot/ov_energy",
+    "gui/container/slot/ov_filter",
+    "gui/container/slot/ov_speed_up",
+    "gui/container/slot/ov_stack_up",
+    "gui/container/slot/slot",
+    "gui/container/widget",
+    "gui/ov_energy"
   ],
   "mcjtylib": [
     "gui/colorpicker"
@@ -1730,7 +1815,17 @@
     "item/book_gray",
     "item/book_green",
     "item/book_purple",
-    "item/book_red"
+    "item/book_red",
+    "gui/book_blue",
+    "gui/book_brown",
+    "gui/book_cyan",
+    "gui/book_gray",
+    "gui/book_green",
+    "gui/book_purple",
+    "gui/book_red",
+    "gui/crafting",
+    "gui/inventory_button",
+    "gui/page_filler"
   ],
   "pocketstorage": [
     "gui/buttons",
@@ -1940,7 +2035,10 @@
     "particle/cauldron_bubble_2",
     "particle/cauldron_bubble_3",
     "particle/ice",
-    "particle/lava"
+    "particle/lava",
+    "gui/book",
+    "gui/jei/backgrounds",
+    "gui/mob_charm_belt"
   ],
   "reliquified_artifacts": [
     "item/mimi_dust"
@@ -1983,7 +2081,12 @@
     "item/tablet_empty",
     "item/tablet_filled",
     "manual/book_techguide",
-    "manual/image_craftingcard"
+    "manual/image_craftingcard",
+    "gui/craftingcard",
+    "gui/filtermodule",
+    "gui/guielements",
+    "gui/infuser",
+    "gui/tablet"
   ],
   "rftoolspower": [
     "manual/endergenic",
@@ -2054,7 +2157,13 @@
     "item/power_core2",
     "item/power_core3",
     "item/powercellcarditem",
-    "item/powercellcarditem_linked"
+    "item/powercellcarditem_linked",
+    "gui/blazing_agitator",
+    "gui/blazing_generator",
+    "gui/blazing_infuser",
+    "gui/coalgenerator",
+    "gui/dimensionalcell",
+    "gui/pearlinjector"
   ],
   "rftoolsutility": [
     "block/effects/blueglow",
@@ -2183,7 +2292,19 @@
     "item/tablet_redstone",
     "item/tablet_screen",
     "item/teleportprobeitem",
-    "manual/env_controller_gui"
+    "manual/env_controller_gui",
+    "gui/analog",
+    "gui/crafter",
+    "gui/environmentalcontroller",
+    "gui/invchecker",
+    "gui/matterbeamer",
+    "gui/redstone_information",
+    "gui/screen",
+    "gui/screencontroller",
+    "gui/sensor",
+    "gui/spawner",
+    "gui/tank",
+    "gui/threelogic"
   ],
   "sable_kardanwelle": [
     "block/cardan_connector"
@@ -2247,7 +2368,14 @@
     "item/empty_tank_input_slot",
     "item/empty_tank_output_slot",
     "item/empty_upgrade_slot",
-    "item/inaccessible_slot"
+    "item/inaccessible_slot",
+    "gui/gui_controls",
+    "gui/icons",
+    "gui/slots_background",
+    "gui/storage_background_12",
+    "gui/storage_background_12_wider",
+    "gui/storage_background_9",
+    "gui/storage_background_9_wider"
   ],
   "sophisticateditemactions": [
     "gui/controls",
@@ -2289,7 +2417,10 @@
     "item/belt",
     "item/belt_buckle",
     "item/dyed_belt",
-    "item/pouch"
+    "item/pouch",
+    "gui/belt",
+    "gui/belt_slot",
+    "gui/empty_belt_slot_background"
   ],
   "torchmaster": [
     "block/feral_flare_lantern",
@@ -2336,6 +2467,7 @@
   ],
   "zerocore": [
     "empty",
-    "item/debugtool"
+    "item/debugtool",
+    "gui/base_icons"
   ]
 }

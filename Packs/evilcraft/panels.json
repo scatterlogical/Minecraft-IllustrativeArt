@@ -1,0 +1,213 @@
+{
+  "gui/blood_chest_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 0, 0, 196, 166],
+      ["bar:red", 189, 36, 3, 13],
+      ["bar:red", 189, 105, 3, 22],
+      ["spark:red", 23, 111, 4, 7],
+      ["strip:red", 196, 0, 9, 58],
+      ["slots", 99, 26, 90, 36],
+      ["slots", 27, 35, 18, 18],
+      ["slots", 27, 83, 162, 54],
+      ["slots", 5, 85, 18, 72],
+      ["slots", 27, 141, 162, 18]
+    ]
+  },
+  "gui/blood_infuser_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 0, 0, 176, 166],
+      ["well:red", 4, 4, 168, 114],
+      ["bar:red", 169, 105, 3, 22],
+      ["bar:red", 4, 119, 3, 11],
+      ["strip:red", 176, 0, 9, 58],
+      ["panel:red", 192, 0, 24, 17],
+      ["bar:red", 196, 9, 11, 4],
+      ["slots", 7, 35, 18, 18],
+      ["slots", 78, 35, 18, 18],
+      ["slots", 132, 35, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/colossal_blood_chest_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 0, 0, 236, 189],
+      ["strip:red", 236, 0, 9, 58],
+      ["strip:gold", 236, 58, 2, 58],
+      ["slots", 58, 12, 162, 90],
+      ["slots", 5, 45, 18, 18],
+      ["slots", 27, 106, 162, 54],
+      ["slots", 191, 108, 18, 72],
+      ["slots", 27, 164, 162, 18]
+    ]
+  },
+  "gui/exalted_crafter_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 74, 176, 151],
+      ["panel:paper", 20, 0, 133, 74],
+      ["well", 119, 30, 26, 26],
+      ["slots", 29, 16, 54, 54],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 142, 162, 54],
+      ["slots", 7, 200, 162, 18]
+    ]
+  },
+  "gui/gui_upgrades": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 0, 1, 28, 80],
+      ["panel:red", 28, 0, 18, 18],
+      ["slots", 28, 0, 18, 18],
+      ["slots", 5, 5, 18, 72]
+    ]
+  },
+  "gui/origins_of_darkness_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 142, 180],
+      ["revert", 0, 181, 18, 8],
+      ["reset", 18, 181, 18, 8],
+      ["revert:light", 0, 193, 18, 8],
+      ["reset:light", 18, 193, 18, 8],
+      ["arrow", 25, 204, 22, 10],
+      ["arrow", 0, 212, 22, 10],
+      ["down", 0, 223, 22, 18],
+      ["strip", 52, 191, 91, 12],
+      ["strip:gold", 52, 182, 91, 4]
+    ]
+  },
+  "gui/overlay": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["meter:red", 0, 0, 11, 51],
+      ["border:red", 12, 0, 23, 23]
+    ]
+  },
+  "gui/potions": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["heart", 0, 198, 18, 18],
+      ["spark:teal", 25, 205, 5, 5],
+      ["spark:teal", 43, 205, 5, 5],
+      ["spark:teal", 61, 205, 5, 5],
+      ["spark:teal", 79, 205, 5, 5],
+      ["spark:teal", 97, 205, 5, 5],
+      ["spark:teal", 115, 205, 5, 5],
+      ["spark:teal", 133, 205, 5, 5],
+      ["spark:teal", 7, 223, 5, 5],
+      ["spark:teal", 25, 223, 5, 5],
+      ["spark:teal", 43, 223, 5, 5],
+      ["spark:teal", 61, 223, 5, 5],
+      ["spark:teal", 79, 223, 5, 5],
+      ["spark:teal", 97, 223, 5, 5],
+      ["spark:teal", 115, 223, 5, 5],
+      ["spark:teal", 133, 223, 5, 5],
+      ["spark:teal", 7, 241, 5, 5],
+      ["spark:teal", 25, 241, 5, 5],
+      ["spark:teal", 43, 241, 5, 5],
+      ["spark:teal", 61, 241, 5, 5],
+      ["spark:teal", 79, 241, 5, 5],
+      ["spark:teal", 97, 241, 5, 5],
+      ["spark:teal", 115, 241, 5, 5],
+      ["spark:teal", 133, 241, 5, 5]
+    ]
+  },
+  "gui/primed_pendant_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 74, 176, 91],
+      ["panel:paper", 20, 0, 133, 74],
+      ["well", 75, 30, 26, 26],
+      ["slots", 7, 82, 162, 54],
+      ["slots", 7, 140, 162, 18]
+    ]
+  },
+  "gui/sanguinary_environmental_accumulator_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 0, 0, 176, 166],
+      ["well:red", 4, 4, 168, 114],
+      ["bar:red", 169, 105, 3, 22],
+      ["bar:red", 4, 119, 3, 11],
+      ["panel:red", 192, 0, 24, 34],
+      ["well:red", 196, 4, 16, 26],
+      ["slots", 53, 35, 18, 18],
+      ["slots", 107, 35, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/spirit_furnace_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 0, 0, 176, 166],
+      ["well:red", 4, 4, 168, 114],
+      ["bar:red", 169, 36, 3, 13],
+      ["bar:red", 169, 105, 3, 22],
+      ["bar:red", 4, 119, 3, 11],
+      ["panel:red", 192, 0, 24, 34],
+      ["well:red", 196, 4, 16, 26],
+      ["strip:red", 176, 0, 9, 58],
+      ["slots", 133, 27, 36, 36],
+      ["slots", 7, 35, 18, 18],
+      ["slots", 78, 35, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/spirit_reanimator_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:red", 0, 0, 176, 166],
+      ["well:red", 4, 4, 168, 114],
+      ["bar:red", 169, 105, 3, 22],
+      ["bar:red", 4, 119, 3, 11],
+      ["strip:red", 176, 0, 9, 58],
+      ["strip:red", 192, 0, 10, 48],
+      ["slots", 96, 21, 18, 18],
+      ["slots", 134, 21, 18, 18],
+      ["slots", 7, 35, 18, 18],
+      ["slots", 115, 51, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/weathers": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["sun", 1, 1, 14, 14],
+      ["rain", 17, 1, 15, 14],
+      ["energy", 36, 1, 6, 14]
+    ]
+  }
+}

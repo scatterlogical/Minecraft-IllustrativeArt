@@ -1,0 +1,235 @@
+{
+  "gui/container/cable": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 153, 29],
+      ["!arrows", 153, 0, 18, 19],
+      ["!up", 171, 0, 18, 19],
+      ["!down", 189, 0, 18, 19],
+      ["!cross", 207, 0, 18, 19]
+    ]
+  },
+  "gui/container/discharger": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 49],
+      ["well", 4, 4, 168, 41],
+      ["panel:paper", 1, 50, 24, 24],
+      ["panel:paper", 26, 50, 24, 24],
+      ["panel:paper", 51, 50, 24, 24],
+      ["panel:paper", 76, 50, 24, 24],
+      ["panel:paper", 101, 50, 24, 24],
+      ["panel:paper", 126, 50, 24, 24],
+      ["panel:paper", 151, 50, 24, 24],
+      ["panel:paper", 0, 75, 176, 128],
+      ["bar", 7, 137, 162, 4],
+      ["well:red", 7, 159, 162, 37],
+      ["slots", 4, 53, 18, 18],
+      ["slots", 29, 53, 18, 18],
+      ["slots", 54, 53, 18, 18],
+      ["slots", 79, 53, 18, 18],
+      ["slots", 104, 53, 18, 18],
+      ["slots", 129, 53, 18, 18],
+      ["slots", 154, 53, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/ender_cell": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:blue", 0, 0, 24, 24],
+      ["panel:blue", 25, 0, 151, 49],
+      ["well:blue", 29, 4, 143, 41],
+      ["strip:blue", 176, 0, 24, 12],
+      ["panel:blue", 0, 25, 24, 24],
+      ["panel:blue", 0, 50, 176, 22],
+      ["well:blue", 4, 54, 168, 14],
+      ["panel:paper", 0, 73, 176, 91],
+      ["panel:teal", 0, 164, 139, 37],
+      ["slots", 7, 81, 162, 54],
+      ["slots", 7, 139, 162, 18]
+    ]
+  },
+  "gui/container/energy_cell": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 24, 24],
+      ["panel:paper", 25, 0, 151, 49],
+      ["well", 29, 4, 143, 41],
+      ["panel:paper", 0, 25, 24, 24],
+      ["panel:paper", 0, 50, 176, 91],
+      ["panel:red", 0, 141, 139, 37],
+      ["slots", 3, 3, 18, 18],
+      ["slots", 3, 28, 18, 18],
+      ["slots", 7, 58, 162, 54],
+      ["slots", 7, 116, 162, 18]
+    ]
+  },
+  "gui/container/furnator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 24, 49],
+      ["well", 4, 38, 16, 7],
+      ["panel:paper", 25, 0, 151, 74],
+      ["meter", 134, 14, 11, 41],
+      ["meter", 56, 15, 11, 40],
+      ["border", 84, 15, 22, 22],
+      ["well", 107, 15, 10, 22],
+      ["meter", 42, 19, 10, 31],
+      ["meter", 149, 19, 10, 31],
+      ["spark", 93, 42, 13, 20],
+      ["strip:red", 176, 0, 14, 39],
+      ["spark:red", 180, 26, 6, 9],
+      ["strip:dark", 190, 0, 4, 16],
+      ["strip:red", 176, 41, 9, 4],
+      ["panel:paper", 0, 50, 24, 24],
+      ["panel:paper", 0, 75, 176, 91],
+      ["slots", 3, 2, 18, 36],
+      ["slots", 86, 17, 18, 18],
+      ["slots", 3, 53, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/magmator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 24, 49],
+      ["well", 4, 38, 16, 7],
+      ["panel:paper", 25, 0, 126, 74],
+      ["spark", 82, 28, 13, 20],
+      ["panel:red", 152, 0, 38, 45],
+      ["border", 156, 4, 30, 37],
+      ["panel:paper", 152, 45, 24, 30],
+      ["spark", 156, 49, 16, 22],
+      ["panel:paper", 0, 50, 24, 24],
+      ["panel:paper", 0, 75, 176, 91],
+      ["slots", 3, 2, 18, 36],
+      ["slots", 155, 2, 18, 54],
+      ["slots", 3, 53, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/player_transmitter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 25, 0, 157, 49],
+      ["well", 29, 4, 149, 41],
+      ["panel:paper", 0, 25, 24, 24],
+      ["strip:steel", 5, 16, 14, 2],
+      ["strip:steel", 5, 19, 14, 2],
+      ["strip:red", 9, 5, 6, 6],
+      ["strip:paper", 10, 11, 4, 5],
+      ["strip:steel", 5, 22, 14, 2],
+      ["panel:paper", 0, 50, 176, 91],
+      ["panel:red", 0, 141, 139, 37],
+      ["slots", 3, 28, 18, 18],
+      ["slots", 7, 58, 162, 54],
+      ["slots", 7, 116, 162, 18]
+    ]
+  },
+  "gui/container/reactor": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 24, 49],
+      ["well", 4, 38, 16, 7],
+      ["panel:paper", 25, 0, 126, 74],
+      ["well", 29, 4, 97, 66],
+      ["well", 139, 51, 7, 18],
+      ["panel:paper", 0, 50, 24, 24],
+      ["panel:paper", 0, 75, 176, 91],
+      ["slots", 3, 2, 18, 36],
+      ["slots", 155, 2, 18, 54],
+      ["slots", 30, 5, 18, 18],
+      ["slots", 30, 51, 18, 18],
+      ["slots", 119, 51, 18, 18],
+      ["slots", 3, 53, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["meter:red", 176, 0, 15, 66],
+      ["panel", 152, 0, 24, 75],
+      ["slots", 155, 2, 18, 54],
+      ["gear:off", 60, 11, 51, 51],
+      ["meter", 101, 11, 9, 51]
+    ]
+  },
+  "gui/container/thermo": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 24, 49],
+      ["well", 4, 38, 16, 7],
+      ["panel:paper", 25, 0, 126, 74],
+      ["panel:red", 152, 0, 38, 39],
+      ["meter:red", 173, 4, 13, 31],
+      ["panel:paper", 152, 39, 24, 36],
+      ["well", 156, 43, 16, 28],
+      ["panel:paper", 0, 50, 24, 24],
+      ["panel:paper", 0, 75, 176, 91],
+      ["slots", 3, 2, 18, 36],
+      ["slots", 155, 2, 18, 54],
+      ["slots", 3, 53, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/container/wide_energy": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 49],
+      ["well", 4, 4, 168, 41],
+      ["panel:paper", 0, 50, 176, 128],
+      ["bar", 7, 112, 162, 4],
+      ["well:red", 7, 134, 162, 37],
+      ["slots", 7, 58, 162, 54],
+      ["slots", 7, 116, 162, 18]
+    ]
+  },
+  "gui/jei/energizing": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 2, 2, 120, 20],
+      ["panel:paper", 135, 2, 20, 20],
+      ["stud:paper", 123, 7, 11, 10],
+      ["slots", 3, 3, 18, 18],
+      ["slots", 23, 3, 18, 18],
+      ["slots", 43, 3, 18, 18],
+      ["slots", 63, 3, 18, 18],
+      ["slots", 83, 3, 18, 18],
+      ["slots", 103, 3, 18, 18],
+      ["slots", 136, 3, 18, 18]
+    ]
+  },
+  "gui/jei/misc": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 24, 24],
+      ["slots", 3, 3, 18, 18]
+    ]
+  }
+}

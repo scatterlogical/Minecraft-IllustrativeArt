@@ -1,0 +1,590 @@
+{
+  "gui/booklet/booklet": {
+    "w": 512,
+    "h": 256,
+    "scale": 1,
+    "parts": [
+      ["book:blue", 0, 0, 272, 180],
+      ["well:paper", 144, 183, 94, 10],
+      ["find", 140, 183, 13, 14],
+      ["border", 406, 150, 104, 104],
+      ["revert", 272, 0, 18, 10],
+      ["revert:gold", 290, 0, 18, 10],
+      ["left", 308, 0, 18, 10],
+      ["left:gold", 326, 0, 18, 10],
+      ["reset", 272, 10, 18, 10],
+      ["reset:gold", 290, 10, 18, 10],
+      ["cross", 308, 20, 11, 12],
+      ["cross:gold", 319, 20, 11, 12],
+      ["eye", 308, 32, 11, 8],
+      ["eye:gold", 319, 32, 11, 8],
+      ["down", 272, 20, 5, 14],
+      ["down:gold", 277, 20, 5, 14],
+      ["clock", 330, 20, 11, 22],
+      ["clock:gold", 341, 20, 11, 22],
+      ["edit", 308, 10, 11, 10],
+      ["edit:gold", 319, 10, 11, 10],
+      ["up", 330, 10, 11, 10],
+      ["up:gold", 341, 10, 11, 10],
+      ["padlock", 256, 183, 7, 11],
+      ["stud:red", 140, 197, 8, 8],
+      ["stud:gold", 148, 197, 8, 8],
+      ["stud:green", 156, 197, 8, 8],
+      ["strip:blue", 0, 180, 140, 24],
+      ["strip:blue", 272, 160, 13, 10],
+      ["strip:blue", 285, 160, 13, 10],
+      ["!plus", 272, 170, 13, 10],
+      ["!plus", 285, 170, 13, 10]
+    ]
+  },
+  "gui/booklet/gui_booklet": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["book:paper", 0, 0, 281, 180]
+    ]
+  },
+  "gui/booklet/gui_booklet_gadgets": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["book", 0, 0, 20, 20],
+      ["book:blue", 0, 20, 20, 20],
+      ["slots", 20, 0, 54, 54],
+      ["arrow", 80, 19, 22, 14],
+      ["well", 110, 14, 26, 26],
+      ["slots", 153, 0, 18, 18],
+      ["down", 153, 24, 18, 20],
+      ["strip:blue", 188, 0, 68, 14],
+      ["painting", 188, 14, 16, 16],
+      ["search", 188, 30, 16, 16],
+      ["food", 204, 14, 16, 16],
+      ["pie", 204, 31, 16, 16],
+      ["right", 224, 14, 16, 16],
+      ["right", 224, 40, 16, 16],
+      ["right", 240, 14, 16, 24],
+      ["right", 240, 40, 16, 23],
+      ["slots", 0, 74, 18, 18],
+      ["arrow", 19, 74, 16, 18],
+      ["slots", 36, 74, 18, 18],
+      ["spark", 56, 74, 24, 18],
+      ["down", 37, 93, 16, 17],
+      ["well", 31, 111, 26, 26],
+      ["slots", 81, 74, 36, 72],
+      ["slots", 117, 99, 18, 18],
+      ["slots", 136, 48, 36, 18],
+      ["slots", 141, 74, 18, 18],
+      ["well", 138, 95, 26, 26],
+      ["slots", 141, 124, 18, 18],
+      ["slots", 167, 99, 18, 18],
+      ["arrow", 188, 99, 16, 18],
+      ["well", 207, 95, 26, 26],
+      ["slots", 0, 150, 18, 18],
+      ["arrow", 24, 150, 23, 18],
+      ["well", 54, 146, 26, 26],
+      ["slots", 80, 158, 18, 18],
+      ["well", 122, 154, 26, 26],
+      ["bent", 109, 180, 31, 14],
+      ["strip:blue", 0, 220, 52, 16],
+      ["revert", 0, 54, 18, 10],
+      ["reset", 18, 54, 18, 10],
+      ["left", 36, 54, 18, 10],
+      ["revert:orange", 0, 64, 18, 10],
+      ["reset:orange", 18, 64, 18, 10],
+      ["left:orange", 36, 64, 18, 10],
+      ["orb", 0, 172, 16, 16],
+      ["world", 0, 188, 16, 16],
+      ["flag", 0, 204, 16, 16]
+    ]
+  },
+  "gui/gui_bag": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 90],
+      ["slots", 9, 9, 126, 72],
+      ["slots", 154, 9, 18, 72]
+    ]
+  },
+  "gui/gui_bio_reactor": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel", 37, 0, 102, 93],
+      ["strip", 0, 89, 176, 4],
+      ["slots", 49, 12, 36, 72],
+      ["fire:off", 87, 52, 14, 14],
+      ["fire", 176, 83, 14, 14]
+    ]
+  },
+  "gui/gui_breaker": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 27, 0, 122, 93],
+      ["strip:paper", 0, 89, 27, 4],
+      ["strip:paper", 149, 89, 27, 4],
+      ["slots", 61, 20, 54, 54]
+    ]
+  },
+  "gui/gui_canola_press": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 37, 0, 102, 93],
+      ["well", 66, 75, 50, 8],
+      ["strip:paper", 0, 89, 37, 4],
+      ["strip:paper", 139, 89, 37, 4],
+      ["strip:paper", 176, 0, 12, 29],
+      ["spark", 180, 4, 4, 16],
+      ["slots", 80, 9, 18, 18]
+    ]
+  },
+  "gui/gui_coal_generator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel", 37, 0, 102, 93],
+      ["strip", 0, 89, 176, 4],
+      ["slots", 86, 42, 18, 18],
+      ["fire:off", 87, 27, 14, 14],
+      ["fire", 176, 83, 14, 14]
+    ]
+  },
+  "gui/gui_coffee_machine": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 11, 0, 154, 93],
+      ["meter:orange", 40, 25, 10, 32],
+      ["spark", 84, 60, 9, 11],
+      ["strip:paper", 0, 90, 11, 3],
+      ["strip:paper", 165, 91, 11, 2],
+      ["panel:paper", 192, 30, 22, 28],
+      ["spark", 196, 34, 14, 20],
+      ["strip:orange", 192, 0, 8, 30],
+      ["strip:paper", 214, 46, 2, 12],
+      ["slots", 36, 5, 18, 18],
+      ["slots", 124, 5, 36, 72],
+      ["slots", 79, 41, 18, 18],
+      ["slots", 79, 72, 18, 18]
+    ]
+  },
+  "gui/gui_directional_breaker": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 27, 0, 122, 93],
+      ["strip:paper", 0, 89, 27, 4],
+      ["strip:paper", 149, 89, 27, 4],
+      ["slots", 73, 20, 54, 54]
+    ]
+  },
+  "gui/gui_drill": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 25, 0, 126, 54],
+      ["strip:paper", 0, 50, 25, 4],
+      ["strip:paper", 151, 50, 25, 4],
+      ["slots", 43, 18, 90, 18]
+    ]
+  },
+  "gui/gui_energizer": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel", 50, 0, 93, 93],
+      ["strip", 0, 89, 176, 4],
+      ["slots", 101, 18, 18, 72],
+      ["slots", 75, 41, 18, 18],
+      ["slots", 75, 72, 18, 18],
+      ["slots", 119, 72, 18, 18],
+      ["up", 79, 61, 9, 9]
+    ]
+  },
+  "gui/gui_farmer": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 27, 0, 122, 93],
+      ["strip:paper", 0, 89, 27, 4],
+      ["strip:paper", 149, 89, 27, 4],
+      ["slots", 66, 20, 36, 54],
+      ["slots", 104, 20, 36, 54]
+    ]
+  },
+  "gui/gui_feeder": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel", 52, 0, 72, 70],
+      ["strip", 0, 66, 176, 4],
+      ["slots", 79, 44, 18, 18],
+      ["heart", 75, 11, 9, 9],
+      ["heart", 83, 7, 9, 9],
+      ["heart", 91, 3, 9, 9],
+      ["meter:red", 181, 19, 6, 19],
+      ["well", 69, 30, 10, 10],
+      ["well", 85, 23, 6, 19],
+      ["creature", 191, 16, 9, 16]
+    ]
+  },
+  "gui/gui_fermenting_barrel": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 37, 0, 102, 93],
+      ["spark", 78, 21, 17, 8],
+      ["spark", 81, 68, 17, 8],
+      ["strip:paper", 0, 89, 37, 4],
+      ["strip:paper", 139, 89, 37, 4],
+      ["strip:paper", 176, 0, 12, 29],
+      ["spark", 180, 4, 4, 16]
+    ]
+  },
+  "gui/gui_filter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 25, 0, 126, 90],
+      ["strip:paper", 0, 86, 25, 4],
+      ["strip:paper", 151, 86, 25, 4],
+      ["slots", 34, 9, 108, 72]
+    ]
+  },
+  "gui/gui_firework_box": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["panel:paper", 0, 0, 303, 131]
+    ]
+  },
+  "gui/gui_fluid_collector": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel", 58, 0, 59, 93],
+      ["strip", 0, 89, 176, 4]
+    ]
+  },
+  "gui/gui_furnace_double": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 23, 0, 126, 93],
+      ["well", 46, 64, 26, 25],
+      ["well", 104, 64, 26, 25],
+      ["panel:paper", 176, 0, 24, 44],
+      ["slots", 50, 20, 18, 18],
+      ["slots", 108, 20, 18, 18],
+      ["progress:down", 51, 40, 16, 22],
+      ["progress:down", 109, 40, 16, 22],
+      ["progress:downGreen", 176, 0, 16, 22],
+      ["progress:downGreen", 184, 22, 16, 22]
+    ]
+  },
+  "gui/gui_giant_chest": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 242, 172],
+      ["slots", 4, 4, 234, 162]
+    ]
+  },
+  "gui/gui_grinder": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 37, 0, 102, 93],
+      ["well", 62, 64, 52, 25],
+      ["panel:paper", 176, 0, 24, 23],
+      ["well:green", 188, 4, 8, 8],
+      ["slots", 79, 20, 18, 18],
+      ["progress:down", 80, 40, 16, 22],
+      ["progress:downGreen", 176, 0, 16, 22],
+      ["progress:downGreen", 184, 0, 16, 22],
+      ["dust:green", 185, 0, 15, 12]
+    ]
+  },
+  "gui/gui_grinder_double": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 9, 0, 140, 93],
+      ["well", 33, 64, 52, 25],
+      ["well", 91, 64, 52, 25],
+      ["panel:paper", 176, 0, 24, 44],
+      ["well:green", 188, 4, 8, 8],
+      ["slots", 50, 20, 18, 18],
+      ["slots", 108, 20, 18, 18],
+      ["progress:down", 51, 40, 16, 22],
+      ["progress:down", 109, 40, 16, 22],
+      ["progress:downGreen", 176, 0, 16, 22],
+      ["progress:downGreen", 184, 22, 16, 22],
+      ["dust:green", 185, 0, 15, 12]
+    ]
+  },
+  "gui/gui_inputter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 97],
+      ["well:orange", 22, 43, 47, 16],
+      ["well:orange", 107, 43, 47, 16],
+      ["well:orange", 4, 65, 38, 12],
+      ["well:orange", 48, 65, 38, 12],
+      ["well:orange", 89, 65, 38, 12],
+      ["well:orange", 133, 65, 38, 12],
+      ["spark", 43, 67, 4, 8],
+      ["spark", 128, 67, 4, 8],
+      ["well", 4, 78, 38, 12],
+      ["well", 48, 78, 38, 12],
+      ["well", 89, 78, 38, 12],
+      ["well", 133, 78, 38, 12],
+      ["panel:dark", 176, 0, 40, 24],
+      ["screen", 180, 4, 11, 11],
+      ["well:teal", 192, 4, 8, 16],
+      ["screen", 201, 4, 11, 7],
+      ["well", 201, 13, 11, 7],
+      ["bar", 180, 17, 11, 3],
+      ["panel:blue", 176, 24, 16, 24],
+      ["well:blue", 180, 33, 8, 11],
+      ["strip:blue", 200, 24, 16, 12],
+      ["bar:blue", 204, 28, 8, 4],
+      ["slots", 79, 20, 18, 18]
+    ]
+  },
+  "gui/gui_inputter_advanced": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 145],
+      ["well:orange", 22, 91, 47, 16],
+      ["well:orange", 107, 91, 47, 16],
+      ["well:orange", 4, 113, 38, 12],
+      ["well:orange", 48, 113, 38, 12],
+      ["well:orange", 89, 113, 38, 12],
+      ["well:orange", 133, 113, 38, 12],
+      ["spark", 43, 115, 4, 8],
+      ["spark", 128, 115, 4, 8],
+      ["well", 4, 126, 38, 12],
+      ["well", 48, 126, 38, 12],
+      ["well", 89, 126, 38, 12],
+      ["well", 133, 126, 38, 12],
+      ["slots", 19, 5, 54, 72],
+      ["slots", 103, 5, 54, 72],
+      ["slots", 79, 32, 18, 18]
+    ]
+  },
+  "gui/gui_inventory": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 176, 86],
+      ["slots", 7, 3, 162, 54],
+      ["slots", 7, 61, 162, 18],
+      ["meter", 0, 171, 18, 85],
+      ["strip:off", 18, 171, 18, 85],
+      ["strip", 36, 171, 16, 85],
+      ["well", 52, 163, 26, 93]
+    ]
+  },
+  "gui/gui_item_display": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 195, 194],
+      ["well", 80, 4, 90, 12],
+      ["meter", 174, 17, 14, 90],
+      ["strip:paper", 195, 0, 24, 15],
+      ["spark", 199, 4, 9, 7],
+      ["slots", 8, 17, 162, 90],
+      ["slots", 8, 111, 162, 54],
+      ["slots", 8, 169, 162, 18]
+    ]
+  },
+  "gui/gui_laser_relay_item_whitelist": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 93],
+      ["slots", 19, 5, 54, 72],
+      ["slots", 103, 5, 54, 72]
+    ]
+  },
+  "gui/gui_nei_atomic_reconstructor": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 96, 60],
+      ["well", 62, 14, 26, 27],
+      ["slots", 4, 18, 18, 18]
+    ]
+  },
+  "gui/gui_nei_coffee_machine": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 126, 88],
+      ["spark", 49, 57, 9, 11],
+      ["panel:paper", 126, 0, 20, 28],
+      ["spark", 130, 4, 12, 20],
+      ["strip:paper", 146, 16, 4, 12],
+      ["slots", 89, 2, 36, 72],
+      ["slots", 1, 38, 18, 18],
+      ["slots", 44, 38, 18, 18],
+      ["slots", 44, 69, 18, 18]
+    ]
+  },
+  "gui/gui_nei_empowerer": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 135, 80],
+      ["well", 27, 27, 26, 26],
+      ["well", 108, 27, 23, 26],
+      ["slots", 31, 1, 18, 18],
+      ["slots", 1, 31, 18, 18],
+      ["slots", 61, 31, 18, 18],
+      ["slots", 31, 61, 18, 18]
+    ]
+  },
+  "gui/gui_nei_simple": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 96, 60],
+      ["well", 62, 14, 26, 26],
+      ["slots", 4, 18, 18, 18]
+    ]
+  },
+  "gui/gui_oil_generator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel", 37, 0, 102, 93],
+      ["strip", 0, 89, 176, 4],
+      ["fire:off", 72, 43, 14, 14],
+      ["fire", 176, 83, 14, 14]
+    ]
+  },
+  "gui/gui_ore_magnet": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 37, 0, 102, 93],
+      ["strip:paper", 0, 89, 37, 4],
+      ["strip:paper", 139, 89, 37, 4],
+      ["slots", 70, 42, 18, 18],
+      ["slots", 97, 42, 18, 18],
+      ["slots", 97, 73, 18, 18]
+    ]
+  },
+  "gui/gui_ranged_collector": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 86],
+      ["slots", 19, 5, 54, 72],
+      ["slots", 95, 23, 54, 36]
+    ]
+  },
+  "gui/gui_repairer": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 23, 0, 126, 93],
+      ["well", 104, 48, 26, 26],
+      ["strip:paper", 0, 89, 23, 4],
+      ["strip:paper", 149, 89, 27, 4],
+      ["panel:paper", 176, 28, 22, 16],
+      ["spark:green", 180, 32, 14, 8],
+      ["slots", 46, 52, 18, 18]
+    ]
+  },
+  "gui/gui_smiley_cloud": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 124, 20]
+    ]
+  },
+  "gui/gui_void_bag": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 90, 0, 86, 43],
+      ["panel:paper", 4, 9, 34, 34],
+      ["strip:paper", 38, 39, 52, 4],
+      ["panel:paper", 92, 47, 84, 43],
+      ["panel:paper", 4, 56, 34, 34],
+      ["strip:paper", 38, 86, 54, 4],
+      ["slots", 97, 16, 72, 18],
+      ["slots", 12, 17, 18, 18],
+      ["slots", 100, 63, 72, 18],
+      ["slots", 12, 64, 18, 18]
+    ]
+  },
+  "gui/gui_xp_solidifier": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel", 54, 0, 68, 93],
+      ["strip", 0, 89, 176, 4],
+      ["slots", 64, 7, 18, 18],
+      ["slots", 94, 7, 18, 18],
+      ["down", 68, 25, 8, 8],
+      ["up", 98, 25, 8, 8]
+    ]
+  },
+  "gui/old_gui_void_bag": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel", 55, 56, 34, 34],
+      ["panel", 133, 0, 43, 90],
+      ["slots", 63, 64, 18, 18],
+      ["slots", 154, 9, 18, 72],
+      ["strip", 0, 86, 176, 4]
+    ]
+  }
+}

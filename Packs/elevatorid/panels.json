@@ -1,0 +1,10 @@
+{
+  "gui/elevator_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 200, 100]
+    ]
+  }
+}

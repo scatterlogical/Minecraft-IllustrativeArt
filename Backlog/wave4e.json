@@ -1201,7 +1201,12 @@
     "item/nugget_cast",
     "item/plate_cast",
     "item/rod_cast",
-    "item/shiny_meat_ingot"
+    "item/shiny_meat_ingot",
+    "gui/container/foundry_controller",
+    "gui/jei/block_casting",
+    "gui/jei/fluid_alloying",
+    "gui/jei/item_casting",
+    "gui/jei/item_melting"
   ],
   "solargeneration": [
     "block/advanced",

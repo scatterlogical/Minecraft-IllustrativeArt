@@ -1555,6 +1555,9 @@
     "tv_channels/rip_blizzard",
     "tv_channels/silly_face",
     "tv_channels/villager_news",
-    "tv_channels/white_noise"
+    "tv_channels/white_noise",
+    "gui/container/freezer",
+    "gui/container/post_box",
+    "gui/icons"
   ]
 }

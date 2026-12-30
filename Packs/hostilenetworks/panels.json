@@ -1,0 +1,68 @@
+{
+  "gui/deep_learner": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 256, 140],
+      ["slots", 214, 98, 36, 36],
+      ["heart", 0, 140, 9, 9],
+      ["robe", 0, 149, 9, 9],
+      ["orb:lime", 0, 158, 9, 9],
+      ["panel:navy", 9, 140, 75, 101],
+      ["circuit:teal", 14, 145, 65, 91],
+      ["pick", 96, 140, 8, 8],
+      ["textTNT:red", 96, 148, 8, 8],
+      ["music", 96, 156, 8, 8]
+    ]
+  },
+  "gui/deep_learner_hud": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["strip:dark", 0, 0, 89, 12],
+      ["strip:cyan", 0, 12, 87, 11],
+      ["panel:dark", 0, 23, 113, 101]
+    ]
+  },
+  "gui/default_gui": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 90],
+      ["slots", 7, 7, 162, 54],
+      ["slots", 7, 65, 162, 18]
+    ]
+  },
+  "gui/loot_fabricator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 176, 83],
+      ["well:off", 13, 5, 62, 62],
+      ["slots", 99, 5, 72, 72],
+      ["meter:orange", 0, 83, 7, 53],
+      ["meter:blue", 7, 83, 6, 35],
+      ["slots", 13, 83, 36, 18]
+    ]
+  },
+  "gui/sim_chamber": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:dark", 0, 0, 216, 141],
+      ["well:dark", 5, 5, 154, 40],
+      ["meter:cyan", 5, 48, 8, 87],
+      ["meter:red", 203, 48, 8, 87],
+      ["slots", 0, 141, 18, 18],
+      ["meter", 18, 141, 7, 87],
+      ["info", 167, 6, 17, 18],
+      ["alert", 185, 6, 17, 18],
+      ["east", 178, 26, 17, 17]
+    ]
+  }
+}

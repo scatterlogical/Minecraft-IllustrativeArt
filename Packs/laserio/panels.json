@@ -1,0 +1,424 @@
+{
+  "gui/basicfilter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["spark:off", 0, 168, 20, 11],
+      ["slots", 43, 21, 90, 54],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/buttons/add": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!plus", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/allowlistfalse": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+cross", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/allowlistfalse_old": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+cross:off", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/allowlisttrue": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+check", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/allowlisttrueold": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+check", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/and": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!plus:blue", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/blankbutton": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["panel", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/clear": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!cross", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/exactfalse": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!locked+cross", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/exacttrue": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!locked", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/matchnbtfalse": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!tag+cross", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/matchnbttrue": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!tag", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/modeextractor": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+up:red", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/modeinserter": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+down:green", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/modeprovider": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+link:purple", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/modesensor": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!disc:lime", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/modestocker": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+down:blue", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/or": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!pause:blue", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/pagedown": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!left", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/pageup": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!right", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/redstonehigh": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!torch:red", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/redstoneignore": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!dust", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/redstoneinput": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!dust+down", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/redstonelow": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!torch:off", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/redstoneoutput": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!dust+up", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/regulatefalse": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!pulse+cross", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/regulatetrue": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!pulse+check", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/remove": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!minus:red", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/roundrobinenforced": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+reset:red", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/roundrobinfalse": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!reset+cross", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/roundrobintrue": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+reset", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/settings": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!gear", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/sneaky": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/sneaky-down": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+down", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/sneaky-east": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+east", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/sneaky-north": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+north", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/sneaky-south": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+southward", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/sneaky-up": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+up", 1, 1, 14, 14]
+    ]
+  },
+  "gui/buttons/sneaky-west": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!box+west", 1, 1, 14, 14]
+    ]
+  },
+  "gui/cardholder": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 43, 16, 90, 54],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/cardholder_node": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 104, 68],
+      ["slots", 7, 7, 90, 54]
+    ]
+  },
+  "gui/energycard": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/filtercount": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["spark:off", 0, 168, 20, 11],
+      ["slots", 43, 21, 90, 54],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/filtertag": {
+    "w": 200,
+    "h": 254,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 254],
+      ["panel:paper", 176, 0, 24, 31],
+      ["slots", 176, 5, 18, 18],
+      ["slots", 7, 171, 162, 54],
+      ["slots", 7, 229, 162, 18]
+    ]
+  },
+  "gui/itemcard": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["panel:paper", 0, 167, 90, 54],
+      ["slots", 79, 4, 18, 18],
+      ["slots", 152, 4, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["slots", 0, 167, 90, 54]
+    ]
+  },
+  "gui/laser_node": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 3, 176, 179],
+      ["slots", 61, 31, 54, 54],
+      ["slots", 151, 77, 18, 18],
+      ["slots", 7, 98, 162, 54],
+      ["slots", 7, 156, 162, 18]
+    ]
+  },
+  "gui/laser_node_settings": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 3, 176, 179]
+    ]
+  },
+  "gui/redstonecard": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  }
+}

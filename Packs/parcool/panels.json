@@ -1,0 +1,411 @@
+{
+  "gui/panel/setting/background": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["panel:dark", 0, 0, 16, 16]
+    ]
+  },
+  "gui/panel/setting/card": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["panel:off", 0, 0, 16, 16]
+    ]
+  },
+  "gui/panel/setting/surface": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["panel:gray", 0, 0, 16, 16]
+    ]
+  },
+  "gui/panel/setting/top": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["panel:purple", 0, 0, 16, 16]
+    ]
+  },
+  "gui/panel/skilltree/background": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["panel:gray", 0, 0, 16, 16]
+    ]
+  },
+  "gui/panel/skilltree/surface": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["panel:off", 0, 0, 16, 16]
+    ]
+  },
+  "gui/panel/skilltree/top": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["panel:muted", 0, 0, 16, 16]
+    ]
+  },
+  "gui/parcool_screen": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:gray", 0, 0, 256, 160]
+    ]
+  },
+  "gui/sprites/hud/stamina_bright_overlay": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["bolt:outline", 0, 0, 8, 9]
+    ]
+  },
+  "gui/sprites/hud/stamina_empty": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["bolt:off", 0, 0, 8, 9]
+    ]
+  },
+  "gui/sprites/hud/stamina_exhausted_empty": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["bolt:dark", 0, 0, 8, 9]
+    ]
+  },
+  "gui/sprites/hud/stamina_exhausted_full": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["bolt:red", 0, 0, 8, 9]
+    ]
+  },
+  "gui/sprites/hud/stamina_exhausted_half": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["halfbolt:red", 0, 0, 8, 9]
+    ]
+  },
+  "gui/sprites/hud/stamina_flush": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["bolt:light", 0, 0, 8, 9]
+    ]
+  },
+  "gui/sprites/hud/stamina_full": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["bolt:gold", 0, 0, 8, 9]
+    ]
+  },
+  "gui/sprites/hud/stamina_half": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["halfbolt:gold", 0, 0, 8, 9]
+    ]
+  },
+  "gui/sprites/hud/stamina_inexhaustible_empty": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["bolt:navy", 0, 0, 8, 9]
+    ]
+  },
+  "gui/sprites/hud/stamina_inexhaustible_full": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["bolt:blue", 0, 0, 8, 9]
+    ]
+  },
+  "gui/sprites/hud/stamina_inexhaustible_half": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["halfbolt:blue", 0, 0, 8, 9]
+    ]
+  },
+  "gui/sprites/icon/action_frame_locked": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["panel:gold", 0, 0, 32, 32]
+    ]
+  },
+  "gui/sprites/icon/action_frame_unavailable": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["!question:off", 0, 0, 32, 32]
+    ]
+  },
+  "gui/sprites/icon/action_frame_unlocked": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["panel:light", 0, 0, 32, 32]
+    ]
+  },
+  "gui/sprites/icon/basic_button_inactive": {
+    "w": 64,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["strip:dark", 0, 0, 64, 16]
+    ]
+  },
+  "gui/sprites/icon/basic_button_off": {
+    "w": 64,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["strip:gray", 0, 0, 64, 16]
+    ]
+  },
+  "gui/sprites/icon/basic_button_off_hover": {
+    "w": 64,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["strip:off", 0, 0, 64, 16]
+    ]
+  },
+  "gui/sprites/icon/basic_button_on": {
+    "w": 64,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["strip:blue", 0, 0, 64, 16]
+    ]
+  },
+  "gui/sprites/icon/basic_button_on_hover": {
+    "w": 64,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["strip:navy", 0, 0, 64, 16]
+    ]
+  },
+  "gui/sprites/icon/basic_switch_inactive": {
+    "w": 28,
+    "h": 13,
+    "scale": 4,
+    "parts": [
+      ["strip:off", 0, 0, 28, 13]
+    ]
+  },
+  "gui/sprites/icon/basic_switch_off": {
+    "w": 28,
+    "h": 13,
+    "scale": 4,
+    "parts": [
+      ["strip:gray", 0, 0, 28, 13],
+      ["orb:light", 1, 0, 12, 13]
+    ]
+  },
+  "gui/sprites/icon/basic_switch_off_hover": {
+    "w": 28,
+    "h": 13,
+    "scale": 4,
+    "parts": [
+      ["strip:off", 0, 0, 28, 13],
+      ["orb:light", 1, 0, 12, 13]
+    ]
+  },
+  "gui/sprites/icon/basic_switch_on": {
+    "w": 28,
+    "h": 13,
+    "scale": 4,
+    "parts": [
+      ["strip:blue", 0, 0, 28, 13],
+      ["orb:light", 15, 0, 12, 13]
+    ]
+  },
+  "gui/sprites/icon/basic_switch_on_hover": {
+    "w": 28,
+    "h": 13,
+    "scale": 4,
+    "parts": [
+      ["strip:navy", 0, 0, 28, 13],
+      ["orb:light", 15, 0, 12, 13]
+    ]
+  },
+  "gui/sprites/icon/brewing_recipe_box": {
+    "w": 127,
+    "h": 20,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 127, 20],
+      ["slots", 1, 1, 18, 18],
+      ["plus", 28, 3, 14, 14],
+      ["slots", 50, 1, 18, 18],
+      ["progress:right", 77, 2, 22, 16],
+      ["slots", 108, 1, 18, 18]
+    ]
+  },
+  "gui/sprites/icon/button_back": {
+    "w": 11,
+    "h": 11,
+    "scale": 8,
+    "parts": [
+      ["!reverse", 0, 0, 11, 11]
+    ]
+  },
+  "gui/sprites/icon/button_close": {
+    "w": 11,
+    "h": 11,
+    "scale": 8,
+    "parts": [
+      ["!left", 0, 0, 11, 11]
+    ]
+  },
+  "gui/sprites/icon/button_expand": {
+    "w": 11,
+    "h": 11,
+    "scale": 8,
+    "parts": [
+      ["!maximize", 0, 0, 11, 11]
+    ]
+  },
+  "gui/sprites/icon/button_hamburger": {
+    "w": 11,
+    "h": 11,
+    "scale": 8,
+    "parts": [
+      ["!list", 0, 0, 11, 11]
+    ]
+  },
+  "gui/sprites/icon/button_home": {
+    "w": 11,
+    "h": 11,
+    "scale": 8,
+    "parts": [
+      ["!house", 0, 0, 11, 11]
+    ]
+  },
+  "gui/sprites/icon/button_shrink": {
+    "w": 11,
+    "h": 11,
+    "scale": 8,
+    "parts": [
+      ["!minimize", 0, 0, 11, 11]
+    ]
+  },
+  "gui/sprites/icon/experience_box": {
+    "w": 66,
+    "h": 14,
+    "scale": 2,
+    "parts": [
+      ["strip:off", 0, 0, 66, 14]
+    ]
+  },
+  "gui/sprites/icon/experience_box_overlay": {
+    "w": 66,
+    "h": 14,
+    "scale": 2,
+    "parts": [
+      ["strip:green", 2, 12, 62, 2]
+    ]
+  },
+  "gui/sprites/icon/setting_button": {
+    "w": 64,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["strip:off", 0, 0, 64, 16]
+    ]
+  },
+  "gui/sprites/icon/setting_button_hover": {
+    "w": 64,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["strip:dark", 0, 0, 64, 16]
+    ]
+  },
+  "gui/sprites/icon/settings_actions": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["person:light", 1, 0, 7, 9]
+    ]
+  },
+  "gui/sprites/icon/settings_animations": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["play:light", 0, 0, 9, 9]
+    ]
+  },
+  "gui/sprites/icon/settings_controls": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["mouse:light", 1, 0, 7, 9]
+    ]
+  },
+  "gui/sprites/icon/settings_links": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["link:light", 0, 0, 9, 9]
+    ]
+  },
+  "gui/sprites/icon/settings_options": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["gear:light", 0, 0, 9, 9]
+    ]
+  },
+  "gui/sprites/icon/toggle_button_off": {
+    "w": 50,
+    "h": 13,
+    "scale": 2,
+    "parts": [
+      ["strip:gray", 0, 0, 50, 13]
+    ]
+  },
+  "gui/sprites/icon/toggle_button_on": {
+    "w": 50,
+    "h": 13,
+    "scale": 2,
+    "parts": [
+      ["strip:blue", 0, 0, 50, 13]
+    ]
+  }
+}

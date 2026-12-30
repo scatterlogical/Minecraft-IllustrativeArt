@@ -1,0 +1,114 @@
+{
+  "gui/advancements/backgrounds/biomesoplenty": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["wood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/dead": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:steel", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/empyreal": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:purple", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/fir": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cork", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/hellbark": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/jacaranda": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:light", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/magic": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:purple", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/mahogany": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:rosewood", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/maple": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:pink", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/palm": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/pine": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:gold", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/redwood": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:red", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/umbran": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:navy", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/willow": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:lime", 0, 0, 16, 16]
+    ]
+  }
+}

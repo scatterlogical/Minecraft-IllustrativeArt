@@ -1,0 +1,21 @@
+{
+  "gui/sprites/brewing_stand_background": {
+    "w": 64,
+    "h": 60,
+    "scale": 2,
+    "parts": [
+      ["slots", 23, 1, 18, 18],
+      ["slots", 0, 35, 18, 18],
+      ["slots", 23, 42, 18, 18],
+      ["slots", 46, 35, 18, 18],
+      ["bubbles", 5, 1, 16, 27],
+      ["progress:down", 43, 2, 7, 26],
+      ["strip", 0, 28, 24, 6],
+      ["bar", 28, 18, 8, 24],
+      ["bar", 9, 32, 45, 3],
+      ["test_tube", 2, 37, 14, 14],
+      ["test_tube", 25, 44, 14, 14],
+      ["test_tube", 48, 37, 14, 14]
+    ]
+  }
+}

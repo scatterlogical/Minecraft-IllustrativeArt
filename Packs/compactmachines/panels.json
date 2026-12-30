@@ -1,0 +1,42 @@
+{
+  "gui/psd_screen_9slice": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["panel:blue", 0, 0, 32, 32]
+    ]
+  },
+  "gui/sprites/personal_shrinking_device": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["gadget:steel", 2, 1, 12, 15]
+    ]
+  },
+  "gui/sprites/personal_shrinking_device_disabled": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["gadget:off", 2, 1, 12, 15]
+    ]
+  },
+  "gui/sprites/personal_shrinking_device_highlighted": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["gadget:blue", 2, 1, 12, 15]
+    ]
+  },
+  "gui/sprites/upgrade_btn": {
+    "w": 32,
+    "h": 32,
+    "scale": 4,
+    "parts": [
+      ["up:teal", 5, 5, 22, 25]
+    ]
+  }
+}

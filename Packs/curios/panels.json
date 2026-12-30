@@ -1,0 +1,91 @@
+{
+  "gui/curios/button": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["panel:steel", 0, 0, 10, 10]
+    ]
+  },
+  "gui/curios/button_highlighted": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["panel:gold", 0, 0, 10, 10]
+    ]
+  },
+  "gui/curios/button_small": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["panel:steel", 0, 0, 8, 8]
+    ]
+  },
+  "gui/curios/button_small_highlighted": {
+    "w": 8,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["panel:gold", 0, 0, 8, 8]
+    ]
+  },
+  "gui/curios/cosmetic_off": {
+    "w": 20,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["!wings+cross:off", 0, 0, 20, 17]
+    ]
+  },
+  "gui/curios/cosmetic_off_highlighted": {
+    "w": 20,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["!wings+cross:hot", 0, 0, 20, 17]
+    ]
+  },
+  "gui/curios/cosmetic_on": {
+    "w": 20,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["!wings+check:purple", 0, 0, 20, 17]
+    ]
+  },
+  "gui/curios/cosmetic_on_highlighted": {
+    "w": 20,
+    "h": 17,
+    "scale": 8,
+    "parts": [
+      ["!wings+check:hot", 0, 0, 20, 17]
+    ]
+  },
+  "gui/curios/inventory": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 32, 158],
+      ["panel:steel", 32, 1, 28, 23],
+      ["strip:blue", 32, 25, 44, 12],
+      ["bar", 36, 29, 17, 4],
+      ["bar:blue", 55, 29, 17, 4],
+      ["strip:dark", 32, 37, 22, 12],
+      ["strip:purple", 33, 57, 16, 10],
+      ["panel:paper", 91, 0, 32, 166],
+      ["spark:off", 76, 1, 6, 6],
+      ["spark:dark", 84, 1, 6, 6],
+      ["stud:purple", 33, 57, 16, 10],
+      ["slots", 7, 7, 18, 144],
+      ["!left", 32, 25, 11, 12],
+      ["!right", 43, 25, 11, 12],
+      ["!left:hot", 54, 25, 11, 12],
+      ["!right:hot", 65, 25, 11, 12],
+      ["!left:off", 32, 37, 11, 12],
+      ["!right:off", 43, 37, 11, 12]
+    ]
+  }
+}

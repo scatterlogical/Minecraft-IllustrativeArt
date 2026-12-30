@@ -1,0 +1,21 @@
+{
+  "gui/slot": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["well:steel", 0, 0, 30, 25],
+      ["well:steel", 32, 0, 30, 25],
+      ["well:steel", 0, 26, 24, 29],
+      ["well:steel", 26, 26, 24, 29],
+      ["plus:steel", 50, 26, 10, 12],
+      ["well:steel", 0, 56, 28, 28],
+      ["well:rosewood", 64, 0, 30, 25],
+      ["well:rosewood", 96, 0, 30, 25],
+      ["well:rosewood", 64, 26, 24, 29],
+      ["well:rosewood", 90, 26, 24, 29],
+      ["plus:rosewood", 114, 26, 10, 12],
+      ["well:rosewood", 64, 56, 28, 28]
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "gui/builder": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 180, 152],
+      ["well", 97, 7, 23, 23],
+      ["slots", 83, 45, 18, 18],
+      ["slots", 9, 69, 162, 54],
+      ["slots", 9, 127, 162, 18]
+    ]
+  },
+  "gui/mover": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 180, 152],
+      ["slots", 152, 9, 18, 18],
+      ["slots", 9, 69, 162, 54],
+      ["slots", 9, 127, 162, 18]
+    ]
+  },
+  "gui/mover_controller": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 256, 237]
+    ]
+  },
+  "gui/shieldprojector": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 256, 224],
+      ["slots", 228, 118, 18, 18],
+      ["slots", 25, 141, 18, 18],
+      ["slots", 84, 141, 162, 54],
+      ["slots", 25, 199, 18, 18],
+      ["slots", 84, 199, 162, 18]
+    ]
+  },
+  "gui/vehicle_builder": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 180, 152],
+      ["slots", 62, 22, 18, 18],
+      ["slots", 152, 22, 18, 18],
+      ["slots", 9, 69, 162, 54],
+      ["slots", 9, 127, 162, 18]
+    ]
+  }
+}

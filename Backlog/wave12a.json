@@ -21,10 +21,16 @@
     "mob_effect/grievous",
     "mob_effect/knowledge",
     "mob_effect/sundering",
-    "mob_effect/vitality"
+    "mob_effect/vitality",
+    "gui/attribute_component",
+    "gui/attributes_gui",
+    "gui/ghost_health",
+    "gui/sprites/sword",
+    "gui/sprites/sword_highlighted"
   ],
   "appleskin": [
-    "icons"
+    "icons",
+    "gui/sprites/tooltip_hunger_outline"
   ],
   "colorfulhearts": [
     "heart/absorbing/frozen/full",
@@ -224,7 +230,8 @@
     "block/elevator_purple",
     "block/elevator_red",
     "block/elevator_white",
-    "block/elevator_yellow"
+    "block/elevator_yellow",
+    "gui/elevator_gui"
   ],
   "enderstorage": [
     "buttons",
@@ -326,7 +333,12 @@
     "item/flux_configurator_layer0",
     "item/flux_configurator_layer1",
     "item/flux_core",
-    "item/flux_dust"
+    "item/flux_dust",
+    "gui/gui_background",
+    "gui/gui_creating_flux_recipe",
+    "gui/gui_frame",
+    "gui/gui_icon",
+    "gui/inventory_configuration"
   ],
   "interiors": [
     "block/chair/foot",
@@ -506,7 +518,22 @@
     "item/upgrade_silver",
     "item/upgrade_silver2",
     "item/upgrade_unobtainium",
-    "item/upgrade_vibranium"
+    "item/upgrade_vibranium",
+    "gui/augment",
+    "gui/furnace",
+    "gui/furnace_allthemodium",
+    "gui/furnace_factory",
+    "gui/furnace_generator",
+    "gui/furnace_generator_allthemodium",
+    "gui/furnace_generator_netherite",
+    "gui/furnace_generator_unobtainium",
+    "gui/furnace_generator_vibranium",
+    "gui/furnace_netherite",
+    "gui/furnace_unobtainium",
+    "gui/furnace_vibranium",
+    "gui/heater",
+    "gui/jei",
+    "gui/widgets"
   ],
   "ironjetpacks": [
     "item/advanced_coil",
@@ -520,6 +547,13 @@
     "item/thruster",
     "item/ultimate_coil",
     "models/armor/jetpack_layer_1",
-    "models/armor/jetpack_layer_1_overlay"
+    "models/armor/jetpack_layer_1_overlay",
+    "gui/hud"
+  ],
+  "cosmeticarmorreworked": [
+    "gui/cosarmorinventory"
+  ],
+  "invtweaks": [
+    "gui/button_sprites"
   ]
 }

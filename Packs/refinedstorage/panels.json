@@ -1,0 +1,1465 @@
+{
+  "gui/advancements": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tile:dark", 0, 0, 16, 16]
+    ]
+  },
+  "gui/alternatives": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 193, 226],
+      ["well", 122, 43, 26, 26],
+      ["well", 45, 49, 70, 12],
+      ["well", 22, 107, 164, 12],
+      ["well", 7, 121, 179, 74]
+    ]
+  },
+  "gui/amount_with_inventory": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 188],
+      ["well", 43, 49, 63, 12],
+      ["slots", 115, 46, 18, 18],
+      ["slots", 7, 105, 162, 54],
+      ["slots", 7, 163, 162, 18]
+    ]
+  },
+  "gui/autocrafter_manager": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 193, 172],
+      ["slots", 7, 89, 162, 54],
+      ["slots", 7, 147, 162, 18]
+    ]
+  },
+  "gui/autocrafting_monitor": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 254, 231]
+    ]
+  },
+  "gui/autocrafting_preview": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 254, 249],
+      ["well", 152, 43, 26, 26],
+      ["well", 75, 49, 70, 12]
+    ]
+  },
+  "gui/controller": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 189],
+      ["slots", 7, 106, 162, 54],
+      ["slots", 7, 164, 162, 18]
+    ]
+  },
+  "gui/crafting_grid": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 229],
+      ["well", 93, 5, 76, 12],
+      ["well", 7, 19, 162, 54],
+      ["well", 129, 91, 26, 26],
+      ["panel:paper", 176, 1, 17, 78],
+      ["meter", 180, 5, 9, 70],
+      ["slots", 25, 77, 54, 54],
+      ["slots", 7, 146, 162, 54],
+      ["slots", 7, 204, 162, 18]
+    ]
+  },
+  "gui/disk_drive": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 223],
+      ["slots", 7, 19, 162, 18],
+      ["slots", 60, 53, 36, 72],
+      ["slots", 7, 140, 162, 54],
+      ["slots", 7, 198, 162, 18]
+    ]
+  },
+  "gui/disk_interface": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 211],
+      ["panel:paper", 180, 0, 30, 82],
+      ["slots", 186, 5, 18, 72],
+      ["slots", 7, 19, 162, 18],
+      ["slots", 43, 56, 18, 54],
+      ["slots", 115, 56, 18, 54],
+      ["slots", 7, 128, 162, 54],
+      ["slots", 7, 186, 162, 18]
+    ]
+  },
+  "gui/generic_filter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 137],
+      ["panel:paper", 180, 0, 30, 82],
+      ["slots", 186, 5, 18, 72],
+      ["slots", 7, 19, 162, 18],
+      ["slots", 7, 54, 162, 54],
+      ["slots", 7, 112, 162, 18]
+    ]
+  },
+  "gui/grid": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 193, 172],
+      ["slots", 7, 89, 162, 54],
+      ["slots", 7, 147, 162, 18]
+    ]
+  },
+  "gui/interface": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 182],
+      ["panel:paper", 180, 0, 30, 28],
+      ["slots", 186, 5, 18, 18],
+      ["slots", 7, 19, 162, 18],
+      ["slots", 7, 65, 162, 18],
+      ["slots", 7, 99, 162, 54],
+      ["slots", 7, 157, 162, 18]
+    ]
+  },
+  "gui/network_transmitter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 137],
+      ["slots", 7, 19, 18, 18],
+      ["slots", 7, 54, 162, 54],
+      ["slots", 7, 112, 162, 18]
+    ]
+  },
+  "gui/pattern_grid": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 193, 250],
+      ["slots", 151, 86, 18, 18],
+      ["slots", 151, 122, 18, 18],
+      ["slots", 7, 167, 162, 54],
+      ["slots", 7, 225, 162, 18]
+    ]
+  },
+  "gui/portable_grid": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 193, 172],
+      ["well", 93, 5, 76, 12],
+      ["well", 7, 19, 162, 54],
+      ["meter", 173, 19, 14, 54],
+      ["panel:paper", 226, 0, 30, 26],
+      ["slots", 233, 4, 18, 18],
+      ["slots", 7, 89, 162, 54],
+      ["slots", 7, 147, 162, 18]
+    ]
+  },
+  "gui/priority": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 172, 92],
+      ["well", 17, 46, 71, 12]
+    ]
+  },
+  "gui/resource_amount": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 179, 99],
+      ["well", 84, 43, 26, 26],
+      ["well", 7, 49, 70, 12]
+    ]
+  },
+  "gui/security_card": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 193, 172],
+      ["slots", 7, 89, 162, 54],
+      ["slots", 7, 147, 162, 18]
+    ]
+  },
+  "gui/security_manager": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 154],
+      ["panel:paper", 176, 0, 21, 43],
+      ["well", 180, 19, 11, 18],
+      ["slots", 7, 19, 162, 36],
+      ["slots", 173, 19, 18, 18],
+      ["slots", 7, 71, 162, 54],
+      ["slots", 7, 129, 162, 18]
+    ]
+  },
+  "gui/sprites/autocrafter_manager/autocrafter_name": {
+    "w": 162,
+    "h": 18,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 162, 18]
+    ]
+  },
+  "gui/sprites/autocrafting_indicator": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["!hammer", 0, 0, 10, 10]
+    ]
+  },
+  "gui/sprites/autocrafting_monitor/row": {
+    "w": 221,
+    "h": 30,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 221, 30]
+    ]
+  },
+  "gui/sprites/autocrafting_monitor/tasks": {
+    "w": 91,
+    "h": 183,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 91, 183],
+      ["border", 7, 7, 77, 169]
+    ]
+  },
+  "gui/sprites/autocrafting_preview/list_preview": {
+    "w": 241,
+    "h": 121,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 241, 121],
+      ["meter", 222, 4, 15, 113]
+    ]
+  },
+  "gui/sprites/autocrafting_preview/requests": {
+    "w": 91,
+    "h": 111,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 91, 111],
+      ["border", 7, 7, 77, 97]
+    ]
+  },
+  "gui/sprites/autocrafting_preview/row": {
+    "w": 221,
+    "h": 30,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 221, 30]
+    ]
+  },
+  "gui/sprites/autocrafting_preview/tree_background": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tile:dark", 0, 0, 16, 16]
+    ],
+    "mcmeta": {
+      "gui": {
+        "scaling": {
+          "type": "tile",
+          "width": 16,
+          "height": 16
+        }
+      }
+    }
+  },
+  "gui/sprites/autocrafting_preview/tree_node": {
+    "w": 26,
+    "h": 26,
+    "scale": 4,
+    "parts": [
+      ["panel", 1, 1, 24, 24]
+    ]
+  },
+  "gui/sprites/autocrafting_preview/tree_node_crafting": {
+    "w": 26,
+    "h": 26,
+    "scale": 4,
+    "parts": [
+      ["panel:gold", 1, 1, 24, 24]
+    ]
+  },
+  "gui/sprites/autocrafting_preview/tree_node_crafting_hover": {
+    "w": 26,
+    "h": 26,
+    "scale": 4,
+    "parts": [
+      ["panel:sand", 1, 1, 24, 24]
+    ]
+  },
+  "gui/sprites/autocrafting_preview/tree_node_hover": {
+    "w": 26,
+    "h": 26,
+    "scale": 4,
+    "parts": [
+      ["panel:off", 1, 1, 24, 24]
+    ]
+  },
+  "gui/sprites/autocrafting_preview/tree_node_missing": {
+    "w": 26,
+    "h": 26,
+    "scale": 4,
+    "parts": [
+      ["panel:pink", 1, 1, 24, 24]
+    ]
+  },
+  "gui/sprites/autocrafting_preview/tree_node_missing_hover": {
+    "w": 26,
+    "h": 26,
+    "scale": 4,
+    "parts": [
+      ["panel:rosewood", 1, 1, 24, 24]
+    ]
+  },
+  "gui/sprites/autocrafting_preview/tree_preview": {
+    "w": 241,
+    "h": 121,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 241, 121]
+    ]
+  },
+  "gui/sprites/autocrafting_preview/tree_preview_vignette": {
+    "w": 239,
+    "h": 119,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 239, 119]
+    ]
+  },
+  "gui/sprites/autocrafting_task_completed_toast": {
+    "w": 160,
+    "h": 32,
+    "scale": 2,
+    "parts": [
+      ["strip:dark", 0, 0, 160, 32]
+    ]
+  },
+  "gui/sprites/cancel": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["slash:red", 0, 0, 12, 12]
+    ]
+  },
+  "gui/sprites/crafting_grid/crafting_matrix_filtering_slot_highlight": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["border:teal", 0, 0, 18, 18]
+    ]
+  },
+  "gui/sprites/error": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["alert:red", 0, 0, 12, 12]
+    ]
+  },
+  "gui/sprites/grid/craftable": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["hammer", 0, 0, 9, 9]
+    ]
+  },
+  "gui/sprites/grid/row": {
+    "w": 162,
+    "h": 18,
+    "scale": 2,
+    "parts": [
+      ["slots", 0, 0, 162, 18]
+    ]
+  },
+  "gui/sprites/help": {
+    "w": 20,
+    "h": 20,
+    "scale": 8,
+    "parts": [
+      ["!info:blue", 0, 0, 20, 20]
+    ]
+  },
+  "gui/sprites/large_slot": {
+    "w": 26,
+    "h": 26,
+    "scale": 4,
+    "parts": [
+      ["well", 0, 0, 26, 26]
+    ]
+  },
+  "gui/sprites/left_mouse_button": {
+    "w": 9,
+    "h": 13,
+    "scale": 8,
+    "parts": [
+      ["mouse:left", 0, 0, 9, 13]
+    ]
+  },
+  "gui/sprites/light_arrow": {
+    "w": 22,
+    "h": 15,
+    "scale": 4,
+    "parts": [
+      ["progress:rightHot", 0, 0, 22, 15]
+    ]
+  },
+  "gui/sprites/pattern_grid/crafting": {
+    "w": 130,
+    "h": 54,
+    "scale": 2,
+    "parts": [
+      ["slots", 0, 0, 54, 54],
+      ["progress:right", 70, 18, 22, 16],
+      ["well", 104, 14, 26, 26]
+    ]
+  },
+  "gui/sprites/pattern_grid/processing": {
+    "w": 130,
+    "h": 54,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 54, 54],
+      ["panel", 56, 0, 54, 54],
+      ["well", 121, 0, 9, 54]
+    ]
+  },
+  "gui/sprites/pattern_grid/processing_matrix": {
+    "w": 54,
+    "h": 54,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 54, 54],
+      ["slots", 0, 0, 54, 54]
+    ]
+  },
+  "gui/sprites/pattern_grid/smithing_table": {
+    "w": 98,
+    "h": 18,
+    "scale": 2,
+    "parts": [
+      ["slots", 0, 0, 54, 18],
+      ["progress:right", 56, 1, 22, 16],
+      ["slots", 80, 0, 18, 18]
+    ]
+  },
+  "gui/sprites/pattern_grid/stonecutter": {
+    "w": 116,
+    "h": 56,
+    "scale": 2,
+    "parts": [
+      ["panel:orange", 35, 0, 81, 56],
+      ["meter", 100, 4, 12, 48],
+      ["panel:paper", 0, 18, 18, 18],
+      ["slots", 0, 18, 18, 18]
+    ]
+  },
+  "gui/sprites/reset": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["reset", 0, 0, 12, 12]
+    ]
+  },
+  "gui/sprites/right_mouse_button": {
+    "w": 9,
+    "h": 13,
+    "scale": 8,
+    "parts": [
+      ["mouse:right", 0, 0, 9, 13]
+    ]
+  },
+  "gui/sprites/search": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["find", 0, 0, 12, 12]
+    ]
+  },
+  "gui/sprites/set": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["check", 2, 2, 9, 8]
+    ]
+  },
+  "gui/sprites/slot": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["well", 0, 0, 18, 18]
+    ]
+  },
+  "gui/sprites/start": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["play:green", 1, 0, 10, 12]
+    ]
+  },
+  "gui/sprites/transmitting/0": {
+    "w": 11,
+    "h": 4,
+    "scale": 8,
+    "parts": [
+      ["signal0", 0, 0, 11, 4]
+    ]
+  },
+  "gui/sprites/transmitting/1": {
+    "w": 14,
+    "h": 6,
+    "scale": 8,
+    "parts": [
+      ["signal1", 0, 0, 14, 6]
+    ]
+  },
+  "gui/sprites/transmitting/2": {
+    "w": 17,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["signal2", 0, 0, 17, 10]
+    ]
+  },
+  "gui/sprites/transmitting/3": {
+    "w": 20,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["signal3", 0, 0, 20, 12]
+    ]
+  },
+  "gui/sprites/warning": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["!alert:red", 0, 0, 10, 10]
+    ]
+  },
+  "gui/sprites/widget/autocrafter_name": {
+    "w": 162,
+    "h": 12,
+    "scale": 2,
+    "parts": [
+      ["strip:off", 0, 0, 162, 12]
+    ]
+  },
+  "gui/sprites/widget/autocrafting_list_preview": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["list", 1, 1, 10, 10]
+    ]
+  },
+  "gui/sprites/widget/autocrafting_tree_preview": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["tree", 1, 1, 9, 10]
+    ]
+  },
+  "gui/sprites/widget/autocrafting_zoom_tree_preview": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["corners", 1, 1, 11, 11]
+    ]
+  },
+  "gui/sprites/widget/clear": {
+    "w": 7,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["!cross", 0, 0, 7, 7]
+    ]
+  },
+  "gui/sprites/widget/clear_disabled": {
+    "w": 7,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["!cross:off", 0, 0, 7, 7]
+    ]
+  },
+  "gui/sprites/widget/clear_focused": {
+    "w": 7,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["!cross:hot", 0, 0, 7, 7]
+    ]
+  },
+  "gui/sprites/widget/collapse": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!up", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/widget/collapse_focused": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!up:hot", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/widget/create_pattern": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!grid+down", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/widget/create_pattern_disabled": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!grid+down:off", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/widget/create_pattern_focused": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!grid+down:hot", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/widget/expand": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!down", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/widget/expand_disabled": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!down:off", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/widget/expand_focused": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!down:hot", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/widget/generic_small_button": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["panel", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/widget/generic_small_button_disabled": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["panel:off", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/widget/generic_small_button_focused": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["panel:blue", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sprites/widget/move_down": {
+    "w": 7,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["!down", 0, 0, 7, 7]
+    ]
+  },
+  "gui/sprites/widget/move_down_disabled": {
+    "w": 7,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["!down:off", 0, 0, 7, 7]
+    ]
+  },
+  "gui/sprites/widget/move_down_focused": {
+    "w": 7,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["!down:light", 0, 0, 7, 7]
+    ]
+  },
+  "gui/sprites/widget/move_up": {
+    "w": 7,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["!up", 0, 0, 7, 7]
+    ]
+  },
+  "gui/sprites/widget/move_up_disabled": {
+    "w": 7,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["!up:off", 0, 0, 7, 7]
+    ]
+  },
+  "gui/sprites/widget/move_up_focused": {
+    "w": 7,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["!up:light", 0, 0, 7, 7]
+    ]
+  },
+  "gui/sprites/widget/progress_bar": {
+    "w": 16,
+    "h": 70,
+    "scale": 2,
+    "parts": [
+      ["meter:teal", 0, 0, 16, 70]
+    ]
+  },
+  "gui/sprites/widget/scrollbar": {
+    "w": 12,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["hatch", 0, 0, 12, 15]
+    ]
+  },
+  "gui/sprites/widget/scrollbar_clicked": {
+    "w": 12,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["hatch:light", 0, 0, 12, 15]
+    ]
+  },
+  "gui/sprites/widget/scrollbar_disabled": {
+    "w": 12,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["hatch:off", 0, 0, 12, 15]
+    ]
+  },
+  "gui/sprites/widget/side_button/autocrafter/lock_mode/lock_until_all_outputs_are_received": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["down+locked", 4, 3, 11, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/autocrafter/lock_mode/lock_until_connected_machine_is_empty": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["link+locked", 1, 2, 14, 13]
+    ]
+  },
+  "gui/sprites/widget/side_button/autocrafter/lock_mode/lock_until_high_redstone_signal": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["torch:red", 6, 3, 9, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/autocrafter/lock_mode/lock_until_low_redstone_signal": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["torch:off", 7, 4, 8, 11]
+    ]
+  },
+  "gui/sprites/widget/side_button/autocrafter/lock_mode/lock_until_redstone_pulse_is_received": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["torch+radio", 4, 2, 11, 13]
+    ]
+  },
+  "gui/sprites/widget/side_button/autocrafter/lock_mode/never": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["locked", 4, 3, 8, 11]
+    ]
+  },
+  "gui/sprites/widget/side_button/autocrafter/visible_to_the_autocrafter_manager/no": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["unlock", 1, 1, 14, 14]
+    ]
+  },
+  "gui/sprites/widget/side_button/autocrafter/visible_to_the_autocrafter_manager/yes": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["eye+check", 1, 1, 14, 14]
+    ]
+  },
+  "gui/sprites/widget/side_button/autocrafter_manager/search_mode/all": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["find", 1, 1, 14, 14]
+    ]
+  },
+  "gui/sprites/widget/side_button/autocrafter_manager/search_mode/autocrafter_names": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["config", 1, 1, 14, 14]
+    ]
+  },
+  "gui/sprites/widget/side_button/autocrafter_manager/search_mode/pattern_inputs": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["right+gear", 1, 1, 14, 14]
+    ]
+  },
+  "gui/sprites/widget/side_button/autocrafter_manager/search_mode/pattern_outputs": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["left+gear", 2, 1, 13, 14]
+    ]
+  },
+  "gui/sprites/widget/side_button/autocrafter_manager/view_type/all": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["eye", 1, 1, 14, 14]
+    ]
+  },
+  "gui/sprites/widget/side_button/autocrafter_manager/view_type/not_full": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["eye+list", 2, 1, 12, 14]
+    ]
+  },
+  "gui/sprites/widget/side_button/autocrafter_manager/view_type/visible": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["eye", 3, 5, 10, 7]
+    ]
+  },
+  "gui/sprites/widget/side_button/base": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["well", 0, 0, 18, 18]
+    ]
+  },
+  "gui/sprites/widget/side_button/constructor_drop_items/no": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["plus+frame", 5, 3, 6, 10]
+    ]
+  },
+  "gui/sprites/widget/side_button/constructor_drop_items/yes": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["grid+frame", 6, 2, 4, 11]
+    ]
+  },
+  "gui/sprites/widget/side_button/destructor_pickup_items/no": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["down+frame", 5, 3, 6, 10]
+    ]
+  },
+  "gui/sprites/widget/side_button/destructor_pickup_items/yes": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["up+frame", 6, 2, 4, 11]
+    ]
+  },
+  "gui/sprites/widget/side_button/detector_mode/above": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["right", 5, 3, 6, 10]
+    ]
+  },
+  "gui/sprites/widget/side_button/detector_mode/equal": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["equal", 3, 5, 9, 6]
+    ]
+  },
+  "gui/sprites/widget/side_button/detector_mode/under": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["left", 5, 3, 6, 10]
+    ]
+  },
+  "gui/sprites/widget/side_button/disk_interface_transfer_mode/extract_from_network": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["up", 4, 3, 8, 10]
+    ]
+  },
+  "gui/sprites/widget/side_button/disk_interface_transfer_mode/insert_into_network": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["down", 4, 3, 8, 10]
+    ]
+  },
+  "gui/sprites/widget/side_button/fuzzy_mode/off": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["link", 3, 3, 10, 10]
+    ]
+  },
+  "gui/sprites/widget/side_button/fuzzy_mode/on": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["link+check", 3, 3, 10, 10]
+    ]
+  },
+  "gui/sprites/widget/side_button/grid/sorting_direction/ascending": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["up", 4, 3, 8, 10]
+    ]
+  },
+  "gui/sprites/widget/side_button/grid/sorting_direction/descending": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["down", 4, 3, 8, 10]
+    ]
+  },
+  "gui/sprites/widget/side_button/grid/sorting_type/id": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["id", 4, 5, 8, 6]
+    ]
+  },
+  "gui/sprites/widget/side_button/grid/sorting_type/last_modified": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["clock", 3, 3, 10, 11]
+    ]
+  },
+  "gui/sprites/widget/side_button/grid/sorting_type/name": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["letters", 4, 5, 9, 6]
+    ]
+  },
+  "gui/sprites/widget/side_button/grid/sorting_type/quantity": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["grid", 5, 5, 6, 6]
+    ]
+  },
+  "gui/sprites/widget/side_button/grid/synchronization_mode/off": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["radio+cross", 2, 2, 12, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/grid/synchronization_mode/on": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["radio+down", 2, 2, 12, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/grid/synchronization_mode/on_two_way": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["radio+arrows", 2, 2, 12, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/grid/view_type/all": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["list", 4, 4, 8, 8]
+    ]
+  },
+  "gui/sprites/widget/side_button/grid/view_type/autocraftable": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["grid", 4, 4, 8, 8]
+    ]
+  },
+  "gui/sprites/widget/side_button/grid/view_type/non_autocraftable": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["grid+cross", 2, 2, 12, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/hover_overlay": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["panel", 0, 0, 18, 18]
+    ]
+  },
+  "gui/sprites/widget/side_button/hovered": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["well", 0, 0, 18, 18]
+    ]
+  },
+  "gui/sprites/widget/side_button/priority": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["up+list", 1, 3, 14, 10]
+    ]
+  },
+  "gui/sprites/widget/side_button/redstone_mode/high": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["torch:red", 6, 3, 4, 10]
+    ]
+  },
+  "gui/sprites/widget/side_button/redstone_mode/ignore": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["torch+cross", 2, 2, 12, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/redstone_mode/low": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["torch:off", 7, 4, 2, 9]
+    ]
+  },
+  "gui/sprites/widget/side_button/relay/pass_autocrafting/no": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["pin+cross", 1, 1, 14, 14]
+    ]
+  },
+  "gui/sprites/widget/side_button/relay/pass_autocrafting/yes": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["pin", 1, 1, 14, 14]
+    ]
+  },
+  "gui/sprites/widget/side_button/relay/pass_energy/no": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["energy+cross", 2, 2, 12, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/relay/pass_energy/yes": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["energy", 3, 2, 10, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/relay/pass_security/no": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["locked+cross", 2, 2, 12, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/relay/pass_security/yes": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["locked", 3, 2, 10, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/relay/pass_storage/no": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["box+cross", 2, 2, 12, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/relay/pass_storage/yes": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["box", 3, 2, 10, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/relay/pass_through/no": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["arrows+cross", 3, 4, 10, 8]
+    ]
+  },
+  "gui/sprites/widget/side_button/relay/pass_through/yes": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["arrows", 2, 2, 12, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/resource_type/all": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["eye", 3, 5, 10, 7]
+    ]
+  },
+  "gui/sprites/widget/side_button/resource_type/fluid": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["fluid", 4, 2, 8, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/resource_type/item": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["box", 3, 2, 10, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/scheduling_mode/default": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["link", 1, 2, 14, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/scheduling_mode/random": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["question", 4, 2, 7, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/scheduling_mode/round_robin": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["reset", 2, 2, 12, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/screen_size/extra_large": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["grid4", 3, 3, 10, 9]
+    ]
+  },
+  "gui/sprites/widget/side_button/screen_size/medium": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["grid3", 3, 4, 10, 7]
+    ]
+  },
+  "gui/sprites/widget/side_button/screen_size/small": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["grid2", 3, 5, 10, 5]
+    ]
+  },
+  "gui/sprites/widget/side_button/screen_size/stretch": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["grid3v", 3, 3, 11, 10]
+    ]
+  },
+  "gui/sprites/widget/side_button/search_box_auto_selected/no": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["file", 2, 3, 12, 10]
+    ]
+  },
+  "gui/sprites/widget/side_button/search_box_auto_selected/yes": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["file+check", 2, 3, 12, 10]
+    ]
+  },
+  "gui/sprites/widget/side_button/storage/access_mode/extract": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["up+locked", 4, 3, 9, 11]
+    ]
+  },
+  "gui/sprites/widget/side_button/storage/access_mode/insert": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["down+locked", 4, 3, 9, 11]
+    ]
+  },
+  "gui/sprites/widget/side_button/storage/access_mode/insert_extract": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["arrows", 3, 3, 10, 10]
+    ]
+  },
+  "gui/sprites/widget/side_button/storage/filter_mode/allow": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["list:off", 3, 3, 10, 9]
+    ]
+  },
+  "gui/sprites/widget/side_button/storage/filter_mode/block": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["list", 3, 3, 10, 9]
+    ]
+  },
+  "gui/sprites/widget/side_button/storage/void_excess/no": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["delete+cross", 2, 2, 12, 12]
+    ]
+  },
+  "gui/sprites/widget/side_button/storage/void_excess/yes": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["delete", 3, 3, 10, 11]
+    ]
+  },
+  "gui/sprites/widget/small_scrollbar": {
+    "w": 7,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["hatch", 0, 0, 7, 15]
+    ]
+  },
+  "gui/sprites/widget/small_scrollbar_clicked": {
+    "w": 7,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["hatch:light", 0, 0, 7, 15]
+    ]
+  },
+  "gui/sprites/widget/small_scrollbar_disabled": {
+    "w": 7,
+    "h": 15,
+    "scale": 8,
+    "parts": [
+      ["hatch:off", 0, 0, 7, 15]
+    ]
+  },
+  "gui/storage": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 223],
+      ["slots", 7, 19, 162, 18],
+      ["slots", 7, 140, 162, 54],
+      ["slots", 7, 198, 162, 18]
+    ]
+  },
+  "gui/storage_monitor": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 137],
+      ["slots", 79, 19, 18, 18],
+      ["slots", 7, 54, 162, 54],
+      ["slots", 7, 112, 162, 18]
+    ]
+  },
+  "gui/wireless_transmitter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 137],
+      ["panel:paper", 180, 0, 30, 82],
+      ["slots", 186, 5, 18, 72],
+      ["slots", 7, 54, 162, 54],
+      ["slots", 7, 112, 162, 18]
+    ]
+  }
+}

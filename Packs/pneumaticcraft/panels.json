@@ -1,0 +1,493 @@
+{
+  "gui/advancement_bg": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tile:off", 0, 0, 16, 16]
+    ]
+  },
+  "gui/gui_advanced_air_compressor": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 19, 12, 42, 55],
+      ["bar", 70, 38, 3, 13],
+      ["bar", 80, 38, 3, 13],
+      ["bar", 75, 40, 3, 11],
+      ["strip:paper", 176, 0, 14, 14],
+      ["slots", 22, 28, 36, 36],
+      ["slots", 68, 53, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["up:green", 32, 12, 16, 16],
+      ["border:hot", 20, 20, 40, 46]
+    ]
+  },
+  "gui/gui_advanced_liquid_compressor": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 7, 12, 42, 55],
+      ["meter", 71, 14, 18, 66],
+      ["slots", 51, 21, 18, 18],
+      ["slots", 10, 28, 36, 36],
+      ["slots", 51, 54, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["up:green", 20, 12, 16, 16],
+      ["border:hot", 8, 20, 40, 46]
+    ]
+  },
+  "gui/gui_air_cannon": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 4, 12, 42, 55],
+      ["border", 47, 17, 24, 32],
+      ["border", 73, 19, 38, 63],
+      ["slots", 7, 28, 36, 36],
+      ["slots", 50, 28, 18, 18],
+      ["slots", 78, 39, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["up:green", 17, 12, 16, 16],
+      ["border:hot", 5, 20, 40, 46]
+    ]
+  },
+  "gui/gui_air_compressor": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 19, 12, 42, 55],
+      ["bar", 81, 38, 3, 13],
+      ["bar", 91, 38, 3, 13],
+      ["bar", 86, 40, 3, 11],
+      ["strip:paper", 176, 0, 14, 14],
+      ["slots", 22, 28, 36, 36],
+      ["slots", 79, 53, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["up:green", 32, 12, 16, 16],
+      ["border:hot", 20, 20, 40, 46]
+    ]
+  },
+  "gui/gui_amadron": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 202]
+    ]
+  },
+  "gui/gui_assembly_controller": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 9, 13, 42, 55],
+      ["well", 66, 22, 32, 39],
+      ["well", 69, 33, 26, 26],
+      ["slots", 12, 29, 36, 36],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["up:green", 22, 13, 16, 16],
+      ["border:hot", 10, 21, 40, 46]
+    ]
+  },
+  "gui/gui_charging_station": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 183],
+      ["border", 38, 18, 42, 55],
+      ["border", 88, 42, 41, 45],
+      ["strip:paper", 177, 0, 13, 16],
+      ["slots", 7, 24, 18, 72],
+      ["slots", 41, 34, 36, 36],
+      ["slots", 90, 44, 18, 18],
+      ["slots", 27, 78, 18, 18],
+      ["slots", 7, 100, 162, 54],
+      ["slots", 7, 158, 162, 18],
+      ["up:green", 51, 18, 16, 16],
+      ["border:hot", 39, 26, 40, 46]
+    ]
+  },
+  "gui/gui_gas_lift": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:blue", 0, 0, 176, 166],
+      ["border", 7, 12, 42, 55],
+      ["meter", 79, 14, 18, 66],
+      ["spark", 61, 65, 4, 17],
+      ["slots", 10, 28, 36, 36],
+      ["slots", 54, 47, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["up:green", 20, 12, 16, 16],
+      ["border:hot", 8, 20, 40, 46]
+    ]
+  },
+  "gui/gui_hacking": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:teal", 0, 0, 176, 238],
+      ["strip:steel", 196, 65, 18, 8],
+      ["strip:steel", 198, 62, 14, 3],
+      ["strip:steel", 198, 73, 14, 3]
+    ]
+  },
+  "gui/gui_inventory_searcher": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 130],
+      ["well", 75, 18, 26, 26],
+      ["slots", 7, 47, 162, 54],
+      ["slots", 7, 105, 162, 18]
+    ]
+  },
+  "gui/gui_item_searcher": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["well", 143, 20, 26, 26],
+      ["meter", 155, 51, 14, 108],
+      ["slots", 7, 51, 144, 108]
+    ]
+  },
+  "gui/gui_kerosene_lamp": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 151, 14, 18, 66],
+      ["slots", 131, 21, 18, 18],
+      ["slots", 131, 54, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/gui_liquid_compressor": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 7, 12, 42, 55],
+      ["meter", 85, 14, 18, 66],
+      ["slots", 61, 21, 18, 18],
+      ["slots", 10, 28, 36, 36],
+      ["slots", 61, 54, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["up:green", 20, 12, 16, 16],
+      ["border:hot", 8, 20, 40, 46]
+    ]
+  },
+  "gui/gui_liquid_hopper": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:teal", 0, 0, 176, 166],
+      ["border", 44, 12, 42, 55],
+      ["meter", 115, 14, 18, 66],
+      ["slots", 47, 28, 36, 36],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["up:green", 57, 12, 16, 16],
+      ["border:hot", 45, 20, 40, 46]
+    ]
+  },
+  "gui/gui_logistics_requester": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 216],
+      ["slots", 7, 28, 162, 54],
+      ["slots", 7, 100, 162, 18],
+      ["slots", 7, 133, 162, 54],
+      ["slots", 7, 191, 162, 18]
+    ]
+  },
+  "gui/gui_omnidirectional_hopper": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:blue", 0, 0, 176, 166],
+      ["border", 19, 12, 42, 55],
+      ["slots", 22, 28, 36, 36],
+      ["slots", 67, 35, 90, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["up:green", 32, 12, 16, 16],
+      ["border:hot", 20, 20, 40, 46]
+    ]
+  },
+  "gui/gui_pastebin": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 183, 202]
+    ]
+  },
+  "gui/gui_pneumatic_door_base": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 19, 12, 42, 55],
+      ["slots", 22, 28, 36, 36],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["up:green", 32, 12, 16, 16],
+      ["border:hot", 20, 20, 40, 46]
+    ]
+  },
+  "gui/gui_pressure_chamber": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 44, 12, 42, 55],
+      ["slots", 47, 28, 36, 36],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["up:green", 57, 12, 16, 16],
+      ["border:hot", 45, 20, 40, 46]
+    ]
+  },
+  "gui/gui_refinery": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 190],
+      ["well", 7, 16, 165, 78],
+      ["bar", 56, 40, 10, 4],
+      ["bar", 56, 55, 10, 4],
+      ["bar", 56, 70, 10, 4],
+      ["slots", 7, 107, 162, 54],
+      ["slots", 7, 165, 162, 18]
+    ]
+  },
+  "gui/gui_security_station": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 239],
+      ["border", 124, 45, 42, 55],
+      ["slots", 16, 21, 90, 126],
+      ["slots", 127, 61, 36, 36],
+      ["slots", 7, 156, 162, 54],
+      ["slots", 7, 214, 162, 18],
+      ["up:green", 137, 45, 16, 16],
+      ["border:hot", 125, 53, 40, 46]
+    ]
+  },
+  "gui/gui_sentry_turret": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 184],
+      ["border", 19, 12, 42, 55],
+      ["slots", 22, 28, 36, 36],
+      ["slots", 79, 37, 72, 18],
+      ["slots", 7, 101, 162, 54],
+      ["slots", 7, 159, 162, 18],
+      ["up:green", 32, 12, 16, 16],
+      ["border:hot", 20, 20, 40, 46]
+    ]
+  },
+  "gui/gui_tube_module": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 183, 191],
+      ["well", 4, 4, 175, 14],
+      ["well", 6, 47, 171, 39],
+      ["strip:paper", 183, 0, 15, 12]
+    ]
+  },
+  "gui/gui_vacuum_pump": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["border", 67, 12, 42, 55],
+      ["slots", 70, 28, 36, 36],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["up:green", 80, 12, 16, 16],
+      ["border:hot", 68, 20, 40, 46]
+    ]
+  },
+  "gui/icon/gui_copy": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["copy", 1, 1, 14, 14]
+    ]
+  },
+  "gui/icon/gui_delete": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["delete", 2, 1, 12, 14]
+    ]
+  },
+  "gui/icon/gui_info": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["info:blue", 1, 1, 14, 14]
+    ]
+  },
+  "gui/icon/gui_no_problem": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["check:green", 1, 1, 14, 14]
+    ]
+  },
+  "gui/icon/gui_paste": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["clipboard", 2, 1, 12, 14]
+    ]
+  },
+  "gui/icon/gui_pastebin_icon": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["file", 1, 1, 14, 14]
+    ]
+  },
+  "gui/icon/gui_problem": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["alert", 1, 1, 14, 14]
+    ]
+  },
+  "gui/icon/gui_redo": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["reset", 1, 1, 14, 14]
+    ]
+  },
+  "gui/icon/gui_undo": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["revert", 1, 1, 14, 14]
+    ]
+  },
+  "gui/icon/gui_upgrade": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["up:green", 2, 2, 12, 12]
+    ]
+  },
+  "gui/icon/gui_x_button": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["cross", 2, 2, 12, 12]
+    ]
+  },
+  "gui/jei/explosion": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["explosion", 3, 3, 10, 10]
+    ]
+  },
+  "gui/widget/widget_amadron_offer": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 73, 35],
+      ["slots", 5, 14, 18, 18],
+      ["slots", 50, 14, 18, 18]
+    ]
+  },
+  "gui/widget/widget_energy": {
+    "w": 32,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["dual:red", 1, 0, 30, 42]
+    ]
+  },
+  "gui/widget/widget_tank": {
+    "w": 16,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["ticks", 0, 3, 16, 57]
+    ]
+  },
+  "gui/widget/widget_temperature": {
+    "w": 18,
+    "h": 50,
+    "scale": 2,
+    "parts": [
+      ["thermometer", 0, 0, 12, 50],
+      ["gauge", 12, 0, 6, 50]
+    ]
+  },
+  "gui/widget/widget_vertical_scrollbar": {
+    "w": 26,
+    "h": 15,
+    "scale": 4,
+    "parts": [
+      ["hatch", 0, 0, 12, 15],
+      ["well", 12, 0, 14, 15]
+    ]
+  }
+}

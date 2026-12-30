@@ -1,0 +1,10 @@
+{
+  "gui/sprites/tooltip_hunger_outline": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["foodOutline", 0, 0, 9, 9]
+    ]
+  }
+}

@@ -50,7 +50,8 @@
     "gui/sprites/slot",
     "gui/sprites/tab_selected",
     "gui/sprites/tab_unselected",
-    "jei/gui/debug"
+    "jei/gui/debug",
+    "gui/sprites/brewing_stand_background"
   ],
   "olympus": [
     "gui/sprites/buttons/danger/hovered",

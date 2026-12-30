@@ -416,7 +416,9 @@
     "models/armor/unaffected_copper_layer_1",
     "models/armor/unaffected_copper_layer_2",
     "models/armor/weathered_copper_layer_1",
-    "models/armor/weathered_copper_layer_2"
+    "models/armor/weathered_copper_layer_2",
+    "gui/container/weathering_station",
+    "gui/jei/weathering_recipe"
   ],
   "mcwfurnitures": [
     "block/acacia_handle",

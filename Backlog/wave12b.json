@@ -903,7 +903,8 @@
     "item/module_geothermal_generator_unit",
     "item/module_solar_recharging_unit",
     "item/solar_panel",
-    "item/turbine_blade"
+    "item/turbine_blade",
+    "gui/creative_tab"
   ],
   "mekanismtools": [
     "entity/shield/bronze",
@@ -989,7 +990,8 @@
     "models/armor/refined_obsidian_layer_1",
     "models/armor/refined_obsidian_layer_2",
     "models/armor/steel_layer_1",
-    "models/armor/steel_layer_2"
+    "models/armor/steel_layer_2",
+    "gui/creative_tab"
   ],
   "mininggadgets": [
     "block/minerslight",
@@ -1069,7 +1071,8 @@
     "particle/playerparticle",
     "particle/snowflake1",
     "particle/snowflake2",
-    "particle/snowflake3"
+    "particle/snowflake3",
+    "gui/modificationtable"
   ],
   "mysticalagradditions": [
     "block/awakened_draconium_crux",
@@ -1212,7 +1215,57 @@
     "parcool_guide/logo_round",
     "parcool_guide/skilltree",
     "parcool_guide/stamina",
-    "parcool_guide/zipline"
+    "parcool_guide/zipline",
+    "gui/panel/setting/background",
+    "gui/panel/setting/card",
+    "gui/panel/setting/surface",
+    "gui/panel/setting/top",
+    "gui/panel/skilltree/background",
+    "gui/panel/skilltree/surface",
+    "gui/panel/skilltree/top",
+    "gui/parcool_screen",
+    "gui/sprites/hud/stamina_bright_overlay",
+    "gui/sprites/hud/stamina_empty",
+    "gui/sprites/hud/stamina_exhausted_empty",
+    "gui/sprites/hud/stamina_exhausted_full",
+    "gui/sprites/hud/stamina_exhausted_half",
+    "gui/sprites/hud/stamina_flush",
+    "gui/sprites/hud/stamina_full",
+    "gui/sprites/hud/stamina_half",
+    "gui/sprites/hud/stamina_inexhaustible_empty",
+    "gui/sprites/hud/stamina_inexhaustible_full",
+    "gui/sprites/hud/stamina_inexhaustible_half",
+    "gui/sprites/icon/action_frame_locked",
+    "gui/sprites/icon/action_frame_unavailable",
+    "gui/sprites/icon/action_frame_unlocked",
+    "gui/sprites/icon/basic_button_inactive",
+    "gui/sprites/icon/basic_button_off",
+    "gui/sprites/icon/basic_button_off_hover",
+    "gui/sprites/icon/basic_button_on",
+    "gui/sprites/icon/basic_button_on_hover",
+    "gui/sprites/icon/basic_switch_inactive",
+    "gui/sprites/icon/basic_switch_off",
+    "gui/sprites/icon/basic_switch_off_hover",
+    "gui/sprites/icon/basic_switch_on",
+    "gui/sprites/icon/basic_switch_on_hover",
+    "gui/sprites/icon/brewing_recipe_box",
+    "gui/sprites/icon/button_back",
+    "gui/sprites/icon/button_close",
+    "gui/sprites/icon/button_expand",
+    "gui/sprites/icon/button_hamburger",
+    "gui/sprites/icon/button_home",
+    "gui/sprites/icon/button_shrink",
+    "gui/sprites/icon/experience_box",
+    "gui/sprites/icon/experience_box_overlay",
+    "gui/sprites/icon/setting_button",
+    "gui/sprites/icon/setting_button_hover",
+    "gui/sprites/icon/settings_actions",
+    "gui/sprites/icon/settings_animations",
+    "gui/sprites/icon/settings_controls",
+    "gui/sprites/icon/settings_links",
+    "gui/sprites/icon/settings_options",
+    "gui/sprites/icon/toggle_button_off",
+    "gui/sprites/icon/toggle_button_on"
   ],
   "pipez": [
     "block/energy_pipe",
@@ -1227,7 +1280,9 @@
     "item/infinity_upgrade",
     "item/ultimate_upgrade",
     "item/upgrade_slot",
-    "item/wrench"
+    "item/wrench",
+    "gui/container/extract",
+    "gui/container/filter"
   ],
   "refinedstorage_quartz_arsenal": [
     "item/wireless_crafting_grid/active",
@@ -1237,7 +1292,8 @@
     "item/time_in_a_bottle"
   ],
   "trashslot": [
-    "item/trashcan"
+    "item/trashcan",
+    "gui/slot"
   ],
   "wirelesschargers": [
     "block/copper_block",
@@ -1308,6 +1364,13 @@
     "block/machine_wireless_router_error",
     "block/netcable",
     "block/terminal",
-    "item/connector_upgrade"
+    "item/connector_upgrade",
+    "gui/controller",
+    "gui/guielements",
+    "gui/router",
+    "gui/sidegui"
+  ],
+  "zeta": [
+    "gui/general_icons"
   ]
 }

@@ -1,6 +1,7 @@
 const {ink,glyph,signs}=require('../interface.cjs')
 const {on,rot,scale,fill,trace,path,box,dot,palette,shine,dim,repeat}=require('./enamel.cjs')
 const strokes={
+  ...require('./panel_symbols.cjs').strokes,
   apple:'M12 7C-3 0 3 25 12 20C21 25 27 0 12 7ZM12 6L15 2M12 6L7 3',
   arrows:'M3 6H21M3 18H21M12 2V8M12 16V22',axes:'M3 8L8 3M3 8V3H8M21 8L16 3M21 3V8H16M6 20V12M3 16L6 12L9 16'+
     'M18 12V20M15 16L18 20L21 16',

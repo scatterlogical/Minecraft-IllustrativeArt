@@ -6,7 +6,13 @@
     "trims/color_palettes/gravitite": "Retain indexed lookup colours for runtime swaps.",
     "font/logomarks": "Font glyph sheet. Preserve metrics, code points and layout.",
     "trims/color_palettes/golden_amber": "Retain indexed lookup colours for runtime swaps.",
-    "trims/color_palettes/zanite": "Retain indexed lookup colours for runtime swaps."
+    "trims/color_palettes/zanite": "Retain indexed lookup colours for runtime swaps.",
+    "gui/title/panorama/panorama_0": "Mod-provided panorama screenshot from a demonstration world",
+    "gui/title/panorama/panorama_1": "Mod-provided panorama screenshot from a demonstration world",
+    "gui/title/panorama/panorama_2": "Mod-provided panorama screenshot from a demonstration world",
+    "gui/title/panorama/panorama_3": "Mod-provided panorama screenshot from a demonstration world",
+    "gui/title/panorama/panorama_4": "Mod-provided panorama screenshot from a demonstration world",
+    "gui/title/panorama/panorama_5": "Mod-provided panorama screenshot from a demonstration world"
   },
   "review": {}
 }

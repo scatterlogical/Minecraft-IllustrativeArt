@@ -1,0 +1,248 @@
+{
+  "gui/cooking_pot": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["well", 119, 17, 26, 7],
+      ["well", 119, 25, 26, 22],
+      ["spark", 54, 56, 4, 10],
+      ["spark", 48, 59, 5, 7],
+      ["spark", 59, 59, 5, 7],
+      ["bar", 48, 67, 16, 3],
+      ["panel:paper", 176, 15, 24, 17],
+      ["spark", 180, 19, 16, 9],
+      ["strip:gold", 176, 0, 17, 15],
+      ["spark:gold", 180, 4, 9, 7],
+      ["strip:paper", 176, 32, 8, 20],
+      ["panel:green", 0, 168, 20, 37],
+      ["slots", 29, 16, 54, 36],
+      ["slots", 91, 54, 18, 18],
+      ["slots", 123, 54, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/fd_icons": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["food:dark", 0, 0, 9, 9],
+      ["food:red", 9, 0, 9, 9],
+      ["food:red", 18, 0, 9, 9],
+      ["food:gold", 27, 0, 9, 9],
+      ["food:gold", 36, 0, 8, 9],
+      ["heart:outline", 0, 9, 9, 8],
+      ["heart:blue", 9, 9, 9, 8],
+      ["heart:half", 18, 9, 9, 8]
+    ]
+  },
+  "gui/hanging_signs/canvas": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:sand", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/canvas_black": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:black", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/canvas_blue": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:blue", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/canvas_brown": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:brown", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/canvas_cyan": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:cyan", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/canvas_gray": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:gray", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/canvas_green": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:green", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/canvas_light_blue": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:light_blue", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/canvas_light_gray": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:light_gray", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/canvas_lime": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:lime", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/canvas_magenta": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:magenta", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/canvas_orange": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:orange", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/canvas_pink": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:pink", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/canvas_purple": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:purple", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/canvas_red": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:red", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/canvas_white": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:white", 0, 0, 16, 16]
+    ]
+  },
+  "gui/hanging_signs/canvas_yellow": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:yellow", 0, 0, 16, 16]
+    ]
+  },
+  "gui/jei/cutting_board": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 118, 58],
+      ["well", 15, 7, 18, 18],
+      ["well", 4, 29, 40, 22],
+      ["panel:paper", 0, 58, 36, 18],
+      ["well", 17, 62, 15, 10],
+      ["progress:rightHot", 49, 21, 22, 15],
+      ["planks", 4, 30, 40, 20]
+    ]
+  },
+  "gui/jei/decomposition": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 118, 58],
+      ["spark", 51, 9, 15, 20],
+      ["spark", 12, 13, 9, 10],
+      ["well", 8, 25, 18, 18],
+      ["well", 92, 25, 18, 18],
+      ["spark", 41, 39, 9, 10],
+      ["spark:blue", 54, 39, 5, 9],
+      ["spark:red", 67, 40, 9, 9],
+      ["panel:paper", 119, 0, 18, 18],
+      ["progress:rightHot", 52, 22, 22, 15],
+      ["bulb", 51, 9, 15, 20],
+      ["fire", 41, 39, 9, 10],
+      ["fluid", 54, 39, 5, 9]
+    ]
+  },
+  "gui/sprites/recipe_book/cooking_pot_disabled": {
+    "w": 26,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["!pan:off", 0, 0, 26, 16],
+      ["cross", 3, 6, 6, 7]
+    ]
+  },
+  "gui/sprites/recipe_book/cooking_pot_disabled_highlighted": {
+    "w": 26,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["!pan:hot", 0, 0, 26, 16],
+      ["cross", 3, 6, 6, 7]
+    ]
+  },
+  "gui/sprites/recipe_book/cooking_pot_enabled": {
+    "w": 26,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["!pan:green", 0, 0, 26, 16],
+      ["check", 3, 6, 6, 7]
+    ]
+  },
+  "gui/sprites/recipe_book/cooking_pot_enabled_highlighted": {
+    "w": 26,
+    "h": 16,
+    "scale": 4,
+    "parts": [
+      ["!pan:hot", 0, 0, 26, 16],
+      ["check", 3, 6, 6, 7]
+    ]
+  }
+}

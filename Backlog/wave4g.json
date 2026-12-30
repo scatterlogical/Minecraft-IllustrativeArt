@@ -367,7 +367,10 @@
     "overlay/split_line_symbols",
     "overlay/state_lock_symbols",
     "overlay/waterloggable_symbols",
-    "overlay/yslope_symbols"
+    "overlay/yslope_symbols",
+    "gui/framing_saw",
+    "gui/framing_saw_jei",
+    "gui/powered_framing_saw"
   ],
   "rechiseledcreate": [
     "block/acacia_window_bars_end",

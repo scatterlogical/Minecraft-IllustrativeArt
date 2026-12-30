@@ -12,7 +12,13 @@
     "particle/soul_base_7": "Verified fully transparent renderer pass.",
     "particle/steam_jet_0": "Verified fully transparent renderer pass.",
     "particle/steam_jet_22": "Verified fully transparent renderer pass.",
-    "particle/wifi_0": "Verified fully transparent renderer pass."
+    "particle/wifi_0": "Verified fully transparent renderer pass.",
+    "gui/title/background/panorama_0": "Mod-provided panorama screenshot from a demonstration world",
+    "gui/title/background/panorama_1": "Mod-provided panorama screenshot from a demonstration world",
+    "gui/title/background/panorama_2": "Mod-provided panorama screenshot from a demonstration world",
+    "gui/title/background/panorama_3": "Mod-provided panorama screenshot from a demonstration world",
+    "gui/title/background/panorama_4": "Mod-provided panorama screenshot from a demonstration world",
+    "gui/title/background/panorama_5": "Mod-provided panorama screenshot from a demonstration world"
   },
   "review": {}
 }

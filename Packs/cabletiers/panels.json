@@ -1,0 +1,95 @@
+{
+  "gui/advanced_filter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 223, 181],
+      ["slots", 104, 22, 18, 18]
+    ]
+  },
+  "gui/elite_disk_interface": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 229],
+      ["panel:paper", 180, 0, 30, 82],
+      ["slots", 186, 5, 18, 72],
+      ["slots", 7, 19, 162, 36],
+      ["slots", 43, 74, 18, 54],
+      ["slots", 115, 74, 18, 54],
+      ["slots", 7, 146, 162, 54],
+      ["slots", 7, 204, 162, 18]
+    ]
+  },
+  "gui/elite_generic": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 155],
+      ["panel:paper", 180, 0, 30, 82],
+      ["slots", 186, 5, 18, 72],
+      ["slots", 7, 19, 162, 36],
+      ["slots", 7, 72, 162, 54],
+      ["slots", 7, 130, 162, 18]
+    ]
+  },
+  "gui/mega_disk_interface": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 301],
+      ["panel:paper", 180, 0, 30, 82],
+      ["slots", 186, 5, 18, 72],
+      ["slots", 7, 19, 162, 108],
+      ["slots", 43, 146, 18, 54],
+      ["slots", 115, 146, 18, 54],
+      ["slots", 7, 218, 162, 54],
+      ["slots", 7, 276, 162, 18]
+    ]
+  },
+  "gui/mega_generic": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 227],
+      ["panel:paper", 180, 0, 30, 82],
+      ["slots", 186, 5, 18, 72],
+      ["slots", 7, 19, 162, 108],
+      ["slots", 7, 144, 162, 54],
+      ["slots", 7, 202, 162, 18]
+    ]
+  },
+  "gui/ultra_disk_interface": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 265],
+      ["panel:paper", 180, 0, 30, 82],
+      ["slots", 186, 5, 18, 72],
+      ["slots", 7, 19, 162, 72],
+      ["slots", 43, 110, 18, 54],
+      ["slots", 115, 110, 18, 54],
+      ["slots", 7, 182, 162, 54],
+      ["slots", 7, 240, 162, 18]
+    ]
+  },
+  "gui/ultra_generic": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 191],
+      ["panel:paper", 180, 0, 30, 82],
+      ["slots", 186, 5, 18, 72],
+      ["slots", 7, 19, 162, 72],
+      ["slots", 7, 108, 162, 54],
+      ["slots", 7, 166, 162, 18]
+    ]
+  }
+}

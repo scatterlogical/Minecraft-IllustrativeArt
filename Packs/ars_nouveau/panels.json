@@ -1,0 +1,1043 @@
+{
+  "gui/advancements/backgrounds/sourcestone": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tile:purple", 0, 0, 16, 16]
+    ]
+  },
+  "gui/bundle": {
+    "w": 128,
+    "h": 128,
+    "scale": 2,
+    "parts": [
+      ["slots", 0, 0, 18, 18],
+      ["strip", 0, 18, 1, 24],
+      ["slots", 0, 43, 18, 18],
+      ["cross", 1, 44, 16, 16]
+    ]
+  },
+  "gui/clear_bar": {
+    "w": 47,
+    "h": 15,
+    "scale": 4,
+    "parts": [
+      ["strip", 0, 0, 47, 15]
+    ]
+  },
+  "gui/clear_icon": {
+    "w": 41,
+    "h": 12,
+    "scale": 4,
+    "parts": [
+      ["cross", 2, 2, 9, 8]
+    ]
+  },
+  "gui/collapse_inventory": {
+    "w": 14,
+    "h": 3,
+    "scale": 8,
+    "parts": [
+      ["up", 0, 0, 14, 3]
+    ]
+  },
+  "gui/craft_clear": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["reset:purple", 0, 0, 9, 9]
+    ]
+  },
+  "gui/crafting_terminal": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 186, 249],
+      ["well", 185, 19, 17, 55],
+      ["slots", 12, 20, 162, 54],
+      ["slots", 12, 156, 162, 54],
+      ["slots", 12, 214, 162, 18],
+      ["slots", 31, 88, 54, 54],
+      ["progress:right", 92, 106, 22, 16],
+      ["well", 120, 101, 28, 28]
+    ]
+  },
+  "gui/crafting_terminal_expanded": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["paper", 0, 0, 186, 249],
+      ["well", 185, 19, 17, 55],
+      ["slots", 12, 20, 162, 126],
+      ["slots", 12, 156, 162, 54],
+      ["slots", 12, 214, 162, 18]
+    ]
+  },
+  "gui/create_icon": {
+    "w": 50,
+    "h": 12,
+    "scale": 2,
+    "parts": [
+      ["check", 2, 2, 11, 8]
+    ]
+  },
+  "gui/create_paper": {
+    "w": 56,
+    "h": 15,
+    "scale": 2,
+    "parts": [
+      ["strip", 0, 0, 56, 15]
+    ]
+  },
+  "gui/doc_spellstyle_icon_block": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["frame:dark", 3, 3, 8, 8]
+    ]
+  },
+  "gui/doc_spellstyle_icon_cube": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["box:dark", 3, 2, 8, 10]
+    ]
+  },
+  "gui/doc_spellstyle_icon_none": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["axes:dark", 3, 3, 8, 8]
+    ]
+  },
+  "gui/doc_spellstyle_icon_sphere": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["circle:dark", 3, 3, 8, 8]
+    ]
+  },
+  "gui/documentation/doc_button_back": {
+    "w": 12,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["revert:off", 0, 0, 12, 9]
+    ]
+  },
+  "gui/documentation/doc_button_back_hover": {
+    "w": 12,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["revert:paper", 0, 0, 12, 9]
+    ]
+  },
+  "gui/documentation/doc_button_chapter": {
+    "w": 118,
+    "h": 14,
+    "scale": 2,
+    "parts": [
+      ["border:paper", 0, 0, 118, 14]
+    ]
+  },
+  "gui/documentation/doc_button_chapter2": {
+    "w": 105,
+    "h": 14,
+    "scale": 2,
+    "parts": [
+      ["border:paper", 0, 0, 105, 14]
+    ]
+  },
+  "gui/documentation/doc_button_chapter2_selected": {
+    "w": 105,
+    "h": 14,
+    "scale": 2,
+    "parts": [
+      ["border:gold", 0, 0, 105, 14]
+    ]
+  },
+  "gui/documentation/doc_button_chapter3": {
+    "w": 92,
+    "h": 14,
+    "scale": 2,
+    "parts": [
+      ["border:paper", 0, 0, 92, 14]
+    ]
+  },
+  "gui/documentation/doc_button_chapter3_selected": {
+    "w": 92,
+    "h": 14,
+    "scale": 2,
+    "parts": [
+      ["border:gold", 0, 0, 92, 14]
+    ]
+  },
+  "gui/documentation/doc_button_chapter4": {
+    "w": 79,
+    "h": 14,
+    "scale": 2,
+    "parts": [
+      ["border:paper", 0, 0, 79, 14]
+    ]
+  },
+  "gui/documentation/doc_button_chapter4_selected": {
+    "w": 79,
+    "h": 14,
+    "scale": 2,
+    "parts": [
+      ["border:gold", 0, 0, 79, 14]
+    ]
+  },
+  "gui/documentation/doc_button_chapter_selected": {
+    "w": 118,
+    "h": 14,
+    "scale": 2,
+    "parts": [
+      ["border:gold", 0, 0, 118, 14]
+    ]
+  },
+  "gui/documentation/doc_button_chapter_text_only": {
+    "w": 118,
+    "h": 14,
+    "scale": 2,
+    "parts": [
+      ["border:paper", 0, 0, 118, 14]
+    ]
+  },
+  "gui/documentation/doc_button_next_page_left": {
+    "w": 14,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["revert:off", 0, 0, 14, 8]
+    ]
+  },
+  "gui/documentation/doc_button_next_page_left_hover": {
+    "w": 14,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["revert:paper", 0, 0, 14, 8]
+    ]
+  },
+  "gui/documentation/doc_button_next_page_right": {
+    "w": 14,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["reset:off", 0, 0, 14, 8]
+    ]
+  },
+  "gui/documentation/doc_button_next_page_right_hover": {
+    "w": 14,
+    "h": 8,
+    "scale": 8,
+    "parts": [
+      ["reset:paper", 0, 0, 14, 8]
+    ]
+  },
+  "gui/documentation/doc_button_section": {
+    "w": 118,
+    "h": 27,
+    "scale": 2,
+    "parts": [
+      ["border:paper", 0, 0, 118, 27]
+    ]
+  },
+  "gui/documentation/doc_detail_brewing_stand": {
+    "w": 112,
+    "h": 58,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 20, 22, 22],
+      ["border", 43, 0, 22, 22],
+      ["border", 26, 33, 22, 22],
+      ["border", 48, 33, 22, 22],
+      ["border", 70, 33, 22, 22],
+      ["arrow", 95, 20, 16, 20]
+    ]
+  },
+  "gui/documentation/doc_detail_chapter_header": {
+    "w": 118,
+    "h": 22,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 118, 22]
+    ]
+  },
+  "gui/documentation/doc_detail_crafting_grid": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 22, 22],
+      ["border", 21, 0, 22, 22],
+      ["border", 42, 0, 22, 22],
+      ["border", 0, 21, 22, 22],
+      ["border", 21, 21, 22, 22],
+      ["border", 42, 21, 22, 22],
+      ["border", 0, 42, 22, 22],
+      ["border", 21, 42, 22, 22],
+      ["border", 42, 42, 22, 22]
+    ]
+  },
+  "gui/documentation/doc_detail_crafting_table": {
+    "w": 105,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 22, 22],
+      ["border", 21, 0, 22, 22],
+      ["border", 42, 0, 22, 22],
+      ["border", 0, 21, 22, 22],
+      ["border", 21, 21, 22, 22],
+      ["border", 42, 21, 22, 22],
+      ["border", 0, 42, 22, 22],
+      ["border", 21, 42, 22, 22],
+      ["border", 42, 42, 22, 22],
+      ["arrow", 64, 22, 16, 20],
+      ["border", 83, 21, 22, 22]
+    ]
+  },
+  "gui/documentation/doc_detail_enchanting_apparatus": {
+    "w": 92,
+    "h": 127,
+    "scale": 2,
+    "parts": [
+      ["circle", 3, 1, 86, 86],
+      ["sigil", 20, 25, 22, 30],
+      ["border", 48, 34, 22, 22],
+      ["strip", 1, 94, 90, 2],
+      ["border", 35, 103, 22, 22]
+    ]
+  },
+  "gui/documentation/doc_detail_frame_glyph_attributes": {
+    "w": 118,
+    "h": 14,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 118, 14]
+    ]
+  },
+  "gui/documentation/doc_detail_frame_item": {
+    "w": 22,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["border", 0, 0, 22, 22]
+    ]
+  },
+  "gui/documentation/doc_detail_frame_pedestal": {
+    "w": 22,
+    "h": 22,
+    "scale": 4,
+    "parts": [
+      ["panel", 0, 0, 22, 22]
+    ]
+  },
+  "gui/documentation/doc_detail_imbuement_chamber": {
+    "w": 92,
+    "h": 127,
+    "scale": 2,
+    "parts": [
+      ["circle", 3, 1, 86, 86],
+      ["gem", 20, 25, 22, 30],
+      ["border", 48, 34, 22, 22],
+      ["strip", 1, 94, 90, 2],
+      ["border", 35, 103, 22, 22]
+    ]
+  },
+  "gui/documentation/doc_detail_ring": {
+    "w": 64,
+    "h": 64,
+    "scale": 2,
+    "parts": [
+      ["circle", 0, 0, 64, 64]
+    ]
+  },
+  "gui/documentation/doc_detail_scribes_table": {
+    "w": 92,
+    "h": 127,
+    "scale": 2,
+    "parts": [
+      ["circle", 3, 1, 86, 86],
+      ["book", 20, 25, 22, 30],
+      ["border", 48, 34, 22, 22],
+      ["strip", 1, 94, 90, 2],
+      ["border", 35, 103, 22, 22]
+    ]
+  },
+  "gui/documentation/doc_detail_search_results": {
+    "w": 70,
+    "h": 85,
+    "scale": 2,
+    "parts": [
+      ["find", 0, 0, 70, 85]
+    ]
+  },
+  "gui/documentation/doc_detail_smelting": {
+    "w": 64,
+    "h": 46,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 64, 46]
+    ]
+  },
+  "gui/documentation/doc_detail_underline": {
+    "w": 118,
+    "h": 6,
+    "scale": 2,
+    "parts": [
+      ["strip", 0, 0, 118, 6]
+    ]
+  },
+  "gui/documentation/doc_frame_image": {
+    "w": 108,
+    "h": 81,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 108, 81]
+    ]
+  },
+  "gui/documentation/doc_frame_splash_page": {
+    "w": 124,
+    "h": 162,
+    "scale": 2,
+    "parts": [
+      ["border:gold", 0, 0, 124, 162]
+    ]
+  },
+  "gui/documentation/doc_frame_threads": {
+    "w": 98,
+    "h": 130,
+    "scale": 2,
+    "parts": [
+      ["border", 0, 0, 98, 87],
+      ["strip", 0, 87, 98, 10],
+      ["strip", 0, 97, 98, 10],
+      ["strip", 0, 107, 98, 10],
+      ["strip", 0, 117, 98, 10]
+    ]
+  },
+  "gui/documentation/doc_icon_air": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["air:dark", 0, 0, 10, 10]
+    ]
+  },
+  "gui/documentation/doc_icon_alchemancy_glyph": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["test_tube:dark", 0, 0, 10, 10]
+    ]
+  },
+  "gui/documentation/doc_icon_augment_available": {
+    "w": 8,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["spark:dark", 0, 0, 8, 10]
+    ]
+  },
+  "gui/documentation/doc_icon_augment_unavailable": {
+    "w": 8,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["spark:gold", 0, 0, 8, 10]
+    ]
+  },
+  "gui/documentation/doc_icon_conjuration": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["wand:dark", 0, 0, 10, 10]
+    ]
+  },
+  "gui/documentation/doc_icon_earth": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["peak:dark", 0, 0, 10, 10]
+    ]
+  },
+  "gui/documentation/doc_icon_effect": {
+    "w": 8,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["feather:dark", 0, 0, 8, 10]
+    ]
+  },
+  "gui/documentation/doc_icon_fire": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["fire:dark", 0, 0, 10, 10]
+    ]
+  },
+  "gui/documentation/doc_icon_form": {
+    "w": 8,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["orb:dark", 0, 0, 8, 10]
+    ]
+  },
+  "gui/documentation/doc_icon_manipulation": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["hand:dark", 0, 0, 9, 10]
+    ]
+  },
+  "gui/documentation/doc_icon_thread_tier1": {
+    "w": 7,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["circle:gold", 0, 0, 7, 7]
+    ]
+  },
+  "gui/documentation/doc_icon_thread_tier2": {
+    "w": 7,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["stud:gold", 0, 0, 7, 7]
+    ]
+  },
+  "gui/documentation/doc_icon_thread_tier3": {
+    "w": 7,
+    "h": 7,
+    "scale": 8,
+    "parts": [
+      ["gem:gold", 0, 0, 7, 7]
+    ]
+  },
+  "gui/documentation/doc_icon_tier1": {
+    "w": 7,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["roman1:off", 2, 0, 3, 10]
+    ]
+  },
+  "gui/documentation/doc_icon_tier2": {
+    "w": 7,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["roman2:off", 1, 0, 5, 10]
+    ]
+  },
+  "gui/documentation/doc_icon_tier3": {
+    "w": 7,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["roman3:off", 0, 0, 7, 10]
+    ]
+  },
+  "gui/documentation/doc_icon_water": {
+    "w": 10,
+    "h": 10,
+    "scale": 8,
+    "parts": [
+      ["fluid:dark", 0, 0, 10, 10]
+    ]
+  },
+  "gui/documentation/doc_save_bar": {
+    "w": 56,
+    "h": 15,
+    "scale": 2,
+    "parts": [
+      ["strip", 0, 0, 56, 15]
+    ]
+  },
+  "gui/documentation/doc_search_bar": {
+    "w": 110,
+    "h": 15,
+    "scale": 2,
+    "parts": [
+      ["strip", 0, 0, 110, 15]
+    ]
+  },
+  "gui/documentation/doc_spellstyle_slider": {
+    "w": 5,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["frame", 0, 0, 5, 9]
+    ]
+  },
+  "gui/documentation/doc_spellstyle_slider_bar": {
+    "w": 106,
+    "h": 7,
+    "scale": 2,
+    "parts": [
+      ["strip", 0, 0, 106, 7]
+    ]
+  },
+  "gui/documentation/doc_spellstyle_slider_bar_filled": {
+    "w": 113,
+    "h": 7,
+    "scale": 2,
+    "parts": [
+      ["strip:gold", 0, 0, 113, 7]
+    ]
+  },
+  "gui/documentation_tab": {
+    "w": 23,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["!book:purple", 0, 0, 23, 20]
+    ]
+  },
+  "gui/expand_inventory": {
+    "w": 14,
+    "h": 3,
+    "scale": 8,
+    "parts": [
+      ["down", 0, 0, 14, 3]
+    ]
+  },
+  "gui/familiar_tab": {
+    "w": 23,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["!pig:purple", 0, 0, 23, 20]
+    ]
+  },
+  "gui/filter_tab_all": {
+    "w": 23,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["!grid:purple", 0, 0, 23, 20]
+    ]
+  },
+  "gui/filter_tab_all_selected": {
+    "w": 23,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["!grid:hot", 0, 0, 23, 20]
+    ]
+  },
+  "gui/filter_tab_tier1": {
+    "w": 23,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["!roman1:purple", 0, 0, 23, 20]
+    ]
+  },
+  "gui/filter_tab_tier1_selected": {
+    "w": 23,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["!roman1:hot", 0, 0, 23, 20]
+    ]
+  },
+  "gui/filter_tab_tier2": {
+    "w": 23,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["!roman2:purple", 0, 0, 23, 20]
+    ]
+  },
+  "gui/filter_tab_tier2_selected": {
+    "w": 23,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["!roman2:hot", 0, 0, 23, 20]
+    ]
+  },
+  "gui/filter_tab_tier3": {
+    "w": 23,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["!roman3:purple", 0, 0, 23, 20]
+    ]
+  },
+  "gui/filter_tab_tier3_selected": {
+    "w": 23,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["!roman3:hot", 0, 0, 23, 20]
+    ]
+  },
+  "gui/glyph_selected": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["border:purple", 0, 0, 18, 18]
+    ]
+  },
+  "gui/hanging_signs/archwood": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:umber", 0, 0, 16, 16]
+    ]
+  },
+  "gui/manabar_gui_border": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["border:gold", 6, 6, 102, 12],
+      ["vines:gold", 6, 19, 102, 31],
+      ["border:gold", 6, 51, 102, 17]
+    ]
+  },
+  "gui/manabar_gui_mana": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["strip:purple", 0, 0, 96, 6],
+      ["strip:purple", 0, 6, 96, 6],
+      ["strip:purple", 0, 12, 96, 6],
+      ["strip:purple", 0, 18, 96, 6],
+      ["strip:purple", 0, 24, 96, 6],
+      ["strip:purple", 0, 30, 96, 6],
+      ["strip:purple", 0, 36, 96, 6],
+      ["strip:purple", 0, 42, 96, 6],
+      ["strip:purple", 0, 48, 96, 6],
+      ["strip:purple", 0, 54, 96, 6],
+      ["strip:purple", 0, 60, 96, 6],
+      ["strip:purple", 0, 66, 96, 6],
+      ["strip:purple", 0, 72, 96, 6],
+      ["strip:purple", 0, 78, 96, 6],
+      ["strip:purple", 0, 84, 96, 6],
+      ["strip:purple", 0, 90, 96, 6],
+      ["strip:purple", 0, 96, 96, 6],
+      ["strip:purple", 0, 102, 96, 6],
+      ["strip:purple", 0, 108, 96, 6],
+      ["strip:purple", 0, 114, 96, 6],
+      ["strip:purple", 0, 120, 96, 6],
+      ["strip:purple", 0, 126, 96, 6],
+      ["strip:purple", 0, 132, 96, 6],
+      ["strip:purple", 0, 138, 96, 6],
+      ["strip:purple", 0, 144, 96, 6],
+      ["strip:purple", 0, 150, 96, 6],
+      ["strip:purple", 0, 156, 96, 6],
+      ["strip:purple", 0, 162, 96, 6],
+      ["strip:purple", 0, 168, 96, 6],
+      ["strip:purple", 0, 174, 96, 6],
+      ["strip:purple", 0, 180, 96, 6],
+      ["strip:purple", 0, 186, 96, 6],
+      ["strip:purple", 0, 192, 96, 6]
+    ]
+  },
+  "gui/particles_icon": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["spark:purple", 2, 3, 10, 9]
+    ]
+  },
+  "gui/recipe_book": {
+    "w": 9,
+    "h": 9,
+    "scale": 8,
+    "parts": [
+      ["list:purple", 0, 0, 9, 9]
+    ]
+  },
+  "gui/save_bar": {
+    "w": 56,
+    "h": 15,
+    "scale": 2,
+    "parts": [
+      ["strip", 0, 0, 56, 15]
+    ]
+  },
+  "gui/schools/abjuration_tooltip": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["shield:pink", 3, 3, 10, 10]
+    ]
+  },
+  "gui/schools/air_tooltip": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["air:gold", 3, 3, 10, 10]
+    ]
+  },
+  "gui/schools/conjuration_tooltip": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["wand:cyan", 3, 3, 10, 10]
+    ]
+  },
+  "gui/schools/earth_tooltip": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["tree:green", 3, 3, 10, 10]
+    ]
+  },
+  "gui/schools/fire_tooltip": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["fire:red", 3, 3, 10, 10]
+    ]
+  },
+  "gui/schools/manipulation_tooltip": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["hand:orange", 3, 3, 9, 10]
+    ]
+  },
+  "gui/schools/water_tooltip": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["fluid:blue", 3, 3, 10, 10]
+    ]
+  },
+  "gui/scroll_ball": {
+    "w": 12,
+    "h": 12,
+    "scale": 8,
+    "parts": [
+      ["orb:gold", 0, 0, 12, 12]
+    ]
+  },
+  "gui/search_paper": {
+    "w": 72,
+    "h": 15,
+    "scale": 2,
+    "parts": [
+      ["strip", 0, 0, 72, 15]
+    ]
+  },
+  "gui/search_sync": {
+    "w": 44,
+    "h": 13,
+    "scale": 4,
+    "parts": [
+      ["find", 7, 3, 31, 7]
+    ]
+  },
+  "gui/settings_dynamic_light_off": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bulb:dark", 0, 0, 16, 16]
+    ]
+  },
+  "gui/settings_dynamic_light_on": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["bulb:gold", 0, 0, 16, 16]
+    ]
+  },
+  "gui/settings_summon_lily": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!pig:off", 0, 0, 16, 16]
+    ]
+  },
+  "gui/settings_tab": {
+    "w": 23,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["!list:purple", 0, 0, 23, 20]
+    ]
+  },
+  "gui/settings_unsummon_lily": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["!pig:light", 0, 0, 16, 16]
+    ]
+  },
+  "gui/sort_order": {
+    "w": 44,
+    "h": 13,
+    "scale": 4,
+    "parts": [
+      ["up", 0, 0, 10, 10],
+      ["down", 12, 0, 10, 10]
+    ]
+  },
+  "gui/sort_type": {
+    "w": 44,
+    "h": 13,
+    "scale": 4,
+    "parts": [
+      ["list", 0, 0, 10, 10],
+      ["list", 12, 0, 10, 10]
+    ]
+  },
+  "gui/sound_icon": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["up:off", 3, 2, 8, 10]
+    ]
+  },
+  "gui/sound_test_icon": {
+    "w": 37,
+    "h": 12,
+    "scale": 4,
+    "parts": [
+      ["up:gold", 3, 2, 6, 8]
+    ]
+  },
+  "gui/speed_icon": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["right", 2, 3, 10, 8]
+    ]
+  },
+  "gui/spell_book_template": {
+    "w": 290,
+    "h": 188,
+    "scale": 2,
+    "parts": [
+      ["book", 0, 0, 290, 188]
+    ]
+  },
+  "gui/spell_glyph_slot": {
+    "w": 22,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["border", 0, 0, 22, 20]
+    ]
+  },
+  "gui/spell_name_paper": {
+    "w": 109,
+    "h": 15,
+    "scale": 2,
+    "parts": [
+      ["strip", 0, 0, 109, 15]
+    ]
+  },
+  "gui/spell_style_tab": {
+    "w": 23,
+    "h": 20,
+    "scale": 4,
+    "parts": [
+      ["!wand:purple", 0, 0, 23, 20]
+    ]
+  },
+  "gui/spell_tab": {
+    "w": 18,
+    "h": 13,
+    "scale": 8,
+    "parts": [
+      ["tab:purple", 0, 0, 18, 13]
+    ]
+  },
+  "gui/spell_tab_selected": {
+    "w": 18,
+    "h": 13,
+    "scale": 8,
+    "parts": [
+      ["tab:pink", 0, 0, 18, 13]
+    ]
+  },
+  "gui/spellstyle_button_big": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["border", 0, 0, 16, 16]
+    ]
+  },
+  "gui/spellstyle_button_empty": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["border", 0, 0, 14, 14]
+    ]
+  },
+  "gui/spellstyle_preview_color": {
+    "w": 106,
+    "h": 16,
+    "scale": 2,
+    "parts": [
+      ["strip", 0, 0, 106, 16]
+    ]
+  },
+  "gui/spellstyle_selected": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["border:gold", 0, 0, 16, 16]
+    ]
+  },
+  "gui/spike_icon": {
+    "w": 14,
+    "h": 14,
+    "scale": 8,
+    "parts": [
+      ["arrow", 2, 3, 10, 8]
+    ]
+  },
+  "gui/storage_tab1": {
+    "w": 22,
+    "h": 13,
+    "scale": 4,
+    "parts": [
+      ["tab:purple", 0, 0, 22, 13]
+    ]
+  }
+}

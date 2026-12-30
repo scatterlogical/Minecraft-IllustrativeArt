@@ -1,0 +1,210 @@
+{
+  "gui/container/background": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 73, 176, 91],
+      ["slots", 7, 81, 162, 54],
+      ["slots", 7, 139, 162, 18]
+    ]
+  },
+  "gui/container/blank": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 72]
+    ]
+  },
+  "gui/container/blank_right_gauge": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 19, 0, 138, 72],
+      ["panel:paper", 158, 0, 18, 72]
+    ]
+  },
+  "gui/container/buffer": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["energy:off", 0, 0, 12, 20],
+      ["energy:red", 12, 0, 12, 20]
+    ]
+  },
+  "gui/container/button_ov": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:steel", 0, 0, 56, 25]
+    ]
+  },
+  "gui/container/ender_blank": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:navy", 19, 0, 157, 72]
+    ]
+  },
+  "gui/container/ender_widget": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 15, 15],
+      ["!grid", 15, 0, 15, 15],
+      ["!tag", 30, 0, 15, 15],
+      ["!gear", 45, 0, 15, 15],
+      ["!dust", 60, 0, 15, 15],
+      ["!torch", 75, 0, 15, 15],
+      ["!up", 90, 0, 15, 15],
+      ["!gear", 0, 30, 17, 17],
+      ["!orb", 17, 30, 17, 17],
+      ["!axes", 34, 30, 17, 17],
+      ["!cross", 51, 30, 17, 17],
+      ["panel", 0, 15, 15, 15],
+      ["!grid", 15, 15, 15, 15],
+      ["!tag", 30, 15, 15, 15],
+      ["!gear", 45, 15, 15, 15],
+      ["!dust", 60, 15, 15, 15],
+      ["!torch", 75, 15, 15, 15],
+      ["!up", 90, 15, 15, 15],
+      ["!gear", 0, 47, 17, 17],
+      ["!orb", 17, 47, 17, 17],
+      ["!axes", 34, 47, 17, 17],
+      ["!cross", 51, 47, 17, 17],
+      ["panel:navy", 0, 64, 12, 12],
+      ["panel:green", 12, 64, 12, 12],
+      ["panel:paper", 24, 64, 12, 12],
+      ["panel:blue", 0, 76, 12, 12],
+      ["panel:red", 12, 76, 12, 12]
+    ]
+  },
+  "gui/container/energy": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 18, 72],
+      ["panel:paper", 0, 73, 176, 91],
+      ["strip:red", 0, 164, 10, 64],
+      ["slots", 7, 81, 162, 54],
+      ["slots", 7, 139, 162, 18]
+    ]
+  },
+  "gui/container/energy_blank": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 19, 0, 157, 72]
+    ]
+  },
+  "gui/container/slot/ov_bucket_up": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["bucket:off", 3, 3, 12, 12]
+    ]
+  },
+  "gui/container/slot/ov_card": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["file:off", 4, 3, 10, 12]
+    ]
+  },
+  "gui/container/slot/ov_discharge": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["border:off", 5, 3, 8, 11]
+    ]
+  },
+  "gui/container/slot/ov_energy": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["energy:off", 4, 3, 10, 13]
+    ]
+  },
+  "gui/container/slot/ov_filter": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["filter:off", 3, 3, 12, 12]
+    ]
+  },
+  "gui/container/slot/ov_speed_up": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["up:off", 3, 3, 12, 12]
+    ]
+  },
+  "gui/container/slot/ov_stack_up": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["stack:off", 3, 3, 12, 12]
+    ]
+  },
+  "gui/container/slot/slot": {
+    "w": 18,
+    "h": 18,
+    "scale": 8,
+    "parts": [
+      ["well:off", 0, 0, 18, 18]
+    ]
+  },
+  "gui/container/widget": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel", 0, 0, 15, 15],
+      ["!grid", 15, 0, 15, 15],
+      ["!tag", 30, 0, 15, 15],
+      ["!gear", 45, 0, 15, 15],
+      ["!dust", 60, 0, 15, 15],
+      ["!torch", 75, 0, 15, 15],
+      ["!up", 90, 0, 15, 15],
+      ["!gear", 0, 30, 17, 17],
+      ["!orb", 17, 30, 17, 17],
+      ["!axes", 34, 30, 17, 17],
+      ["!cross", 51, 30, 17, 17],
+      ["panel", 0, 15, 15, 15],
+      ["!grid", 15, 15, 15, 15],
+      ["!tag", 30, 15, 15, 15],
+      ["!gear", 45, 15, 15, 15],
+      ["!dust", 60, 15, 15, 15],
+      ["!torch", 75, 15, 15, 15],
+      ["!up", 90, 15, 15, 15],
+      ["!gear", 0, 47, 17, 17],
+      ["!orb", 17, 47, 17, 17],
+      ["!axes", 34, 47, 17, 17],
+      ["!cross", 51, 47, 17, 17]
+    ]
+  },
+  "gui/ov_energy": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["strip:off", 0, 0, 72, 8],
+      ["strip:red", 0, 8, 72, 8]
+    ]
+  }
+}

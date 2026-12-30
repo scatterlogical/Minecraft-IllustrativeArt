@@ -1,0 +1,129 @@
+{
+  "gui/hanging_signs/skyroot": {
+    "w": 16,
+    "h": 16,
+    "scale": 8,
+    "parts": [
+      ["signboard:lime", 0, 0, 16, 16]
+    ]
+  },
+  "gui/inventory/accessories": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["screen", 7, 7, 51, 72],
+      ["slots", 58, 7, 54, 72],
+      ["slots", 115, 17, 36, 36],
+      ["slots", 153, 27, 18, 18],
+      ["slots", 115, 61, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/inventory/accessories_creative": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 194, 166],
+      ["screen", 7, 7, 51, 72],
+      ["slots", 58, 7, 54, 72],
+      ["slots", 115, 17, 36, 36],
+      ["slots", 153, 27, 18, 18],
+      ["slots", 115, 61, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18],
+      ["slots", 171, 141, 18, 18]
+    ]
+  },
+  "gui/menu/altar": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["well", 111, 30, 26, 26],
+      ["spark", 57, 38, 13, 11],
+      ["slots", 55, 16, 18, 18],
+      ["slots", 55, 52, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/menu/freezer": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["well", 111, 30, 26, 26],
+      ["spark", 57, 38, 13, 11],
+      ["slots", 55, 16, 18, 18],
+      ["slots", 55, 52, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/menu/incubator": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 166],
+      ["meter", 103, 16, 9, 54],
+      ["spark", 74, 38, 13, 11],
+      ["slots", 72, 16, 18, 18],
+      ["slots", 72, 52, 18, 18],
+      ["slots", 7, 83, 162, 54],
+      ["slots", 7, 141, 162, 18]
+    ]
+  },
+  "gui/menu/jei_render": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 84, 28],
+      ["slots", 7, 5, 18, 18],
+      ["slots", 59, 5, 18, 18]
+    ]
+  },
+  "gui/menu/lore_backing": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 256, 199],
+      ["slots", 47, 116, 162, 54],
+      ["slots", 47, 174, 162, 18]
+    ]
+  },
+  "gui/menu/lore_book": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["book", 0, 0, 234, 105]
+    ]
+  },
+  "gui/menu/sun_altar": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 79]
+    ]
+  },
+  "gui/perks/skins/skins": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:steel", 0, 0, 176, 184],
+      ["well", 7, 119, 162, 58],
+      ["slots", 7, 101, 162, 18]
+    ]
+  }
+}

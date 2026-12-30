@@ -1,0 +1,67 @@
+{
+  "gui/advanced_exporter_importer": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 155],
+      ["panel:paper", 180, 0, 30, 82],
+      ["slots", 186, 5, 18, 72],
+      ["slots", 7, 19, 162, 36],
+      ["slots", 7, 72, 162, 54],
+      ["slots", 7, 130, 162, 18]
+    ]
+  },
+  "gui/diamond_crafter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 245],
+      ["panel:paper", 180, 0, 30, 82],
+      ["slots", 186, 5, 18, 72],
+      ["slots", 7, 19, 162, 126],
+      ["slots", 7, 162, 162, 54],
+      ["slots", 7, 220, 162, 18]
+    ]
+  },
+  "gui/gold_crafter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 209],
+      ["panel:paper", 180, 0, 30, 82],
+      ["slots", 186, 5, 18, 72],
+      ["slots", 7, 19, 162, 90],
+      ["slots", 7, 126, 162, 54],
+      ["slots", 7, 184, 162, 18]
+    ]
+  },
+  "gui/iron_crafter": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 173],
+      ["panel:paper", 180, 0, 30, 82],
+      ["slots", 186, 5, 18, 72],
+      ["slots", 7, 19, 162, 54],
+      ["slots", 7, 90, 162, 54],
+      ["slots", 7, 148, 162, 18]
+    ]
+  },
+  "gui/netherite_crafter": {
+    "w": 512,
+    "h": 512,
+    "scale": 1,
+    "parts": [
+      ["panel:paper", 0, 0, 176, 281],
+      ["panel:paper", 180, 0, 30, 82],
+      ["slots", 186, 5, 18, 72],
+      ["slots", 7, 19, 162, 162],
+      ["slots", 7, 198, 162, 54],
+      ["slots", 7, 256, 162, 18]
+    ]
+  }
+}

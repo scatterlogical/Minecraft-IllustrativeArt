@@ -1,0 +1,15 @@
+{
+  "gui/modificationtable": {
+    "w": 256,
+    "h": 256,
+    "scale": 2,
+    "parts": [
+      ["panel:paper", 23, 0, 176, 166],
+      ["panel:paper", 0, 76, 23, 32],
+      ["spark", 4, 80, 15, 24],
+      ["slots", 6, 83, 18, 18],
+      ["slots", 30, 83, 162, 54],
+      ["slots", 30, 141, 162, 18]
+    ]
+  }
+}
