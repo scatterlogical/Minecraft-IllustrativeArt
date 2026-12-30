@@ -1,0 +1,15 @@
+{
+  "namespace": "neo_auth",
+  "version": "1.0.1",
+  "native": {
+    "gui/sprites/widget/microsoft_button": "Preserve original identity or technical resource",
+    "gui/sprites/widget/microsoft_button_disabled": "Preserve original identity or technical resource",
+    "gui/sprites/widget/microsoft_button_focused": "Preserve original identity or technical resource",
+    "gui/sprites/widget/mojang_button": "Preserve original identity or technical resource",
+    "gui/sprites/widget/mojang_button_disabled": "Preserve original identity or technical resource",
+    "gui/sprites/widget/mojang_button_focused": "Preserve original identity or technical resource"
+  },
+  "review": {
+    "gui/session_status": "Check source layout, scaling or renderer use"
+  }
+}

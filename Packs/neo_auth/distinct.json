@@ -1,0 +1,12 @@
+[
+  [
+    "gui/sprites/widget/blank_button",
+    "gui/sprites/widget/blank_button_disabled",
+    "gui/sprites/widget/blank_button_focused"
+  ],
+  [
+    "gui/sprites/widget/copy_button",
+    "gui/sprites/widget/copy_button_disabled",
+    "gui/sprites/widget/copy_button_focused"
+  ]
+]

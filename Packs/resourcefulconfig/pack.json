@@ -1,0 +1,12 @@
+{
+  "namespace": "resourcefulconfig",
+  "version": "3.0.11",
+  "native": {
+    "gui/sprites/icons/curseforge": "Preserve original identity or technical resource",
+    "gui/sprites/icons/modrinth": "Preserve original identity or technical resource"
+  },
+  "review": {
+    "gui/sprites/accent": "Check source layout, scaling or renderer use",
+    "gui/sprites/header": "Check source layout, scaling or renderer use"
+  }
+}

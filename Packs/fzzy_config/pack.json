@@ -1,0 +1,19 @@
+{
+  "namespace": "fzzy_config",
+  "version": "0.7.7+fix1+1.21+neoforge",
+  "native": {},
+  "review": {
+    "gui/sprites/widget/dashed": "Check source layout, scaling or renderer use",
+    "gui/sprites/widget/popup/divider": "Check source layout, scaling or renderer use",
+    "gui/sprites/widget/preset_frame": "Check source layout, scaling or renderer use",
+    "gui/sprites/widget/preset_frame_hovered": "Check source layout, scaling or renderer use",
+    "gui/sprites/widget/scroll/creative/scroller_overlay": "Check source layout, scaling or renderer use",
+    "gui/sprites/widget/scroll/creative/scroller_overlay_highlighted": "Check source layout, scaling or renderer use",
+    "gui/sprites/widget/validation/color/hsl_border": "Check source layout, scaling or renderer use",
+    "gui/sprites/widget/validation/color/hsl_border_highlighted": "Check source layout, scaling or renderer use",
+    "gui/sprites/widget/validation/color/hsl_center": "Check source layout, scaling or renderer use",
+    "gui/sprites/widget/validation/color/hsl_center_desat": "Check source layout, scaling or renderer use",
+    "gui/sprites/widget/validation/color/hsl_crosshair": "Check source layout, scaling or renderer use",
+    "gui/sprites/widget/validation/ingredient/frame": "Check source layout, scaling or renderer use"
+  }
+}

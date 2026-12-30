@@ -226,3 +226,14 @@ buckets, PneumaticCraft armour overlays, KubeJS bucket tint, Exposure frames and
 The master build produced 287 packs and 43926 PNG paths per size. All 86 independent Wave 8 archives
 matched their batch and master copies byte for byte. Both combined archives passed CRC checks and
 preserved the individual assets and all 922 atlas source entries.
+
+## Wave 9
+
+Each row links to the path decisions for one batch. Run Workshop/Run.cmd with the batch ID.
+Atlas counts compare frame count and aspect ratio against Full ObservedAtlas v1.7.
+Unobserved artwork needs client verification. Timing and UV alignment are unverified in game.
+The per-mod archives were checked against the combined build at both sizes.
+
+| Batch | Packs | Illustrated | Native | Review | Atlas matches | Unobserved |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [wave9a](wave9a.csv) | 3 | 139 | 8 | 15 | 0 | 139 |
