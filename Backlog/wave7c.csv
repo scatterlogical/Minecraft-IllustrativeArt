@@ -1,0 +1,790 @@
+namespace,version,path,treatment,note
+cataclysm,3.33,armor/bloom_stone_pauldrons,review,Needs dedicated drawing or model verification
+cataclysm,3.33,armor/bone_reptile_armor,review,Needs dedicated drawing or model verification
+cataclysm,3.33,armor/cursium_armor,review,Needs dedicated drawing or model verification
+cataclysm,3.33,armor/cursium_armor_ghost,review,Needs dedicated drawing or model verification
+cataclysm,3.33,armor/cursium_armor_legs,review,Needs dedicated drawing or model verification
+cataclysm,3.33,armor/ignitium_armor,review,Needs dedicated drawing or model verification
+cataclysm,3.33,armor/ignitium_armor_legs,review,Needs dedicated drawing or model verification
+cataclysm,3.33,armor/ignitium_elytra_chestplate,review,Needs dedicated drawing or model verification
+cataclysm,3.33,armor/monstrous_helm,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/abyssal_egg,illustrated,
+cataclysm,3.33,block/abyssal_egg_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_abyss,illustrated,
+cataclysm,3.33,block/altar_of_amethyst,illustrated,
+cataclysm,3.33,block/altar_of_fire/altar_fire_0,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altar_fire_1,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altar_fire_2,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altar_fire_3,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altar_fire_4,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altar_fire_5,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altar_fire_6,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altar_fire_7,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altar_of_fire,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altarfire_0,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altarfire_1,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altarfire_2,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altarfire_3,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altarfire_4,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altarfire_5,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altarfire_6,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_fire/altarfire_7,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/altar_of_void,illustrated,
+cataclysm,3.33,block/ancient_metal_block,illustrated,
+cataclysm,3.33,block/azure_seastone,illustrated,
+cataclysm,3.33,block/azure_seastone_bricks,illustrated,
+cataclysm,3.33,block/azure_seastone_ink_mural/cindaria,illustrated,
+cataclysm,3.33,block/azure_seastone_ink_mural/clawdian,illustrated,
+cataclysm,3.33,block/azure_seastone_ink_mural/harvest,illustrated,
+cataclysm,3.33,block/azure_seastone_ink_mural/hippocamtus,illustrated,
+cataclysm,3.33,block/azure_seastone_ink_mural/sea,illustrated,
+cataclysm,3.33,block/azure_seastone_ink_mural/smithing,illustrated,
+cataclysm,3.33,block/azure_seastone_ink_mural/thunder,illustrated,
+cataclysm,3.33,block/azure_seastone_ink_mural/underworld,illustrated,
+cataclysm,3.33,block/azure_seastone_ink_mural/urchinkin,illustrated,
+cataclysm,3.33,block/azure_seastone_ink_mural/wisdom,illustrated,
+cataclysm,3.33,block/azure_seastone_pillar,illustrated,
+cataclysm,3.33,block/azure_seastone_pillar_top,illustrated,
+cataclysm,3.33,block/azure_seastone_tiles,illustrated,
+cataclysm,3.33,block/black_steel_block,illustrated,
+cataclysm,3.33,block/blackstone_pillar,illustrated,
+cataclysm,3.33,block/blackstone_pillar_top,illustrated,
+cataclysm,3.33,block/boss_respawner,illustrated,
+cataclysm,3.33,block/chiseled_azure_seastone,illustrated,
+cataclysm,3.33,block/chiseled_azure_seastone_pillar,illustrated,
+cataclysm,3.33,block/chiseled_azure_seastone_pillar_mid,illustrated,
+cataclysm,3.33,block/chiseled_azure_seastone_pillar_reverse,illustrated,
+cataclysm,3.33,block/chiseled_azure_seastone_pillar_top,illustrated,
+cataclysm,3.33,block/chiseled_end_stone_bricks,illustrated,
+cataclysm,3.33,block/chiseled_obsidian_bricks,illustrated,
+cataclysm,3.33,block/chiseled_purpur_block,illustrated,
+cataclysm,3.33,block/chiseled_stone_brick_pillar,illustrated,
+cataclysm,3.33,block/chiseled_stone_brick_pillar_top,illustrated,
+cataclysm,3.33,block/chorus_planks,illustrated,
+cataclysm,3.33,block/chorus_stem,illustrated,
+cataclysm,3.33,block/chorus_trapdoor,illustrated,
+cataclysm,3.33,block/cursed_tombstone_off,illustrated,
+cataclysm,3.33,block/cursed_tombstone_on,illustrated,
+cataclysm,3.33,block/cursium_block,illustrated,
+cataclysm,3.33,block/curved_seastone/cindaria_1,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/cindaria_2,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/cindaria_3,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/cindaria_4,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/clawdian_1,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/clawdian_2,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/clawdian_3,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/clawdian_4,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/hippocamtus_1,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/hippocamtus_2,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/hippocamtus_3,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/hippocamtus_4,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/scylla_1,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/scylla_2,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/scylla_3,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/scylla_4,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/scylla_5,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/scylla_6,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/scylla_7,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/scylla_8,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/scylla_9,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/curved_seastone/urchinkin,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/door_of_seal,illustrated,
+cataclysm,3.33,block/dungeon_block,illustrated,
+cataclysm,3.33,block/emp,illustrated,
+cataclysm,3.33,block/end_stone_pillar,illustrated,
+cataclysm,3.33,block/end_stone_pillar_top,illustrated,
+cataclysm,3.33,block/end_stone_teleport_trap_bricks_off,illustrated,
+cataclysm,3.33,block/end_stone_teleport_trap_bricks_on,illustrated,
+cataclysm,3.33,block/enderite_block,illustrated,
+cataclysm,3.33,block/frosted_stone_bricks,illustrated,
+cataclysm,3.33,block/frosted_stone_bricks_top,illustrated,
+cataclysm,3.33,block/goddess_statue,illustrated,
+cataclysm,3.33,block/ignitium_block,illustrated,
+cataclysm,3.33,block/mechanical_fusion_anvil,illustrated,
+cataclysm,3.33,block/mechanical_fusion_anvil_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,block/melting_netherrack_0,illustrated,
+cataclysm,3.33,block/melting_netherrack_1,illustrated,
+cataclysm,3.33,block/melting_netherrack_2,illustrated,
+cataclysm,3.33,block/melting_netherrack_3,illustrated,
+cataclysm,3.33,block/obsidian_bricks,illustrated,
+cataclysm,3.33,block/obsidian_explosion_trap_bricks_off,illustrated,
+cataclysm,3.33,block/obsidian_explosion_trap_bricks_on,illustrated,
+cataclysm,3.33,block/obsidian_pillar,illustrated,
+cataclysm,3.33,block/obsidian_pillar_top,illustrated,
+cataclysm,3.33,block/pointed_icicle_down_base,illustrated,
+cataclysm,3.33,block/pointed_icicle_down_frustum,illustrated,
+cataclysm,3.33,block/pointed_icicle_down_middle,illustrated,
+cataclysm,3.33,block/pointed_icicle_down_tip,illustrated,
+cataclysm,3.33,block/pointed_icicle_down_tip_merge,illustrated,
+cataclysm,3.33,block/pointed_icicle_up_base,illustrated,
+cataclysm,3.33,block/pointed_icicle_up_frustum,illustrated,
+cataclysm,3.33,block/pointed_icicle_up_middle,illustrated,
+cataclysm,3.33,block/pointed_icicle_up_tip,illustrated,
+cataclysm,3.33,block/pointed_icicle_up_tip_merge,illustrated,
+cataclysm,3.33,block/poison_spear_block,illustrated,
+cataclysm,3.33,block/polished_azure_seastone,illustrated,
+cataclysm,3.33,block/polished_end_stone,illustrated,
+cataclysm,3.33,block/polished_obsidian,illustrated,
+cataclysm,3.33,block/polished_sandstone,illustrated,
+cataclysm,3.33,block/purpur_tile_pillar,illustrated,
+cataclysm,3.33,block/purpur_tile_pillar_top,illustrated,
+cataclysm,3.33,block/purpur_tiles,illustrated,
+cataclysm,3.33,block/purpur_void_rune_trap_block_off,illustrated,
+cataclysm,3.33,block/purpur_void_rune_trap_block_on,illustrated,
+cataclysm,3.33,block/sandstone_falling_trap,illustrated,
+cataclysm,3.33,block/sandstone_ignite_trap_top_off,illustrated,
+cataclysm,3.33,block/sandstone_ignite_trap_top_on,illustrated,
+cataclysm,3.33,block/sandstone_poison_dart_trap_front_off,illustrated,
+cataclysm,3.33,block/sandstone_poison_dart_trap_front_on,illustrated,
+cataclysm,3.33,block/sandstone_poison_dart_trap_off_left,illustrated,
+cataclysm,3.33,block/sandstone_poison_dart_trap_off_right,illustrated,
+cataclysm,3.33,block/sandstone_poison_dart_trap_on_left,illustrated,
+cataclysm,3.33,block/sandstone_poison_dart_trap_on_right,illustrated,
+cataclysm,3.33,block/stone_pillar,illustrated,
+cataclysm,3.33,block/stone_pillar_top,illustrated,
+cataclysm,3.33,block/stone_tiles,illustrated,
+cataclysm,3.33,block/void_crystal,illustrated,
+cataclysm,3.33,block/void_infused_end_stone_bricks,illustrated,
+cataclysm,3.33,block/void_infused_end_stone_bricks_top,illustrated,
+cataclysm,3.33,block/void_lantern_block,illustrated,
+cataclysm,3.33,block/void_purpur_tiles,illustrated,
+cataclysm,3.33,block/void_stone,illustrated,
+cataclysm,3.33,block/witherite_block,illustrated,
+cataclysm,3.33,curiositem/belt_of_beginner,review,Needs dedicated drawing or model verification
+cataclysm,3.33,curiositem/belt_of_monstrosity,review,Needs dedicated drawing or model verification
+cataclysm,3.33,curiositem/berserker_soul_amulet,review,Needs dedicated drawing or model verification
+cataclysm,3.33,curiositem/berserker_soul_amulet_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,curiositem/blazing_grips,review,Needs dedicated drawing or model verification
+cataclysm,3.33,curiositem/blazing_grips_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,curiositem/chitin_claw,review,Needs dedicated drawing or model verification
+cataclysm,3.33,curiositem/sandstorm_in_a_bottle,review,Needs dedicated drawing or model verification
+cataclysm,3.33,curiositem/sticky_gloves,review,Needs dedicated drawing or model verification
+cataclysm,3.33,curiositem/sturdy_boots,review,Needs dedicated drawing or model verification
+cataclysm,3.33,curiositem/unbreakable_skull,review,Needs dedicated drawing or model verification
+cataclysm,3.33,curiositem/unbreakable_skull2,review,Needs dedicated drawing or model verification
+cataclysm,3.33,curiositem/vitality_ankh,review,Needs dedicated drawing or model verification
+cataclysm,3.33,entity/abyss_laser_beam,review,Check mapped mesh UVs
+cataclysm,3.33,entity/amethyst_cluster_projectile,review,Check mapped mesh UVs
+cataclysm,3.33,entity/amethyst_crab,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ancient_desert_stele,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ancient_remnant/ancient_remnant,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ancient_remnant/ancient_remnant_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ancient_remnant/modern_remnant,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ancient_remnant/sandstorm,review,Check mapped mesh UVs
+cataclysm,3.33,entity/coral_bardiche,review,Check mapped mesh UVs
+cataclysm,3.33,entity/coral_spear,review,Check mapped mesh UVs
+cataclysm,3.33,entity/cursed_sandstorm,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/coral_golem,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/coralssus_fire,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/coralssus_horn,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/coralssus_sponge_horn,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/coralssus_tube,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/deepling_1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/deepling_angler,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/deepling_angler_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/deepling_brute,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/deepling_brute_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/deepling_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/deepling_priest,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/deepling_priest_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/deepling_warlock,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/deepling_warlock_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/deepling_warlock_mark,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/deepling_warlock_mark1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/deepling_warlock_mark2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/lionfish,review,Check mapped mesh UVs
+cataclysm,3.33,entity/deepling/lionfish_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/draugar/aptrgangr,review,Check mapped mesh UVs
+cataclysm,3.33,entity/draugar/aptrgangr_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/draugar/axe_blade_0,review,Check mapped mesh UVs
+cataclysm,3.33,entity/draugar/axe_blade_1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/draugar/axe_blade_2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/draugar/axe_blade_3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/draugar/axe_blade_4,review,Check mapped mesh UVs
+cataclysm,3.33,entity/draugar/draugr,review,Check mapped mesh UVs
+cataclysm,3.33,entity/draugar/draugr_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/draugar/elite_draugr,review,Check mapped mesh UVs
+cataclysm,3.33,entity/draugar/elite_draugr_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/draugar/royal_draugr,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ender_golem,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ender_golem_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ender_guardian,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ender_guardian/new_ender_guardian,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ender_guardian/new_ender_guardian_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ender_guardian_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ender_ssap_bug,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ender_ssap_bug_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/factory/the_prowler,review,Check mapped mesh UVs
+cataclysm,3.33,entity/factory/the_prowler_0,review,Check mapped mesh UVs
+cataclysm,3.33,entity/factory/the_prowler_1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/factory/the_prowler_2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/factory/the_prowler_3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/factory/the_prowler_animated_0,review,Check mapped mesh UVs
+cataclysm,3.33,entity/factory/the_prowler_animated_1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/factory/the_prowler_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/factory/the_prowler_layer_0,review,Check mapped mesh UVs
+cataclysm,3.33,entity/factory/the_prowler_layer_1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/factory/the_prowler_layer_2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/factory/the_prowler_layer_3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/factory/the_watcher,review,Check mapped mesh UVs
+cataclysm,3.33,entity/factory/the_watcher_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/fire_bomb,review,Check mapped mesh UVs
+cataclysm,3.33,entity/flame_strike_sigil,review,Check mapped mesh UVs
+cataclysm,3.33,entity/harbinger/death_laser_beam,review,Check mapped mesh UVs
+cataclysm,3.33,entity/harbinger/harbinger_jet_0,review,Check mapped mesh UVs
+cataclysm,3.33,entity/harbinger/harbinger_jet_1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/harbinger/harbinger_jet_2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/harbinger/harbinger_jet_3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/harbinger/laser_beam,review,Check mapped mesh UVs
+cataclysm,3.33,entity/harbinger/the_harbinger,review,Check mapped mesh UVs
+cataclysm,3.33,entity/harbinger/the_harbinger_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/harbinger/the_harbinger_shield_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/harbinger/wither_homing_missile,review,Check mapped mesh UVs
+cataclysm,3.33,entity/harbinger/wither_howitzer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/harbinger/wither_missile,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_armor_crack1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_armor_crack2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_armor_crack3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_idle_0,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_idle_1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_idle_2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_idle_3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_idle_4,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_idle_5,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_idle_6,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_idle_7,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_shield,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_shield_crack1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_shield_crack2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_shield_crack3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_soul_idle_0,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_soul_idle_1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_soul_idle_2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_soul_idle_3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_soul_idle_4,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_soul_idle_5,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_soul_idle_6,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_soul_idle_7,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis/ignis_soul_shield,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis_fireball,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis_fireball_abyss,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignis_fireball_soul,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignited_berserker,review,Check mapped mesh UVs
+cataclysm,3.33,entity/ignited_berserker_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/koboleton/kobolediator,review,Check mapped mesh UVs
+cataclysm,3.33,entity/koboleton/kobolediator_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/koboleton/koboleton,review,Check mapped mesh UVs
+cataclysm,3.33,entity/koboleton/koboleton_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/koboleton/sandstorm,review,Check mapped mesh UVs
+cataclysm,3.33,entity/koboleton/wadjet,review,Check mapped mesh UVs
+cataclysm,3.33,entity/koboleton/wadjet_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/lava_bomb,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/abyss_mine,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/abyss_orb,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_grow_0,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_grow_1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_grow_2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_grow_3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_idle1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_idle2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_idle3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/dimensional_rift/abyss_black_hole_idle4,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_grow_0,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_grow_1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_grow_2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_grow_3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_idle1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_idle2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_idle3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/dimensional_rift/dimensional_rift_idle4,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/portal/abyss_blast_portal,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/portal/abyss_blast_portal_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_0,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_4,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_5,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_6,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_grow_7,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_idle_0,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_idle_1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_idle_2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/portal/abyss_portal_idle_3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/the_baby_leviathan,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/the_burning_leviathan,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/the_burning_leviathan_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/the_leviathan,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/the_leviathan_eye,review,Check mapped mesh UVs
+cataclysm,3.33,entity/leviathan/the_leviathan_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/maledictus/maledictus_armor,review,Check mapped mesh UVs
+cataclysm,3.33,entity/maledictus/maledictus_ghost,review,Check mapped mesh UVs
+cataclysm,3.33,entity/maledictus/phantom_arrow,review,Check mapped mesh UVs
+cataclysm,3.33,entity/maledictus/phantom_halberd,review,Check mapped mesh UVs
+cataclysm,3.33,entity/maledictus/phantom_halberd_discard,review,Check mapped mesh UVs
+cataclysm,3.33,entity/monstrosity/flare_bomb_inner,review,Check mapped mesh UVs
+cataclysm,3.33,entity/monstrosity/flare_bomb_outer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/monstrosity/netherite_ministrosity,review,Check mapped mesh UVs
+cataclysm,3.33,entity/monstrosity/netherite_ministrosity_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/monstrosity/netherite_monstrosity,review,Check mapped mesh UVs
+cataclysm,3.33,entity/monstrosity/netherite_monstrosity_flare_outer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/monstrosity/netherite_monstrosity_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/monstrosity/netherite_monstrosity_layer2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/monstrosity/new_flare_bomb,review,Check mapped mesh UVs
+cataclysm,3.33,entity/mr_amethyst_krabs,review,Check mapped mesh UVs
+cataclysm,3.33,entity/nameless_sorcerer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/netherite_monstrosity,review,Check mapped mesh UVs
+cataclysm,3.33,entity/netherite_monstrosity_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/player_ceraunus,review,Check mapped mesh UVs
+cataclysm,3.33,entity/poison_dart,review,Check mapped mesh UVs
+cataclysm,3.33,entity/revenant_body,review,Check mapped mesh UVs
+cataclysm,3.33,entity/revenant_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/revenant_shield,review,Check mapped mesh UVs
+cataclysm,3.33,entity/scylla/ceraunus,review,Check mapped mesh UVs
+cataclysm,3.33,entity/scylla/scylla,review,Check mapped mesh UVs
+cataclysm,3.33,entity/scylla/scylla_chain,review,Check mapped mesh UVs
+cataclysm,3.33,entity/scylla/scylla_eye,review,Check mapped mesh UVs
+cataclysm,3.33,entity/scylla/scylla_no_snake,review,Check mapped mesh UVs
+cataclysm,3.33,entity/scylla/scylla_snake,review,Check mapped mesh UVs
+cataclysm,3.33,entity/scylla/storm_serpent,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/cindaria,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/cindaria_armor,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/cindaria_body,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/cindaria_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/drowned_host,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/drowned_host_outer_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/hippocamtus,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/hippocamtus_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/jellyfish_armor,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/meat_boy,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/meat_boy_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/octo_ink,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/shrimp,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/shrimp_glow,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/spear/lightning_spear_0,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/spear/lightning_spear_1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/spear/lightning_spear_2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/spear/lightning_spear_3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/spear/lightning_spear_4,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/spear/lightning_spear_5,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/spear/water_spear_0,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/spear/water_spear_1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/spear/water_spear_2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/spear/water_spear_3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/spear/water_spear_4,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/spear/water_spear_5,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/symbiocto_close,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/symbiocto_open,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/urchinkin,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/urchinkin_layer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/wave,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/wave/wave_0,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/wave/wave_1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/wave/wave_2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/wave/wave_3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/sea/wave/wave_4,review,Check mapped mesh UVs
+cataclysm,3.33,entity/shulkerbullet,review,Check mapped mesh UVs
+cataclysm,3.33,entity/soul_flame_strike_sigil,review,Check mapped mesh UVs
+cataclysm,3.33,entity/tidal_hook,review,Check mapped mesh UVs
+cataclysm,3.33,entity/tidal_hook_chain,review,Check mapped mesh UVs
+cataclysm,3.33,entity/tidal_tentacle,review,Check mapped mesh UVs
+cataclysm,3.33,entity/tidal_tentacle_claws,review,Check mapped mesh UVs
+cataclysm,3.33,entity/void_howitzer,review,Check mapped mesh UVs
+cataclysm,3.33,entity/void_rune,review,Check mapped mesh UVs
+cataclysm,3.33,entity/void_scatter_arrow,review,Check mapped mesh UVs
+cataclysm,3.33,entity/void_vortex/void_vortex_grow_0,review,Check mapped mesh UVs
+cataclysm,3.33,entity/void_vortex/void_vortex_grow_1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/void_vortex/void_vortex_grow_2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/void_vortex/void_vortex_grow_3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/void_vortex/void_vortex_idle1,review,Check mapped mesh UVs
+cataclysm,3.33,entity/void_vortex/void_vortex_idle2,review,Check mapped mesh UVs
+cataclysm,3.33,entity/void_vortex/void_vortex_idle3,review,Check mapped mesh UVs
+cataclysm,3.33,entity/void_vortex/void_vortex_idle4,review,Check mapped mesh UVs
+cataclysm,3.33,gui/altar_of_amethyst_jei,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/ender_guardian_bar_base,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/ender_guardian_bar_overlay,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/harbinger_bar_base,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/harbinger_bar_overlay,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/ignis_bar_base,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/ignis_bar_overlay,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/ignis_soul_bar_base,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/ignis_soul_bar_overlay,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/leviathan_bar_base,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/leviathan_bar_overlay,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/leviathan_meltdown_bar_overlay,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/life_remain,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/life_remain_sans,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/life_remain_skull,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/maledictus_bar_base,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/maledictus_bar_overlay,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/maledictus_rage_bar_base,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/maledictus_rage_bar_overlay,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/monstrosity_bar_base,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/monstrosity_bar_overlay,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/remnant_bar_base,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/remnant_bar_overlay,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/remnant_rage_bar_base,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/remnant_rage_bar_overlay,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/scylla_bar_base,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/boss_bar/scylla_bar_overlay,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/effect_heart,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/flash_out,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/fusion,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/ministrosity,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/ministrosity2,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/sandstorm_icons,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/select_icon,review,Check interface layout and sprite bounds
+cataclysm,3.33,gui/unselect_icon,review,Check interface layout and sprite bounds
+cataclysm,3.33,item/abyss_eye,review,Check aspect and frame timing
+cataclysm,3.33,item/abyssal_sacrifice,illustrated,
+cataclysm,3.33,item/amethyst_crab_meat,illustrated,
+cataclysm,3.33,item/amethyst_crab_shell,illustrated,
+cataclysm,3.33,item/ancient_metal_ingot,illustrated,
+cataclysm,3.33,item/ancient_metal_nugget,illustrated,
+cataclysm,3.33,item/ancient_spear,illustrated,
+cataclysm,3.33,item/astrape,illustrated,
+cataclysm,3.33,item/athame,illustrated,
+cataclysm,3.33,item/azure_sea_shield,illustrated,
+cataclysm,3.33,item/belt_of_beginner,illustrated,
+cataclysm,3.33,item/belt_of_monstrosity,illustrated,
+cataclysm,3.33,item/berserker_soul_amulet,illustrated,
+cataclysm,3.33,item/black_steel_axe,illustrated,
+cataclysm,3.33,item/black_steel_hoe,illustrated,
+cataclysm,3.33,item/black_steel_ingot,illustrated,
+cataclysm,3.33,item/black_steel_nugget,illustrated,
+cataclysm,3.33,item/black_steel_pickaxe,illustrated,
+cataclysm,3.33,item/black_steel_shovel,illustrated,
+cataclysm,3.33,item/black_steel_sword,illustrated,
+cataclysm,3.33,item/black_steel_targe,illustrated,
+cataclysm,3.33,item/blazing_bone,illustrated,
+cataclysm,3.33,item/blazing_grips,illustrated,
+cataclysm,3.33,item/blood_clot,illustrated,
+cataclysm,3.33,item/bloom_stone_pauldrons,illustrated,
+cataclysm,3.33,item/bone_reptile_chestplate,illustrated,
+cataclysm,3.33,item/bone_reptile_helmet,illustrated,
+cataclysm,3.33,item/brontes,illustrated,
+cataclysm,3.33,item/brontes_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/bulwark_of_the_flame,illustrated,
+cataclysm,3.33,item/burning_ashes,review,Check aspect and frame timing
+cataclysm,3.33,item/ceraunus,illustrated,
+cataclysm,3.33,item/ceraunus_chain,illustrated,
+cataclysm,3.33,item/chain_of_soul_binding,illustrated,
+cataclysm,3.33,item/chitin_claw,illustrated,
+cataclysm,3.33,item/coral_chunk_blue,illustrated,
+cataclysm,3.33,item/coral_chunk_red,illustrated,
+cataclysm,3.33,item/coral_chunk_yellow,illustrated,
+cataclysm,3.33,item/coral_spear,illustrated,
+cataclysm,3.33,item/crystallized_coral,illustrated,
+cataclysm,3.33,item/crystallized_coral_fragments,illustrated,
+cataclysm,3.33,item/cursed_bow,illustrated,
+cataclysm,3.33,item/cursed_bow_ghost,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/cursed_eye,review,Check aspect and frame timing
+cataclysm,3.33,item/cursed_tombstone,illustrated,
+cataclysm,3.33,item/cursium_boots,illustrated,
+cataclysm,3.33,item/cursium_chestplate,illustrated,
+cataclysm,3.33,item/cursium_helmet,illustrated,
+cataclysm,3.33,item/cursium_ingot,illustrated,
+cataclysm,3.33,item/cursium_leggings,illustrated,
+cataclysm,3.33,item/cursium_upgrade_smithing_template,illustrated,
+cataclysm,3.33,item/desert_eye,illustrated,
+cataclysm,3.33,item/door_of_seal,illustrated,
+cataclysm,3.33,item/dying_ember,review,Check aspect and frame timing
+cataclysm,3.33,item/empty_ring_slot,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/empty_talisman_slot,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/empty_waist_slot,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/enderite_ingot,illustrated,
+cataclysm,3.33,item/essence_of_the_storm,review,Check aspect and frame timing
+cataclysm,3.33,item/final_fractal,illustrated,
+cataclysm,3.33,item/flame_eye,review,Check aspect and frame timing
+cataclysm,3.33,item/gauntlet_of_bulwark,illustrated,
+cataclysm,3.33,item/gauntlet_of_bulwark_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/gauntlet_of_guard,illustrated,
+cataclysm,3.33,item/gauntlet_of_guard_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/gauntlet_of_maelstrom,illustrated,
+cataclysm,3.33,item/gauntlet_of_maelstrom_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/ignitium_boots,illustrated,
+cataclysm,3.33,item/ignitium_chestplate,illustrated,
+cataclysm,3.33,item/ignitium_elytra_chestplate,illustrated,
+cataclysm,3.33,item/ignitium_helmet,illustrated,
+cataclysm,3.33,item/ignitium_ingot,illustrated,
+cataclysm,3.33,item/ignitium_leggings,illustrated,
+cataclysm,3.33,item/ignitium_upgrade_smithing_template,illustrated,
+cataclysm,3.33,item/infernal_forge,illustrated,
+cataclysm,3.33,item/infernal_forge_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/khopesh,illustrated,
+cataclysm,3.33,item/koboleton_bone,illustrated,
+cataclysm,3.33,item/lacrima,illustrated,
+cataclysm,3.33,item/laser_gatling,illustrated,
+cataclysm,3.33,item/laser_gatling_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/lava_power_cell,illustrated,
+cataclysm,3.33,item/lionfish,illustrated,
+cataclysm,3.33,item/lionfish_spike,illustrated,
+cataclysm,3.33,item/meat_shredder,illustrated,
+cataclysm,3.33,item/meat_shredder_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/mech_eye,review,Check aspect and frame timing
+cataclysm,3.33,item/modern_remnant_bucket,illustrated,
+cataclysm,3.33,item/monstrous_eye,review,Check aspect and frame timing
+cataclysm,3.33,item/monstrous_helm,illustrated,
+cataclysm,3.33,item/monstrous_horn,illustrated,
+cataclysm,3.33,item/music_disc_ancient_remnant,illustrated,
+cataclysm,3.33,item/music_disc_ender_guardian,illustrated,
+cataclysm,3.33,item/music_disc_ignis,illustrated,
+cataclysm,3.33,item/music_disc_maledictus,review,Check aspect and frame timing
+cataclysm,3.33,item/music_disc_netherite_monstrosity,illustrated,
+cataclysm,3.33,item/music_disc_scylla,illustrated,
+cataclysm,3.33,item/music_disc_the_cataclysmfarer,illustrated,
+cataclysm,3.33,item/music_disc_the_harbinger,illustrated,
+cataclysm,3.33,item/music_disc_the_leviathan,illustrated,
+cataclysm,3.33,item/necklace_of_the_desert,illustrated,
+cataclysm,3.33,item/necklace_of_tide,illustrated,
+cataclysm,3.33,item/netherforge,illustrated,
+cataclysm,3.33,item/netherite_effigy,illustrated,
+cataclysm,3.33,item/netherite_ministrosity_bucket,illustrated,
+cataclysm,3.33,item/new_gauntlet_of_bulwark,illustrated,
+cataclysm,3.33,item/new_gauntlet_of_bulwark_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/new_gauntlet_of_guard,illustrated,
+cataclysm,3.33,item/new_gauntlet_of_guard_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/overgrown_geode,illustrated,
+cataclysm,3.33,item/pointed_icicle,illustrated,
+cataclysm,3.33,item/remnant_skull,illustrated,
+cataclysm,3.33,item/ring_of_grudged,illustrated,
+cataclysm,3.33,item/sandstorm_in_a_bottle,illustrated,
+cataclysm,3.33,item/soul_render,illustrated,
+cataclysm,3.33,item/soul_render_ghost,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/sticky_gloves,illustrated,
+cataclysm,3.33,item/storm_eye,review,Check aspect and frame timing
+cataclysm,3.33,item/strange_key,review,Check aspect and frame timing
+cataclysm,3.33,item/sturdy_boots,illustrated,
+cataclysm,3.33,item/the_annihilator,illustrated,
+cataclysm,3.33,item/the_annihilator_ghost,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/the_baby_leviathan_bucket,illustrated,
+cataclysm,3.33,item/the_immolator,illustrated,
+cataclysm,3.33,item/the_immolator_ghost,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/the_incinerator,illustrated,
+cataclysm,3.33,item/tidal_claws,illustrated,
+cataclysm,3.33,item/unbreakable_skull,illustrated,
+cataclysm,3.33,item/urchin_spike,illustrated,
+cataclysm,3.33,item/vitality_ankh,illustrated,
+cataclysm,3.33,item/void_assualt_shoulder_weapon,illustrated,
+cataclysm,3.33,item/void_assualt_shoulder_weapon_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/void_core,illustrated,
+cataclysm,3.33,item/void_eye,review,Check aspect and frame timing
+cataclysm,3.33,item/void_forge,illustrated,
+cataclysm,3.33,item/void_forge_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/void_jaw,illustrated,
+cataclysm,3.33,item/void_scatter_arrow,illustrated,
+cataclysm,3.33,item/void_shard,illustrated,
+cataclysm,3.33,item/wither_assualt_shoulder_weapon,illustrated,
+cataclysm,3.33,item/wither_assualt_shoulder_weapon_layer,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/witherite_ingot,illustrated,
+cataclysm,3.33,item/wrath_of_desert,illustrated,
+cataclysm,3.33,item/wrath_of_desert_ghost,review,Needs dedicated drawing or model verification
+cataclysm,3.33,item/zweiender,illustrated,
+cataclysm,3.33,mob_effect/abyssal_burn,illustrated,
+cataclysm,3.33,mob_effect/abyssal_curse,illustrated,
+cataclysm,3.33,mob_effect/abyssal_fear,illustrated,
+cataclysm,3.33,mob_effect/blazing_brand,illustrated,
+cataclysm,3.33,mob_effect/blessing_of_amethyst,illustrated,
+cataclysm,3.33,mob_effect/bone_fracture,illustrated,
+cataclysm,3.33,mob_effect/curse_of_desert,illustrated,
+cataclysm,3.33,mob_effect/ghost_form,illustrated,
+cataclysm,3.33,mob_effect/ghost_sickness,illustrated,
+cataclysm,3.33,mob_effect/monstrous,illustrated,
+cataclysm,3.33,mob_effect/stun,illustrated,
+cataclysm,3.33,mob_effect/wetness,illustrated,
+cataclysm,3.33,particle/amethyst_crash_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/amethyst_crash_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/amethyst_crash_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/amethyst_crash_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/amethyst_crash_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/amethyst_crash_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/amethyst_crash_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/amethyst_crash_7,review,Check particle transparency and timing
+cataclysm,3.33,particle/amogus,review,Check particle transparency and timing
+cataclysm,3.33,particle/blast_dust_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/blast_dust_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/blast_dust_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/blast_dust_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/blast_dust_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/blast_dust_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/circle,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_algiz_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_algiz_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_algiz_10,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_algiz_11,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_algiz_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_algiz_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_algiz_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_algiz_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_algiz_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_algiz_7,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_algiz_8,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_algiz_9,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_flame,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_mark_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_mark_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_mark_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_mark_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_mark_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_mark_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/cursed_mark_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/custom_explosion_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/custom_explosion_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/custom_explosion_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/custom_explosion_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/custom_explosion_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/custom_explosion_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/custom_explosion_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/desert_glyph_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/desert_glyph_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/desert_glyph_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/desert_glyph_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/desert_glyph_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/desert_glyph_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/desert_glyph_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/desert_glyph_7,review,Check particle transparency and timing
+cataclysm,3.33,particle/desert_glyph_8,review,Check particle transparency and timing
+cataclysm,3.33,particle/em_pulse,review,Check particle transparency and timing
+cataclysm,3.33,particle/flame_jet_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/flame_jet_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/flame_jet_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/flame_jet_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/flame_jet_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/flame_jet_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/flame_jet_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/flame_jet_7,review,Check particle transparency and timing
+cataclysm,3.33,particle/gathering_lightning,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_abyss_explode_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_abyss_explode_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_abyss_explode_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_abyss_explode_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_abyss_explode_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_abyss_explode_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_abyss_explode_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_abyss_explode_7,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_explode_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_explode_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_explode_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_explode_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_explode_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_explode_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_explode_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_explode_7,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_explode_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_explode_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_explode_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_explode_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_explode_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_explode_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_explode_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_explode_7,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_swing_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_swing_10,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_swing_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_swing_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_swing_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_swing_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_swing_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_swing_7,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_swing_8,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_soul_swing_9,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_swing_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_swing_10,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_swing_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_swing_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_swing_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_swing_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_swing_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_swing_7,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_swing_8,review,Check particle transparency and timing
+cataclysm,3.33,particle/ignis_swing_9,review,Check particle transparency and timing
+cataclysm,3.33,particle/lacrima,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_explosion_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_explosion_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_explosion_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_explosion_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_explosion_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_explosion_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_explosion_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_explosion_7,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_storm_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_storm_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_storm_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_storm_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_storm_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_storm_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_storm_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_storm_7,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_zap_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_zap_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_zap_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_zap_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_zap_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_zap_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/lightning_zap_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/phantom_emitter_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/phantom_emitter_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/phantom_emitter_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/phantom_emitter_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/phantom_emitter_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/phantom_wing_flame_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/phantom_wing_flame_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/phantom_wing_flame_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/phantom_wing_flame_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/phantom_wing_flame_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/phantom_wing_flame_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/phantom_wing_flame_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/rain_cloud_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/rain_cloud_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/rain_cloud_10,review,Check particle transparency and timing
+cataclysm,3.33,particle/rain_cloud_11,review,Check particle transparency and timing
+cataclysm,3.33,particle/rain_cloud_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/rain_cloud_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/rain_cloud_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/rain_cloud_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/rain_cloud_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/rain_cloud_7,review,Check particle transparency and timing
+cataclysm,3.33,particle/rain_cloud_8,review,Check particle transparency and timing
+cataclysm,3.33,particle/rain_cloud_9,review,Check particle transparency and timing
+cataclysm,3.33,particle/ring_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/ring_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/ring_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/ring_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/ring_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/ring_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/roar,review,Check particle transparency and timing
+cataclysm,3.33,particle/sandstorm_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/sandstorm_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/sandstorm_10,review,Check particle transparency and timing
+cataclysm,3.33,particle/sandstorm_11,review,Check particle transparency and timing
+cataclysm,3.33,particle/sandstorm_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/sandstorm_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/sandstorm_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/sandstorm_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/sandstorm_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/sandstorm_7,review,Check particle transparency and timing
+cataclysm,3.33,particle/sandstorm_8,review,Check particle transparency and timing
+cataclysm,3.33,particle/sandstorm_9,review,Check particle transparency and timing
+cataclysm,3.33,particle/scylla_swing_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/scylla_swing_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/scylla_swing_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/scylla_swing_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/scylla_swing_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/scylla_swing_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/scylla_swing_7,review,Check particle transparency and timing
+cataclysm,3.33,particle/shock_wave,review,Check particle transparency and timing
+cataclysm,3.33,particle/soul_lava,review,Check particle transparency and timing
+cataclysm,3.33,particle/spark,review,Check particle transparency and timing
+cataclysm,3.33,particle/storm,review,Check particle transparency and timing
+cataclysm,3.33,particle/trap_flame_0,review,Check particle transparency and timing
+cataclysm,3.33,particle/trap_flame_1,review,Check particle transparency and timing
+cataclysm,3.33,particle/trap_flame_2,review,Check particle transparency and timing
+cataclysm,3.33,particle/trap_flame_3,review,Check particle transparency and timing
+cataclysm,3.33,particle/trap_flame_4,review,Check particle transparency and timing
+cataclysm,3.33,particle/trap_flame_5,review,Check particle transparency and timing
+cataclysm,3.33,particle/trap_flame_6,review,Check particle transparency and timing
+cataclysm,3.33,particle/trap_flame_7,review,Check particle transparency and timing
+cataclysm,3.33,trims/color_palettes/ancient_metal,review,Check mapped mesh UVs
+cataclysm,3.33,trims/color_palettes/cursium,review,Check mapped mesh UVs
+cataclysm,3.33,trims/color_palettes/ignitium,review,Check mapped mesh UVs
+cataclysm,3.33,trims/color_palettes/witherite,review,Check mapped mesh UVs
