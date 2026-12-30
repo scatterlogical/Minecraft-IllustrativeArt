@@ -1,0 +1,12 @@
+{
+  "namespace": "ae2importexportcard",
+  "version": "1.21.1-1.9.1",
+  "native": {},
+  "review": {
+    "gui/block_picker_amount": "Check GUI sheet offsets and states",
+    "gui/block_picker_card": "Check GUI sheet offsets and states",
+    "gui/curios/inventory": "Check GUI sheet offsets and states",
+    "gui/export_card": "Check GUI sheet offsets and states",
+    "gui/import_card": "Check GUI sheet offsets and states"
+  }
+}

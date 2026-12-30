@@ -1,0 +1,10 @@
+{
+  "namespace": "cabletiers",
+  "version": "1.21.1-0.6.15",
+  "native": {},
+  "review": {
+    "gui/elite_interface": "Check GUI sheet offsets and states",
+    "gui/sided_input": "Check GUI sheet offsets and states",
+    "gui/ultra_mega_creative_interface": "Check GUI sheet offsets and states"
+  }
+}

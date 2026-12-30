@@ -6,7 +6,7 @@ addon_gancho,Create Grappling Hooks,1.3.0,8,wave1
 advanced_ae,Advanced AE,1.6.12-1.21.1,5,wave1
 ae2,Applied Energistics 2,19.2.17,51,queued
 ae2addonlib,AE2AddonLib,1.0.3-1.21.1,4,wave1
-ae2importexportcard,AE2 Import Export Card,1.21.1-1.9.1,15,queued
+ae2importexportcard,AE2 Import Export Card,1.21.1-1.9.1,15,wave2b
 ae2netanalyser,AE2NetworkAnalyzer,1.21-2.1.5-neoforge,3,wave1
 ae2wtlib,AE2WTLib,19.5.1,0,direct
 aeinfinitybooster,AEInfinityBooster,1.21.1-1.0.0.58,0,direct
@@ -28,7 +28,7 @@ apothic_attributes,Apothic Attributes,2.11.0,0,direct
 apothic_enchanting,Apothic Enchanting,1.6.4,228,queued
 apothic_spawners,Apothic Spawners,1.4.0,1,wave1
 appleskin,AppleSkin,3.0.9+mc1.21,0,direct
-appmek,Applied Mekanistics,1.6.3,14,queued
+appmek,Applied Mekanistics,1.6.3,14,wave2b
 aquaculture,Aquaculture 2,2.7.22,77,queued
 ars_additions,Ars Additions,1.21.1-21.3.0,115,queued
 ars_arsenal,Ars Arsenal,unknown,18,queued
@@ -39,7 +39,7 @@ ars_nouveau,Ars Nouveau,5.13.3,268,queued
 ars_ocultas,Ars Ocultas,2.6.2,6,wave1
 ars_polymorphia,Ars Polymorphia,1.0.3,6,wave1
 ars_technica,Ars Technica,2.7.6,117,queued
-arseng,Ars Énergistique,2.1.1-beta,12,queued
+arseng,Ars Énergistique,2.1.1-beta,12,wave2b
 artifacts,Artifacts,13.2.5,115,queued
 atm,Atm,unknown,1013,queued
 atmosphere,Atmosphere,1.0.18,1,wave1
@@ -61,7 +61,7 @@ brandonscore,Brandon's Core,3.2.1.309,125,queued
 bridgingmod,Bridging Mod,2.6.2+1.21.1,7,wave1
 buildinggadgets2,Building Gadgets 2,1.3.9,55,queued
 byg,Byg,unknown,308,queued
-cabletiers,Cable Tiers,1.21.1-0.6.15,19,queued
+cabletiers,Cable Tiers,1.21.1-0.6.15,19,wave2b
 camol,Camol,1.21.1-0.4.0,1,wave1
 cataclysm,L_Ender's Cataclysm 1.21.1,3.33,789,queued
 charginggadgets,Charging Gadgets,1.14.1,6,wave1
@@ -142,7 +142,7 @@ exposure,Exposure,1.9.21,212,queued
 extended_industrialization,Extended Industrialization,1.16.4-1.21.1,195,queued
 extendedae,ExtendedAE,1.21-2.2.35-neoforge,135,queued
 extradisks,Extra Disks,1.21.1-4.0.15,55,queued
-extrastorage,ExtraStorage,5.1.0,12,queued
+extrastorage,ExtraStorage,5.1.0,12,wave2b
 extremesoundmuffler,Extreme Sound Muffler,3.57,2,wave1
 ezactions,EZActions,2.0.3.5,6,wave1
 fabric,Fabric,unknown,1,wave1
@@ -173,7 +173,7 @@ guideme,GuideME,21.1.19,14,queued
 handcrafted,Handcrafted,4.0.3,1009,queued
 herbsandharvest,Mama's Herbs and Harvest,1.21.1-24,991,queued
 hexcasting,Hexcasting,unknown,11,queued
-hostilenetworks,Hostile Neural Networks,6.5.1,16,queued
+hostilenetworks,Hostile Neural Networks,6.5.1,16,wave2b
 iceandfire,Ice And Fire Community Edition,2.1.3,1230,queued
 ichunutil,iChunUtil,1.0.3,8,wave1
 idas,Integrated Dungeons and Structures,1.14.0+1.21.1-neoforge,4,wave1
@@ -181,13 +181,13 @@ immersiveengineering,Immersive Engineering,12.4.2-194,551,queued
 immersivelanterns,Immersive Lanterns (Unofficial Fix),1.0.7,1,wave1
 industrialforegoing,Industrial Foregoing,1.21-3.6.39,9,wave1
 industrialization_overdrive,Industrialization Overdrive,1.14.0+1.21.1,10,wave1
-integratedcrafting,IntegratedCrafting,1.8.0,22,queued
+integratedcrafting,IntegratedCrafting,1.8.0,22,wave2b
 integrateddynamics,IntegratedDynamics,1.38.1,354,queued
 integrateddynamicscompat,Integrateddynamicscompat,unknown,3,wave1
-integratedscripting,IntegratedScripting,1.0.27,12,queued
-integratedterminals,IntegratedTerminals,1.11.1,12,queued
+integratedscripting,IntegratedScripting,1.0.27,12,wave2b
+integratedterminals,IntegratedTerminals,1.11.1,12,wave2b
 integratedtunnels,IntegratedTunnels,1.13.0,97,queued
-interdimensionalwirelesstransmitter,Interdimensional Wireless Transmitter,1.21.1-0.1.5,18,queued
+interdimensionalwirelesstransmitter,Interdimensional Wireless Transmitter,1.21.1-0.1.5,18,wave2b
 interiors,Create: Interiors,0.6.1,0,direct
 invtweaks,Inventory Tweaks Refoxed,1.21.1-1.3.2,0,direct
 iris,Iris,1.8.14-beta.1+mc1.21.1,4,wave1
@@ -232,7 +232,7 @@ mekanismgenerators,Mekanism: Generators,10.7.19,0,direct
 mekanismtools,Mekanism: Tools,10.7.19,0,direct
 mekanisticrouters,Mekanistic Routers,1.2.0,4,wave1
 mekmm,Mekanism: MoreMachine,1.4.1,232,queued
-merequester,ME Requester,1.21.1-1.5.0,11,queued
+merequester,ME Requester,1.21.1-1.5.0,11,wave2b
 merrymaking,Mama's MerryMaking,1.21.1-17,384,queued
 mffs,Modular Force Field System,5.4.44,81,queued
 mifa,More Industrial Foregoing Addons,2.1.0,22,queued
@@ -266,7 +266,7 @@ offroad,Create Offroad,1.3.2,12,wave2a
 olympus,Olympus,1.0.18,103,queued
 oracle_index,Oracle Index,1.4.0,12,queued
 oritech,Oritech,1.2.13,638,existing
-oritechthings,Oritech Things,0.0.48,12,queued
+oritechthings,Oritech Things,0.0.48,12,wave2b
 owo,oωo,0.12.15.6-beta.1+1.21,11,queued
 patchouli,Patchouli,1.21.1-93-NEOFORGE,7,wave1
 placebo,Placebo,9.9.4,17,queued
@@ -295,9 +295,9 @@ redstone_computer,Redstone Computer,0.1.0,1,wave1
 redstonepen,Redstone Pen,1.11.42,33,queued
 refinedstorage,Refined Storage,2.0.9,38,queued
 refinedstorage_curios_integration,Refined Storage - Curios Integration,1.0.0,1,wave1
-refinedstorage_mekanism_integration,Refined Storage - Mekanism Integration,1.2.0,16,queued
+refinedstorage_mekanism_integration,Refined Storage - Mekanism Integration,1.2.0,16,wave2b
 refinedstorage_quartz_arsenal,Refined Storage - Quartz Arsenal,1.0.8,0,direct
-refinedtypes,Refined Types,1.21.1-0.3.2,97,queued
+refinedtypes,Refined Types,1.21.1-0.3.2,97,wave2b
 refurbished_furniture,MrCrayfish's Furniture Mod: Refurbished,1.0.22,545,queued
 relics,Relics,0.12.11,490,queued
 reliquary,Reliquary Reincarnations,2.0.81,6,wave1

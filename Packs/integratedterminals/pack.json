@@ -1,0 +1,13 @@
+{
+  "namespace": "integratedterminals",
+  "version": "1.11.1",
+  "native": {},
+  "review": {
+    "gui/crafting_option_amount": "Check GUI sheet offsets and states",
+    "gui/crafting_plan": "Check GUI sheet offsets and states",
+    "gui/crafting_plan_flat": "Check GUI sheet offsets and states",
+    "gui/icons": "Check GUI sheet offsets and states",
+    "gui/part_terminal_storage": "Check GUI sheet offsets and states",
+    "gui/sprites/toast/crafting_job": "Check GUI sheet offsets and states"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "namespace": "hostilenetworks",
+  "version": "6.5.1",
+  "native": {},
+  "review": {
+    "gui/data_center": "Check GUI sheet offsets and states",
+    "gui/sprites/dl_hud_bg": "Check GUI sheet offsets and states"
+  }
+}

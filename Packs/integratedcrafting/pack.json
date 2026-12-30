@@ -1,0 +1,15 @@
+{
+  "namespace": "integratedcrafting",
+  "version": "1.8.0",
+  "native": {
+    "gui/infobook/setup_craftingtable": "Preserve branding or documentation",
+    "gui/infobook/setup_furnace": "Preserve branding or documentation",
+    "gui/infobook/tutorial_autocrafting_trigger": "Preserve branding or documentation"
+  },
+  "review": {
+    "gui/part_interface_crafting": "Check GUI sheet offsets and states",
+    "gui/part_interface_crafting_attuned_recipes": "Check GUI sheet offsets and states",
+    "gui/part_interface_crafting_enumerated": "Check GUI sheet offsets and states",
+    "gui/part_interface_settings": "Check GUI sheet offsets and states"
+  }
+}
