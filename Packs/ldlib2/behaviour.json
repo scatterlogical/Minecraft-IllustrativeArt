@@ -1,0 +1,19 @@
+{
+  "block/machine_coil_cupronickel": {
+    "metadata": {
+      "ldlib2": {
+        "connection": "ldlib2:block/machine_coil_cupronickel_ctm"
+      }
+    }
+  },
+  "block/machine_coil_cupronickel_ctm": "sheet",
+  "block/machine_coil_cupronickel_bloom": {
+    "metadata": {
+      "ldlib2": {
+        "connection": "ldlib2:block/machine_coil_cupronickel_bloom_ctm",
+        "emissive": true
+      }
+    }
+  },
+  "block/machine_coil_cupronickel_bloom_ctm": "sheet"
+}

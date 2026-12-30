@@ -289,7 +289,6 @@
     "render/laser/laser_start": "Check renderer and layer alignment",
     "render/laser/laser_start_overlay": "Check shader or layer alignment and tint",
     "render/minigun_crosshair": "Check renderer and layer alignment",
-    "block/pressure_chamber/window_ctm": "Check connected tile layout and joins",
     "item/model/camo_applicator": "Check mapped mesh UVs",
     "item/model/jackhammer": "Check mapped mesh UVs",
     "item/model/logistics_configurator": "Check mapped mesh UVs",

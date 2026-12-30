@@ -3,10 +3,16 @@ module.exports=kit=>{
  const {path,rot,plate,board,repeat,ring,at,pave}=f
  const rocks={...f.rock,asurine:'587b9e',crimsite:'a94348',limestone:'e6cd9e',ochrum:'c88a27',scoria:'87413d',
   scorchia:'553339',veridium:'43837b',rose_quartz:'e77d95'}
- return key=>{
+ const neighbours=require('../../Workshop/neighbours.cjs')
+ return (key,rule)=>{
   const [name,pattern]=key.slice(6).split('_window_')
   if(!pattern){
    const c=f.color(rocks,key)
+   if(rule){
+    const wall=key.endsWith('_brick')?pave(c,'running_bond'):f.ashlar(c,0,0,128,128)
+    const trim=path(c,0,'M0 0H128L124 5H4Z')+path(c,4,'M2 1H126L123 3H5Z')
+    return neighbours(f,'rechiseledcreate',key,rule,wall,trim,path(c,0,'M0 0H6L5 5 0 6Z'))
+   }
    if(/brick/.test(key))return pave(c,'running_bond')
    if(/tiles|squares/.test(key))return pave(c,key.endsWith('tiles')?'diamond_paving':'square_paving')
    if(key.endsWith('crushed'))return pave(c,'flagstone')
@@ -25,6 +31,11 @@ module.exports=kit=>{
   const style=pattern.split('_')[0]
   if(!(style in styles))throw Error(key)
   const detail=styles[style]
+  if(rule){
+   const depth=style==='slim'?6:12
+   return neighbours(f,'rechiseledcreate',key,rule,glass+detail,
+    board(m,0,0,128,depth),plate(m,0,0,depth,depth,1))
+  }
   return pattern.endsWith('_end')?board(m,0,56,128,16)+at(0,56,f.group('scale(1 .125)',detail)):glass+detail+rim
  }
 }

@@ -1,0 +1,58 @@
+{
+  "block/reactor/reactor_core": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "block/reactor/reactor_shield": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "particle/energy_0": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "particle/energy_1": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "particle/energy_2": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "particle/energy_3": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "particle/energy_4": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "particle/white_orb": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  }
+}

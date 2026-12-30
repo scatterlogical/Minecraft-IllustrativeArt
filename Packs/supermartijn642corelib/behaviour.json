@@ -1,0 +1,9 @@
+{
+  "gui/scrollbar_background": {
+    "border": 1,
+    "height": 3,
+    "stretch_inner": true,
+    "type": "nine_slice",
+    "width": 3
+  }
+}

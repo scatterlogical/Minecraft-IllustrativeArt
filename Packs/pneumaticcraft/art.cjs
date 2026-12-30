@@ -5,7 +5,8 @@ module.exports=kit=>{
  const components={diagnostic:'aim',api:'link',data:'chest',io:'twin',node:'gem',registry:'book',virus:'death',
   worm:'no',logistics:'gear',chunkloader:'earth',muffler:'music',programming:'field',module:'heal'}
  const ammo={ap:s,explosive:j,freezing:e,incendiary:a,weighted:d}
- return key=>{
+ const neighbours=require('../../Workshop/neighbours.cjs')
+ return (key,rule)=>{
   const n=key.split('/').pop(),has=x=>n.includes(x),folder=x=>key.includes('/'+x+'/')
   const item=key.startsWith('item/'),index=Number(n.match(/[0-9]+$/)?.[0]||0)
   const c=has('reinforced')?d:has('compressed')?s:has('pneumatic')?t:f.hueFor(n,h)
@@ -53,6 +54,10 @@ module.exports=kit=>{
   if(has('iron_block'))return slab(has('creative')?v:s)+frame(d)
   if(has('spawner'))return f.grille(s,true)+frame(d)+(has('empty')?'':small(f.skull(t)))
   if(has('thermal'))return f.cushion(q)
+  if(rule){
+   const pane=path(e,4,'M16 46L46 16H58L16 58Z M83 112L112 83 112 91 91 112Z')
+   return neighbours(f,'pneumaticcraft',key,rule,pane,plate(s,0,0,128,10,2),plate(s,0,0,10,10,2))
+  }
   if(has('window'))return f.glass(e)+frame(s)
   if(has('valve'))return port(s,has('formed')?t:d)
   if(has('frame'))return frame(d)

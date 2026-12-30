@@ -14,7 +14,8 @@ async function check(r,n){
  if(w!==r.width*scale||h!==r.height*scale)throw Error(src)
  if(r.ns==='twilightforest'&&r.key.startsWith('entity/chest_boat/')&&(w<128||w%128||w!==h))throw Error(src)
  const animation=r.mcmeta?.animation
- const [columns,rows]=layouts[r.mcmeta?.fusion?.layout]||[1,animation?h/w:1]
+ const fusion=r.mcmeta?.fusion
+ const [columns,rows]=r.companion?[2,2]:fusion?layouts[fusion.layout||'full']:[1,animation?h/w:1]
  if(!Number.isInteger(rows))warn.push([src,'rows',rows])
  const hashes=new Set()
  const id=r.ns+'_'+n

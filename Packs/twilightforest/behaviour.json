@@ -1,0 +1,9 @@
+{
+  "block/pedestal/top_glow": [
+    1,
+    {
+      "frametime": 4,
+      "interpolate": true
+    }
+  ]
+}

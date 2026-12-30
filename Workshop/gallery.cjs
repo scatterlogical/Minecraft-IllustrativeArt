@@ -36,7 +36,7 @@ try{
   const entries=catalog.map(row=>{
     const {ns,name,key,width,height,mcmeta}=row
     const animation=mcmeta?.animation
-    const layout=mcmeta?.fusion?.layout
+    const layout=mcmeta?.fusion?(mcmeta.fusion.layout||'full'):undefined
     return {ns,name,key,width,height,animation,layout,fixedResolution:row.fixedResolution,
       64:insert(row,64),128:insert(row,128)}
   })

@@ -1,0 +1,12 @@
+{
+  "block/bordered/base": "full",
+  "block/bordered/clear": "full",
+  "block/bordered/color": "full",
+  "block/bordered_crystalix_glass": "full",
+  "block/clear/base": "full",
+  "block/clear/clear": "full",
+  "block/clear/color": "full",
+  "block/clear_crystalix_glass": "full",
+  "block/colored_bordered_crystalix_glass": "full",
+  "block/colored_clear_crystalix_glass": "full"
+}

@@ -24,7 +24,14 @@ const coil=path('#39192fb8','M.1 .56L.17 .25 .46 .12 .83 .29 .85 .67 .54 .86 .3 
  ' .55 .67 .46 .52 .58 .46 .45 .43 .4 .63 .57 .72 .75 .6 .72 .36 .45 .23 .26 .35 .23 .63 .38 .91Z')
 const stripe=(color,count)=>repeat(count,i=>at(0,i/count,scale(1,1/count,
  path(color,'M0 .1L.56 .3 1 .08V.55L.6 .75 0 .56Z'))))
-function plane(zone,a,kind){
+function plane(zone,a,kind,step){
+ if(zone==='legs_walk'&&kind==='roly_poly'){
+  return repeat(5,i=>{
+   const shift=[-.19,-.06,.19,.06][step]*(i%2?-1:1)
+   const foot=.5+shift
+   return at(i/5,0,scale(.19,1,path(ink,'M.1 0H.88L'+(foot+.12)+' .94H'+(foot-.12)+'Z')))
+  })
+ }
  if(zone==='wing'&&kind==='dragonfly')return leaf
  if(zone==='leaf')return path(a[3],'M.5 0L.95 .31 .78 .75 .5 1 .14 .75 0 .3Z')+
   path(a[1],'M.5 0L.54 .46 .87 .3 .54 .57 .5 1 .41 .51 .12 .36 .43 .43Z')
@@ -41,7 +48,7 @@ function spots(c){
  return path(c,'M.1 .32L.23 .22 .3 .28 .29 .43 .15 .48Z M.56 .54L.68 .46 .81 .59 .7 .73 .55 .71Z '+
   'M.44 .12L.53 .09 .63 .18 .51 .27Z')
 }
-module.exports=(key,layout)=>{
+module.exports=(key,layout,step=0)=>{
  const [size,...parts]=regions[layout]
  const kind=layout.replace('baby_','')
  const variant=Number(key.match(/_(\d+)$/)?.[1]||1)-1
@@ -86,7 +93,8 @@ module.exports=(key,layout)=>{
    }
    const sleepy=path(ink,'M0 .48L.48 .77 1 .38 .92 .78 .48 .99 .05 .84Z')
    const wide=w<4
-   motif+=pair(wide?.02:.054,.27,wide?.37:.25,.48,key.endsWith('sleeping')?sleepy:eye)
+   const closed=key.endsWith('sleeping')||layout==='baby_roly_poly'&&step===1
+   motif+=pair(wide?.02:.054,.27,wide?.37:.25,.48,closed?sleepy:eye)
    if(kind==='jumping_spider')motif+=pair(.29,.23,.21,.5,eye)
    if(kind==='shima_enaga')motif+=path('#603831','M.35 .55H.65L.5 .8Z')
    if(kind==='dumbo_octopus')motif+=pair(.04,.72,.26,.12,rect(0,0,1,1,'#ed6675'))
@@ -103,7 +111,7 @@ module.exports=(key,layout)=>{
   }
   if(!w||!h||!d){
    const x=u+(h?0:d),y=v+(h?d:0),a=w||d,b=h||d
-   const stamp=scale(a,b,plane(zone,m,kind))
+   const stamp=scale(a,b,plane(zone,m,kind,step))
    return at(x,y,stamp+at(a,0,stamp))
   }
   return cube(u,v,w,h,d,(index,x,y)=>draw(zone,index,x,y))

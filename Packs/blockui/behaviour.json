@@ -1,0 +1,10 @@
+{
+  "gui/test_cursor": {
+    "metadata": {
+      "ldtteam.blockui.cursor": {
+        "hotspot.x": 12,
+        "hotspot.y": 12
+      }
+    }
+  }
+}

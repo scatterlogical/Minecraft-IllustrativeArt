@@ -53,7 +53,7 @@ def validate(key, size, meta):
     if key.startswith("twilightforest:entity/chest_boat/") and (w < 128 or w % 128 or h != w):
         errors.append("chest-boat-scale")
     fusion = meta.get("fusion", {})
-    grid = GRIDS.get(fusion.get("layout"))
+    grid = GRIDS.get(fusion.get("layout", "full" if fusion.get("type") == "connecting" else None))
     if grid and (w % grid[0] or h % grid[1] or w * grid[1] != h * grid[0]):
         errors.append("fusion-grid")
     try:
@@ -127,9 +127,10 @@ def image_rows(packs, sources):
             data = pack.read(path)
             replacement = pixels(data)
             actual = read_json(pack.read(meta_path)) if meta_path in pack.NameToInfo else {}
-            for section in ("animation", "fusion", "ctm", "gui"):
-                if section in meta and section not in actual:
-                    flags.add("dropped-" + section)
+            for section in meta.keys() - actual.keys():
+                flags.add("dropped-" + section)
+            if "connection" in actual.get("ldlib2", {}):
+                flags.add("ldlib2")
             if "animation" in actual:
                 flags.add("animated")
             for section in ("fusion", "ctm", "gui"):

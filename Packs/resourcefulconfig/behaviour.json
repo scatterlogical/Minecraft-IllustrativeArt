@@ -1,0 +1,14 @@
+{
+  "gui/sprites/switch_off": {
+    "border": 2,
+    "height": 256,
+    "type": "nine_slice",
+    "width": 256
+  },
+  "gui/sprites/switch_on": {
+    "border": 2,
+    "height": 256,
+    "type": "nine_slice",
+    "width": 256
+  }
+}

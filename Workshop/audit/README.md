@@ -23,7 +23,7 @@ call Build-All.cmd
 
 ILLUSTRATED_ECJ is optional. The master runs the audit before replacing the previous release.
 Use standalone --release and --output to retain results on failure. Use --strict to fail on
-dropped GUI, animation, CTM or Fusion sections. The default fails for invalid replacement frame
+any missing original top-level metadata sections. The default fails for invalid replacement frame
 or grid constraints, blank replacements of visible art, the Twilight Forest chest-boat scale rule,
 unequal supplied Modern Industrialization bricked casing inputs, class parsing errors or invalid inputs.
 Missing original assets and unresolved cases remain review findings. Do not treat exit zero as visual approval.

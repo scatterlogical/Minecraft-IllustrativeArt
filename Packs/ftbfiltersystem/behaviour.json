@@ -1,0 +1,8 @@
+{
+  "gui/sprites/background": {
+    "border": 4,
+    "height": 32,
+    "type": "nine_slice",
+    "width": 32
+  }
+}

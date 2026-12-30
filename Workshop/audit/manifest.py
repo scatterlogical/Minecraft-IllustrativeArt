@@ -105,7 +105,7 @@ def paths(row, flags, tags):
     if flags & {"fusion", "ctm", "dropped-fusion", "dropped-ctm", "loader:fusion:model"} or re.search(
             r"(^|/)(ctm|connected)/|_connected$|_ctm$", key):
         tests.add("connected")
-    if any(f.startswith("tile-rule:") for f in flags):
+    if "ldlib2" in flags or any(f.startswith("tile-rule:") for f in flags):
         tests.add("connected")
     if "animated" in flags or "dropped-animation" in flags:
         tests.add("animation")

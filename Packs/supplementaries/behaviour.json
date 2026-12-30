@@ -1,0 +1,32 @@
+{
+  "particle/streamer_0": [
+    6,
+    {
+      "frametime": 2
+    }
+  ],
+  "particle/streamer_1": [
+    6,
+    {
+      "frametime": 2
+    }
+  ],
+  "particle/streamer_2": [
+    6,
+    {
+      "frametime": 2
+    }
+  ],
+  "particle/streamer_3": [
+    6,
+    {
+      "frametime": 2
+    }
+  ],
+  "particle/streamer_gray": [
+    6,
+    {
+      "frametime": 2
+    }
+  ]
+}

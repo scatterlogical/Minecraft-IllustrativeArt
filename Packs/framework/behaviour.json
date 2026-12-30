@@ -1,0 +1,11 @@
+{
+  "gui/sprites/widget/selection_list/background": {
+    "type": "stretch"
+  },
+  "gui/sprites/widget/selection_list/item_enabled_selected": {
+    "border": 1,
+    "height": 32,
+    "type": "nine_slice",
+    "width": 128
+  }
+}

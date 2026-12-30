@@ -25,9 +25,11 @@ def validate_image(row, data, size):
         raise ValueError('Unexpected dimensions for ' + asset(row))
     metadata = row.get('mcmeta', {})
     if 'fusion' in metadata:
-        columns, rows = LAYOUTS[metadata['fusion']['layout']]
+        columns, rows = LAYOUTS[metadata['fusion'].get('layout', 'full')]
         if (width, height) != (size * columns, size * rows):
             raise ValueError('Invalid grid for ' + asset(row))
+    if row.get('companion') and (width, height) != (2 * size, 2 * size):
+        raise ValueError('Invalid CTM sheet for ' + asset(row))
     if 'animation' in metadata:
         values = metadata['animation']
         if height % width or values.get('frametime', 1) <= 0:

@@ -1,0 +1,20 @@
+{
+  "gui/sprites/menu/lore_button": {
+    "border": 1,
+    "height": 20,
+    "type": "nine_slice",
+    "width": 200
+  },
+  "gui/sprites/menu/lore_button_disabled": {
+    "border": 1,
+    "height": 20,
+    "type": "nine_slice",
+    "width": 200
+  },
+  "gui/sprites/menu/lore_button_highlighted": {
+    "border": 1,
+    "height": 20,
+    "type": "nine_slice",
+    "width": 200
+  }
+}

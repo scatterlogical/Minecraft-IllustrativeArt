@@ -12,7 +12,14 @@ for(const {ns,name,keys} of entries){
   const index=path.join(__dirname,'..','Packs',ns,'surfaces.json')
   const surfaces=fs.existsSync(index)?require(index):{}
   const surface=fs.existsSync(index)?require(surfaceFile):null
+  const rulesFile=path.join(__dirname,'..','Packs',ns,'behaviour.json')
+  const rules=fs.existsSync(rulesFile)?require(rulesFile):{}
   const available=new Set(keys)
+  for(const key of Object.keys(rules)){
+    if(!available.has(key))throw Error('Stale texture behaviour '+ns+':'+key)
+    if(rules[key]==='sheet'&&!rules[key.slice(0,-4)])throw Error('Orphan CTM sheet '+key)
+    if(['SOLID','CUTOUT'].includes(rules[key])&&rules[key+'_ctm']!=='sheet')throw Error('Missing sheet '+key)
+  }
   const effects=path.join(__dirname,'..','Packs',ns,'particles.json')
   const particles=fs.existsSync(effects)?require(effects):{}
   for(const key of Object.keys(particles)){
@@ -28,9 +35,13 @@ for(const {ns,name,keys} of entries){
   }
   for(const key of keys){
     if(!/^[a-z0-9_./-]+$/.test(key)||key.includes('..')||key.startsWith('/'))throw Error(key)
-    const art=Object.hasOwn(particles,key)?require('./particles.cjs')(key,particles[key]):
+    const rule=rules[key]
+    const base=Object.hasOwn(particles,key)?require('./particles.cjs')(key,particles[key]):
       Object.hasOwn(controls,key)?require('./actions.cjs')(controls[key]):
-      Object.hasOwn(surfaces,key)?surface(key,surfaces[key]):render(key)
+      Object.hasOwn(surfaces,key)?surface(key,surfaces[key]):render(key,rule)
+    const art=rule&&typeof rule!=='string'?
+      require('./behaviour.cjs')(key,rule,base,surface,surfaces[key]):base
+    if(rule&&!art?.mcmeta&&!art?.companion)throw Error('Unapplied texture behaviour '+key)
     if(!art)throw Error('Missing '+ns+':'+key)
     const {body,w=128,h=w,mcmeta}=typeof art==='string'?{body:art}:art
     if(!body||/NaN|undefined|Infinity|<script|<image/.test(body))throw Error(ns+' '+key)
@@ -39,7 +50,7 @@ for(const {ns,name,keys} of entries){
     const svg=kit.svg(body,w,h).replace('<svg ','<svg xmlns:xlink="http://www.w3.org/1999/xlink" ')
     fs.mkdirSync(path.dirname(file),{recursive:true})
     fs.writeFileSync(file,svg)
-    rows.push({ns,name,key,width:w,height:h,mcmeta,fixedResolution:art.fixedResolution})
+    rows.push({ns,name,key,width:w,height:h,mcmeta,companion:art.companion,fixedResolution:art.fixedResolution})
   }
 }
 fs.writeFileSync(path.join(out,'catalog.json'),JSON.stringify(rows,null,2)+'\n')

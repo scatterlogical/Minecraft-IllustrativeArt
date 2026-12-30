@@ -1,0 +1,30 @@
+{
+  "force_loaded": {
+    "metadata": {
+      "texture": {
+        "blur": false
+      }
+    }
+  },
+  "player": {
+    "metadata": {
+      "texture": {
+        "blur": false
+      }
+    }
+  },
+  "waypoint_default": {
+    "metadata": {
+      "texture": {
+        "blur": false
+      }
+    }
+  },
+  "waypoint_default_outside": {
+    "metadata": {
+      "texture": {
+        "blur": false
+      }
+    }
+  }
+}

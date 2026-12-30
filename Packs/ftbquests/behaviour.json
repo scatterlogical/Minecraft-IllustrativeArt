@@ -1,0 +1,191 @@
+{
+  "shapes/circle/background": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/circle/outline": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/circle/shape": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/diamond/background": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/diamond/outline": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/diamond/shape": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/gear/background": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/gear/outline": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/gear/shape": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/heart/background": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/heart/outline": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/heart/shape": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/hexagon/background": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/hexagon/outline": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/hexagon/shape": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/octagon/background": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/octagon/outline": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/octagon/shape": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/pentagon/background": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/pentagon/outline": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/pentagon/shape": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/rsquare/background": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/rsquare/outline": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/rsquare/shape": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/square/background": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/square/outline": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "shapes/square/shape": {
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  }
+}

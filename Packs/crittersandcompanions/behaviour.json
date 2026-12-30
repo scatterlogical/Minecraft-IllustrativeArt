@@ -1,0 +1,50 @@
+{
+  "entity/baby_roly_poly": [
+    2,
+    {
+      "frametime": 2
+    }
+  ],
+  "entity/roly_poly_1": [
+    4,
+    {
+      "frametime": 2
+    }
+  ],
+  "entity/roly_poly_2": [
+    4,
+    {
+      "frametime": 2
+    }
+  ],
+  "entity/roly_poly_3": [
+    4,
+    {
+      "frametime": 2
+    }
+  ],
+  "entity/roly_poly_4": [
+    4,
+    {
+      "frametime": 2
+    }
+  ],
+  "entity/roly_poly_5": [
+    4,
+    {
+      "frametime": 2
+    }
+  ],
+  "entity/roly_poly_6": [
+    4,
+    {
+      "frametime": 2
+    }
+  ],
+  "entity/roly_poly_7": [
+    4,
+    {
+      "frametime": 2
+    }
+  ]
+}
