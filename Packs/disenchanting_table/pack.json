@@ -1,0 +1,8 @@
+{
+  "namespace": "disenchanting_table",
+  "version": "5.0.2",
+  "native": {},
+  "review": {
+    "gui/container/disenchanting_table": "Check GUI sheet offsets and states"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "namespace": "easy_villagers",
+  "version": "1.21.1-1.1.49",
+  "native": {},
+  "review": {
+    "gui/container/arrow_button": "Check GUI sheet offsets and states",
+    "gui/container/auto_trader": "Check GUI sheet offsets and states",
+    "gui/container/auto_trader_arrows": "Check GUI sheet offsets and states",
+    "gui/container/input_output": "Check GUI sheet offsets and states",
+    "gui/container/jei_input_output": "Check GUI sheet offsets and states",
+    "gui/container/output": "Check GUI sheet offsets and states",
+    "gui/container/villager_inventory": "Check GUI sheet offsets and states"
+  }
+}

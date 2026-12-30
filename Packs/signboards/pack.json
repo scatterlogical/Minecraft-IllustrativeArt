@@ -1,0 +1,9 @@
+{
+  "namespace": "signboards",
+  "version": "1.2.0+mc1.21.1-neoforge",
+  "native": {
+    "entity/white": "Technical data, mask or font",
+    "font/emoji_0": "Technical data, mask or font"
+  },
+  "review": {}
+}

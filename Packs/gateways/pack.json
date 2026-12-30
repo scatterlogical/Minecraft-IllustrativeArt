@@ -1,0 +1,10 @@
+{
+  "namespace": "gateways",
+  "version": "5.1.0",
+  "native": {
+    "particle/glow": "Native particle or shader"
+  },
+  "review": {
+    "entity/gateway": "Check mesh UV layout"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "namespace": "ars_ocultas",
+  "version": "2.6.2",
+  "native": {
+    "sounds/example_sound": "Empty or diagnostic resource"
+  },
+  "review": {}
+}

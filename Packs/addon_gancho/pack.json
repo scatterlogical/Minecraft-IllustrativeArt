@@ -1,0 +1,8 @@
+{
+  "namespace": "addon_gancho",
+  "version": "1.3.0",
+  "native": {
+    "gui/sprites/banner": "Preserve branding or documentation"
+  },
+  "review": {}
+}

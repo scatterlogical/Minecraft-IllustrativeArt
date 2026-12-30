@@ -1,0 +1,3 @@
+@echo off
+call "%~dp0..\..\Workshop\Run.cmd" ae2netanalyser
+exit /b %errorlevel%

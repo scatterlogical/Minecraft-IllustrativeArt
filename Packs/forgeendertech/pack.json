@@ -1,0 +1,10 @@
+{
+  "namespace": "forgeendertech",
+  "version": "12.1.6.1",
+  "native": {
+    "empty": "Empty or diagnostic resource"
+  },
+  "review": {
+    "item/meter_indicators": "Check GUI sheet offsets and states"
+  }
+}

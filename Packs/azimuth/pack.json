@@ -1,0 +1,8 @@
+{
+  "namespace": "azimuth",
+  "version": "1.4.10",
+  "native": {
+    "gui/microfont": "Technical data, mask or font"
+  },
+  "review": {}
+}

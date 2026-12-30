@@ -1,0 +1,8 @@
+{
+  "namespace": "charginggadgets",
+  "version": "1.14.1",
+  "native": {},
+  "review": {
+    "gui/charging_station": "Check GUI sheet offsets and states"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "namespace": "dummmmmmy",
+  "version": "1.21-2.1.2",
+  "native": {},
+  "review": {
+    "entity/dummy": "Check mesh UV layout",
+    "entity/dummy_1": "Check mesh UV layout",
+    "entity/dummy_2": "Check mesh UV layout",
+    "entity/dummy_2_h": "Check mesh UV layout",
+    "entity/dummy_3": "Check mesh UV layout",
+    "entity/dummy_3_h": "Check mesh UV layout",
+    "entity/dummy_h": "Check mesh UV layout"
+  }
+}
