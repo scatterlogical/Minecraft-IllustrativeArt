@@ -1,0 +1,305 @@
+{
+  "ferret": [
+    64,
+    "body_2 0 0 5 5 13",
+    "tail 0 19 3 3 10",
+    "neck 27 19 4 4 8",
+    "collar 27 32 4 4 8",
+    "face 0 33 5 4 5",
+    "muzzle 18 43 3 2 1",
+    "ear 27 45 2 2 1",
+    "arm 37 0 2 5 2",
+    "arm 37 8 2 5 2",
+    "leg 0 43 2 3 2",
+    "leg 9 43 2 3 2"
+  ],
+  "jumping_spider": [
+    64,
+    "face 0 21 6 4 5",
+    "mandible 23 29 2 3 2",
+    "body_2 0 8 8 6 6",
+    "leg 23 21 2 4 3",
+    "leg 29 8 2 4 3"
+  ],
+  "ladybug": [
+    32,
+    "body 0 11 5 3 5",
+    "face 0 20 6 3 2",
+    "antennae 22 18 0 1 2",
+    "wing 17 20 0 2 2",
+    "wing 0 0 4 4 6",
+    "leg 21 0 2 1 1",
+    "leg 21 3 2 1 1",
+    "leg 21 6 2 1 1",
+    "leg 21 9 2 1 1",
+    "leg 21 12 2 1 1",
+    "leg 21 15 2 1 1"
+  ],
+  "leaf_insect": [
+    64,
+    "leaf 0 17 3 1 4",
+    "leaf 0 0 7 0 11",
+    "face 14 17 2 2 3",
+    "antennae 20 22 2 2 2",
+    "arm 0 5 3 0 5",
+    "arm 0 0 3 0 5",
+    "leg 10 14 5 0 3",
+    "leg 10 11 5 0 3",
+    "leg 0 14 5 0 3",
+    "leg 0 11 5 0 3"
+  ],
+  "otter": [
+    64,
+    "body_2 0 0 5 5 13",
+    "face 25 19 6 6 6",
+    "ear 20 38 1 2 1",
+    "ear 38 32 1 2 1",
+    "muzzle 13 33 4 3 1",
+    "head_right 13 38 3 3 0",
+    "tail 0 19 2 3 10",
+    "arm 37 9 3 5 3",
+    "arm 25 32 3 5 3",
+    "leg 0 33 3 5 3",
+    "leg 37 0 3 5 3"
+  ],
+  "red_panda": [
+    64,
+    "body_2 0 0 6 6 10",
+    "tail 0 16 5 5 9",
+    "face 19 16 8 5 4",
+    "muzzle 32 6 4 3 2",
+    "ear 0 4 3 3 1",
+    "ear 0 0 3 3 1",
+    "arm 0 30 3 5 3",
+    "arm 25 27 3 5 3",
+    "leg 12 30 3 5 3",
+    "leg 22 0 3 5 3"
+  ],
+  "roly_poly": [
+    64,
+    "carapace 0 0 7 5 10",
+    "antennae 21 17 4 1 3",
+    "legs_walk 0 16 0 2 10",
+    "legs 0 13 0 2 10"
+  ],
+  "sea_bunny": [
+    32,
+    "face 0 0 6 4 8",
+    "antennae 0 0 3 6 0",
+    "tail 8 13 4 3 0",
+    "tail 0 13 4 3 0"
+  ],
+  "shima_enaga": [
+    32,
+    "body 0 0 5 5 6",
+    "body 12 15 3 1 4",
+    "face 0 11 4 4 4",
+    "ear 0 0 1 1 1",
+    "wing 16 11 1 2 2",
+    "wing 12 8 0 2 3",
+    "wing 22 -1 0 2 3",
+    "leg 6 19 1 2 2",
+    "leg 0 19 1 2 2"
+  ],
+  "snail": [
+    64,
+    "body 0 15 5 4 7",
+    "body 25 15 5 3 4",
+    "eye 25 23 2 3 2",
+    "mandible 0 27 2 2 2",
+    "shell 0 0 7 7 7"
+  ],
+  "stag_beetle": [
+    64,
+    "body 0 0 7 5 8",
+    "antennae 19 14 4 0 5",
+    "mandible 0 14 2 2 7",
+    "mandible 0 33 1 2 2",
+    "mandible 0 28 2 2 2",
+    "leg 0 24 1 2 1",
+    "leg 5 24 1 2 1",
+    "leg 10 24 1 2 1"
+  ],
+  "stick_bug": [
+    64,
+    "back 0 0 2 2 11",
+    "back 0 28 2 2 6",
+    "body_2 19 14 2 2 4",
+    "face 19 23 2 2 3",
+    "antennae 0 14 0 2 9",
+    "leg 0 26 6 0 1",
+    "leg 15 26 0 5 1",
+    "leg 27 0 5 0 1",
+    "leg 27 2 0 5 1",
+    "leg 19 21 7 0 1",
+    "leg 0 28 0 4 1"
+  ],
+  "weevil": [
+    32,
+    "leg 23 6 2 4 0",
+    "leg 23 0 3 1 1",
+    "leg 9 23 2 4 0",
+    "leg 23 3 3 1 1",
+    "body 0 0 5 4 6",
+    "body 15 11 5 4 2",
+    "face 15 18 3 3 3",
+    "ear 14 25 1 1.5 1.5",
+    "ear 0 11 0 4 7",
+    "mandible 0 23 3 2 1"
+  ],
+  "baby_ferret": [
+    64,
+    "body 0 0 4 3 7",
+    "tail 0 11 2 2 6",
+    "neck 0 20 3 3 5",
+    "collar 0 29 3 3 5",
+    "face 17 11 4 4 4",
+    "muzzle 23 5 3 2 1",
+    "ear 17 26 2 2 1",
+    "arm 17 20 2 3 2",
+    "leg 23 0 2 2 2"
+  ],
+  "baby_jumping_spider": [
+    32,
+    "face 0 10 5 4 4",
+    "mandible 9 19 2 2 2",
+    "body_2 0 0 5 4 5",
+    "leg 0 19 2 3 2",
+    "leg 0 25 2 3 2"
+  ],
+  "baby_ladybug": [
+    32,
+    "body 1 14 3 2 2",
+    "body 0 0 5 3 2",
+    "antennae 13 9 0 2 3",
+    "wing 13 6 0 2 2",
+    "wing 0 6 3 3 3"
+  ],
+  "baby_leaf_insect": [
+    32,
+    "arm 13 13 2 0 3",
+    "face 0 10 2 2 4",
+    "antennae 11 17 2 2 2",
+    "leaf 0 0 5 0 9",
+    "leg 13 10 4 0 2",
+    "leg 0 17 3 0 2"
+  ],
+  "baby_otter": [
+    64,
+    "body_2 0 0 4 4 7",
+    "face 0 12 5 5 5",
+    "muzzle 21 12 11 3 0",
+    "muzzle 23 0 3 2 1",
+    "tail 21 16 2 2 5",
+    "arm 0 23 2 3 2"
+  ],
+  "baby_red_panda": [
+    64,
+    "body_2 0 0 4 4 7",
+    "tail 0 12 3 3 7",
+    "face 21 12 5 5 4",
+    "muzzle 23 0 3 2 1",
+    "ear 23 4 2 2 1",
+    "arm 0 23 2 3 2",
+    "leg 21 22 2 3 2"
+  ],
+  "baby_roly_poly": [
+    32,
+    "carapace 0 0 4 3 5",
+    "antennae 13 9 0 3 3",
+    "antennae 0 15 0 3 3",
+    "legs -3 9 1 0 5",
+    "legs_walk 0 9 1 0 5"
+  ],
+  "baby_sea_bunny": [
+    32,
+    "face 0 0 4 2 4",
+    "antennae 0 11 3 4 0",
+    "tail 0 7 4 3 0",
+    "tail 9 7 4 3 0"
+  ],
+  "baby_shima_enaga": [
+    32,
+    "chest 0 9 3 1 4",
+    "face 0 0 4 4 4",
+    "ear 17 5 1 1 1",
+    "wing 14 15 1 2 2",
+    "wing 17 0 0 2 2",
+    "wing 1 16 0 2 2",
+    "leg 7 15 1 2 2",
+    "leg 15 9 1 2 2"
+  ],
+  "baby_snail": [
+    32,
+    "shell 0 8 3 3 3",
+    "body 0 0 2 2 5",
+    "eye 13 8 1 2 1",
+    "eye 13 12 1 2 1"
+  ],
+  "baby_stag_beetle": [
+    64,
+    "main 0 10 4 1 5",
+    "body 0 0 5 4 5",
+    "antennae 21 0 3 0 3",
+    "mandible 0 17 3 2 4",
+    "mandible 21 8 2 2 1",
+    "mandible 21 4 2 2 1",
+    "mandible 15 17 3 2 4"
+  ],
+  "baby_stick_bug": [
+    32,
+    "body 0 0 2 2 8",
+    "face 13 11 2 2 3",
+    "antennae 0 11 0 3 6",
+    "leg 13 17 5 0 1",
+    "leg 13 19 5 0 1",
+    "leg 0 21 5 0 1"
+  ],
+  "baby_weevil": [
+    16,
+    "leg 0 15 2 0 1",
+    "body 9 8 1 2 2",
+    "body 0 0 3 3 4",
+    "body 0 8 0 2 4",
+    "mandible 9 13 2 1 1"
+  ],
+  "koi_fish": [
+    64,
+    "koi 15 13 5 5 9",
+    "body 0 15 0 3 7",
+    "body2 18 2 4 4 6",
+    "body2 8 0 4 0 8",
+    "body2 0 0 4 0 8",
+    "body2 2 3 0 8 10",
+    "fin 0 27 6 0 4",
+    "fin 0 8 6 0 4"
+  ],
+  "dragonfly": [
+    64,
+    "body 28 29 3 3 5",
+    "armour 28 37 3 3 5",
+    "legs1 15 24 3 4 0",
+    "body2 0 24 2 2 11",
+    "armour 0 50 2 2 11",
+    "wing 0 18 16 0 6",
+    "wing 0 6 16 0 6",
+    "face 0 37 4 3 3",
+    "armour 0 44 4 3 3",
+    "visor 0 0 4 3 3"
+  ],
+  "dumbo_octopus": [
+    32,
+    "face 0 0 6 6 6",
+    "fin 0 12 1 3 3",
+    "leg 14 14 2 2 2",
+    "leg 8 12 2 2 2",
+    "leg 6 16 2 2 2",
+    "leg 0 18 2 2 2"
+  ],
+  "roly_poly_chest": [
+    64,
+    "case 0 50 7 7 7",
+    "strap 29 56 8 5 3",
+    "latch 0 52 2 3 1"
+  ]
+}
