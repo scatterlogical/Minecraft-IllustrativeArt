@@ -1,0 +1,11 @@
+{
+  "namespace": "moogs_structures",
+  "version": "3.4.2",
+  "native": {
+    "gui/discord": "Preserve branding or documentation",
+    "gui/kofi": "Preserve branding or documentation",
+    "gui/sprites/discord": "Preserve branding or documentation",
+    "gui/sprites/kofi": "Preserve branding or documentation"
+  },
+  "review": {}
+}

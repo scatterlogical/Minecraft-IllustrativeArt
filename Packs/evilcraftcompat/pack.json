@@ -1,0 +1,12 @@
+{
+  "namespace": "evilcraftcompat",
+  "version": "unknown",
+  "native": {},
+  "review": {
+    "gui/blood_infuser_gui_jei": "Check GUI sheet offsets and states",
+    "gui/environmental_accumulator_gui_jei": "Check GUI sheet offsets and states",
+    "gui/sanguinary_environmental_accumulator_gui_jei": "Check GUI sheet offsets and states",
+    "gui/spirit_furnace_gui_jei": "Check GUI sheet offsets and states",
+    "gui/spirit_reanimator_gui_jei": "Check GUI sheet offsets and states"
+  }
+}

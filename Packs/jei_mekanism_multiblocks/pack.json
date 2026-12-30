@@ -1,0 +1,9 @@
+{
+  "namespace": "jei_mekanism_multiblocks",
+  "version": "7.23",
+  "native": {},
+  "review": {
+    "gui/fission_layout": "Check GUI sheet offsets and states",
+    "gui/widgets": "Check GUI sheet offsets and states"
+  }
+}

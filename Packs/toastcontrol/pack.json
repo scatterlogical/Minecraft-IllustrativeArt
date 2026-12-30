@@ -1,0 +1,8 @@
+{
+  "namespace": "toastcontrol",
+  "version": "9.0.1",
+  "native": {
+    "gui/sprites/toast/transparent": "Empty or diagnostic resource"
+  },
+  "review": {}
+}

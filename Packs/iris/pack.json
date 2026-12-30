@@ -1,0 +1,10 @@
+{
+  "namespace": "iris",
+  "version": "1.8.14-beta.1+mc1.21.1",
+  "native": {
+    "gui/iris-logo": "Preserve branding or documentation"
+  },
+  "review": {
+    "gui/widgets": "Check GUI sheet offsets and states"
+  }
+}

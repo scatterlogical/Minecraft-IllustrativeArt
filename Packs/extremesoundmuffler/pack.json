@@ -1,0 +1,9 @@
+{
+  "namespace": "extremesoundmuffler",
+  "version": "3.57",
+  "native": {},
+  "review": {
+    "gui/sm_gui": "Check GUI sheet offsets and states",
+    "gui/sm_gui_dark": "Check GUI sheet offsets and states"
+  }
+}

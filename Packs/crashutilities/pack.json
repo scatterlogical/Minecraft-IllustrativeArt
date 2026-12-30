@@ -1,0 +1,10 @@
+{
+  "namespace": "crashutilities",
+  "version": "9.0.4",
+  "native": {},
+  "review": {
+    "gui/cuscreen": "Check GUI sheet offsets and states",
+    "gui/doubleinv": "Check GUI sheet offsets and states",
+    "gui/tabs": "Check GUI sheet offsets and states"
+  }
+}

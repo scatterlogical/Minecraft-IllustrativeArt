@@ -1,0 +1,11 @@
+{
+  "namespace": "ponder",
+  "version": "1.0.82+mc1.21.1",
+  "native": {
+    "gui/logo": "Preserve branding or documentation",
+    "special/blank": "Empty or diagnostic resource"
+  },
+  "review": {
+    "gui/widgets": "Check GUI sheet offsets and states"
+  }
+}

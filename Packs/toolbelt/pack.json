@@ -1,0 +1,8 @@
+{
+  "namespace": "toolbelt",
+  "version": "2.2.10",
+  "native": {},
+  "review": {
+    "gui/belt_gui_preview": "Check GUI sheet offsets and states"
+  }
+}

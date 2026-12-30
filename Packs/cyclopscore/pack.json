@@ -1,0 +1,9 @@
+{
+  "namespace": "cyclopscore",
+  "version": "1.30.0",
+  "native": {
+    "block/empty": "Empty or diagnostic resource",
+    "particle/blur": "Technical data, mask or font"
+  },
+  "review": {}
+}

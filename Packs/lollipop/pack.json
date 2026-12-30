@@ -1,0 +1,13 @@
+{
+  "namespace": "lollipop",
+  "version": "unknown",
+  "native": {
+    "particles/glow_dens": "Native particle or shader",
+    "particles/glow_mid": "Native particle or shader",
+    "particles/glow_small": "Native particle or shader"
+  },
+  "review": {
+    "gui/container/misc": "Check GUI sheet offsets and states",
+    "misc/magic/sym": "Check original sprite metadata and geometry"
+  }
+}

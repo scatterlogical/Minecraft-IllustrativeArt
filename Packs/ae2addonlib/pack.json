@@ -1,0 +1,8 @@
+{
+  "namespace": "ae2addonlib",
+  "version": "1.0.3-1.21.1",
+  "native": {},
+  "review": {
+    "guis/states": "Check GUI sheet offsets and states"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "namespace": "sophisticateditemactions",
+  "version": "0.5.18",
+  "native": {},
+  "review": {
+    "gui/controls": "Check GUI sheet offsets and states"
+  }
+}

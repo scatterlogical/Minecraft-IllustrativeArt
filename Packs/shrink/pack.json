@@ -1,0 +1,8 @@
+{
+  "namespace": "shrink",
+  "version": "2.0.1.47",
+  "native": {},
+  "review": {
+    "gui/shrinking_device": "Check GUI sheet offsets and states"
+  }
+}

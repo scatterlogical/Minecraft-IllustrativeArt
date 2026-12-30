@@ -1,0 +1,13 @@
+{
+  "namespace": "distanthorizons",
+  "version": "3.5.0",
+  "native": {
+    "clouds": "Native particle or shader",
+    "clouds-original": "Native particle or shader",
+    "gui/changelog": "Preserve branding or documentation",
+    "test-grid": "Empty or diagnostic resource"
+  },
+  "review": {
+    "gui/button": "Check GUI sheet offsets and states"
+  }
+}

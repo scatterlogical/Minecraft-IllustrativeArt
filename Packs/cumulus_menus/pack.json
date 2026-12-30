@@ -1,0 +1,8 @@
+{
+  "namespace": "cumulus_menus",
+  "version": "2.0.8",
+  "native": {},
+  "review": {
+    "gui/menu_api/list": "Check GUI sheet offsets and states"
+  }
+}

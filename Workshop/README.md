@@ -41,3 +41,9 @@ Test at inventory scale. Share a drawing only when the object has the same role.
 items distinct silhouettes or symbols. Preserve transparent slots and emissive masks. Check every colourway at 64x.
 Use a vanilla model binding only for a verified equivalent with compatible UVs and tint. Keep runtime texture lookups
 at their named paths. Leave noise maps, lookup tables, fonts, brand art and empty sentinels intact.
+
+## Compare with a captured atlas
+
+After export run `python Workshop/check_atlas.py wave1 Full-ObservedAtlas-v1.7.csv` with the path to a capture.
+The resulting out/wave1/atlas.csv distinguishes absent observations from matches. A different frame count
+or frame aspect ratio exits with failure. A match alone cannot establish correct timing, tint or UV sampling.

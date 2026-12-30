@@ -1,0 +1,9 @@
+{
+  "namespace": "musicnotification",
+  "version": "unknown",
+  "native": {
+    "gui/sprites/toast/cloud_skipper": "Preserve branding or documentation",
+    "gui/sprites/toast/create_aeronautics": "Preserve branding or documentation"
+  },
+  "review": {}
+}

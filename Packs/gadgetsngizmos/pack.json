@@ -1,0 +1,10 @@
+{
+  "namespace": "gadgetsngizmos",
+  "version": "2.0.0-Beta-4",
+  "native": {
+    "particle/metaball_billboard": "Native particle or shader",
+    "particle/plume_streak": "Native particle or shader",
+    "particle/soft_billboard": "Native particle or shader"
+  },
+  "review": {}
+}

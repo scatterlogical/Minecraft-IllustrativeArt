@@ -1,0 +1,15 @@
+{
+  "namespace": "veil",
+  "version": "4.3.2",
+  "native": {
+    "gui/item_shadow": "Technical data, mask or font",
+    "gui/logo": "Preserve branding or documentation",
+    "gui/troll": "Preserve branding or documentation",
+    "gui/white": "Technical data, mask or font",
+    "shader/blue_noise": "Technical data, mask or font",
+    "special/blank": "Empty or diagnostic resource",
+    "special/flamestexture": "Native particle or shader",
+    "special/image": "Technical data, mask or font"
+  },
+  "review": {}
+}

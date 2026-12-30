@@ -1,0 +1,491 @@
+namespace,version,path,treatment,note
+additional_lights,2.1.10,block/allamp,illustrated,
+additional_lights,2.1.10,block/fire_lit_l,illustrated,
+additional_lights,2.1.10,block/fire_lit_s,illustrated,
+additional_lights,2.1.10,block/glass,illustrated,
+additional_lights,2.1.10,block/soul_fire_lit_l,illustrated,
+additional_lights,2.1.10,block/soul_fire_lit_s,illustrated,
+additional_lights,2.1.10,item/soul_wand,illustrated,
+addon_gancho,1.3.0,gui/sprites/banner,native,Preserve branding or documentation
+addon_gancho,1.3.0,item/conector,illustrated,
+addon_gancho,1.3.0,item/grapple_swing,illustrated,
+addon_gancho,1.3.0,item/plunger_launcher_test,illustrated,
+addon_gancho,1.3.0,item/plunger_tether,illustrated,
+addon_gancho,1.3.0,item/spool_joint,illustrated,
+addon_gancho,1.3.0,item/tether_spool,illustrated,
+addon_gancho,1.3.0,item/tube,illustrated,
+advanced_ae,1.6.12-1.21.1,block/crafting/quantum_structure_formed_face,illustrated,
+advanced_ae,1.6.12-1.21.1,item/adv_pattern_encoder_curio,illustrated,
+advanced_ae,1.6.12-1.21.1,item/quantum_armor,illustrated,
+advanced_ae,1.6.12-1.21.1,item/quantum_armor_tint,illustrated,
+advanced_ae,1.6.12-1.21.1,item/quantum_armor_tint_glowmask,illustrated,
+ae2addonlib,1.0.3-1.21.1,block/water_flowing,illustrated,
+ae2addonlib,1.0.3-1.21.1,block/water_overlay,illustrated,
+ae2addonlib,1.0.3-1.21.1,block/water_still,illustrated,
+ae2addonlib,1.0.3-1.21.1,guis/states,review,Check GUI sheet offsets and states
+ae2netanalyser,1.21-2.1.5-neoforge,gui/color_configer,review,Check GUI sheet offsets and states
+ae2netanalyser,1.21-2.1.5-neoforge,item/network_analyser,illustrated,
+ae2netanalyser,1.21-2.1.5-neoforge,item/tick_analyser,illustrated,
+allthecompressed,4.4.0,block/antimatter_block,illustrated,
+allthecompressed,4.4.0,block/blaze_rod_block,illustrated,
+allthecompressed,4.4.0,block/blaze_rod_block_end,illustrated,
+allthecompressed,4.4.0,block/flint_block,illustrated,
+almostunified,1.21.1-1.4.2,ingot,illustrated,
+amendments,unknown,block/music_discs/aeronautics/music_disc_cloud_skipper,illustrated,
+amendments,unknown,block/music_discs/supplementaries/music_disc_heave_ho,illustrated,
+amendments,unknown,block/music_discs/supplementaries/pancake,illustrated,
+amendments,unknown,block/music_discs/supplementaries/pancake_disc,illustrated,
+apollib,1.2.0,gui/sprites/background,illustrated,
+apothic_spawners,1.4.0,advancements/bg/apoth,illustrated,
+ars_creo,5.4.0,block/starbuncle_wheel,illustrated,
+ars_ocultas,2.6.2,block/altar_side,illustrated,
+ars_ocultas,2.6.2,block/altar_top,illustrated,
+ars_ocultas,2.6.2,item/_glyph_template_augment,illustrated,
+ars_ocultas,2.6.2,item/_glyph_template_component,illustrated,
+ars_ocultas,2.6.2,item/_glyph_template_form,illustrated,
+ars_ocultas,2.6.2,sounds/example_sound,native,Empty or diagnostic resource
+ars_polymorphia,1.0.3,gui/sprites/current_output,illustrated,
+ars_polymorphia,1.0.3,gui/sprites/current_output_highlighted,illustrated,
+ars_polymorphia,1.0.3,gui/sprites/output_button,illustrated,
+ars_polymorphia,1.0.3,gui/sprites/output_button_highlighted,illustrated,
+ars_polymorphia,1.0.3,gui/sprites/selector_button,illustrated,
+ars_polymorphia,1.0.3,gui/sprites/selector_button_highlighted,illustrated,
+atmosphere,1.0.18,special/local,native,"Technical data, mask or font"
+azimuth,1.4.10,gui/microfont,native,"Technical data, mask or font"
+azimuth,1.4.10,item/ponder_coordinate,illustrated,
+bcc,21.1.8,gui/icons,review,Check GUI sheet offsets and states
+bellsandwhistles,0.4.7-1.21.1,item/folding_metro_door,illustrated,
+bellsandwhistles,0.4.7-1.21.1,item/sliding_metro_door,illustrated,
+betteradvancements,0.4.3.21,gui/tabs,review,Check GUI sheet offsets and states
+betteradvancements,0.4.3.21,gui/widgets,review,Check GUI sheet offsets and states
+betteradvancements,0.4.3.21,gui/window,review,Check GUI sheet offsets and states
+bhc,1.21.1-1.5.0,gui/vigor_bow,review,Check GUI sheet offsets and states
+bhc,1.21.1-1.5.0,item/blue_heartpulse_belt,illustrated,
+bhc,1.21.1-1.5.0,item/green_heartpulse_belt,illustrated,
+bhc,1.21.1-1.5.0,item/red_heartpulse_belt,illustrated,
+bhc,1.21.1-1.5.0,item/vigor_bow,illustrated,
+bhc,1.21.1-1.5.0,item/vigor_bow_pulling_0,illustrated,
+bhc,1.21.1-1.5.0,item/vigor_bow_pulling_1,illustrated,
+bhc,1.21.1-1.5.0,item/vigor_bow_pulling_2,illustrated,
+bhc,1.21.1-1.5.0,item/yellow_heartpulse_belt,illustrated,
+bigreactors,1.21.1-2.4.28,block/energizer/powerportfe_active_assembled_input,illustrated,
+bigreactors,1.21.1-2.4.28,block/energizer/powerportfe_active_assembled_input_connected,illustrated,
+bigreactors,1.21.1-2.4.28,block/energizer/powerportfe_active_assembled_output,illustrated,
+bigreactors,1.21.1-2.4.28,block/energizer/powerportfe_active_assembled_output_connected,illustrated,
+bigreactors,1.21.1-2.4.28,block/energizer/powerportfe_active_input,illustrated,
+bigreactors,1.21.1-2.4.28,gui/multiblock/charging,illustrated,
+blockui,1.0.212-1.21.1-snapshot,gui/blockui_sprites/button,illustrated,
+blockui,1.0.212-1.21.1-snapshot,gui/blockui_sprites/button_mini,illustrated,
+blockui,1.0.212-1.21.1-snapshot,gui/blockui_sprites/button_mini_disabled,illustrated,
+blockui,1.0.212-1.21.1-snapshot,gui/blockui_sprites/overlay_mini_check,illustrated,
+blockui,1.0.212-1.21.1-snapshot,gui/blockui_sprites/spritesheet_leaves,review,Check GUI sheet offsets and states
+blockui,1.0.212-1.21.1-snapshot,gui/test_cursor,illustrated,
+bridgingmod,2.6.2+1.21.1,gui/config/bridging_outline,illustrated,
+bridgingmod,2.6.2+1.21.1,gui/config/non_bridging_outline,illustrated,
+bridgingmod,2.6.2+1.21.1,gui/config/outline_colour,illustrated,
+bridgingmod,2.6.2+1.21.1,gui/config/show_crosshair,illustrated,
+bridgingmod,2.6.2+1.21.1,gui/sprites/indicator/down,illustrated,
+bridgingmod,2.6.2+1.21.1,gui/sprites/indicator/horizontal,illustrated,
+bridgingmod,2.6.2+1.21.1,gui/sprites/indicator/up,illustrated,
+camol,1.21.1-0.4.0,item/camo_item,illustrated,
+charginggadgets,1.14.1,block/charging_station_bottom,illustrated,
+charginggadgets,1.14.1,block/charging_station_frontoff,illustrated,
+charginggadgets,1.14.1,block/charging_station_fronton,illustrated,
+charginggadgets,1.14.1,block/charging_station_side,illustrated,
+charginggadgets,1.14.1,block/charging_station_top,illustrated,
+charginggadgets,1.14.1,gui/charging_station,review,Check GUI sheet offsets and states
+cloth-config2,unknown,gui/vertical_footer_separator,illustrated,
+cloth-config2,unknown,gui/vertical_header_separator,illustrated,
+compactmachines,7.0.81,block/workbench/sides,illustrated,
+compactmachines,7.0.81,block/workbench/top,illustrated,
+cookingforblockheads,21.1.24,block/toaster_feet,illustrated,
+copycats,3.0.11+mc.1.21.1-neoforge,block/identifiable_texture,illustrated,
+copycats,3.0.11+mc.1.21.1-neoforge,entity/cat/copy_cat,review,Check mesh UV layout
+crafting_on_a_stick,1.21.0.6,item/curios_on_a_stick,illustrated,
+crashutilities,9.0.4,gui/cuscreen,review,Check GUI sheet offsets and states
+crashutilities,9.0.4,gui/doubleinv,review,Check GUI sheet offsets and states
+crashutilities,9.0.4,gui/invseetab,illustrated,
+crashutilities,9.0.4,gui/listtab,illustrated,
+crashutilities,9.0.4,gui/maptab,illustrated,
+crashutilities,9.0.4,gui/tabs,review,Check GUI sheet offsets and states
+create_aeronautics_ftb_chunks,1.2.1,block/contraption_claim_block,illustrated,
+create_aeronautics_toolgun,0.4.0,item/aesub_gun,illustrated,
+create_aeronautics_toolgun,0.4.0,item/container,illustrated,
+create_aeronautics_toolgun,0.4.0,item/container2,illustrated,
+create_aeronautics_toolgun,0.4.0,item/creative_magnetic_gun,illustrated,
+create_aeronautics_toolgun,0.4.0,item/portable_structure_container,illustrated,
+create_aeronautics_toolgun,0.4.0,item/survival_structure_tool,illustrated,
+create_aeronautics_toolgun,0.4.0,item/text_gun,illustrated,
+create_sky_village,0.0.38,main_logo,native,Preserve branding or documentation
+create_sky_village,0.0.38,new_create_logo_background,native,Preserve branding or documentation
+createoplenty,3.0,item/black_sand_paper,illustrated,
+createoplenty,3.0,item/orange_sand_paper,illustrated,
+createoplenty,3.0,item/white_sand_paper,illustrated,
+createplenty,1.0.3,item/rose_quartz_nugget,illustrated,
+createplenty,1.0.3,item/sulfur,illustrated,
+createplenty,1.0.3,item/sulfuric_acid,illustrated,
+createplenty,1.0.3,item/sulfuric_acid_bucket,illustrated,
+createplenty,1.0.3,item/sulfuric_bone_meal,illustrated,
+createstockbridge,0.2.0,gui/remote_item,illustrated,
+createtransmission,1.2.2+neoforge-create6-1.21.1,block/andesite_chain_casing,illustrated,
+createtransmission,1.2.2+neoforge-create6-1.21.1,block/brass_chain_casing,illustrated,
+createtransmission,1.2.2+neoforge-create6-1.21.1,block/chain,illustrated,
+createtransmission,1.2.2+neoforge-create6-1.21.1,block/chain_scroll,illustrated,
+createtransmission,1.2.2+neoforge-create6-1.21.1,block/transmission_chain,illustrated,
+createtransmission,1.2.2+neoforge-create6-1.21.1,item/transmission_chain,illustrated,
+createtransmission,1.2.2+neoforge-create6-1.21.1,item/transmission_chain_old,illustrated,
+cucumber,8.0.16,gui/icons,review,Check GUI sheet offsets and states
+cucumber,8.0.16,gui/widgets,review,Check GUI sheet offsets and states
+cumulus_menus,2.0.8,gui/menu_api/list,review,Check GUI sheet offsets and states
+curios,9.5.1+1.21.1,slot/an_focus_slot,illustrated,
+curios,9.5.1+1.21.1,slot/bangle_slot,illustrated,
+curios,9.5.1+1.21.1,slot/empty_shoulders_slot,illustrated,
+cyclopscore,1.30.0,block/empty,native,Empty or diagnostic resource
+cyclopscore,1.30.0,particle/blur,native,"Technical data, mask or font"
+disenchanting_table,5.0.2,block/disenchanting_table_side,illustrated,
+disenchanting_table,5.0.2,block/disenchanting_table_top,illustrated,
+disenchanting_table,5.0.2,gui/container/disenchanting_table,review,Check GUI sheet offsets and states
+distanthorizons,3.5.0,clouds,native,Native particle or shader
+distanthorizons,3.5.0,clouds-original,native,Native particle or shader
+distanthorizons,3.5.0,gui/button,review,Check GUI sheet offsets and states
+distanthorizons,3.5.0,gui/changelog,native,Preserve branding or documentation
+distanthorizons,3.5.0,test-grid,native,Empty or diagnostic resource
+dummmmmmy,1.21-2.1.2,entity/dummy,review,Check mesh UV layout
+dummmmmmy,1.21-2.1.2,entity/dummy_1,review,Check mesh UV layout
+dummmmmmy,1.21-2.1.2,entity/dummy_2,review,Check mesh UV layout
+dummmmmmy,1.21-2.1.2,entity/dummy_2_h,review,Check mesh UV layout
+dummmmmmy,1.21-2.1.2,entity/dummy_3,review,Check mesh UV layout
+dummmmmmy,1.21-2.1.2,entity/dummy_3_h,review,Check mesh UV layout
+dummmmmmy,1.21-2.1.2,entity/dummy_h,review,Check mesh UV layout
+dummmmmmy,1.21-2.1.2,item/target_dummy,illustrated,
+dummmmmmy,1.21-2.1.2,particle/straw_0,illustrated,
+dummmmmmy,1.21-2.1.2,particle/straw_1,illustrated,
+dysoncubeproject,1.0.5,block/em_railejector_controller,illustrated,
+dysoncubeproject,1.0.5,block/em_railejector_gun,illustrated,
+dysoncubeproject,1.0.5,block/particle,illustrated,
+dysoncubeproject,1.0.5,block/ray_receiver_base,illustrated,
+dysoncubeproject,1.0.5,block/ray_receiver_lens,illustrated,
+dysoncubeproject,1.0.5,block/ray_receiver_plate,illustrated,
+dysoncubeproject,1.0.5,item/beam,illustrated,
+dysoncubeproject,1.0.5,item/beam_package,illustrated,
+dysoncubeproject,1.0.5,item/solar_sail,illustrated,
+dysoncubeproject,1.0.5,item/solar_sail_package,illustrated,
+easy_villagers,1.21.1-1.1.49,block/farm,illustrated,
+easy_villagers,1.21.1-1.1.49,gui/container/arrow_button,review,Check GUI sheet offsets and states
+easy_villagers,1.21.1-1.1.49,gui/container/auto_trader,review,Check GUI sheet offsets and states
+easy_villagers,1.21.1-1.1.49,gui/container/auto_trader_arrows,review,Check GUI sheet offsets and states
+easy_villagers,1.21.1-1.1.49,gui/container/input_output,review,Check GUI sheet offsets and states
+easy_villagers,1.21.1-1.1.49,gui/container/jei_input_output,review,Check GUI sheet offsets and states
+easy_villagers,1.21.1-1.1.49,gui/container/output,review,Check GUI sheet offsets and states
+easy_villagers,1.21.1-1.1.49,gui/container/villager_inventory,review,Check GUI sheet offsets and states
+emi,1.1.24+1.21.1+neoforge,gui/microfont,native,"Technical data, mask or font"
+emi_ores,1.3+1.21.1+neoforge,biome/missing,native,Empty or diagnostic resource
+emi_ores,1.3+1.21.1+neoforge,gui/distribution,review,Check GUI sheet offsets and states
+endercore,8.2.12-beta,gui/sprites/icon/checkmark,illustrated,
+enderrf,1.1.3,ender_battery,illustrated,
+enderrf,1.1.3,ender_flask,illustrated,
+enderrf,1.1.3,hedronmap,native,"Technical data, mask or font"
+enderrf,1.1.3,pearl_chemical,illustrated,
+evilcraftcompat,unknown,gui/blood_infuser_gui_jei,review,Check GUI sheet offsets and states
+evilcraftcompat,unknown,gui/environmental_accumulator_gui_jei,review,Check GUI sheet offsets and states
+evilcraftcompat,unknown,gui/sanguinary_environmental_accumulator_gui_jei,review,Check GUI sheet offsets and states
+evilcraftcompat,unknown,gui/spirit_furnace_gui_jei,review,Check GUI sheet offsets and states
+evilcraftcompat,unknown,gui/spirit_reanimator_gui_jei,review,Check GUI sheet offsets and states
+extremesoundmuffler,3.57,gui/sm_gui,review,Check GUI sheet offsets and states
+extremesoundmuffler,3.57,gui/sm_gui_dark,review,Check GUI sheet offsets and states
+ezactions,2.0.3.5,gui/item_equip_slots/boots,illustrated,
+ezactions,2.0.3.5,gui/item_equip_slots/chestplate,illustrated,
+ezactions,2.0.3.5,gui/item_equip_slots/helmet,illustrated,
+ezactions,2.0.3.5,gui/item_equip_slots/leggings,illustrated,
+ezactions,2.0.3.5,gui/item_equip_slots/mainhand,illustrated,
+ezactions,2.0.3.5,gui/item_equip_slots/offhand,illustrated,
+fabric,unknown,gui/creative_buttons,review,Check GUI sheet offsets and states
+fancytabsections,6.0-NEOFORGE-1.21.1,gui/collapse_button/collapsed_button,illustrated,
+fancytabsections,6.0-NEOFORGE-1.21.1,gui/collapse_button/collapsed_button_highlight,illustrated,
+fancytabsections,6.0-NEOFORGE-1.21.1,gui/collapse_button/expanded_button,illustrated,
+fancytabsections,6.0-NEOFORGE-1.21.1,gui/collapse_button/expanded_button_highlight,illustrated,
+fancytabsections,6.0-NEOFORGE-1.21.1,gui/fancy_tab_section/decently_dirty_tools,illustrated,
+fancytabsections,6.0-NEOFORGE-1.21.1,gui/fancy_tab_section/dirt,illustrated,
+fancytabsections,6.0-NEOFORGE-1.21.1,gui/fancy_tab_section/pretty_things,illustrated,
+fancytabsections,6.0-NEOFORGE-1.21.1,gui/fancy_tab_section/shiny_things,illustrated,
+fancytabsections,6.0-NEOFORGE-1.21.1,gui/index_panel/toggle_collapsed,illustrated,
+fancytabsections,6.0-NEOFORGE-1.21.1,gui/index_panel/toggle_expanded,illustrated,
+fireproofboats,1.21.1-1.0.4,item/crimson_boat,illustrated,
+fireproofboats,1.21.1-1.0.4,item/crimson_chest_boat,illustrated,
+fireproofboats,1.21.1-1.0.4,item/warped_boat,illustrated,
+fireproofboats,1.21.1-1.0.4,item/warped_chest_boat,illustrated,
+flywheel,1.0.6,flywheel/noise/blue,native,"Technical data, mask or font"
+forgeendertech,12.1.6.1,block/glass_broken,illustrated,
+forgeendertech,12.1.6.1,block/leather_dark,illustrated,
+forgeendertech,12.1.6.1,block/leather_light,illustrated,
+forgeendertech,12.1.6.1,empty,native,Empty or diagnostic resource
+forgeendertech,12.1.6.1,item/meter_indicators,review,Check GUI sheet offsets and states
+framework,0.13.11,gui/sprites/widget/button/toggle_off,illustrated,
+framework,0.13.11,gui/sprites/widget/button/toggle_on,illustrated,
+framework,0.13.11,gui/sprites/widget/selection_list/background,illustrated,
+framework,0.13.11,gui/sprites/widget/selection_list/item_enabled_selected,illustrated,
+ftbfiltersystem,21.1.4,gui/sprites/background,illustrated,
+ftbfiltersystem,21.1.4,gui/sprites/edit,illustrated,
+ftbfiltersystem,21.1.4,gui/sprites/edit_hi,illustrated,
+ftbfiltersystem,21.1.4,gui/sprites/info,illustrated,
+ftbfiltersystem,21.1.4,item/smart_filter,illustrated,
+ftbteams,2101.1.11,accept,illustrated,
+ftbteams,2101.1.11,add,illustrated,
+ftbteams,2101.1.11,cancel,illustrated,
+ftbteams,2101.1.11,chat,illustrated,
+ftbteams,2101.1.11,members,illustrated,
+ftbteams,2101.1.11,settings,illustrated,
+ftbteams,2101.1.11,teams,illustrated,
+functionalstorage,1.21.1-1.5.8,block/indicator,review,Check original sprite metadata and geometry
+functionalstorage,1.21.1-1.5.8,block/machine_bottom,illustrated,
+functionalstorage,1.21.1-1.5.8,block/machine_divider,illustrated,
+functionalstorage,1.21.1-1.5.8,block/machine_side,illustrated,
+functionalstorage,1.21.1-1.5.8,block/machine_top,illustrated,
+functionalstorage,1.21.1-1.5.8,block/placeholder,native,Empty or diagnostic resource
+functionalstorage,1.21.1-1.5.8,item/dripping_upgrade,illustrated,
+functionalstorage,1.21.1-1.5.8,item/max_storage_upgrade,illustrated,
+functionalstorage,1.21.1-1.5.8,item/obsidian_upgrade,illustrated,
+functionalstorage,1.21.1-1.5.8,item/water_generator_upgrade,illustrated,
+fusion,1.3.15+a,resourcepacks/fusion_icon,native,Preserve branding or documentation
+fusion,1.3.15+a,resourcepacks/fusion_icon_blurred,native,Preserve branding or documentation
+gadgetsngizmos,2.0.0-Beta-4,particle/metaball_billboard,native,Native particle or shader
+gadgetsngizmos,2.0.0-Beta-4,particle/plume_streak,native,Native particle or shader
+gadgetsngizmos,2.0.0-Beta-4,particle/soft_billboard,native,Native particle or shader
+gateways,5.1.0,entity/gateway,review,Check mesh UV layout
+gateways,5.1.0,item/gate_pearl_large,illustrated,
+gateways,5.1.0,item/gate_pearl_med,illustrated,
+gateways,5.1.0,item/gate_pearl_small,illustrated,
+gateways,5.1.0,particle/glow,native,Native particle or shader
+gmut,6.4,item/module_gravitational_modulating_additional_unit,illustrated,
+ichunutil,1.0.3,gui/bns/vanilla/button,illustrated,
+ichunutil,1.0.3,gui/bns/vanilla/button_disabled,illustrated,
+ichunutil,1.0.3,gui/bns/vanilla/button_highlighted,illustrated,
+ichunutil,1.0.3,gui/bns/vanilla/horse,review,Check mesh UV layout
+ichunutil,1.0.3,gui/bns/vanilla/move_down,illustrated,
+ichunutil,1.0.3,gui/bns/vanilla/move_up,illustrated,
+ichunutil,1.0.3,gui/bns/vanilla/scroller,illustrated,
+ichunutil,1.0.3,gui/bns/vanilla/tab_items,review,Check GUI sheet offsets and states
+idas,1.14.0+1.21.1-neoforge,item/disc_fragment_slither,illustrated,
+idas,1.14.0+1.21.1-neoforge,item/music_disc_calidum,illustrated,
+idas,1.14.0+1.21.1-neoforge,item/music_disc_slither,illustrated,
+idas,1.14.0+1.21.1-neoforge,item/music_disc_slither_old,illustrated,
+immersivelanterns,1.0.7,mod_logo,native,Preserve branding or documentation
+industrialforegoing,1.21-3.6.39,block/animal_independence_selector_front_back,illustrated,
+industrialforegoing,1.21-3.6.39,block/animal_stock_increaser_front_back,illustrated,
+industrialforegoing,1.21-3.6.39,block/pink_slime_block,illustrated,
+industrialforegoing,1.21-3.6.39,block/simulated_hydroponic_bed_side,illustrated,
+industrialforegoing,1.21-3.6.39,gui/donate,native,Preserve branding or documentation
+industrialforegoing,1.21-3.6.39,gui/patchouli,illustrated,
+industrialforegoing,1.21-3.6.39,item/hydroponic_simulation_processor,illustrated,
+industrialforegoing,1.21-3.6.39,item/machine_setting_copier,illustrated,
+industrialforegoing,1.21-3.6.39,item/machine_setting_copier_stored,illustrated,
+industrialization_overdrive,1.14.0+1.21.1,block/machines/multi_processing_array/overlay_front,illustrated,
+industrialization_overdrive,1.14.0+1.21.1,block/machines/multi_processing_array/overlay_front_active,illustrated,
+industrialization_overdrive,1.14.0+1.21.1,block/machines/pyrolyse_oven/overlay_front,illustrated,
+industrialization_overdrive,1.14.0+1.21.1,block/machines/pyrolyse_oven/overlay_front_active,illustrated,
+industrialization_overdrive,1.14.0+1.21.1,item/terminal_build,illustrated,
+industrialization_overdrive,1.14.0+1.21.1,item/terminal_copy_paste,illustrated,
+industrialization_overdrive,1.14.0+1.21.1,item/terminal_tear_down,illustrated,
+industrialization_overdrive,1.14.0+1.21.1,item/upgrade_stacker,illustrated,
+industrialization_overdrive,1.14.0+1.21.1,item/upgrade_stacker_filled,illustrated,
+industrialization_overdrive,1.14.0+1.21.1,item/vajra,illustrated,
+integrateddynamicscompat,unknown,gui/drying_basin_gui_jei,review,Check GUI sheet offsets and states
+integrateddynamicscompat,unknown,gui/mechanical_squeezer_gui_jei,review,Check GUI sheet offsets and states
+integrateddynamicscompat,unknown,gui/squeezer_gui_jei,review,Check GUI sheet offsets and states
+iris,1.8.14-beta.1+mc1.21.1,gui/config-icon,illustrated,
+iris,1.8.14-beta.1+mc1.21.1,gui/config-icon-mono,illustrated,
+iris,1.8.14-beta.1+mc1.21.1,gui/iris-logo,native,Preserve branding or documentation
+iris,1.8.14-beta.1+mc1.21.1,gui/widgets,review,Check GUI sheet offsets and states
+irisflw,2.4.0,special/checkerboard,native,"Technical data, mask or font"
+itemcollectors,1.1.10,advanced_collector,review,Check GUI sheet offsets and states
+itemcollectors,1.1.10,arrow_buttons,review,Check GUI sheet offsets and states
+itemcollectors,1.1.10,basic_collector,review,Check GUI sheet offsets and states
+itemcollectors,1.1.10,blacklist_button,review,Check GUI sheet offsets and states
+itemcollectors,1.1.10,durability_button,review,Check GUI sheet offsets and states
+itemcollectors,1.1.10,filter_screen,review,Check GUI sheet offsets and states
+itemcollectors,1.1.10,visualize_button,review,Check GUI sheet offsets and states
+jade,15.10.6+neoforge,gui/sprites/energy,illustrated,
+jade,15.10.6+neoforge,gui/sprites/progress,illustrated,
+jade,15.10.6+neoforge,gui/sprites/progress_base,illustrated,
+jearchaeology,1.21.1-1.2.0,gui/emi/icon/brush,illustrated,
+jearchaeology,1.21.1-1.2.0,gui/emi/icon/sniff,illustrated,
+jei_mekanism_multiblocks,7.23,gui/fission_layout,review,Check GUI sheet offsets and states
+jei_mekanism_multiblocks,7.23,gui/widgets,review,Check GUI sheet offsets and states
+laserbridges,6.2,block/laser_block_powered,illustrated,
+laserbridges,6.2,block/laser_fence_source_block,illustrated,
+laserbridges,6.2,block/laser_fence_source_block_powered,illustrated,
+laserbridges,6.2,block/laser_source_base,illustrated,
+laserbridges,6.2,block/laser_source_block,illustrated,
+laserbridges,6.2,block/laser_source_block_powered,illustrated,
+lollipop,unknown,gui/container/misc,review,Check GUI sheet offsets and states
+lollipop,unknown,misc/magic/rune_circle,illustrated,
+lollipop,unknown,misc/magic/sym,review,Check original sprite metadata and geometry
+lollipop,unknown,particles/glow_dens,native,Native particle or shader
+lollipop,unknown,particles/glow_mid,native,Native particle or shader
+lollipop,unknown,particles/glow_small,native,Native particle or shader
+mcjtylib,1.21-9.0.22,gui/colorpicker,native,"Technical data, mask or font"
+mcwbridges,3.1.2,block/red_stripped_wood,illustrated,
+mcwbridges,3.1.2,item/bridge_lantern,illustrated,
+mcwbridges,3.1.2,item/bridge_torch,illustrated,
+measurements,3.0.3,item/tape_measure,illustrated,
+measurements,3.0.3,item/tape_measure2,illustrated,
+mekanisticrouters,1.2.0,item/module/chemical_module_mk1,illustrated,
+mekanisticrouters,1.2.0,item/module/chemical_module_mk2,illustrated,
+mekanisticrouters,1.2.0,item/module/chemical_refill_module,illustrated,
+mekanisticrouters,1.2.0,item/upgrade/chemical_upgrade,illustrated,
+moogs_structures,3.4.2,gui/discord,native,Preserve branding or documentation
+moogs_structures,3.4.2,gui/kofi,native,Preserve branding or documentation
+moogs_structures,3.4.2,gui/sprites/discord,native,Preserve branding or documentation
+moogs_structures,3.4.2,gui/sprites/kofi,native,Preserve branding or documentation
+moreoverlays,1.24.2,blank,native,Empty or diagnostic resource
+musicnotification,unknown,gui/sprites/toast/cloud_skipper,native,Preserve branding or documentation
+musicnotification,unknown,gui/sprites/toast/create_aeronautics,native,Preserve branding or documentation
+nameplates,0.1.0-alpha.2,item/brass_nameplate,illustrated,
+nameplates,0.1.0-alpha.2,item/copper_nameplate,illustrated,
+nameplates,0.1.0-alpha.2,item/iron_nameplate,illustrated,
+nameplates,0.1.0-alpha.2,item/mini_brass_nameplate,illustrated,
+nameplates,0.1.0-alpha.2,item/mini_copper_nameplate,illustrated,
+nameplates,0.1.0-alpha.2,item/mini_iron_nameplate,illustrated,
+nameplates,0.1.0-alpha.2,item/mini_wood_nameplate,illustrated,
+nameplates,0.1.0-alpha.2,item/wood_nameplate,illustrated,
+netherportalfix,21.1.1,logo,native,Preserve branding or documentation
+patchouli,1.21.1-93-NEOFORGE,item/book_blue,illustrated,
+patchouli,1.21.1-93-NEOFORGE,item/book_brown,illustrated,
+patchouli,1.21.1-93-NEOFORGE,item/book_cyan,illustrated,
+patchouli,1.21.1-93-NEOFORGE,item/book_gray,illustrated,
+patchouli,1.21.1-93-NEOFORGE,item/book_green,illustrated,
+patchouli,1.21.1-93-NEOFORGE,item/book_purple,illustrated,
+patchouli,1.21.1-93-NEOFORGE,item/book_red,illustrated,
+pocketstorage,1.2.5,gui/buttons,review,Check GUI sheet offsets and states
+pocketstorage,1.2.5,gui/oldpsugui,review,Check GUI sheet offsets and states
+pocketstorage,1.2.5,gui/psugui,review,Check GUI sheet offsets and states
+pocketstorage,1.2.5,item/psu,illustrated,
+polyeng,0.4.1,gui/sprites/current_output,illustrated,
+polyeng,0.4.1,gui/sprites/current_output_highlighted,illustrated,
+polyeng,0.4.1,gui/sprites/output_button,illustrated,
+polyeng,0.4.1,gui/sprites/output_button_highlighted,illustrated,
+polyeng,0.4.1,gui/sprites/selector_button,illustrated,
+polyeng,0.4.1,gui/sprites/selector_button_highlighted,illustrated,
+polymorph,1.1.0+1.21.1,gui/sprites/current_output,illustrated,
+polymorph,1.1.0+1.21.1,gui/sprites/current_output_highlighted,illustrated,
+polymorph,1.1.0+1.21.1,gui/sprites/output_button,illustrated,
+polymorph,1.1.0+1.21.1,gui/sprites/output_button_highlighted,illustrated,
+polymorph,1.1.0+1.21.1,gui/sprites/selector_button,illustrated,
+polymorph,1.1.0+1.21.1,gui/sprites/selector_button_highlighted,illustrated,
+ponder,1.0.82+mc1.21.1,gui/logo,native,Preserve branding or documentation
+ponder,1.0.82+mc1.21.1,gui/placement_indicator,illustrated,
+ponder,1.0.82+mc1.21.1,gui/widgets,review,Check GUI sheet offsets and states
+ponder,1.0.82+mc1.21.1,special/blank,native,Empty or diagnostic resource
+pylons,5.4.2,gui/pylon,review,Check GUI sheet offsets and states
+pylons,5.4.2,gui/pylon_energy,review,Check GUI sheet offsets and states
+pylons,5.4.2,item/block_filter,illustrated,
+pylons,5.4.2,item/lifeless_filter,illustrated,
+pylons,5.4.2,item/mob_filter,illustrated,
+pylons,5.4.2,item/player_filter,illustrated,
+pylons,5.4.2,item/potion_filter,illustrated,
+rangedpumps,1.3.0,block/pump_bottom,illustrated,
+rangedpumps,1.3.0,block/pump_side,illustrated,
+rangedpumps,1.3.0,block/pump_top,illustrated,
+redstone_computer,0.1.0,block/redstone_computer,illustrated,
+refinedstorage_curios_integration,1.0.0,slot/curios,illustrated,
+reliquary,2.0.81,block/xp_flowing,illustrated,
+reliquary,2.0.81,block/xp_still,illustrated,
+reliquary,2.0.81,gui/xp_bar,review,Check GUI sheet offsets and states
+reliquary,2.0.81,item/empty_overlay,native,Empty or diagnostic resource
+reliquary,2.0.81,mob_effect/cure,illustrated,
+reliquary,2.0.81,mob_effect/pacification,illustrated,
+reliquified_artifacts,1.0.9,item/mimi_dust,illustrated,
+renderscale,2.0.0-beta.1,gui/config-icon,illustrated,
+renderscale,2.0.0-beta.1,gui/config-icon-mono,illustrated,
+restrictions,1.21-7.0.3,block/attractor,illustrated,
+restrictions,1.21-7.0.3,block/onewayn,illustrated,
+restrictions,1.21-7.0.3,block/oneways,illustrated,
+restrictions,1.21-7.0.3,block/pusher,illustrated,
+restrictions,1.21-7.0.3,block/side,illustrated,
+restrictions,1.21-7.0.3,block/sideone,illustrated,
+restrictions,1.21-7.0.3,item/glassboots,illustrated,
+restrictions,1.21-7.0.3,item/textureboots,review,Check mesh UV layout
+rftoolsbase,1.21-6.0.11,manual/image_ore,native,Preserve branding or documentation
+rftoolspower,1.21-7.0.6,manual/endergenic,native,Preserve branding or documentation
+rftoolsutility,1.21-7.0.12,block/effects/blueglow,illustrated,
+rftoolsutility,1.21-7.0.12,block/effects/floatingsphere,illustrated,
+rftoolsutility,1.21-7.0.12,block/effects/redglow,illustrated,
+rftoolsutility,1.21-7.0.12,block/effects/yellowglow,illustrated,
+sable_kardanwelle,0.1.6,block/cardan_connector,illustrated,
+sabletrees,0.8.2,block/chopping_block_dirt_1,illustrated,
+sabletrees,0.8.2,block/chopping_block_dirt_2,illustrated,
+sabletrees,0.8.2,block/chopping_block_dirt_3,illustrated,
+sabletrees,0.8.2,item/hook_handle,illustrated,
+sabletrees,0.8.2,item/hook_head,illustrated,
+sabletrees,0.8.2,item/log_hook,illustrated,
+shrink,2.0.1.47,gui/shrinking_device,review,Check GUI sheet offsets and states
+signboards,1.2.0+mc1.21.1-neoforge,entity/white,native,"Technical data, mask or font"
+signboards,1.2.0+mc1.21.1-neoforge,font/emoji_0,native,"Technical data, mask or font"
+signboards,1.2.0+mc1.21.1-neoforge,item/signboard_1x1,illustrated,
+signboards,1.2.0+mc1.21.1-neoforge,item/signboard_1x2,illustrated,
+signboards,1.2.0+mc1.21.1-neoforge,item/signboard_2x1,illustrated,
+signboards,1.2.0+mc1.21.1-neoforge,item/signboard_2x2,illustrated,
+signboards,1.2.0+mc1.21.1-neoforge,item/signboard_4x4,illustrated,
+simple_weather,1.0.13-hotfix,particle/rain,illustrated,
+sliceanddice,4.3.4,block/floor_sprinkler,illustrated,
+smartmovingreborn,1.0.3+1.21.1,gui/icons,review,Check GUI sheet offsets and states
+sodium,0.8.13+mc1.21.1,gui/coffee_cup,illustrated,
+sodium,0.8.13+mc1.21.1,gui/config-icon,illustrated,
+sodium,0.8.13+mc1.21.1,gui/reset_button,illustrated,
+sodium,0.8.13+mc1.21.1,gui/tooltip_arrows,review,Check GUI sheet offsets and states
+sodium-extra,unknown,icon,native,Preserve branding or documentation
+sodium-extra,unknown,transparent,native,"Technical data, mask or font"
+sophisticatedcore,1.5.19,item/empty_potion_slot,illustrated,
+sophisticatedcore,1.5.19,item/ender_linker_blank,illustrated,
+sophisticatedcore,1.5.19,item/ender_linker_bound,illustrated,
+sophisticateditemactions,0.5.18,gui/controls,review,Check GUI sheet offsets and states
+sophisticateditemactions,0.5.18,gui/emi_restock_button,illustrated,
+sophisticateditemactions,0.5.18,gui/restock,illustrated,
+supermartijn642corelib,1.1.26,gui/background,illustrated,
+supermartijn642corelib,1.1.26,gui/buttons,review,Check GUI sheet offsets and states
+supermartijn642corelib,1.1.26,gui/scrollbar_background,illustrated,
+supermartijn642corelib,1.1.26,gui/scroller,illustrated,
+supermartijn642corelib,1.1.26,gui/slot,illustrated,
+sussysniffers,1.21.1-0.1.3,entity/sniffer/azalea,review,Check mesh UV layout
+sussysniffers,1.21.1-0.1.3,entity/sniffer/bedrock,review,Check mesh UV layout
+sussysniffers,1.21.1-0.1.3,entity/sniffer/cherry,review,Check mesh UV layout
+sussysniffers,1.21.1-0.1.3,entity/sniffer/dark,review,Check mesh UV layout
+sussysniffers,1.21.1-0.1.3,entity/sniffer/end,review,Check mesh UV layout
+sussysniffers,1.21.1-0.1.3,entity/sniffer/nether,review,Check mesh UV layout
+sussysniffers,1.21.1-0.1.3,entity/sniffer/purple,review,Check mesh UV layout
+sussysniffers,1.21.1-0.1.3,entity/sniffer/saddle,review,Check mesh UV layout
+sussysniffers,1.21.1-0.1.3,entity/sniffer/sculk,review,Check mesh UV layout
+tesseract_api,1.12.19-1.21.1,block/cube_overlay,illustrated,
+toastcontrol,9.0.1,gui/sprites/toast/translucent/advancement,illustrated,
+toastcontrol,9.0.1,gui/sprites/toast/translucent/recipe,illustrated,
+toastcontrol,9.0.1,gui/sprites/toast/translucent/system,illustrated,
+toastcontrol,9.0.1,gui/sprites/toast/translucent/tutorial,illustrated,
+toastcontrol,9.0.1,gui/sprites/toast/transparent,native,Empty or diagnostic resource
+toolbelt,2.2.10,gui/belt_gui_preview,review,Check GUI sheet offsets and states
+torchmaster,21.1.13,block/feral_flare_lantern,illustrated,
+torchmaster,21.1.13,block/megatorch,illustrated,
+torchmaster,21.1.13,block/megatorch_top,illustrated,
+torchmaster,21.1.13,gui/panel,review,Check GUI sheet offsets and states
+torchmaster,21.1.13,item/frozen_pearl,illustrated,
+trophymanager,1.21.1-3.0.0,gui/trophy,illustrated,
+universalgrid,1.21.1-0.3.2,gui/sprites/selected_tab,illustrated,
+universalgrid,1.21.1-0.3.2,gui/sprites/selected_tab_bottom,illustrated,
+universalgrid,1.21.1-0.3.2,gui/sprites/unselected_tab,illustrated,
+utilityvest,1.3.1,item/diamond_utility_vest,illustrated,
+utilityvest,1.3.1,item/gold_utility_vest,illustrated,
+utilityvest,1.3.1,item/iron_utility_vest,illustrated,
+utilityvest,1.3.1,item/leather_utility_vest,illustrated,
+utilityvest,1.3.1,item/netherite_utility_vest,illustrated,
+veil,4.3.2,gui/item_shadow,native,"Technical data, mask or font"
+veil,4.3.2,gui/logo,native,Preserve branding or documentation
+veil,4.3.2,gui/troll,native,Preserve branding or documentation
+veil,4.3.2,gui/white,native,"Technical data, mask or font"
+veil,4.3.2,shader/blue_noise,native,"Technical data, mask or font"
+veil,4.3.2,special/blank,native,Empty or diagnostic resource
+veil,4.3.2,special/flamestexture,native,Native particle or shader
+veil,4.3.2,special/image,native,"Technical data, mask or font"
+wstweaks,10.1.1,items/immolation_blade,illustrated,
+yet_another_config_lib_v3,3.8.2+1.21.1-neoforge,gui/colorpicker-atlas,native,"Technical data, mask or font"
+yet_another_config_lib_v3,3.8.2+1.21.1-neoforge,gui/sprites/controller/colorpicker,native,"Technical data, mask or font"
+yet_another_config_lib_v3,3.8.2+1.21.1-neoforge,gui/sprites/controller/transparent,native,"Technical data, mask or font"
+zerocore,1.21.1-2.4.21,empty,native,Empty or diagnostic resource

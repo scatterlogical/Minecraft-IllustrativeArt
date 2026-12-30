@@ -1,0 +1,14 @@
+{
+  "namespace": "itemcollectors",
+  "version": "1.1.10",
+  "native": {},
+  "review": {
+    "advanced_collector": "Check GUI sheet offsets and states",
+    "arrow_buttons": "Check GUI sheet offsets and states",
+    "basic_collector": "Check GUI sheet offsets and states",
+    "blacklist_button": "Check GUI sheet offsets and states",
+    "durability_button": "Check GUI sheet offsets and states",
+    "filter_screen": "Check GUI sheet offsets and states",
+    "visualize_button": "Check GUI sheet offsets and states"
+  }
+}
