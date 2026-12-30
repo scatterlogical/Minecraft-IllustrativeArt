@@ -1,0 +1,357 @@
+namespace,version,path,treatment,note
+coasterfins,0.2.2,block/bm_inverted_cart,review,Needs dedicated drawing or model verification
+coasterfins,0.2.2,block/coaster_fin_blue,illustrated,
+coasterfins,0.2.2,block/coaster_fin_edge,illustrated,
+coasterfins,0.2.2,block/coaster_fin_frame,illustrated,
+coasterfins,0.2.2,block/coaster_fin_red,illustrated,
+coasterfins,0.2.2,block/coaster_sensor_bottom,illustrated,
+coasterfins,0.2.2,block/coaster_sensor_plate,illustrated,
+coasterfins,0.2.2,block/coaster_sensor_side,illustrated,
+coasterfins,0.2.2,block/coaster_sensor_top,illustrated,
+coasterfins,0.2.2,block/fog_machine_front,illustrated,
+coasterfins,0.2.2,block/fog_machine_gauge,illustrated,
+coasterfins,0.2.2,block/fog_machine_heater,illustrated,
+coasterfins,0.2.2,block/fog_machine_nozzle,illustrated,
+coasterfins,0.2.2,block/fog_machine_side,illustrated,
+coasterfins,0.2.2,block/fog_machine_tank,illustrated,
+coasterfins,0.2.2,block/fog_machine_vent,illustrated,
+coasterfins,0.2.2,block/station_front,illustrated,
+coasterfins,0.2.2,block/toutatis_cart,review,Needs dedicated drawing or model verification
+coasterfins,0.2.2,block/toutatis_cart_floor,review,Needs dedicated drawing or model verification
+coasterfins,0.2.2,block/toutatis_cart_trim,review,Needs dedicated drawing or model verification
+coasterfins,0.2.2,block/toutatis_front,review,Needs dedicated drawing or model verification
+coasterfins,0.2.2,block/toutatis_front_detail,review,Needs dedicated drawing or model verification
+coasterfins,0.2.2,block/toutatis_front_trim,review,Needs dedicated drawing or model verification
+coasterfins,0.2.2,gui/station,review,Needs dedicated drawing or model verification
+coasterfins,0.2.2,item/cart_painter,illustrated,
+coasterfins,0.2.2,item/cart_support_tool,illustrated,
+coasterfins,0.2.2,item/current_buoyancy,illustrated,
+coasterfins,0.2.2,item/current_heading,illustrated,
+coasterfins,0.2.2,item/current_marker,illustrated,
+coasterfins,0.2.2,item/current_path,illustrated,
+coasterfins,0.2.2,item/current_tilt,illustrated,
+coasterfins,0.2.2,item/drink_cup,review,Needs dedicated drawing or model verification
+coasterfins,0.2.2,item/drink_liquid,review,Needs dedicated drawing or model verification
+coasterfins,0.2.2,item/drive_tires,illustrated,
+coasterfins,0.2.2,item/flywheel_launch,illustrated,
+coasterfins,0.2.2,item/hydraulic_launch,illustrated,
+coasterfins,0.2.2,item/launch_creator,illustrated,
+coasterfins,0.2.2,item/lift_marker,illustrated,
+coasterfins,0.2.2,item/lift_path,illustrated,
+coasterfins,0.2.2,item/restraint_selector,illustrated,
+coasterfins,0.2.2,item/track_override,illustrated,
+coasterfins,0.2.2,item/track_smoother,illustrated,
+coasterfins,0.2.2,particle/water_drop_0,review,Needs dedicated drawing or model verification
+coasterfins,0.2.2,particle/water_drop_1,review,Needs dedicated drawing or model verification
+coasterfins,0.2.2,particle/water_drop_2,review,Needs dedicated drawing or model verification
+coasterfins,0.2.2,particle/water_drop_3,review,Needs dedicated drawing or model verification
+coastersengineered,1.1.1,block/coaster_casing,illustrated,
+coastersengineered,1.1.1,block/coaster_casing_connected,review,Needs dedicated drawing or model verification
+coastersengineered,1.1.1,block/coaster_casing_side,illustrated,
+coastersengineered,1.1.1,block/coaster_casing_side_connected,review,Needs dedicated drawing or model verification
+coastersengineered,1.1.1,block/coaster_observer,illustrated,
+coastersengineered,1.1.1,block/coaster_observer_bottom,illustrated,
+coastersengineered,1.1.1,block/coaster_observer_marker,illustrated,
+coastersengineered,1.1.1,block/coaster_observer_powered,illustrated,
+coastersengineered,1.1.1,block/coaster_observer_top,illustrated,
+coastersengineered,1.1.1,block/linear_motor_controller,illustrated,
+coastersengineered,1.1.1,block/linear_motor_controller_1,illustrated,
+coastersengineered,1.1.1,block/linear_motor_controller_2,illustrated,
+coastersengineered,1.1.1,block/linear_motor_controller_3,illustrated,
+coastersengineered,1.1.1,block/linear_motor_controller_4,illustrated,
+coastersengineered,1.1.1,block/linear_motor_controller_5,illustrated,
+coastersengineered,1.1.1,block/linear_motor_controller_bottom,illustrated,
+coastersengineered,1.1.1,block/linear_motor_controller_top,illustrated,
+coastersengineered,1.1.1,block/linear_motor_fin,illustrated,
+coastersengineered,1.1.1,block/linear_motor_fin_powered,illustrated,
+coastersengineered,1.1.1,block/splashdown_scoop,illustrated,
+coastersengineered,1.1.1,item/linear_motor,illustrated,
+coastersengineered,1.1.1,particle/linear_motor_field_0,review,Needs dedicated drawing or model verification
+coastersengineered,1.1.1,particle/linear_motor_field_1,review,Needs dedicated drawing or model verification
+coastersengineered,1.1.1,particle/linear_motor_field_2,review,Needs dedicated drawing or model verification
+coastersengineered,1.1.1,particle/linear_motor_field_3,review,Needs dedicated drawing or model verification
+coastersengineered,1.1.1,particle/linear_motor_field_4,review,Needs dedicated drawing or model verification
+coastersengineered,1.1.1,particle/splashdown_spray_0,review,Needs dedicated drawing or model verification
+coastersengineered,1.1.1,particle/splashdown_spray_1,review,Needs dedicated drawing or model verification
+coastersengineered,1.1.1,particle/splashdown_spray_2,review,Needs dedicated drawing or model verification
+coastersengineered,1.1.1,particle/splashdown_spray_3,review,Needs dedicated drawing or model verification
+coastersengineered,1.1.1,particle/splashdown_spray_4,review,Needs dedicated drawing or model verification
+simulated,1.3.2,block/absorber/absorber,illustrated,
+simulated,1.3.2,block/absorber/absorber_base,illustrated,
+simulated,1.3.2,block/absorber/absorber_base_powered,illustrated,
+simulated,1.3.2,block/absorber/absorber_base_sides,illustrated,
+simulated,1.3.2,block/absorber/absorber_base_sides_powered,illustrated,
+simulated,1.3.2,block/altitude_sensor/altitude_sensor,illustrated,
+simulated,1.3.2,block/altitude_sensor/altitude_sensor_base_edge_indicator,illustrated,
+simulated,1.3.2,block/altitude_sensor/altitude_sensor_base_edge_unpowered,illustrated,
+simulated,1.3.2,block/altitude_sensor/altitude_sensor_base_indicator,illustrated,
+simulated,1.3.2,block/altitude_sensor/altitude_sensor_base_unpowered,illustrated,
+simulated,1.3.2,block/altitude_sensor/altitude_sensor_dial_linear,review,Needs dedicated drawing or model verification
+simulated,1.3.2,block/altitude_sensor/altitude_sensor_dial_radial,illustrated,
+simulated,1.3.2,block/analog_transmission/block_inside_off,illustrated,
+simulated,1.3.2,block/analog_transmission/block_inside_on,illustrated,
+simulated,1.3.2,block/analog_transmission/block_off,illustrated,
+simulated,1.3.2,block/analog_transmission/block_on,illustrated,
+simulated,1.3.2,block/analog_transmission/gear,illustrated,
+simulated,1.3.2,block/auger_shaft/auger,illustrated,
+simulated,1.3.2,block/auger_shaft/auger_hole,illustrated,
+simulated,1.3.2,block/auger_shaft/auger_redstone_off,illustrated,
+simulated,1.3.2,block/auger_shaft/auger_redstone_on,illustrated,
+simulated,1.3.2,block/auger_shaft/extended_side,illustrated,
+simulated,1.3.2,block/castor_wheel/castor,illustrated,
+simulated,1.3.2,block/castor_wheel/castor_top,illustrated,
+simulated,1.3.2,block/custom_break_particles/modulating_directional_receiver,illustrated,
+simulated,1.3.2,block/custom_break_particles/portable_engine/black,illustrated,
+simulated,1.3.2,block/custom_break_particles/portable_engine/blue,illustrated,
+simulated,1.3.2,block/custom_break_particles/portable_engine/brown,illustrated,
+simulated,1.3.2,block/custom_break_particles/portable_engine/cyan,illustrated,
+simulated,1.3.2,block/custom_break_particles/portable_engine/gray,illustrated,
+simulated,1.3.2,block/custom_break_particles/portable_engine/green,illustrated,
+simulated,1.3.2,block/custom_break_particles/portable_engine/light_blue,illustrated,
+simulated,1.3.2,block/custom_break_particles/portable_engine/light_gray,illustrated,
+simulated,1.3.2,block/custom_break_particles/portable_engine/lime,illustrated,
+simulated,1.3.2,block/custom_break_particles/portable_engine/magenta,illustrated,
+simulated,1.3.2,block/custom_break_particles/portable_engine/orange,illustrated,
+simulated,1.3.2,block/custom_break_particles/portable_engine/pink,illustrated,
+simulated,1.3.2,block/custom_break_particles/portable_engine/purple,illustrated,
+simulated,1.3.2,block/custom_break_particles/portable_engine/red,illustrated,
+simulated,1.3.2,block/custom_break_particles/portable_engine/white,illustrated,
+simulated,1.3.2,block/custom_break_particles/portable_engine/yellow,illustrated,
+simulated,1.3.2,block/custom_break_particles/winch,illustrated,
+simulated,1.3.2,block/custom_break_particles/winch_2,illustrated,
+simulated,1.3.2,block/directional_gearshift/differential_interior,illustrated,
+simulated,1.3.2,block/directional_gearshift/differential_powered,illustrated,
+simulated,1.3.2,block/directional_gearshift/differential_unpowered,illustrated,
+simulated,1.3.2,block/dock,illustrated,
+simulated,1.3.2,block/dock_2,illustrated,
+simulated,1.3.2,block/dock_powered,illustrated,
+simulated,1.3.2,block/fluid_nozzle,illustrated,
+simulated,1.3.2,block/gimbal_sensor/gimbal_sensor,illustrated,
+simulated,1.3.2,block/gimbal_sensor/redstone_panel,illustrated,
+simulated,1.3.2,block/handle/black_handle,illustrated,
+simulated,1.3.2,block/handle/blue_handle,illustrated,
+simulated,1.3.2,block/handle/brown_handle,illustrated,
+simulated,1.3.2,block/handle/copper_handle,illustrated,
+simulated,1.3.2,block/handle/cyan_handle,illustrated,
+simulated,1.3.2,block/handle/gray_handle,illustrated,
+simulated,1.3.2,block/handle/green_handle,illustrated,
+simulated,1.3.2,block/handle/iron_handle,illustrated,
+simulated,1.3.2,block/handle/light_blue_handle,illustrated,
+simulated,1.3.2,block/handle/light_gray_handle,illustrated,
+simulated,1.3.2,block/handle/lime_handle,illustrated,
+simulated,1.3.2,block/handle/magenta_handle,illustrated,
+simulated,1.3.2,block/handle/orange_handle,illustrated,
+simulated,1.3.2,block/handle/pink_handle,illustrated,
+simulated,1.3.2,block/handle/purple_handle,illustrated,
+simulated,1.3.2,block/handle/red_handle,illustrated,
+simulated,1.3.2,block/handle/white_handle,illustrated,
+simulated,1.3.2,block/handle/yellow_handle,illustrated,
+simulated,1.3.2,block/iron_gearbox,illustrated,
+simulated,1.3.2,block/laser_pointer/laser_pointer,illustrated,
+simulated,1.3.2,block/laser_pointer/laser_pointer_off,illustrated,
+simulated,1.3.2,block/laser_pointer/laser_pointer_on,illustrated,
+simulated,1.3.2,block/laser_sensor/laser_sensor_off,illustrated,
+simulated,1.3.2,block/laser_sensor/laser_sensor_on,illustrated,
+simulated,1.3.2,block/launched_rope,illustrated,
+simulated,1.3.2,block/linked_typewriter/linked_typewriter,illustrated,
+simulated,1.3.2,block/linked_typewriter/linked_typewriter_powered,illustrated,
+simulated,1.3.2,block/mecanum_wheel,illustrated,
+simulated,1.3.2,block/merging_glue/merging_glue,illustrated,
+simulated,1.3.2,block/merging_glue/strand,illustrated,
+simulated,1.3.2,block/modulating_directional_receiver,illustrated,
+simulated,1.3.2,block/nameplate/black_nameplate,illustrated,
+simulated,1.3.2,block/nameplate/blue_nameplate,illustrated,
+simulated,1.3.2,block/nameplate/brown_nameplate,illustrated,
+simulated,1.3.2,block/nameplate/cyan_nameplate,illustrated,
+simulated,1.3.2,block/nameplate/gray_nameplate,illustrated,
+simulated,1.3.2,block/nameplate/green_nameplate,illustrated,
+simulated,1.3.2,block/nameplate/light_blue_nameplate,illustrated,
+simulated,1.3.2,block/nameplate/light_gray_nameplate,illustrated,
+simulated,1.3.2,block/nameplate/lime_nameplate,illustrated,
+simulated,1.3.2,block/nameplate/magenta_nameplate,illustrated,
+simulated,1.3.2,block/nameplate/orange_nameplate,illustrated,
+simulated,1.3.2,block/nameplate/pink_nameplate,illustrated,
+simulated,1.3.2,block/nameplate/purple_nameplate,illustrated,
+simulated,1.3.2,block/nameplate/red_nameplate,illustrated,
+simulated,1.3.2,block/nameplate/white_nameplate,illustrated,
+simulated,1.3.2,block/nameplate/yellow_nameplate,illustrated,
+simulated,1.3.2,block/navigation_table/navigation_table_block,illustrated,
+simulated,1.3.2,block/navigation_table/navigation_table_item,illustrated,
+simulated,1.3.2,block/omniwheel,illustrated,
+simulated,1.3.2,block/optical_sensor/optical_sensor_bottom,illustrated,
+simulated,1.3.2,block/optical_sensor/optical_sensor_off,illustrated,
+simulated,1.3.2,block/optical_sensor/optical_sensor_on,illustrated,
+simulated,1.3.2,block/paddle,illustrated,
+simulated,1.3.2,block/pedal_shaft,illustrated,
+simulated,1.3.2,block/physics_assembler,illustrated,
+simulated,1.3.2,block/plunger_wheel,illustrated,
+simulated,1.3.2,block/portable_engine/black,illustrated,
+simulated,1.3.2,block/portable_engine/blue,illustrated,
+simulated,1.3.2,block/portable_engine/brown,illustrated,
+simulated,1.3.2,block/portable_engine/cyan,illustrated,
+simulated,1.3.2,block/portable_engine/gray,illustrated,
+simulated,1.3.2,block/portable_engine/green,illustrated,
+simulated,1.3.2,block/portable_engine/heated_overlay,review,Needs dedicated drawing or model verification
+simulated,1.3.2,block/portable_engine/light_blue,illustrated,
+simulated,1.3.2,block/portable_engine/light_gray,illustrated,
+simulated,1.3.2,block/portable_engine/lime,illustrated,
+simulated,1.3.2,block/portable_engine/magenta,illustrated,
+simulated,1.3.2,block/portable_engine/orange,illustrated,
+simulated,1.3.2,block/portable_engine/pink,illustrated,
+simulated,1.3.2,block/portable_engine/purple,illustrated,
+simulated,1.3.2,block/portable_engine/red,illustrated,
+simulated,1.3.2,block/portable_engine/superheated_overlay,review,Needs dedicated drawing or model verification
+simulated,1.3.2,block/portable_engine/white,illustrated,
+simulated,1.3.2,block/portable_engine/yellow,illustrated,
+simulated,1.3.2,block/redstone_accumulator/block,illustrated,
+simulated,1.3.2,block/redstone_accumulator/block_powered,illustrated,
+simulated,1.3.2,block/redstone_accumulator/diode,review,Check aspect and frame timing
+simulated,1.3.2,block/redstone_accumulator/diode_off,illustrated,
+simulated,1.3.2,block/redstone_accumulator/diode_on,illustrated,
+simulated,1.3.2,block/redstone_inductor/block,illustrated,
+simulated,1.3.2,block/redstone_inductor/block_discharging,illustrated,
+simulated,1.3.2,block/redstone_inductor/block_powered,illustrated,
+simulated,1.3.2,block/redstone_inductor/item,illustrated,
+simulated,1.3.2,block/redstone_inductor/redstonebit,illustrated,
+simulated,1.3.2,block/redstone_inductor/spool,illustrated,
+simulated,1.3.2,block/redstone_magnet/redstone_magnet,illustrated,
+simulated,1.3.2,block/redstone_magnet/redstone_magnet_particle,illustrated,
+simulated,1.3.2,block/redstone_magnet/redstone_magnet_powered,illustrated,
+simulated,1.3.2,block/rope_particle,illustrated,
+simulated,1.3.2,block/rope_winch/winch,illustrated,
+simulated,1.3.2,block/rope_winch/winch_coil,illustrated,
+simulated,1.3.2,block/rope_winch/winch_coil_scroll,review,Check aspect and frame timing
+simulated,1.3.2,block/sail_flaps/white_sail_flap,illustrated,
+simulated,1.3.2,block/spring/large_spring,illustrated,
+simulated,1.3.2,block/spring/large_spring_end,illustrated,
+simulated,1.3.2,block/spring/small_spring,illustrated,
+simulated,1.3.2,block/spring/small_spring_end,illustrated,
+simulated,1.3.2,block/spring/spring,illustrated,
+simulated,1.3.2,block/spring/spring_end,illustrated,
+simulated,1.3.2,block/steering_wheel,illustrated,
+simulated,1.3.2,block/swivel_bearing,illustrated,
+simulated,1.3.2,block/symmetric_sail/side_black,illustrated,
+simulated,1.3.2,block/symmetric_sail/side_blue,illustrated,
+simulated,1.3.2,block/symmetric_sail/side_brown,illustrated,
+simulated,1.3.2,block/symmetric_sail/side_cyan,illustrated,
+simulated,1.3.2,block/symmetric_sail/side_gray,illustrated,
+simulated,1.3.2,block/symmetric_sail/side_green,illustrated,
+simulated,1.3.2,block/symmetric_sail/side_light_blue,illustrated,
+simulated,1.3.2,block/symmetric_sail/side_light_gray,illustrated,
+simulated,1.3.2,block/symmetric_sail/side_lime,illustrated,
+simulated,1.3.2,block/symmetric_sail/side_magenta,illustrated,
+simulated,1.3.2,block/symmetric_sail/side_orange,illustrated,
+simulated,1.3.2,block/symmetric_sail/side_pink,illustrated,
+simulated,1.3.2,block/symmetric_sail/side_purple,illustrated,
+simulated,1.3.2,block/symmetric_sail/side_red,illustrated,
+simulated,1.3.2,block/symmetric_sail/side_white,illustrated,
+simulated,1.3.2,block/symmetric_sail/side_yellow,illustrated,
+simulated,1.3.2,block/throttle_lever/throttle_lever_0,illustrated,
+simulated,1.3.2,block/throttle_lever/throttle_lever_1,illustrated,
+simulated,1.3.2,block/torsion_spring,illustrated,
+simulated,1.3.2,block/torsion_spring_inside,illustrated,
+simulated,1.3.2,block/velocity_sensor/fan_blades,illustrated,
+simulated,1.3.2,block/velocity_sensor/velocity_sensor,illustrated,
+simulated,1.3.2,effects/cracks,review,Needs dedicated drawing or model verification
+simulated,1.3.2,effects/diagram_palette,review,Needs dedicated drawing or model verification
+simulated,1.3.2,effects/dither,review,Needs dedicated drawing or model verification
+simulated,1.3.2,effects/fire_palette,review,Needs dedicated drawing or model verification
+simulated,1.3.2,entity/diagram_large,review,Needs dedicated drawing or model verification
+simulated,1.3.2,entity/diagram_medium,review,Needs dedicated drawing or model verification
+simulated,1.3.2,entity/diagram_small,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/advancement,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/altitude_sensor,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/assembler,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/banner/aeronautics,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/banner/high_seas,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/banner/offroad,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/banner/simulated_,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/diagram,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/easter_egg_greeble,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/icons,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/linked_remote,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/linked_typewriter/linked_typewriter,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/linked_typewriter/linked_typewriter_keys,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/lock,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/math_greeble_1,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/math_greeble_2,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/modulating_linked_receiver,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/sprites/banner,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/sprites/default_banner,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/sprites/widgets/item_background,review,Needs dedicated drawing or model verification
+simulated,1.3.2,gui/steering_wheel,review,Needs dedicated drawing or model verification
+simulated,1.3.2,item/contraption_diagram,illustrated,
+simulated,1.3.2,item/engine_assembly,illustrated,
+simulated,1.3.2,item/gyroscopic_mechanism,illustrated,
+simulated,1.3.2,item/honey_glue,illustrated,
+simulated,1.3.2,item/incomplete_engine_assembly,illustrated,
+simulated,1.3.2,item/incomplete_gyroscopic_mechanism,illustrated,
+simulated,1.3.2,item/plungerlauncher,illustrated,
+simulated,1.3.2,item/rope_coupling,illustrated,
+simulated,1.3.2,item/spring,illustrated,
+simulated,1.3.2,item/zapper_staff,illustrated,
+simulated,1.3.2,particle/magnet,review,Needs dedicated drawing or model verification
+simulated,1.3.2,particle/magnet01,review,Needs dedicated drawing or model verification
+simulated,1.3.2,particle/magnet02,review,Needs dedicated drawing or model verification
+simulated,1.3.2,particle/magnet03,review,Needs dedicated drawing or model verification
+simulated,1.3.2,particle/magnet04,review,Needs dedicated drawing or model verification
+simulated,1.3.2,particle/magnet05,review,Needs dedicated drawing or model verification
+simulated,1.3.2,particle/magnet1,review,Needs dedicated drawing or model verification
+simulated,1.3.2,particle/magnet2,review,Needs dedicated drawing or model verification
+simulated,1.3.2,particle/magnet3,review,Needs dedicated drawing or model verification
+simulated,1.3.2,particle/magnet4,review,Needs dedicated drawing or model verification
+simulated,1.3.2,particle/magnet5,review,Needs dedicated drawing or model verification
+simulated,1.3.2,special/honey_glue,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,block/balloon/red_balloon,illustrated,
+simulatedcoasters,0.1.6,block/chain_lift/chain,illustrated,
+simulatedcoasters,0.1.6,block/chain_lift/chain_connection,illustrated,
+simulatedcoasters,0.1.6,block/coaster_anchor/anchor_bottom,illustrated,
+simulatedcoasters,0.1.6,block/coaster_anchor/anchor_shaft_casing_front,illustrated,
+simulatedcoasters,0.1.6,block/coaster_anchor/anchor_shaft_casing_side,illustrated,
+simulatedcoasters,0.1.6,block/coaster_anchor/anchor_side,illustrated,
+simulatedcoasters,0.1.6,block/coaster_anchor/anchor_top,illustrated,
+simulatedcoasters,0.1.6,block/coaster_anchor/track_anchorpoint_nub,illustrated,
+simulatedcoasters,0.1.6,block/coaster_cart/bearing_base_bottom,illustrated,
+simulatedcoasters,0.1.6,block/coaster_cart/bearing_base_side,illustrated,
+simulatedcoasters,0.1.6,block/coaster_cart/bearing_base_top,illustrated,
+simulatedcoasters,0.1.6,block/coaster_cart/bearing_side,illustrated,
+simulatedcoasters,0.1.6,block/coaster_cart/bearing_support,illustrated,
+simulatedcoasters,0.1.6,block/coaster_cart/bearing_top,illustrated,
+simulatedcoasters,0.1.6,block/coaster_cart/wheel,illustrated,
+simulatedcoasters,0.1.6,block/coaster_track/andesite_cut_polished,illustrated,
+simulatedcoasters,0.1.6,block/coaster_track/middle_beam,illustrated,
+simulatedcoasters,0.1.6,block/coaster_track/middle_beam_dyed,illustrated,
+simulatedcoasters,0.1.6,block/coaster_track/portal_track,illustrated,
+simulatedcoasters,0.1.6,block/coaster_track/portal_track_mip,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,block/coaster_track/standard_track,illustrated,
+simulatedcoasters,0.1.6,block/coaster_track/standard_track_crossing,illustrated,
+simulatedcoasters,0.1.6,block/coaster_track/standard_track_dyed,illustrated,
+simulatedcoasters,0.1.6,block/coaster_track/standard_track_mip,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,block/coaster_track/track_anchorpoint_connection,illustrated,
+simulatedcoasters,0.1.6,block/coaster_track/track_anchorpoint_connection_side,illustrated,
+simulatedcoasters,0.1.6,block/coaster_track/track_anchorpoint_girder,illustrated,
+simulatedcoasters,0.1.6,block/coaster_track/track_anchorpoint_girder_chainlift,illustrated,
+simulatedcoasters,0.1.6,block/merging_glue/merging_glue,illustrated,
+simulatedcoasters,0.1.6,block/merging_glue/strand,illustrated,
+simulatedcoasters,0.1.6,block/rivet/rivet,illustrated,
+simulatedcoasters,0.1.6,item/coaster_track,illustrated,
+simulatedcoasters,0.1.6,item/incomplete_coaster_track,illustrated,
+simulatedcoasters,0.1.6,item/red_balloon,illustrated,
+simulatedcoasters,0.1.6,item/rivet,illustrated,
+simulatedcoasters,0.1.6,item/tape_measure,illustrated,
+simulatedcoasters,0.1.6,item/tape_measure_alt,illustrated,
+simulatedcoasters,0.1.6,ui/bezier_handle,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,ui/bezier_handle_drag,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,ui/bezier_handle_hover,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,ui/endpoint_handle,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,ui/endpoint_handle_drag,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,ui/endpoint_handle_hover,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,ui/handle_arm,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,ui/handle_arm_drag,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,ui/handle_arm_hover,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,ui/lift_handle,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,ui/lift_handle_drag,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,ui/lift_handle_hover,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,ui/tilt_handle,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,ui/tilt_handle_drag,review,Needs dedicated drawing or model verification
+simulatedcoasters,0.1.6,ui/tilt_handle_hover,review,Needs dedicated drawing or model verification

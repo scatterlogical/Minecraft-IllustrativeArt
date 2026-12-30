@@ -1,0 +1,24 @@
+{
+  "namespace": "simulatedcoasters",
+  "version": "0.1.6",
+  "native": {},
+  "review": {
+    "ui/bezier_handle": "Needs dedicated drawing or model verification",
+    "ui/bezier_handle_drag": "Needs dedicated drawing or model verification",
+    "ui/bezier_handle_hover": "Needs dedicated drawing or model verification",
+    "ui/endpoint_handle": "Needs dedicated drawing or model verification",
+    "ui/endpoint_handle_drag": "Needs dedicated drawing or model verification",
+    "ui/endpoint_handle_hover": "Needs dedicated drawing or model verification",
+    "ui/handle_arm": "Needs dedicated drawing or model verification",
+    "ui/handle_arm_drag": "Needs dedicated drawing or model verification",
+    "ui/handle_arm_hover": "Needs dedicated drawing or model verification",
+    "ui/lift_handle": "Needs dedicated drawing or model verification",
+    "ui/lift_handle_drag": "Needs dedicated drawing or model verification",
+    "ui/lift_handle_hover": "Needs dedicated drawing or model verification",
+    "ui/tilt_handle": "Needs dedicated drawing or model verification",
+    "ui/tilt_handle_drag": "Needs dedicated drawing or model verification",
+    "ui/tilt_handle_hover": "Needs dedicated drawing or model verification",
+    "block/coaster_track/portal_track_mip": "Needs dedicated drawing or model verification",
+    "block/coaster_track/standard_track_mip": "Needs dedicated drawing or model verification"
+  }
+}
