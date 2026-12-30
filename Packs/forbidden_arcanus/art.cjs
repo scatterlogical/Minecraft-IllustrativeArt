@@ -64,7 +64,12 @@ module.exports=kit=>{
   if(has('fungyss_stem'))return f.draw(key.replace('stem','log'),c,c)
   if(has('fungyss_block'))return fill(c,has('inside')?4:2)+f.four(gem(e,42,18,1))
   if(has('dark_rune'))return has('block')?slab(d)+f.star(v):f.medallion(d,f.star(v))
-  if(name==='runic_glass')return f.glass(e)+frame(t)
+  if(['runic_glass','dark_runic_glass','deorum_glass'].includes(name)){
+   const metal=has('dark')?d:has('deorum')?c:t
+   const lead=f.four(fill(metal,1,0,0,128,8)+fill(metal,4,0,1,128,3)+fill(metal,3,0,4,128,3))
+   const etching=has('deorum')?f.four(gem(b,64,11,.57)):path(metal,5,'M20 48L43 20H51L20 57Z M83 106L107 82V91Z')
+   return lead+etching
+  }
   if(name==='soulless_sand')return fill(c,3)+repeat(38,i=>gem(c,6+i*37%116,7+i*23%114,.23))
   const base=f.draw(key,c,c)
   if(base)return base

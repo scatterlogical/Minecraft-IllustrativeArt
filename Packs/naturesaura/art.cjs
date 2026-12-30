@@ -20,6 +20,8 @@ module.exports=kit=>{
   if(has('chest'))return f.chest(c)
   if(has('pants')||has('shoes'))return f.mantle(c,name)
   if(has('enabled'))return f.tool(c,name)+spark(b,75,33,.71)
+  if(key==='block/aura_timer_glass_top')return f.four(plate(t,8,8,112,8,1))+
+   path(e,5,'M20 42L39 20H50L20 52Z M81 108L108 81V93Z')
   const base=f.draw(key,c,c)
   if(base)return base
   if(key.startsWith('block/')){

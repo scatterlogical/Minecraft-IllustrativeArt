@@ -30,7 +30,7 @@ module.exports=(k,items,blocks)=>{
     }
     const strip={w:128,h:128*frames,body:around(frames,i=>at(0,128*i,frame(i)))}
     if(!template){
-      const animation={frametime:2}
+      const animation={frametime:name==='helium_plasma'?1:2}
       if(frames===20)animation.frames=Array.from({length:38},(_,i)=>i<20?i:38-i)
       strip.mcmeta={animation}
     }

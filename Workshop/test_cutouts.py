@@ -8,7 +8,8 @@ from zipfile import ZipFile
 from PIL import Image
 
 
-COUNTS = dict(bibliocraft=2, chipped=105, excessive_utilities=59, oritech=5, railcraft=60, securitycraft=1)
+COUNTS = dict(bibliocraft=2, chipped=105, excessive_utilities=59, oritech=5, railcraft=60, securitycraft=1,
+              forbidden_arcanus=3, naturesaura=1)
 CABINETS = {'display_case_glass': (0, 0, 10, 12), 'fancy_crafter_glass': (0, 0, 12, 6)}
 CONNECTED = {
     'carved_glass', 'edged_glass', 'ethereal_glass', 'glass_bricks', 'golden_edged_glass', 'heart_glass',
@@ -29,6 +30,10 @@ def selected(namespace, key):
     if namespace == 'excessive_utilities':
         kind, _, mode = key.partition('/')
         return key == 'square_glass' or (kind in CONNECTED and mode != 'empty')
+    if namespace == 'forbidden_arcanus':
+        return key in ('deorum_glass', 'runic_glass', 'dark_runic_glass')
+    if namespace == 'naturesaura':
+        return key == 'aura_timer_glass_top'
     if namespace == 'oritech':
         return key.startswith('industrial_glass_block/')
     if namespace == 'railcraft':
@@ -44,7 +49,7 @@ def check(namespace, key, image, size):
     coverage = sum(alpha.histogram()[26:]) / (size * size)
     if not .002 < coverage < .95:
         raise ValueError(f'{namespace}:{key} has {coverage:.2%} coverage at {size}x')
-    bounds = CABINETS.get(key)
+    bounds = (1, 1, 15, 15) if key == 'aura_timer_glass_top' else CABINETS.get(key)
     if namespace == 'chipped' and key.startswith('glass_pane/'):
         bounds = (7, 0, 9, 16)
     if bounds and alpha.getbbox() != tuple(value * size // 16 for value in bounds):

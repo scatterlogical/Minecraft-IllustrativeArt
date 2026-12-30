@@ -110,5 +110,13 @@
       "single=excessive_utilities:golden_edged_glass",
       "single=excessive_utilities:redstone_glass"
     ]
+  ],
+  "decoration": [
+    [
+      "single=naturesaura:aura_timer",
+      "single=forbidden_arcanus:deorum_glass_pane",
+      "grid=forbidden_arcanus:deorum_glass",
+      "notch=forbidden_arcanus:runic_glass"
+    ]
   ]
 }
