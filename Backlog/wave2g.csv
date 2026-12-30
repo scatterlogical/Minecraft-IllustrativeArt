@@ -46,7 +46,7 @@ chipped,4.0.2,block/acacia_leaves/frosted_acacia_leaves,illustrated,
 chipped,4.0.2,block/acacia_leaves/frosted_acacia_leaves_top,illustrated,
 chipped,4.0.2,block/acacia_leaves/golden_acacia_leaves,illustrated,
 chipped,4.0.2,block/acacia_leaves/golden_apple_acacia_leaves,illustrated,
-chipped,4.0.2,block/acacia_leaves/golden_cherry_acacia_leaves,review,Needs a distinct variant drawing
+chipped,4.0.2,block/acacia_leaves/golden_cherry_acacia_leaves,illustrated,
 chipped,4.0.2,block/acacia_leaves/magenta_flower_acacia_leaves,illustrated,
 chipped,4.0.2,block/acacia_leaves/orange_acacia_leaves,illustrated,
 chipped,4.0.2,block/acacia_leaves/red_acacia_leaves,illustrated,
@@ -938,7 +938,7 @@ chipped,4.0.2,block/birch_leaves/frosted_birch_leaves,illustrated,
 chipped,4.0.2,block/birch_leaves/frosted_birch_leaves_top,illustrated,
 chipped,4.0.2,block/birch_leaves/golden_apple_birch_leaves,illustrated,
 chipped,4.0.2,block/birch_leaves/golden_birch_leaves,illustrated,
-chipped,4.0.2,block/birch_leaves/golden_cherry_birch_leaves,review,Needs a distinct variant drawing
+chipped,4.0.2,block/birch_leaves/golden_cherry_birch_leaves,illustrated,
 chipped,4.0.2,block/birch_leaves/magenta_flower_birch_leaves,illustrated,
 chipped,4.0.2,block/birch_leaves/orange_birch_leaves,illustrated,
 chipped,4.0.2,block/birch_leaves/red_birch_leaves,illustrated,
@@ -1651,27 +1651,27 @@ chipped,4.0.2,block/blue_wool/wickered_blue_wool,illustrated,
 chipped,4.0.2,block/blue_wool/windmill_blue_wool,illustrated,
 chipped,4.0.2,block/blue_wool/woved_blue_wool,illustrated,
 chipped,4.0.2,block/bone_block/cracked_bone_block,illustrated,
-chipped,4.0.2,block/bone_block/cracked_bone_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/crunched_bone_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/crunched_bone_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/dark_bone_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/dark_bone_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/double_roped_bone_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/double_roped_bone_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/fractured_bone_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/fractured_bone_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/gilded_basalt_bone_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/gilded_basalt_bone_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/inscribed_bone_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/inscribed_bone_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/reinforced_bone_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/reinforced_bone_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/roped_bone_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/roped_bone_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/tiled_bone_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/tiled_bone_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/weaved_bone_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/bone_block/weaved_bone_block_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/bone_block/cracked_bone_block_top,illustrated,
+chipped,4.0.2,block/bone_block/crunched_bone_block,illustrated,
+chipped,4.0.2,block/bone_block/crunched_bone_block_top,illustrated,
+chipped,4.0.2,block/bone_block/dark_bone_block,illustrated,
+chipped,4.0.2,block/bone_block/dark_bone_block_top,illustrated,
+chipped,4.0.2,block/bone_block/double_roped_bone_block,illustrated,
+chipped,4.0.2,block/bone_block/double_roped_bone_block_top,illustrated,
+chipped,4.0.2,block/bone_block/fractured_bone_block,illustrated,
+chipped,4.0.2,block/bone_block/fractured_bone_block_top,illustrated,
+chipped,4.0.2,block/bone_block/gilded_basalt_bone_block,illustrated,
+chipped,4.0.2,block/bone_block/gilded_basalt_bone_block_top,illustrated,
+chipped,4.0.2,block/bone_block/inscribed_bone_block,illustrated,
+chipped,4.0.2,block/bone_block/inscribed_bone_block_top,illustrated,
+chipped,4.0.2,block/bone_block/reinforced_bone_block,illustrated,
+chipped,4.0.2,block/bone_block/reinforced_bone_block_top,illustrated,
+chipped,4.0.2,block/bone_block/roped_bone_block,illustrated,
+chipped,4.0.2,block/bone_block/roped_bone_block_top,illustrated,
+chipped,4.0.2,block/bone_block/tiled_bone_block,illustrated,
+chipped,4.0.2,block/bone_block/tiled_bone_block_top,illustrated,
+chipped,4.0.2,block/bone_block/weaved_bone_block,illustrated,
+chipped,4.0.2,block/bone_block/weaved_bone_block_top,illustrated,
 chipped,4.0.2,block/bookshelf/ancient_cubed_oak_bookshelf,illustrated,
 chipped,4.0.2,block/bookshelf/ancient_oak_bookshelf,illustrated,
 chipped,4.0.2,block/bookshelf/ancient_oak_large_bookshelf,review,Needs a distinct variant drawing
@@ -2021,27 +2021,27 @@ chipped,4.0.2,block/brown_mushroom/mini_brown_mushroom,review,Check interface or
 chipped,4.0.2,block/brown_mushroom/umbrella_brown_mushroom,review,Check interface or custom model layout
 chipped,4.0.2,block/brown_mushroom/wicked_brown_mushroom,review,Check interface or custom model layout
 chipped,4.0.2,block/brown_mushroom_block/dark_dusted_brown_mushroom_block,illustrated,
-chipped,4.0.2,block/brown_mushroom_block/dark_freckled_brown_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/brown_mushroom_block/dark_scaled_brown_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/brown_mushroom_block/dark_smooth_brown_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/brown_mushroom_block/dark_spotted_brown_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/brown_mushroom_block/dark_sprinkled_brown_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/brown_mushroom_block/dusted_brown_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/brown_mushroom_block/freckled_brown_mushroom_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/brown_mushroom_block/dark_freckled_brown_mushroom_block,illustrated,
+chipped,4.0.2,block/brown_mushroom_block/dark_scaled_brown_mushroom_block,illustrated,
+chipped,4.0.2,block/brown_mushroom_block/dark_smooth_brown_mushroom_block,illustrated,
+chipped,4.0.2,block/brown_mushroom_block/dark_spotted_brown_mushroom_block,illustrated,
+chipped,4.0.2,block/brown_mushroom_block/dark_sprinkled_brown_mushroom_block,illustrated,
+chipped,4.0.2,block/brown_mushroom_block/dusted_brown_mushroom_block,illustrated,
+chipped,4.0.2,block/brown_mushroom_block/freckled_brown_mushroom_block,illustrated,
 chipped,4.0.2,block/brown_mushroom_block/light_dusted_brown_mushroom_block,illustrated,
-chipped,4.0.2,block/brown_mushroom_block/light_freckled_brown_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/brown_mushroom_block/light_scaled_brown_mushroom_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/brown_mushroom_block/light_freckled_brown_mushroom_block,illustrated,
+chipped,4.0.2,block/brown_mushroom_block/light_scaled_brown_mushroom_block,illustrated,
 chipped,4.0.2,block/brown_mushroom_block/light_smooth_brown_mushroom_block,illustrated,
-chipped,4.0.2,block/brown_mushroom_block/light_spotted_brown_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/brown_mushroom_block/light_sprinkled_brown_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/brown_mushroom_block/scaled_brown_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/brown_mushroom_block/smooth_brown_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/brown_mushroom_block/spotted_brown_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/brown_mushroom_block/sprinkled_brown_mushroom_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/brown_mushroom_block/light_spotted_brown_mushroom_block,illustrated,
+chipped,4.0.2,block/brown_mushroom_block/light_sprinkled_brown_mushroom_block,illustrated,
+chipped,4.0.2,block/brown_mushroom_block/scaled_brown_mushroom_block,illustrated,
+chipped,4.0.2,block/brown_mushroom_block/smooth_brown_mushroom_block,illustrated,
+chipped,4.0.2,block/brown_mushroom_block/spotted_brown_mushroom_block,illustrated,
+chipped,4.0.2,block/brown_mushroom_block/sprinkled_brown_mushroom_block,illustrated,
 chipped,4.0.2,block/brown_mushroom_block/white_dusted_brown_mushroom_block,illustrated,
-chipped,4.0.2,block/brown_mushroom_block/white_freckled_brown_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/brown_mushroom_block/white_spotted_brown_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/brown_mushroom_block/white_sprinkled_brown_mushroom_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/brown_mushroom_block/white_freckled_brown_mushroom_block,illustrated,
+chipped,4.0.2,block/brown_mushroom_block/white_spotted_brown_mushroom_block,illustrated,
+chipped,4.0.2,block/brown_mushroom_block/white_sprinkled_brown_mushroom_block,illustrated,
 chipped,4.0.2,block/brown_stained_glass/arched_brown_stained_glass_pillar,illustrated,
 chipped,4.0.2,block/brown_stained_glass/circular_brown_stained_glass,illustrated,
 chipped,4.0.2,block/brown_stained_glass/ctm/arched_brown_stained_glass_pillar/0,illustrated,
@@ -2281,27 +2281,27 @@ chipped,4.0.2,block/calcite/vertical_cut_calcite,illustrated,
 chipped,4.0.2,block/calcite/vertical_disordered_calcite_bricks,illustrated,
 chipped,4.0.2,block/calcite/weathered_calcite,review,Needs a distinct variant drawing
 chipped,4.0.2,block/carved_pumpkin/anguished_carved_pumpkin,illustrated,
-chipped,4.0.2,block/carved_pumpkin/bad_time_carved_pumpkin,review,Needs a distinct variant drawing
-chipped,4.0.2,block/carved_pumpkin/boo_carved_pumpkin,review,Needs a distinct variant drawing
-chipped,4.0.2,block/carved_pumpkin/creepy_carved_pumpkin,review,Needs a distinct variant drawing
-chipped,4.0.2,block/carved_pumpkin/devious_carved_pumpkin,review,Needs a distinct variant drawing
-chipped,4.0.2,block/carved_pumpkin/end_carved_pumpkin,review,Needs a distinct variant drawing
+chipped,4.0.2,block/carved_pumpkin/bad_time_carved_pumpkin,illustrated,
+chipped,4.0.2,block/carved_pumpkin/boo_carved_pumpkin,illustrated,
+chipped,4.0.2,block/carved_pumpkin/creepy_carved_pumpkin,illustrated,
+chipped,4.0.2,block/carved_pumpkin/devious_carved_pumpkin,illustrated,
+chipped,4.0.2,block/carved_pumpkin/end_carved_pumpkin,illustrated,
 chipped,4.0.2,block/carved_pumpkin/end_purple_carved_pumpkin,illustrated,
-chipped,4.0.2,block/carved_pumpkin/horrified_carved_pumpkin,review,Needs a distinct variant drawing
-chipped,4.0.2,block/carved_pumpkin/kitty_faced_carved_pumpkin,review,Needs a distinct variant drawing
-chipped,4.0.2,block/carved_pumpkin/nether_carved_pumpkin,review,Needs a distinct variant drawing
-chipped,4.0.2,block/carved_pumpkin/overjoyed_carved_pumpkin,review,Needs a distinct variant drawing
-chipped,4.0.2,block/carved_pumpkin/owo_carved_pumpkin,review,Needs a distinct variant drawing
-chipped,4.0.2,block/carved_pumpkin/silly_carved_pumpkin,review,Needs a distinct variant drawing
+chipped,4.0.2,block/carved_pumpkin/horrified_carved_pumpkin,illustrated,
+chipped,4.0.2,block/carved_pumpkin/kitty_faced_carved_pumpkin,illustrated,
+chipped,4.0.2,block/carved_pumpkin/nether_carved_pumpkin,illustrated,
+chipped,4.0.2,block/carved_pumpkin/overjoyed_carved_pumpkin,illustrated,
+chipped,4.0.2,block/carved_pumpkin/owo_carved_pumpkin,illustrated,
+chipped,4.0.2,block/carved_pumpkin/silly_carved_pumpkin,illustrated,
 chipped,4.0.2,block/carved_pumpkin/slight_smile_carved_pumpkin,illustrated,
-chipped,4.0.2,block/carved_pumpkin/smiling_carved_pumpkin,review,Needs a distinct variant drawing
-chipped,4.0.2,block/carved_pumpkin/spooky_carved_pumpkin,review,Needs a distinct variant drawing
-chipped,4.0.2,block/carved_pumpkin/squished_cute_carved_pumpkin,review,Needs a distinct variant drawing
-chipped,4.0.2,block/carved_pumpkin/suspicious_carved_pumpkin,review,Needs a distinct variant drawing
-chipped,4.0.2,block/carved_pumpkin/tiny_smug_carved_pumpkin,review,Needs a distinct variant drawing
-chipped,4.0.2,block/carved_pumpkin/traditional_carved_pumpkin,review,Needs a distinct variant drawing
-chipped,4.0.2,block/carved_pumpkin/upside_down_carved_pumpkin,review,Needs a distinct variant drawing
-chipped,4.0.2,block/carved_pumpkin/wide_eyed_carved_pumpkin,review,Needs a distinct variant drawing
+chipped,4.0.2,block/carved_pumpkin/smiling_carved_pumpkin,illustrated,
+chipped,4.0.2,block/carved_pumpkin/spooky_carved_pumpkin,illustrated,
+chipped,4.0.2,block/carved_pumpkin/squished_cute_carved_pumpkin,illustrated,
+chipped,4.0.2,block/carved_pumpkin/suspicious_carved_pumpkin,illustrated,
+chipped,4.0.2,block/carved_pumpkin/tiny_smug_carved_pumpkin,illustrated,
+chipped,4.0.2,block/carved_pumpkin/traditional_carved_pumpkin,illustrated,
+chipped,4.0.2,block/carved_pumpkin/upside_down_carved_pumpkin,illustrated,
+chipped,4.0.2,block/carved_pumpkin/wide_eyed_carved_pumpkin,illustrated,
 chipped,4.0.2,block/cherry_door/barred_cherry_door_bottom,illustrated,
 chipped,4.0.2,block/cherry_door/barred_cherry_door_top,illustrated,
 chipped,4.0.2,block/cherry_door/beach_cherry_door_bottom,review,Needs a distinct variant drawing
@@ -3363,7 +3363,7 @@ chipped,4.0.2,block/dark_oak_leaves/dead_dark_oak_leaves,illustrated,
 chipped,4.0.2,block/dark_oak_leaves/frosted_dark_oak_leaves,illustrated,
 chipped,4.0.2,block/dark_oak_leaves/frosted_dark_oak_leaves_top,illustrated,
 chipped,4.0.2,block/dark_oak_leaves/golden_apple_dark_oak_leaves,illustrated,
-chipped,4.0.2,block/dark_oak_leaves/golden_cherry_dark_oak_leaves,review,Needs a distinct variant drawing
+chipped,4.0.2,block/dark_oak_leaves/golden_cherry_dark_oak_leaves,illustrated,
 chipped,4.0.2,block/dark_oak_leaves/golden_dark_oak_leaves,illustrated,
 chipped,4.0.2,block/dark_oak_leaves/magenta_flower_dark_oak_leaves,illustrated,
 chipped,4.0.2,block/dark_oak_leaves/orange_dark_oak_leaves,illustrated,
@@ -3988,29 +3988,29 @@ chipped,4.0.2,block/dirt/vertical_cut_dirt,illustrated,
 chipped,4.0.2,block/dirt/vertical_disordered_dirt_bricks,illustrated,
 chipped,4.0.2,block/dirt/weathered_dirt,review,Needs a distinct variant drawing
 chipped,4.0.2,block/dried_kelp_block/bamboo_dried_kelp_block,illustrated,
-chipped,4.0.2,block/dried_kelp_block/bamboo_dried_kelp_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/blue_dried_kelp_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/blue_dried_kelp_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/brown_dried_kelp_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/brown_dried_kelp_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/compact_dried_kelp_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/compact_dried_kelp_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/crimson_dried_kelp_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/crimson_dried_kelp_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/leafy_dried_kelp_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/leafy_dried_kelp_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/mossy_dried_kelp_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/mossy_dried_kelp_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/netherwart_dried_kelp_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/netherwart_dried_kelp_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/rough_crimson_dried_kelp_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/rough_crimson_dried_kelp_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/shroomy_dried_kelp_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/shroomy_dried_kelp_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/sugarcane_dried_kelp_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/sugarcane_dried_kelp_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/wart_dried_kelp_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/dried_kelp_block/wart_dried_kelp_block_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/dried_kelp_block/bamboo_dried_kelp_block_top,illustrated,
+chipped,4.0.2,block/dried_kelp_block/blue_dried_kelp_block,illustrated,
+chipped,4.0.2,block/dried_kelp_block/blue_dried_kelp_block_top,illustrated,
+chipped,4.0.2,block/dried_kelp_block/brown_dried_kelp_block,illustrated,
+chipped,4.0.2,block/dried_kelp_block/brown_dried_kelp_block_top,illustrated,
+chipped,4.0.2,block/dried_kelp_block/compact_dried_kelp_block,illustrated,
+chipped,4.0.2,block/dried_kelp_block/compact_dried_kelp_block_top,illustrated,
+chipped,4.0.2,block/dried_kelp_block/crimson_dried_kelp_block,illustrated,
+chipped,4.0.2,block/dried_kelp_block/crimson_dried_kelp_block_top,illustrated,
+chipped,4.0.2,block/dried_kelp_block/leafy_dried_kelp_block,illustrated,
+chipped,4.0.2,block/dried_kelp_block/leafy_dried_kelp_block_top,illustrated,
+chipped,4.0.2,block/dried_kelp_block/mossy_dried_kelp_block,illustrated,
+chipped,4.0.2,block/dried_kelp_block/mossy_dried_kelp_block_top,illustrated,
+chipped,4.0.2,block/dried_kelp_block/netherwart_dried_kelp_block,illustrated,
+chipped,4.0.2,block/dried_kelp_block/netherwart_dried_kelp_block_top,illustrated,
+chipped,4.0.2,block/dried_kelp_block/rough_crimson_dried_kelp_block,illustrated,
+chipped,4.0.2,block/dried_kelp_block/rough_crimson_dried_kelp_block_top,illustrated,
+chipped,4.0.2,block/dried_kelp_block/shroomy_dried_kelp_block,illustrated,
+chipped,4.0.2,block/dried_kelp_block/shroomy_dried_kelp_block_top,illustrated,
+chipped,4.0.2,block/dried_kelp_block/sugarcane_dried_kelp_block,illustrated,
+chipped,4.0.2,block/dried_kelp_block/sugarcane_dried_kelp_block_top,illustrated,
+chipped,4.0.2,block/dried_kelp_block/wart_dried_kelp_block,illustrated,
+chipped,4.0.2,block/dried_kelp_block/wart_dried_kelp_block_top,illustrated,
 chipped,4.0.2,block/dripstone_block/angry_dripstone_block,illustrated,
 chipped,4.0.2,block/dripstone_block/blank_dripstone_block_carving,illustrated,
 chipped,4.0.2,block/dripstone_block/bordered_dripstone_block,illustrated,
@@ -4639,12 +4639,12 @@ chipped,4.0.2,block/granite/vertical_cut_granite,illustrated,
 chipped,4.0.2,block/granite/vertical_disordered_granite_bricks,illustrated,
 chipped,4.0.2,block/granite/weathered_granite,review,Needs a distinct variant drawing
 chipped,4.0.2,block/gravel/andesite_gravel,illustrated,
-chipped,4.0.2,block/gravel/dirty_gravel,review,Needs a distinct variant drawing
-chipped,4.0.2,block/gravel/dusty_gravel,review,Needs a distinct variant drawing
-chipped,4.0.2,block/gravel/orange_gravel,review,Needs a distinct variant drawing
-chipped,4.0.2,block/gravel/rought_gravel,review,Needs a distinct variant drawing
-chipped,4.0.2,block/gravel/sandy_gravel,review,Needs a distinct variant drawing
-chipped,4.0.2,block/gravel/sifted_gravel,review,Needs a distinct variant drawing
+chipped,4.0.2,block/gravel/dirty_gravel,illustrated,
+chipped,4.0.2,block/gravel/dusty_gravel,illustrated,
+chipped,4.0.2,block/gravel/orange_gravel,illustrated,
+chipped,4.0.2,block/gravel/rought_gravel,illustrated,
+chipped,4.0.2,block/gravel/sandy_gravel,illustrated,
+chipped,4.0.2,block/gravel/sifted_gravel,illustrated,
 chipped,4.0.2,block/gray_concrete/bolted_gray_concrete,illustrated,
 chipped,4.0.2,block/gray_concrete/creeper_gray_concrete,illustrated,
 chipped,4.0.2,block/gray_concrete/ctm/common_textures/0,illustrated,
@@ -4994,21 +4994,21 @@ chipped,4.0.2,block/green_wool/wickered_green_wool,illustrated,
 chipped,4.0.2,block/green_wool/windmill_green_wool,illustrated,
 chipped,4.0.2,block/green_wool/woved_green_wool,illustrated,
 chipped,4.0.2,block/hay_block/antique_hay_block,illustrated,
-chipped,4.0.2,block/hay_block/antique_hay_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/hay_block/bundled_hay_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/hay_block/bundled_hay_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/hay_block/detailed_hay_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/hay_block/detailed_hay_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/hay_block/fertile_hay_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/hay_block/fertile_hay_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/hay_block/jungle_hay_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/hay_block/jungle_hay_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/hay_block/pale_hay_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/hay_block/pale_hay_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/hay_block/rich_hay_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/hay_block/rich_hay_block_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/hay_block/swampy_hay_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/hay_block/swampy_hay_block_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/hay_block/antique_hay_block_top,illustrated,
+chipped,4.0.2,block/hay_block/bundled_hay_block,illustrated,
+chipped,4.0.2,block/hay_block/bundled_hay_block_top,illustrated,
+chipped,4.0.2,block/hay_block/detailed_hay_block,illustrated,
+chipped,4.0.2,block/hay_block/detailed_hay_block_top,illustrated,
+chipped,4.0.2,block/hay_block/fertile_hay_block,illustrated,
+chipped,4.0.2,block/hay_block/fertile_hay_block_top,illustrated,
+chipped,4.0.2,block/hay_block/jungle_hay_block,illustrated,
+chipped,4.0.2,block/hay_block/jungle_hay_block_top,illustrated,
+chipped,4.0.2,block/hay_block/pale_hay_block,illustrated,
+chipped,4.0.2,block/hay_block/pale_hay_block_top,illustrated,
+chipped,4.0.2,block/hay_block/rich_hay_block,illustrated,
+chipped,4.0.2,block/hay_block/rich_hay_block_top,illustrated,
+chipped,4.0.2,block/hay_block/swampy_hay_block,illustrated,
+chipped,4.0.2,block/hay_block/swampy_hay_block_top,illustrated,
 chipped,4.0.2,block/ice/angry_ice,illustrated,
 chipped,4.0.2,block/ice/blank_ice_carving,illustrated,
 chipped,4.0.2,block/ice/bordered_ice,illustrated,
@@ -5165,27 +5165,27 @@ chipped,4.0.2,block/iron_block/sheet_iron_block,illustrated,
 chipped,4.0.2,block/iron_block/shuttered_iron_block,illustrated,
 chipped,4.0.2,block/iron_block/stacked_iron_block,illustrated,
 chipped,4.0.2,block/jack_o_lantern/anguished_jack_o_lantern,illustrated,
-chipped,4.0.2,block/jack_o_lantern/bad_time_jack_o_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/jack_o_lantern/boo_jack_o_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/jack_o_lantern/creepy_jack_o_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/jack_o_lantern/devious_jack_o_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/jack_o_lantern/end_jack_o_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,block/jack_o_lantern/bad_time_jack_o_lantern,illustrated,
+chipped,4.0.2,block/jack_o_lantern/boo_jack_o_lantern,illustrated,
+chipped,4.0.2,block/jack_o_lantern/creepy_jack_o_lantern,illustrated,
+chipped,4.0.2,block/jack_o_lantern/devious_jack_o_lantern,illustrated,
+chipped,4.0.2,block/jack_o_lantern/end_jack_o_lantern,illustrated,
 chipped,4.0.2,block/jack_o_lantern/end_purple_jack_o_lantern,illustrated,
-chipped,4.0.2,block/jack_o_lantern/horrified_jack_o_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/jack_o_lantern/kitty_faced_jack_o_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/jack_o_lantern/nether_jack_o_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/jack_o_lantern/overjoyed_jack_o_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/jack_o_lantern/owo_jack_o_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/jack_o_lantern/silly_jack_o_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,block/jack_o_lantern/horrified_jack_o_lantern,illustrated,
+chipped,4.0.2,block/jack_o_lantern/kitty_faced_jack_o_lantern,illustrated,
+chipped,4.0.2,block/jack_o_lantern/nether_jack_o_lantern,illustrated,
+chipped,4.0.2,block/jack_o_lantern/overjoyed_jack_o_lantern,illustrated,
+chipped,4.0.2,block/jack_o_lantern/owo_jack_o_lantern,illustrated,
+chipped,4.0.2,block/jack_o_lantern/silly_jack_o_lantern,illustrated,
 chipped,4.0.2,block/jack_o_lantern/slight_smile_jack_o_lantern,illustrated,
-chipped,4.0.2,block/jack_o_lantern/smiling_jack_o_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/jack_o_lantern/spooky_jack_o_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/jack_o_lantern/squished_cute_jack_o_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/jack_o_lantern/suspicious_jack_o_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/jack_o_lantern/tiny_smug_jack_o_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/jack_o_lantern/traditional_jack_o_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/jack_o_lantern/upside_down_jack_o_lantern,review,Needs a distinct variant drawing
-chipped,4.0.2,block/jack_o_lantern/wide_eyed_jack_o_lantern,review,Needs a distinct variant drawing
+chipped,4.0.2,block/jack_o_lantern/smiling_jack_o_lantern,illustrated,
+chipped,4.0.2,block/jack_o_lantern/spooky_jack_o_lantern,illustrated,
+chipped,4.0.2,block/jack_o_lantern/squished_cute_jack_o_lantern,illustrated,
+chipped,4.0.2,block/jack_o_lantern/suspicious_jack_o_lantern,illustrated,
+chipped,4.0.2,block/jack_o_lantern/tiny_smug_jack_o_lantern,illustrated,
+chipped,4.0.2,block/jack_o_lantern/traditional_jack_o_lantern,illustrated,
+chipped,4.0.2,block/jack_o_lantern/upside_down_jack_o_lantern,illustrated,
+chipped,4.0.2,block/jack_o_lantern/wide_eyed_jack_o_lantern,illustrated,
 chipped,4.0.2,block/jungle_door/barred_jungle_door_bottom,illustrated,
 chipped,4.0.2,block/jungle_door/barred_jungle_door_top,illustrated,
 chipped,4.0.2,block/jungle_door/boarded_jungle_door_bottom,illustrated,
@@ -5232,7 +5232,7 @@ chipped,4.0.2,block/jungle_leaves/dead_jungle_leaves,illustrated,
 chipped,4.0.2,block/jungle_leaves/frosted_jungle_leaves,illustrated,
 chipped,4.0.2,block/jungle_leaves/frosted_jungle_leaves_top,illustrated,
 chipped,4.0.2,block/jungle_leaves/golden_apple_jungle_leaves,illustrated,
-chipped,4.0.2,block/jungle_leaves/golden_cherry_jungle_leaves,review,Needs a distinct variant drawing
+chipped,4.0.2,block/jungle_leaves/golden_cherry_jungle_leaves,illustrated,
 chipped,4.0.2,block/jungle_leaves/golden_jungle_leaves,illustrated,
 chipped,4.0.2,block/jungle_leaves/magenta_flower_jungle_leaves,illustrated,
 chipped,4.0.2,block/jungle_leaves/orange_jungle_leaves,illustrated,
@@ -6648,43 +6648,43 @@ chipped,4.0.2,block/mangrove_trapdoor/windowed_mangrove_trapdoor,illustrated,
 chipped,4.0.2,block/mangrove_trapdoor/woven_mangrove_trapdoor,illustrated,
 chipped,4.0.2,block/melon/bright_melon,illustrated,
 chipped,4.0.2,block/melon/bright_melon_bottom,illustrated,
-chipped,4.0.2,block/melon/bright_melon_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/dark_melon,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/dark_melon_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/dark_melon_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/golden_melon,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/golden_melon_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/golden_melon_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/ripe_melon,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/ripe_melon_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/ripe_melon_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/rustic_melon,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/rustic_melon_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/rustic_melon_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/sticky_melon,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/sticky_melon_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/sticky_melon_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/sunny_melon,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/sunny_melon_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/sunny_melon_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/swampy_melon,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/swampy_melon_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/swampy_melon_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/sweet_melon,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/sweet_melon_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/sweet_melon_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/tropics_melon,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/tropics_melon_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/melon/tropics_melon_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/melon/bright_melon_top,illustrated,
+chipped,4.0.2,block/melon/dark_melon,illustrated,
+chipped,4.0.2,block/melon/dark_melon_bottom,illustrated,
+chipped,4.0.2,block/melon/dark_melon_top,illustrated,
+chipped,4.0.2,block/melon/golden_melon,illustrated,
+chipped,4.0.2,block/melon/golden_melon_bottom,illustrated,
+chipped,4.0.2,block/melon/golden_melon_top,illustrated,
+chipped,4.0.2,block/melon/ripe_melon,illustrated,
+chipped,4.0.2,block/melon/ripe_melon_bottom,illustrated,
+chipped,4.0.2,block/melon/ripe_melon_top,illustrated,
+chipped,4.0.2,block/melon/rustic_melon,illustrated,
+chipped,4.0.2,block/melon/rustic_melon_bottom,illustrated,
+chipped,4.0.2,block/melon/rustic_melon_top,illustrated,
+chipped,4.0.2,block/melon/sticky_melon,illustrated,
+chipped,4.0.2,block/melon/sticky_melon_bottom,illustrated,
+chipped,4.0.2,block/melon/sticky_melon_top,illustrated,
+chipped,4.0.2,block/melon/sunny_melon,illustrated,
+chipped,4.0.2,block/melon/sunny_melon_bottom,illustrated,
+chipped,4.0.2,block/melon/sunny_melon_top,illustrated,
+chipped,4.0.2,block/melon/swampy_melon,illustrated,
+chipped,4.0.2,block/melon/swampy_melon_bottom,illustrated,
+chipped,4.0.2,block/melon/swampy_melon_top,illustrated,
+chipped,4.0.2,block/melon/sweet_melon,illustrated,
+chipped,4.0.2,block/melon/sweet_melon_bottom,illustrated,
+chipped,4.0.2,block/melon/sweet_melon_top,illustrated,
+chipped,4.0.2,block/melon/tropics_melon,illustrated,
+chipped,4.0.2,block/melon/tropics_melon_bottom,illustrated,
+chipped,4.0.2,block/melon/tropics_melon_top,illustrated,
 chipped,4.0.2,block/moss_block/blobby_moss_block,illustrated,
 chipped,4.0.2,block/moss_block/blue_moss_block,illustrated,
-chipped,4.0.2,block/moss_block/crunchy_moss_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/moss_block/crunchy_moss_block,illustrated,
 chipped,4.0.2,block/moss_block/lime_moss_block,illustrated,
-chipped,4.0.2,block/moss_block/old_moss_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/moss_block/old_moss_block,illustrated,
 chipped,4.0.2,block/moss_block/red_moss_block,illustrated,
-chipped,4.0.2,block/moss_block/smooth_moss_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/moss_block/spongy_moss_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/moss_block/sprinkled_moss_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/moss_block/smooth_moss_block,illustrated,
+chipped,4.0.2,block/moss_block/spongy_moss_block,illustrated,
+chipped,4.0.2,block/moss_block/sprinkled_moss_block,illustrated,
 chipped,4.0.2,block/moss_block/yellow_moss_block,illustrated,
 chipped,4.0.2,block/mossy_cobblestone/angry_mossy_cobblestone,illustrated,
 chipped,4.0.2,block/mossy_cobblestone/blank_mossy_cobblestone_carving,illustrated,
@@ -7226,12 +7226,12 @@ chipped,4.0.2,block/mud_bricks/unamused_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/vertical_cut_mud_bricks,illustrated,
 chipped,4.0.2,block/mud_bricks/vertical_disordered_mud_bricks_bricks,illustrated,
 chipped,4.0.2,block/mushroom_stem/blooming_mushroom_stem,illustrated,
-chipped,4.0.2,block/mushroom_stem/broken_mushroom_stem,review,Needs a distinct variant drawing
-chipped,4.0.2,block/mushroom_stem/grimy_mushroom_stem,review,Needs a distinct variant drawing
-chipped,4.0.2,block/mushroom_stem/old_mushroom_stem,review,Needs a distinct variant drawing
-chipped,4.0.2,block/mushroom_stem/poisonous_mushroom_stem,review,Needs a distinct variant drawing
-chipped,4.0.2,block/mushroom_stem/smooth_mushroom_stem,review,Needs a distinct variant drawing
-chipped,4.0.2,block/mushroom_stem/warm_mushroom_stem,review,Needs a distinct variant drawing
+chipped,4.0.2,block/mushroom_stem/broken_mushroom_stem,illustrated,
+chipped,4.0.2,block/mushroom_stem/grimy_mushroom_stem,illustrated,
+chipped,4.0.2,block/mushroom_stem/old_mushroom_stem,illustrated,
+chipped,4.0.2,block/mushroom_stem/poisonous_mushroom_stem,illustrated,
+chipped,4.0.2,block/mushroom_stem/smooth_mushroom_stem,illustrated,
+chipped,4.0.2,block/mushroom_stem/warm_mushroom_stem,illustrated,
 chipped,4.0.2,block/nether_bricks/angry_nether_bricks,illustrated,
 chipped,4.0.2,block/nether_bricks/blank_nether_bricks_carving,illustrated,
 chipped,4.0.2,block/nether_bricks/bordered_nether_bricks,illustrated,
@@ -7375,19 +7375,19 @@ chipped,4.0.2,block/nether_sprouts/tubed_nether_sprouts,review,Check interface o
 chipped,4.0.2,block/nether_sprouts/warty_nether_sprouts,review,Check interface or custom model layout
 chipped,4.0.2,block/nether_sprouts/wide_nether_sprouts,review,Check interface or custom model layout
 chipped,4.0.2,block/nether_wart_block/bubbling_nether_wart_block,illustrated,
-chipped,4.0.2,block/nether_wart_block/crumbled_nether_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/nether_wart_block/dried_nether_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/nether_wart_block/erratic_nether_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/nether_wart_block/eyed_nether_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/nether_wart_block/patched_nether_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/nether_wart_block/porous_nether_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/nether_wart_block/rough_nether_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/nether_wart_block/scabbed_nether_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/nether_wart_block/scaled_nether_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/nether_wart_block/seared_nether_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/nether_wart_block/semi_spongy_nether_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/nether_wart_block/speckled_nether_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/nether_wart_block/spongy_nether_wart_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/nether_wart_block/crumbled_nether_wart_block,illustrated,
+chipped,4.0.2,block/nether_wart_block/dried_nether_wart_block,illustrated,
+chipped,4.0.2,block/nether_wart_block/erratic_nether_wart_block,illustrated,
+chipped,4.0.2,block/nether_wart_block/eyed_nether_wart_block,illustrated,
+chipped,4.0.2,block/nether_wart_block/patched_nether_wart_block,illustrated,
+chipped,4.0.2,block/nether_wart_block/porous_nether_wart_block,illustrated,
+chipped,4.0.2,block/nether_wart_block/rough_nether_wart_block,illustrated,
+chipped,4.0.2,block/nether_wart_block/scabbed_nether_wart_block,illustrated,
+chipped,4.0.2,block/nether_wart_block/scaled_nether_wart_block,illustrated,
+chipped,4.0.2,block/nether_wart_block/seared_nether_wart_block,illustrated,
+chipped,4.0.2,block/nether_wart_block/semi_spongy_nether_wart_block,illustrated,
+chipped,4.0.2,block/nether_wart_block/speckled_nether_wart_block,illustrated,
+chipped,4.0.2,block/nether_wart_block/spongy_nether_wart_block,illustrated,
 chipped,4.0.2,block/netherite_block/chipped_netherite_block,illustrated,
 chipped,4.0.2,block/netherite_block/embossed_netherite_block,illustrated,
 chipped,4.0.2,block/netherite_block/engraved_netherite_block,illustrated,
@@ -7568,7 +7568,7 @@ chipped,4.0.2,block/oak_leaves/dead_oak_leaves,illustrated,
 chipped,4.0.2,block/oak_leaves/frosted_oak_leaves,illustrated,
 chipped,4.0.2,block/oak_leaves/frosted_oak_leaves_top,illustrated,
 chipped,4.0.2,block/oak_leaves/golden_apple_oak_leaves,illustrated,
-chipped,4.0.2,block/oak_leaves/golden_cherry_oak_leaves,review,Needs a distinct variant drawing
+chipped,4.0.2,block/oak_leaves/golden_cherry_oak_leaves,illustrated,
 chipped,4.0.2,block/oak_leaves/golden_oak_leaves,illustrated,
 chipped,4.0.2,block/oak_leaves/magenta_flower_oak_leaves,illustrated,
 chipped,4.0.2,block/oak_leaves/orange_oak_leaves,illustrated,
@@ -8713,52 +8713,52 @@ chipped,4.0.2,block/prismarine/vertical_disordered_prismarine_bricks,illustrated
 chipped,4.0.2,block/prismarine/weathered_prismarine,review,Needs a distinct variant drawing
 chipped,4.0.2,block/pumpkin/autumnkin_bottom,illustrated,
 chipped,4.0.2,block/pumpkin/autumnkin_side,illustrated,
-chipped,4.0.2,block/pumpkin/autumnkin_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/pumpkin/autumnkin_top,illustrated,
 chipped,4.0.2,block/pumpkin/dewkin_bottom,illustrated,
 chipped,4.0.2,block/pumpkin/dewkin_side,illustrated,
-chipped,4.0.2,block/pumpkin/dewkin_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/dirty_dewkin_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/dirty_dewkin_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/dirty_dewkin_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/pumpkin/dewkin_top,illustrated,
+chipped,4.0.2,block/pumpkin/dirty_dewkin_bottom,illustrated,
+chipped,4.0.2,block/pumpkin/dirty_dewkin_side,illustrated,
+chipped,4.0.2,block/pumpkin/dirty_dewkin_top,illustrated,
 chipped,4.0.2,block/pumpkin/dirty_goldkin_bottom,illustrated,
 chipped,4.0.2,block/pumpkin/dirty_goldkin_side,illustrated,
-chipped,4.0.2,block/pumpkin/dirty_goldkin_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/dirty_rosekin_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/dirty_rosekin_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/dirty_rosekin_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/end_pumpkin_bottom,review,Needs a distinct variant drawing
+chipped,4.0.2,block/pumpkin/dirty_goldkin_top,illustrated,
+chipped,4.0.2,block/pumpkin/dirty_rosekin_bottom,illustrated,
+chipped,4.0.2,block/pumpkin/dirty_rosekin_side,illustrated,
+chipped,4.0.2,block/pumpkin/dirty_rosekin_top,illustrated,
+chipped,4.0.2,block/pumpkin/end_pumpkin_bottom,illustrated,
 chipped,4.0.2,block/pumpkin/end_pumpkin_purple_bottom,illustrated,
 chipped,4.0.2,block/pumpkin/end_pumpkin_purple_side,illustrated,
 chipped,4.0.2,block/pumpkin/end_pumpkin_purple_top,illustrated,
-chipped,4.0.2,block/pumpkin/end_pumpkin_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/end_pumpkin_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/goldkin_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/goldkin_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/goldkin_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/kabotchkin_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/kabotchkin_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/kabotchkin_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/nether_pumpkin_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/nether_pumpkin_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/nether_pumpkin_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/overgrown_autumnkin_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/overgrown_autumnkin_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/overgrown_autumnkin_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/overgrown_lumpkin_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/overgrown_lumpkin_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/overgrown_lumpkin_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/overgrown_pimpkin_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/overgrown_pimpkin_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/overgrown_pimpkin_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/overgrown_pumpkin_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/overgrown_pumpkin_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/overgrown_pumpkin_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/pimpkin_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/pimpkin_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/pimpkin_top,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/rosekin_bottom,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/rosekin_side,review,Needs a distinct variant drawing
-chipped,4.0.2,block/pumpkin/rosekin_top,review,Needs a distinct variant drawing
+chipped,4.0.2,block/pumpkin/end_pumpkin_side,illustrated,
+chipped,4.0.2,block/pumpkin/end_pumpkin_top,illustrated,
+chipped,4.0.2,block/pumpkin/goldkin_bottom,illustrated,
+chipped,4.0.2,block/pumpkin/goldkin_side,illustrated,
+chipped,4.0.2,block/pumpkin/goldkin_top,illustrated,
+chipped,4.0.2,block/pumpkin/kabotchkin_bottom,illustrated,
+chipped,4.0.2,block/pumpkin/kabotchkin_side,illustrated,
+chipped,4.0.2,block/pumpkin/kabotchkin_top,illustrated,
+chipped,4.0.2,block/pumpkin/nether_pumpkin_bottom,illustrated,
+chipped,4.0.2,block/pumpkin/nether_pumpkin_side,illustrated,
+chipped,4.0.2,block/pumpkin/nether_pumpkin_top,illustrated,
+chipped,4.0.2,block/pumpkin/overgrown_autumnkin_bottom,illustrated,
+chipped,4.0.2,block/pumpkin/overgrown_autumnkin_side,illustrated,
+chipped,4.0.2,block/pumpkin/overgrown_autumnkin_top,illustrated,
+chipped,4.0.2,block/pumpkin/overgrown_lumpkin_bottom,illustrated,
+chipped,4.0.2,block/pumpkin/overgrown_lumpkin_side,illustrated,
+chipped,4.0.2,block/pumpkin/overgrown_lumpkin_top,illustrated,
+chipped,4.0.2,block/pumpkin/overgrown_pimpkin_bottom,illustrated,
+chipped,4.0.2,block/pumpkin/overgrown_pimpkin_side,illustrated,
+chipped,4.0.2,block/pumpkin/overgrown_pimpkin_top,illustrated,
+chipped,4.0.2,block/pumpkin/overgrown_pumpkin_bottom,illustrated,
+chipped,4.0.2,block/pumpkin/overgrown_pumpkin_side,illustrated,
+chipped,4.0.2,block/pumpkin/overgrown_pumpkin_top,illustrated,
+chipped,4.0.2,block/pumpkin/pimpkin_bottom,illustrated,
+chipped,4.0.2,block/pumpkin/pimpkin_side,illustrated,
+chipped,4.0.2,block/pumpkin/pimpkin_top,illustrated,
+chipped,4.0.2,block/pumpkin/rosekin_bottom,illustrated,
+chipped,4.0.2,block/pumpkin/rosekin_side,illustrated,
+chipped,4.0.2,block/pumpkin/rosekin_top,illustrated,
 chipped,4.0.2,block/purple_concrete/bolted_purple_concrete,illustrated,
 chipped,4.0.2,block/purple_concrete/creeper_purple_concrete,illustrated,
 chipped,4.0.2,block/purple_concrete/ctm/common_textures/0,illustrated,
@@ -9621,20 +9621,20 @@ chipped,4.0.2,block/red_mushroom/red_mushroom_trio,review,Check interface or cus
 chipped,4.0.2,block/red_mushroom/umbrella_red_mushroom,review,Check interface or custom model layout
 chipped,4.0.2,block/red_mushroom/wicked_red_mushroom,review,Check interface or custom model layout
 chipped,4.0.2,block/red_mushroom_block/dark_dotted_red_mushroom_block,illustrated,
-chipped,4.0.2,block/red_mushroom_block/dark_dusted_red_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/red_mushroom_block/dark_freckled_red_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/red_mushroom_block/dark_smooth_red_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/red_mushroom_block/dark_spotted_red_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/red_mushroom_block/dotted_red_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/red_mushroom_block/dusted_red_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/red_mushroom_block/freckled_red_mushroom_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/red_mushroom_block/dark_dusted_red_mushroom_block,illustrated,
+chipped,4.0.2,block/red_mushroom_block/dark_freckled_red_mushroom_block,illustrated,
+chipped,4.0.2,block/red_mushroom_block/dark_smooth_red_mushroom_block,illustrated,
+chipped,4.0.2,block/red_mushroom_block/dark_spotted_red_mushroom_block,illustrated,
+chipped,4.0.2,block/red_mushroom_block/dotted_red_mushroom_block,illustrated,
+chipped,4.0.2,block/red_mushroom_block/dusted_red_mushroom_block,illustrated,
+chipped,4.0.2,block/red_mushroom_block/freckled_red_mushroom_block,illustrated,
 chipped,4.0.2,block/red_mushroom_block/light_dotted_red_mushroom_block,illustrated,
-chipped,4.0.2,block/red_mushroom_block/light_dusted_red_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/red_mushroom_block/light_freckled_red_mushroom_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/red_mushroom_block/light_dusted_red_mushroom_block,illustrated,
+chipped,4.0.2,block/red_mushroom_block/light_freckled_red_mushroom_block,illustrated,
 chipped,4.0.2,block/red_mushroom_block/light_smooth_red_mushroom_block,illustrated,
-chipped,4.0.2,block/red_mushroom_block/light_spotted_red_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/red_mushroom_block/smooth_red_mushroom_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/red_mushroom_block/spotted_red_mushroom_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/red_mushroom_block/light_spotted_red_mushroom_block,illustrated,
+chipped,4.0.2,block/red_mushroom_block/smooth_red_mushroom_block,illustrated,
+chipped,4.0.2,block/red_mushroom_block/spotted_red_mushroom_block,illustrated,
 chipped,4.0.2,block/red_nether_bricks/angry_red_nether_bricks,illustrated,
 chipped,4.0.2,block/red_nether_bricks/blank_red_nether_bricks_carving,illustrated,
 chipped,4.0.2,block/red_nether_bricks/bordered_red_nether_bricks,illustrated,
@@ -10164,16 +10164,16 @@ chipped,4.0.2,block/redstone_torch/lightstick_redstone_torch_on,review,Needs a d
 chipped,4.0.2,block/redstone_torch/yellow_redstone_torch,review,Needs a distinct variant drawing
 chipped,4.0.2,block/redstone_torch/yellow_redstone_torch_on,review,Needs a distinct variant drawing
 chipped,4.0.2,block/sand/ash_sand,illustrated,
-chipped,4.0.2,block/sand/coarse_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/sand/desert_sand,review,Needs a distinct variant drawing
+chipped,4.0.2,block/sand/coarse_sand,illustrated,
+chipped,4.0.2,block/sand/desert_sand,illustrated,
 chipped,4.0.2,block/sand/kelp_sand,illustrated,
 chipped,4.0.2,block/sand/lush_red_sand,illustrated,
-chipped,4.0.2,block/sand/overgrown_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/sand/pearl_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/sand/soft_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/sand/tar_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/sand/wet_red_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/sand/wet_sand,review,Needs a distinct variant drawing
+chipped,4.0.2,block/sand/overgrown_sand,illustrated,
+chipped,4.0.2,block/sand/pearl_sand,illustrated,
+chipped,4.0.2,block/sand/soft_sand,illustrated,
+chipped,4.0.2,block/sand/tar_sand,illustrated,
+chipped,4.0.2,block/sand/wet_red_sand,illustrated,
+chipped,4.0.2,block/sand/wet_sand,illustrated,
 chipped,4.0.2,block/sand/white_sand,illustrated,
 chipped,4.0.2,block/sandstone/angry_sandstone,illustrated,
 chipped,4.0.2,block/sandstone/blank_sandstone_carving,illustrated,
@@ -10595,18 +10595,18 @@ chipped,4.0.2,block/soul_lantern/small_red_soul_lantern,illustrated,
 chipped,4.0.2,block/soul_lantern/wooden_cage_soul_lantern,review,Check animation timing or UVs
 chipped,4.0.2,block/soul_lantern/yellow_paper_soul_lantern,review,Check animation timing or UVs
 chipped,4.0.2,block/soul_sand/faded_soul_sand,illustrated,
-chipped,4.0.2,block/soul_sand/fine_soul_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/soul_sand/glowing_soul_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/soul_sand/graveled_soul_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/soul_sand/happy_soul_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/soul_sand/hardened_soul_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/soul_sand/lauching_soul_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/soul_sand/meming_soul_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/soul_sand/reanimated_soul_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/soul_sand/scared_soul_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/soul_sand/sifted_soul_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/soul_sand/smoothed_soul_sand,review,Needs a distinct variant drawing
-chipped,4.0.2,block/soul_sand/trampled_soul_sand,review,Needs a distinct variant drawing
+chipped,4.0.2,block/soul_sand/fine_soul_sand,illustrated,
+chipped,4.0.2,block/soul_sand/glowing_soul_sand,illustrated,
+chipped,4.0.2,block/soul_sand/graveled_soul_sand,illustrated,
+chipped,4.0.2,block/soul_sand/happy_soul_sand,illustrated,
+chipped,4.0.2,block/soul_sand/hardened_soul_sand,illustrated,
+chipped,4.0.2,block/soul_sand/lauching_soul_sand,illustrated,
+chipped,4.0.2,block/soul_sand/meming_soul_sand,illustrated,
+chipped,4.0.2,block/soul_sand/reanimated_soul_sand,illustrated,
+chipped,4.0.2,block/soul_sand/scared_soul_sand,illustrated,
+chipped,4.0.2,block/soul_sand/sifted_soul_sand,illustrated,
+chipped,4.0.2,block/soul_sand/smoothed_soul_sand,illustrated,
+chipped,4.0.2,block/soul_sand/trampled_soul_sand,illustrated,
 chipped,4.0.2,block/special_lantern/big_lantern,review,Check interface or custom model layout
 chipped,4.0.2,block/special_lantern/donut_lantern,review,Check interface or custom model layout
 chipped,4.0.2,block/special_lantern/tall_lantern,review,Check interface or custom model layout
@@ -10616,12 +10616,12 @@ chipped,4.0.2,block/special_soul_lantern/donut_soul_lantern,review,Check interfa
 chipped,4.0.2,block/special_soul_lantern/tall_soul_lantern,review,Check interface or custom model layout
 chipped,4.0.2,block/special_soul_lantern/wide_soul_lantern,review,Check interface or custom model layout
 chipped,4.0.2,block/sponge/bulby_sponge,illustrated,
-chipped,4.0.2,block/sponge/fine_sponge,review,Needs a distinct variant drawing
-chipped,4.0.2,block/sponge/giant_sponge,review,Needs a distinct variant drawing
-chipped,4.0.2,block/sponge/lush_sponge,review,Needs a distinct variant drawing
-chipped,4.0.2,block/sponge/old_sponge,review,Needs a distinct variant drawing
-chipped,4.0.2,block/sponge/smooth_sponge,review,Needs a distinct variant drawing
-chipped,4.0.2,block/sponge/soft_sponge,review,Needs a distinct variant drawing
+chipped,4.0.2,block/sponge/fine_sponge,illustrated,
+chipped,4.0.2,block/sponge/giant_sponge,illustrated,
+chipped,4.0.2,block/sponge/lush_sponge,illustrated,
+chipped,4.0.2,block/sponge/old_sponge,illustrated,
+chipped,4.0.2,block/sponge/smooth_sponge,illustrated,
+chipped,4.0.2,block/sponge/soft_sponge,illustrated,
 chipped,4.0.2,block/spruce_door/barred_spruce_door_bottom,illustrated,
 chipped,4.0.2,block/spruce_door/barred_spruce_door_top,illustrated,
 chipped,4.0.2,block/spruce_door/beach_spruce_door_bottom,review,Needs a distinct variant drawing
@@ -10668,7 +10668,7 @@ chipped,4.0.2,block/spruce_leaves/dead_spruce_leaves,illustrated,
 chipped,4.0.2,block/spruce_leaves/frosted_spruce_leaves,illustrated,
 chipped,4.0.2,block/spruce_leaves/frosted_spruce_leaves_top,illustrated,
 chipped,4.0.2,block/spruce_leaves/golden_apple_spruce_leaves,illustrated,
-chipped,4.0.2,block/spruce_leaves/golden_cherry_spruce_leaves,review,Needs a distinct variant drawing
+chipped,4.0.2,block/spruce_leaves/golden_cherry_spruce_leaves,illustrated,
 chipped,4.0.2,block/spruce_leaves/golden_spruce_leaves,illustrated,
 chipped,4.0.2,block/spruce_leaves/magenta_flower_spruce_leaves,illustrated,
 chipped,4.0.2,block/spruce_leaves/orange_spruce_leaves,illustrated,
@@ -11442,15 +11442,15 @@ chipped,4.0.2,block/verdant_froglight/reinforced_verdant_froglight,illustrated,
 chipped,4.0.2,block/verdant_froglight/round_verdant_froglight,review,Needs a distinct variant drawing
 chipped,4.0.2,block/vine/droopy_vine,illustrated,
 chipped,4.0.2,block/vine/flowery_vine,illustrated,
-chipped,4.0.2,block/vine/ivy_vine,review,Needs a distinct variant drawing
-chipped,4.0.2,block/vine/leafy_vine,review,Needs a distinct variant drawing
-chipped,4.0.2,block/vine/long_vine,review,Needs a distinct variant drawing
-chipped,4.0.2,block/vine/lush_vine,review,Needs a distinct variant drawing
-chipped,4.0.2,block/vine/nether_vine,review,Needs a distinct variant drawing
-chipped,4.0.2,block/vine/poisonous_vine,review,Needs a distinct variant drawing
-chipped,4.0.2,block/vine/thicc_vine,review,Needs a distinct variant drawing
-chipped,4.0.2,block/vine/thin_vine,review,Needs a distinct variant drawing
-chipped,4.0.2,block/vine/warped_vine,review,Needs a distinct variant drawing
+chipped,4.0.2,block/vine/ivy_vine,illustrated,
+chipped,4.0.2,block/vine/leafy_vine,illustrated,
+chipped,4.0.2,block/vine/long_vine,illustrated,
+chipped,4.0.2,block/vine/lush_vine,illustrated,
+chipped,4.0.2,block/vine/nether_vine,illustrated,
+chipped,4.0.2,block/vine/poisonous_vine,illustrated,
+chipped,4.0.2,block/vine/thicc_vine,illustrated,
+chipped,4.0.2,block/vine/thin_vine,illustrated,
+chipped,4.0.2,block/vine/warped_vine,illustrated,
 chipped,4.0.2,block/warped_door/barred_warped_door_bottom,illustrated,
 chipped,4.0.2,block/warped_door/barred_warped_door_top,illustrated,
 chipped,4.0.2,block/warped_door/beach_warped_door_bottom,review,Needs a distinct variant drawing
@@ -11629,19 +11629,19 @@ chipped,4.0.2,block/warped_trapdoor/warted_warped_trapdoor,illustrated,
 chipped,4.0.2,block/warped_trapdoor/windowed_warped_trapdoor,illustrated,
 chipped,4.0.2,block/warped_trapdoor/woven_warped_trapdoor,illustrated,
 chipped,4.0.2,block/warped_wart_block/bubbling_warped_wart_block,illustrated,
-chipped,4.0.2,block/warped_wart_block/crumbled_warped_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/warped_wart_block/dried_warped_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/warped_wart_block/erratic_warped_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/warped_wart_block/eyed_warped_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/warped_wart_block/patched_warped_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/warped_wart_block/porous_warped_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/warped_wart_block/rough_warped_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/warped_wart_block/scabbed_warped_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/warped_wart_block/scaled_warped_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/warped_wart_block/seared_warped_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/warped_wart_block/semi_spongy_warped_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/warped_wart_block/speckled_warped_wart_block,review,Needs a distinct variant drawing
-chipped,4.0.2,block/warped_wart_block/spongy_warped_wart_block,review,Needs a distinct variant drawing
+chipped,4.0.2,block/warped_wart_block/crumbled_warped_wart_block,illustrated,
+chipped,4.0.2,block/warped_wart_block/dried_warped_wart_block,illustrated,
+chipped,4.0.2,block/warped_wart_block/erratic_warped_wart_block,illustrated,
+chipped,4.0.2,block/warped_wart_block/eyed_warped_wart_block,illustrated,
+chipped,4.0.2,block/warped_wart_block/patched_warped_wart_block,illustrated,
+chipped,4.0.2,block/warped_wart_block/porous_warped_wart_block,illustrated,
+chipped,4.0.2,block/warped_wart_block/rough_warped_wart_block,illustrated,
+chipped,4.0.2,block/warped_wart_block/scabbed_warped_wart_block,illustrated,
+chipped,4.0.2,block/warped_wart_block/scaled_warped_wart_block,illustrated,
+chipped,4.0.2,block/warped_wart_block/seared_warped_wart_block,illustrated,
+chipped,4.0.2,block/warped_wart_block/semi_spongy_warped_wart_block,illustrated,
+chipped,4.0.2,block/warped_wart_block/speckled_warped_wart_block,illustrated,
+chipped,4.0.2,block/warped_wart_block/spongy_warped_wart_block,illustrated,
 chipped,4.0.2,block/waxed_copper_block/ancient_waxed_copper_block,illustrated,
 chipped,4.0.2,block/waxed_copper_block/chipped_waxed_copper_block,illustrated,
 chipped,4.0.2,block/waxed_copper_block/embossed_waxed_copper_block,illustrated,

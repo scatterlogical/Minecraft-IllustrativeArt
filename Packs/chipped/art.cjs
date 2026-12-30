@@ -2,6 +2,8 @@
 module.exports=kit=>{
  const f=require('../../Workshop/fabric.cjs')(kit)
  const draw={}
+ const harvest=require("./harvest.cjs")(f)
+ const crops=new Set(require("./harvest.json"))
  const joinery=require('./joinery.cjs')(f)
  draw.acacia_door=joinery
  draw.acacia_log=joinery
@@ -251,6 +253,7 @@ module.exports=kit=>{
   const name=pattern||part||material
   const style=name.replace(material,'X').replace(/_ctm$/,'')
   const side=id===undefined?-1:Number(id)
+  if(crops.has(key))return harvest(material,name)
   const render=draw[material]
   if(!render)throw Error(key)
   return render(material,style,side,type==='item',name)
