@@ -11,6 +11,7 @@ module.exports=kit=>{
   fishers:[t,f.hook(s)],helmets:[h,f.helm(s)],improved_scrapping:[b,f.gear(s,64,64)],leggings:[e,f.legs(d)],
   miners:[h,f.tool(s,'pickaxe')],others:[d,f.spark(q)],scrapping:[s,f.gear(h,64,64)],weaponry:[j,f.tool(q,'sword')]}
  return key=>{
+  if(key.startsWith("particle/sga_"))return require("./glyphs.cjs")(key)
   const name=key.split('/').pop(),has=x=>key.includes(x)
   if(has('items/')){
    if(tomes[name])return f.book(tomes[name][0])+place(40,26,61,tomes[name][1])
