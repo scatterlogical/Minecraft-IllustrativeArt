@@ -1,16 +1,35 @@
 {
-  "masonry": {
+  "compatibility": {
     "mods": [
-      "architectury-13.0.11-neoforge.jar",
+      "ApothicAttributes-1.21.1-2.11.0.jar",
+      "ApothicEnchanting-1.21.1-1.6.4.jar",
+      "CreateDragonsPlus-1.11.9.jar",
+      "Design-n-Decor-1.21.1-2.2b.jar",
+      "Placebo-1.21.1-9.9.4.jar",
+      "create-1.21.1-6.0.10.jar",
+      "create-enchantment-industry-2.5.4b.jar",
+      "dyenamics-1.21.1-3.5.0.jar",
+      "ldlib2-neoforge-1.21.1-2.2.44-all.jar"
+    ],
+    "targets": [
+      "dndecor",
+      "create_enchantment_industry"
+    ],
+    "blocks": [
+      "create_enchantment_industry:ender_woven_bag"
+    ],
+    "optional": [
+      "dndecor:amber_velvet_block"
+    ]
+  },
+  "chipped": {
+    "mods": [
       "athena-neoforge-1.21.1-4.0.6.jar",
       "chipped-neoforge-1.21.1-4.0.2.jar",
-      "chisel-neoforge-2.0.1+mc1.21.1.jar",
-      "cryonicconfig-neoforge-1.0.0+mc1.21.11.jar",
       "resourcefullib-neoforge-1.21-3.0.12.jar"
     ],
     "targets": [
-      "chipped",
-      "chisel"
+      "chipped"
     ],
     "blocks": [
       "chipped:oak_large_diamond_glass",
@@ -20,7 +39,19 @@
       "chipped:bordered_mud",
       "chipped:bordered_purpur_block",
       "chipped:bordered_red_sandstone",
-      "chipped:bordered_raw_iron_block",
+      "chipped:bordered_raw_iron_block"
+    ]
+  },
+  "chisel": {
+    "mods": [
+      "architectury-13.0.11-neoforge.jar",
+      "chisel-neoforge-2.0.1+mc1.21.1.jar",
+      "cryonicconfig-neoforge-1.0.0+mc1.21.11.jar"
+    ],
+    "targets": [
+      "chisel"
+    ],
+    "blocks": [
       "chisel:log_bordered/crimson_planks",
       "chisel:cut/andesite",
       "chisel:bubble/glass",
@@ -499,9 +530,7 @@
     "optional": [
       "railways:track_blue_skies_bluebright",
       "railways:track_byg_aspen",
-      "dndecor:amber_velvet_block",
       "create_dragons_plus:arts_and_crafts_bleached_dye",
-      "create_enchantment_industry:ender_woven_bag",
       "railways:track_hexcasting_edified",
       "railways:track_natures_spirit_aspen",
       "railways:track_tfc_acacia"
@@ -649,6 +678,23 @@
       "enderio:fluid_tank@modern_industrialization:acetylene",
       "enderio:fluid_tank@minecraft:water",
       "enderio:advanced_capacitor_bank"
+    ]
+  },
+  "chisel_athena": {
+    "mods": [
+      "architectury-13.0.11-neoforge.jar",
+      "athena-neoforge-1.21.1-4.0.6.jar",
+      "chisel-neoforge-2.0.1+mc1.21.1.jar",
+      "cryonicconfig-neoforge-1.0.0+mc1.21.11.jar"
+    ],
+    "targets": [
+      "chisel"
+    ],
+    "blocks": [
+      "chisel:log_bordered/crimson_planks",
+      "chisel:cut/andesite",
+      "chisel:bubble/glass",
+      "chisel:chaotic_small/sandstone"
     ]
   }
 }

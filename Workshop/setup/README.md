@@ -67,3 +67,31 @@ In the isolated Linux reference container, local X sockets were unavailable. The
 a preconfigured Xorg dummy display with `DISPLAY` unset and `ILLUSTRATED_XORG_TCP=1`. This opt-in
 backend enables an IPv4 TCP listener with a temporary Xauthority cookie. Use it only in a network-isolated
 environment. A software renderer can expose different shader limits from the player's GPU.
+
+## Restore the reference mod pool
+
+The asset audit uses the 512 active JARs from the private Scatternauts checkout at
+[938670be](https://github.com/scatterlogical/Minecraft-Scatternauts/commit/938670be6246a7974a97da893a8dfa1aca34eefb),
+five historical dependencies used by the original isolated tests and a local resource-only overlay archive.
+Keep this pool separate from the live instance. The runners copy selected groups to disposable clients.
+Loading everything together would enable conflicting versions and superseded mods.
+
+Provide a checkout of that revision, including its local mod files, or an already restored instance.
+The lock contains hashes and public download locations. It contains no mod binaries, game files or secrets.
+The setup needs 17 local mod files and 137 KubeJS resources. Public JARs use their original provider URLs.
+The optional cache takes precedence only where content matches the pinned SHA-256.
+
+```sh
+python Workshop/setup/pool.py probe-client/pool --checkout ../Minecraft-Scatternauts
+python Workshop/setup/check_setup.py probe-client
+```
+
+For a completely cached run, pass a previous reference pool. Use a new output path.
+
+```sh
+python Workshop/setup/pool.py probe-copy/pool --cache probe-client/pool --offline
+```
+
+An installed instance can be supplied with `--instance /path/to/minecraft`. Supply additional caches with
+`--cache` if some of the historical versions are absent. Only explicitly listed resources go into the
+synthetic overlay archive. Do not install that archive or the full reference pool into a game instance.

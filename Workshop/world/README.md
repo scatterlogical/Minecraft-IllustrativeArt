@@ -13,9 +13,9 @@ Supply local JARs matching the filenames in [scenes.json](scenes.json). The scri
 client per group and waits for it to exit before continuing.
 
 ```bat
-python Workshop\world\run_world.py C:\ProbeClient out\placed64 --size 64 --only masonry glass
-python Workshop\world\run_world.py C:\ProbeClient out\placed128 --size 128 --only masonry glass
-python Workshop\world\run_world.py C:\ProbeClient out\native --baseline --only masonry glass
+python Workshop\world\run_world.py C:\ProbeClient out\placed64 --size 64 --only chipped chisel glass
+python Workshop\world\run_world.py C:\ProbeClient out\placed128 --size 128 --only chipped chisel glass
+python Workshop\world\run_world.py C:\ProbeClient out\native --baseline --only chipped chisel glass
 ```
 
 Omit `--only` to run all groups. The runner also accepts `--plan`, `--release`, `--mods`, `--heap` in MiB,
@@ -75,8 +75,9 @@ group. These IDs remain in the plan so future versions and additional compatibil
   registration branch is empty.
 * The five Railways compatibility tracks require their respective source materials. The plan includes
   the illustrated textures but does not supply those optional mods. Oak track serves as a control.
-* The installed Create addons did not register the requested amber velvet block, bleached dye and
-  ender woven bag in the tested combination. Installing their resource packs alone cannot create IDs.
+* The installed Create addons did not register the requested amber velvet block or the optional
+  Arts and Crafts bleached dye. The separate compatibility group loads Apothic Enchanting to
+  activate the Ender Woven Bag and Dyenamics to exercise additional dye colours.
 
 Use a separate output directory for the coverage report. The optional audit input is the
 `first-pass.csv` produced by [the static audit](../audit/README.md). Combine runs only when they
@@ -94,3 +95,35 @@ the fraction of originally occupied pixels lost and the fraction of the entire s
 using an alpha threshold of 32 at the original resolution. Custom layouts, recolouring, animation
 and changes in silhouette can all produce legitimate differences. These numbers help prioritize
 manual checks. They are not visual verdicts.
+
+Add `--release out/all` to the coverage command to compare each recorded archive digest against the
+current release tree. The resulting `archives.tsv` identifies groups that need rerunning after a rebuild.
+Baseline runs have no Illustrated archive records.
+
+## Optional texture checks
+
+The two Chisel groups place the same blocks alone and with Athena. This separates the default block
+model from its connected alternative. To trace direct sprite use, run the command below with the local
+Chisel mod JAR and one built archive. It handles the cube and column parents used in Chisel 2.0.1.
+
+```bat
+python Workshop\world\trace_chisel.py C:\Mods\chisel.jar out\all\128x\Illustrated-chisel-128x.zip out\chisel.tsv
+python Workshop\world\check_opacity.py C:\Mods out\all out\opacity.tsv --size 128
+```
+
+The trace lists explicit face, fallback, Athena, particle and item model consumers. Some paths have
+several roles. A direct sprite absent from these consumers can still be used by mod code. The opacity
+screen looks through direct block textures in the supplied JAR directory. It flags cases where more
+than 95% of stock pixels exceed alpha 128 and fewer than 80% of packed pixels do. Doors, plants and
+glass may have intentional cutouts. Review the model geometry and custom renderer before changing art.
+
+To relate a rebuild to captured scenes, use a current audit directory containing `first-pass.csv`
+and `models.jsonl`. Preserve the original ZIPs in each run. A hardlinked archive may be modified
+by an in-place rebuild, so the script verifies its digest before comparing entries.
+
+```bat
+python Workshop\world\changed_scenes.py out\audit out\all out\changes.tsv out\placed64 out\placed128
+```
+
+This compares ZIP entry sizes and CRCs in changed archives and joins changed paths to model references.
+A `no_static_link` result cannot rule out a change in a dynamically selected sprite or renderer.
