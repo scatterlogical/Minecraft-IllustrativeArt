@@ -1,0 +1,356 @@
+{
+  "adamant": [
+    "default",
+    "#7bebfe",
+    "#4ebbfd",
+    "#4ea3cb"
+  ],
+  "air_essence": [
+    "default_crystal",
+    "#f6f400",
+    "#c4dc20",
+    "#989e09"
+  ],
+  "antimony": [
+    "default",
+    "#83838f",
+    "#9696a3",
+    "#b7b7cb"
+  ],
+  "arcane_crystal": [
+    "default_crystal",
+    "#4550e7",
+    "#a7bbfa",
+    "#c1ecfd"
+  ],
+  "azure_silver": [
+    "default",
+    "#702ccc",
+    "#b678ff",
+    null
+  ],
+  "beryllium": [
+    "default",
+    "#a7dbb4",
+    null,
+    null
+  ],
+  "biosteel": [
+    "default",
+    "#225d22",
+    "#a4a7a4",
+    "#152014"
+  ],
+  "blazegold": [
+    "default",
+    "#3e2133",
+    "#ae5653",
+    "#e99053"
+  ],
+  "breeze": [
+    "default",
+    "#2b425e",
+    "#686394",
+    "#bbabd1"
+  ],
+  "celestigem": [
+    "default_crystal",
+    "#15595f",
+    "#37c5bb",
+    "#90f8e3"
+  ],
+  "chromium": [
+    "default",
+    "#d1d1d3",
+    null,
+    null
+  ],
+  "cloggrum": [
+    "default",
+    "#493933",
+    "#ab8f6f",
+    null
+  ],
+  "crimson_iron": [
+    "default",
+    "#7b144c",
+    "#de4476",
+    null
+  ],
+  "depth_ingot": [
+    "default",
+    "#715b7d",
+    "#543f5e",
+    "#201824"
+  ],
+  "dimensional_shard": [
+    "default_crystal",
+    "#c1fcfa",
+    "#5ea8a6",
+    "#218887"
+  ],
+  "duratium": [
+    "default",
+    "#d8bbe9",
+    "#452c5f",
+    "#64677f"
+  ],
+  "earth_essence": [
+    "default_crystal",
+    "#7ae54c",
+    "#01de07",
+    "#007702"
+  ],
+  "eclipsealloy": [
+    "thicc",
+    "#2c3141",
+    "#475e61",
+    "#65888c"
+  ],
+  "energite": [
+    "default",
+    "#f43cff",
+    "#2f006a",
+    "#ae3bde"
+  ],
+  "entro": [
+    "default_crystal",
+    "#035256",
+    "#03b99a",
+    "#65e883"
+  ],
+  "ether_gas": [
+    "translucent_with_center",
+    "#9ad7e3",
+    "#70b4c2",
+    null
+  ],
+  "ferricore": [
+    "default",
+    "#32474e",
+    "#53777e",
+    "#bdf4ea"
+  ],
+  "fire_essence": [
+    "default_crystal",
+    "#ad0f07",
+    "#ed5302",
+    "#fa8a78"
+  ],
+  "flux": [
+    "default",
+    "#141715",
+    null,
+    null
+  ],
+  "fluxite": [
+    "default",
+    "#bb9ce8",
+    "#6112b2",
+    "#4a0d89"
+  ],
+  "forgotten": [
+    "default_shell",
+    "#2a695f",
+    "#57e3b3",
+    null
+  ],
+  "froststeel": [
+    "default",
+    "#4f5781",
+    "#9fc8ef",
+    null
+  ],
+  "graphite": [
+    "default",
+    "#1b2012",
+    "#77796d",
+    "#4a4e40"
+  ],
+  "hellfire": [
+    "default",
+    "#b9f3e9",
+    "#386058",
+    "#5fa295"
+  ],
+  "infused_iron": [
+    "default",
+    "#51d75a",
+    "#2ea736",
+    "#29732e"
+  ],
+  "lava": [
+    "default",
+    "#d56c1a",
+    "#000000",
+    null
+  ],
+  "lithium": [
+    "default",
+    "#694d0c",
+    "#b6830c",
+    "#dd9f11"
+  ],
+  "manganese": [
+    "default",
+    "#bccddb",
+    null,
+    null
+  ],
+  "monazite": [
+    "default",
+    "#471143",
+    "#9f3197",
+    "#d66dce"
+  ],
+  "neptunium": [
+    "default",
+    "#6bf9d2",
+    "#bcfcea",
+    null
+  ],
+  "phil": [
+    "elvis",
+    "#ffefff",
+    "#c3434c",
+    null
+  ],
+  "prometheum": [
+    "default",
+    "#414758",
+    "#f7bc42",
+    "#3dffb1"
+  ],
+  "regalium": [
+    "default_crystal",
+    "#964b28",
+    "#fcd87d",
+    null
+  ],
+  "ribbeet": [
+    "thicc",
+    "#3a5a19",
+    "#73964b",
+    null
+  ],
+  "rune": [
+    "default_crystal",
+    "#620d5f",
+    "#8d2171",
+    "#c12383"
+  ],
+  "sculk": [
+    "default",
+    "#141414",
+    "#141414",
+    null
+  ],
+  "sheol_fire": [
+    "default_shell",
+    "#de6417",
+    "#4e0017",
+    "#64080f"
+  ],
+  "sky_bronze": [
+    "default_crystal",
+    "#2e0b05",
+    "#5c2513",
+    "#804a2b"
+  ],
+  "sky_ingot": [
+    "default",
+    "#b7e8ff",
+    "#6ec7f1",
+    "#4ea3cb"
+  ],
+  "sky_osmium": [
+    "default",
+    "#222030",
+    "#353149",
+    "#635089"
+  ],
+  "sky_steel": [
+    "default",
+    "#424546",
+    "#87dfff",
+    "#3b5146"
+  ],
+  "sponge": [
+    "default",
+    "#cccc4c",
+    "#9c8c3c",
+    null
+  ],
+  "starry": [
+    "default_shell",
+    "#d0581f",
+    "#f2c01a",
+    "#fbfb5d"
+  ],
+  "strange_matter": [
+    "default_shell",
+    "#770029",
+    "#3c003b",
+    "#5d0130"
+  ],
+  "sulfuric_acid": [
+    "default_shell",
+    "#5eee47",
+    "#36aa38",
+    "#43bb43"
+  ],
+  "super_experience": [
+    "default",
+    "#3fcbff",
+    "#5698db",
+    "#b0cdeb"
+  ],
+  "sussy": [
+    "default",
+    "#610bff",
+    "#b70000",
+    null
+  ],
+  "tainted_gold": [
+    "default",
+    "#ca7328",
+    "#a05a1e",
+    "#734721"
+  ],
+  "time_crystal": [
+    "default_crystal",
+    "#00dd10",
+    "#61f825",
+    null
+  ],
+  "uranite_crystal": [
+    "default_crystal",
+    "#00b730",
+    "#00bfbb",
+    "#006b00"
+  ],
+  "uru_metal": [
+    "default",
+    "#0b2037",
+    "#064f2c",
+    null
+  ],
+  "utheric": [
+    "default_crystal",
+    "#675d42",
+    "#c3434c",
+    null
+  ],
+  "wanna": [
+    "thicc",
+    "#3b2754",
+    "#06030b",
+    null
+  ],
+  "water_essence": [
+    "default_crystal",
+    "#2e35f0",
+    "#60c7ed",
+    "#b5f2ff"
+  ]
+}

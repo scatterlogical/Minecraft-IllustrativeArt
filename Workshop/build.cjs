@@ -8,13 +8,23 @@ for(const {ns,name,keys} of entries){
   const render=require('../Packs/'+ns+'/art.cjs')(kit)
   const mapping=path.join(__dirname,'..','Packs',ns,'controls.json')
   const controls=fs.existsSync(mapping)?require(mapping):{}
+  const surfaceFile=path.join(__dirname,'..','Packs',ns,'surfaces.cjs')
+  const index=path.join(__dirname,'..','Packs',ns,'surfaces.json')
+  const surfaces=fs.existsSync(index)?require(index):{}
+  const surface=fs.existsSync(index)?require(surfaceFile):null
   const available=new Set(keys)
+  for(const key of Object.keys(surfaces)){
+    if(!/^(entity|entities|models?\/armor|armor)\//.test(key)||!available.has(key)){
+      throw Error('Unexpected UV sheet '+ns+':'+key)
+    }
+  }
   for(const key of Object.keys(controls)){
     if(!key.startsWith('gui/sprites/')||!available.has(key))throw Error('Unexpected GUI control '+ns+':'+key)
   }
   for(const key of keys){
     if(!/^[a-z0-9_./-]+$/.test(key)||key.includes('..')||key.startsWith('/'))throw Error(key)
-    const art=Object.hasOwn(controls,key)?require('./actions.cjs')(controls[key]):render(key)
+    const art=Object.hasOwn(controls,key)?require('./actions.cjs')(controls[key]):
+      Object.hasOwn(surfaces,key)?surface(key,surfaces[key]):render(key)
     if(!art)throw Error('Missing '+ns+':'+key)
     const {body,w=128,h=w,mcmeta}=typeof art==='string'?{body:art}:art
     if(!body||/NaN|undefined|Infinity|<script|<image/.test(body))throw Error(ns+' '+key)
