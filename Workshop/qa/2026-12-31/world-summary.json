@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "stock": {
+      "groups": 19,
+      "archives": 0,
+      "placements": 175,
+      "exercises": 104,
+      "layer_records": 54825,
+      "frames": 120
+    },
+    "64x": {
+      "groups": 19,
+      "archives": 102,
+      "placements": 175,
+      "exercises": 104,
+      "layer_records": 54826,
+      "selected": 479,
+      "frames": 120,
+      "no_quads": 23,
+      "generated_sprite": 31,
+      "vanilla": 49,
+      "ui_only_archives": 18,
+      "native_resource": 5,
+      "dependency": 13,
+      "unique_world_selections": 349
+    },
+    "128x": {
+      "groups": 19,
+      "archives": 102,
+      "placements": 175,
+      "exercises": 104,
+      "layer_records": 54826,
+      "selected": 480,
+      "frames": 120,
+      "no_quads": 23,
+      "generated_sprite": 31,
+      "vanilla": 49,
+      "native_resource": 5,
+      "dependency": 13,
+      "ui_only_archives": 8,
+      "unique_world_selections": 349
+    }
+  },
+  "findings": {
+    "stock_missing_sprite": 556
+  }
+}

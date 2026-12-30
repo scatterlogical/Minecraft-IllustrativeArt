@@ -1,0 +1,26 @@
+{
+  "manifest": "041f3b77513a04d6b82744d00f50f9d69dfbfb929b2f3963aab89b7000e59143",
+  "modelErrors": {
+    "trailing-content": 5
+  },
+  "parentEndpoints": 75,
+  "parentModels": {
+    "invalid-parent-json": 4,
+    "missing-model": 59,
+    "no-models-in-namespace": 1372,
+    "parent-cycle": 1,
+    "runtime-supplied": 150
+  },
+  "parentTextures": 653,
+  "providerReview": [],
+  "providerTextures": {
+    "different-art": 1,
+    "different-contracts": 1,
+    "identical-bytes": 125
+  },
+  "releaseOwned": 0,
+  "runtimeInputs": {
+    "client.jar": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+    "neoforge-21.1.265-universal.jar": "c12cf1a6cb0aa7792b13174b06088a4f54d8bcc92f6a32fcb03310b456936847"
+  }
+}
