@@ -269,3 +269,39 @@ pass, the 38 affected packs were built independently and the combined archives r
 master combiner. Every pre-existing asset was checked against the previous release by content.
 Silent Gear and Metalworks regenerate ZIP timestamps. Their contents were unchanged.
 Both combined archives passed CRC checks and preserved all 922 atlas source entries.
+
+## Wave 9 - creatures, armour and entity UVs
+
+The earlier GUI pass remains in place. The [sheet ledger](surfaces.csv) maps each new texture
+to its mod, original production batch and layout. Build with Build-All.cmd or run
+`python Workshop/produce.py <namespace>` for an individual mod.
+
+| Group | New paths per size |
+| --- | ---: |
+| Productive Bees, 59 species with four states each | 236 |
+| Humanoid armour, 18 layer pairs | 36 |
+| Critters and Companions, including variants and accessories | 138 |
+| Signs and hanging signs | 364 |
+| Single and double chest sheets | 61 |
+| Aquaculture | 32 |
+| Boats, chest boats and elytra | 32 |
+| Total across 17 packs | 899 |
+
+Geometry references include JDKDigital/productive-bees (dev-1.21.0) and
+bonsaistudi0s/CrittersAndCompanions (1.21.1/main) entity geometry, TeamMetallurgy/Aquaculture
+(AQ2-1.21.1) AquaItems and client models, and the vanilla renderer and model layouts.
+Bee colours use the builder's Full-BeeTint report. Upstream branch checks do not establish an
+exact match to installed jars. The observed atlas covered 61 chest sheets, all matching.
+The remaining 838 sheets had no observation in that report.
+
+Both sizes were rendered and inspected offline. The isolated surface test checks ledger consistency,
+rendering without fallback art, distinct groups and archive contents. The incremental release check
+rebuilt affected packs, reused unchanged packs and compared the master output against all 304 packs.
+Each size contains 45904 PNG paths and 922 atlas sources. Pre-existing assets were unchanged.
+The new sheets total 43 MiB at 128x or 10.75 MiB at 64x in decoded RGBA before mipmaps and packing.
+These are pixel budgets, not measured client memory usage.
+
+Client checks remain for bee state changes, creature overlays, armour seams, paired chest lids,
+hanging sign chains, boat oars and folded wings. At this pass 2868 candidates remained for review
+across entity, armour and trim directories in assigned packs plus the Shiny and Placebo queues.
+Custom layouts such as Ice and Fire dragon armour retain their original textures pending UV checks.
