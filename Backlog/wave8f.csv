@@ -767,40 +767,40 @@ ftblibrary,2101.1.37,item/fluid_container_overlay,illustrated,
 ftblibrary,2101.1.37,item/icon_item,illustrated,
 ftblibrary,2101.1.37,item/missing_item,native,"Keep native branding, noise or technical helper"
 ftbquests,2101.1.30,block/screen_front,illustrated,
-ftbquests,2101.1.30,gui/chain_link,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,gui/editor_white,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,gui/eraser,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,gui/quest_locked,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/circle/background,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/circle/outline,review,Check shader or layer alignment and tint
-ftbquests,2101.1.30,shapes/circle/shape,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/diamond/background,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/diamond/outline,review,Check shader or layer alignment and tint
-ftbquests,2101.1.30,shapes/diamond/shape,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/gear/background,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/gear/outline,review,Check shader or layer alignment and tint
-ftbquests,2101.1.30,shapes/gear/shape,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/heart/background,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/heart/outline,review,Check shader or layer alignment and tint
-ftbquests,2101.1.30,shapes/heart/shape,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/hexagon/background,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/hexagon/outline,review,Check shader or layer alignment and tint
-ftbquests,2101.1.30,shapes/hexagon/shape,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/none/background,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/none/outline,review,Check shader or layer alignment and tint
-ftbquests,2101.1.30,shapes/none/shape,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/octagon/background,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/octagon/outline,review,Check shader or layer alignment and tint
-ftbquests,2101.1.30,shapes/octagon/shape,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/pentagon/background,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/pentagon/outline,review,Check shader or layer alignment and tint
-ftbquests,2101.1.30,shapes/pentagon/shape,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/rsquare/background,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/rsquare/outline,review,Check shader or layer alignment and tint
-ftbquests,2101.1.30,shapes/rsquare/shape,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/square/background,review,Check interface layout and sprite bounds
-ftbquests,2101.1.30,shapes/square/outline,review,Check shader or layer alignment and tint
-ftbquests,2101.1.30,shapes/square/shape,review,Check interface layout and sprite bounds
+ftbquests,2101.1.30,gui/chain_link,illustrated,
+ftbquests,2101.1.30,gui/editor_white,native,Keep game mask or helper intact
+ftbquests,2101.1.30,gui/eraser,illustrated,
+ftbquests,2101.1.30,gui/quest_locked,illustrated,
+ftbquests,2101.1.30,shapes/circle/background,illustrated,
+ftbquests,2101.1.30,shapes/circle/outline,illustrated,
+ftbquests,2101.1.30,shapes/circle/shape,illustrated,
+ftbquests,2101.1.30,shapes/diamond/background,illustrated,
+ftbquests,2101.1.30,shapes/diamond/outline,illustrated,
+ftbquests,2101.1.30,shapes/diamond/shape,illustrated,
+ftbquests,2101.1.30,shapes/gear/background,illustrated,
+ftbquests,2101.1.30,shapes/gear/outline,illustrated,
+ftbquests,2101.1.30,shapes/gear/shape,illustrated,
+ftbquests,2101.1.30,shapes/heart/background,illustrated,
+ftbquests,2101.1.30,shapes/heart/outline,illustrated,
+ftbquests,2101.1.30,shapes/heart/shape,illustrated,
+ftbquests,2101.1.30,shapes/hexagon/background,illustrated,
+ftbquests,2101.1.30,shapes/hexagon/outline,illustrated,
+ftbquests,2101.1.30,shapes/hexagon/shape,illustrated,
+ftbquests,2101.1.30,shapes/none/background,native,Keep game mask or helper intact
+ftbquests,2101.1.30,shapes/none/outline,native,Keep game mask or helper intact
+ftbquests,2101.1.30,shapes/none/shape,native,Keep game mask or helper intact
+ftbquests,2101.1.30,shapes/octagon/background,illustrated,
+ftbquests,2101.1.30,shapes/octagon/outline,illustrated,
+ftbquests,2101.1.30,shapes/octagon/shape,illustrated,
+ftbquests,2101.1.30,shapes/pentagon/background,illustrated,
+ftbquests,2101.1.30,shapes/pentagon/outline,illustrated,
+ftbquests,2101.1.30,shapes/pentagon/shape,illustrated,
+ftbquests,2101.1.30,shapes/rsquare/background,illustrated,
+ftbquests,2101.1.30,shapes/rsquare/outline,illustrated,
+ftbquests,2101.1.30,shapes/rsquare/shape,illustrated,
+ftbquests,2101.1.30,shapes/square/background,illustrated,
+ftbquests,2101.1.30,shapes/square/outline,illustrated,
+ftbquests,2101.1.30,shapes/square/shape,illustrated,
 ftbquests,2101.1.30,tasks/input_only,review,Check interface layout and sprite bounds
 gatezero,1.1.0,again,review,Needs dedicated drawing or model verification
 gatezero,1.1.0,block/air_mail,illustrated,
