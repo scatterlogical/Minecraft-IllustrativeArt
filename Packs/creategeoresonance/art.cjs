@@ -9,7 +9,7 @@ module.exports=kit=>{
   const trace=f.line(t,'M5 65H24L32 42 43 84 59 14 67 111 79 43 91 72 101 59H123',5)
   if(has('seismogram'))return (key.startsWith('item')?f.paper(q):slab(q))+small(trace,94)
   if(key.startsWith('item')){
-   if(has('hammer'))return f.tool(b,'hammer')
+   if(has('hammer'))return small(f.tool(b,'hammer'),102)
    if(has('oil'))return f.drop(d)
    if(has('sulfur'))return f.dust(a)
    return f.part(mineral,has('raw')?'raw':'ingot')

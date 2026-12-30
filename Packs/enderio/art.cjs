@@ -100,7 +100,7 @@ module.exports=kit=>{
   if(has('selector'))return f.aim(t)
   if(has('printout'))return f.paper(q)+small(f.aim(t))
   if(has('wrench'))return f.wrench(b)
-  if(has('seed'))return f.sprig(v)
+  if(has('seed'))return small(f.sprig(v),106)
   if(has('spawner'))return f.seal(d,f.skull(j))
   if(has('glowstone'))return f.part(b,'raw')
   if(has('power_conduit'))return rot(43,plate(j,53,4,22,120)+plate(d,45,9,38,21)+plate(d,45,98,38,21))
