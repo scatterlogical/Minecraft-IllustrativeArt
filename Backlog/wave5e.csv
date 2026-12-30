@@ -1,0 +1,926 @@
+namespace,version,path,treatment,note
+neovitae,1.1.48,block/air_ritual_stone,illustrated,
+neovitae,1.1.48,block/altar,illustrated,
+neovitae,1.1.48,block/altar_corner,illustrated,
+neovitae,1.1.48,block/altar_corner_decoration,illustrated,
+neovitae,1.1.48,block/altar_edge,illustrated,
+neovitae,1.1.48,block/altar_glow,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,block/altar_inside,illustrated,
+neovitae,1.1.48,block/altar_side,illustrated,
+neovitae,1.1.48,block/animated_spiritus_flowing,review,Check aspect and frame timing
+neovitae,1.1.48,block/animated_spiritus_still,review,Check aspect and frame timing
+neovitae,1.1.48,block/athanor,illustrated,
+neovitae,1.1.48,block/athanor_bottom,illustrated,
+neovitae,1.1.48,block/athanor_door_glow,review,Check aspect and frame timing
+neovitae,1.1.48,block/athanor_front_invictus,illustrated,
+neovitae,1.1.48,block/athanor_front_invictus_lit,illustrated,
+neovitae,1.1.48,block/athanor_front_nihilum,illustrated,
+neovitae,1.1.48,block/athanor_front_nihilum_lit,illustrated,
+neovitae,1.1.48,block/athanor_front_raw,illustrated,
+neovitae,1.1.48,block/athanor_front_raw_lit,illustrated,
+neovitae,1.1.48,block/athanor_front_ruina,illustrated,
+neovitae,1.1.48,block/athanor_front_ruina_lit,illustrated,
+neovitae,1.1.48,block/athanor_front_vindicta,illustrated,
+neovitae,1.1.48,block/athanor_front_vindicta_lit,illustrated,
+neovitae,1.1.48,block/athanor_grill_glow,review,Check aspect and frame timing
+neovitae,1.1.48,block/athanor_side_invictus,illustrated,
+neovitae,1.1.48,block/athanor_side_invictus_lit,illustrated,
+neovitae,1.1.48,block/athanor_side_nihilum,illustrated,
+neovitae,1.1.48,block/athanor_side_nihilum_lit,illustrated,
+neovitae,1.1.48,block/athanor_side_raw,illustrated,
+neovitae,1.1.48,block/athanor_side_raw_lit,illustrated,
+neovitae,1.1.48,block/athanor_side_ruina,illustrated,
+neovitae,1.1.48,block/athanor_side_ruina_lit,illustrated,
+neovitae,1.1.48,block/athanor_side_vindicta,illustrated,
+neovitae,1.1.48,block/athanor_side_vindicta_lit,illustrated,
+neovitae,1.1.48,block/athanor_top_invictus,illustrated,
+neovitae,1.1.48,block/athanor_top_nihilum,illustrated,
+neovitae,1.1.48,block/athanor_top_raw,illustrated,
+neovitae,1.1.48,block/athanor_top_ruina,illustrated,
+neovitae,1.1.48,block/athanor_top_vindicta,illustrated,
+neovitae,1.1.48,block/blankrune,illustrated,
+neovitae,1.1.48,block/blood_lantern,review,Check aspect and frame timing
+neovitae,1.1.48,block/blood_stained_glass,illustrated,
+neovitae,1.1.48,block/blood_stained_glass_pane_top,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,block/blood_tank,illustrated,
+neovitae,1.1.48,block/bloodstone,illustrated,
+neovitae,1.1.48,block/bloodstone_brick,illustrated,
+neovitae,1.1.48,block/copper_trim,illustrated,
+neovitae,1.1.48,block/crystal_cluster,illustrated,
+neovitae,1.1.48,block/crystal_cluster_brick,illustrated,
+neovitae,1.1.48,block/crystallarium_maleficum,illustrated,
+neovitae,1.1.48,block/defaultcrystal,illustrated,
+neovitae,1.1.48,block/demon_lantern,review,Check aspect and frame timing
+neovitae,1.1.48,block/deus_ritual_stone,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_alternator,review,Check aspect and frame timing
+neovitae,1.1.48,block/dungeon/dungeon_alternator_static,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_brick1,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_brick1_c,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_brick1_d,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_brick1_st,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_brick1_v,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_brick2,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_brick2_c,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_brick2_d,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_brick2_st,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_brick2_v,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_brick3,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_brick3_c,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_brick3_d,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_brick3_st,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_brick3_v,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_cracked_brick1,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_emitter,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_eye,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_eye_c,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_eye_d,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_eye_inert,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_eye_inert_c,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_eye_st,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_eye_v,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_metal,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_metal_c,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_metal_d,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_metal_st,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_metal_v,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_ore,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillar,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillar_c,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillar_d,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillar_st,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillar_v,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillarbottom,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillarbottom_c,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillarbottom_d,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillarbottom_st,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillarbottom_v,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillarheart,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillarheart_c,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillarheart_d,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillarheart_st,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillarheart_v,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillarspecial,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillarspecial_c,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillarspecial_d,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillarspecial_st,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillarspecial_v,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillartop,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillartop_c,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillartop_d,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillartop_st,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_pillartop_v,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_polished,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_polished_c,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_polished_d,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_polished_st,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_polished_v,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_regular_cracked_brick1,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_smallbrick,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_smallbrick_c,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_smallbrick_d,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_smallbrick_st,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_smallbrick_v,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_spike_trap,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_stone,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_stone_c,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_stone_d,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_stone_st,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_stone_v,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_tile,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_tile_c,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_tile_d,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_tile_st,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_tile_v,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_tilespecial,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_tilespecial_c,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_tilespecial_d,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_tilespecial_st,illustrated,
+neovitae,1.1.48,block/dungeon/dungeon_tilespecial_v,illustrated,
+neovitae,1.1.48,block/dungeon/prismatic_demonite,review,Check aspect and frame timing
+neovitae,1.1.48,block/dungeon/prismatic_demonite_e,review,Check aspect and frame timing
+neovitae,1.1.48,block/dungeon/spikes,illustrated,
+neovitae,1.1.48,block/earth_ritual_stone,illustrated,
+neovitae,1.1.48,block/essentia_vitae_flowing,review,Check aspect and frame timing
+neovitae,1.1.48,block/essentia_vitae_still,review,Check aspect and frame timing
+neovitae,1.1.48,block/fire_ritual_stone,illustrated,
+neovitae,1.1.48,block/hellfireforge,illustrated,
+neovitae,1.1.48,block/hellforged_block,illustrated,
+neovitae,1.1.48,block/hellforged_sanguine_casing,illustrated,
+neovitae,1.1.48,block/incense_altar,illustrated,
+neovitae,1.1.48,block/largebloodstonebrick,illustrated,
+neovitae,1.1.48,block/liquified_experience_flowing,review,Check aspect and frame timing
+neovitae,1.1.48,block/liquified_experience_still,review,Check aspect and frame timing
+neovitae,1.1.48,block/master_ritual_stone,illustrated,
+neovitae,1.1.48,block/modelinputroutingnode,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,block/modelmasterroutingnode,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,block/modeloutputroutingnode,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,block/modelroutingnode,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,block/obsidian_brick_path,illustrated,
+neovitae,1.1.48,block/obsidian_tile_path,illustrated,
+neovitae,1.1.48,block/orb_link_center,illustrated,
+neovitae,1.1.48,block/pillar_base,illustrated,
+neovitae,1.1.48,block/pillar_base_accent,illustrated,
+neovitae,1.1.48,block/pillar_mid,illustrated,
+neovitae,1.1.48,block/pillar_mid_accent,illustrated,
+neovitae,1.1.48,block/raw_demonite_block,illustrated,
+neovitae,1.1.48,block/raw_spiritus_crystal,illustrated,
+neovitae,1.1.48,block/ritual_anchor,illustrated,
+neovitae,1.1.48,block/ritual_anchor_glow,review,Check aspect and frame timing
+neovitae,1.1.48,block/ritual_stone,illustrated,
+neovitae,1.1.48,block/rune_2_acceleration,illustrated,
+neovitae,1.1.48,block/rune_2_acceleration_e,illustrated,
+neovitae,1.1.48,block/rune_2_capacity,illustrated,
+neovitae,1.1.48,block/rune_2_capacity_augmented,illustrated,
+neovitae,1.1.48,block/rune_2_capacity_augmented_e,illustrated,
+neovitae,1.1.48,block/rune_2_capacity_e,illustrated,
+neovitae,1.1.48,block/rune_2_charging,illustrated,
+neovitae,1.1.48,block/rune_2_charging_e,illustrated,
+neovitae,1.1.48,block/rune_2_dislocation,illustrated,
+neovitae,1.1.48,block/rune_2_dislocation_e,illustrated,
+neovitae,1.1.48,block/rune_2_efficiency,illustrated,
+neovitae,1.1.48,block/rune_2_efficiency_e,illustrated,
+neovitae,1.1.48,block/rune_2_orb,illustrated,
+neovitae,1.1.48,block/rune_2_orb_e,illustrated,
+neovitae,1.1.48,block/rune_2_sacrifice,illustrated,
+neovitae,1.1.48,block/rune_2_sacrifice_e,illustrated,
+neovitae,1.1.48,block/rune_2_sacrifice_self,illustrated,
+neovitae,1.1.48,block/rune_2_sacrifice_self_e,illustrated,
+neovitae,1.1.48,block/rune_2_speed,illustrated,
+neovitae,1.1.48,block/rune_2_speed_e,illustrated,
+neovitae,1.1.48,block/rune_acceleration,illustrated,
+neovitae,1.1.48,block/rune_acceleration_e,illustrated,
+neovitae,1.1.48,block/rune_blank,illustrated,
+neovitae,1.1.48,block/rune_capacity,illustrated,
+neovitae,1.1.48,block/rune_capacity_augmented,illustrated,
+neovitae,1.1.48,block/rune_capacity_augmented_e,illustrated,
+neovitae,1.1.48,block/rune_capacity_e,illustrated,
+neovitae,1.1.48,block/rune_charging,illustrated,
+neovitae,1.1.48,block/rune_charging_e,illustrated,
+neovitae,1.1.48,block/rune_dislocation,illustrated,
+neovitae,1.1.48,block/rune_dislocation_e,illustrated,
+neovitae,1.1.48,block/rune_efficiency,illustrated,
+neovitae,1.1.48,block/rune_efficiency_e,illustrated,
+neovitae,1.1.48,block/rune_orb,illustrated,
+neovitae,1.1.48,block/rune_orb_e,illustrated,
+neovitae,1.1.48,block/rune_sacrifice,illustrated,
+neovitae,1.1.48,block/rune_sacrifice_e,illustrated,
+neovitae,1.1.48,block/rune_sacrifice_self,illustrated,
+neovitae,1.1.48,block/rune_sacrifice_self_e,illustrated,
+neovitae,1.1.48,block/rune_speed,illustrated,
+neovitae,1.1.48,block/rune_speed_e,illustrated,
+neovitae,1.1.48,block/sands_of_vitae,illustrated,
+neovitae,1.1.48,block/sanguine_casing,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/hellforged_sanguine_casing_b,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/hellforged_sanguine_casing_bl,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/hellforged_sanguine_casing_bl_tr,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/hellforged_sanguine_casing_br,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/hellforged_sanguine_casing_br_tl,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/hellforged_sanguine_casing_l,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/hellforged_sanguine_casing_lr,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/hellforged_sanguine_casing_open,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/hellforged_sanguine_casing_r,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/hellforged_sanguine_casing_t,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/hellforged_sanguine_casing_tb,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/hellforged_sanguine_casing_tl,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/hellforged_sanguine_casing_tl_br,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/hellforged_sanguine_casing_tr,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/hellforged_sanguine_casing_tr_bl,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/sanguine_casing_b,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/sanguine_casing_bl,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/sanguine_casing_bl_tr,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/sanguine_casing_br,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/sanguine_casing_br_tl,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/sanguine_casing_l,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/sanguine_casing_lr,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/sanguine_casing_open,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/sanguine_casing_r,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/sanguine_casing_t,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/sanguine_casing_tb,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/sanguine_casing_tl,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/sanguine_casing_tl_br,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/sanguine_casing_tr,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/sanguine_casing_tr_bl,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/swift_sanguine_casing_b,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/swift_sanguine_casing_bl,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/swift_sanguine_casing_bl_tr,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/swift_sanguine_casing_br,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/swift_sanguine_casing_br_tl,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/swift_sanguine_casing_l,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/swift_sanguine_casing_lr,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/swift_sanguine_casing_open,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/swift_sanguine_casing_r,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/swift_sanguine_casing_t,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/swift_sanguine_casing_tb,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/swift_sanguine_casing_tl,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/swift_sanguine_casing_tl_br,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/swift_sanguine_casing_tr,illustrated,
+neovitae,1.1.48,block/sanguine_crafter/swift_sanguine_casing_tr_bl,illustrated,
+neovitae,1.1.48,block/sanguine_crafter_front,illustrated,
+neovitae,1.1.48,block/sanguine_crafter_front_active,illustrated,
+neovitae,1.1.48,block/sanguine_crafter_front_formed,illustrated,
+neovitae,1.1.48,block/sanguine_crafter_front_glow,review,Check aspect and frame timing
+neovitae,1.1.48,block/sanguine_crafter_front_lit,illustrated,
+neovitae,1.1.48,block/sanguine_crafter_top_formed,illustrated,
+neovitae,1.1.48,block/sanguine_deus_block,illustrated,
+neovitae,1.1.48,block/spira_infernalis,illustrated,
+neovitae,1.1.48,block/spirit_accumulator,illustrated,
+neovitae,1.1.48,block/spiritus_invictus_spiritus_crystal,illustrated,
+neovitae,1.1.48,block/spiritus_nihilum_spiritus_crystal,illustrated,
+neovitae,1.1.48,block/spiritus_ruina_spiritus_crystal,illustrated,
+neovitae,1.1.48,block/spiritus_vindicta_spiritus_crystal,illustrated,
+neovitae,1.1.48,block/stone_brick_path,illustrated,
+neovitae,1.1.48,block/stone_tile_path,illustrated,
+neovitae,1.1.48,block/strong_tau,illustrated,
+neovitae,1.1.48,block/strong_tau_2,illustrated,
+neovitae,1.1.48,block/strong_tau_3,illustrated,
+neovitae,1.1.48,block/strong_tau_4,illustrated,
+neovitae,1.1.48,block/strong_tau_5,illustrated,
+neovitae,1.1.48,block/strong_tau_6,illustrated,
+neovitae,1.1.48,block/strong_tau_7,illustrated,
+neovitae,1.1.48,block/strong_tau_8,illustrated,
+neovitae,1.1.48,block/swift_sanguine_casing,illustrated,
+neovitae,1.1.48,block/tabula_vitae,illustrated,
+neovitae,1.1.48,block/teleposer_side,illustrated,
+neovitae,1.1.48,block/teleposer_top,illustrated,
+neovitae,1.1.48,block/tenebrae_ritual_stone,illustrated,
+neovitae,1.1.48,block/vas_maleficum,illustrated,
+neovitae,1.1.48,block/water_ritual_stone,illustrated,
+neovitae,1.1.48,block/weak_tau,illustrated,
+neovitae,1.1.48,block/weak_tau_1,illustrated,
+neovitae,1.1.48,block/weak_tau_2,illustrated,
+neovitae,1.1.48,block/weak_tau_3,illustrated,
+neovitae,1.1.48,block/weak_tau_4,illustrated,
+neovitae,1.1.48,block/weak_tau_5,illustrated,
+neovitae,1.1.48,block/weak_tau_6,illustrated,
+neovitae,1.1.48,block/weak_tau_7,illustrated,
+neovitae,1.1.48,block/weak_tau_8,illustrated,
+neovitae,1.1.48,block/wood_brick_path,illustrated,
+neovitae,1.1.48,block/wood_tile_path,illustrated,
+neovitae,1.1.48,block/worn_stone_brick_path,illustrated,
+neovitae,1.1.48,block/worn_stone_tile_path,illustrated,
+neovitae,1.1.48,entity/blood_shield_overlay,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_animaris,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_animaris_charging,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_animaris_e,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_corrodis,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_corrodis_e,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_cruoris,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_cruoris_e,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_doloris,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_doloris_e,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_fervidis,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_fervidis_e,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_glaciaris,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_glaciaris_e,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_ignis,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze_core,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze_core_e,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze_e,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze_sword,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_ignis/1bit_elite_blaze_sword_e,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_ignis_e,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_pestis,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_pestis_e,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_rancoris,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_rancoris_e,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_voraxis,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/daemonium_voraxis_e,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/meteor,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/sentient_elytra,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,entity/slime_vitae,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/alchemytable,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/book_content,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/book_frame,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/book_overview,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/container/athanor_gui,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/container/sentient_station,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/container/training_bracelet,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/container_1row,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/crafting_textures,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/experience_tome,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/hellfire_forge,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/jei/alchemy,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/jei/alchemytable,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/jei/altar,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/jei/athanor,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/jei/binding,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/jei/hellfire_forge,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/master_routing_node,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/masterroutingnode,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/alchemy_array_base,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/alchemy_array_layer_1,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/alchemy_array_layer_2,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/altar_base,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/altar_layer_1,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/altar_layer_2,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/base,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/dungeons_base,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/dungeons_layer_1,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/dungeons_layer_2,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/layer_1,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/layer_2,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/rituals_base,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/rituals_layer_1,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/rituals_layer_2,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/spiritus_base,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/spiritus_layer_1,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/spiritus_layer_2,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/tabula_vitae_base,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/tabula_vitae_layer_1,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/tabula_vitae_layer_2,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/utility_base,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/utility_layer_1,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/parallax/utility_layer_2,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/routing_node,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/routingfilter,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/routingnode,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sanguine_crafter,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sigil_holding,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/spirit_cache,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/athanor/gauge,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/athanor/progress,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/filter/blacklist,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/filter/enchant,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/filter/enchant_any,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/filter/enchant_every,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/filter/enchant_level_any,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/filter/enchant_level_exact,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/filter/tag,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/filter/tag_all,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/filter/whitelist,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/ghost_selected,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/trainer/allow_others,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/sprites/container/trainer/deny_others,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,gui/teleposer,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,hud/bars,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,item/activation_crystal_awakened,illustrated,
+neovitae,1.1.48,item/activation_crystal_creative,illustrated,
+neovitae,1.1.48,item/activation_crystal_divinus,illustrated,
+neovitae,1.1.48,item/activation_crystal_weak,illustrated,
+neovitae,1.1.48,item/advanced_cutting_fluid,illustrated,
+neovitae,1.1.48,item/air_scribe_tool,illustrated,
+neovitae,1.1.48,item/alchemic_liquid,illustrated,
+neovitae,1.1.48,item/alchemic_ribbon,illustrated,
+neovitae,1.1.48,item/alchemic_ribbon_three,illustrated,
+neovitae,1.1.48,item/alchemic_ribbon_two,illustrated,
+neovitae,1.1.48,item/alchemic_vial,illustrated,
+neovitae,1.1.48,item/alchemy_flask,illustrated,
+neovitae,1.1.48,item/alchemy_flask_lingering,illustrated,
+neovitae,1.1.48,item/alchemy_flask_throwable,illustrated,
+neovitae,1.1.48,item/amethyst_throwing_dagger,illustrated,
+neovitae,1.1.48,item/amethyst_throwing_dagger_partial,illustrated,
+neovitae,1.1.48,item/ampouleempty,illustrated,
+neovitae,1.1.48,item/ampoulefull,illustrated,
+neovitae,1.1.48,item/animated_spiritus,illustrated,
+neovitae,1.1.48,item/animus_mote,illustrated,
+neovitae,1.1.48,item/arcane_scribe_tool,illustrated,
+neovitae,1.1.48,item/average_lengthening_catalyst,illustrated,
+neovitae,1.1.48,item/average_power_catalyst,illustrated,
+neovitae,1.1.48,item/base_blood_lamp,illustrated,
+neovitae,1.1.48,item/base_dust,illustrated,
+neovitae,1.1.48,item/base_fragment,illustrated,
+neovitae,1.1.48,item/base_gravel,illustrated,
+neovitae,1.1.48,item/base_sigil,illustrated,
+neovitae,1.1.48,item/base_spiritus_soul_invictus,illustrated,
+neovitae,1.1.48,item/base_spiritus_soul_nihilum,illustrated,
+neovitae,1.1.48,item/base_spiritus_soul_raw,illustrated,
+neovitae,1.1.48,item/base_spiritus_soul_ruina,illustrated,
+neovitae,1.1.48,item/base_spiritus_soul_vindicta,illustrated,
+neovitae,1.1.48,item/basic_cutting_fluid,illustrated,
+neovitae,1.1.48,item/blight_marrow,illustrated,
+neovitae,1.1.48,item/blight_whetstone,illustrated,
+neovitae,1.1.48,item/blood_lantern,illustrated,
+neovitae,1.1.48,item/blood_orb_apprentice,illustrated,
+neovitae,1.1.48,item/blood_orb_apprentice_fill_1,illustrated,
+neovitae,1.1.48,item/blood_orb_apprentice_fill_2,illustrated,
+neovitae,1.1.48,item/blood_orb_apprentice_fill_3,illustrated,
+neovitae,1.1.48,item/blood_orb_apprentice_fill_4,illustrated,
+neovitae,1.1.48,item/blood_orb_apprentice_fill_5,illustrated,
+neovitae,1.1.48,item/blood_orb_archmage,illustrated,
+neovitae,1.1.48,item/blood_orb_archmage_fill_1,illustrated,
+neovitae,1.1.48,item/blood_orb_archmage_fill_2,illustrated,
+neovitae,1.1.48,item/blood_orb_archmage_fill_3,illustrated,
+neovitae,1.1.48,item/blood_orb_archmage_fill_4,illustrated,
+neovitae,1.1.48,item/blood_orb_archmage_fill_5,illustrated,
+neovitae,1.1.48,item/blood_orb_magician,illustrated,
+neovitae,1.1.48,item/blood_orb_magician_fill_1,illustrated,
+neovitae,1.1.48,item/blood_orb_magician_fill_2,illustrated,
+neovitae,1.1.48,item/blood_orb_magician_fill_3,illustrated,
+neovitae,1.1.48,item/blood_orb_magician_fill_4,illustrated,
+neovitae,1.1.48,item/blood_orb_magician_fill_5,illustrated,
+neovitae,1.1.48,item/blood_orb_master,illustrated,
+neovitae,1.1.48,item/blood_orb_master_fill_1,illustrated,
+neovitae,1.1.48,item/blood_orb_master_fill_2,illustrated,
+neovitae,1.1.48,item/blood_orb_master_fill_3,illustrated,
+neovitae,1.1.48,item/blood_orb_master_fill_4,illustrated,
+neovitae,1.1.48,item/blood_orb_master_fill_5,illustrated,
+neovitae,1.1.48,item/blood_orb_transcendent,illustrated,
+neovitae,1.1.48,item/blood_orb_transcendent_fill_1,illustrated,
+neovitae,1.1.48,item/blood_orb_transcendent_fill_2,illustrated,
+neovitae,1.1.48,item/blood_orb_transcendent_fill_3,illustrated,
+neovitae,1.1.48,item/blood_orb_transcendent_fill_4,illustrated,
+neovitae,1.1.48,item/blood_orb_transcendent_fill_5,illustrated,
+neovitae,1.1.48,item/blood_orb_weak,illustrated,
+neovitae,1.1.48,item/blood_orb_weak_fill_1,illustrated,
+neovitae,1.1.48,item/blood_orb_weak_fill_2,illustrated,
+neovitae,1.1.48,item/blood_orb_weak_fill_3,illustrated,
+neovitae,1.1.48,item/blood_orb_weak_fill_4,illustrated,
+neovitae,1.1.48,item/blood_orb_weak_fill_5,illustrated,
+neovitae,1.1.48,item/blood_pearl,illustrated,
+neovitae,1.1.48,item/blood_sweat_and_tears,illustrated,
+neovitae,1.1.48,item/boss_key,illustrated,
+neovitae,1.1.48,item/bottled_spite,illustrated,
+neovitae,1.1.48,item/bow_power_anointment,illustrated,
+neovitae,1.1.48,item/bow_power_anointment_2,illustrated,
+neovitae,1.1.48,item/bow_power_anointment_3,illustrated,
+neovitae,1.1.48,item/bow_power_anointment_l,illustrated,
+neovitae,1.1.48,item/bow_power_anointment_strong,illustrated,
+neovitae,1.1.48,item/bow_power_anointment_xl,illustrated,
+neovitae,1.1.48,item/bow_velocity_anointment,illustrated,
+neovitae,1.1.48,item/bow_velocity_anointment_2,illustrated,
+neovitae,1.1.48,item/bow_velocity_anointment_3,illustrated,
+neovitae,1.1.48,item/bow_velocity_anointment_l,illustrated,
+neovitae,1.1.48,item/bow_velocity_anointment_xl,illustrated,
+neovitae,1.1.48,item/cinder_heart_fragment,illustrated,
+neovitae,1.1.48,item/combinational_catalyst,illustrated,
+neovitae,1.1.48,item/component_frame_parts,illustrated,
+neovitae,1.1.48,item/copper_dust,illustrated,
+neovitae,1.1.48,item/copper_fragment,illustrated,
+neovitae,1.1.48,item/copper_gravel,illustrated,
+neovitae,1.1.48,item/corrupted_dust,illustrated,
+neovitae,1.1.48,item/corrupted_tiny_dust,illustrated,
+neovitae,1.1.48,item/curios_empty_sentient_armour_socket,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,item/cycling_catalyst,illustrated,
+neovitae,1.1.48,item/daemonium_animaris_spawn_egg,illustrated,
+neovitae,1.1.48,item/daemonium_corrodis_spawn_egg,illustrated,
+neovitae,1.1.48,item/daemonium_cruoris_spawn_egg,illustrated,
+neovitae,1.1.48,item/daemonium_doloris_spawn_egg,illustrated,
+neovitae,1.1.48,item/daemonium_fervidis_spawn_egg,illustrated,
+neovitae,1.1.48,item/daemonium_glaciaris_spawn_egg,illustrated,
+neovitae,1.1.48,item/daemonium_ignis_spawn_egg,illustrated,
+neovitae,1.1.48,item/daemonium_pestis_spawn_egg,illustrated,
+neovitae,1.1.48,item/daemonium_rancoris_spawn_egg,illustrated,
+neovitae,1.1.48,item/daemonium_voraxis_spawn_egg,illustrated,
+neovitae,1.1.48,item/dagger_potion,illustrated,
+neovitae,1.1.48,item/demon_lantern,illustrated,
+neovitae,1.1.48,item/demonicteleposerfocus,illustrated,
+neovitae,1.1.48,item/demonite_fragment,illustrated,
+neovitae,1.1.48,item/demonite_gravel,illustrated,
+neovitae,1.1.48,item/demonite_trim_ingot,illustrated,
+neovitae,1.1.48,item/deus_cutting_fluid,illustrated,
+neovitae,1.1.48,item/deus_hydration_cell,illustrated,
+neovitae,1.1.48,item/deus_resonator,illustrated,
+neovitae,1.1.48,item/deus_reverter,illustrated,
+neovitae,1.1.48,item/deus_scribe_tool,illustrated,
+neovitae,1.1.48,item/deus_shard,review,Check aspect and frame timing
+neovitae,1.1.48,item/dungeon_tester,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,item/earth_scribe_tool,illustrated,
+neovitae,1.1.48,item/ectoplasmic_residue,illustrated,
+neovitae,1.1.48,item/enhancedteleposerfocus,illustrated,
+neovitae,1.1.48,item/experience_tome,illustrated,
+neovitae,1.1.48,item/fire_scribe_tool,illustrated,
+neovitae,1.1.48,item/fortune_anointment,illustrated,
+neovitae,1.1.48,item/fortune_anointment_2,illustrated,
+neovitae,1.1.48,item/fortune_anointment_3,illustrated,
+neovitae,1.1.48,item/fortune_anointment_l,illustrated,
+neovitae,1.1.48,item/fortune_anointment_xl,illustrated,
+neovitae,1.1.48,item/fragment_netherite_scrap,illustrated,
+neovitae,1.1.48,item/frozen_marrow_shard,illustrated,
+neovitae,1.1.48,item/furnacecell_primitive,illustrated,
+neovitae,1.1.48,item/glass_orb,illustrated,
+neovitae,1.1.48,item/gold_dust,illustrated,
+neovitae,1.1.48,item/gold_fragment,illustrated,
+neovitae,1.1.48,item/gold_gravel,illustrated,
+neovitae,1.1.48,item/gore_clotted_fang,illustrated,
+neovitae,1.1.48,item/gravel_netherite_scrap,illustrated,
+neovitae,1.1.48,item/greenlabeledalchemic_vial,illustrated,
+neovitae,1.1.48,item/guide_book,illustrated,
+neovitae,1.1.48,item/hellforged_dust,illustrated,
+neovitae,1.1.48,item/hellforged_parts,illustrated,
+neovitae,1.1.48,item/hellforged_resonator,illustrated,
+neovitae,1.1.48,item/hidden_knowledge_anointment,illustrated,
+neovitae,1.1.48,item/hidden_knowledge_anointment_2,illustrated,
+neovitae,1.1.48,item/hidden_knowledge_anointment_3,illustrated,
+neovitae,1.1.48,item/hidden_knowledge_anointment_l,illustrated,
+neovitae,1.1.48,item/hidden_knowledge_anointment_xl,illustrated,
+neovitae,1.1.48,item/hollow_gut,illustrated,
+neovitae,1.1.48,item/holy_water_anointment,illustrated,
+neovitae,1.1.48,item/holy_water_anointment_2,illustrated,
+neovitae,1.1.48,item/holy_water_anointment_3,illustrated,
+neovitae,1.1.48,item/holy_water_anointment_l,illustrated,
+neovitae,1.1.48,item/holy_water_anointment_xl,illustrated,
+neovitae,1.1.48,item/ingot_hellforged,illustrated,
+neovitae,1.1.48,item/intermediate_cutting_fluid,illustrated,
+neovitae,1.1.48,item/iron_dust,illustrated,
+neovitae,1.1.48,item/iron_fragment,illustrated,
+neovitae,1.1.48,item/iron_gravel,illustrated,
+neovitae,1.1.48,item/item_router_filter_composite,illustrated,
+neovitae,1.1.48,item/item_router_filter_enchant,illustrated,
+neovitae,1.1.48,item/item_router_filter_exact,illustrated,
+neovitae,1.1.48,item/item_router_filter_mod,illustrated,
+neovitae,1.1.48,item/item_router_filter_tag,illustrated,
+neovitae,1.1.48,item/labeledalchemic_vial,illustrated,
+neovitae,1.1.48,item/lava_crystal,illustrated,
+neovitae,1.1.48,item/lex_vitae/axe_invictus,illustrated,
+neovitae,1.1.48,item/lex_vitae/axe_invictus_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/axe_nihilum,illustrated,
+neovitae,1.1.48,item/lex_vitae/axe_nihilum_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/axe_raw,illustrated,
+neovitae,1.1.48,item/lex_vitae/axe_raw_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/axe_ruina,illustrated,
+neovitae,1.1.48,item/lex_vitae/axe_ruina_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/axe_vindicta,illustrated,
+neovitae,1.1.48,item/lex_vitae/axe_vindicta_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/base_dormant,illustrated,
+neovitae,1.1.48,item/lex_vitae/base_dormant_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/base_invictus,illustrated,
+neovitae,1.1.48,item/lex_vitae/base_invictus_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/base_nihilum,illustrated,
+neovitae,1.1.48,item/lex_vitae/base_nihilum_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/base_raw,illustrated,
+neovitae,1.1.48,item/lex_vitae/base_raw_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/base_ruina,illustrated,
+neovitae,1.1.48,item/lex_vitae/base_ruina_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/base_vindicta,illustrated,
+neovitae,1.1.48,item/lex_vitae/base_vindicta_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/hoe_invictus,illustrated,
+neovitae,1.1.48,item/lex_vitae/hoe_invictus_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/hoe_nihilum,illustrated,
+neovitae,1.1.48,item/lex_vitae/hoe_nihilum_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/hoe_raw,illustrated,
+neovitae,1.1.48,item/lex_vitae/hoe_raw_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/hoe_ruina,illustrated,
+neovitae,1.1.48,item/lex_vitae/hoe_ruina_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/hoe_vindicta,illustrated,
+neovitae,1.1.48,item/lex_vitae/hoe_vindicta_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/pickaxe_invictus,illustrated,
+neovitae,1.1.48,item/lex_vitae/pickaxe_invictus_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/pickaxe_nihilum,illustrated,
+neovitae,1.1.48,item/lex_vitae/pickaxe_nihilum_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/pickaxe_raw,illustrated,
+neovitae,1.1.48,item/lex_vitae/pickaxe_raw_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/pickaxe_ruina,illustrated,
+neovitae,1.1.48,item/lex_vitae/pickaxe_ruina_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/pickaxe_vindicta,illustrated,
+neovitae,1.1.48,item/lex_vitae/pickaxe_vindicta_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/shovel_invictus,illustrated,
+neovitae,1.1.48,item/lex_vitae/shovel_invictus_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/shovel_nihilum,illustrated,
+neovitae,1.1.48,item/lex_vitae/shovel_nihilum_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/shovel_raw,illustrated,
+neovitae,1.1.48,item/lex_vitae/shovel_raw_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/shovel_ruina,illustrated,
+neovitae,1.1.48,item/lex_vitae/shovel_ruina_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/shovel_vindicta,illustrated,
+neovitae,1.1.48,item/lex_vitae/shovel_vindicta_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/sword_invictus,illustrated,
+neovitae,1.1.48,item/lex_vitae/sword_invictus_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/sword_nihilum,illustrated,
+neovitae,1.1.48,item/lex_vitae/sword_nihilum_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/sword_raw,illustrated,
+neovitae,1.1.48,item/lex_vitae/sword_raw_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/sword_ruina,illustrated,
+neovitae,1.1.48,item/lex_vitae/sword_ruina_in_hand,illustrated,
+neovitae,1.1.48,item/lex_vitae/sword_vindicta,illustrated,
+neovitae,1.1.48,item/lex_vitae/sword_vindicta_in_hand,illustrated,
+neovitae,1.1.48,item/looting_anointment,illustrated,
+neovitae,1.1.48,item/looting_anointment_2,illustrated,
+neovitae,1.1.48,item/looting_anointment_3,illustrated,
+neovitae,1.1.48,item/looting_anointment_l,illustrated,
+neovitae,1.1.48,item/looting_anointment_xl,illustrated,
+neovitae,1.1.48,item/master_core,illustrated,
+neovitae,1.1.48,item/master_core_speed,illustrated,
+neovitae,1.1.48,item/melee_anointment,illustrated,
+neovitae,1.1.48,item/melee_anointment_2,illustrated,
+neovitae,1.1.48,item/melee_anointment_3,illustrated,
+neovitae,1.1.48,item/melee_anointment_l,illustrated,
+neovitae,1.1.48,item/melee_anointment_xl,illustrated,
+neovitae,1.1.48,item/mine_entrance_key,illustrated,
+neovitae,1.1.48,item/mine_key,illustrated,
+neovitae,1.1.48,item/mundane_lengthening_catalyst,illustrated,
+neovitae,1.1.48,item/mundane_power_catalyst,illustrated,
+neovitae,1.1.48,item/netherite_scrap_dust,illustrated,
+neovitae,1.1.48,item/netherite_scrap_fragment,illustrated,
+neovitae,1.1.48,item/netherite_scrap_gravel,illustrated,
+neovitae,1.1.48,item/node_router,illustrated,
+neovitae,1.1.48,item/permafrost_core,illustrated,
+neovitae,1.1.48,item/plant_oil,illustrated,
+neovitae,1.1.48,item/potionflask_outline,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,item/potionflask_outline_lingering,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,item/potionflask_outline_throwable,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,item/potionflask_overlay,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,item/potionflask_overlay_lingering,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,item/potionflask_overlay_throwable,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,item/potionflask_underlay,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,item/potionflask_underlay_top,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,item/primitive_crystalline_resonator,illustrated,
+neovitae,1.1.48,item/primitive_hydration_cell,illustrated,
+neovitae,1.1.48,item/prismatic_spiritus_gem,illustrated,
+neovitae,1.1.48,item/quick_draw_anointment,illustrated,
+neovitae,1.1.48,item/quick_draw_anointment_2,illustrated,
+neovitae,1.1.48,item/quick_draw_anointment_3,illustrated,
+neovitae,1.1.48,item/quick_draw_anointment_l,illustrated,
+neovitae,1.1.48,item/quick_draw_anointment_xl,illustrated,
+neovitae,1.1.48,item/raw_crystal_shard,illustrated,
+neovitae,1.1.48,item/raw_demonite,illustrated,
+neovitae,1.1.48,item/raw_spiritus_catalyst,illustrated,
+neovitae,1.1.48,item/reagent_air,illustrated,
+neovitae,1.1.48,item/reagent_binding,illustrated,
+neovitae,1.1.48,item/reagent_blood_light,illustrated,
+neovitae,1.1.48,item/reagent_fast_miner,illustrated,
+neovitae,1.1.48,item/reagent_frost,illustrated,
+neovitae,1.1.48,item/reagent_growth,illustrated,
+neovitae,1.1.48,item/reagent_holding,illustrated,
+neovitae,1.1.48,item/reagent_lava,illustrated,
+neovitae,1.1.48,item/reagent_magnetism,illustrated,
+neovitae,1.1.48,item/reagent_phantom_bridge,illustrated,
+neovitae,1.1.48,item/reagent_sight,illustrated,
+neovitae,1.1.48,item/reagent_suppression,illustrated,
+neovitae,1.1.48,item/reagent_teleposition,illustrated,
+neovitae,1.1.48,item/reagent_void,illustrated,
+neovitae,1.1.48,item/reagent_water,illustrated,
+neovitae,1.1.48,item/reagentaffinity,illustrated,
+neovitae,1.1.48,item/reagentbounce,illustrated,
+neovitae,1.1.48,item/reagentbridge,illustrated,
+neovitae,1.1.48,item/reagentclaw,illustrated,
+neovitae,1.1.48,item/reagentcompression,illustrated,
+neovitae,1.1.48,item/reagentfrost,illustrated,
+neovitae,1.1.48,item/reagenthaste,illustrated,
+neovitae,1.1.48,item/reagentseverance,illustrated,
+neovitae,1.1.48,item/reagenttransposition,illustrated,
+neovitae,1.1.48,item/reagentwind,illustrated,
+neovitae,1.1.48,item/reinforcedteleposerfocus,illustrated,
+neovitae,1.1.48,item/resonator,illustrated,
+neovitae,1.1.48,item/revenant_plate,illustrated,
+neovitae,1.1.48,item/revenant_plating,illustrated,
+neovitae,1.1.48,item/ritual_designer,illustrated,
+neovitae,1.1.48,item/ritual_diviner,illustrated,
+neovitae,1.1.48,item/ritual_diviner_deus,illustrated,
+neovitae,1.1.48,item/ritual_diviner_tenebrae,illustrated,
+neovitae,1.1.48,item/ritual_ledger,illustrated,
+neovitae,1.1.48,item/ritual_reader,illustrated,
+neovitae,1.1.48,item/saltpeter,illustrated,
+neovitae,1.1.48,item/sanguine_reverter,illustrated,
+neovitae,1.1.48,item/scriptura_vitae_guide_book,illustrated,
+neovitae,1.1.48,item/sentient_axe,illustrated,
+neovitae,1.1.48,item/sentient_axe_invictus,illustrated,
+neovitae,1.1.48,item/sentient_axe_nihilum,illustrated,
+neovitae,1.1.48,item/sentient_axe_ruina,illustrated,
+neovitae,1.1.48,item/sentient_axe_vindicta,illustrated,
+neovitae,1.1.48,item/sentient_boots,illustrated,
+neovitae,1.1.48,item/sentient_helmet,illustrated,
+neovitae,1.1.48,item/sentient_leggings,illustrated,
+neovitae,1.1.48,item/sentient_pickaxe,illustrated,
+neovitae,1.1.48,item/sentient_pickaxe_invictus,illustrated,
+neovitae,1.1.48,item/sentient_pickaxe_nihilum,illustrated,
+neovitae,1.1.48,item/sentient_pickaxe_ruina,illustrated,
+neovitae,1.1.48,item/sentient_pickaxe_vindicta,illustrated,
+neovitae,1.1.48,item/sentient_plate,illustrated,
+neovitae,1.1.48,item/sentient_scythe,illustrated,
+neovitae,1.1.48,item/sentient_scythe_invictus,illustrated,
+neovitae,1.1.48,item/sentient_scythe_nihilum,illustrated,
+neovitae,1.1.48,item/sentient_scythe_ruina,illustrated,
+neovitae,1.1.48,item/sentient_scythe_vindicta,illustrated,
+neovitae,1.1.48,item/sentient_shovel,illustrated,
+neovitae,1.1.48,item/sentient_shovel_invictus,illustrated,
+neovitae,1.1.48,item/sentient_shovel_nihilum,illustrated,
+neovitae,1.1.48,item/sentient_shovel_ruina,illustrated,
+neovitae,1.1.48,item/sentient_shovel_vindicta,illustrated,
+neovitae,1.1.48,item/sentient_sword,illustrated,
+neovitae,1.1.48,item/sentient_sword_activated,illustrated,
+neovitae,1.1.48,item/sentient_sword_deactivated,illustrated,
+neovitae,1.1.48,item/sentient_sword_invictus,illustrated,
+neovitae,1.1.48,item/sentient_sword_nihilum,illustrated,
+neovitae,1.1.48,item/sentient_sword_ruina,illustrated,
+neovitae,1.1.48,item/sentient_sword_vindicta,illustrated,
+neovitae,1.1.48,item/sigil_air,illustrated,
+neovitae,1.1.48,item/sigil_blood_light,illustrated,
+neovitae,1.1.48,item/sigil_bound_treasures,illustrated,
+neovitae,1.1.48,item/sigil_damned,illustrated,
+neovitae,1.1.48,item/sigil_divination,illustrated,
+neovitae,1.1.48,item/sigil_fast_miner,illustrated,
+neovitae,1.1.48,item/sigil_frost,illustrated,
+neovitae,1.1.48,item/sigil_green_grove,illustrated,
+neovitae,1.1.48,item/sigil_holding,illustrated,
+neovitae,1.1.48,item/sigil_lava,illustrated,
+neovitae,1.1.48,item/sigil_magnetism,illustrated,
+neovitae,1.1.48,item/sigil_necromancy,illustrated,
+neovitae,1.1.48,item/sigil_phantom_bridge,illustrated,
+neovitae,1.1.48,item/sigil_seer,illustrated,
+neovitae,1.1.48,item/sigil_suppression,illustrated,
+neovitae,1.1.48,item/sigil_teleposition,illustrated,
+neovitae,1.1.48,item/sigil_void,illustrated,
+neovitae,1.1.48,item/sigil_water,illustrated,
+neovitae,1.1.48,item/silk_touch_anointment,illustrated,
+neovitae,1.1.48,item/silk_touch_anointment_l,illustrated,
+neovitae,1.1.48,item/silk_touch_anointment_xl,illustrated,
+neovitae,1.1.48,item/simple_catalyst,illustrated,
+neovitae,1.1.48,item/simple_key,illustrated,
+neovitae,1.1.48,item/slime_vitae_spawn_egg,illustrated,
+neovitae,1.1.48,item/smelting_anointment,illustrated,
+neovitae,1.1.48,item/smelting_anointment_l,illustrated,
+neovitae,1.1.48,item/smelting_anointment_xl,illustrated,
+neovitae,1.1.48,item/spirit_accumulator,illustrated,
+neovitae,1.1.48,item/spiritus_gauge,illustrated,
+neovitae,1.1.48,item/spiritus_gem_common_invictus,illustrated,
+neovitae,1.1.48,item/spiritus_gem_common_nihilum,illustrated,
+neovitae,1.1.48,item/spiritus_gem_common_raw,illustrated,
+neovitae,1.1.48,item/spiritus_gem_common_ruina,illustrated,
+neovitae,1.1.48,item/spiritus_gem_common_vindicta,illustrated,
+neovitae,1.1.48,item/spiritus_gem_grand_invictus,illustrated,
+neovitae,1.1.48,item/spiritus_gem_grand_nihilum,illustrated,
+neovitae,1.1.48,item/spiritus_gem_grand_raw,illustrated,
+neovitae,1.1.48,item/spiritus_gem_grand_ruina,illustrated,
+neovitae,1.1.48,item/spiritus_gem_grand_vindicta,illustrated,
+neovitae,1.1.48,item/spiritus_gem_greater_invictus,illustrated,
+neovitae,1.1.48,item/spiritus_gem_greater_nihilum,illustrated,
+neovitae,1.1.48,item/spiritus_gem_greater_raw,illustrated,
+neovitae,1.1.48,item/spiritus_gem_greater_ruina,illustrated,
+neovitae,1.1.48,item/spiritus_gem_greater_vindicta,illustrated,
+neovitae,1.1.48,item/spiritus_gem_lesser_invictus,illustrated,
+neovitae,1.1.48,item/spiritus_gem_lesser_nihilum,illustrated,
+neovitae,1.1.48,item/spiritus_gem_lesser_raw,illustrated,
+neovitae,1.1.48,item/spiritus_gem_lesser_ruina,illustrated,
+neovitae,1.1.48,item/spiritus_gem_lesser_vindicta,illustrated,
+neovitae,1.1.48,item/spiritus_gem_petty_invictus,illustrated,
+neovitae,1.1.48,item/spiritus_gem_petty_nihilum,illustrated,
+neovitae,1.1.48,item/spiritus_gem_petty_raw,illustrated,
+neovitae,1.1.48,item/spiritus_gem_petty_ruina,illustrated,
+neovitae,1.1.48,item/spiritus_gem_petty_vindicta,illustrated,
+neovitae,1.1.48,item/spiritus_invictus_catalyst,illustrated,
+neovitae,1.1.48,item/spiritus_invictus_shard,illustrated,
+neovitae,1.1.48,item/spiritus_nihilum_catalyst,illustrated,
+neovitae,1.1.48,item/spiritus_nihilum_shard,illustrated,
+neovitae,1.1.48,item/spiritus_ruina_catalyst,illustrated,
+neovitae,1.1.48,item/spiritus_ruina_shard,illustrated,
+neovitae,1.1.48,item/spiritus_vindicta_catalyst,illustrated,
+neovitae,1.1.48,item/spiritus_vindicta_shard,illustrated,
+neovitae,1.1.48,item/standard_filling_agent,illustrated,
+neovitae,1.1.48,item/standard_key,illustrated,
+neovitae,1.1.48,item/strengthened_catalyst,illustrated,
+neovitae,1.1.48,item/strong_tau,illustrated,
+neovitae,1.1.48,item/sulfur,illustrated,
+neovitae,1.1.48,item/tabula_aetherea,illustrated,
+neovitae,1.1.48,item/tabula_ampoule,illustrated,
+neovitae,1.1.48,item/tabula_animata,illustrated,
+neovitae,1.1.48,item/tabula_rasa,illustrated,
+neovitae,1.1.48,item/tabula_robur,illustrated,
+neovitae,1.1.48,item/tabula_spiritus,illustrated,
+neovitae,1.1.48,item/tabula_vial,illustrated,
+neovitae,1.1.48,item/tainted_flesh,illustrated,
+neovitae,1.1.48,item/tau_oil,illustrated,
+neovitae,1.1.48,item/teleposerfocus,illustrated,
+neovitae,1.1.48,item/tenebrae_scribe_tool,illustrated,
+neovitae,1.1.48,item/throwing_dagger,illustrated,
+neovitae,1.1.48,item/throwing_dagger_syringe,illustrated,
+neovitae,1.1.48,item/training_bracelet,illustrated,
+neovitae,1.1.48,item/upgrade_tome,illustrated,
+neovitae,1.1.48,item/venomgland_sac,illustrated,
+neovitae,1.1.48,item/vitae_morsel,illustrated,
+neovitae,1.1.48,item/voiding_anointment,illustrated,
+neovitae,1.1.48,item/voiding_anointment_l,illustrated,
+neovitae,1.1.48,item/voiding_anointment_xl,illustrated,
+neovitae,1.1.48,item/water_scribe_tool,illustrated,
+neovitae,1.1.48,item/weak_blood_shard,illustrated,
+neovitae,1.1.48,item/weak_filling_agent,illustrated,
+neovitae,1.1.48,item/weak_tau,illustrated,
+neovitae,1.1.48,item/weapon_repair_anointment,illustrated,
+neovitae,1.1.48,item/weapon_repair_anointment_2,illustrated,
+neovitae,1.1.48,item/weapon_repair_anointment_3,illustrated,
+neovitae,1.1.48,item/weapon_repair_anointment_l,illustrated,
+neovitae,1.1.48,item/weapon_repair_anointment_xl,illustrated,
+neovitae,1.1.48,item/will_power_anointment,illustrated,
+neovitae,1.1.48,misc/animated_spiritus_overlay,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,misc/essentia_vitae_overlay,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,misc/liquified_experience_overlay,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,misc/stream,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,mob_effect/blessed_sacrifice,illustrated,
+neovitae,1.1.48,mob_effect/bloom_cloak,illustrated,
+neovitae,1.1.48,mob_effect/bounce,illustrated,
+neovitae,1.1.48,mob_effect/fire_cloak,illustrated,
+neovitae,1.1.48,mob_effect/firefuse,illustrated,
+neovitae,1.1.48,mob_effect/flight,illustrated,
+neovitae,1.1.48,mob_effect/gravity,illustrated,
+neovitae,1.1.48,mob_effect/grounded,illustrated,
+neovitae,1.1.48,mob_effect/hard_cloak,illustrated,
+neovitae,1.1.48,mob_effect/heavy_heart,illustrated,
+neovitae,1.1.48,mob_effect/obsidian_cloak,illustrated,
+neovitae,1.1.48,mob_effect/passivity,illustrated,
+neovitae,1.1.48,mob_effect/plantleech,illustrated,
+neovitae,1.1.48,mob_effect/sacrificiallamb,illustrated,
+neovitae,1.1.48,mob_effect/soft_fall,illustrated,
+neovitae,1.1.48,mob_effect/soulfray,illustrated,
+neovitae,1.1.48,mob_effect/soulsnare,illustrated,
+neovitae,1.1.48,mob_effect/spectral_sight,illustrated,
+neovitae,1.1.48,mob_effect/suspended,illustrated,
+neovitae,1.1.48,models/alchemyarrays/airsigil,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/basearray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/bindingarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/bloodlightsigil,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/bouncearray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/collectionarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/defaultarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/deflectionarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/divinationsigil,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/elevatorarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/enderseverarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/fastminersigil,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/fountainarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/freezearray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/furnacearray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/growtharray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/growthsigil,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/holdingsigil,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/imprisonmentarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/lavasigil,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/lightarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/liquifiedexperiencearray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/magnetismsigil,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/minerarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/moonarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/movementarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/phantombridgesigil,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/rainarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/repulsionarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/sightsigil,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/signalarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/spikearray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/spiritsiphonarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/sunarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/suppressionsigil,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/teleportation,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/telepositionsigil,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/triggerarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/undertowarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/updraftarray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/voidsigil,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/vortexsigil,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/watersigil,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemyarrays/wiparray,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/alchemytable,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/armor/sentient_layer_1,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/armor/sentient_layer_2,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/copper_trim,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/defaultcrystal,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/incensealtar,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/modelinputroutingnode,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/modelmasterroutingnode,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/modeloutputroutingnode,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/modelroutingnode,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/pillar_base,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,models/pillar_mid,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,particle/blood_bubble,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,particle/blood_drip,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,particle/blood_flame_0,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,particle/blood_flame_1,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,particle/blood_flame_2,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,particle/blood_flame_3,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,particle/blood_flame_4,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,particle/blood_flame_5,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,particle/blood_flame_6,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,particle/blood_flame_7,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,particle/blood_glow,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,particle/ritual,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,particle/rune_glow,review,Needs dedicated drawing or model verification
+neovitae,1.1.48,trims/color_palettes/neovitae_demonite,review,Needs dedicated drawing or model verification
