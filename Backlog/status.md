@@ -190,3 +190,14 @@ Of 1623 new paths, 1608 matched the captured frame count and aspect ratio. The r
 effects from Supplementaries and Cataclysm absent from the capture. In-game checks should also cover
 MerryMaking garland and wreath alignment, Supplementaries displays and turntables, Cataclysm trap states,
 SecurityCraft glass and scanners, and Draconic Evolution bow layers. No in-game checks have been run here.
+
+## Wave 8
+
+Each row links to the path decisions for one batch. Run Workshop/Run.cmd with the batch ID.
+Atlas counts compare frame count and aspect ratio against Full ObservedAtlas v1.7.
+Unobserved artwork needs client verification. Timing and UV alignment are unverified in game.
+The per-mod archives were checked against the combined build at both sizes.
+
+| Batch | Packs | Illustrated | Native | Review | Atlas matches | Unobserved |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [wave8a](wave8a.csv) | 6 | 236 | 0 | 42 | 165 | 71 |

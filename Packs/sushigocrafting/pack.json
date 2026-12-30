@@ -1,0 +1,16 @@
+{
+  "namespace": "sushigocrafting",
+  "version": "0.6.7",
+  "native": {},
+  "review": {
+    "block/seaweed": "Check aspect and frame timing",
+    "block/seaweed_plant": "Check aspect and frame timing",
+    "entity/shrimp": "Check mapped mesh UVs",
+    "entity/tuna": "Check mapped mesh UVs",
+    "gui/background": "Check interface layout and sprite bounds",
+    "gui/book/nori": "Check interface layout and sprite bounds",
+    "gui/jei": "Check interface layout and sprite bounds",
+    "gui/roller": "Check interface layout and sprite bounds",
+    "block/roller_texture": "Needs dedicated drawing or model verification"
+  }
+}

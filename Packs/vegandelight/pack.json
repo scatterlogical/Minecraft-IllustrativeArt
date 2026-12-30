@@ -1,0 +1,11 @@
+{
+  "namespace": "vegandelight",
+  "version": "1.4.4",
+  "native": {},
+  "review": {
+    "block/applesauce_flowing": "Needs dedicated drawing or model verification",
+    "block/applesauce_still": "Needs dedicated drawing or model verification",
+    "block/soymilk_flowing": "Needs dedicated drawing or model verification",
+    "block/soymilk_still": "Needs dedicated drawing or model verification"
+  }
+}

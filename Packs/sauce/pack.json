@@ -1,0 +1,12 @@
+{
+  "namespace": "sauce",
+  "version": "0.0.61.100",
+  "native": {},
+  "review": {
+    "block/source_flow": "Check aspect and frame timing",
+    "block/source_still": "Needs dedicated drawing or model verification",
+    "entity/banner/anima": "Check mapped mesh UVs",
+    "item/anima_essence": "Check aspect and frame timing",
+    "sounds/example_sound": "Needs dedicated drawing or model verification"
+  }
+}
