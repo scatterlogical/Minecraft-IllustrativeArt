@@ -25,7 +25,10 @@ module.exports=kit=>{
  const animated=require('../../Workshop/animated_items.cjs')(f)
  const landmarks=require('./landmarks.json')
  const marker=require('../../Workshop/landmarks.cjs')(f)
+ const gauges=require('./gauges.json')
+ const gauge=require('../../Workshop/gauges.cjs')
  return key=>{
+  if(Object.hasOwn(gauges,key))return gauge(key,gauges[key])
   if(Object.hasOwn(landmarks,key))return marker(key)
   if(Object.hasOwn(cycles,key))return animated(key,cycles[key])
   const n=key.split('/').pop(),has=x=>n.includes(x),folder=x=>key.includes('/'+x+'/')

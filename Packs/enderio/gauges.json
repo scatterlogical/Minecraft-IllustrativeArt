@@ -1,0 +1,226 @@
+{
+  "gui/sprites/conduit_icon/ender_energy": [
+    24,
+    24
+  ],
+  "gui/sprites/conduit_icon/ender_fluid": [
+    24,
+    24
+  ],
+  "gui/sprites/conduit_icon/ender_item": [
+    24,
+    24
+  ],
+  "gui/sprites/conduit_icon/energy": [
+    24,
+    24
+  ],
+  "gui/sprites/conduit_icon/enhanced_energy": [
+    24,
+    24
+  ],
+  "gui/sprites/conduit_icon/enhanced_item": [
+    24,
+    24
+  ],
+  "gui/sprites/conduit_icon/fluid": [
+    24,
+    24
+  ],
+  "gui/sprites/conduit_icon/item": [
+    24,
+    24
+  ],
+  "gui/sprites/conduit_icon/pressurized_fluid": [
+    24,
+    24
+  ],
+  "gui/sprites/conduit_icon/redstone": [
+    24,
+    24
+  ],
+  "gui/sprites/icon/alloy_smelter_mode/all": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/alloy_smelter_mode/alloys": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/alloy_smelter_mode/furnace": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/damage_filter_mode/ignore": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/damage_filter_mode/is_damageable": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/damage_filter_mode/more_than_25": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/damage_filter_mode/more_than_50": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/damage_filter_mode/more_than_75": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/damage_filter_mode/not_damageable": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/damage_filter_mode/not_damaged": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/damage_filter_mode/only_damaged": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/damage_filter_mode/up_to_25": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/damage_filter_mode/up_to_50": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/damage_filter_mode/up_to_75": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/dye_color/black": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/dye_color/blue": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/dye_color/brown": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/dye_color/cyan": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/dye_color/gray": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/dye_color/green": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/dye_color/light_blue": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/dye_color/light_gray": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/dye_color/lime": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/dye_color/magenta": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/dye_color/orange": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/dye_color/pink": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/dye_color/purple": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/dye_color/red": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/dye_color/white": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/dye_color/yellow": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/glass_collision/animals_block": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/glass_collision/animals_pass": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/glass_collision/players_block": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/glass_collision/players_pass": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/glass_lighting/blocking": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/glass_lighting/emitting": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/machine_state_type/active": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/machine_state_type/disabled": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/machine_state_type/error": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/machine_state_type/idle": [
+    32,
+    32
+  ],
+  "gui/sprites/icon/machine_state_type_new/active": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/machine_state_type_new/disabled": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/machine_state_type_new/error": [
+    16,
+    16
+  ],
+  "gui/sprites/icon/machine_state_type_new/idle": [
+    16,
+    16
+  ],
+  "gui/sprites/widget/energy_bar_error": [
+    18,
+    52
+  ],
+  "gui/sprites/widget/energy_bar_fill": [
+    18,
+    52
+  ]
+}

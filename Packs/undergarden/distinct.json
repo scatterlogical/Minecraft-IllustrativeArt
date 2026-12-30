@@ -106,5 +106,26 @@
     "particle/snowflake_1",
     "particle/snowflake_2",
     "particle/snowflake_3"
+  ],
+  [
+    "gui/sprites/brittleness_armor/empty",
+    "gui/sprites/brittleness_armor/full",
+    "gui/sprites/brittleness_armor/half",
+    "gui/sprites/container/infuser/progress_bar_left",
+    "gui/sprites/container/infuser/progress_bar_right",
+    "gui/sprites/container/infuser/progress_bar_vertical",
+    "gui/sprites/container/infuser/slot_blocked",
+    "gui/sprites/utheric_infection/empty",
+    "gui/sprites/utheric_infection/full",
+    "gui/sprites/utheric_infection/full_lethal",
+    "gui/sprites/utheric_infection/half",
+    "gui/sprites/virulence_hearts/half",
+    "gui/sprites/virulence_hearts/half_blinking",
+    "gui/sprites/virulence_hearts/hardcore",
+    "gui/sprites/virulence_hearts/hardcore_blinking",
+    "gui/sprites/virulence_hearts/hardcore_half",
+    "gui/sprites/virulence_hearts/hardcore_half_blinking",
+    "gui/sprites/virulence_hearts/normal",
+    "gui/sprites/virulence_hearts/normal_blinking"
   ]
 ]

@@ -1,0 +1,90 @@
+{
+  "gui/sprites/cannon/depleted": [
+    12,
+    36
+  ],
+  "gui/sprites/cannon/depleted_highlighted": [
+    12,
+    36
+  ],
+  "gui/sprites/cannon/empty": [
+    12,
+    36
+  ],
+  "gui/sprites/cannon/empty_highlighted": [
+    12,
+    36
+  ],
+  "gui/sprites/cannon/maneuver": [
+    10,
+    10
+  ],
+  "gui/sprites/cannon/maneuver_disabled": [
+    10,
+    10
+  ],
+  "gui/sprites/cannon/maneuver_highlighted": [
+    10,
+    10
+  ],
+  "gui/sprites/cannon/power": [
+    12,
+    36
+  ],
+  "gui/sprites/cannon/power_highlighted": [
+    12,
+    36
+  ],
+  "gui/sprites/hud/cannon_charge_background": [
+    182,
+    5
+  ],
+  "gui/sprites/hud/cannon_charge_progress": [
+    182,
+    5
+  ],
+  "gui/sprites/hud/cannon_crosshair_aim": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/cannon_crosshair_hit": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/cannon_crosshair_miss": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/cannon_hotbar": [
+    182,
+    22
+  ],
+  "gui/sprites/hud/cannon_trajectory_0": [
+    14,
+    14
+  ],
+  "gui/sprites/hud/cannon_trajectory_1": [
+    14,
+    14
+  ],
+  "gui/sprites/hud/cannon_trajectory_2": [
+    14,
+    14
+  ],
+  "gui/sprites/hud/cannon_trajectory_hidden": [
+    14,
+    14
+  ],
+  "gui/sprites/hud/cannon_trajectory_shown": [
+    14,
+    14
+  ],
+  "gui/sprites/hud/selectable_item_bar": [
+    182,
+    22
+  ],
+  "gui/sprites/hud/selectable_item_overlay": [
+    24,
+    24
+  ]
+}

@@ -96,7 +96,10 @@ module.exports=kit=>{
   if(has('growth'))return f.jewel(c)
   return sprig(has('kelp')?t:l,has('bulb')||has('butter')?b:has('bristle')?m:has('miser')?v:null)
  }
+ const gauges=require('./gauges.json')
+ const gauge=require('../../Workshop/gauges.cjs')
  return key=>{
+  if(Object.hasOwn(gauges,key))return gauge(key,gauges[key])
   const body=render(key)
   if(!key.startsWith('item/'))return body
   if(/battleaxe|slingshot/.test(key))return place(13,13,102,body)

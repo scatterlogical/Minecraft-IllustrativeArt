@@ -16,7 +16,10 @@ module.exports=kit=>{
  const gates={and:'pull',counting:'field',nand:'no',nor:'repel',not:'back',or:'twin',sensor:'eye',timer:'time',
   toggle:'down',xnor:'link',xor:'cross',base:'gem'}
  const conduit={chemical:l,energy:j,heat:a,fluid:u,me:v,rs:e,redstone:j}
+ const gauges=require('./gauges.json')
+ const gauge=require('../../Workshop/gauges.cjs')
  return key=>{
+  if(Object.hasOwn(gauges,key))return gauge(key,gauges[key])
   const name=key.split('/').pop(),has=x=>name.includes(x),c=color(name),n=Number(name.at(-1))||0
   if(has('soul_chain'))return repeat(3,i=>ring(t,64,26+i*38,.59))+plate(s,59,26,10,76)
   if(key.startsWith('block/')){

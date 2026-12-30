@@ -275,35 +275,35 @@ forbidden_arcanus,2.6.2,gui/research/icon/feather,review,Needs dedicated drawing
 forbidden_arcanus,2.6.2,gui/research/icon/magic_wand,review,Needs dedicated drawing or model verification
 forbidden_arcanus,2.6.2,gui/research/icon/research,review,Needs dedicated drawing or model verification
 forbidden_arcanus,2.6.2,gui/research/icon/spell_seal,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/hud/crosshair_wand_indicator_background,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/hud/crosshair_wand_indicator_full,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/hud/crosshair_wand_indicator_progress,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/icon/aureal,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/icon/blood,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/icon/experience,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/icon/souls,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/hud/crosshair_wand_indicator_background,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/hud/crosshair_wand_indicator_full,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/hud/crosshair_wand_indicator_progress,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/icon/aureal,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/icon/blood,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/icon/experience,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/icon/souls,illustrated,
 forbidden_arcanus,2.6.2,gui/sprites/research/cancel,illustrated,
 forbidden_arcanus,2.6.2,gui/sprites/research/cancel_highlighted,illustrated,
 forbidden_arcanus,2.6.2,gui/sprites/research/confirm,illustrated,
 forbidden_arcanus,2.6.2,gui/sprites/research/confirm_highlighted,illustrated,
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/advanced,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/advanced_locked,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/advanced_locked_highlighted,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/default,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/default_locked,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/default_locked_highlighted,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/master,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/master_locked,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/master_locked_highlighted,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_0,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_1,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_2,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_3,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_4,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_5,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_6,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_7,review,Needs dedicated drawing or model verification
-forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_8,review,Needs dedicated drawing or model verification
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/advanced,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/advanced_locked,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/advanced_locked_highlighted,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/default,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/default_locked,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/default_locked_highlighted,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/master,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/master_locked,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/master_locked_highlighted,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_0,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_1,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_2,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_3,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_4,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_5,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_6,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_7,illustrated,
+forbidden_arcanus,2.6.2,gui/sprites/research/frame/unlock/unlock_8,illustrated,
 forbidden_arcanus,2.6.2,gui/sprites/research/info_box,review,Needs dedicated drawing or model verification
 forbidden_arcanus,2.6.2,gui/sprites/research/purple_tab,review,Needs dedicated drawing or model verification
 forbidden_arcanus,2.6.2,gui/sprites/research/purple_tab_selected,review,Needs dedicated drawing or model verification

@@ -518,25 +518,25 @@ undergarden,0.9.6,gui/hanging_signs/ancient_root,review,Needs dedicated drawing 
 undergarden,0.9.6,gui/hanging_signs/grongle,review,Needs dedicated drawing or model verification
 undergarden,0.9.6,gui/hanging_signs/smogstem,review,Needs dedicated drawing or model verification
 undergarden,0.9.6,gui/hanging_signs/wigglewood,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/brittleness_armor/empty,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/brittleness_armor/full,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/brittleness_armor/half,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/container/infuser/progress_bar_left,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/container/infuser/progress_bar_right,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/container/infuser/progress_bar_vertical,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/container/infuser/slot_blocked,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/utheric_infection/empty,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/utheric_infection/full,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/utheric_infection/full_lethal,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/utheric_infection/half,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/virulence_hearts/half,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/virulence_hearts/half_blinking,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/virulence_hearts/hardcore,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/virulence_hearts/hardcore_blinking,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/virulence_hearts/hardcore_half,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/virulence_hearts/hardcore_half_blinking,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/virulence_hearts/normal,review,Needs dedicated drawing or model verification
-undergarden,0.9.6,gui/sprites/virulence_hearts/normal_blinking,review,Needs dedicated drawing or model verification
+undergarden,0.9.6,gui/sprites/brittleness_armor/empty,illustrated,
+undergarden,0.9.6,gui/sprites/brittleness_armor/full,illustrated,
+undergarden,0.9.6,gui/sprites/brittleness_armor/half,illustrated,
+undergarden,0.9.6,gui/sprites/container/infuser/progress_bar_left,illustrated,
+undergarden,0.9.6,gui/sprites/container/infuser/progress_bar_right,illustrated,
+undergarden,0.9.6,gui/sprites/container/infuser/progress_bar_vertical,illustrated,
+undergarden,0.9.6,gui/sprites/container/infuser/slot_blocked,illustrated,
+undergarden,0.9.6,gui/sprites/utheric_infection/empty,illustrated,
+undergarden,0.9.6,gui/sprites/utheric_infection/full,illustrated,
+undergarden,0.9.6,gui/sprites/utheric_infection/full_lethal,illustrated,
+undergarden,0.9.6,gui/sprites/utheric_infection/half,illustrated,
+undergarden,0.9.6,gui/sprites/virulence_hearts/half,illustrated,
+undergarden,0.9.6,gui/sprites/virulence_hearts/half_blinking,illustrated,
+undergarden,0.9.6,gui/sprites/virulence_hearts/hardcore,illustrated,
+undergarden,0.9.6,gui/sprites/virulence_hearts/hardcore_blinking,illustrated,
+undergarden,0.9.6,gui/sprites/virulence_hearts/hardcore_half,illustrated,
+undergarden,0.9.6,gui/sprites/virulence_hearts/hardcore_half_blinking,illustrated,
+undergarden,0.9.6,gui/sprites/virulence_hearts/normal,illustrated,
+undergarden,0.9.6,gui/sprites/virulence_hearts/normal_blinking,illustrated,
 undergarden,0.9.6,item/ancient_chestplate,illustrated,
 undergarden,0.9.6,item/ancient_helmet,illustrated,
 undergarden,0.9.6,item/ancient_leggings,illustrated,

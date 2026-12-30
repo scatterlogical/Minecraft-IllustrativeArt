@@ -8,7 +8,10 @@ module.exports=kit=>{
   tyr:'c48742',wooden:'a47a51',golden:'e2b348',stone:'938b84',silver:'c1c9d1',aquatic:'4dadbb'}
  const cycles=require('./cycles.json')
  const animated=require('../../Workshop/animated_items.cjs')(f)
+ const gauges=require('./gauges.json')
+ const gauge=require('../../Workshop/gauges.cjs')
  return key=>{
+  if(Object.hasOwn(gauges,key))return gauge(key,gauges[key])
   if(Object.hasOwn(cycles,key))return animated(key,cycles[key])
   const name=key.split('/').pop(),has=x=>key.includes(x),n=Number(name.at(-1))||0
   const c=f.match(materials,key)?f.color(materials,key):d

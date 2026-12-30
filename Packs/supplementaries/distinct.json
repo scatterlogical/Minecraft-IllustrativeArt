@@ -450,5 +450,29 @@
     "map/decorations/trial_spawner",
     "map/decorations/twilight_portal",
     "map/decorations/waystone"
+  ],
+  [
+    "gui/sprites/cannon/depleted",
+    "gui/sprites/cannon/depleted_highlighted",
+    "gui/sprites/cannon/empty",
+    "gui/sprites/cannon/empty_highlighted",
+    "gui/sprites/cannon/maneuver",
+    "gui/sprites/cannon/maneuver_disabled",
+    "gui/sprites/cannon/maneuver_highlighted",
+    "gui/sprites/cannon/power",
+    "gui/sprites/cannon/power_highlighted",
+    "gui/sprites/hud/cannon_charge_background",
+    "gui/sprites/hud/cannon_charge_progress",
+    "gui/sprites/hud/cannon_crosshair_aim",
+    "gui/sprites/hud/cannon_crosshair_hit",
+    "gui/sprites/hud/cannon_crosshair_miss",
+    "gui/sprites/hud/cannon_hotbar",
+    "gui/sprites/hud/cannon_trajectory_0",
+    "gui/sprites/hud/cannon_trajectory_1",
+    "gui/sprites/hud/cannon_trajectory_2",
+    "gui/sprites/hud/cannon_trajectory_hidden",
+    "gui/sprites/hud/cannon_trajectory_shown",
+    "gui/sprites/hud/selectable_item_bar",
+    "gui/sprites/hud/selectable_item_overlay"
   ]
 ]

@@ -145,5 +145,32 @@
     "item/tool/draco_arcanus_scepter",
     "item/whirlwind_prism",
     "item/xpetrified_orb"
+  ],
+  [
+    "gui/sprites/hud/crosshair_wand_indicator_background",
+    "gui/sprites/hud/crosshair_wand_indicator_full",
+    "gui/sprites/hud/crosshair_wand_indicator_progress",
+    "gui/sprites/icon/aureal",
+    "gui/sprites/icon/blood",
+    "gui/sprites/icon/experience",
+    "gui/sprites/icon/souls",
+    "gui/sprites/research/frame/advanced",
+    "gui/sprites/research/frame/advanced_locked",
+    "gui/sprites/research/frame/advanced_locked_highlighted",
+    "gui/sprites/research/frame/default",
+    "gui/sprites/research/frame/default_locked",
+    "gui/sprites/research/frame/default_locked_highlighted",
+    "gui/sprites/research/frame/master",
+    "gui/sprites/research/frame/master_locked",
+    "gui/sprites/research/frame/master_locked_highlighted",
+    "gui/sprites/research/frame/unlock/unlock_0",
+    "gui/sprites/research/frame/unlock/unlock_1",
+    "gui/sprites/research/frame/unlock/unlock_2",
+    "gui/sprites/research/frame/unlock/unlock_3",
+    "gui/sprites/research/frame/unlock/unlock_4",
+    "gui/sprites/research/frame/unlock/unlock_5",
+    "gui/sprites/research/frame/unlock/unlock_6",
+    "gui/sprites/research/frame/unlock/unlock_7",
+    "gui/sprites/research/frame/unlock/unlock_8"
   ]
 ]

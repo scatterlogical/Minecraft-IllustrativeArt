@@ -1,0 +1,322 @@
+{
+  "gui/sprites/boss_bar/slider": [
+    256,
+    16
+  ],
+  "gui/sprites/boss_bar/slider_background": [
+    256,
+    16
+  ],
+  "gui/sprites/boss_bar/sun_spirit": [
+    256,
+    16
+  ],
+  "gui/sprites/boss_bar/sun_spirit_background": [
+    256,
+    16
+  ],
+  "gui/sprites/boss_bar/valkyrie_queen": [
+    256,
+    16
+  ],
+  "gui/sprites/boss_bar/valkyrie_queen_background": [
+    256,
+    16
+  ],
+  "gui/sprites/hud/cooldown": [
+    128,
+    8
+  ],
+  "gui/sprites/hud/cooldown_background": [
+    128,
+    8
+  ],
+  "gui/sprites/hud/heart/shard_absorbing_full": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/heart/shard_absorbing_half": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/heart/shard_frozen_full": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/heart/shard_frozen_half": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/heart/shard_full": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/heart/shard_full_blinking": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/heart/shard_half": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/heart/shard_half_blinking": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/heart/shard_poisoned_full": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/heart/shard_poisoned_full_blinking": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/heart/shard_poisoned_half": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/heart/shard_poisoned_half_blinking": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/heart/shard_withered_full": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/heart/shard_withered_full_blinking": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/heart/shard_withered_half": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/heart/shard_withered_half_blinking": [
+    9,
+    9
+  ],
+  "gui/sprites/hud/jumps": [
+    9,
+    11
+  ],
+  "gui/sprites/hud/jumps_background": [
+    9,
+    11
+  ],
+  "gui/sprites/menu/burn_progress": [
+    24,
+    16
+  ],
+  "gui/sprites/menu/incubation_progress": [
+    10,
+    54
+  ],
+  "gui/sprites/menu/incubation_progress_background": [
+    10,
+    54
+  ],
+  "gui/sprites/menu/lit_progress": [
+    14,
+    14
+  ],
+  "gui/sprites/menu/lit_progress_background": [
+    14,
+    14
+  ],
+  "gui/sprites/menu/lit_progress_transparent": [
+    14,
+    14
+  ],
+  "gui/sprites/recipe_book/altar_filter_disabled": [
+    26,
+    16
+  ],
+  "gui/sprites/recipe_book/altar_filter_disabled_highlighted": [
+    26,
+    16
+  ],
+  "gui/sprites/recipe_book/altar_filter_enabled": [
+    26,
+    16
+  ],
+  "gui/sprites/recipe_book/altar_filter_enabled_highlighted": [
+    26,
+    16
+  ],
+  "gui/sprites/recipe_book/freezer_filter_disabled": [
+    26,
+    16
+  ],
+  "gui/sprites/recipe_book/freezer_filter_disabled_highlighted": [
+    26,
+    16
+  ],
+  "gui/sprites/recipe_book/freezer_filter_enabled": [
+    26,
+    16
+  ],
+  "gui/sprites/recipe_book/freezer_filter_enabled_highlighted": [
+    26,
+    16
+  ],
+  "gui/sprites/recipe_book/incubator_filter_disabled": [
+    26,
+    16
+  ],
+  "gui/sprites/recipe_book/incubator_filter_disabled_highlighted": [
+    26,
+    16
+  ],
+  "gui/sprites/recipe_book/incubator_filter_enabled": [
+    26,
+    16
+  ],
+  "gui/sprites/recipe_book/incubator_filter_enabled_highlighted": [
+    26,
+    16
+  ],
+  "gui/sprites/skins/icons/arctic_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/battle_sentry_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/black_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/blue_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/boko_yellow_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/bronze_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/brown_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/chicken_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/cockatrice_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/construction_bot_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/crookjaw_purple_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/frozen_phoenix_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/gargoyle_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/gharrix_red_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/gilded_gharrix_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/gold_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/green_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/halcian_pink_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/medical_bot_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/molten_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/mossy_statue_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/orange_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/peacock_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/phoenix_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/pink_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/prehistoric_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/purple_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/red_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/sentry_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/silver_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/skeleton_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/stratus_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/tivalier_green_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/undead_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/valkyrie_moa_icon": [
+    16,
+    16
+  ],
+  "gui/sprites/skins/icons/white_moa_icon": [
+    16,
+    16
+  ]
+}

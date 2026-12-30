@@ -1,0 +1,78 @@
+{
+  "gui/sprites/brittleness_armor/empty": [
+    9,
+    9
+  ],
+  "gui/sprites/brittleness_armor/full": [
+    9,
+    9
+  ],
+  "gui/sprites/brittleness_armor/half": [
+    9,
+    9
+  ],
+  "gui/sprites/container/infuser/progress_bar_left": [
+    38,
+    15
+  ],
+  "gui/sprites/container/infuser/progress_bar_right": [
+    38,
+    15
+  ],
+  "gui/sprites/container/infuser/progress_bar_vertical": [
+    3,
+    23
+  ],
+  "gui/sprites/container/infuser/slot_blocked": [
+    16,
+    16
+  ],
+  "gui/sprites/utheric_infection/empty": [
+    9,
+    9
+  ],
+  "gui/sprites/utheric_infection/full": [
+    9,
+    9
+  ],
+  "gui/sprites/utheric_infection/full_lethal": [
+    9,
+    9
+  ],
+  "gui/sprites/utheric_infection/half": [
+    9,
+    9
+  ],
+  "gui/sprites/virulence_hearts/half": [
+    9,
+    9
+  ],
+  "gui/sprites/virulence_hearts/half_blinking": [
+    9,
+    9
+  ],
+  "gui/sprites/virulence_hearts/hardcore": [
+    9,
+    9
+  ],
+  "gui/sprites/virulence_hearts/hardcore_blinking": [
+    9,
+    9
+  ],
+  "gui/sprites/virulence_hearts/hardcore_half": [
+    9,
+    9
+  ],
+  "gui/sprites/virulence_hearts/hardcore_half_blinking": [
+    9,
+    9
+  ],
+  "gui/sprites/virulence_hearts/normal": [
+    9,
+    9
+  ],
+  "gui/sprites/virulence_hearts/normal_blinking": [
+    9,
+    9
+  ]
+}

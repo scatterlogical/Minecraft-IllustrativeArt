@@ -118,12 +118,12 @@ aether,1.5.10,entity/mobs/zephyr/zephyr_classic,review,Check mapped mesh UVs
 aether,1.5.10,entity/projectile/crystals/electric_ball,review,Check mapped mesh UVs
 aether,1.5.10,font/logomarks,review,Check interface layout and sprite bounds
 aether,1.5.10,gui/menu_api/menu_icon_aether,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/boss_bar/slider,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/boss_bar/slider_background,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/boss_bar/sun_spirit,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/boss_bar/sun_spirit_background,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/boss_bar/valkyrie_queen,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/boss_bar/valkyrie_queen_background,review,Check interface layout and sprite bounds
+aether,1.5.10,gui/sprites/boss_bar/slider,illustrated,
+aether,1.5.10,gui/sprites/boss_bar/slider_background,illustrated,
+aether,1.5.10,gui/sprites/boss_bar/sun_spirit,illustrated,
+aether,1.5.10,gui/sprites/boss_bar/sun_spirit_background,illustrated,
+aether,1.5.10,gui/sprites/boss_bar/valkyrie_queen,illustrated,
+aether,1.5.10,gui/sprites/boss_bar/valkyrie_queen_background,illustrated,
 aether,1.5.10,gui/sprites/customization/customization_button,illustrated,
 aether,1.5.10,gui/sprites/customization/customization_button_highlighted,illustrated,
 aether,1.5.10,gui/sprites/customization/save_button,illustrated,
@@ -132,88 +132,88 @@ aether,1.5.10,gui/sprites/customization/save_button_highlighted,illustrated,
 aether,1.5.10,gui/sprites/customization/undo_button,illustrated,
 aether,1.5.10,gui/sprites/customization/undo_button_disabled,illustrated,
 aether,1.5.10,gui/sprites/customization/undo_button_highlighted,illustrated,
-aether,1.5.10,gui/sprites/hud/cooldown,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/cooldown_background,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/heart/shard_absorbing_full,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/heart/shard_absorbing_half,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/heart/shard_frozen_full,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/heart/shard_frozen_half,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/heart/shard_full,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/heart/shard_full_blinking,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/heart/shard_half,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/heart/shard_half_blinking,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/heart/shard_poisoned_full,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/heart/shard_poisoned_full_blinking,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/heart/shard_poisoned_half,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/heart/shard_poisoned_half_blinking,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/heart/shard_withered_full,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/heart/shard_withered_full_blinking,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/heart/shard_withered_half,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/heart/shard_withered_half_blinking,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/jumps,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/hud/jumps_background,review,Check interface layout and sprite bounds
+aether,1.5.10,gui/sprites/hud/cooldown,illustrated,
+aether,1.5.10,gui/sprites/hud/cooldown_background,illustrated,
+aether,1.5.10,gui/sprites/hud/heart/shard_absorbing_full,illustrated,
+aether,1.5.10,gui/sprites/hud/heart/shard_absorbing_half,illustrated,
+aether,1.5.10,gui/sprites/hud/heart/shard_frozen_full,illustrated,
+aether,1.5.10,gui/sprites/hud/heart/shard_frozen_half,illustrated,
+aether,1.5.10,gui/sprites/hud/heart/shard_full,illustrated,
+aether,1.5.10,gui/sprites/hud/heart/shard_full_blinking,illustrated,
+aether,1.5.10,gui/sprites/hud/heart/shard_half,illustrated,
+aether,1.5.10,gui/sprites/hud/heart/shard_half_blinking,illustrated,
+aether,1.5.10,gui/sprites/hud/heart/shard_poisoned_full,illustrated,
+aether,1.5.10,gui/sprites/hud/heart/shard_poisoned_full_blinking,illustrated,
+aether,1.5.10,gui/sprites/hud/heart/shard_poisoned_half,illustrated,
+aether,1.5.10,gui/sprites/hud/heart/shard_poisoned_half_blinking,illustrated,
+aether,1.5.10,gui/sprites/hud/heart/shard_withered_full,illustrated,
+aether,1.5.10,gui/sprites/hud/heart/shard_withered_full_blinking,illustrated,
+aether,1.5.10,gui/sprites/hud/heart/shard_withered_half,illustrated,
+aether,1.5.10,gui/sprites/hud/heart/shard_withered_half_blinking,illustrated,
+aether,1.5.10,gui/sprites/hud/jumps,illustrated,
+aether,1.5.10,gui/sprites/hud/jumps_background,illustrated,
 aether,1.5.10,gui/sprites/inventory/accessories_button,illustrated,
 aether,1.5.10,gui/sprites/inventory/accessories_button_highlighted,illustrated,
-aether,1.5.10,gui/sprites/menu/burn_progress,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/menu/incubation_progress,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/menu/incubation_progress_background,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/menu/lit_progress,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/menu/lit_progress_background,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/menu/lit_progress_transparent,review,Check interface layout and sprite bounds
+aether,1.5.10,gui/sprites/menu/burn_progress,illustrated,
+aether,1.5.10,gui/sprites/menu/incubation_progress,illustrated,
+aether,1.5.10,gui/sprites/menu/incubation_progress_background,illustrated,
+aether,1.5.10,gui/sprites/menu/lit_progress,illustrated,
+aether,1.5.10,gui/sprites/menu/lit_progress_background,illustrated,
+aether,1.5.10,gui/sprites/menu/lit_progress_transparent,illustrated,
 aether,1.5.10,gui/sprites/menu/lore_button,illustrated,
 aether,1.5.10,gui/sprites/menu/lore_button_disabled,illustrated,
 aether,1.5.10,gui/sprites/menu/lore_button_highlighted,illustrated,
-aether,1.5.10,gui/sprites/recipe_book/altar_filter_disabled,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/recipe_book/altar_filter_disabled_highlighted,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/recipe_book/altar_filter_enabled,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/recipe_book/altar_filter_enabled_highlighted,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/recipe_book/freezer_filter_disabled,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/recipe_book/freezer_filter_disabled_highlighted,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/recipe_book/freezer_filter_enabled,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/recipe_book/freezer_filter_enabled_highlighted,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/recipe_book/incubator_filter_disabled,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/recipe_book/incubator_filter_disabled_highlighted,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/recipe_book/incubator_filter_enabled,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/recipe_book/incubator_filter_enabled_highlighted,review,Check interface layout and sprite bounds
+aether,1.5.10,gui/sprites/recipe_book/altar_filter_disabled,illustrated,
+aether,1.5.10,gui/sprites/recipe_book/altar_filter_disabled_highlighted,illustrated,
+aether,1.5.10,gui/sprites/recipe_book/altar_filter_enabled,illustrated,
+aether,1.5.10,gui/sprites/recipe_book/altar_filter_enabled_highlighted,illustrated,
+aether,1.5.10,gui/sprites/recipe_book/freezer_filter_disabled,illustrated,
+aether,1.5.10,gui/sprites/recipe_book/freezer_filter_disabled_highlighted,illustrated,
+aether,1.5.10,gui/sprites/recipe_book/freezer_filter_enabled,illustrated,
+aether,1.5.10,gui/sprites/recipe_book/freezer_filter_enabled_highlighted,illustrated,
+aether,1.5.10,gui/sprites/recipe_book/incubator_filter_disabled,illustrated,
+aether,1.5.10,gui/sprites/recipe_book/incubator_filter_disabled_highlighted,illustrated,
+aether,1.5.10,gui/sprites/recipe_book/incubator_filter_enabled,illustrated,
+aether,1.5.10,gui/sprites/recipe_book/incubator_filter_enabled_highlighted,illustrated,
 aether,1.5.10,gui/sprites/skins/apply_button,illustrated,
 aether,1.5.10,gui/sprites/skins/apply_button_disabled,illustrated,
 aether,1.5.10,gui/sprites/skins/apply_button_highlighted,illustrated,
-aether,1.5.10,gui/sprites/skins/icons/arctic_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/battle_sentry_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/black_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/blue_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/boko_yellow_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/bronze_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/brown_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/chicken_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/cockatrice_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/construction_bot_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/crookjaw_purple_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/frozen_phoenix_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/gargoyle_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/gharrix_red_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/gilded_gharrix_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/gold_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/green_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/halcian_pink_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/medical_bot_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/molten_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/mossy_statue_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/orange_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/peacock_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/phoenix_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/pink_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/prehistoric_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/purple_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/red_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/sentry_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/silver_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/skeleton_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/stratus_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/tivalier_green_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/undead_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/valkyrie_moa_icon,review,Check interface layout and sprite bounds
-aether,1.5.10,gui/sprites/skins/icons/white_moa_icon,review,Check interface layout and sprite bounds
+aether,1.5.10,gui/sprites/skins/icons/arctic_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/battle_sentry_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/black_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/blue_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/boko_yellow_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/bronze_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/brown_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/chicken_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/cockatrice_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/construction_bot_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/crookjaw_purple_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/frozen_phoenix_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/gargoyle_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/gharrix_red_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/gilded_gharrix_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/gold_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/green_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/halcian_pink_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/medical_bot_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/molten_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/mossy_statue_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/orange_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/peacock_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/phoenix_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/pink_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/prehistoric_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/purple_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/red_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/sentry_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/silver_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/skeleton_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/stratus_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/tivalier_green_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/undead_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/valkyrie_moa_icon,illustrated,
+aether,1.5.10,gui/sprites/skins/icons/white_moa_icon,illustrated,
 aether,1.5.10,gui/sprites/skins/large_button,illustrated,
 aether,1.5.10,gui/sprites/skins/large_button_highlighted,illustrated,
 aether,1.5.10,gui/sprites/skins/lock,illustrated,

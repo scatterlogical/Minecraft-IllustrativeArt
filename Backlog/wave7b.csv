@@ -816,29 +816,29 @@ supplementaries,1.21.1-4.0.2,gui/sprites/book/page_backward,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/book/page_backward_highlighted,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/book/page_forward,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/book/page_forward_highlighted,illustrated,
-supplementaries,1.21.1-4.0.2,gui/sprites/cannon/depleted,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/cannon/depleted_highlighted,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/cannon/empty,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/cannon/empty_highlighted,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/cannon/maneuver,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/cannon/maneuver_disabled,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/cannon/maneuver_highlighted,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/cannon/power,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/cannon/power_highlighted,review,Check interface layout and sprite bounds
+supplementaries,1.21.1-4.0.2,gui/sprites/cannon/depleted,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/cannon/depleted_highlighted,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/cannon/empty,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/cannon/empty_highlighted,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/cannon/maneuver,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/cannon/maneuver_disabled,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/cannon/maneuver_highlighted,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/cannon/power,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/cannon/power_highlighted,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/config,illustrated,
-supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_charge_background,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_charge_progress,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_crosshair_aim,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_crosshair_hit,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_crosshair_miss,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_hotbar,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_trajectory_0,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_trajectory_1,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_trajectory_2,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_trajectory_hidden,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_trajectory_shown,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/hud/selectable_item_bar,review,Check interface layout and sprite bounds
-supplementaries,1.21.1-4.0.2,gui/sprites/hud/selectable_item_overlay,review,Check interface layout and sprite bounds
+supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_charge_background,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_charge_progress,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_crosshair_aim,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_crosshair_hit,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_crosshair_miss,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_hotbar,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_trajectory_0,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_trajectory_1,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_trajectory_2,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_trajectory_hidden,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/hud/cannon_trajectory_shown,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/hud/selectable_item_bar,illustrated,
+supplementaries,1.21.1-4.0.2,gui/sprites/hud/selectable_item_overlay,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/notice_board/paper,review,Check interface layout and sprite bounds
 supplementaries,1.21.1-4.0.2,gui/sprites/present/button,illustrated,
 supplementaries,1.21.1-4.0.2,gui/sprites/present/button_disabled,illustrated,

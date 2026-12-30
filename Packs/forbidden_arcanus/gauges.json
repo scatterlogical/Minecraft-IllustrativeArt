@@ -1,0 +1,102 @@
+{
+  "gui/sprites/hud/crosshair_wand_indicator_background": [
+    16,
+    4
+  ],
+  "gui/sprites/hud/crosshair_wand_indicator_full": [
+    16,
+    16
+  ],
+  "gui/sprites/hud/crosshair_wand_indicator_progress": [
+    16,
+    4
+  ],
+  "gui/sprites/icon/aureal": [
+    12,
+    12
+  ],
+  "gui/sprites/icon/blood": [
+    12,
+    12
+  ],
+  "gui/sprites/icon/experience": [
+    12,
+    12
+  ],
+  "gui/sprites/icon/souls": [
+    12,
+    12
+  ],
+  "gui/sprites/research/frame/advanced": [
+    26,
+    26
+  ],
+  "gui/sprites/research/frame/advanced_locked": [
+    26,
+    26
+  ],
+  "gui/sprites/research/frame/advanced_locked_highlighted": [
+    26,
+    26
+  ],
+  "gui/sprites/research/frame/default": [
+    26,
+    26
+  ],
+  "gui/sprites/research/frame/default_locked": [
+    26,
+    26
+  ],
+  "gui/sprites/research/frame/default_locked_highlighted": [
+    26,
+    26
+  ],
+  "gui/sprites/research/frame/master": [
+    26,
+    26
+  ],
+  "gui/sprites/research/frame/master_locked": [
+    26,
+    26
+  ],
+  "gui/sprites/research/frame/master_locked_highlighted": [
+    26,
+    26
+  ],
+  "gui/sprites/research/frame/unlock/unlock_0": [
+    64,
+    64
+  ],
+  "gui/sprites/research/frame/unlock/unlock_1": [
+    64,
+    64
+  ],
+  "gui/sprites/research/frame/unlock/unlock_2": [
+    64,
+    64
+  ],
+  "gui/sprites/research/frame/unlock/unlock_3": [
+    64,
+    64
+  ],
+  "gui/sprites/research/frame/unlock/unlock_4": [
+    64,
+    64
+  ],
+  "gui/sprites/research/frame/unlock/unlock_5": [
+    64,
+    64
+  ],
+  "gui/sprites/research/frame/unlock/unlock_6": [
+    64,
+    64
+  ],
+  "gui/sprites/research/frame/unlock/unlock_7": [
+    64,
+    64
+  ],
+  "gui/sprites/research/frame/unlock/unlock_8": [
+    64,
+    64
+  ]
+}
