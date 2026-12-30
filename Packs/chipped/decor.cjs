@@ -24,6 +24,15 @@ module.exports=f=>{
     return rail
    }
    const clear=material==='glass'
+   if(material.endsWith('_stained_glass')&&(style==='large_diamond_X'||style==='vertical_stiped_X')){
+    // The centre pane stays translucent. Only the lead and carved highlights cross the solid threshold.
+    const field=alpha(.39,base)+alpha(.16,path(m,5,'M14 87L51 32 65 26 14 98Z M73 105L110 67 97 88Z'))
+    const rim=four(plate(m,0,0,128,6,1))
+    const pattern=style==='large_diamond_X'
+     ?f.stroke('M64 4L124 64 64 124 4 64Z',m[1],7)+f.stroke('M64 9L119 64 64 119 9 64Z',m[5],2)
+     :plate(m,25,0,9,128,2)+plate(m,94,0,9,128,2)
+    return field+pattern+rim+four(gem(m,10,10,.33))
+   }
    if(clear&&id===0&&(has('clear_leaded')||has('ornate_leaded'))){
     return path(m,5,'M12 37L35 11H44L12 44Z M88 113L109 92V98Z')
    }

@@ -17,6 +17,54 @@
       "open=chipped:glass_acacia_door",
       "closed=chipped:glass_oak_door",
       "open=chipped:glass_oak_door"
+    ],
+    [
+      "grid=chipped:large_diamond_white_stained_glass",
+      "grid=chipped:large_diamond_light_gray_stained_glass",
+      "grid=chipped:large_diamond_gray_stained_glass",
+      "grid=chipped:large_diamond_black_stained_glass"
+    ],
+    [
+      "grid=chipped:vertical_stiped_white_stained_glass",
+      "grid=chipped:vertical_stiped_light_gray_stained_glass",
+      "grid=chipped:vertical_stiped_gray_stained_glass",
+      "grid=chipped:vertical_stiped_black_stained_glass"
+    ],
+    [
+      "grid=chipped:large_diamond_yellow_stained_glass",
+      "grid=chipped:large_diamond_orange_stained_glass",
+      "grid=chipped:large_diamond_red_stained_glass",
+      "grid=chipped:large_diamond_brown_stained_glass"
+    ],
+    [
+      "grid=chipped:vertical_stiped_yellow_stained_glass",
+      "grid=chipped:vertical_stiped_orange_stained_glass",
+      "grid=chipped:vertical_stiped_red_stained_glass",
+      "grid=chipped:vertical_stiped_brown_stained_glass"
+    ],
+    [
+      "grid=chipped:large_diamond_pink_stained_glass",
+      "grid=chipped:large_diamond_magenta_stained_glass",
+      "grid=chipped:large_diamond_purple_stained_glass",
+      "grid=chipped:large_diamond_blue_stained_glass"
+    ],
+    [
+      "grid=chipped:vertical_stiped_pink_stained_glass",
+      "grid=chipped:vertical_stiped_magenta_stained_glass",
+      "grid=chipped:vertical_stiped_purple_stained_glass",
+      "grid=chipped:vertical_stiped_blue_stained_glass"
+    ],
+    [
+      "grid=chipped:large_diamond_cyan_stained_glass",
+      "grid=chipped:large_diamond_light_blue_stained_glass",
+      "grid=chipped:large_diamond_lime_stained_glass",
+      "grid=chipped:large_diamond_green_stained_glass"
+    ],
+    [
+      "grid=chipped:vertical_stiped_cyan_stained_glass",
+      "grid=chipped:vertical_stiped_light_blue_stained_glass",
+      "grid=chipped:vertical_stiped_lime_stained_glass",
+      "grid=chipped:vertical_stiped_green_stained_glass"
     ]
   ],
   "chisel_athena": [
