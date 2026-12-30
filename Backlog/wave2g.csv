@@ -2971,19 +2971,19 @@ chipped,4.0.2,block/crimson_roots/wilted_crimson_roots_bud,illustrated,
 chipped,4.0.2,block/crimson_roots/wilted_crimson_roots_bulb,illustrated,
 chipped,4.0.2,block/crimson_stem/bundled_crimson_stem,illustrated,
 chipped,4.0.2,block/crimson_stem/bundled_crimson_stem_top,illustrated,
-chipped,4.0.2,block/crimson_stem/center_cut_crimson_stem,review,Check animation timing or UVs
+chipped,4.0.2,block/crimson_stem/center_cut_crimson_stem,illustrated,
 chipped,4.0.2,block/crimson_stem/center_cut_crimson_stem_top,illustrated,
-chipped,4.0.2,block/crimson_stem/crying_crimson_stem,review,Check animation timing or UVs
+chipped,4.0.2,block/crimson_stem/crying_crimson_stem,illustrated,
 chipped,4.0.2,block/crimson_stem/crying_crimson_stem_top,illustrated,
 chipped,4.0.2,block/crimson_stem/damaged_crimson_stem,illustrated,
 chipped,4.0.2,block/crimson_stem/damaged_crimson_stem_top,illustrated,
-chipped,4.0.2,block/crimson_stem/edge_cut_crimson_stem,review,Check animation timing or UVs
+chipped,4.0.2,block/crimson_stem/edge_cut_crimson_stem,illustrated,
 chipped,4.0.2,block/crimson_stem/edge_cut_crimson_stem_top,illustrated,
-chipped,4.0.2,block/crimson_stem/firewood_crimson_stem,review,Check animation timing or UVs
+chipped,4.0.2,block/crimson_stem/firewood_crimson_stem,illustrated,
 chipped,4.0.2,block/crimson_stem/firewood_crimson_stem_top,illustrated,
-chipped,4.0.2,block/crimson_stem/glittering_crimson_stem,review,Check animation timing or UVs
+chipped,4.0.2,block/crimson_stem/glittering_crimson_stem,illustrated,
 chipped,4.0.2,block/crimson_stem/glittering_crimson_stem_top,illustrated,
-chipped,4.0.2,block/crimson_stem/glowing_crimson_stem,review,Check animation timing or UVs
+chipped,4.0.2,block/crimson_stem/glowing_crimson_stem,illustrated,
 chipped,4.0.2,block/crimson_stem/glowing_crimson_stem_top,illustrated,
 chipped,4.0.2,block/crimson_stem/mixed_crimson_stem,illustrated,
 chipped,4.0.2,block/crimson_stem/mixed_crimson_stem_top,illustrated,
@@ -5363,21 +5363,21 @@ chipped,4.0.2,block/ladder/railed_ladder,illustrated,
 chipped,4.0.2,block/ladder/rope_planked_ladder,illustrated,
 chipped,4.0.2,block/ladder/roped_ladder,illustrated,
 chipped,4.0.2,block/ladder/strong_ladder,illustrated,
-chipped,4.0.2,block/lantern/blue_paper_lantern,review,Check animation timing or UVs
+chipped,4.0.2,block/lantern/blue_paper_lantern,illustrated,
 chipped,4.0.2,block/lantern/burning_coal_lantern,illustrated,
-chipped,4.0.2,block/lantern/checkered_iron_lantern,review,Check animation timing or UVs
-chipped,4.0.2,block/lantern/dark_blue_paper_lantern,review,Check animation timing or UVs
+chipped,4.0.2,block/lantern/checkered_iron_lantern,illustrated,
+chipped,4.0.2,block/lantern/dark_blue_paper_lantern,illustrated,
 chipped,4.0.2,block/lantern/ender_lantern,illustrated,
-chipped,4.0.2,block/lantern/green_paper_lantern,review,Check animation timing or UVs
-chipped,4.0.2,block/lantern/iron_bowl_lantern,review,Check animation timing or UVs
+chipped,4.0.2,block/lantern/green_paper_lantern,illustrated,
+chipped,4.0.2,block/lantern/iron_bowl_lantern,illustrated,
 chipped,4.0.2,block/lantern/paper_lantern_bottom,illustrated,
-chipped,4.0.2,block/lantern/purple_paper_lantern,review,Check animation timing or UVs
-chipped,4.0.2,block/lantern/red_paper_lantern,review,Check animation timing or UVs
+chipped,4.0.2,block/lantern/purple_paper_lantern,illustrated,
+chipped,4.0.2,block/lantern/red_paper_lantern,illustrated,
 chipped,4.0.2,block/lantern/small_green_lantern,illustrated,
-chipped,4.0.2,block/lantern/white_paper_lantern,review,Check animation timing or UVs
-chipped,4.0.2,block/lantern/wooden_cage_lantern,review,Check animation timing or UVs
+chipped,4.0.2,block/lantern/white_paper_lantern,illustrated,
+chipped,4.0.2,block/lantern/wooden_cage_lantern,illustrated,
 chipped,4.0.2,block/lantern/wrought_iron_lantern,illustrated,
-chipped,4.0.2,block/lantern/yellow_tube_lantern,review,Check animation timing or UVs
+chipped,4.0.2,block/lantern/yellow_tube_lantern,illustrated,
 chipped,4.0.2,block/lapis_block/angry_lapis_block,illustrated,
 chipped,4.0.2,block/lapis_block/blank_lapis_block_carving,illustrated,
 chipped,4.0.2,block/lapis_block/bordered_lapis_block,illustrated,
@@ -10583,17 +10583,17 @@ chipped,4.0.2,block/snow_block/unamused_snow_block,illustrated,
 chipped,4.0.2,block/snow_block/vertical_cut_snow_block,illustrated,
 chipped,4.0.2,block/snow_block/vertical_disordered_snow_block_bricks,illustrated,
 chipped,4.0.2,block/snow_block/weathered_snow_block,illustrated,
-chipped,4.0.2,block/soul_lantern/blue_paper_soul_lantern,review,Check animation timing or UVs
-chipped,4.0.2,block/soul_lantern/blue_tube_soul_lantern,review,Check animation timing or UVs
-chipped,4.0.2,block/soul_lantern/checkered_iron_soul_lantern,review,Check animation timing or UVs
-chipped,4.0.2,block/soul_lantern/golden_paper_soul_lantern,review,Check animation timing or UVs
-chipped,4.0.2,block/soul_lantern/gray_paper_soul_lantern,review,Check animation timing or UVs
-chipped,4.0.2,block/soul_lantern/iron_bowl_soul_lantern,review,Check animation timing or UVs
-chipped,4.0.2,block/soul_lantern/lime_paper_soul_lantern,review,Check animation timing or UVs
-chipped,4.0.2,block/soul_lantern/orange_paper_soul_lantern,review,Check animation timing or UVs
+chipped,4.0.2,block/soul_lantern/blue_paper_soul_lantern,illustrated,
+chipped,4.0.2,block/soul_lantern/blue_tube_soul_lantern,illustrated,
+chipped,4.0.2,block/soul_lantern/checkered_iron_soul_lantern,illustrated,
+chipped,4.0.2,block/soul_lantern/golden_paper_soul_lantern,illustrated,
+chipped,4.0.2,block/soul_lantern/gray_paper_soul_lantern,illustrated,
+chipped,4.0.2,block/soul_lantern/iron_bowl_soul_lantern,illustrated,
+chipped,4.0.2,block/soul_lantern/lime_paper_soul_lantern,illustrated,
+chipped,4.0.2,block/soul_lantern/orange_paper_soul_lantern,illustrated,
 chipped,4.0.2,block/soul_lantern/small_red_soul_lantern,illustrated,
-chipped,4.0.2,block/soul_lantern/wooden_cage_soul_lantern,review,Check animation timing or UVs
-chipped,4.0.2,block/soul_lantern/yellow_paper_soul_lantern,review,Check animation timing or UVs
+chipped,4.0.2,block/soul_lantern/wooden_cage_soul_lantern,illustrated,
+chipped,4.0.2,block/soul_lantern/yellow_paper_soul_lantern,illustrated,
 chipped,4.0.2,block/soul_sand/faded_soul_sand,illustrated,
 chipped,4.0.2,block/soul_sand/fine_soul_sand,illustrated,
 chipped,4.0.2,block/soul_sand/glowing_soul_sand,illustrated,
@@ -10607,14 +10607,14 @@ chipped,4.0.2,block/soul_sand/scared_soul_sand,illustrated,
 chipped,4.0.2,block/soul_sand/sifted_soul_sand,illustrated,
 chipped,4.0.2,block/soul_sand/smoothed_soul_sand,illustrated,
 chipped,4.0.2,block/soul_sand/trampled_soul_sand,illustrated,
-chipped,4.0.2,block/special_lantern/big_lantern,review,Check interface or custom model layout
-chipped,4.0.2,block/special_lantern/donut_lantern,review,Check interface or custom model layout
-chipped,4.0.2,block/special_lantern/tall_lantern,review,Check interface or custom model layout
-chipped,4.0.2,block/special_lantern/wide_lantern,review,Check interface or custom model layout
-chipped,4.0.2,block/special_soul_lantern/big_soul_lantern,review,Check interface or custom model layout
-chipped,4.0.2,block/special_soul_lantern/donut_soul_lantern,review,Check interface or custom model layout
-chipped,4.0.2,block/special_soul_lantern/tall_soul_lantern,review,Check interface or custom model layout
-chipped,4.0.2,block/special_soul_lantern/wide_soul_lantern,review,Check interface or custom model layout
+chipped,4.0.2,block/special_lantern/big_lantern,illustrated,
+chipped,4.0.2,block/special_lantern/donut_lantern,illustrated,
+chipped,4.0.2,block/special_lantern/tall_lantern,illustrated,
+chipped,4.0.2,block/special_lantern/wide_lantern,illustrated,
+chipped,4.0.2,block/special_soul_lantern/big_soul_lantern,illustrated,
+chipped,4.0.2,block/special_soul_lantern/donut_soul_lantern,illustrated,
+chipped,4.0.2,block/special_soul_lantern/tall_soul_lantern,illustrated,
+chipped,4.0.2,block/special_soul_lantern/wide_soul_lantern,illustrated,
 chipped,4.0.2,block/sponge/bulby_sponge,illustrated,
 chipped,4.0.2,block/sponge/fine_sponge,illustrated,
 chipped,4.0.2,block/sponge/giant_sponge,illustrated,
@@ -11586,13 +11586,13 @@ chipped,4.0.2,block/warped_roots/wiggly_warped_roots,illustrated,
 chipped,4.0.2,block/warped_roots/young_warped_roots,illustrated,
 chipped,4.0.2,block/warped_stem/bundled_warped_stem,illustrated,
 chipped,4.0.2,block/warped_stem/bundled_warped_stem_top,illustrated,
-chipped,4.0.2,block/warped_stem/center_cut_warped_stem,review,Check animation timing or UVs
+chipped,4.0.2,block/warped_stem/center_cut_warped_stem,illustrated,
 chipped,4.0.2,block/warped_stem/center_cut_warped_stem_top,illustrated,
 chipped,4.0.2,block/warped_stem/damaged_warped_stem,illustrated,
 chipped,4.0.2,block/warped_stem/damaged_warped_stem_top,illustrated,
-chipped,4.0.2,block/warped_stem/edge_cut_warped_stem,review,Check animation timing or UVs
+chipped,4.0.2,block/warped_stem/edge_cut_warped_stem,illustrated,
 chipped,4.0.2,block/warped_stem/edge_cut_warped_stem_top,illustrated,
-chipped,4.0.2,block/warped_stem/firewood_warped_stem,review,Check animation timing or UVs
+chipped,4.0.2,block/warped_stem/firewood_warped_stem,illustrated,
 chipped,4.0.2,block/warped_stem/firewood_warped_stem_top,illustrated,
 chipped,4.0.2,block/warped_stem/mixed_warped_stem_top,illustrated,
 chipped,4.0.2,block/warped_stem/nailed_warped_stem,illustrated,
