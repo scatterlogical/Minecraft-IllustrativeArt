@@ -1,0 +1,12 @@
+{
+  "namespace": "sfm",
+  "version": "4.34.0",
+  "native": {},
+  "review": {
+    "block/manager_side": "Check aspect and frame timing",
+    "block/tunnelled_manager_side": "Check aspect and frame timing",
+    "gui/container/manager": "Check interface layout and sprite bounds",
+    "gui/jei/printing_press": "Check interface layout and sprite bounds",
+    "block/test_barrel_tank": "Needs dedicated drawing or model verification"
+  }
+}

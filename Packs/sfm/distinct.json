@@ -1,0 +1,24 @@
+[
+  [
+    "block/buffer_chemical",
+    "block/buffer_energy",
+    "block/buffer_fluid",
+    "block/buffer_item",
+    "block/buffer_redstone",
+    "block/buffer_unknown",
+    "block/cable",
+    "block/fancy_cable",
+    "block/manager_bot",
+    "block/manager_top",
+    "block/printing_press_base",
+    "block/printing_press_top",
+    "block/tough_cable",
+    "block/tough_fancy_cable",
+    "block/tunnelled_cable",
+    "block/tunnelled_fancy_cable",
+    "block/tunnelled_manager_bot",
+    "block/tunnelled_manager_top",
+    "block/water_intake_active",
+    "block/water_intake_inactive"
+  ]
+]

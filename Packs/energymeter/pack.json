@@ -1,0 +1,12 @@
+{
+  "namespace": "energymeter",
+  "version": "1.21.1-0.5.3",
+  "native": {},
+  "review": {
+    "gui/button/io": "Check interface layout and sprite bounds",
+    "gui/button/radio": "Check interface layout and sprite bounds",
+    "gui/button/tab": "Check interface layout and sprite bounds",
+    "gui/meter": "Check interface layout and sprite bounds",
+    "gui/meter_screen": "Check interface layout and sprite bounds"
+  }
+}
