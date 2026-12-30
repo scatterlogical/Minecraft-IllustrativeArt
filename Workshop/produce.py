@@ -54,7 +54,7 @@ def select(batch):
     return jobs, report
 
 
-def pack(out, batch, rows, jobs, size):
+def pack(out, batch, rows, jobs, size, standalone_only=False):
     full, collection, memory = {}, {}, []
     for job in jobs:
         ns = job['ns']
@@ -74,21 +74,22 @@ def pack(out, batch, rows, jobs, size):
         memory.append([ns, size, len(job['keys']), pixels, round(pixels / 262144, 3)])
         if full.keys() & resources.keys():
             raise ValueError('Duplicate pack entry')
-        full.update(resources)
+        if not standalone_only:
+            full.update(resources)
         label = f"Illustrated | {job['name']} | {size}x | MC 1.21.1"
         resources['pack.mcmeta'] = encode({'pack': {'pack_format': 34, 'description': label}})
         filename = f'Illustrated-{ns}-{size}x.zip'
         file = out / 'dist' / filename
         write_zip(file, resources)
-        collection[filename] = file.read_bytes()
-    if len(jobs) > 1 or batch.startswith('wave'):
+        collection[filename] = b'' if standalone_only else file.read_bytes()
+    if not standalone_only and (len(jobs) > 1 or batch.startswith('wave')):
         label = f'Illustrated | {batch} | {size}x | MC 1.21.1'
         full['pack.mcmeta'] = encode({'pack': {'pack_format': 34, 'description': label}})
         write_zip(out / f'Illustrated-{batch}-{size}x.zip', full)
     return collection, memory
 
 
-def run(batch, audit=False):
+def run(batch, audit=False, standalone_only=False):
     if not re.fullmatch('[a-z0-9_-]+', batch):
         raise ValueError(batch)
     out = ROOT / 'out' / batch
@@ -123,14 +124,15 @@ def run(batch, audit=False):
                         raise ValueError('Unresolved paint or clip in ' + str(source))
     stage('render')
     stage('verify')
-    stage('gallery')
+    if not standalone_only:
+        stage('gallery')
     collection = {}
     memory = [['namespace', 'size', 'paths', 'pixels', 'raw_RGBA_MiB']]
     for size in (128, 64):
-        files, stats = pack(out, batch, rows, jobs, size)
+        files, stats = pack(out, batch, rows, jobs, size, standalone_only)
         collection.update(files)
         memory.extend(stats)
-    if len(jobs) > 1 or batch.startswith('wave'):
+    if not standalone_only and (len(jobs) > 1 or batch.startswith('wave')):
         write_zip(out / f'Illustrated-{batch}-individual.zip', collection, ZIP_STORED)
     record(out / 'memory.csv', memory)
     print('Verified', len(collection), 'individual packs in', out)
@@ -140,5 +142,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('batch')
     parser.add_argument('--audit', action='store_true')
+    parser.add_argument('--standalone-only', action='store_true', help='Skip the gallery and extra wave archives')
     args = parser.parse_args()
-    run(args.batch, args.audit)
+    run(args.batch, args.audit, args.standalone_only)

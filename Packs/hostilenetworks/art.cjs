@@ -2,7 +2,7 @@ module.exports=kit=>{
  const f=require('../../Workshop/network.cjs')(kit)
  const {terminal, port, bolt, seal, filter, figure, pulse, plate, arrow}=f
  const {s, b, l, r, a, v, k, g}=f.c
- const screen=pulse(31,(i,x)=>terminal(v,figure(k)+plate(g,11,7+i*3.6,106,9,2)),2)
+ const screen=pulse(8,(i,x)=>terminal(v,figure(k)+plate(g,11,7+i*15,106,9,2)),2)
  const dir=(color,angle)=>arrow(color,64,64,1.84,angle)
  const fab=(color,angle)=>seal(color,dir(color,angle))
  const art={

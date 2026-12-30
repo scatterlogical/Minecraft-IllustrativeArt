@@ -5,7 +5,7 @@ module.exports=kit=>{
 
  const art={
   'block/mendesite':()=>
-   pulse(38,(i,x)=>slab(k)+n(4,j=>gem(v,25+25*j,60+x*19,1+.25*x))),
+   pulse(20,(i,x)=>slab(k)+n(4,j=>gem(v,25+25*j,60+x*19,1+.25*x))),
   'block/scripting_drive_side':()=>
    vent(t),
   'block/scripting_drive_top':()=>

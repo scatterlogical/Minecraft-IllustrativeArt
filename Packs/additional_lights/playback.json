@@ -1,0 +1,10 @@
+{
+  "block/fire_lit_l": {
+    "interpolate": true,
+    "frametime": 20
+  },
+  "block/soul_fire_lit_l": {
+    "interpolate": true,
+    "frametime": 20
+  }
+}

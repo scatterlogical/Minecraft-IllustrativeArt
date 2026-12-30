@@ -51,6 +51,11 @@ for(const {ns,name,keys} of entries){
       throw Error('Invalid additional recipe '+ns+':'+key)
     }
   }
+  const playbackFile=path.join(folder,'playback.json')
+  const playback=fs.existsSync(playbackFile)?require(playbackFile):{}
+  for(const key of Object.keys(playback)){
+    if(!available.has(key))throw Error('Stale animation '+ns+':'+key)
+  }
   for(const key of keys){
     if(!/^[a-z0-9_./-]+$/.test(key)||key.includes('..')||key.startsWith('/'))throw Error(key)
     const rule=rules[key]
@@ -62,6 +67,10 @@ for(const {ns,name,keys} of entries){
       require('./behaviour.cjs')(key,rule,base,surface,surfaces[key]):base
     if(rule&&!art?.mcmeta&&!art?.companion)throw Error('Unapplied texture behaviour '+key)
     if(!art)throw Error('Missing '+ns+':'+key)
+    if(Object.hasOwn(playback,key)){
+      if(!art.mcmeta?.animation)throw Error('Expected animation '+ns+':'+key)
+      art.mcmeta={...art.mcmeta,animation:playback[key]}
+    }
     const {body,w=128,h=w,mcmeta}=typeof art==='string'?{body:art}:art
     if(!body||/NaN|undefined|Infinity|<script|<image/.test(body))throw Error(ns+' '+key)
     if(w%2||h%2||w<=0||h<=0)throw Error('Invalid size '+ns+' '+key)

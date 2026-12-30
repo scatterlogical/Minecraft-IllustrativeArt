@@ -1,17 +1,20 @@
 // A six-shade material and its accent can share a silhouette across metals, crops and dye sets.
 const {pigment}=require('../details/materials.cjs')
+const variants=require('./variants.cjs')
 const cache=new WeakMap()
 module.exports=(kit,ns,key,recipe,i,count,seed)=>{
- if(!cache.has(kit))cache.set(kit,require('../arcana.cjs')(kit))
+ if(!cache.has(kit))cache.set(kit,require('../industry.cjs')(kit))
  const f=cache.get(kit)
  const {plate,path,repeat,rot,gem,round,spark,ring,small,line,place,at,group,spin,alpha,fill,boards}=f
  const {b,h,d,q,s,l,t,v,j}=f.c
  const phase=i/count*Math.PI*2
  const {kind,dye,accent}=recipe
- const m=f.ramp(pigment(accent||dye).slice(1))
+ const color=f.ramp(pigment(accent||dye).slice(1))
  const base=f.ramp(pigment(dye).slice(1))
  const name=key.split('/').at(-1)
  const part=name.split('_').at(-1)
+ const alloy=kind==='tool'&&(ns==='railcraft'||ns==='alltheores')
+ const m=alloy?variants.metalColor(f,name,color):color
  const has=id=>name.includes(id)
  const stamp=(color,x,y,r)=>at(x,y,rot(seed%6*15,gem(color,0,0,.64),0,0),r)
  if(kind==='masonry'){
@@ -35,6 +38,9 @@ module.exports=(kit,ns,key,recipe,i,count,seed)=>{
   return has('empty')?f.heart(d):half
  }
  function metal(){
+  if(alloy&&(part==='shard'||name.startsWith('dirty_')))return f.part(m,name)
+  if(ns==='sophisticatedbackpacks'&&part==='upgrade')return variants.upgrade(f,name)
+  if(part==='sign'&&(ns==='farmersdelight'||has('hanging')))return variants.sign(f,name,m)
   if(/^(pickaxe|axe|hoe|paxel|shovel|sword|blade|wrench|knife|hammer|spear|pick)$/.test(part)){
    const type={paxel:'pickaxe',knife:'dagger',pick:'pickaxe',blade:'sword'}[part]||part
    return f.tool(m,type,base)+(part==='paxel'?plate(b,51,52,23,22):'')

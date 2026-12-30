@@ -1,0 +1,18 @@
+{
+  "item/vigor_bow": {
+    "interpolate": true,
+    "frametime": 20
+  },
+  "item/vigor_bow_pulling_0": {
+    "interpolate": true,
+    "frametime": 20
+  },
+  "item/vigor_bow_pulling_1": {
+    "interpolate": true,
+    "frametime": 20
+  },
+  "item/vigor_bow_pulling_2": {
+    "interpolate": true,
+    "frametime": 20
+  }
+}

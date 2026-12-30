@@ -1,0 +1,9 @@
+{
+  "item/gate_pearl_large": {
+    "frametime": 4
+  },
+  "item/gate_pearl_med": {
+    "frametime": 3,
+    "interpolate": true
+  }
+}

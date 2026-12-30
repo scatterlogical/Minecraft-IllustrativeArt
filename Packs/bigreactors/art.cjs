@@ -15,7 +15,7 @@ module.exports=kit=>{
   'block/energizer/powerportfe_active_input':()=>
    port(l,0,false),
   'gui/multiblock/charging':()=>
-   pulse(7,i=>plate(d,7,43,114,42,5)+plate(t,10,47,13+i*15,34,3)),
+   pulse(5,i=>plate(d,7,43,114,42,5)+plate(t,10,47,13+i*23,34,3)),
  }
  return key=>art[key]?.()
 }

@@ -1,4 +1,5 @@
 """Rebuild every resource pack in isolation and publish verified standalone and combined ZIPs."""
+from hashlib import sha256
 import json
 import os
 import shutil
@@ -6,10 +7,10 @@ import subprocess
 import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from zipfile import ZipFile
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from inventory import ROOT, BACKLOG, assignments, record
-from packing import encode, write_zip
+from packing import encode
 from produce import select
 
 ATLAS = 'assets/minecraft/atlases/blocks.json'
@@ -47,33 +48,50 @@ def collect(stage, namespace, size, source):
 
 
 def combine(release, size, namespaces):
-    files, sources, summary = {}, [], []
-    for ns in sorted(namespaces):
-        folder = release / f'{size}x'
-        with ZipFile(folder / f'Illustrated-{ns}-{size}x.zip') as archive:
-            if json.loads(archive.read('pack.mcmeta'))['pack']['pack_format'] != 34:
-                raise ValueError('Wrong pack format for ' + ns)
-            count = 0
-            for entry in archive.infolist():
-                key = entry.filename
-                if key in ('pack.mcmeta', 'pack.png'):
-                    continue
-                data = archive.read(entry)
-                if key == ATLAS:
-                    sources.extend(json.loads(data)['sources'])
-                    continue
-                if not key.startswith(f'assets/{ns}/') or key in files:
-                    raise ValueError('Unexpected or duplicate path ' + key)
-                files[key] = data
-                count += key.endswith('.png')
-            if not count:
-                raise ValueError('Empty pack ' + ns)
-            summary.append([ns, size, count])
-    if sources:
-        files[ATLAS] = encode({'sources': sources})
-    label = f'Illustrated | {len(namespaces)} mods | {size}x | MC 1.21.1'
-    files['pack.mcmeta'] = encode({'pack': {'description': label, 'pack_format': 34}})
-    write_zip(release / f'Illustrated-All-{size}x.zip', files)
+    """Stream members and verify hashes without retaining the decoded collection in memory."""
+    digests, sources, summary = {}, [], []
+    path = release / f'Illustrated-All-{size}x.zip'
+    if len(namespaces) != len(set(namespaces)):
+        raise ValueError('Duplicate pack name')
+
+    def add(key, data):
+        if key in digests or '..' in key.split('/') or chr(92) in key or key.startswith('/'):
+            raise ValueError('Unsafe or duplicate path ' + key)
+        digests[key] = sha256(data).digest()
+        combined.writestr(ZipInfo(key, (2026, 12, 30, 0, 0, 0)), data, compress_type=ZIP_DEFLATED)
+
+    with ZipFile(path, 'w') as combined:
+        for ns in sorted(namespaces):
+            folder = release / f'{size}x'
+            with ZipFile(folder / f'Illustrated-{ns}-{size}x.zip') as archive:
+                if len(set(archive.namelist())) != len(archive.namelist()):
+                    raise ValueError('Duplicate entry for ' + ns)
+                if json.loads(archive.read('pack.mcmeta'))['pack']['pack_format'] != 34:
+                    raise ValueError('Wrong pack format for ' + ns)
+                count = 0
+                for key in sorted(archive.namelist()):
+                    if key in ('pack.mcmeta', 'pack.png'):
+                        continue
+                    if key == ATLAS:
+                        sources.extend(json.loads(archive.read(key))['sources'])
+                        continue
+                    if not key.startswith(f'assets/{ns}/'):
+                        raise ValueError('Unexpected path ' + key)
+                    add(key, archive.read(key))
+                    count += key.endswith('.png')
+                if not count:
+                    raise ValueError('Empty pack ' + ns)
+                summary.append([ns, size, count])
+        if sources:
+            add(ATLAS, encode({'sources': sources}))
+        label = f'Illustrated | {len(namespaces)} mods | {size}x | MC 1.21.1'
+        add('pack.mcmeta', encode({'pack': {'description': label, 'pack_format': 34}}))
+    with ZipFile(path) as archive:
+        if archive.namelist() != list(digests):
+            raise ValueError('Combined path mismatch')
+        for key, digest in digests.items():
+            if sha256(archive.read(key)).digest() != digest:
+                raise ValueError('Combined bytes mismatch for ' + key)
     return summary
 
 
@@ -97,7 +115,7 @@ def build(stage):
         for job in jobs:
             ns = job['ns']
             shutil.copytree(ROOT / 'Packs' / ns, stage / 'Packs' / ns)
-        execute(stage, sys.executable, 'Workshop/produce.py', batch)
+        execute(stage, sys.executable, 'Workshop/produce.py', batch, '--standalone-only')
         output = stage / 'out' / batch
         for job in jobs:
             ns = job['ns']

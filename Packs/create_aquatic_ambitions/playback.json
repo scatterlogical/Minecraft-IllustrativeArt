@@ -1,0 +1,8 @@
+{
+  "block/wind": {
+    "frametime": 2
+  },
+  "block/wind_vertical": {
+    "frametime": 2
+  }
+}

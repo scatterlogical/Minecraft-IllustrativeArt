@@ -31,7 +31,7 @@ class TextureBehaviour(unittest.TestCase):
                     if path.suffix not in ('.cjs', '.json') or path.name in ('checks.json', 'catalog.json'):
                         continue
                     if path.name in ('controls.json', 'particles.json', 'surfaces.json',
-                                      'direct.json', 'skins.json', 'panels.json',
+                                      'direct.json', 'skins.json', 'panels.json', 'playback.json',
                                       'details.json', 'guiart.json', 'uvart.json', 'alignment.json', 'accents.json'):
                         lookup = json.loads(path.read_text())
                         filtered = {key: value for key, value in lookup.items() if key in rules}
