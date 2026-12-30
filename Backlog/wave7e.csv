@@ -1,0 +1,387 @@
+namespace,version,path,treatment,note
+draconicevolution,3.1.4.633,block/awakened_draconium_block,illustrated,
+draconicevolution,3.1.4.633,block/awakened_draconium_block_side,illustrated,
+draconicevolution,3.1.4.633,block/celestial_manipulator,illustrated,
+draconicevolution,3.1.4.633,block/chaos_crystal,illustrated,
+draconicevolution,3.1.4.633,block/crafting/crafting_core,illustrated,
+draconicevolution,3.1.4.633,block/crafting/fusion_particle,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,block/crafting/injector_base,illustrated,
+draconicevolution,3.1.4.633,block/crafting/injector_core_chaotic,illustrated,
+draconicevolution,3.1.4.633,block/crafting/injector_core_draconic,illustrated,
+draconicevolution,3.1.4.633,block/crafting/injector_core_draconium,illustrated,
+draconicevolution,3.1.4.633,block/crafting/injector_core_wyvern,illustrated,
+draconicevolution,3.1.4.633,block/crafting/injector_ring,illustrated,
+draconicevolution,3.1.4.633,block/crafting/injector_top,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,block/creative_op_capacitor,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,block/deepslate_draconium_ore,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,block/disenchanter_bottom,illustrated,
+draconicevolution,3.1.4.633,block/disenchanter_side,illustrated,
+draconicevolution,3.1.4.633,block/disenchanter_top,illustrated,
+draconicevolution,3.1.4.633,block/dislocation_inhibitor,illustrated,
+draconicevolution,3.1.4.633,block/dislocator_pedestal,illustrated,
+draconicevolution,3.1.4.633,block/dislocator_receptacle_active,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,block/dislocator_receptacle_inactive,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,block/draconium_block,illustrated,
+draconicevolution,3.1.4.633,block/draconium_chest,illustrated,
+draconicevolution,3.1.4.633,block/draconium_ore_overlay,review,Check shader or layer alignment and tint
+draconicevolution,3.1.4.633,block/end_draconium_ore,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,block/energy_core,illustrated,
+draconicevolution,3.1.4.633,block/energy_core/energy_core_base,illustrated,
+draconicevolution,3.1.4.633,block/energy_core/energy_core_overlay,review,Check shader or layer alignment and tint
+draconicevolution,3.1.4.633,block/energy_core/stabilizer_beam,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,block/energy_core/stabilizer_large,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,block/energy_core/stabilizer_sphere,illustrated,
+draconicevolution,3.1.4.633,block/energy_core_stabilizer,illustrated,
+draconicevolution,3.1.4.633,block/energy_pylon/energy_pylon_active_face,illustrated,
+draconicevolution,3.1.4.633,block/energy_pylon/energy_pylon_input,illustrated,
+draconicevolution,3.1.4.633,block/energy_pylon/energy_pylon_output,illustrated,
+draconicevolution,3.1.4.633,block/energy_transfuser,illustrated,
+draconicevolution,3.1.4.633,block/entity_detector,illustrated,
+draconicevolution,3.1.4.633,block/entity_detector_advanced,illustrated,
+draconicevolution,3.1.4.633,block/fluid_gate,illustrated,
+draconicevolution,3.1.4.633,block/flux_gate,illustrated,
+draconicevolution,3.1.4.633,block/generator/generator,illustrated,
+draconicevolution,3.1.4.633,block/generator/generator_2,illustrated,
+draconicevolution,3.1.4.633,block/generator/generator_flame,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,block/grinder,illustrated,
+draconicevolution,3.1.4.633,block/infused_obsidian,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,block/nether_draconium_ore,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,block/overworld_draconium_ore,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,block/particle_generator,illustrated,
+draconicevolution,3.1.4.633,block/parts/black,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,block/parts/machine_fan,illustrated,
+draconicevolution,3.1.4.633,block/parts/machine_frame,illustrated,
+draconicevolution,3.1.4.633,block/parts/machine_side,illustrated,
+draconicevolution,3.1.4.633,block/parts/machine_top,illustrated,
+draconicevolution,3.1.4.633,block/portal,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,block/potentiometer,illustrated,
+draconicevolution,3.1.4.633,block/pylon_sphere_texture,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,block/rain_sensor_active,illustrated,
+draconicevolution,3.1.4.633,block/rain_sensor_inactive,illustrated,
+draconicevolution,3.1.4.633,block/rain_sensor_side,illustrated,
+draconicevolution,3.1.4.633,block/reactor/reactor_core,illustrated,
+draconicevolution,3.1.4.633,block/reactor/reactor_core_chaos,illustrated,
+draconicevolution,3.1.4.633,block/reactor/reactor_core_texture,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,block/reactor/reactor_injector,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,block/reactor/reactor_injector_old,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,block/reactor/reactor_shield,illustrated,
+draconicevolution,3.1.4.633,block/reactor/reactor_stabilizer,illustrated,
+draconicevolution,3.1.4.633,block/stabilized_spawner,illustrated,
+draconicevolution,3.1.4.633,entity/chaos_guardian,review,Check mapped mesh UVs
+draconicevolution,3.1.4.633,entity/de_dragon,review,Check mapped mesh UVs
+draconicevolution,3.1.4.633,entity/guardian_crystal,review,Check mapped mesh UVs
+draconicevolution,3.1.4.633,entity/guardian_crystal_beam,review,Check mapped mesh UVs
+draconicevolution,3.1.4.633,entity/guardian_fireball,review,Check mapped mesh UVs
+draconicevolution,3.1.4.633,entity/projectile_trail,review,Check mapped mesh UVs
+draconicevolution,3.1.4.633,gui/bars,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/celestial_manipulator/clear,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/celestial_manipulator/midnight,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/celestial_manipulator/moonrise,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/celestial_manipulator/moonset,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/celestial_manipulator/noon,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/celestial_manipulator/rain,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/celestial_manipulator/storm,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/celestial_manipulator/sunrise,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/celestial_manipulator/sunset,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/chest/autofill_all,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/chest/autofill_fill,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/chest/autofill_lock,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/chest/autofill_off,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/chest/feed_all,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/chest/feed_filter,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/chest/feed_filter_sticky,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/chest/feed_off,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/chest/fire_base,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/chest/fire_over,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dark/advanced_dislocator,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dark/celestial_manipulator,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dark/disenchanter,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dark/draconium_chest,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dark/energy_core,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dark/entity_detector,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dark/flow_gate,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dark/fusion_craft,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dark/fusion_slot,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dark/generator,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dark/grinder,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dark/reactor,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dark/transfuser,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dislocator/add_bottom,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dislocator/add_top,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dislocator/delete,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dislocator/locked,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dislocator/slot,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dislocator/slot_selected,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dislocator/unlocked,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/dislocator_advanced,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/effect/glitter_0,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/effect/glitter_1,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/effect/glitter_2,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/effect/glitter_3,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/effect/glitter_4,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/effect/glitter_5,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/effect/glitter_6,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/effect/glitter_7,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/hud,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/hud/ryg_bar,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/hud/shield_icon,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/hud/undying,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/images/debanner,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/jei_fusion_background,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/light/advanced_dislocator,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/light/celestial_manipulator,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/light/disenchanter,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/light/draconium_chest,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/light/energy_core,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/light/entity_detector,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/light/flow_gate,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/light/fusion_craft,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/light/fusion_slot,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/light/generator,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/light/grinder,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/light/reactor,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/light/transfuser,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/misc/es_buttons,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/reactor/core,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/reactor/fuel_gauge,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/reactor/pointer,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/reactor/sat_gauge,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/reactor/shield_gauge,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/reactor/temp_gauge,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/transfuser/balanced_charge,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/transfuser/mode_buffer,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/transfuser/mode_charge,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/transfuser/mode_disabled,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/transfuser/mode_discharge,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,gui/transfuser/sequential_charge,review,Check interface layout and sprite bounds
+draconicevolution,3.1.4.633,item/advanced_dislocator,illustrated,
+draconicevolution,3.1.4.633,item/advanced_magnet,illustrated,
+draconicevolution,3.1.4.633,item/armor/draconic_boots,illustrated,
+draconicevolution,3.1.4.633,item/armor/draconic_chestplate,illustrated,
+draconicevolution,3.1.4.633,item/armor/draconic_helmet,illustrated,
+draconicevolution,3.1.4.633,item/armor/draconic_leggings,illustrated,
+draconicevolution,3.1.4.633,item/armor/wyvern_boots,illustrated,
+draconicevolution,3.1.4.633,item/armor/wyvern_chestplate,illustrated,
+draconicevolution,3.1.4.633,item/armor/wyvern_helmet,illustrated,
+draconicevolution,3.1.4.633,item/armor/wyvern_leggings,illustrated,
+draconicevolution,3.1.4.633,item/block_exchanger,illustrated,
+draconicevolution,3.1.4.633,item/bound_dislocator,illustrated,
+draconicevolution,3.1.4.633,item/chaos_crystal,illustrated,
+draconicevolution,3.1.4.633,item/components/awakened_core,illustrated,
+draconicevolution,3.1.4.633,item/components/awakened_draconium_dust,illustrated,
+draconicevolution,3.1.4.633,item/components/awakened_draconium_ingot,illustrated,
+draconicevolution,3.1.4.633,item/components/awakened_draconium_nugget,illustrated,
+draconicevolution,3.1.4.633,item/components/chaotic_core,illustrated,
+draconicevolution,3.1.4.633,item/components/chaotic_energy_core,illustrated,
+draconicevolution,3.1.4.633,item/components/draconic_energy_core,illustrated,
+draconicevolution,3.1.4.633,item/components/draconium_core,illustrated,
+draconicevolution,3.1.4.633,item/components/draconium_dust,illustrated,
+draconicevolution,3.1.4.633,item/components/draconium_ingot,illustrated,
+draconicevolution,3.1.4.633,item/components/draconium_nugget,illustrated,
+draconicevolution,3.1.4.633,item/components/dragon_heart,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,item/components/module_core,illustrated,
+draconicevolution,3.1.4.633,item/components/wyvern_core,illustrated,
+draconicevolution,3.1.4.633,item/components/wyvern_energy_core,illustrated,
+draconicevolution,3.1.4.633,item/creative_structure_spawner,illustrated,
+draconicevolution,3.1.4.633,item/crystal_binder,illustrated,
+draconicevolution,3.1.4.633,item/dislocator,illustrated,
+draconicevolution,3.1.4.633,item/equipment/bow_string,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,item/equipment/chaos_shader,review,Check shader or layer alignment and tint
+draconicevolution,3.1.4.633,item/equipment/chaotic_axe,illustrated,
+draconicevolution,3.1.4.633,item/equipment/chaotic_bow,illustrated,
+draconicevolution,3.1.4.633,item/equipment/chaotic_chestpeice,illustrated,
+draconicevolution,3.1.4.633,item/equipment/chaotic_hoe,illustrated,
+draconicevolution,3.1.4.633,item/equipment/chaotic_pickaxe,illustrated,
+draconicevolution,3.1.4.633,item/equipment/chaotic_shovel,illustrated,
+draconicevolution,3.1.4.633,item/equipment/chaotic_staff,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,item/equipment/chaotic_sword,illustrated,
+draconicevolution,3.1.4.633,item/equipment/draconic_axe,illustrated,
+draconicevolution,3.1.4.633,item/equipment/draconic_bow,illustrated,
+draconicevolution,3.1.4.633,item/equipment/draconic_chestpeice,illustrated,
+draconicevolution,3.1.4.633,item/equipment/draconic_hoe,illustrated,
+draconicevolution,3.1.4.633,item/equipment/draconic_pickaxe,illustrated,
+draconicevolution,3.1.4.633,item/equipment/draconic_shovel,illustrated,
+draconicevolution,3.1.4.633,item/equipment/draconic_staff,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,item/equipment/draconic_sword,illustrated,
+draconicevolution,3.1.4.633,item/equipment/shader_fallback_chaotic,review,Check shader or layer alignment and tint
+draconicevolution,3.1.4.633,item/equipment/shader_fallback_draconic,review,Check shader or layer alignment and tint
+draconicevolution,3.1.4.633,item/equipment/shader_fallback_wyvern,review,Check shader or layer alignment and tint
+draconicevolution,3.1.4.633,item/equipment/wyvern_axe,illustrated,
+draconicevolution,3.1.4.633,item/equipment/wyvern_bow,illustrated,
+draconicevolution,3.1.4.633,item/equipment/wyvern_chestpeice,illustrated,
+draconicevolution,3.1.4.633,item/equipment/wyvern_hoe,illustrated,
+draconicevolution,3.1.4.633,item/equipment/wyvern_pickaxe,illustrated,
+draconicevolution,3.1.4.633,item/equipment/wyvern_shovel,illustrated,
+draconicevolution,3.1.4.633,item/equipment/wyvern_staff,review,Check aspect and frame timing
+draconicevolution,3.1.4.633,item/equipment/wyvern_sword,illustrated,
+draconicevolution,3.1.4.633,item/info_tablet,illustrated,
+draconicevolution,3.1.4.633,item/magnet,illustrated,
+draconicevolution,3.1.4.633,item/module/chaotic,illustrated,
+draconicevolution,3.1.4.633,item/module/draconic,illustrated,
+draconicevolution,3.1.4.633,item/module/draconium,illustrated,
+draconicevolution,3.1.4.633,item/module/wyvern,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_axe,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_bow,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_bow01,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_bow02,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_bow03,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_bow_pulling_0,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_bow_pulling_1,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_bow_pulling_2,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_bow_pulling_e0,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_bow_pulling_e1,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_bow_pulling_e2,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_capacitor,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_chestpiece,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_hoe,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_pickaxe,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_shovel,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_staff,illustrated,
+draconicevolution,3.1.4.633,item/tools/chaotic_sword,illustrated,
+draconicevolution,3.1.4.633,item/tools/creative_capacitor,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_axe,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_bow,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_bow01,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_bow02,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_bow03,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_bow_pulling_0,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_bow_pulling_1,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_bow_pulling_2,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_bow_pulling_e0,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_bow_pulling_e1,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_bow_pulling_e2,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_capacitor,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_chestpiece,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_hoe,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_pickaxe,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_shovel,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_staff,illustrated,
+draconicevolution,3.1.4.633,item/tools/draconic_sword,illustrated,
+draconicevolution,3.1.4.633,item/tools/ender_arrow,illustrated,
+draconicevolution,3.1.4.633,item/tools/wyvern_axe,illustrated,
+draconicevolution,3.1.4.633,item/tools/wyvern_bow,illustrated,
+draconicevolution,3.1.4.633,item/tools/wyvern_bow01,illustrated,
+draconicevolution,3.1.4.633,item/tools/wyvern_bow02,illustrated,
+draconicevolution,3.1.4.633,item/tools/wyvern_bow03,illustrated,
+draconicevolution,3.1.4.633,item/tools/wyvern_bow_pulling_e0,illustrated,
+draconicevolution,3.1.4.633,item/tools/wyvern_bow_pulling_e1,illustrated,
+draconicevolution,3.1.4.633,item/tools/wyvern_bow_pulling_e2,illustrated,
+draconicevolution,3.1.4.633,item/tools/wyvern_capacitor,illustrated,
+draconicevolution,3.1.4.633,item/tools/wyvern_chestpiece,illustrated,
+draconicevolution,3.1.4.633,item/tools/wyvern_hoe,illustrated,
+draconicevolution,3.1.4.633,item/tools/wyvern_pickaxe,illustrated,
+draconicevolution,3.1.4.633,item/tools/wyvern_shovel,illustrated,
+draconicevolution,3.1.4.633,item/tools/wyvern_sword,illustrated,
+draconicevolution,3.1.4.633,item/un_bound_dislocator,illustrated,
+draconicevolution,3.1.4.633,models/crystal_base,review,Check mapped mesh UVs
+draconicevolution,3.1.4.633,models/crystal_no_shader,review,Check mapped mesh UVs
+draconicevolution,3.1.4.633,module/chaotic_aoe,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_damage,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_energy,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_energy_link,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_flight,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_jump,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_large_shield_capacity,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_proj_accuracy,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_proj_damage,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_proj_grav_comp,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_proj_penetration,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_proj_velocity,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_shield_capacity,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_shield_control,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_shield_recovery,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_speed,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_tree_harvest,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/chaotic_undying,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_aoe,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_auto_feed,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_damage,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_ender_collection,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_energy,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_energy_link,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_flight,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_jump,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_large_shield_capacity,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_proj_accuracy,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_proj_anti_immune,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_proj_damage,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_proj_grav_comp,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_proj_penetration,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_proj_velocity,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_shield_capacity,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_shield_control,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_shield_recovery,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_speed,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_tree_harvest,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconic_undying,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconium_aoe,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconium_auto_feed,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconium_damage,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconium_energy,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconium_jump,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/draconium_speed,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_aoe,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_aqua_adapt,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_auto_feed,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_auto_fire,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_cloaking,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_damage,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_ender_collection,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_energy,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_energy_link,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_flight,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_hill_step,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_jump,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_junk_filter,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_large_shield_capacity,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_mining_stability,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_night_vision,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_proj_accuracy,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_proj_damage,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_proj_grav_comp,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_proj_penetration,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_proj_velocity,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_shield_capacity,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_shield_control,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_shield_recovery,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_speed,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_tree_harvest,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,module/wyvern_undying,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,particle/energy_0,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/energy_1,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/energy_2,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/energy_3,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/energy_4,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/energy_beam_basic,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/energy_beam_draconic,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/energy_beam_highlight,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/energy_beam_wyvern,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/flame,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/orb2,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/orb3,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/particles,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/portal,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/reactor_beam,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/reactor_energy_beam,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spark_0,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spark_1,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spark_2,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spark_3,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spark_4,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spark_5,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spark_6,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spark_7,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spell_0,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spell_1,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spell_2,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spell_3,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spell_4,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spell_5,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spell_6,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/spell_7,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/todo/celestial_manipulator,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/todo/particle_generator,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/todo/particles,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,particle/white_orb,review,Check particle transparency and timing
+draconicevolution,3.1.4.633,special/lolnet_badge,review,Needs dedicated drawing or model verification
+draconicevolution,3.1.4.633,special/patreon_badge,review,Needs dedicated drawing or model verification

@@ -175,3 +175,4 @@ The per-mod archives were checked against the combined build at both sizes.
 | [wave7b](wave7b.csv) | 1 | 712 | 0 | 478 | 709 | 3 |
 | [wave7c](wave7c.csv) | 1 | 226 | 0 | 563 | 214 | 12 |
 | [wave7d](wave7d.csv) | 1 | 216 | 0 | 138 | 216 | 0 |
+| [wave7e](wave7e.csv) | 1 | 157 | 0 | 229 | 157 | 0 |
