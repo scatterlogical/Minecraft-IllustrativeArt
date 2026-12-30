@@ -156,12 +156,11 @@
     "height": 128
   },
   "assets/sgearmetalworks/textures/block/uru_metal_block": {
-    "width": 128,
-    "height": 1792,
+    "width": 64,
+    "height": 8896,
     "mcmeta": {
       "animation": {
-        "frametime": 20,
-        "interpolate": true
+        "frametime": 2
       }
     }
   }

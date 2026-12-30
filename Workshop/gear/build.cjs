@@ -71,17 +71,31 @@ const helpers=['blank','dummy_icon_main','part/dummy_icon_main','todo','error','
 const omit=[...helpers,'trident/model','shield_base']
 const keys=[]
 const dimensions={}
+const alignment=namespace==='silentgear'?require('../../Packs/silentgear/alignment.json'):{}
+const aligned=new Set()
 function save(name,body,w=128,h=w,mcmeta) {
   if(name.startsWith('studies/') && namespace!=='silentgear')return
   if(name.startsWith('assets/') && !name.startsWith('assets/'+namespace+'/'))return
   if(dimensions[name])throw new Error('Duplicate '+name)
+  const key=name.slice(('assets/'+namespace+'/textures/').length)
+  if(name.startsWith('assets/')&&alignment[key]){
+    const paint=require('../alignment/index.cjs')
+    const tools=require('../fittings.cjs')(require('../base.cjs'))
+    const replacement=paint(tools,namespace,key,alignment[key])
+    body=replacement.body
+    w=replacement.w
+    h=replacement.h
+    aligned.add(key)
+  }
   const scale=name.includes('/textures/gui/')?4:
     /textures\/(models|entity)\/|item\/(trident\/model|shield_base)$/.test(name)?8:1
   dimensions[name]={width:w*scale,height:h*scale,mcmeta}
   if(!body) throw new Error('No drawing for '+name)
   const dest=path.join('svg',name+'.svg')
   fs.mkdirSync(path.dirname(dest),{recursive:true})
-  fs.writeFileSync(dest,svg(body,w,h))
+  const document=svg(body,w,h)
+  fs.writeFileSync(dest,aligned.has(key)?document.replace('<svg ','<svg xmlns:xlink="http://www.w3.org/1999/xlink" '):
+    document)
   keys.push(name)
 }
 for(const key of inventory){
@@ -107,6 +121,7 @@ for(const moduleName of ['terrain','machines','armour','entity','interface']){
     save(key.startsWith('studies/')?key:'assets/'+key,body,w,h,mcmeta)
   }
 }
+if(aligned.size!==Object.keys(alignment).length)throw Error('Stale UV repair')
 const rest=fs.readFileSync('more.txt','utf8').trim().split(/\r?\n/)
 const expected=[...inventory.filter(x=>!helpers.includes(x.split('/item/')[1])),
   ...rest.filter(x=>!(/\/frames\/|\/todo$|\/armor\/empty$|\/color_palettes\//.test(x)))]

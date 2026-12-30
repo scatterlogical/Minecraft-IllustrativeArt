@@ -1,0 +1,6 @@
+{
+  "block/barrel_side_packed": {"kind":"join","grid":[16,16,1,1],"dye":"c61","poses":["75256b3a55b20a"]},
+  "block/barrel_side_tintable_accent": {"kind":"join","grid":[16,16,1,1],"dye":"g9","poses":["bbe137c70ed04d"]},
+  "block/barrel_top_tintable_accent": {"kind":"join","grid":[16,16,1,1],"dye":"g9","poses":["22d8056150be07"]},
+  "block/decoration_table": {"kind":"join","grid":[64,64,1,1],"dye":"d51","poses":["19c248c26f0f12"]}
+}

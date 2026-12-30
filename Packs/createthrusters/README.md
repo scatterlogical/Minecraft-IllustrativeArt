@@ -2,7 +2,7 @@
 
 Standalone illustrated resource pack for Create Thrusters 2.0-pre-release-4 on Minecraft Java 1.21.1.
 This folder contains its own artwork generator and build tools. No donor artwork is required.
-The pack supplies 325 of 353 inventory paths. See the generated coverage.csv for individual decisions.
+The pack supplies 334 of 353 inventory paths. See the generated coverage.csv for individual decisions.
 Some interface and mesh layouts use the 2.2.3 reference and need testing with the target prerelease.
 
 ## Build

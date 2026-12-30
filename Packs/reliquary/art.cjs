@@ -6,9 +6,9 @@ module.exports=kit=>{
   path(l,4,'M0 11L31 2 77 19 99 16 128 11V16L77 27 32 11 0 16Z')+gem(z,22+j*27,15,.32)))))
  const art={
   'block/xp_flowing':()=>
-   fluid(7),
+   fluid(32),
   'block/xp_still':()=>
-   fluid(14),
+   fluid(32),
   'mob_effect/cure':()=>
    flask(l)+spark(q,81,78,.54),
   'mob_effect/pacification':()=>

@@ -1,0 +1,9 @@
+{
+  "attachment/attractor_stuffed": {"kind":"alloy","grid":[32,32,1,1],"dye":"v41","poses":["3e286b7b02a8fe"]},
+  "attachment/extractor_stuffed": {"kind":"alloy","grid":[32,32,1,1],"dye":"a41","poses":["5fceb5c0702d0c"]},
+  "pipe/ev_cable/connector": {"kind":"alloy","grid":[32,32,1,1],"dye":"b21","poses":["8b6a06ed51c75d"]},
+  "pipe/hv_cable/connector": {"kind":"alloy","grid":[32,32,1,1],"dye":"o22","poses":["538ee529834dfa"]},
+  "pipe/lv_cable/connector": {"kind":"alloy","grid":[32,32,1,1],"dye":"r20","poses":["bb5ef967d0f8a3"]},
+  "pipe/mv_cable/connector": {"kind":"alloy","grid":[32,32,1,1],"dye":"e22","poses":["fe716c271c0e83"]},
+  "pipe/superconductor_cable/connector": {"kind":"alloy","grid":[32,32,1,1],"dye":"g2","poses":["c78c95997ab3c4"]}
+}

@@ -4,7 +4,8 @@ module.exports=(k,items,blocks)=>{
   const strip=(name,template)=>{
     const [hex,opacity,gas]=template?['bcbcbc',255,+name.includes('steam')]:fluids[name]
     const m=ramp(hex)
-    const frames=template?({lava_like:20,steam_like:16,plasma_like:32,water_like:32})[name]:8
+    const frames=template?({lava_like:20,steam_like:16,plasma_like:32,water_like:32})[name]:
+      name==='soldering_alloy'?20:/^(high_pressure_)?(heavy_water_)?steam$/.test(name)?16:32
     const plasma=/plasma|uu_matter/.test(name)
     const viscous=/rubber|molten|lava|glue|nylon|poly/.test(name)
     const frame=i=>{
@@ -28,7 +29,11 @@ module.exports=(k,items,blocks)=>{
       }))
     }
     const strip={w:128,h:128*frames,body:around(frames,i=>at(0,128*i,frame(i)))}
-    if(!template)strip.mcmeta={animation:{frametime:4,interpolate:true}}
+    if(!template){
+      const animation={frametime:2}
+      if(frames===20)animation.frames=Array.from({length:38},(_,i)=>i<20?i:38-i)
+      strip.mcmeta={animation}
+    }
     return strip
   }
   const progress=(name)=>{

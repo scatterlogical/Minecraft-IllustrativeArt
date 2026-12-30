@@ -97,8 +97,5 @@ module.exports=(kit,art)=>{
       ok(238,238,18)+horizontal(85,242,91)+times(3,i=>tile([steel,brass,teal][i],231,102+i*18,21,18)))
     if(id==='assign_machine_recipes')return fixed(frame(0,0,190,177)+tile(soot,27,31,132,12)+
       tile(soot,12,50,156,102)+fit(176,180,14,12,ok(0,0,128)),190,192)
-    if(id==='analogue_controller/analogue_controller')return fixed(frame(0,0,246,220,copper)+
-      frame(28,223,174,97)+grid(35,239)+slot(1,323,coral)+slot(19,323,sky)+
-      tile(brass,60,322,13,14)+tile(steel,73,322,13,14),246,340)
   }
 }

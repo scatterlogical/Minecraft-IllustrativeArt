@@ -1492,9 +1492,9 @@ const layouts = {
 const timing = {
   dubios_container:[16,{"frametime":1,"frames":[0,0,0,0,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]}],
   fluid_gas_dark:[30,{"frametime":3}],
-  fluid_molten:[32,{"frametime":8,"interpolate":true}],
+  fluid_molten:[30,{"frametime":8,"interpolate":true}],
   fluid_molten_colorshifting:[16,{"frametime":1}],
-  fluid_roiling_plasma:[32,{"frametime":2,"interpolate":true}],
+  fluid_roiling_plasma:[30,{"frametime":2,"interpolate":true}],
   fluid_steam:[30,{"frametime":1}],
   fluid_strange_mixture:[30,{"frametime":3,"interpolate":true}],
   fluid_strange_pale_2:[30,{"frametime":1}],

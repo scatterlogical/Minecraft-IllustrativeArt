@@ -154,7 +154,7 @@ const timing={
   'block/machines/replicator/overlay_front_active':[10,2],
   'block/machines/steam_quarry/overlay_front_active':[3,3],
   'block/machines/steam_turbine/overlay_front_active':[4,2],
-  'block/machines/runic_multis/overlay_front_active':[4,1],
+  'block/machines/runic_multis/overlay_front_active':[4,8],
   'block/trash_can':[20,2],
   'block/machines/water_pump/overlay_side_active':[4,2],
   'item/singularity':[8,1],

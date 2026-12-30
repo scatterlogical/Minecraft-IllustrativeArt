@@ -20,4 +20,4 @@ The [shared generators](../../Workshop/gear/) use this folder's items.txt and mo
 Edit the generators for permanent changes. To render hand-edited SVGs, skip the first command.
 Rebuild.cmd regenerates the SVGs and overwrites hand edits.
 
-The atlas filter excludes 139 loose Uru frames. The animated strip has 14 frames.
+The atlas filter excludes 139 loose Uru frames. The illustrated strip has 139 frames at two ticks per frame.

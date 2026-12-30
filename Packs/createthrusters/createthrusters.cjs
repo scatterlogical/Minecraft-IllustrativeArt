@@ -118,6 +118,7 @@ module.exports=(kit,paths)=>{
       disc(coral,27,90,15),scm:rotors(steel,4),settings:cog(steel,8,52)
   }
   const consoleSheet=require('./create-console.cjs')(kit,{cross,scope,arrow,compass,coral,sky,page,signal})
+  const flight=require('./flight.cjs')(kit,coral,sky)
   function gui(id){
     if(id.startsWith('apps/styles/')){
       if(id.endsWith('_map'))return {skip:'Tablet window hit-test colour map must retain exact pixel IDs.'}
@@ -140,7 +141,7 @@ module.exports=(kit,paths)=>{
       return fixed(plate(steel,0,0,w,h,4)+plate(soot,6,6,w-12,h-12,3)+
         times(4,i=>pin(i%2?w-6:6,i>>1?h-6:6,.58)),w,h)
     }
-    const sheet=consoleSheet(id)
+    const sheet=flight(id)||consoleSheet(id)
     if(sheet)return sheet
     return {skip:'Composite GUI '+id+' uses separate control regions and offsets not verified for pre-release 4.'}
   }
@@ -245,7 +246,8 @@ module.exports=(kit,paths)=>{
       if(parts[0]==='entity')return {skip:'Preserve the individual contributor skin for '+name+'.'}
       if(name==='physics_goggles_layer_2')return {skip:'Empty second armour layer.'}
       if(name==='physics_goggles_layer_1')return fixed(fit(144,41,64,20,goggles),256,128)
-      return {skip:'Pilot cap uses a custom mesh with unverified UVs.'}
+      if(name==='pilot_cap')return flight(name)
+      throw new Error('Unknown model '+key)
     }
     if(domain==='item'){
       if(itemsByName[name])return fixed(itemsByName[name])
@@ -364,7 +366,7 @@ module.exports=(kit,paths)=>{
     if(block[name])return pad(...block[name])
     if(name==='blackstone_casing_connected')return joining(name)
     if(name==='side_connected')return joining(name,2)
-    if(name==='texture')return {skip:'Unidentified UV strip for a 4 by 8 pixel region.'}
+    if(name==='texture')return flight(name)
     throw new Error('Unknown entry '+key)
   }
   for(const key of paths)items[key]=produce(key)

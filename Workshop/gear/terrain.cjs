@@ -57,22 +57,24 @@ module.exports=kit=>{
     const treatment=['tyrian_steel','azure_electrum','crimson_steel'].includes(name)?seal(m):''
     tile(name+'_block',slabs(m)+treatment+(name==='bort'?at(66,60,gem(m),-10,1.79):''))
   }
-  // A blue-white reflection crosses the face and catches the inset. Fourteen seconds per loop.
+  // A blue-white reflection crosses the face and catches the inset. Keep the original 278-tick cycle.
   const uru=oreMetal.uru_metal
   const reflections=p(uru,[
     [4,'M0 8 L51 8 -29 119 -82 119Z'],
     [5,'M28 8 L44 8 -36 119 -62 119Z M-13 8 L-7 8 -87 119 -95 119Z']
   ])
   const gleam=p(uru,[[5,'M0 -12 L3 -3 12 0 3 2 0 12 -2 3 -11 0 -2 -2Z']])
-  const frames=Array.from({length:14},(_,index)=>{
-    const flash=Math.max(0,1-Math.abs(index-6)/3)
-    const ray=kit.clip('uru-shine-'+index,'M14 15H113V112H14Z',at(index*23-58,0,reflections))
+  // Keep the long strip below the texture limit on both exports.
+  const frames=Array.from({length:139},(_,index)=>{
+    const phase=index*14/139
+    const flash=Math.max(0,1-Math.abs(phase-6)/3)
+    const ray=kit.clip('uru-shine-'+index,'M14 15H113V112H14Z',at(phase*23-58,0,reflections))
     const inset=kit.alpha(flash*.85,p(uru,[[4,'M51 68 L71 51 78 59 61 76Z']]))
     const flare=flash?at(77,40,gleam,0,flash):''
     return at(0,128*index,slabs(uru)+kit.alpha(.39,ray)+seal(uru)+inset+flare)
   })
   result['sgearmetalworks/textures/block/uru_metal_block']={
-    body:frames.join(''),w:128,h:128*frames.length,mcmeta:{animation:{frametime:20,interpolate:true}}
+    body:g('scale(.5)',frames.join('')),w:64,h:64*frames.length,mcmeta:{animation:{frametime:2}}
   }
   const fused=m=>{
     const crystal=gem(m)

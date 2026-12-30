@@ -2,7 +2,7 @@
 import json
 import struct
 from pathlib import Path
-from zipfile import ZIP_DEFLATED, ZipFile
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path.cwd()
 manifest = json.loads((ROOT / 'pack.json').read_text())
@@ -39,16 +39,20 @@ atlas = {'sources': sources}
 for size in (64, 128):
     target = ROOT / f'Illustrated-{namespace}-{size}x.zip'
     with ZipFile(target, 'w', ZIP_DEFLATED, compresslevel=9) as output:
+        def store(path, data):
+            info = ZipInfo(path, (2026, 12, 30, 0, 0, 0))
+            output.writestr(info, data, compress_type=ZIP_DEFLATED, compresslevel=9)
+
         label = f"{manifest['name']} | {size}x | Illustrated edition"
-        output.writestr('pack.mcmeta', json.dumps({'pack': {'pack_format': 34, 'description': label}}))
-        output.write(ROOT / 'png' / str(size) / (manifest['icon'] + '.png'), 'pack.png')
-        output.writestr('assets/minecraft/atlases/blocks.json', json.dumps(atlas, indent=2))
+        store('pack.mcmeta', json.dumps({'pack': {'pack_format': 34, 'description': label}}))
+        store('pack.png', (ROOT / 'png' / str(size) / (manifest['icon'] + '.png')).read_bytes())
+        store('assets/minecraft/atlases/blocks.json', json.dumps(atlas, indent=2))
         for name, data in models.items():
-            output.writestr(name, json.dumps(data, indent=2))
+            store(name, json.dumps(data, indent=2))
         for key in textures:
-            output.write(ROOT / 'png' / str(size) / (key + '.png'), key + '.png')
+            store(key + '.png', (ROOT / 'png' / str(size) / (key + '.png')).read_bytes())
             if key in animations:
-                output.writestr(key + '.png.mcmeta', json.dumps(animations[key], indent=2))
+                store(key + '.png.mcmeta', json.dumps(animations[key], indent=2))
     with ZipFile(target) as check:
         expected = len(models) + len(textures) + len(animations) + 3
         assert len(set(check.namelist())) == len(check.namelist()) == expected
