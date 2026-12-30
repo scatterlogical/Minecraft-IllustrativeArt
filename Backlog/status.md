@@ -131,3 +131,14 @@ Client checks for this wave include yellow archwood leaf tint, spell and equipme
 compass directions, Tempad charge placement, NeoVitae casings and Twilight Forest moon phases.
 The animated yellow archwood logs, most Relics equipment and the Waystones model sheets still
 use their original textures. The per-batch CSVs list the individual decisions.
+
+## Wave 6
+
+Each row links to the path decisions for one batch. Run Workshop/Run.cmd with the batch ID.
+Atlas counts compare frame count and aspect ratio against Full ObservedAtlas v1.7.
+Unobserved artwork needs client verification. Timing and UV alignment are unverified in game.
+The per-mod archives were checked against the combined build at both sizes.
+
+| Batch | Packs | Illustrated | Native | Review | Atlas matches | Unobserved |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [wave6a](wave6a.csv) | 1 | 324 | 0 | 265 | 324 | 0 |

@@ -1,0 +1,590 @@
+namespace,version,path,treatment,note
+enderio,8.2.12-beta,block/advanced_capacitor_bank,illustrated,
+enderio,8.2.12-beta,block/alloy_smelter_front,illustrated,
+enderio,8.2.12-beta,block/alloy_smelter_front_active,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/basic_capacitor_bank,illustrated,
+enderio,8.2.12-beta,block/capacitor_additionals/1x1_full,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/capacitor_bank_bar_end,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/capacitor_bank_bar_energy,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/capacitor_bank_bar_full,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/corner_bl,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/corner_br,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/corner_tl,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/corner_tr,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/full,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/side_b,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/side_l,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/side_r,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/side_t,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/small_d,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/small_l,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/small_lr,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/small_r,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/small_u,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/capacitor_additionals/small_ud,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/clear_glass,illustrated,
+enderio,8.2.12-beta,block/cloud_seed_concentrated_flowing,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/cloud_seed_concentrated_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/cloud_seed_flowing,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/cloud_seed_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/conductive_alloy_block,illustrated,
+enderio,8.2.12-beta,block/conduit/chemical,illustrated,
+enderio,8.2.12-beta,block/conduit/dense_me,illustrated,
+enderio,8.2.12-beta,block/conduit/ender_chemical,illustrated,
+enderio,8.2.12-beta,block/conduit/ender_energy,illustrated,
+enderio,8.2.12-beta,block/conduit/ender_fluid,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/conduit/energy,illustrated,
+enderio,8.2.12-beta,block/conduit/enhanced_energy,illustrated,
+enderio,8.2.12-beta,block/conduit/fluid,illustrated,
+enderio,8.2.12-beta,block/conduit/heat,illustrated,
+enderio,8.2.12-beta,block/conduit/item,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/conduit/me,illustrated,
+enderio,8.2.12-beta,block/conduit/pressurized_chemical,illustrated,
+enderio,8.2.12-beta,block/conduit/pressurized_fluid,illustrated,
+enderio,8.2.12-beta,block/conduit/redstone,illustrated,
+enderio,8.2.12-beta,block/conduit/redstone_active,illustrated,
+enderio,8.2.12-beta,block/conduit/rs,illustrated,
+enderio,8.2.12-beta,block/conduit_box,illustrated,
+enderio,8.2.12-beta,block/conduit_connector,illustrated,
+enderio,8.2.12-beta,block/conduit_facade_overlay,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/copper_alloy_block,illustrated,
+enderio,8.2.12-beta,block/crafter_front,illustrated,
+enderio,8.2.12-beta,block/crafter_front_active,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/crafter_side,illustrated,
+enderio,8.2.12-beta,block/crafter_top,illustrated,
+enderio,8.2.12-beta,block/creative_capacitor_bank,illustrated,
+enderio,8.2.12-beta,block/creative_power,illustrated,
+enderio,8.2.12-beta,block/ctm/advanced_capacitor_bank_center,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/advanced_capacitor_bank_empty,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/advanced_capacitor_bank_horizontal,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/advanced_capacitor_bank_vertical,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/basic_capacitor_bank_center,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/basic_capacitor_bank_empty,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/basic_capacitor_bank_horizontal,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/basic_capacitor_bank_vertical,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/clear_glass/center,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/clear_glass/empty,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/clear_glass/horizontal,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/clear_glass/particle,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/clear_glass/vertical,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/fused_quartz/center,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/fused_quartz/empty,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/fused_quartz/horizontal,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/fused_quartz/particle,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/fused_quartz/vertical,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/vibrant_capacitor_bank_center,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/vibrant_capacitor_bank_empty,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/vibrant_capacitor_bank_horizontal,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/ctm/vibrant_capacitor_bank_vertical,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/dark_steel_bars,illustrated,
+enderio,8.2.12-beta,block/dark_steel_block,illustrated,
+enderio,8.2.12-beta,block/dark_steel_door_bottom,illustrated,
+enderio,8.2.12-beta,block/dark_steel_door_top,illustrated,
+enderio,8.2.12-beta,block/dark_steel_ladder,illustrated,
+enderio,8.2.12-beta,block/dark_steel_pressure_plate,illustrated,
+enderio,8.2.12-beta,block/dark_steel_trapdoor,illustrated,
+enderio,8.2.12-beta,block/dew_of_the_void_flowing,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/dew_of_the_void_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/dialing_device_button,illustrated,
+enderio,8.2.12-beta,block/dish1,illustrated,
+enderio,8.2.12-beta,block/dish2,illustrated,
+enderio,8.2.12-beta,block/drain_front,illustrated,
+enderio,8.2.12-beta,block/drain_front_active,illustrated,
+enderio,8.2.12-beta,block/empty_chassis,illustrated,
+enderio,8.2.12-beta,block/enchanter,illustrated,
+enderio,8.2.12-beta,block/end_steel_bars,illustrated,
+enderio,8.2.12-beta,block/end_steel_block,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/end_steel_machine_chassis,illustrated,
+enderio,8.2.12-beta,block/ender_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/enderface,illustrated,
+enderio,8.2.12-beta,block/energetic_alloy_block,illustrated,
+enderio,8.2.12-beta,block/energetic_side,illustrated,
+enderio,8.2.12-beta,block/energetic_top,illustrated,
+enderio,8.2.12-beta,block/enhanced_extension_bars,illustrated,
+enderio,8.2.12-beta,block/enhanced_machine_back,illustrated,
+enderio,8.2.12-beta,block/enhanced_machine_bottom,illustrated,
+enderio,8.2.12-beta,block/enhanced_machine_chassis,illustrated,
+enderio,8.2.12-beta,block/enhanced_machine_side,illustrated,
+enderio,8.2.12-beta,block/enhanced_machine_top,illustrated,
+enderio,8.2.12-beta,block/ensouled_chassis,illustrated,
+enderio,8.2.12-beta,block/ensouled_machine_chassis,illustrated,
+enderio,8.2.12-beta,block/farming_station_side,illustrated,
+enderio,8.2.12-beta,block/fire_water_flowing,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/fire_water_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/fluid_tank,illustrated,
+enderio,8.2.12-beta,block/fused_quartz,illustrated,
+enderio,8.2.12-beta,block/glazed_nether_brick,illustrated,
+enderio,8.2.12-beta,block/glowstone_flowing,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/glowstone_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/hollow_core_frame,illustrated,
+enderio,8.2.12-beta,block/hollow_core_frame_inner,illustrated,
+enderio,8.2.12-beta,block/hootch_flowing,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/hootch_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/impulse_hopper_front,illustrated,
+enderio,8.2.12-beta,block/impulse_hopper_front_active,illustrated,
+enderio,8.2.12-beta,block/industrial_insulation,illustrated,
+enderio,8.2.12-beta,block/item_conduit_in,illustrated,
+enderio,8.2.12-beta,block/item_conduit_in_out_in,illustrated,
+enderio,8.2.12-beta,block/item_conduit_in_out_out,illustrated,
+enderio,8.2.12-beta,block/item_conduit_out,illustrated,
+enderio,8.2.12-beta,block/liquid_darkness_flowing,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/liquid_darkness_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/liquid_sunshine_flowing,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/liquid_sunshine_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/machine_back,illustrated,
+enderio,8.2.12-beta,block/machine_bottom,illustrated,
+enderio,8.2.12-beta,block/machine_side,illustrated,
+enderio,8.2.12-beta,block/machine_top,illustrated,
+enderio,8.2.12-beta,block/niard_front,illustrated,
+enderio,8.2.12-beta,block/nutrient_distillation_flowing,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/nutrient_distillation_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/overlay/disabled,illustrated,
+enderio,8.2.12-beta,block/overlay/pull,illustrated,
+enderio,8.2.12-beta,block/overlay/push,illustrated,
+enderio,8.2.12-beta,block/overlay/push_pull,illustrated,
+enderio,8.2.12-beta,block/overlay/selected_face,illustrated,
+enderio,8.2.12-beta,block/painting_machine_front,illustrated,
+enderio,8.2.12-beta,block/painting_machine_front_active,illustrated,
+enderio,8.2.12-beta,block/powered_spawner_front,illustrated,
+enderio,8.2.12-beta,block/powered_spawner_front_active,illustrated,
+enderio,8.2.12-beta,block/pressurized_fluid_tank,illustrated,
+enderio,8.2.12-beta,block/pulsating_alloy_block,illustrated,
+enderio,8.2.12-beta,block/pulsating_side,illustrated,
+enderio,8.2.12-beta,block/pulsating_top,illustrated,
+enderio,8.2.12-beta,block/redstone_alloy_block,illustrated,
+enderio,8.2.12-beta,block/reinforced_obsidian_block,illustrated,
+enderio,8.2.12-beta,block/rocket_fuel_flowing,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/rocket_fuel_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/sag_mill_front,illustrated,
+enderio,8.2.12-beta,block/sag_mill_front_active,illustrated,
+enderio,8.2.12-beta,block/slice_and_splice_front,illustrated,
+enderio,8.2.12-beta,block/slice_and_splice_front_active,illustrated,
+enderio,8.2.12-beta,block/soul_binder_front,illustrated,
+enderio,8.2.12-beta,block/soul_binder_front_active,illustrated,
+enderio,8.2.12-beta,block/soul_chain,illustrated,
+enderio,8.2.12-beta,block/soul_engine_front,illustrated,
+enderio,8.2.12-beta,block/soul_engine_front_active,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/soul_machine_back,illustrated,
+enderio,8.2.12-beta,block/soul_machine_bottom,illustrated,
+enderio,8.2.12-beta,block/soul_machine_side,illustrated,
+enderio,8.2.12-beta,block/soul_machine_top,illustrated,
+enderio,8.2.12-beta,block/soularium_block,illustrated,
+enderio,8.2.12-beta,block/soularium_pressure_plate,illustrated,
+enderio,8.2.12-beta,block/soulless_machine_chassis,illustrated,
+enderio,8.2.12-beta,block/stirling_generator_front,illustrated,
+enderio,8.2.12-beta,block/stirling_generator_front_active,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/tintable,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,block/travel_anchor_backdrop,illustrated,
+enderio,8.2.12-beta,block/vacuum_portal,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/vapor_of_levity_flowing,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/vapor_of_levity_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/vat_back,illustrated,
+enderio,8.2.12-beta,block/vat_front,illustrated,
+enderio,8.2.12-beta,block/vat_top,illustrated,
+enderio,8.2.12-beta,block/vibrant_alloy_block,illustrated,
+enderio,8.2.12-beta,block/vibrant_capacitor_bank,illustrated,
+enderio,8.2.12-beta,block/vibrant_side,illustrated,
+enderio,8.2.12-beta,block/vibrant_top,illustrated,
+enderio,8.2.12-beta,block/void_chassis,illustrated,
+enderio,8.2.12-beta,block/wired_charger_front,illustrated,
+enderio,8.2.12-beta,block/wireless_charger_front,illustrated,
+enderio,8.2.12-beta,block/wireless_charger_front_active,illustrated,
+enderio,8.2.12-beta,block/xp_juice_flowing,review,Check aspect and frame timing
+enderio,8.2.12-beta,block/xp_juice_still,review,Check aspect and frame timing
+enderio,8.2.12-beta,gui/chemicalbackground,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/conduit,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/fluidbackground,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/icons,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/icons/blacklist,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/icons/buttons,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/icons/jei.grinding_ball,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/icons/range_buttons,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/icons/visibility_buttons,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/icons/weather_rain,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/icons/weather_sun,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/icons/weather_thunder,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/jei_infinity,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/alloy_smelter_alloy,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/alloy_smelter_auto,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/alloy_smelter_furnace,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/attractor,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/augmented_travel_accessable,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/aversion,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/buffer_full,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/capacitor_bank,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/combustion_gen,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/crafter,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/creative_spawner_admin,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/creative_spawner_user,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/dialing_device,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/drain,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/enchanter,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/experience_obelisk,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/farm_station,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/impulse_hopper,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/inhibitor,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/killer_joe,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/lava_generator,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/niard,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/painter,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/painting_machine,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/powered_spawner_capture,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/powered_spawner_spawn,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/relocator,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/sag_mill,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/slice_and_splice,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/soul_binder,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/soul_engine,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/stirling_generator,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/tank,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/tele_pad,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/transceiver_channel_select,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/transceiver_general,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/travel_accessible,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/travel_anchor,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/travel_auth,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/vacuum_chest,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/vat,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/weather_obelisk,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/wired_charger,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/wired_charger_baubles,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/wireless_charger,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/xp_obelisk,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screen/xp_vacuum,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screens/filter_1x9,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screens/filter_2x9,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screens/filter_3x9,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/screens/filter_4x9,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/buttons/io_config,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/buttons/io_config_overlay,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/buttons/minus_small,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/buttons/move_fluid,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/buttons/neighbour,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/buttons/plus_small,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/buttons/void_fluid,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/buttons/xp_add_all,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/buttons/xp_add_multi,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/buttons/xp_add_one,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/buttons/xp_remove_all,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/buttons/xp_remove_multi,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/buttons/xp_remove_one,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/chemical,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/dense_me,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/ender_chemical,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/ender_energy,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/ender_fluid,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/ender_item,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/energy,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/enhanced_energy,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/enhanced_item,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/fluid,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/heat,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/item,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/me,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/pressurized_chemical,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/pressurized_fluid,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/redstone,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/conduit_icon/rs,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/allow_list,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/alloy_smelter_mode/all,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/alloy_smelter_mode/alloys,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/alloy_smelter_mode/furnace,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/back,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/configure,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/ignore,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/is_damageable,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/more_than_25,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/more_than_50,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/more_than_75,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/not_damageable,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/not_damaged,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/only_damaged,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/up_to_25,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/up_to_50,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/damage_filter_mode/up_to_75,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/decrease,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/deny_list,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/dye_color/black,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/dye_color/blue,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/dye_color/brown,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/dye_color/cyan,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/dye_color/gray,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/dye_color/green,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/dye_color/light_blue,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/dye_color/light_gray,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/dye_color/lime,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/dye_color/magenta,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/dye_color/orange,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/dye_color/pink,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/dye_color/purple,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/dye_color/red,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/dye_color/white,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/dye_color/yellow,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/glass_collision/animals_block,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/glass_collision/animals_pass,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/glass_collision/mobs_block,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/glass_collision/mobs_pass,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/glass_collision/players_block,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/glass_collision/players_pass,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/glass_lighting/blocking,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/glass_lighting/emitting,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/ignore_components,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/increase,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/machine_state_type/active,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/machine_state_type/disabled,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/machine_state_type/error,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/machine_state_type/idle,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/machine_state_type_new/active,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/machine_state_type_new/disabled,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/machine_state_type_new/error,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/machine_state_type_new/idle,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/match_components,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/powered_spawner_mode/capture,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/powered_spawner_mode/spawn,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/range_disable,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/range_enable,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/redstone_control/active_with_signal,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/redstone_control/active_without_signal,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/redstone_control/always_active,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/redstone_control/never_active,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/round_robin_disabled,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/round_robin_enabled,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/self_feed_disabled,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/icon/self_feed_enabled,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/screen/alloy_smelter/lit_progress,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/screen/painting_machine/progress,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/screen/powered_spawner/capture_progress,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/screen/powered_spawner/spawn_progress,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/screen/sag_mill/grinding_ball_durability,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/screen/sag_mill/progress,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/screen/slice_and_splice/progress,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/screen/travel_anchor/not_visible,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/screen/travel_anchor/visible,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/vat_cover,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/widget/energy_bar_error,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/sprites/widget/energy_bar_fill,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/viewer/alloy_smelter,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/viewer/sag_mill,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/viewer/slice_and_splice,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,gui/widgets,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,item/advanced_item_filter,illustrated,
+enderio,8.2.12-beta,item/animal_token,illustrated,
+enderio,8.2.12-beta,item/basic_capacitor,illustrated,
+enderio,8.2.12-beta,item/basic_capacitor_special2,illustrated,
+enderio,8.2.12-beta,item/basic_chemical_filter,illustrated,
+enderio,8.2.12-beta,item/basic_fluid_filter,illustrated,
+enderio,8.2.12-beta,item/basic_item_filter,illustrated,
+enderio,8.2.12-beta,item/basic_soul_filter,illustrated,
+enderio,8.2.12-beta,item/big_advanced_filter,review,Check aspect and frame timing
+enderio,8.2.12-beta,item/big_advanced_item_filter,review,Check aspect and frame timing
+enderio,8.2.12-beta,item/big_entity_filter,illustrated,
+enderio,8.2.12-beta,item/big_filter,illustrated,
+enderio,8.2.12-beta,item/big_item_filter,illustrated,
+enderio,8.2.12-beta,item/broken_spawner,illustrated,
+enderio,8.2.12-beta,item/clayed_glowstone,illustrated,
+enderio,8.2.12-beta,item/cold_fire_igniter,illustrated,
+enderio,8.2.12-beta,item/conductive_alloy_grinding_ball,illustrated,
+enderio,8.2.12-beta,item/conductive_alloy_ingot,illustrated,
+enderio,8.2.12-beta,item/conductive_alloy_nugget,illustrated,
+enderio,8.2.12-beta,item/conduit_binder,illustrated,
+enderio,8.2.12-beta,item/conduit_binder_composite,illustrated,
+enderio,8.2.12-beta,item/conduit_facade,illustrated,
+enderio,8.2.12-beta,item/conduit_facade_hardened,illustrated,
+enderio,8.2.12-beta,item/conduit_facade_transparent,illustrated,
+enderio,8.2.12-beta,item/conduit_facade_transparent_hardened,illustrated,
+enderio,8.2.12-beta,item/conduit_probe_copy,illustrated,
+enderio,8.2.12-beta,item/conduit_probe_probe,illustrated,
+enderio,8.2.12-beta,item/confusing_powder,illustrated,
+enderio,8.2.12-beta,item/coordinate_selector,illustrated,
+enderio,8.2.12-beta,item/copper_alloy_grinding_ball,review,Check aspect and frame timing
+enderio,8.2.12-beta,item/copper_alloy_ingot,illustrated,
+enderio,8.2.12-beta,item/copper_alloy_nugget,illustrated,
+enderio,8.2.12-beta,item/creative_tab_icon,illustrated,
+enderio,8.2.12-beta,item/dark_bimetal_gear,illustrated,
+enderio,8.2.12-beta,item/dark_steel_axe,illustrated,
+enderio,8.2.12-beta,item/dark_steel_boots,illustrated,
+enderio,8.2.12-beta,item/dark_steel_bow_pulling_0,illustrated,
+enderio,8.2.12-beta,item/dark_steel_bow_pulling_1,illustrated,
+enderio,8.2.12-beta,item/dark_steel_bow_pulling_2,illustrated,
+enderio,8.2.12-beta,item/dark_steel_bow_standby,illustrated,
+enderio,8.2.12-beta,item/dark_steel_chestplate,illustrated,
+enderio,8.2.12-beta,item/dark_steel_crook,illustrated,
+enderio,8.2.12-beta,item/dark_steel_door,illustrated,
+enderio,8.2.12-beta,item/dark_steel_grinding_ball,illustrated,
+enderio,8.2.12-beta,item/dark_steel_hand,illustrated,
+enderio,8.2.12-beta,item/dark_steel_helmet,illustrated,
+enderio,8.2.12-beta,item/dark_steel_ingot,illustrated,
+enderio,8.2.12-beta,item/dark_steel_leggings,illustrated,
+enderio,8.2.12-beta,item/dark_steel_nugget,illustrated,
+enderio,8.2.12-beta,item/dark_steel_pickaxe,illustrated,
+enderio,8.2.12-beta,item/dark_steel_shears,illustrated,
+enderio,8.2.12-beta,item/dark_steel_sword,illustrated,
+enderio,8.2.12-beta,item/dark_steel_treetap,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_blank,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_direct,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_elytra,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_empowered_1,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_empowered_2,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_empowered_3,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_empowered_4,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_fork,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_glider,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_gogglesofrevealing,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_inv,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_inv1,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_inv2,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_jump_1,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_jump_2,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_nightvision,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_padding,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_penetration_1,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_penetration_2,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_solar_1,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_solar_2,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_solar_3,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_sounddetector,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_speedboost1,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_speedboost2,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_speedboost3,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_spoon,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_step_assist,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_swim,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_thaumaturge_robes_chest,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_thaumaturge_robes_feet,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_thaumaturge_robes_legs,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_tnt,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_tnt1,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_tnt2,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_tnt3,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_tnt4,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_top,illustrated,
+enderio,8.2.12-beta,item/dark_steel_upgrade_travel,illustrated,
+enderio,8.2.12-beta,item/death_pouch,illustrated,
+enderio,8.2.12-beta,item/double_layer_capacitor,illustrated,
+enderio,8.2.12-beta,item/electromagnet,illustrated,
+enderio,8.2.12-beta,item/empowered_5_upgrade,illustrated,
+enderio,8.2.12-beta,item/empty_capacitor_slot,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,item/enchantment_filter_big,illustrated,
+enderio,8.2.12-beta,item/enchantment_filter_normal,illustrated,
+enderio,8.2.12-beta,item/end_steel_axe,review,Check aspect and frame timing
+enderio,8.2.12-beta,item/end_steel_boots,illustrated,
+enderio,8.2.12-beta,item/end_steel_bow_pulling_0,illustrated,
+enderio,8.2.12-beta,item/end_steel_bow_pulling_1,illustrated,
+enderio,8.2.12-beta,item/end_steel_bow_pulling_2,illustrated,
+enderio,8.2.12-beta,item/end_steel_bow_standby,illustrated,
+enderio,8.2.12-beta,item/end_steel_chestplate,illustrated,
+enderio,8.2.12-beta,item/end_steel_grinding_ball,review,Check aspect and frame timing
+enderio,8.2.12-beta,item/end_steel_helmet,illustrated,
+enderio,8.2.12-beta,item/end_steel_ingot,illustrated,
+enderio,8.2.12-beta,item/end_steel_leggings,illustrated,
+enderio,8.2.12-beta,item/end_steel_nugget,illustrated,
+enderio,8.2.12-beta,item/end_steel_pickaxe,review,Check aspect and frame timing
+enderio,8.2.12-beta,item/end_steel_sword,review,Check aspect and frame timing
+enderio,8.2.12-beta,item/ender_crystal,illustrated,
+enderio,8.2.12-beta,item/ender_crystal_powder,illustrated,
+enderio,8.2.12-beta,item/ender_resonator,illustrated,
+enderio,8.2.12-beta,item/enderios,illustrated,
+enderio,8.2.12-beta,item/energetic_alloy_grinding_ball,illustrated,
+enderio,8.2.12-beta,item/energetic_alloy_ingot,illustrated,
+enderio,8.2.12-beta,item/energetic_alloy_nugget,illustrated,
+enderio,8.2.12-beta,item/energized_gear,illustrated,
+enderio,8.2.12-beta,item/enhanced_machine_parts,illustrated,
+enderio,8.2.12-beta,item/enticing_crystal,illustrated,
+enderio,8.2.12-beta,item/existing_filter,illustrated,
+enderio,8.2.12-beta,item/experience_rod,illustrated,
+enderio,8.2.12-beta,item/extraction_speed_upgrade_1,illustrated,
+enderio,8.2.12-beta,item/extraction_speed_upgrade_2,illustrated,
+enderio,8.2.12-beta,item/extraction_speed_upgrade_3,illustrated,
+enderio,8.2.12-beta,item/extraction_speed_upgrade_4,illustrated,
+enderio,8.2.12-beta,item/glider,illustrated,
+enderio,8.2.12-beta,item/glider_wing,illustrated,
+enderio,8.2.12-beta,item/grains_of_infinity,illustrated,
+enderio,8.2.12-beta,item/guardian_diode,review,Check aspect and frame timing
+enderio,8.2.12-beta,item/infinity_goop,review,Check aspect and frame timing
+enderio,8.2.12-beta,item/infinity_rod,illustrated,
+enderio,8.2.12-beta,item/ingot_combustive_metal,illustrated,
+enderio,8.2.12-beta,item/inventory_charger,illustrated,
+enderio,8.2.12-beta,item/inventory_charger_basic,illustrated,
+enderio,8.2.12-beta,item/inventory_charger_simple,illustrated,
+enderio,8.2.12-beta,item/inventory_charger_vibrant,illustrated,
+enderio,8.2.12-beta,item/iron_gear,illustrated,
+enderio,8.2.12-beta,item/item_dark_steel_upgrade_solar,illustrated,
+enderio,8.2.12-beta,item/jump_upgrade_3,illustrated,
+enderio,8.2.12-beta,item/limited_item_filter,illustrated,
+enderio,8.2.12-beta,item/location_printout,illustrated,
+enderio,8.2.12-beta,item/loot_capacitor,review,Check aspect and frame timing
+enderio,8.2.12-beta,item/micro_anvil_upgrade,illustrated,
+enderio,8.2.12-beta,item/mini_anvil_upgrade,illustrated,
+enderio,8.2.12-beta,item/mod_filter,illustrated,
+enderio,8.2.12-beta,item/monster_token,illustrated,
+enderio,8.2.12-beta,item/nutritious_stick,illustrated,
+enderio,8.2.12-beta,item/octadic_capacitor,illustrated,
+enderio,8.2.12-beta,item/paint_overlay,review,Needs dedicated drawing or model verification
+enderio,8.2.12-beta,item/photovoltaic_composite,illustrated,
+enderio,8.2.12-beta,item/photovoltaic_plate,illustrated,
+enderio,8.2.12-beta,item/plant_matter_brown,illustrated,
+enderio,8.2.12-beta,item/plant_matter_green,illustrated,
+enderio,8.2.12-beta,item/player_token,illustrated,
+enderio,8.2.12-beta,item/pocket_anvil_upgrade,illustrated,
+enderio,8.2.12-beta,item/powdered_coal,illustrated,
+enderio,8.2.12-beta,item/powdered_copper,illustrated,
+enderio,8.2.12-beta,item/powdered_ender_pearl,illustrated,
+enderio,8.2.12-beta,item/powdered_gold,illustrated,
+enderio,8.2.12-beta,item/powdered_iron,illustrated,
+enderio,8.2.12-beta,item/powdered_lapis_lazuli,illustrated,
+enderio,8.2.12-beta,item/powdered_obsidian,illustrated,
+enderio,8.2.12-beta,item/powdered_quartz,illustrated,
+enderio,8.2.12-beta,item/powdered_tin,illustrated,
+enderio,8.2.12-beta,item/power_conduit,illustrated,
+enderio,8.2.12-beta,item/power_filter,illustrated,
+enderio,8.2.12-beta,item/prescient_crystal,illustrated,
+enderio,8.2.12-beta,item/prescient_powder,illustrated,
+enderio,8.2.12-beta,item/pulsating_alloy_grinding_ball,illustrated,
+enderio,8.2.12-beta,item/pulsating_alloy_ingot,illustrated,
+enderio,8.2.12-beta,item/pulsating_alloy_nugget,illustrated,
+enderio,8.2.12-beta,item/pulsating_crystal,illustrated,
+enderio,8.2.12-beta,item/pulsating_powder,illustrated,
+enderio,8.2.12-beta,item/redstone_alloy_grinding_ball,illustrated,
+enderio,8.2.12-beta,item/redstone_alloy_ingot,illustrated,
+enderio,8.2.12-beta,item/redstone_alloy_nugget,illustrated,
+enderio,8.2.12-beta,item/redstone_and_filter,illustrated,
+enderio,8.2.12-beta,item/redstone_counting_filter,illustrated,
+enderio,8.2.12-beta,item/redstone_filter_base,illustrated,
+enderio,8.2.12-beta,item/redstone_nand_filter,illustrated,
+enderio,8.2.12-beta,item/redstone_nor_filter,illustrated,
+enderio,8.2.12-beta,item/redstone_not_filter,illustrated,
+enderio,8.2.12-beta,item/redstone_or_filter,illustrated,
+enderio,8.2.12-beta,item/redstone_sensor_filter,illustrated,
+enderio,8.2.12-beta,item/redstone_timer_filter,illustrated,
+enderio,8.2.12-beta,item/redstone_toggle_filter,illustrated,
+enderio,8.2.12-beta,item/redstone_xnor_filter,illustrated,
+enderio,8.2.12-beta,item/redstone_xor_filter,illustrated,
+enderio,8.2.12-beta,item/rod_of_return,illustrated,
+enderio,8.2.12-beta,item/silicon,illustrated,
+enderio,8.2.12-beta,item/skeletal_contractor,illustrated,
+enderio,8.2.12-beta,item/soiredne,illustrated,
+enderio,8.2.12-beta,item/soul_chain,illustrated,
+enderio,8.2.12-beta,item/soul_powder,illustrated,
+enderio,8.2.12-beta,item/soul_vial,illustrated,
+enderio,8.2.12-beta,item/soul_vial_filled,illustrated,
+enderio,8.2.12-beta,item/soularium_grinding_ball,illustrated,
+enderio,8.2.12-beta,item/soularium_ingot,illustrated,
+enderio,8.2.12-beta,item/soularium_nugget,illustrated,
+enderio,8.2.12-beta,item/spare_keys,illustrated,
+enderio,8.2.12-beta,item/staff_of_levity,illustrated,
+enderio,8.2.12-beta,item/staff_of_travelling,illustrated,
+enderio,8.2.12-beta,item/suspicious_seed,illustrated,
+enderio,8.2.12-beta,item/vibrant_alloy_grinding_ball,illustrated,
+enderio,8.2.12-beta,item/vibrant_alloy_ingot,illustrated,
+enderio,8.2.12-beta,item/vibrant_alloy_nugget,illustrated,
+enderio,8.2.12-beta,item/vibrant_crystal,illustrated,
+enderio,8.2.12-beta,item/vibrant_gear,illustrated,
+enderio,8.2.12-beta,item/vibrant_powder,illustrated,
+enderio,8.2.12-beta,item/void_vial,illustrated,
+enderio,8.2.12-beta,item/void_vial_filled,illustrated,
+enderio,8.2.12-beta,item/weather_crystal,illustrated,
+enderio,8.2.12-beta,item/withering_powder,illustrated,
+enderio,8.2.12-beta,item/yeta_wrench,illustrated,
+enderio,8.2.12-beta,item/z_logic_controller,illustrated,
+enderio,8.2.12-beta,item/zombie_electrode,illustrated,
+enderio,8.2.12-beta,particle/white,review,Needs dedicated drawing or model verification
