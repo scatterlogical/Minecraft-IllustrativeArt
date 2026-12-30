@@ -1,0 +1,195 @@
+"""Combine PureBDcraft MC121, active Illustrated art and Scatternauts model fixes for personal use."""
+import argparse
+from hashlib import sha256
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from zipfile import BadZipFile, ZIP_DEFLATED, ZipFile, ZipInfo
+
+from audit_donors import by_namespace, candidates, coverage, installed, native_paths, supplements, usable_donor
+from scatternauts import ATLAS, ICON, ROOT, SIZES, TEXTURE
+
+FIXES = {
+    'Scatternauts-Bed-Icons.zip': ('template_bed',),
+    'Scatternauts-Shield-client.zip': ('shield', 'shield_blocking'),
+}
+DIRECTORY = 'assets/minecraft/models/item/'
+FORMAT = 34
+# Hash of the sorted active ZIP member names, independent of drawing revisions and compression.
+REFERENCE_PATHS = '1222a90ef5e34f47e1879cd1b49dc179e0f16e3a0e808a4d545fd5cfd65a4eb1'
+
+
+def files(archive, donor=False):
+    result = set()
+    for entry in archive.infolist():
+        if entry.is_dir():
+            continue
+        name = entry.filename
+        if name in result or set(name.split('/')) & {'', '.', '..'} or '\\' in name or ':' in name:
+            raise ValueError(f'Unsafe or duplicate member in {archive.filename}: {name}')
+        result.add(name)
+    info = json.loads(archive.read('pack.mcmeta'))
+    if donor and not usable_donor(info):
+        raise ValueError('Review donor pack format, overlays or filters in ' + str(archive.filename))
+    if not donor and info['pack']['pack_format'] != FORMAT:
+        raise ValueError(f'Expected pack format {FORMAT} in {archive.filename}')
+    return result, info
+
+
+def vanilla_entries(archive):
+    # Resolve the MC 1.21.1 overlays in order before applying higher-priority resources.
+    paths, info = files(archive)
+    selected = {key: key for key in paths if key.startswith('assets/') or key.endswith('.txt')}
+    for overlay in info.get('overlays', {}).get('entries', []):
+        formats = overlay['formats']
+        if formats['min_inclusive'] <= FORMAT <= formats['max_inclusive']:
+            prefix = overlay['directory'] + '/'
+            selected.update({key[len(prefix):]: key for key in paths if key.startswith(prefix + 'assets/')})
+    if any(not key.startswith('assets/minecraft/') and not key.endswith('.txt') for key in selected):
+        raise ValueError('Expected the vanilla PureBDcraft MC121 pack')
+    if DIRECTORY + 'generated.json' not in selected:
+        raise ValueError('Missing vanilla generated item parent')
+    return selected
+
+
+def fixes(folder):
+    # OpenLoader can also load these independently. Never shadow those fixes with the old BDcraft models.
+    overrides = {}
+    for filename, models in FIXES.items():
+        paths = [folder / filename, folder.parent / 'config/openloader/packs' / filename]
+        source = next((path for path in paths if path.is_file()), None)
+        if source is None:
+            print('No', filename, '- leaving models to OpenLoader or Minecraft')
+            continue
+        with ZipFile(source) as archive:
+            for model in models:
+                key = DIRECTORY + model + '.json'
+                overrides[key] = archive.read(key)
+                json.loads(overrides[key])
+        print('Using', source)
+    return overrides
+
+
+def validate_art(archive, paths):
+    if not {ICON, ATLAS, 'pack.png'} <= paths:
+        raise ValueError('Expected a Scatternauts Illustrated pack')
+    textures = {path for path in paths if TEXTURE.fullmatch(path)}
+    references = set()
+    for path in paths:
+        if path.endswith('.png.mcmeta') and path[:-7] not in textures:
+            raise ValueError('Orphaned metadata ' + path)
+        if '/models/' in path and path.endswith('.json'):
+            model = json.loads(archive.read(path))
+            if model.get('parent') != 'minecraft:item/generated':
+                raise ValueError('Review new Illustrated parent in ' + path)
+            references.update(model['textures'].values())
+    for source in json.loads(archive.read(ATLAS))['sources']:
+        if source['type'] == 'minecraft:single':
+            references.add(source['resource'])
+    for key in references:
+        if 'assets/' + key.replace(':', '/textures/') + '.png' not in textures:
+            raise ValueError('Missing Illustrated texture ' + key)
+    return textures
+
+
+def choose_donors(paths, originals, folder, size):
+    if originals is None:
+        if sha256('\n'.join(sorted(paths)).encode('utf8')).hexdigest() != REFERENCE_PATHS:
+            raise ValueError('Illustrated contents differ from the reference. Rebuild or audit with --mods')
+        return {}
+    native = native_paths()
+    required = by_namespace(originals)
+    if all(not (keys - paths - native) for keys in required.values()):
+        return {}
+    rows = coverage(size, candidates(folder, size), required, originals, paths, native)
+    return supplements(rows)
+
+
+def copy_donors(write, selection, folder):
+    for filename in sorted(set(selection.values())):
+        with ZipFile(folder / filename) as archive:
+            paths, _ = files(archive, donor=True)
+            for key in sorted(paths):
+                if key.startswith('assets/') and selection.get(key.split('/')[1]) == filename:
+                    write(key, archive.read(key))
+            print('Using', filename, 'for', ', '.join(sorted(k for k, v in selection.items() if v == filename)))
+
+
+def export(illustrated, base, overrides, target, size, originals=None):
+    print('Merging', target.name, flush=True)
+    expected = {}
+
+    def write(key, data):
+        if key in expected:
+            raise ValueError('Duplicate output ' + key)
+        expected[key] = sha256(data).digest()
+        member = ZipInfo(key, (2026, 12, 31, 0, 0, 0))
+        output.writestr(member, data, compress_type=ZIP_DEFLATED)
+
+    with ZipFile(illustrated) as art, ZipFile(base) as vanilla:
+        paths, info = files(art)
+        textures = validate_art(art, paths)
+        donors = choose_donors(paths, originals, base.parent, size)
+        selected = vanilla_entries(vanilla)
+        excluded = {DIRECTORY + model + '.json' for models in FIXES.values() for model in models}
+        duplicates = (paths - {'pack.mcmeta', 'pack.png'}) & selected.keys()
+        if duplicates:
+            raise ValueError('Review conflicting vanilla resources ' + str(sorted(duplicates)[:3]))
+        info['pack']['description'] = f'Scatternauts {size}x | Illustrated + PureBDcraft by BDcraft.net'
+        with ZipFile(target, 'x') as output:
+            write('pack.mcmeta', json.dumps(info, separators=(',', ':')).encode('ascii'))
+            for name in sorted(selected.keys() - excluded):
+                write(name, vanilla.read(selected[name]))
+            for name in sorted(paths - {'pack.mcmeta'}):
+                write(name, art.read(name))
+            copy_donors(write, donors, base.parent)
+            for name in sorted(overrides):
+                write(name, overrides[name])
+    with ZipFile(target) as check:
+        if check.namelist() != list(expected):
+            raise ValueError('Output directory mismatch')
+        for path, digest in expected.items():
+            if sha256(check.read(path)).digest() != digest:
+                raise ValueError('Changed during merge ' + path)
+    print(len(textures), 'Illustrated textures,', len(expected), 'verified files', flush=True)
+    return textures
+
+
+def build(folder, release, destination, size=None, mods=None):
+    bases = {scale: folder / f'PureBDcraft {scale}x MC121.zip' for scale in SIZES}
+    sizes = [size] if size else [scale for scale, path in bases.items() if path.is_file()]
+    if not sizes:
+        raise ValueError(f'No PureBDcraft 64x or 128x MC121.zip found in {folder}')
+    originals = installed(mods) if mods else None
+    overrides = fixes(folder)
+    destination.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=destination) as temp:
+        previous = None
+        outputs = []
+        for scale in sizes:
+            art = release / f'Scatternauts-Illustrated-{scale}x.zip'
+            if not art.is_file():
+                raise ValueError(f'Missing {art}. Run Build-Scatternauts.cmd')
+            target = Path(temp) / f'Scatternauts-{scale}x.zip'
+            textures = export(art, bases[scale], overrides, target, scale, originals)
+            if previous is not None and previous != textures:
+                raise ValueError('Illustrated inputs have different texture sets')
+            previous = textures
+            outputs.append(target)
+        for path in outputs:
+            path.replace(destination / path.name)
+            print('Ready:', destination / path.name)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('resourcepacks', type=Path, nargs='?', default=ROOT / 'resourcepacks')
+    parser.add_argument('--size', type=int, choices=SIZES, help='Default: all available vanilla resolutions')
+    parser.add_argument('--mods', type=Path, help='Check an updated mod folder and include complete missing sets')
+    parser.add_argument('--release', type=Path, default=ROOT / 'out/scatternauts')
+    parser.add_argument('--destination', type=Path, default=ROOT / 'out/merged')
+    args = parser.parse_args()
+    try:
+        build(args.resourcepacks.resolve(), args.release, args.destination, args.size, args.mods)
+    except (BadZipFile, KeyError, OSError, ValueError) as error:
+        parser.exit(1, f'Merge failed: {error}\n')
