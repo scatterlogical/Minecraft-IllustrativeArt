@@ -9,7 +9,9 @@ module.exports=kit=>{
    const code=name.match(/_(\d+)([km]?)/)
    const tier=code?code[2]==='m'?10:Math.log2(+code[1]):0
    const grade=[s,u,b,v,t,l,j,m,e,q,f.c.o][tier]
-   const lens=f.repeat(4,i=>f.plate(tier&(1<<i)?grade:d,18+i*24,94,20,12,3))
+   const scale=code?.[2]==='m'?3:code?.[2]==='k'?2:code?1:0
+   const rank=f.repeat(scale,i=>f.gem(q,64+19*(i-(scale-1)/2),17,.67))
+   const lens=rank+f.repeat(4,i=>f.plate(tier&(1<<i)?grade:d,18+i*24,94,20,12,3))
    if(name.endsWith('light')||name==='light_base')return lens+f.gem(grade,64,53,1.34)
    return f.slab(s)+f.frame(grade)+f.gear(grade,64,54,1.01)+lens
   }

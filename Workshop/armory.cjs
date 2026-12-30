@@ -24,7 +24,8 @@ module.exports=kit=>{
    id==='spear'?'M52 39L64 12 59 37Z':'M54 24L76 24 63 32Z')
   const support=plate(grip,56,32,16,90,5)+repeat(3,i=>plate(b,54,87+i*10,20,6,2))
   const guard=blade?plate(b,30,74,68,12,4)+gem(m,64,81,.87):pin(64,35,1.09)
-  return rot(39,has('glow')||has('outline')?metal:support+metal+guard)
+  const body=rot(39,has('glow')||has('outline')?metal:support+metal+guard)
+  return ['axe','hoe','sickle','wrench'].includes(id)?f.place(8,8,112,body):body
  }
  const bow=(m,draw)=>{
   const x=68-17*draw

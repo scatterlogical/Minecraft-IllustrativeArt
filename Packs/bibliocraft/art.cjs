@@ -28,7 +28,7 @@ module.exports=kit=>{
   if(has('crafter')||has('sign'))return boards(h,4)+f.frame(b)
   if(has('catalog')||has('book'))return f.book(has('big')?v:h)
   if(has('lock'))return ring(b,64,39,.87)+plate(b,23,48,82,67,7)+gem(d,64,74,.95)
-  if(has('plumb'))return plate(s,61,4,6,74)+gem(b,64,88,2.11)
+  if(has('plumb'))return plate(s,61,4,6,74)+gem(b,64,84,1.92)
   if(has('tape'))return ring(b,64,62,1.23)+(has('measure')?plate(q,18,91,104,16):'')
   throw Error(name)
  }

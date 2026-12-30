@@ -1,0 +1,19 @@
+[
+  [
+    "item/module/extruder_module_1",
+    "item/module/extruder_module_2"
+  ],
+  [
+    "item/module/fluid_module",
+    "item/module/fluid_module_2"
+  ],
+  [
+    "item/module/sender_module_1",
+    "item/module/sender_module_2",
+    "item/module/sender_module_3"
+  ],
+  [
+    "item/module/puller_module_1",
+    "item/module/puller_module_2"
+  ]
+]

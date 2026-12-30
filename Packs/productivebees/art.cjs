@@ -30,7 +30,7 @@ module.exports=kit=>{
   const [type,kind,part,species,last]=key.split('/')
   if(type==='item'){
    if(kind==='iron_bee')return bee(s)
-   if(kind==='all_bees')return place(0,0,83,bee(b))+place(43,45,84,bee(a))
+   if(kind==='all_bees')return place(5,3,79,bee(b))+place(43,45,84,bee(a))
    if(kind==='honey_bucket2')return f.bucket(s,a)
    if(kind==='honey_treat_type')return neutral(rot(31,plate(h,57,50,14,74)+
     repeat(4,i=>plate(a,32,7+i*15,64,17,7))))

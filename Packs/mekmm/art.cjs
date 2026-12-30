@@ -25,7 +25,7 @@ module.exports=kit=>{
    if(has('core'))return f.seal(c,f.bolt(e))
    if(has('enriched'))return f.ingot(c)+f.spark(q)
    if(has('scrap'))return has('box')?f.box(h):gear(s,64,69,1.1)+plate(h,13,79,73,22)
-   if(has('reflector'))return rot(32,plate(s,9,26,110,76)+plate(e,17,33,94,61)+f.spark(q))
+   if(has('reflector'))return rot(32,plate(s,13,28,102,72)+plate(e,17,33,94,61)+f.spark(q))
    if(has('matter'))return f.drop(v)+f.spark(m)
    return f.part(c,key)
   }

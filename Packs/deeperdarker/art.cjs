@@ -41,6 +41,7 @@ module.exports=kit=>{
   if(has('vines')||has('roots')||has('tendrils'))return rot(180,f.sprig(has('glowing')?t:sculk,has('berries')?g:null))
   if(has('flowers_stem'))return f.sprig(t)
   if(has('ice_lily'))return f.spin(7,f.leaf(e,64,64,0,1.25))+gem(g,64,64)
+  if(has('item/glowing_flowers'))return place(5,5,118,f.sprig(t,g))
   if(has('flower')||has('lily')||has('grass'))return f.sprig(has('gloom')?shale:t,has('grass')?null:has('lily')?e:g)
   if(has('cactus'))return has('top')?fill(t,2)+f.spin(8,f.leaf(t,64,64,0,1.4)):rot(90,f.boards(t,6))
   if(has('moss'))return fill(bloom,2)+f.canopy(bloom)

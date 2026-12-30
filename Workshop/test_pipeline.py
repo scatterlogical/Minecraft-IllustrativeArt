@@ -39,6 +39,14 @@ class Pipeline(unittest.TestCase):
             with zipfile.ZipFile(root / 'out/wave0a/Illustrated-wave0a-individual.zip') as archive:
                 self.assertEqual(len(archive.namelist()), 2)
                 self.assertTrue(all('example_a' in entry for entry in archive.namelist()))
+            variants = ['item/test', 'item/other']
+            (backlog / 'wave0b.json').write_text(json.dumps({name: variants}))
+            subprocess.run(command + [name], check=True)
+            (folder / 'distinct.json').write_text(json.dumps([variants]))
+            repeated = subprocess.run(command + [name], capture_output=True, text=True)
+            self.assertNotEqual(repeated.returncode, 0)
+            self.assertIn('identical variants', repeated.stdout)
+            (folder / 'distinct.json').unlink()
             (folder / 'art.cjs').write_text('module.exports=f=>key=>\'<use href="#missing"/>\'')
             failure = subprocess.run(command + [name], capture_output=True, text=True)
             self.assertNotEqual(failure.returncode, 0)

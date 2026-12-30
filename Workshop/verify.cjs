@@ -1,5 +1,6 @@
 const fs=require('node:fs'),crypto=require('node:crypto'),sharp=require('sharp')
 process.chdir(process.argv[2])
+const path=require('node:path')
 const list=JSON.parse(fs.readFileSync('catalog.json','utf8')).filter(x=>!x.skip)
 const layouts={pieced:[5,1],vertical:[1,4],horizontal:[4,1],full:[8,6],simple:[4,4]}
 let results={},warn=[]
@@ -41,6 +42,27 @@ async function check(r,n){
  await Promise.all(Array.from({length:5},async(_,j)=>{
   for(let i=j;i<list.length;i+=5)for(const n of [128,64])await check(list[i],n)
  }))
+ // Compare decoded pixels only for explicitly distinct variants. Reuse elsewhere is intentional.
+ for(const ns of new Set(list.map(row=>row.ns))){
+  const file=path.join(__dirname,'..','Packs',ns,'distinct.json')
+  if(!fs.existsSync(file))continue
+  const groups=JSON.parse(fs.readFileSync(file,'utf8'))
+  for(const size of [128,64]){
+   const byKey=new Map()
+   for(const [digest,keys] of Object.entries(results[ns+'_'+size].unique)){
+    for(const key of keys)byKey.set(key,digest)
+   }
+   for(const group of groups){
+    const seen=new Map()
+    for(const key of group){
+     const digest=byKey.get(key)
+     if(!digest)warn.push([ns,size,'missing variant',key])
+     else if(seen.has(digest))warn.push([ns,size,'identical variants',seen.get(digest),key])
+     seen.set(digest,key)
+    }
+   }
+  }
+ }
  for(const k in results){
   const r=results[k]
   console.log(k,r.total,r.frames,Object.keys(r.unique).length,(r.pixels/262144).toFixed(2))

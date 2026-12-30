@@ -51,9 +51,9 @@ module.exports=f=>{
   if(/lettuce|cabbage/.test(name))return round(l,64,64,1.21)+spin(6,at(64,65,leaf(m),.8))+round(m,64,64,.64)
   if(/onion|radish|garlic|turnip/.test(name))return top+round(m,64,74,.91)+path(m,2,'M51 106L65 124 76 103Z')
   if(/eggplant|cucumber|zucchini|squash|green_bean|banana/.test(name))return rot(35,
-   plate(m,42,17,44,102,18)+path(m,5,'M47 87L50 30 59 26Z')+at(34,3,leaf(l),.49,124))
+   plate(m,42,17,44,102,18)+path(m,5,'M47 87L50 30 59 26Z')+at(44,11,leaf(l),.44,124))
   if(/asparagus|celery|barley|rye|oats|rice/.test(name))return rot(23,repeat(3,i=>
-   at(36+i*27,110,plate(l,-4,-83,9,85,3)+repeat(5,t=>gem(m,t%2?5:-5,-55-t*10,.72)),.93,i*9-9)))
+   at(39+i*24,110,plate(l,-4,-83,9,85,3)+repeat(5,t=>gem(m,t%2?5:-5,-55-t*10,.72)),.84,i*7-7)))
   if(/ginger|turmeric|sweet_potato|peanut/.test(name))return rot(42,plate(m,41,10,49,108,21)+
    plate(m,26,52,30,39,9)+gem(m,68,41,.61))
   if(/pear|avocado/.test(name))return paint(m,[

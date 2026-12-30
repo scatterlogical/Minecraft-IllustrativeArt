@@ -15,7 +15,7 @@ module.exports=kit=>{
    plate(w,48,84,31,28)+path(w,4,'M21 13L64 '+y+' 108 13 105 21 64 '+(y+9)+' 24 21Z',3)+
    (step?round(ball,64,y,.4):''))
  }
- return key=>{
+ const render=key=>{
   const has=k=>key.includes(k)
   const stone=has('rogdoric')?a:f.match(colors,key)?f.color(colors,key):d
   const c=has('_ore')?f.match(colors,key.split('_').at(-2))?f.color(colors,key.split('_').at(-2)):
@@ -95,5 +95,12 @@ module.exports=kit=>{
   if(has('gronglet'))return round(c,64,88,.81)+leaf(l,64,68,20)
   if(has('growth'))return f.jewel(c)
   return sprig(has('kelp')?t:l,has('bulb')||has('butter')?b:has('bristle')?m:has('miser')?v:null)
+ }
+ return key=>{
+  const body=render(key)
+  if(!key.startsWith('item/'))return body
+  if(/battleaxe|slingshot/.test(key))return place(13,13,102,body)
+  if(/mogmoss|droopvine|glitterkelp/.test(key))return place(10,10,108,body)
+  return body
  }
 }

@@ -28,6 +28,8 @@ module.exports=kit=>{
   if(!id)throw Error(key)
   const overlay=name.includes('energy_distributor')?f.place(50,62,48,bolt(q)):''
   const icon=symbols[id]+overlay+(name.endsWith('_pull')?arrow(q,65,92,1.43,180):'')
-  return name.includes('filter')?f.filter(c,icon):f.seal(c,icon)
+  const tier=Number(name.match(/_module_([1-3])$/)?.[1]||0)
+  const rank=f.repeat(tier,i=>gem(b,64+19*(i-(tier-1)/2),106,.65))
+  return name.includes('filter')?f.filter(c,icon):f.seal(c,icon)+rank
  }
 }

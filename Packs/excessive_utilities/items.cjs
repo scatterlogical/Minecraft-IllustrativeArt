@@ -11,7 +11,7 @@ module.exports=f=>{
   const c=f.match(colors,key)?f.color(colors,key):s
   if(kind==='angel_ring'||kind==='angel_wings')return f.wings(c,name)+
    (kind==='angel_ring'?ring(b,64,78,1.13)+gem(c,64,48,.72):'')
-  if(kind==='compound_bow')return f.bow(d,name==='base'?0:1+Number(name.slice(-1)))
+  if(kind==='compound_bow')return f.bow(d,name==='base'?0:Number(name.slice(-1))+.5)
   if(has('sickle')||has('wrench')||kind==='unstable_tools'&&!has('shears'))return tool(c,key)
   if(has('shears'))return (has('glow')?'':ring(j,34,92,.67)+ring(j,94,92,.67))+
    path(c,3,'M15 12L63 48 115 12 79 64 94 82 65 71 34 82 51 63Z',4)+pin(64,62,1.2)
@@ -20,7 +20,7 @@ module.exports=f=>{
   if(has('wand'))return rot(42,(has('outline')?'':plate(d,54,26,20,94)+plate(b,49,44,30,13))+
    gem(has('destruction')?j:t,64,24,1.67)+(has('creative')?f.spark(v,45,21,.52):''))
   if(has('boomerang'))return rot(has('not_thrown')?20:-24,path(has('magical')?v:h,3,
-   'M14 104L19 68 60 20 104 59 117 96 66 55Z',4)+gem(b,62,39,.7))
+   'M14 104L19 68 60 20 104 59 109 91 66 55Z',4)+gem(b,62,39,.7))
   if(has('lasso'))return ring(c,55,49,1.19)+(has('internal')?'':rot(-36,plate(c,47,78,12,44)))
   if(has('watering'))return plate(c,37,48,79,62,8)+ring(c,75,39,.83)+plate(c,37,48,79,22)+
    path(c,3,has('broken')?'M43 75L22 69 28 82 43 97Z':'M45 73L8 39 10 64 43 99Z',4)
@@ -46,7 +46,7 @@ module.exports=f=>{
    division_sigil:()=>f.seal(j,f.bolt(q)),drop_of_evil:()=>f.drop(v),enchanted_book_skeleton:()=>f.book(v),
    ender_receiver:()=>f.seal(t,f.drop(t)),ender_transmitter:()=>f.seal(t,f.bolt(t)),eye_of_redstone:()=>f.eye(j),
    fire_axe:()=>tool(a,'axe'),glass_cutter:()=>tool(e,'dagger'),indexer_remote:()=>f.filter(d,f.eye(l)),
-   lunar_reactive_dust:()=>f.dust(e),magical_apple:()=>round(v,64,72,1.13)+gem(l,74,19,.97)+f.spark(q,41,49,.51),
+   lunar_reactive_dust:()=>f.dust(e),magical_apple:()=>round(v,64,72,1.13)+gem(l,74,23,.93)+f.spark(q,41,49,.51),
    manual:()=>f.book(h),moon_stone:()=>f.jewel(e),portable_scanner:()=>f.magnify(s,f.eye(t)),
    power_manager:()=>f.filter(d,f.bolt(b)),red_coal:()=>f.jewel(j),redstone_gear:()=>f.gear(j,64,64,1.33),
    resonating_redstone_crystal:()=>f.jewel(j)+f.spark(q,84,84,.82),ring_of_the_flying_squid:()=>ring(b)+f.wings(u,''),

@@ -68,7 +68,7 @@ The per-mod archives were checked against the combined build at both sizes.
 | [wave3c](wave3c.csv) | 1 | 1980 | 41 | 476 | 1980 | 0 |
 | [wave3d](wave3d.csv) | 7 | 669 | 1 | 89 | 669 | 0 |
 
-Wave 3 adds 6602 illustrated paths in 11 standalone packs. The remaining queue contains
+Wave 3 adds 6602 illustrated paths in 11 standalone packs. At that point the queue contained
 27528 candidate paths across 163 namespaces. See the linked CSVs for paths left native or awaiting review.
 
 Check orchard leaf tint, staged fruit and door alignment in the client. Test furniture with connected
@@ -94,3 +94,14 @@ The per-mod archives were checked against the combined build at both sizes.
 | [wave4g](wave4g.csv) | 8 | 641 | 9 | 131 | 641 | 0 |
 | [wave4h](wave4h.csv) | 10 | 454 | 1 | 114 | 454 | 0 |
 | [wave4i](wave4i.csv) | 2 | 521 | 0 | 229 | 512 | 9 |
+
+Wave 4 covers 8326 candidate paths in 40 mods. It adds 5887 illustrations at each resolution.
+The 20 unobserved paths are status effects. The 2428 review paths and 11 native paths keep the
+underlying assets. The queue now has 19202 candidates across 123 namespaces, excluding review work.
+
+The master build includes 190 packs and 35073 PNG paths per size. The 64x and 128x versions
+are alternatives. Check track junctions, connected faces, hanging signs, layered equipment,
+compass direction and crop stages in game. The automated checks cannot verify model alignment.
+
+A pack can include a distinct.json file listing groups of texture paths that must render differently.
+The verifier compares decoded pixels within each group at both resolutions. Other artwork can be reused.

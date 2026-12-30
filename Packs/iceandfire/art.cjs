@@ -82,10 +82,10 @@ module.exports=kit=>{
   if(/sword|hoe|axe|shovel|dagger|spear|macuahuitl|slapper/.test(name))return f.tool(c,name)+
    (has('dragonsteel')?f.spark(c,86,33,.48):'')
   if(has('egg'))return has('giant')?egg(c):place(11,11,106,egg(c))
-  if(has('gorgon'))return f.spin(8,gem(l,64,19,1.42))+place(22,25,83,skull(l,false))
+  if(has('gorgon'))return f.spin(8,gem(l,64,29,1.23))+place(22,25,83,skull(l,false))
   if(has('skull'))return skull(c,has('dragon')||has('hydra'))
   if(has('horn')||/tooth|talon|tusk|fang|tounge/.test(name))return horn(c)
-  if(has('chitin'))return repeat(3,i=>at(64,32+i*29,scale(c),1.45-i*.13))
+  if(has('chitin'))return repeat(3,i=>at(64,35+i*28,scale(c),1.34-i*.13))
   if(has('scale'))return at(64,63,scale(c),2.58)+(has('serpent')?gem(t,64,64,.72):'')
   if(has('ingot')||has('nugget')||has('raw_silver')||has('shard'))return f.part(c,key)
   if(has('arrow'))return rot(44,plate(h,60,11,8,106)+
@@ -112,7 +112,7 @@ module.exports=kit=>{
    path(c,1,'M57 115L71 19 64 99Z'))
   if(has('crystal')||has('gem')||has('sapphire'))return f.jewel(c)+(has('active')?f.spark(q,89,80,.8):'')
   if(has('flute'))return rot(43,plate(has('siren')?e:h,53,5,22,118)+repeat(5,i=>pin(64,32+i*16,.71)))
-  if(has('trident'))return rot(43,plate(t,56,33,16,89)+plate(b,26,38,76,12)+repeat(3,i=>plate(t,26+i*31,7,14,35)))
+  if(has('trident'))return rot(36,plate(t,56,33,16,89)+plate(b,26,38,76,12)+repeat(3,i=>plate(t,29+i*28,12,14,31)))
   const single={bestiary:f.book(h),blindfold:f.belt(d),cannoli:rot(33,plate(b,39,10,50,108,15)+round(q,64,23,.43)),
    dread_key:ring(b,64,36,.81)+plate(b,57,57,14,62)+plate(b,66,97,22,13),earplugs:f.link(q),
    ectoplasm:f.drop(t),manuscript:f.paper(q),pixie_wings:f.wings(m,'butterfly'),queen_icon:f.helm(v),
