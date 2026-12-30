@@ -27,7 +27,8 @@ def build(home, out, jars, compiler):
     extra += list((home / "lib/net/minecraft/client").glob("1.21.1-*/*-srg.jar"))
     command = ["java", "-jar", compiler, "-21"] if compiler else ["javac", "--release", "21"]
     subprocess.run(command + ["-proc:none", "-cp", os.pathsep.join(map(str, jars + extra)),
-                              "-d", classes, HERE / "WorldProbe.java", HERE / "Exercises.java"], check=True)
+                              "-d", classes, HERE / "WorldProbe.java", HERE / "Exercises.java",
+                              HERE / "InventoryView.java"], check=True)
     with ZipFile(out / "world-probe.jar", "w") as archive:
         for file in classes.rglob("*"):
             if file.is_file():
@@ -65,7 +66,7 @@ def pages(job):
     if any(not re.fullmatch(f"{location}(@{location})?", block) for block in ids):
         raise ValueError("Expected namespaced block IDs")
     result = [ids[i:i + 4] for i in range(0, len(ids), 4)]
-    action = r"(entity|single|corner|notch|grid|open|closed|lit|unlit)"
+    action = r"(entity|single|corner|notch|grid|open|closed|lit|unlit|item)"
     for row in job.get("exercises", []):
         if not isinstance(row, list) or not 1 <= len(row) <= 4:
             raise ValueError("Each exercise page holds one to four subjects")
@@ -77,6 +78,10 @@ def pages(job):
         result.append(row)
     if not 1 <= len(result) <= 47:
         raise ValueError("Each group needs one to 47 pages")
+    for page, row in enumerate(result):
+        items = sum(sample.startswith("item=") for sample in row)
+        if items and (items != len(row) or page != len(result) - 1):
+            raise ValueError("Use one final, item-only page for live inventory")
     return result
 
 
@@ -157,6 +162,19 @@ def platform_visible(pixels):
     return ((low >= 16) & (high <= 96) & (high - low <= 20)).mean() >= 0.01
 
 
+def inventory_visible(pixels, slot, count):
+    """Check the border and interior of each 8x item as drawn by InventoryView at GUI scale one."""
+    height, width = pixels.shape[:2]
+    x = width // 2 + (slot * 2 + 1 - count) * 105
+    y = height // 2 - 70
+    if x < 78 or x + 78 > width or y < 78 or y + 78 > height:
+        return False
+    frame = pixels[y - 78:y + 78, x - 78:x + 78].astype(np.int16)
+    difference = np.abs(frame - [54, 65, 77]).max(axis=2)
+    border = np.concatenate((difference[:8], difference[-8:]))
+    return (border <= 5).mean() > 0.95 and (difference[14:-14, 14:-14] > 12).sum() >= 128
+
+
 def verify(folder, job, samples):
     evidence = folder / "world-probe"
     if not (evidence / "complete.txt").is_file():
@@ -195,6 +213,10 @@ def verify(folder, job, samples):
             pixels = np.asarray(image.convert("RGB"))
             if not platform_visible(pixels):
                 flags.append("platform not visible " + name)
+            items = [row for row in supplemental if row["image"] == name and row["request"].startswith("item=")]
+            for slot, row in enumerate(items):
+                if row["request"] != "item=" + row["observed"] or not inventory_visible(pixels, slot, len(items)):
+                    flags.append("missing or incorrect inventory item " + row["request"])
             red, green, blue = pixels.transpose(2, 0, 1)
             if ((red > 150) & (blue > 150) & (green < 20)).sum() > 24:
                 flags.append("check magenta " + name)

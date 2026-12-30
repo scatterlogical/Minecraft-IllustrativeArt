@@ -34,14 +34,54 @@ def expected_hashes(release, size, targets):
     return {name: fingerprint(release / size / name) for name in names}
 
 
-def select(runs, name, expected, hashes):
+def ui_changes(folder, target_directory, captured, current):
+    """Return changed UI textures only after reproducing the retained digest and comparing all ZIP entries."""
+    if set(captured) != set(current):
+        return None
+    changes = []
+    traced = set()
+    for table in ["providers", "layers"]:
+        for row in read_table(folder / "world-probe" / f"{table}.tsv"):
+            namespace, _, sprite = row["sprite"].partition(":")
+            traced.add(f"assets/{namespace}/textures/{sprite}.png")
+    for archive, original_hash in captured.items():
+        if original_hash == current[archive]:
+            continue
+        match = re.fullmatch(r"Illustrated-([a-z0-9_.-]+)-(64|128)x\.zip", archive)
+        if not match:
+            return None
+        namespace = match[1]
+        previous = folder / "resourcepacks" / (namespace + ".zip")
+        target = target_directory / archive
+        if not previous.is_file() or fingerprint(previous) != original_hash or fingerprint(target) != current[archive]:
+            return None
+        with ZipFile(previous) as before, ZipFile(target) as after:
+            names = before.namelist()
+            if len(set(names)) != len(names) or sorted(names) != sorted(after.namelist()):
+                return None
+            differences = []
+            for path in names:
+                if before.read(path) == after.read(path):
+                    continue
+                prefix = "assets/" + namespace + "/textures/"
+                if (path in traced or ".." in path.split("/") or not path.endswith(".png")
+                        or not path.startswith((prefix + "gui/", prefix + "jei/"))):
+                    return None
+                differences.append((archive, path))
+            if not differences:
+                return None
+            changes.extend(differences)
+    return changes
+
+
+def select(runs, name, expected, hashes, ui_directory=None, differences=None):
     """Use the latest matching run. Never combine evidence for different groups with the same name."""
     for run in reversed(runs):
         folder = run / name
         if not (folder / "world-probe/complete.txt").is_file():
             continue
         job = load(run / "plan.json").get(name)
-        if job != expected or load(folder / "archives.json") != hashes:
+        if job != expected:
             continue
         if (folder / "pages.txt").read_text().splitlines() != [" ".join(row) for row in pages(expected)]:
             continue
@@ -53,6 +93,14 @@ def select(runs, name, expected, hashes):
             continue
         if any(not (folder / "world-probe" / f"{kind}.tsv").is_file() for kind in ["layers", "providers"]):
             continue
+        recorded = load(folder / "archives.json")
+        if recorded != hashes:
+            if not hashes or ui_directory is None or differences is None:
+                continue
+            changed = ui_changes(folder, ui_directory, recorded, hashes)
+            if not changed:
+                continue
+            differences.extend(changed)
         return folder
     raise ValueError("Missing, incomplete or stale evidence for " + name)
 
@@ -129,6 +177,7 @@ def inspect(args):
     scene_index = []
     sources = []
     providers = []
+    ui_files = []
     selected = {size: set() for size in runs if size != "stock"}
     issues = []
     for group, job in jobs.items():
@@ -137,12 +186,20 @@ def inspect(args):
         sources_for_group = {}
         for size, candidates in runs.items():
             hashes = expected_hashes(args.release, size, job["targets"])
-            folder = select(candidates, group, job, hashes)
+            changes = []
+            directory = args.release / size if args.allow_ui_only else None
+            folder = select(candidates, group, job, hashes, directory, changes)
+            captured = load(folder / "archives.json")
+            for archive, path in changes:
+                ui_files.append(dict(group=group, size=size, archive=archive, texture=path))
+            if changes:
+                stats[size]["ui_only_archives"] += len({archive for archive, _ in changes})
             stats[size].update(groups=1, archives=len(hashes), placements=len(job["blocks"]))
             stats[size].update(exercises=sum(map(len, job.get("exercises", []))))
             sources_for_group[size] = folder
             for filename, digest in sorted(hashes.items()):
-                sources.append(dict(group=group, size=size, run=folder.parent.name, archive=filename, sha256=digest))
+                sources.append(dict(group=group, size=size, run=folder.parent.name, archive=filename,
+                                    sha256=captured[filename], release_sha256=digest))
         stock = sources_for_group["stock"]
         mod_reference = mod_hashes(stock, job)
         reference = layers(stock)
@@ -166,9 +223,12 @@ def inspect(args):
                 issues.append([size, group, *finding])
             files = {ns: entries(args.release / size / f"Illustrated-{ns}-{size}.zip") for ns in job["targets"]}
             seen = set()
+            inventory = {entry for page in pages(job) for entry in page if entry.startswith("item=")}
             for row in read_table(folder / "world-probe/providers.tsv"):
                 status = provider_status(row, files)
                 seen.add(row["sample"])
+                if row["source"] == "inventory_quad" and status == "selected":
+                    inventory.discard(row["sample"])
                 stats[size][status] += 1
                 providers.append(dict(size=size, group=group, status=status, **row))
                 if status == "selected" and row["source"] != "cached_title":
@@ -176,6 +236,8 @@ def inspect(args):
                 if status in {"inspect_error", "missing_sprite", "not_stitched", "missing", "decode_error",
                               "unexpected_provider"}:
                     issues.append([size, group, status, row["source"], row["sample"], row["sprite"]])
+            for item in sorted(inventory):
+                issues.append([size, group, "no_selected_item", "inventory_quad", item, "-"])
             for item in sorted(set(job["blocks"]) - seen):
                 issues.append([size, group, "no_evidence", "provider", item, "-"])
         for page, subjects in enumerate(pages(job)):
@@ -193,7 +255,8 @@ def inspect(args):
         stats[size]["unique_world_selections"] = len(textures)
     fields = ["size", "group", "status", "mode", "subject", "detail"]
     write_rows(args.output / "findings.tsv", (dict(zip(fields, row)) for row in issues), fields)
-    write_rows(args.output / "archives.tsv", sources, ["group", "size", "run", "archive", "sha256"])
+    write_rows(args.output / "archives.tsv", sources, ["group", "size", "run", "archive", "sha256", "release_sha256"])
+    write_rows(args.output / "ui_changes.tsv", ui_files, ["group", "size", "archive", "texture"])
     fields = ["size", "group", "status", "sample", "source", "sprite", "provider", "stitched"]
     write_rows(args.output / "providers.tsv", providers, fields)
     (args.output / "frames.json").write_text(json.dumps(scene_index, indent=2) + "\n")
@@ -213,6 +276,8 @@ def main():
     parser.add_argument("--large", type=Path, required=True, nargs="+")
     parser.add_argument("--plan", type=Path, default=HERE / "scenes.json")
     parser.add_argument("--only", nargs="+")
+    parser.add_argument("--allow-ui-only", action="store_true",
+                        help="Verify retained archives and allow changes to untraced GUI and JEI PNGs only")
     sampling_options(parser)
     parser.add_argument("--exercises", action="store_true")
     inspect(parser.parse_args())

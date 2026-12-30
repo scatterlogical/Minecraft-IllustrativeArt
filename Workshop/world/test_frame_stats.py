@@ -7,7 +7,7 @@ import unittest
 import numpy as np
 
 from frame_stats import measure, observations, pixels
-from run_world import platform_visible
+from run_world import inventory_visible, platform_visible
 
 
 class FrameStats(unittest.TestCase):
@@ -17,6 +17,16 @@ class FrameStats(unittest.TestCase):
         self.assertFalse(platform_visible(frame))
         frame[292:304, :256] = [49, 51, 54]
         self.assertTrue(platform_visible(frame))
+
+    def test_inventory_item(self):
+        frame = np.full((512, 1024, 3), [172, 205, 255], dtype=np.uint8)
+        self.assertFalse(inventory_visible(frame, 0, 2))
+        frame[108:264, 329:485] = [54, 65, 77]
+        self.assertFalse(inventory_visible(frame, 0, 2))
+        frame[164:180, 393:409] = [80, 102, 94]
+        self.assertTrue(inventory_visible(frame, 0, 2))
+        self.assertFalse(inventory_visible(frame, 1, 2))
+        self.assertFalse(inventory_visible(frame[:232], 0, 2))
 
     def test_thresholds(self):
         original = np.array([[[0, 0, 0], [8, 9, 10], [49, 48, 47], [255, 255, 255]]], dtype=np.uint8)

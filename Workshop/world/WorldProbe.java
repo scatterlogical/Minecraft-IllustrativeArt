@@ -59,6 +59,7 @@ public final class WorldProbe {
     private final List<List<String>> pages = new ArrayList<>();
     private final int captures = Integer.getInteger("illustrated.samples", 1);
     private final Exercises exercises = new Exercises();
+    private InventoryView inventory;
     private final List<String> exerciseResults = new ArrayList<>();
     private int page;
     private int captureIndex;
@@ -182,6 +183,10 @@ public final class WorldProbe {
             }
             for (int slot = 0; slot < ids.size(); slot++) {
                 var origin = position(slot);
+                if (ids.get(slot).startsWith("item=")) {
+                    InventoryView.supply(player, slot, ids.get(slot));
+                    continue;
+                }
                 if (ids.get(slot).contains("=")) {
                     exercises.place(level, origin, ids.get(slot));
                     continue;
@@ -243,7 +248,7 @@ public final class WorldProbe {
             return;
         }
         if (!started || page >= pages.size() || client.level == null || client.player == null
-                || client.screen != null || client.getOverlay() != null) return;
+                || (client.screen != null && client.screen != inventory) || client.getOverlay() != null) return;
         var server = client.getSingleplayerServer();
         if (server == null || !server.getWorldData().getLevelName().equals(world)) return;
         if (!scheduled) {
@@ -254,6 +259,14 @@ public final class WorldProbe {
         }
         if (!placed || Math.abs(client.player.getY() - position(0).getY() - 2) > 0.1
                 || !client.level.getBlockState(position(0).below().west()).is(Blocks.GRAY_CONCRETE)) return;
+        if (pages.get(page).get(0).startsWith("item=")) {
+            if (inventory == null) {
+                inventory = new InventoryView(pages.get(page));
+                client.setScreen(inventory);
+                return;
+            }
+            if (!inventory.ready()) return;
+        }
         if (frames++ == 0) readyAt = System.nanoTime();
         long elapsed = System.nanoTime() - readyAt;
         if (frames < 8 || elapsed < 1_000_000_000L + 350_000_000L * captureIndex) return;
@@ -396,6 +409,15 @@ public final class WorldProbe {
         var ids = pages.get(page);
         for (int slot = 0; slot < ids.size(); slot++) {
             var pos = position(slot);
+            if (ids.get(slot).startsWith("item=")) {
+                var observed = inventory.observed(slot);
+                if (!ids.get(slot).equals("item=" + observed)) throw new IOException("Inventory mismatch");
+                var textures = inventory.sprites(client, slot);
+                if (textures.isEmpty()) throw new IOException("Missing item sprites for " + observed);
+                for (var texture : textures) sprite(client, ids.get(slot), "inventory_quad", texture);
+                exerciseResults.add(String.join("\t", filename, Integer.toString(slot), ids.get(slot), observed));
+                continue;
+            }
             if (ids.get(slot).contains("=")) {
                 String sample = ids.get(slot);
                 List<BlockPos> locations = new ArrayList<>();

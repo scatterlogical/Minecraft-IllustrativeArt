@@ -1,0 +1,19 @@
+{
+  "inventory": {
+    "mods": [
+      "exposure-neoforge-1.21.1-1.9.21.jar",
+      "justdirethings-1.5.7.jar"
+    ],
+    "targets": [
+      "exposure",
+      "justdirethings"
+    ],
+    "blocks": [],
+    "exercises": [
+      [
+        "item=exposure:interplanar_projector",
+        "item=justdirethings:pocket_generator"
+      ]
+    ]
+  }
+}

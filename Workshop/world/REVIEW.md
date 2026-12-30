@@ -87,3 +87,27 @@ This command verifies screenshot hashes and measures RGB changes across each tri
 frame on the same page. The 8 and 48 thresholds count pixels where any channel differs by more than the
 specified value out of 255. Review unchanged views and large differences on the plates. Changes can also
 come from particles, lighting or moving actors. Pixel changes alone cannot establish which effect animated.
+
+## Interface changes after a capture
+
+By default the comparison requires matching archive hashes. For subsequent changes confined to interfaces,
+`--allow-ui-only` permits a different release hash if the retained ZIP still matches its original SHA-256,
+both archives have the same unique entry names, and every changed entry is an untraced PNG under that
+namespace's `textures/gui/` or `textures/jei/` directory. The comparison reads every decompressed entry in
+each differing archive. Atlas and texture lookups from the tested scenes remain protected even in those
+directories. Other differences require new captures. `archives.tsv` includes both hashes and
+`ui_changes.tsv` lists each accepted path. Review those changed interfaces in the GUI harness separately.
+
+## Items that require an active world
+
+Use `--plan Workshop/world/inventory_scene.json` on all four Python commands to test the two inventory items
+in a separate world. This plan uses the Exposure and Just Dire Things JARs only. Omit the optional
+`--sample-groups` argument. The server puts each default stack in the player's hotbar and broadcasts
+changes to the client. Once the slot IDs match, a non-pausing screen calls the game's inventory item renderer
+on the received stacks at eight times normal size. The runner checks the frame colour and visible foreground
+in each slot. The comparison requires a selected pack source for each item's inventory quads. Check both
+silhouettes in the screenshots and `inventory_quad` sources in the provider table. This does not exercise
+charge or activation variants.
+
+A custom plan may finish with a single page of up to four `item=namespace:path` subjects in `exercises`.
+Items need a separate page as the inventory review screen remains open through capture.

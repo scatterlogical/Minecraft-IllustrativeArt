@@ -4,8 +4,9 @@ from pathlib import Path
 import tempfile
 from types import SimpleNamespace
 import unittest
+from zipfile import ZipFile
 
-from compare_world import compare_layers, expected_hashes, mod_hashes, provider_status, select
+from compare_world import compare_layers, expected_hashes, mod_hashes, provider_status, select, ui_changes
 from run_world import HERE, add_exercises, pages, set_sample_counts, verify
 
 
@@ -84,6 +85,40 @@ class WorldComparison(unittest.TestCase):
         self.assertEqual(provider_status(row, entries), "generated_sprite")
         row["stitched"] = "false"
         self.assertEqual(provider_status(row, entries), "not_stitched")
+
+    def test_live_inventory_page(self):
+        job = json.loads((HERE / "inventory_scene.json").read_text())["inventory"]
+        self.assertEqual(len(pages(job)[0]), 2)
+        for rows in [[["item=a:b", "single=a:c"]], [["item=a:b"], ["item=a:d"]]]:
+            with self.assertRaisesRegex(ValueError, "item-only"):
+                pages({"blocks": [], "exercises": rows})
+
+    def test_ui_only_changes(self):
+        with tempfile.TemporaryDirectory() as temp:
+            folder = Path(temp)
+            (folder / "resourcepacks").mkdir()
+            evidence = folder / "world-probe"
+            evidence.mkdir()
+            for filename in ["providers.tsv", "layers.tsv"]:
+                (evidence / filename).write_text("sprite\ntest:gui/used\n")
+            archive = "Illustrated-test-64x.zip"
+            prefix = "assets/test/textures/"
+            data = {"gui/plain.png": b"original", "gui/used.png": b"used", "item/a.png": b"icon"}
+
+            def save(path, contents):
+                with ZipFile(path, "w") as pack:
+                    for name, content in contents.items():
+                        pack.writestr(prefix + name, content)
+                return {archive: hashlib.sha256(path.read_bytes()).hexdigest()}
+
+            old = save(folder / "resourcepacks/test.zip", data)
+            for index, changed in enumerate(["gui/plain.png", "item/a.png", "gui/used.png", "gui/extra.png"]):
+                target = folder / str(index)
+                target.mkdir()
+                new = save(target / archive, {**data, changed: b"new"})
+                expected = [(archive, prefix + changed)] if not index else None
+                self.assertEqual(ui_changes(folder, target, old, new), expected)
+                self.assertIsNone(ui_changes(folder, target, {archive: "wrong"}, new))
 
     def test_exact_release_required(self):
         with tempfile.TemporaryDirectory() as temp:
