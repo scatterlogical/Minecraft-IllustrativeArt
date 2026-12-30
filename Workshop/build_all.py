@@ -1,5 +1,6 @@
 """Rebuild every resource pack in isolation and publish verified standalone and combined ZIPs."""
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -123,6 +124,15 @@ def main():
     with TemporaryDirectory(dir=output) as temp:
         stage = Path(temp)
         build(stage)
+        mods = os.environ.get("ILLUSTRATED_MODS")
+        if mods:
+            args = [sys.executable, "Workshop/audit/audit.py", "--release", str(stage / "release"),
+                    "--mods", str(Path(mods).resolve())]
+            for key in ("client", "asm", "ecj"):
+                value = os.environ.get("ILLUSTRATED_" + key.upper())
+                if value:
+                    args.extend(["--" + key, str(Path(value).resolve())])
+            execute(ROOT, *args)
         backup = stage / 'previous'
         if target.exists():
             target.rename(backup)
