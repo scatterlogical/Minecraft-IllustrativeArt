@@ -7,9 +7,17 @@ import unittest
 import numpy as np
 
 from frame_stats import measure, observations, pixels
+from run_world import platform_visible
 
 
 class FrameStats(unittest.TestCase):
+    def test_wait_for_new_platform(self):
+        frame = np.full((512, 1024, 3), [172, 205, 255], dtype=np.uint8)
+        frame[440:480] = [49, 51, 54]
+        self.assertFalse(platform_visible(frame))
+        frame[292:304, :256] = [49, 51, 54]
+        self.assertTrue(platform_visible(frame))
+
     def test_thresholds(self):
         original = np.array([[[0, 0, 0], [8, 9, 10], [49, 48, 47], [255, 255, 255]]], dtype=np.uint8)
         result = measure(original, np.zeros_like(original))

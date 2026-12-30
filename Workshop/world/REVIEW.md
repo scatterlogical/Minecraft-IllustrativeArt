@@ -20,6 +20,11 @@ tiered compilation and two Mesa software threads. The renderer still uses the no
 groups choose a Java heap with enough headroom for loading a world, including server shutdown. The timeout
 covers the entire client process. Inspect `client.log` on any launch or shutdown failure.
 
+The probe waits for the dark concrete strip under the specimens to reach the framebuffer. The game can
+expose the next floor's block states while the previous platform is still on screen. A second check flags
+older captures where the strip is absent. This check assumes the fixed camera and vanilla gray concrete.
+A shader or an additional pack overriding the floor can invalidate the reference colours.
+
 ## Additional scenes
 
 [exercises.json](exercises.json) appends pages of one to four subjects to the regular placement plan.

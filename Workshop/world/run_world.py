@@ -149,6 +149,14 @@ def launch(args, client, folder, job):
                        stdout=log, stderr=subprocess.STDOUT)
 
 
+def platform_visible(pixels):
+    height = pixels.shape[0]
+    strip = pixels[height * 52 // 100:height * 68 // 100:4, ::4]
+    high = strip.max(axis=2)
+    low = strip.min(axis=2)
+    return ((low >= 16) & (high <= 96) & (high - low <= 20)).mean() >= 0.01
+
+
 def verify(folder, job, samples):
     evidence = folder / "world-probe"
     if not (evidence / "complete.txt").is_file():
@@ -184,7 +192,10 @@ def verify(folder, job, samples):
         with Image.open(evidence / name) as image:
             if not image.width or not image.height:
                 raise ValueError("Empty capture " + name)
-            red, green, blue = np.array(image.convert("RGB")).transpose(2, 0, 1)
+            pixels = np.asarray(image.convert("RGB"))
+            if not platform_visible(pixels):
+                flags.append("platform not visible " + name)
+            red, green, blue = pixels.transpose(2, 0, 1)
             if ((red > 150) & (blue > 150) & (green < 20)).sum() > 24:
                 flags.append("check magenta " + name)
     return flags

@@ -258,7 +258,7 @@ public final class WorldProbe {
         long elapsed = System.nanoTime() - readyAt;
         if (frames < 8 || elapsed < 1_000_000_000L + 350_000_000L * captureIndex) return;
         try {
-            save(client);
+            if (!save(client)) return;
             if (++captureIndex < captures) return;
             captureIndex = 0;
             page++;
@@ -365,10 +365,31 @@ public final class WorldProbe {
         }
     }
 
-    private void save(Minecraft client) throws IOException {
+    private boolean platformVisible(NativeImage image) {
+        // A newly placed floor may be readable on the client before the chunk mesh reaches the framebuffer.
+        // Require a visible portion of the dark concrete strip under the subjects for this fixed camera.
+        int markers = 0;
+        int probes = 0;
+        for (int y = image.getHeight() * 52 / 100; y < image.getHeight() * 68 / 100; y += 4) {
+            for (int x = 0; x < image.getWidth(); x += 4) {
+                int pixel = image.getPixelRGBA(x, y);
+                int red = pixel & 255;
+                int green = (pixel >> 8) & 255;
+                int blue = (pixel >> 16) & 255;
+                int high = Math.max(red, Math.max(green, blue));
+                int low = Math.min(red, Math.min(green, blue));
+                if (low >= 16 && high <= 96 && high - low <= 20) markers++;
+                probes++;
+            }
+        }
+        return markers * 100 >= probes;
+    }
+
+    private boolean save(Minecraft client) throws IOException {
         String suffix = captureIndex == 0 ? "" : "-" + captureIndex;
         String filename = "scene-" + page + suffix + ".png";
         try (NativeImage image = Screenshot.takeScreenshot(client.getMainRenderTarget())) {
+            if (!platformVisible(image)) return false;
             image.writeToFile(output.resolve(filename));
         }
         cached(client, filename, "cached_world");
@@ -416,5 +437,6 @@ public final class WorldProbe {
         Files.write(output.resolve("providers.tsv"), providers);
         if (!layers.isEmpty()) Files.write(output.resolve("layers.tsv"), layers);
         System.out.println("World capture " + filename + " " + ids);
+        return true;
     }
 }
