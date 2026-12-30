@@ -10,8 +10,8 @@ ae2importexportcard,AE2 Import Export Card,1.21.1-1.9.1,15,wave2b
 ae2netanalyser,AE2NetworkAnalyzer,1.21-2.1.5-neoforge,3,wave1
 ae2wtlib,AE2WTLib,19.5.1,0,direct
 aeinfinitybooster,AEInfinityBooster,1.21.1-1.0.0.58,0,direct
-aeronautics,Create Aeronautics,1.3.2,89,queued
-aeroworks,Create: Aeroworks,1.5.0,72,queued
+aeronautics,Create Aeronautics,1.3.2,89,wave6d
+aeroworks,Create: Aeroworks,1.5.0,72,wave6d
 aether,The Aether,1.5.10,226,queued
 akashictome,Akashic Tome,1.8-30,0,direct
 allthearcanistgear,All The Arcanist Gear,1.21.1-21.3.2,23,wave4e
@@ -84,7 +84,7 @@ copycats,Create: Copycats+,3.0.11+mc.1.21.1-neoforge,2,wave1
 cosmeticarmorreworked,CosmeticArmorReworked,1.21.1-v1-neoforge,0,direct
 crafting_on_a_stick,Crafting On A Stick,1.21.0.6,1,wave1
 crashutilities,Crash Utilities,9.0.4,6,wave1
-create,Create,6.0.10,44,queued
+create,Create,6.0.10,44,wave6d
 create_abyss,Create Abyss,unknown,22,wave2a
 create_aeronautics_ftb_chunks,Create Aeronautics: FTB Chunks,1.2.1,1,wave1
 create_aeronautics_toolgun,Create Aeronautics: Toolgun,0.4.0,7,wave1
@@ -93,15 +93,15 @@ create_central_kitchen,Create: Central Kitchen,2.6.2b,16,wave2a
 create_dd,Create Dd,unknown,24,wave4d
 create_dragons_plus,Create: Dragons Plus,1.11.9,16,wave2a
 create_enchantment_industry,Create: Enchantment Industry,2.5.4b,54,existing
-create_high_seas,Create High Seas,unknown,39,queued
+create_high_seas,Create High Seas,unknown,39,wave6d
 create_sky_village,Create: Sky Village,0.0.38,2,wave1
-create_submarine,Create Deep Seas,3.4.8,90,queued
+create_submarine,Create Deep Seas,3.4.8,90,wave6d
 createaddition,Create Crafts & Additions,1.7.2,21,wave2a
-createdeliveryrequired,Create Aeronautics: Delivery Required,1.0.2,27,queued
-creategeoresonance,Create: Geo-Resonance,1.21.1-1.2.0,26,queued
+createdeliveryrequired,Create Aeronautics: Delivery Required,1.0.2,27,wave6d
+creategeoresonance,Create: Geo-Resonance,1.21.1-1.2.0,26,wave6d
 createoplenty,Create O' Plenty,3.0,3,wave1
 createplenty,Create Plenty O' Recipes,1.0.3,5,wave1
-createpropulsion,Create Propulsion: Simulated,1.1.5,111,queued
+createpropulsion,Create Propulsion: Simulated,1.1.5,111,wave6d
 createstockbridge,Create Stock Bridge,0.2.0,1,wave1
 createthrusters,Create Gadgets & Gizmos,2.0-pre-release-4,353,existing
 createtransmission,Create: Transmission,1.2.2+neoforge-create6-1.21.1,7,wave1
@@ -111,7 +111,7 @@ cucumber,Cucumber Library,8.0.16,2,wave1
 cumulus_menus,Cumulus,2.0.8,1,wave1
 curios,Curios API,9.5.1+1.21.1,3,wave1
 cyclopscore,Cyclops Core,1.30.0,2,wave1
-dashpanels,Dashpanels,2.1,62,queued
+dashpanels,Dashpanels,2.1,62,wave6d
 deeperdarker,Deeper and Darker,1.4.1,268,wave4i
 disenchanting_table,Dis-Enchanting Table,5.0.2,3,wave1
 distanthorizons,Distant Horizons,3.5.0,5,wave1
@@ -205,7 +205,7 @@ kubejs,KubeJS,2101.7.2-build.368,137,queued
 laserbridges,Laser Bridges,6.2,6,wave1
 laserio,LaserIO,1.9.11,17,queued
 ldlib2,LowDragLib2,2.2.44,125,queued
-let_it_walk,Let it Walk!,1.0.0,44,queued
+let_it_walk,Let it Walk!,1.0.0,44,wave6d
 little_big_redstone,Little Big Redstone,1.9.13-1.21.1,249,queued
 livingthings,Living Things,1.21.1-2.3.2,62,queued
 logisticsnetworks,LogisticsNetworks,1.17.2,35,wave4h

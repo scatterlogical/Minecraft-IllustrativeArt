@@ -1,0 +1,19 @@
+{
+  "namespace": "create",
+  "version": "6.0.10",
+  "native": {},
+  "review": {
+    "gui/logo": "Needs dedicated drawing or model verification",
+    "gui/platform_icons/curseforge": "Needs dedicated drawing or model verification",
+    "gui/platform_icons/modrinth": "Needs dedicated drawing or model verification",
+    "misc/package_blur": "Needs dedicated drawing or model verification",
+    "particle/wifi_13": "Needs dedicated drawing or model verification",
+    "particle/wifi_14": "Needs dedicated drawing or model verification",
+    "particle/wifi_15": "Needs dedicated drawing or model verification",
+    "trims/models/armor/card_bolt": "Needs dedicated drawing or model verification",
+    "trims/models/armor/card_bolt_leggings": "Needs dedicated drawing or model verification",
+    "trims/models/armor/card_flow": "Needs dedicated drawing or model verification",
+    "trims/models/armor/card_flow_leggings": "Needs dedicated drawing or model verification",
+    "map/decorations/station": "Needs dedicated drawing or model verification"
+  }
+}

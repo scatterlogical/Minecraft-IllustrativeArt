@@ -1,0 +1,24 @@
+{
+  "namespace": "let_it_walk",
+  "version": "1.0.0",
+  "native": {},
+  "review": {
+    "gui/limb_icons": "Needs dedicated drawing or model verification",
+    "gui/pilot_controls": "Needs dedicated drawing or model verification",
+    "gui/sprites/hud/updated_hud_base": "Needs dedicated drawing or model verification",
+    "gui/sprites/hud/updated_hud_empty": "Needs dedicated drawing or model verification",
+    "gui/sprites/hud/updated_hud_full": "Needs dedicated drawing or model verification",
+    "gui/sprites/hud/updated_hud_lava": "Needs dedicated drawing or model verification",
+    "gui/tab_section": "Needs dedicated drawing or model verification",
+    "block/klaxium_casing_connected": "Needs dedicated drawing or model verification",
+    "block/walker/attach": "Needs dedicated drawing or model verification",
+    "block/walker/claw_foot": "Needs dedicated drawing or model verification",
+    "block/walker/claw_foot_multi3": "Needs dedicated drawing or model verification",
+    "block/walker/claw_foot_multiblock": "Needs dedicated drawing or model verification",
+    "block/walker/engine": "Needs dedicated drawing or model verification",
+    "block/walker/hinge": "Needs dedicated drawing or model verification",
+    "block/walker/jet_foot": "Needs dedicated drawing or model verification",
+    "block/walker/leg_joint": "Needs dedicated drawing or model verification",
+    "block/walker/spiked_foot": "Needs dedicated drawing or model verification"
+  }
+}

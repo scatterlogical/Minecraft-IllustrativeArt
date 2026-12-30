@@ -1,0 +1,17 @@
+[
+  [
+    "item/contraption_remover",
+    "item/glued_contraption_cloner",
+    "item/glued_contraption_mover"
+  ],
+  [
+    "block/creative_thruster",
+    "block/creative_vector_thruster",
+    "block/ion_thruster",
+    "block/liquid_vector_thruster",
+    "block/solid_fuel_thruster_closed",
+    "block/solid_fuel_thruster_open",
+    "block/thruster",
+    "block/vector_thruster"
+  ]
+]

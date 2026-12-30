@@ -1,0 +1,29 @@
+{
+  "namespace": "create_submarine",
+  "version": "3.4.8",
+  "native": {},
+  "review": {
+    "block/rockcutting_base": "Check aspect and frame timing",
+    "block/steel_cable/winch_steel_coil_scroll": "Check aspect and frame timing",
+    "gui/electrolysator_gui": "Needs dedicated drawing or model verification",
+    "gui/industrial_alarm": "Needs dedicated drawing or model verification",
+    "gui/off": "Needs dedicated drawing or model verification",
+    "gui/off_over": "Needs dedicated drawing or model verification",
+    "gui/on": "Needs dedicated drawing or model verification",
+    "gui/on_over": "Needs dedicated drawing or model verification",
+    "gui/options/deep_seas": "Needs dedicated drawing or model verification",
+    "gui/options/high_seas": "Needs dedicated drawing or model verification",
+    "gui/options/vortex": "Needs dedicated drawing or model verification",
+    "gui/sprites/banner": "Needs dedicated drawing or model verification",
+    "models/armor/copper_diving_chestplate": "Needs dedicated drawing or model verification",
+    "models/armor/copper_diving_leggings": "Needs dedicated drawing or model verification",
+    "block/arresting_hook/arresting_hook_0": "Needs dedicated drawing or model verification",
+    "block/arresting_hook/arresting_hook_1": "Needs dedicated drawing or model verification",
+    "block/ballast/above_connected": "Needs dedicated drawing or model verification",
+    "block/ballast/ballast_all_connected": "Needs dedicated drawing or model verification",
+    "block/ballast/below_connected": "Needs dedicated drawing or model verification",
+    "block/barometer/barometer_details": "Needs dedicated drawing or model verification",
+    "block/sonar/emissive": "Needs dedicated drawing or model verification",
+    "item/pressure_goggles_model": "Needs dedicated drawing or model verification"
+  }
+}

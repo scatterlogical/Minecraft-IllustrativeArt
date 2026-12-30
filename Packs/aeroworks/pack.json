@@ -1,0 +1,17 @@
+{
+  "namespace": "aeroworks",
+  "version": "1.5.0",
+  "native": {},
+  "review": {
+    "gui/controls/config": "Needs dedicated drawing or model verification",
+    "gui/controls/console": "Needs dedicated drawing or model verification",
+    "gui/controls/module": "Needs dedicated drawing or model verification",
+    "gui/dial_bar": "Needs dedicated drawing or model verification",
+    "gui/dial_bar_enabled": "Needs dedicated drawing or model verification",
+    "gui/icons/icons": "Needs dedicated drawing or model verification",
+    "gui/icons/keyboard": "Needs dedicated drawing or model verification",
+    "gui/icons/mouse": "Needs dedicated drawing or model verification",
+    "gui/mechanical_servo": "Needs dedicated drawing or model verification",
+    "block/joystick/brass/indicator_empty": "Needs dedicated drawing or model verification"
+  }
+}
