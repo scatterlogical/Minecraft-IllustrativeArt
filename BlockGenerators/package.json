@@ -1,0 +1,9 @@
+{
+  "name": "scatternauts-block-workshop",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs && node sheet.cjs && node gallery.cjs && node verify.cjs && node verify-viewer.cjs",
+    "test": "node verify.cjs && node verify-viewer.cjs"
+  },
+  "dependencies": { "sharp": "0.35.6" }
+}

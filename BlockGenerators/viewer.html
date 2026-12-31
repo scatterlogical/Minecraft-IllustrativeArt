@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scatternauts | Block workshop</title>
+<style>
+*{box-sizing:border-box}body{background:#171c21;color:#ece7d8;margin:0;font:15px system-ui}
+main,header{max-width:1100px;margin:auto;padding:22px}h1{font-size:34px;letter-spacing:-1px;margin:6px 0}
+small,h2{font-size:13px;letter-spacing:2px;color:#98d6c4;text-transform:uppercase}
+h2{margin:26px 0 10px}p{color:#bdc3c6;margin:4px 0 12px}main{padding-top:0}
+section{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+button,select,a{cursor:pointer;font:inherit;color:inherit;background:#293139;border:1px solid #45505c;
+padding:8px;border-radius:5px;text-decoration:none}
+button:hover,a:hover{border-color:#98d6c4}button img{display:block;width:100%;aspect-ratio:1;margin-bottom:6px}
+button img,#wall{background-color:#a8aea8;image-rendering:pixelated}dialog{background:#1e252b;color:inherit;
+border:1px solid #45505c;width:min(96vw,980px);padding:21px;border-radius:8px;max-height:95vh}
+dialog::backdrop{background:#050708da}article{display:grid;grid-template-columns:1fr 270px;gap:22px}
+#wall{width:100%;aspect-ratio:1;align-self:start;position:sticky;top:0}
+nav,label{display:flex;align-items:center;gap:8px;margin:0 0 10px;flex-wrap:wrap}
+label{justify-content:space-between;text-transform:capitalize}input[type=number]{width:88px;padding:5px}
+input,select{accent-color:#98d6c4}strong{font-size:21px;margin-right:auto}#error{color:#ffb58a}
+@media(max-width:740px){section{grid-template-columns:repeat(3,1fr)}article{display:block}
+#wall{position:static;margin-bottom:15px}button{font-size:13px}main{padding:12px}}
+</style>
+<header><small>Scatternauts &nbsp; / &nbsp; Material studies &nbsp; 02</small>
+<h1>Block workshop</h1><p>Choose a sample to edit it and see how the edges meet.
+All changes stay in this window.</p></header>
+<main></main>
+<dialog><nav><strong></strong><select id="size" aria-label="Resolution">
+<option>128</option></select>
+<select id="repeat" aria-label="Repeat"><option value="1">Single</option><option value="3" selected>3 x 3</option>
+<option value="5">5 x 5</option></select><input type="color" value="#a8aea8" id="back" aria-label="Backdrop">
+<button id="close">Close</button></nav>
+<article><div id="wall"></div><aside><div id="fields"></div><p id="error"></p>
+<nav><button id="reset">Reset</button><a id="save">Save SVG</a><a id="png">PNG</a></nav>
+<p>Seed changes the layout. Colours exclude the # symbol in source. Raster preview uses your browser.</p>
+</aside></article></dialog>
+<script>
+(function(){
+/*bundle*/
+document.getElementById("fallback").remove();
+})();
+</script></html>
