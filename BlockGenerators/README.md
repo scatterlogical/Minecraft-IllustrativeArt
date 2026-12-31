@@ -52,7 +52,7 @@ For identical edges across variants, keep the host fixed and vary only interior 
 Panels and devices retain deliberate boundaries. Frame edges can be omitted for connected surfaces.
 These are static studies. Game tinting, animation, UV mapping and connected model selection are separate work.
 
-The viewer smoke test selects all 48 presets in a simulated DOM and checks their SVG output.
+The viewer smoke test selects all 156 presets in a simulated DOM and checks their SVG output.
 It does not exercise a real browser or Minecraft.
 
 
@@ -82,3 +82,24 @@ body, opacity, mask (SVG path data) and reverse. Its trim() function draws optio
 top, right, bottom, left order. Use the Layers and Edges rows for concrete composition examples.
 Fluid export saves the displayed frame. Generate a loop by stepping phase from zero up to but
 excluding one. These are art studies, with no mod-specific animation metadata or UV bindings.
+
+## Machinery studies
+
+The first eight rows add 48 editable presets. Each module uses original geometry.
+The table identifies vanilla PureBDcraft visual references, including analogues for modded parts.
+
+| Module | References and treatment |
+| --- | --- |
+| pipe | Hopper sockets, lightning rod and powered rails. Match bore, fitting and colours across joins. |
+| mechanical | Grindstone, piston and curved rail. Faceted rims, spokes, recessed drive sockets and pentagonal pins. |
+| storage | Barrel, chest and crafting table. Timber grain, shadowed rims, iron bands and diagonal braces. |
+| tank | Cauldron, brewing stand and tinted glass. Recessed frames, clipped animated contents and glass reflections. |
+| control | Observer, comparator and copper bulb. Nested pentagons, light wells and adjustable gauge markings. |
+| fastener | Iron doors, trapdoors, piston and metal blocks. Hardware with transparent surrounds. |
+| structure | Scaffold, ladder, rail and blast furnace. Continuous members and braced panels. |
+| mesh | Iron bars, copper grate and spawner. Periodic crossings and optional borders. |
+
+Connections are ordered top, right, bottom and left before the angle is applied.
+Elbows and tees need neighbours with matching ports. Shafts snap to quarter turns.
+The viewer tests edits and reset for each machinery preset. Connection tests compare opposite
+pipe ends in four orientations and check continuous cage bars at every supported pitch.

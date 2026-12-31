@@ -21,7 +21,7 @@ for(const [family,variants] of Object.entries(samples)) {
   }
   y+=194;
 }
-const header='<svg xmlns="http://www.w3.org/2000/svg" width="886" height="3560">';
-sharp(Buffer.from(header+'<rect width="886" height="3560" fill="#192126"/>'+labels+'</svg>'))
+const header='<svg xmlns="http://www.w3.org/2000/svg" width="886" height="' + (y+8) + '">';
+sharp(Buffer.from(header+'<rect width="886" height="' + (y+8) + '" fill="#192126"/>'+labels+'</svg>'))
   .composite(tiles).png().toFile(path.join(__dirname,'out','Block-Workshop.png'));
 

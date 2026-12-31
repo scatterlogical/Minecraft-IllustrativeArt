@@ -18,8 +18,8 @@ const document={getElementById:()=>({remove(){}}),querySelector:s=>nodes[s]??=ne
 document.querySelector('#size').value=128;
 document.querySelector('#repeat').value=3;
 const code=fs.readFileSync('out/Block-Workshop.html','utf8').split('<script>')[1].split('</script>')[0];
-new Function("document","Image","Option","window",code)(document,Node,Node,{addEventListener(){}});
-if(buttons.length!==108) throw Error('Expected 108 viewer presets');
+new Function("document","Image","Option","window",code)(document,Node,class Option{},{addEventListener(){}});
+if(buttons.length!==156) throw Error('Expected 156 viewer presets');
 for(const b of buttons){
   b.onclick();
   if(b.children[1]==="Farmland") {
@@ -35,3 +35,15 @@ for(const b of buttons){
   nodes['#close'].onclick();
 }
 
+for(const button of buttons.slice(0,48)){
+  button.onclick();
+  const before=nodes['#save'].href;
+  const depth=nodes['#fields'].children.find(label=>label.textContent==='Depth');
+  const slider=depth.children[0];
+  slider.value=13;
+  slider.oninput();
+  if(nodes['#save'].href===before||nodes['#error'].textContent) throw Error('Edit failed '+button.children[1]);
+  nodes['#reset'].onclick();
+  if(nodes['#save'].href!==before) throw Error('Reset failed '+button.children[1]);
+  nodes['#close'].onclick();
+}

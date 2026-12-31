@@ -25,6 +25,15 @@ Object.assign(sets,{growth:['grass','snow','moss'],finish:['polished','pillar','
   shape:['full','gem','face','sash','vent','arch']});
 Object.assign(limits,{pebbles:[0,20],roots:[0,15],furrows:[0,7],stones:[0,60],grit:[0,45],bands:[2,9],
   height:[14,112],thickness:[2,30],opacity:[0,1,0.01],phase:[0,1,0.01],bubbles:[0,28],inset:[0,55]});
+Object.assign(sets,{
+  fitting:['union','valve','cable','glass','duct'],part:['gear','pinion','wheel','bearing','axle','shaft'],
+  container:['barrel','lid','crate','chest','drawer'],vessel:['reservoir','port','sight','open','caged'],
+  instrument:['gauge','dial','switch','button','indicator','lamp'],
+  hardware:['hinge','bracket','strap','rivet','nut','screw'],
+  member:['truss','cross','girder','beam','ladder','scaffold'],weave:['diamond','grid','bars','vent','cage']
+});
+Object.assign(limits,{moss:[0,1,0.01],bore:[18,46],teeth:[6,20],spokes:[3,8],hub:[12,24],marks:[4,16],
+  heads:[2,7],span:[12,30],rungs:[1,6],pitch:[2,10],wire:[3,12]});
 const storageKey=id=>'block-workshop-2/'+id;
 function saved(id) {
   try{return JSON.parse(localStorage.getItem(storageKey(id)))||{};}catch{return {};}
@@ -76,6 +85,18 @@ function inspect(family,name,body,thumb) {
     } catch(error) {$('#error').textContent=error.message;}
   }
   const phaseFields=[];
+  function updateVisibility() {
+    const {part,instrument,member,hardware,fitting}=params;
+    const visibility={
+      mechanical:{teeth:['gear','pinion'].includes(part),spokes:part!=='shaft',trim:true},
+      control:{level:['gauge','dial'].includes(instrument),marks:['gauge','dial'].includes(instrument),
+        active:instrument!=='gauge'},
+      structure:{rungs:['ladder','scaffold'].includes(member)},
+      fastener:{heads:hardware==='strap'},
+      pipe:{band:fitting!=='union'}
+    }[key];
+    if(visibility) for(const label of fields.children) label.hidden=visibility[label.htmlFor.slice(6)]===false;
+  }
   for(const [field,value] of Object.entries(params)) {
     if(['fill','host','casing'].includes(field)) continue;
     if(field==='farmland'||(field==='moisture'&&!params.farmland)) continue;
@@ -83,6 +104,7 @@ function inspect(family,name,body,thumb) {
     const label=document.createElement('label');
     label.textContent=field[0].toUpperCase()+field.slice(1).replace(/[A-Z]/g,c=>' '+c.toLowerCase());
     fields.append(label);
+    label.htmlFor="param-"+field;
     if(Array.isArray(value)) {
       value.forEach((flag,index)=>{
         const box=document.createElement('input');
@@ -94,6 +116,7 @@ function inspect(family,name,body,thumb) {
     }
     const choices=typeof value==='boolean'?null:sets[field];
     const input=document.createElement(choices?'select':'input');
+    input.id=label.htmlFor;
     if(choices) {
       for(const item of choices) input.add(new Option(item,item));
       input.value=value;
@@ -102,11 +125,12 @@ function inspect(family,name,body,thumb) {
     } else if(typeof value==='number') {
       const custom={crystal:{count:[1,7],spread:[0,60]},cover:{density:[10,64],height:[10,72]},
         granular:{stones:[params.farmland?1:0,60],moisture:[0,1,0.01]},
-        soil:{count:[4,35]},glass:{width:[2,18]},ceramic:{width:[1,12]}};
+        fastener:{width:[15,29]},soil:{count:[4,35]},glass:{width:[2,18]},ceramic:{width:[1,12]}};
       const [min,max,step]=custom[key]?.[field]||limits[field];
       input.type='number';input.min=min;input.max=max;input.step=step||(floats.split(' ').includes(field)?0.01:1);
       input.value=value;
       const slider=input.cloneNode();
+      slider.id=input.id+"-range";
       slider.type='range';slider.value=value;
       slider.setAttribute('aria-label',field);
       slider.oninput=()=>{input.value=slider.value;input.oninput();};
@@ -122,9 +146,11 @@ function inspect(family,name,body,thumb) {
       params[field]=typeof value==='number'?Number(input.value):input.type==='checkbox'?input.checked:
         input.value.replace('#','');
       refresh(field);
+      updateVisibility();
     };
   }
-  $('#play').hidden=key!=='fluid';
+  updateVisibility();
+  $('#play').hidden=!['fluid','tank'].includes(key);
   $('#play').onclick=()=>{
     if(clock) return stop();
     $('#play').textContent='Pause';
@@ -149,9 +175,9 @@ function start(data) {
   $('dialog').onclose=stop;
   const rows=[];
   for(const [family,variants] of Object.entries(data)) {
-    if([0,8,10].includes(rows.length)) {
+    if([0,8,16,18].includes(rows.length)) {
       const label=document.createElement('small');
-      label.textContent=({0:'Materials',8:'Tools',10:'Original set'})[rows.length];
+      label.textContent=({0:'Machinery',8:'Materials',16:'Tools',18:'Original set'})[rows.length];
       $('menu').append(label);
     }
     const heading=document.createElement('h2');
