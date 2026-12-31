@@ -24,14 +24,18 @@ for(const item of all){
 }
 const workers=Math.min(6,availableParallelism())
 const jobs=[...pending.values()].sort((a,b)=>b.output[0].height-a.output[0].height)
+// Keep native Inkscape paths short even in a deeply nested Windows checkout.
+const scratch=fs.mkdtempSync('ink-')
 function worker(i){
   const commands=[]
   for(let j=i;j<jobs.length;j+=workers){
     const {source,output}=jobs[j]
-    let cmd='file-open:'+source
-    for(const {file,width} of output){
-      fs.rmSync(file,{force:true})
-      cmd+=';export-filename:'+file+';export-width:'+width+';export-do'
+    const input=scratch+'/'+j+'.svg'
+    fs.copyFileSync(source,input)
+    let cmd='file-open:'+input
+    for(const [index,item] of output.entries()){
+      item.temp=scratch+'/'+j+'-'+index+'.png'
+      cmd+=';export-filename:'+item.temp+';export-width:'+item.width+';export-do'
     }
     commands.push(cmd+';file-close')
   }
@@ -41,15 +45,18 @@ function worker(i){
     ink.stderr.on('data',text=>{log=(log+text).slice(-3000)})
     ink.stdin.on('error',reject)
     ink.on('error',reject)
-    ink.on('close',code=>code?reject(Error('Inkscape exit '+code+' '+log)):resolve())
+    ink.on('close',code=>code?reject(Error('Inkscape exit '+code+' '+log)):resolve(log))
     ink.stdin.end(commands.join('\n')+'\nquit\n')
   })
 }
-Promise.all(Array.from({length:workers},(_,i)=>worker(i))).then(()=>{
-  for(const [src,dest] of copies)fs.copyFileSync(src,dest)
-  for(const {output} of jobs)for(const {file,width,height} of output){
-    const b=fs.readFileSync(file)
+Promise.all(Array.from({length:workers},(_,i)=>worker(i))).then(logs=>{
+  for(const {output} of jobs)for(const {file,width,height,temp} of output){
+    if(!fs.existsSync(temp))throw Error('Inkscape did not export '+file+' via '+temp+'\n'+logs.join('\n'))
+    const b=fs.readFileSync(temp)
     if(b.readUInt32BE(16)!==width||b.readUInt32BE(20)!==height)throw Error('Wrong export size '+file)
+    fs.writeFileSync(file,b)
   }
+  for(const [src,dest] of copies)fs.copyFileSync(src,dest)
+  fs.rmSync(scratch,{recursive:true})
   console.log('Exported both sizes for',all.length,'paths,',jobs.length,'distinct SVG inputs.')
 }).catch(err=>{console.error(err);process.exitCode=1})

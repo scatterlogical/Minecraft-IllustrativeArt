@@ -6,7 +6,7 @@ const layouts={pieced:[5,1],vertical:[1,4],horizontal:[4,1],full:[8,6],simple:[4
 let results={},warn=[]
 async function check(r,n){
  const src='png/'+n+'/assets/'+r.ns+'/textures/'+r.key+'.png'
- const {data,info:{width:w,height:h}}=await sharp(src).ensureAlpha().raw().toBuffer({resolveWithObject:true})
+ const {data,info:{width:w,height:h}}=await sharp(fs.readFileSync(src)).ensureAlpha().raw().toBuffer({resolveWithObject:true})
  if(r.ns==='rechiseled'&&r.key.startsWith('block/')&&r.key!=='block/template_overlay'){
    for(let i=3;i<data.length;i+=4)if(data[i]!==255){warn.push([src,'non-opaque block',i]);break}
  }
