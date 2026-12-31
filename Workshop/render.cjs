@@ -22,7 +22,9 @@ for(const item of all){
     output.forEach((o,i)=>copies.push([original.output[i].file,o.file]))
   }else pending.set(id,{source,output})
 }
-const workers=Math.min(6,availableParallelism())
+const budget=Number(process.env.ILLUSTRATED_RENDERERS||6)
+if(!Number.isInteger(budget)||budget<1)throw Error('Invalid renderer budget')
+const workers=Math.min(6,budget,availableParallelism())
 const jobs=[...pending.values()].sort((a,b)=>b.output[0].height-a.output[0].height)
 // Keep native Inkscape paths short even in a deeply nested Windows checkout.
 const scratch=fs.mkdtempSync('ink-')

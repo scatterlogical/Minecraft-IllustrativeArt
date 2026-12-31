@@ -70,7 +70,7 @@ class Checkpoints:
                 print('Invalid checkpoint, rebuilding', name, error, flush=True)
         print('Building', name, flush=True)
         generate()
-        pending = self.stage / 'pending.zip'
+        pending = self.stage / (name + '.pending.zip')
         with ZipFile(pending, 'w') as archive:
             hashes = {}
             for path in paths:

@@ -1,5 +1,7 @@
 """Export an active-only Scatternauts resource pack for each visual profile from an audited build."""
 import argparse
+import sys
+from concurrent.futures import ThreadPoolExecutor
 import csv
 from hashlib import sha256
 import json
@@ -9,6 +11,8 @@ from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "Workshop"))
+from build_parallel import workers
 SIZES = (64, 128)
 ICON = 'assets/aeronautics/textures/item/aviators_goggles.png'
 ATLAS = 'assets/minecraft/atlases/blocks.json'
@@ -72,6 +76,30 @@ def selection(archive, active, legacy):
         yield name
 
 
+def verify_master(release, size, master):
+    """Cross-check generated assets against the verified standalone packs, including cached builds."""
+    expected = {}
+    for source in sorted((release / f'{size}x').glob(f'Illustrated-*-{size}x.zip')):
+        with ZipFile(source) as pack:
+            for info in pack.infolist():
+                name = info.filename
+                if name in ('pack.mcmeta', 'pack.png', ATLAS):
+                    continue
+                if name in expected:
+                    raise ValueError('Duplicate standalone resource ' + name)
+                expected[name] = (info.file_size, info.CRC)
+    if not expected:
+        raise ValueError('Missing standalone packs in ' + str(release))
+    for info in master.infolist():
+        name = info.filename
+        if name in ('pack.mcmeta', 'pack.png', ATLAS):
+            continue
+        if expected.pop(name, None) != (info.file_size, info.CRC):
+            raise ValueError(f'{size}x master differs from standalone resource {name}')
+    if expected:
+        raise ValueError('Missing master resource ' + next(iter(expected)))
+
+
 def export(release, destination, size, active, legacy):
     source = release / f'Illustrated-All-{size}x.zip'
     target = destination / f'Scatternauts-Illustrated-{size}x.zip'
@@ -87,7 +115,12 @@ def export(release, destination, size, active, legacy):
         pack.writestr(member, raw, compress_type=ZIP_DEFLATED)
 
     with ZipFile(source) as master:
+        verify_master(release, size, master)
         resources = list(selection(master, active, legacy))
+        for name in legacy:
+            master.read(name)
+            if name + '.mcmeta' in master.NameToInfo:
+                master.read(name + '.mcmeta')
         with ZipFile(target, 'x') as pack:
             write('pack.mcmeta', json.dumps(metadata, separators=(',', ':')).encode('ascii'))
             write('pack.png', master.read(ICON))
@@ -112,7 +145,9 @@ def build(release, destination, table=None):
     destination.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=destination) as temp:
         stage = Path(temp)
-        outputs = [export(release, stage, size, active, legacy) for size in SIZES]
+        limit = min(2, workers()[0])
+        with ThreadPoolExecutor(max_workers=limit) as pool:
+            outputs = list(pool.map(lambda size: export(release, stage, size, active, legacy), SIZES))
         for path in outputs:
             path.replace(destination / path.name)
 

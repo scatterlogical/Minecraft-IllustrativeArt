@@ -9,6 +9,9 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
+from concurrent.futures import ThreadPoolExecutor
+from functools import partial
+from build_parallel import schedule, workers
 from checkpoints import Checkpoints
 from inventory import ROOT, BACKLOG, assignments, record
 from packing import encode
@@ -120,20 +123,29 @@ def build(stage, checkpoints):
     ignore = shutil.ignore_patterns('__pycache__', '*.png', '*.svg')
     shutil.copytree(ROOT / 'Workshop', stage / 'Workshop', ignore=ignore)
     shutil.copytree(BACKLOG, stage / 'Backlog')
+    limit, renderers = workers()
+    os.environ['ILLUSTRATED_RENDERERS'] = str(renderers)
+    print(f'{limit} concurrent batches, up to {renderers} Inkscape workers per wave', flush=True)
+    tasks = []
     for ns in sorted(legacy_names):
-        checkpoints.run('legacy-' + ns, [ns], SIZES, lambda: legacy(stage, ns))
+        label = 'legacy-' + ns
+        tasks.append((label, partial(checkpoints.run, label, [ns], SIZES, partial(legacy, stage, ns))))
     built = set(legacy_names)
     for batch in sorted({name for name, keys in assigned.values()}):
         jobs, _ = select(batch)
         if not jobs:
             continue
         namespaces = [job['ns'] for job in jobs]
-        checkpoints.run(batch, namespaces, SIZES, lambda: wave(stage, batch, jobs))
+        if built.intersection(namespaces):
+            raise ValueError('Overlapping batches: ' + batch)
+        tasks.append((batch, partial(checkpoints.run, batch, namespaces, SIZES, partial(wave, stage, batch, jobs))))
         built.update(namespaces)
+    schedule(tasks, limit)
     release = stage / 'release'
     report = [['namespace', 'resolution', 'textures']]
-    for size in SIZES:
-        report.extend(combine(release, size, built))
+    with ThreadPoolExecutor(max_workers=min(2, limit)) as pool:
+        for rows in pool.map(lambda size: combine(release, size, built), SIZES):
+            report.extend(rows)
     record(release / 'packs.csv', report)
     print(f'Verified {len(built)} packs at both sizes. Skipped {len(known - built)} folders without artwork.')
 
