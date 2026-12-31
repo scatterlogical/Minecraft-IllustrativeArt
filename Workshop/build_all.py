@@ -9,6 +9,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
+from checkpoints import Checkpoints
 from inventory import ROOT, BACKLOG, assignments, record
 from packing import encode
 from produce import select
@@ -97,7 +98,20 @@ def combine(release, size, namespaces):
     return summary
 
 
-def build(stage):
+def wave(stage, batch, jobs):
+    for job in jobs:
+        ns = job['ns']
+        shutil.copytree(ROOT / 'Packs' / ns, stage / 'Packs' / ns)
+    execute(stage, sys.executable, 'Workshop/produce.py', batch, '--standalone-only')
+    output = stage / 'out' / batch
+    for job in jobs:
+        ns = job['ns']
+        for size in SIZES:
+            collect(stage, ns, size, output / 'dist' / f'Illustrated-{ns}-{size}x.zip')
+    shutil.rmtree(output)
+
+
+def build(stage, checkpoints):
     legacy_names = set(json.loads((BACKLOG / 'existing.json').read_text()))
     assigned = assignments()
     known = {p.parent.name for p in (ROOT / 'Packs').glob('*/pack.json')}
@@ -107,24 +121,15 @@ def build(stage):
     shutil.copytree(ROOT / 'Workshop', stage / 'Workshop', ignore=ignore)
     shutil.copytree(BACKLOG, stage / 'Backlog')
     for ns in sorted(legacy_names):
-        print('Building', ns, flush=True)
-        legacy(stage, ns)
+        checkpoints.run('legacy-' + ns, [ns], SIZES, lambda: legacy(stage, ns))
     built = set(legacy_names)
     for batch in sorted({name for name, keys in assigned.values()}):
         jobs, _ = select(batch)
         if not jobs:
             continue
-        for job in jobs:
-            ns = job['ns']
-            shutil.copytree(ROOT / 'Packs' / ns, stage / 'Packs' / ns)
-        execute(stage, sys.executable, 'Workshop/produce.py', batch, '--standalone-only')
-        output = stage / 'out' / batch
-        for job in jobs:
-            ns = job['ns']
-            for size in SIZES:
-                collect(stage, ns, size, output / 'dist' / f'Illustrated-{ns}-{size}x.zip')
-            built.add(ns)
-        shutil.rmtree(output)
+        namespaces = [job['ns'] for job in jobs]
+        checkpoints.run(batch, namespaces, SIZES, lambda: wave(stage, batch, jobs))
+        built.update(namespaces)
     release = stage / 'release'
     report = [['namespace', 'resolution', 'textures']]
     for size in SIZES:
@@ -143,7 +148,8 @@ def main():
     target = output / 'all'
     with TemporaryDirectory(dir=output) as temp:
         stage = Path(temp)
-        build(stage)
+        checkpoints = Checkpoints(ROOT, stage)
+        build(stage, checkpoints)
         mods = os.environ.get("ILLUSTRATED_MODS")
         if mods:
             args = [sys.executable, "Workshop/audit/audit.py", "--release", str(stage / "release"),
@@ -162,6 +168,7 @@ def main():
             if backup.exists():
                 backup.rename(target)
             raise
+        checkpoints.complete()
 
 
 if __name__ == '__main__':
