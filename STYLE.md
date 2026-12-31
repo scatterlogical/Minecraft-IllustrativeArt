@@ -37,6 +37,19 @@ For a block or item, apply the same recipe to each visible plane. Establish cont
 edges on adjacent faces before drawing small highlights. For a repeating tile, wrap any
 shape crossing a boundary to the opposite edge and inspect a three-by-three repeat.
 
+### Organic block motifs
+
+- Favour irregular, asymmetric shapes over perfectly straight lines and uniform spacing.
+  Occasional uneven pentagons and jagged spirals give the pattern character; vary their
+  scale, angle and outline rather than repeating a rigid geometric stamp.
+- In planks, let chips and indentations continue the dark shading along the lower edge.
+  They should read as lost material or changes of plane, not detached random speckles.
+- For stone, use loose shadows to imply a shape. Add selected highlights to complete
+  the implied form without tracing a full embossed rim around every mark.
+- For bark, use irregular material fissures and broad forms rather than evenly spaced
+  strands. For log-end spirals, keep the irregular shape and separate the drop shadow
+  visibly from the mark instead of outlining it tightly.
+
 ## Faces and speech
 
 At the 128-unit design scale the head front is 16 by 16. Reserve the upper third for
