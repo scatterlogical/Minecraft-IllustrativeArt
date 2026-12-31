@@ -34,7 +34,8 @@
 "block/end_zinc_ore":{"kind":"masonry","grid":[16,16,1,1],"dye":"f80","opacity":1.0},
 "block/enderium_block":{"kind":"alloy","grid":[16,16,1,1],"dye":"n23","poses":["7a624374d42b1d"]},
 "block/fluid/molten_metal":{
-"kind":"masonry",
+"kind":"liquid",
+"surface":"molten",
 "grid":[16,16,1,20],
 "dye":"g6",
 "metadata":{

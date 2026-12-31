@@ -66,6 +66,7 @@ module.exports=(kit,ns,key,recipe,m,i,count,seed)=>{
    rect(0,0,128,128,'url(#aura)')
  }
  if(kind==='liquid'){
+  if(recipe.surface==='molten')return require('./molten.cjs')(i,count)
   const body=liquid(m,phase,seed,key.includes('flow'))
   return opacity===1?body:fade(opacity,body)
  }

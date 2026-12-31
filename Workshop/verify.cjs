@@ -46,6 +46,16 @@ async function check(r,n){
   if((count===0)!==blank)warn.push([src,blank?'unexpected paint':'empty cell',x,y])
   if(digest)hashes.add(digest.digest('hex'))
  }
+ // These stills multiply each RGB channel by the fluid's own tint. Coloured stone is a regression.
+ if(r.key==='block/fluid/molten_metal'&&['productivemetalworks','alltheores','allthemodium'].includes(r.ns)){
+  if(bw!==n||bh!==n||hashes.size!==20)warn.push([src,'expected 20 different molten frames',hashes.size])
+  for(let i=0;i<data.length;i+=4){
+   if(data[i]!==data[i+1]||data[i]!==data[i+2]||data[i+3]!==255){
+    warn.push([src,'expected opaque neutral molten metal',i])
+    break
+   }
+  }
+ }
  if(animation&&rows*columns>1&&hashes.size===1)warn.push([src,'static animation',rows])
 }
 ;(async()=>{

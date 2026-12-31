@@ -83,6 +83,7 @@ def export(release, destination, size, active, legacy):
     def write(key, raw):
         expected[key] = sha256(raw).digest()
         member = ZipInfo(key, (2026, 12, 31, 0, 0, 0))
+        member.create_system = 3  # Match the master archive on every build host.
         pack.writestr(member, raw, compress_type=ZIP_DEFLATED)
 
     with ZipFile(source) as master:

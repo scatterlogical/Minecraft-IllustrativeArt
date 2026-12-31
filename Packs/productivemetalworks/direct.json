@@ -20,7 +20,8 @@
 "block/cyan_foundry_window_front":{"kind":"pane","grid":[16,16,1,1],"dye":"n61","poses":["158cac78140600"]},
 "block/fire_clay":{"kind":"shine","grid":[16,16,1,1],"dye":"c51","poses":["390fbca3c7f1eb"]},
 "block/fluid/molten_metal":{
-"kind":"masonry",
+"kind":"liquid",
+"surface":"molten",
 "grid":[16,16,1,20],
 "dye":"g6",
 "metadata":{

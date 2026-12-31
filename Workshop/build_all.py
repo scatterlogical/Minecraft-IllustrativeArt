@@ -58,7 +58,9 @@ def combine(release, size, namespaces):
         if key in digests or '..' in key.split('/') or chr(92) in key or key.startswith('/'):
             raise ValueError('Unsafe or duplicate path ' + key)
         digests[key] = sha256(data).digest()
-        combined.writestr(ZipInfo(key, (2026, 12, 30, 0, 0, 0)), data, compress_type=ZIP_DEFLATED)
+        member = ZipInfo(key, (2026, 12, 30, 0, 0, 0))
+        member.create_system = 3  # Keep the locked ZIP header identical on Windows and Linux.
+        combined.writestr(member, data, compress_type=ZIP_DEFLATED)
 
     with ZipFile(path, 'w') as combined:
         for ns in sorted(namespaces):
