@@ -8,7 +8,7 @@ async function render(body,size) {
   return sharp(Buffer.from(core.svg(body,size))).ensureAlpha().raw().toBuffer();
 }
 async function verify() {
-  assert.equal(Object.keys(samples).length,8);
+  assert.equal(Object.keys(samples).length,18);
   for(const size of [64,128]) {
     const unique=new Set();
     for(const [family,variants] of Object.entries(samples)) {
@@ -21,7 +21,8 @@ async function verify() {
         assert(data.equals(await render(body,size)));
         unique.add(data.toString('base64'));
         const transparent=data.some((value,index)=>index%4===3&&value===0);
-        assert.equal(transparent,family==='Foliage'||name==='Lattice',family+'/'+name);
+        assert.equal(transparent,["Fringe","Amethyst","Citrine","Bud","Clear","Ribbon","Porthole"].includes(name)||
+          family==='Foliage'||name==='Lattice',family+'/'+name);
         if(family==='Ore') {
           const host=['Iron','Copper','Gold'].includes(name)?samples.Rock.Stone:samples.Rock.Slate;
           const base=await render(host,size);
@@ -31,18 +32,19 @@ async function verify() {
         }
       }
     }
-    assert.equal(unique.size,48);
+    assert.equal(unique.size,108);
   }
   // Move the coordinate origin to put all four original corners at the centre.
   // Compare against the same shift performed on the finished raster.
   const wrap=core.wrap;
   core.wrap=(x,y,body,r)=>wrap((x+64)%128,(y+64)%128,body,r);
-  for(const file of ['samples','rock','ore','foliage','masonry','timber']) {
+  for(const file of ['samples','rock','ore','foliage','masonry','timber','soil','granular','surface']) {
     delete require.cache[require.resolve('./'+file+'.cjs')];
   }
   const shifted=require('./samples.cjs');
-  for(const family of ['Rock','Ore','Foliage','Masonry','Timber']) {
+  for(const family of ['Rock','Ore','Foliage','Masonry','Timber','Soil','Granular']) {
     for(const [name,body] of Object.entries(shifted[family])) for(const size of [64,128]) {
+      if(family==='Granular'&&!['Gravel','Scree'].includes(name)) continue;
       if(family==='Timber'&&name!=='Bark') continue;
       const a=await render(samples[family][name],size);
       const b=await render(body,size);
@@ -57,6 +59,7 @@ async function verify() {
       assert(mean<0.4,name+' shifted error '+mean);
     }
   }
-  console.log('96 renders, alpha, unique outputs, ore host edges and shifted repeats passed.');
+  console.log('216 renders, alpha, unique outputs, ore host edges and shifted repeats passed.');
 }
 verify().catch(error=>{console.error(error);process.exitCode=1;});
+

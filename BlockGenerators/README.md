@@ -2,12 +2,12 @@
 
 Open out/Block-Workshop.html offline to edit a preset. Click a tile, change parameters,
 check the 128x tiles in single, 3 by 3 or 5 by 5 repeats.
-The SVG and PNG buttons export the current drawing. Changes in the viewer are temporary.
+The SVG and PNG buttons export the current drawing. Edits persist locally in the browser.
 For permanent edits change samples.cjs. The browser and Sharp can antialias edges differently.
 
 Use Node 22.12+ or 24. Run Rebuild.cmd on Windows, or npm install followed by npm run build.
 The first install needs npm access. Only the raster build and tests use Sharp.
-The eight generators use local CommonJS modules and return SVG fragments in a 128-unit square.
+The generators use local CommonJS modules and return SVG fragments in a 128-unit square.
 No external artwork, fonts or pack files are needed for the tiles. The proof labels use system fonts.
 The build overwrites generated files under out. Keep your own edits in source.
 
@@ -54,3 +54,31 @@ These are static studies. Game tinting, animation, UV mapping and connected mode
 
 The viewer smoke test selects all 48 presets in a simulated DOM and checks their SVG output.
 It does not exercise a real browser or Minecraft.
+
+
+## Second set
+
+Farmland shares the segmented gravel geometry. Moisture runs from 0 (dry) to 1 (fully hydrated).
+The optional furrows control remains available on the other soil presets.
+
+Eight material generators and two shared tools add 60 presets. The vanilla references below
+were inspected from PureBDcraft 128x MC121. No external pixels are required by these scripts.
+
+| Module | References and treatment |
+| --- | --- |
+| soil | Dirt, coarse dirt, rooted dirt and mud. Broad earth planes with embedded inclusions. |
+| granular | Sand and powder use sweeping bands. Gravel switches to smaller interlocking facets. |
+| cover | Grass side, overlay, snow and mycelium. A clipped cap, fringe and offset contact shadow. |
+| cut | Smooth stone, cut sandstone, quartz pillar and cap. Bevels, fluting and nested pentagons. |
+| crystal | Amethyst buds, cluster, block and diamond block. Long facets, bright tips and matrix glints. |
+| ceramic | Plain and glazed terracotta. Low relief under stronger rotational motifs. |
+| glass | Clear and stained glass, ice. Open frames, diagonal reflections and frosted planes. |
+| fluid | Still and flowing water and lava. Looping phase, bubbles, ripples and neutral tint bases. |
+| layers | Furnace side and piston. Combine two materials with a configurable clipping mask. |
+| edges | Stone bricks, planks, mossy joints and iron. Shade a lip and extend its chips into the field. |
+
+The surface module exports compose(), accepting an ordered list of SVG strings or objects with
+body, opacity, mask (SVG path data) and reverse. Its trim() function draws optional rails in
+top, right, bottom, left order. Use the Layers and Edges rows for concrete composition examples.
+Fluid export saves the displayed frame. Generate a loop by stepping phase from zero up to but
+excluding one. These are art studies, with no mod-specific animation metadata or UV bindings.

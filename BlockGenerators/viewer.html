@@ -1,38 +1,70 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Scatternauts | Block workshop</title>
+<title>Block workshop | Scatternauts</title>
 <style>
-*{box-sizing:border-box}body{background:#171c21;color:#ece7d8;margin:0;font:15px system-ui}
-main,header{max-width:1100px;margin:auto;padding:22px}h1{font-size:34px;letter-spacing:-1px;margin:6px 0}
-small,h2{font-size:13px;letter-spacing:2px;color:#98d6c4;text-transform:uppercase}
-h2{margin:26px 0 10px}p{color:#bdc3c6;margin:4px 0 12px}main{padding-top:0}
-section{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
-button,select,a{cursor:pointer;font:inherit;color:inherit;background:#293139;border:1px solid #45505c;
-padding:8px;border-radius:5px;text-decoration:none}
-button:hover,a:hover{border-color:#98d6c4}button img{display:block;width:100%;aspect-ratio:1;margin-bottom:6px}
-button img,#wall{background-color:#a8aea8;image-rendering:pixelated}dialog{background:#1e252b;color:inherit;
-border:1px solid #45505c;width:min(96vw,980px);padding:21px;border-radius:8px;max-height:95vh}
-dialog::backdrop{background:#050708da}article{display:grid;grid-template-columns:1fr 270px;gap:22px}
-#wall{width:100%;aspect-ratio:1;align-self:start;position:sticky;top:0}
-nav,label{display:flex;align-items:center;gap:8px;margin:0 0 10px;flex-wrap:wrap}
-label{justify-content:space-between;text-transform:capitalize}input[type=number]{width:88px;padding:5px}
-input,select{accent-color:#98d6c4}strong{font-size:21px;margin-right:auto}#error{color:#ffb58a}
-@media(max-width:740px){section{grid-template-columns:repeat(3,1fr)}article{display:block}
-#wall{position:static;margin-bottom:15px}button{font-size:13px}main{padding:12px}}
+*{box-sizing:border-box}html{color-scheme:dark;scroll-padding-top:90px}
+body{background:#131719;color:#f3efe6;margin:0;font:16px system-ui,sans-serif}
+header,nav,.bar,label,.line{display:flex;align-items:center;gap:12px}
+header{position:sticky;top:0;z-index:2;padding:15px 3vw;background:#191e20;border-bottom:1px solid #343b3c}
+header svg{width:39px}h1{font-size:21px;letter-spacing:-.6px;margin:0}small{color:#e4b26e;font-size:12px;
+letter-spacing:2.3px;font-weight:750}header input{margin-left:auto;max-width:40vw;width:275px;padding:11px 15px;
+border:1px solid #414849;border-radius:7px;background:#101416;font:inherit}
+.layout{display:grid;grid-template-columns:188px minmax(0,1fr);max-width:1510px;margin:auto;padding:0 3vw 65px;gap:3vw}
+menu{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 90px);overflow:auto;padding:0 10px 20px 0;
+scrollbar-width:thin;margin:0}menu small{display:block;padding:23px 10px 8px}
+menu a{display:block;color:#c3cbc9;padding:7px 10px;border-radius:6px;font-size:14px}
+menu a:hover,menu a.active{background:#293c37;color:#9aebc9}
+a{color:inherit;text-decoration:none}h2{font-size:20px;letter-spacing:-.45px;margin:28px 0 13px}
+p{color:#b2bcba;margin:7px 0 14px;line-height:1.5;font-size:16px}
+[hidden]{display:none!important}section{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:13px}
+button,select,nav a,.bar a{cursor:pointer;font:inherit;color:inherit;background:#262e31;border:1px solid #41494b;
+padding:8px 11px;border-radius:6px;text-decoration:none}
+select{appearance:none;padding-right:29px;background-image:linear-gradient(45deg,transparent 50%,#ddd 50%),
+linear-gradient(135deg,#ddd 50%,transparent 50%);background-position:right 15px center,right 10px center;
+background-size:5px 5px;background-repeat:no-repeat}
+button:hover,nav a:hover,.bar a:hover{border-color:#90dfbb}section button{font-size:14px;overflow:hidden;
+padding:0 0 10px;text-align:left;text-indent:10px;font-weight:540;background:#212729;border-color:#343c3c}
+section button:hover{transform:translateY(-2px)}button img{display:block;width:100%;aspect-ratio:1;margin-bottom:9px}
+button img,#wall{background-color:#737d7b;image-rendering:pixelated}
+button img{background-image:repeating-conic-gradient(#7b8483 0 25%,#6e7776 0 50%);background-size:20px 20px}
+dialog{background:#1b2123;color:inherit;border:1px solid #45505c;width:min(96vw,1020px);padding:22px;
+border-radius:13px;max-height:94vh}dialog::backdrop{background:#060808dc}
+article{display:grid;grid-template-columns:1fr 310px;gap:24px;margin-top:15px}
+#wall{width:100%;aspect-ratio:1;align-self:start;max-width:65vh;margin:0 auto}
+nav,.bar{flex-wrap:wrap}label{justify-content:space-between;min-height:38px;border-bottom:1px solid #343c3c;
+font-size:14px;gap:5px}input[type=number]{width:76px;padding:5px;background:#111618;border:1px solid #454e50;
+border-radius:4px;color:white}input[type=range]{width:94px;margin-left:auto}
+input,select{accent-color:#8fe1bf}strong{font-size:21px;margin-right:auto}#error{color:#ffb58a}
+#png{background:#99e1c2;color:#112b23;font-weight:bold}#fields{margin-bottom:14px}
+#fields input[type=color]{border:0;background:none;width:82px;height:30px}
+#empty{margin-top:30px}#stage{position:sticky;top:0;align-self:start}
+#stage nav{justify-content:center;margin:14px 0}#play[hidden]{display:none}
+@media(max-width:1050px){.layout{grid-template-columns:145px minmax(0,1fr)}section{gap:7px}
+section button{font-size:14px;text-indent:4px}}
+@media(max-width:890px){section{grid-template-columns:repeat(3,1fr)}article{display:block}
+#wall{max-width:43vh}#stage{position:static}menu{display:none}.layout{display:block}header svg{display:none}
+button{font-size:14px}dialog{padding:13px}h1{font-size:17px}header input{font-size:13px}#jump{display:block}}
+@media(min-width:891px){#jump{display:none}}
 </style>
-<header><small>Scatternauts &nbsp; / &nbsp; Material studies &nbsp; 02</small>
-<h1>Block workshop</h1><p>Choose a sample to edit it and see how the edges meet.
-All changes stay in this window.</p></header>
-<main></main>
-<dialog><nav><strong></strong><select id="size" aria-label="Resolution">
-<option>128</option></select>
-<select id="repeat" aria-label="Repeat"><option value="1">Single</option><option value="3" selected>3 x 3</option>
-<option value="5">5 x 5</option></select><input type="color" value="#a8aea8" id="back" aria-label="Backdrop">
-<button id="close">Close</button></nav>
-<article><div id="wall"></div><aside><div id="fields"></div><p id="error"></p>
-<nav><button id="reset">Reset</button><a id="save">Save SVG</a><a id="png">PNG</a></nav>
-<p>Seed changes the layout. Colours exclude the # symbol in source. Raster preview uses your browser.</p>
+<header>
+<svg viewBox="0 0 40 44" aria-hidden="true"><path fill="#a4e7c5" d="M20 1 39 11 20 21 1 11Z"/>
+<path fill="#5cad93" d="M1 14 18.5 24 18.5 43 1 33Z"/><path fill="#36755e" d="M21.5 24 39 14 39 33 21.5 43Z"/>
+<path fill="#1a2322" d="M9 18 11 25 15 28 7 25Z"/></svg>
+<div><small>SCATTERNAUTS</small><h1>Block workshop</h1></div>
+<input id="search" type="search" placeholder="Find a material..." aria-label="Find a material"></header>
+<div class="layout"><menu></menu><main>
+<p id="intro">Select a texture to edit its 128x preview or check a tiled wall.</p>
+<select id="jump" aria-label="Browse families"></select><p hidden id="empty">No matches. Try another material.</p>
+<div id="fallback"></div></main></div>
+<dialog><div class="bar"><strong></strong><button id="reset">Reset</button>
+<a id="save">SVG</a><a id="png">PNG</a><button id="close">Close</button></div>
+<article><div id="stage"><div id="wall"></div><nav>
+<select id="repeat" aria-label="Repeat"><option value="1">Single tile</option>
+<option value="3">3 x 3 wall</option><option value="5">5 x 5 wall</option></select>
+<label>Backdrop <input type="color" value="#89928f" id="back"></label><button id="play" hidden>Play</button>
+</nav></div><aside><small>PARAMETERS</small><div id="fields"></div><p id="error"></p>
+<p id="note">Edits stay in this browser. Reset restores the selected preset.</p>
 </aside></article></dialog>
 <script>
 (function(){

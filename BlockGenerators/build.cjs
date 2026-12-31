@@ -25,10 +25,11 @@ async function build() {
       }
       row++;
     }
-    const sheet=(inputs,stride,file)=>sharp({create:{width:6*stride,height:8*stride,
+    const sheet=(inputs,stride,file)=>sharp({create:{width:6*stride,height:Object.keys(samples).length*stride,
       channels:3,background:'#bfc4bb'}}).composite(inputs).png().toFile(path.join(__dirname,'out',file));
     await sheet(tiles,size+4,'proof-'+size+'.png');
     if(size===64) await sheet(repeat,196,'repeat.png');
   }
 }
 build().catch(error=>{console.error(error);process.exitCode=1;});
+

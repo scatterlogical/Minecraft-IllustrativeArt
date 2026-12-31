@@ -62,7 +62,7 @@ function planes(cell,roll,color,depth,bevel,roughness,chipping) {
 }
 
 module.exports=function rock({seed=23,count=15,color='79736f',depth=17,stretch=1,roughness=0.47,
-  gap=0.012,bevel=0.31,variation=2,rounded=0,coreLight=0,chipping=0.57,openPlanes=true}={}) {
+  gap=0.012,bevel=0.31,variation=2,rounded=0,coreLight=0,chipping=0.57,openPlanes=true,aggregate=false}={}) {
   const roll=random(seed);
   const sites=[];
   while (sites.length<count) {
@@ -75,8 +75,9 @@ module.exports=function rock({seed=23,count=15,color='79736f',depth=17,stretch=1
     }
     sites.push(best);
   }
-  const loose=openPlanes && !rounded && gap<0.05;
-  let body=rectangle(0,0,128,128,loose?color:shade(color,-depth*0.61));
+  const loose=!aggregate&&openPlanes && !rounded && gap<0.05;
+  let body=rectangle(0,0,128,128,
+    loose?color:shade(color,-depth*(aggregate?1.13:0.61)));
   for(const [x,y] of sites) {
     let cell=[[-256,-256],[256,-256],[256,256],[-256,256]];
     for(const [u,v] of sites) for(const i of offsets) for(const j of offsets) {
@@ -96,6 +97,14 @@ module.exports=function rock({seed=23,count=15,color='79736f',depth=17,stretch=1
       const factor=Math.min(0.97,1-bevel+(roll()-0.5)*roughness);
       return [u*factor,v*factor];
     });
+    if(aggregate) {
+      const tone=shade(color,variation*(roll()-0.5));
+      const crown=inner.map(([u,v])=>[u*0.62-0.7,v*0.59-0.5]);
+      const chip=facets(outer,inner,tone,depth*0.49,shade(tone,depth*0.21))+
+        polygon(crown,shade(tone,depth*0.47),0.81);
+      body+=wrap(x,y,chip,100);
+      continue;
+    }
     // Fold an inner edge into the face while leaving its shared outer edge undisturbed.
     const longest=inner.map(([u,v],i)=>{
       const [a,b]=inner[(i+1)%inner.length];
@@ -112,3 +121,4 @@ module.exports=function rock({seed=23,count=15,color='79736f',depth=17,stretch=1
   }
   return body;
 };
+

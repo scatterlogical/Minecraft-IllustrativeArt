@@ -8,7 +8,7 @@ function text(x,y,size,value,color,weight=400) {
     '" fill="'+color+'" font-weight="'+weight+'">'+value+'</text>';
 }
 text(24,42,26,'Block workshop','#faefdd',700);
-text(694,39,14,'SECOND PASS    /    128x','#92caba',700);
+text(694,39,14,'WORLDS    /    128x','#92caba',700);
 let y=66;
 for(const [family,variants] of Object.entries(samples)) {
   let x=24;
@@ -21,6 +21,7 @@ for(const [family,variants] of Object.entries(samples)) {
   }
   y+=194;
 }
-const header='<svg xmlns="http://www.w3.org/2000/svg" width="886" height="1620">';
-sharp(Buffer.from(header+'<rect width="886" height="1620" fill="#192126"/>'+labels+'</svg>'))
+const header='<svg xmlns="http://www.w3.org/2000/svg" width="886" height="3560">';
+sharp(Buffer.from(header+'<rect width="886" height="3560" fill="#192126"/>'+labels+'</svg>'))
   .composite(tiles).png().toFile(path.join(__dirname,'out','Block-Workshop.png'));
+
