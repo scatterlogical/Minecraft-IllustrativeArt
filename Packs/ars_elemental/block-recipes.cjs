@@ -33,19 +33,6 @@ function upstream({use},element,cap,glow,t) {
   return body+turn(down?180:0,arrow);
 }
 
-function archwood({use},index,stripped,t) {
-  const {shade,move,spiral}=use('core');
-  const color=stripped?'77716c':'565449';
-  const wood=use('timber')({color,bark:true,angle:90,depth:stripped?10:17,boards:6,grain:1,seed:57+index});
-  const gold=shade(stripped?'a99650':'dcc23c',Math.round(35*Math.sin(t*Math.PI*2)));
-  const x=[51,76,43,66][index],y=[74,45,52,87][index];
-  const {band}=use('ribbon').carving(52+index,0.66).ribbon([
-    [60,-8,1],[60,8,1],[x+16,y-31,0.94],[x+28,y,0.82],[x+11,y+23,0.74],[60,118,1],[60,136,1]
-  ],6,{edge:true});
-  return wood+band(-1.25,1.5,'40362e')+band(-0.98,1,gold)+move(x-64,y-64,
-    spiral(64,68,28,28,1.72,7,'44392f',0.38)+spiral(64,65,28,28,1.72,7,gold,0.38));
-}
-
 function artifact({use},name,color) {
   const {rectangle,bevel,polygon,shade}=use('core');
   const gilding='d9b758';
@@ -150,6 +137,6 @@ module.exports=collection(contract,face=>{
   }
   for(let index=0;index<4;index++)for(const stripped of [false,true]) {
     const name=(stripped?'stripped_':'')+'yellow_archwood_log'+(index?'_'+index:'');
-    solid(name,(ctx,i,t)=>archwood(ctx,index,stripped,t));
+    solid(name,(ctx,i,t)=>ctx.use('composition/archwood')(ctx,index,stripped,t));
   }
 });
