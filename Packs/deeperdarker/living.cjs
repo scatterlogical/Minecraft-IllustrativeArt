@@ -1,5 +1,35 @@
 'use strict';
 
+// Keep the pith and twisting grain registered when stripping the bark.
+function echoCut(ctx,stripped) {
+  const {polygon,turn,random,shade}=ctx.use('core');
+  const {compose,fill}=ctx.use('surface');
+  const grain=ctx.use('timber')({seed:665,endgrain:true,turns:5.23,bend:1.6,
+    color:stripped?'b6bc98':'a6ae88',depth:24});
+  const roll=random(18);
+  const bark=stripped?'a4aa84':'5f5d72';
+  const edge='M10 25 Q11 9 24 10 L50 9 82 11 105 9 Q118 9 119 26 L117 66 119 99 '+
+    'Q119 116 103 118 L82 117 38 119 21 117 Q9 116 10 100 L11 82 9 57 Z';
+  let body=fill(shade(bark,-19));
+  for(let side=0;side<4;side++) {
+    let strip='';
+    for(let x=0;x<128;) {
+      const w=14+roll()*13,h=6+roll()*4;
+      const tone=shade(bark,roll()*26-12);
+      strip+=polygon([[x,0],[x+w-1,0],[x+w-3,h-2],[x+w*0.56,h+5],[x+2,h-1]],tone)+
+        polygon([[x+2,1],[x+w*0.65,0],[x+w*0.34,4],[x+3,h-1]],shade(tone,17));
+      x+=w;
+    }
+    body+=turn(side*90,strip);
+  }
+  body+=compose({mask:edge,body:grain});
+  for(const [angle,x,n] of [[0,41,11],[90,81,7],[180,34,15],[270,54,6]]) {
+    body+=turn(angle,polygon([[x-4,8],[x+4,10],[x+1,14],[x+5,10+n],[x-2,14]],'58583d',0.61)+
+      polygon([[x+4,10],[x+1,14],[x+5,10+n],[x+4,15],[x+9,11]],'f6efb6',0.39));
+  }
+  return body;
+}
+
 function door(ctx,echo,part,color) {
   const {shade,bevel,rectangle,polygon,move}=ctx.use('core');
   const {compose,trim,path}=ctx.use('surface');
@@ -110,8 +140,7 @@ module.exports=function living(face) {
     const prefix=stripped?'stripped_':'';
     face(prefix+'echo_log','opaque',ctx=>ctx.use('timber')({seed:18,bark:true,angle:90,boards:stripped?3:6,
       depth:stripped?9:18,color:stripped?'afb590':'615e73',grain:stripped?1:3}));
-    face(prefix+'echo_log_top','opaque',ctx=>ctx.use('timber')({seed:18,color:stripped?'b6bc98':'989d80',
-      endgrain:true,depth:18,turns:4.1})+(stripped?'':ctx.use('surface').trim({color:'5a5869',width:12})));
+    face(prefix+'echo_log_top','opaque',ctx=>echoCut(ctx,stripped));
     face(prefix+'blooming_stem','cutout',ctx=>{
       const {bevel,shade}=ctx.use('core');
       const color=stripped?'7e9b9c':'053341';

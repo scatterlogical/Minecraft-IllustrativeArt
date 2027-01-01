@@ -40,7 +40,12 @@ including the vanilla reference under minecraft, the extracted output assets dir
 The orthographic probe uses alpha testing. It cannot reproduce translucency sorting, biome colour, client
 animation, sign text, fossilized amber contents, dynamic pot placement or shader behaviour. No client run.
 
-The [shared sign revision](recheck-signboards.md) supersedes the original hashes.
+The [sign changes](recheck-signboards.md) remain in place. The following Echo revision supersedes
+the previous ZIP receipts. I checked both cube column parents, horizontal and vertical log bindings,
+stock end and bark, and the oak and spruce references. The straight trim obscured the bark. I tried
+different pitches and seed variations, kept the same offset pith in both states and fitted a broken
+bark edge to the curl. I checked both cuts at both sizes. The UV check found zero lost regions.
+All 76 frames passed again. Only the two end maps changed per ZIP.
 
-- 128x ZIP SHA-256 fa697eb16ac7e18d06e21caeb9047f31faf663dd99b6db68b908daf9f053c69c
-- 64x ZIP SHA-256 948e63a7760df5b87ed78d566ae1cadd309c0a7836ccf925e315f58bd64441ef
+- 128x ZIP SHA-256 9743a01e0de2e2aa2ed4d9d8edc4419c026fb41e13225fc792a7bfc0b06c8470
+- 64x ZIP SHA-256 c965bb2d40fe0d1f3ffbb83fbe96d89fb272e6a65dbdfee999e72e2a23979702
