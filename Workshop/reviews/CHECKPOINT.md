@@ -1,6 +1,6 @@
 # Block recheck checkpoint
 
-See the [subsequent solid face checks and XyCraft Machines review](SOLID-FACES.md) for changes after this scan.
+See the [subsequent model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
 Source commit [d95b2ec788](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/d95b2ec78859c44428aa23b0a5ac6d84a7de6e68).
 The dependency check covers the registered block recipes. Read each report for the actual

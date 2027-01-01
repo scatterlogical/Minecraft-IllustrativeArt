@@ -6,6 +6,7 @@ from argparse import ArgumentParser
 
 HERE = Path(__file__).resolve().parent
 REPORTS = {
+    'xycraft-machines': 'xycraft_machines',
     'xycraft-world': 'xycraft_world',
     'xycraft-override': 'xycraft_override',
     'bits-n-bobs': 'bits_n_bobs',
@@ -52,7 +53,9 @@ def index(data, commit):
         if count != r['count'] or bool(r['dependencies']) == locked:
             raise ValueError('Stale scan or missing guard for ' + r['ns'])
     url = 'https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/' + commit
-    output = ['# Block recheck checkpoint', '', 'Source commit [' + commit[:10] + '](' + url + ').',
+    output = ['# Block recheck checkpoint', '',
+              'See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).', '',
+              'Source commit [' + commit[:10] + '](' + url + ').',
               'The dependency check covers the registered block recipes. Read each report for the actual',
               'visual checks, corrections and limits. Counts include atlases and strips once per texture path.',
               'A guarded pack has a regression check against the rejected drawing routes. This says nothing',
