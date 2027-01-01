@@ -62,13 +62,14 @@ function planes(cell,roll,color,depth,bevel,roughness,chipping) {
 }
 
 module.exports=function rock({seed=23,count=15,color='79736f',depth=17,stretch=1,roughness=0.47,
-  gap=0.012,bevel=0.31,variation=2,rounded=0,coreLight=0,chipping=0.57,openPlanes=true,aggregate=false}={}) {
-  const roll=random(seed);
+  gap=0.012,bevel=0.31,variation=2,rounded=0,coreLight=0,chipping=0.57,openPlanes=true,aggregate=false,
+  interiorSeed}={}) {
+  const layout=random(seed);
   const sites=[];
   while (sites.length<count) {
     let best,score=-1;
     for(let attempt=0;attempt<3;attempt++) {
-      const x=roll()*128,y=roll()*128;
+      const x=layout()*128,y=layout()*128;
       const delta=n=>Math.min(Math.abs(n),128-Math.abs(n));
       const spacing=Math.min(...sites.map(([u,v])=>Math.hypot(delta(u-x)/stretch,delta(v-y))));
       if(spacing>score) {best=[x,y];score=spacing;}
@@ -78,12 +79,27 @@ module.exports=function rock({seed=23,count=15,color='79736f',depth=17,stretch=1
   const loose=!aggregate&&openPlanes && !rounded && gap<0.05;
   let body=rectangle(0,0,128,128,
     loose?color:shade(color,-depth*(aggregate?1.13:0.61)));
-  for(const [x,y] of sites) {
+  for(let site=0;site<sites.length;site++) {
+    let [x,y]=sites[site];
     let cell=[[-256,-256],[256,-256],[256,256],[-256,256]];
     for(const [u,v] of sites) for(const i of offsets) for(const j of offsets) {
       cell=clip(cell,(u+i-x)/stretch,v+j-y);
     }
     cell=cell.map(([u,v])=>[u*stretch,v]);
+    // Keep boundary cells and their random streams stable across mixed neighbouring variants.
+    // Shift the interior crown within its own polygon, keeping the shared outer vertices fixed.
+    let roll=layout;
+    if(interiorSeed!==undefined) {
+      const inside=cell.every(([u,v])=>x+u>3&&x+u<125&&y+v>3&&y+v<125);
+      roll=random(Math.imul(inside?interiorSeed:seed,65537)+site*2654435761);
+      if(inside) {
+        const [u,v]=cell[Math.floor(roll()*cell.length)];
+        const weight=0.15+roll()*0.24;
+        x+=u*weight;
+        y+=v*weight;
+        cell=cell.map(([a,b])=>[a-u*weight,b-v*weight]);
+      }
+    }
     if(loose) {
       body+=wrap(x,y,planes(cell,roll,color,depth,bevel,roughness,chipping),Math.max(...cell.flat().map(Math.abs))+1);
       continue;
