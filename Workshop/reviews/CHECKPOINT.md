@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [41b8b3f689](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/41b8b3f68985db922db33c58cd2374856999baa8).
+Source commit [ab2de2dc4f](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/ab2de2dc4fa3906546d7f4980a0f6a0a6f3df029).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -11,7 +11,7 @@ about game testing. The previous master archives and first-round reviews are sup
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
 | Still flagged | 119 | 3,411 | 684 | 91 |
-| Guarded with reports | 105 | 43,020 | 8,649 | 2,298 |
+| Guarded with reports | 105 | 43,348 | 8,649 | 2,298 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -221,7 +221,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | powah | 146 | 66 | 14 | [Evidence](recheck-powah.md) |
 | productivebees | 679 | 74 | 36 | [Evidence](recheck-bees.md) |
 | productivemetalworks | 94 | 0 | 0 | [Evidence](../../Packs/productivemetalworks/block-reviews.json) |
-| productivetrees | 2,270 | 190 | 74 | [Evidence](recheck-world.md) |
+| productivetrees | 2,598 | 190 | 74 | [Evidence](recheck-world.md) |
 | quark | 431 | 335 | 106 | [Evidence](recheck-quark.md) |
 | railcraft | 714 | 353 | 109 | [Evidence](recheck-railcraft.md) |
 | railways | 699 | 696 | 154 | [Evidence](recheck-railways.md) |

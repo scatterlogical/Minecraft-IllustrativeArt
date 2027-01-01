@@ -1,5 +1,15 @@
 # Placed textures outside the block inventory
 
+## Sign follow-up at ab2de2dc4f
+
+The [Productive Trees and Deeper and Darker checks](recheck-signboards.md) cover the shared
+board revision. The [current checkpoint](CHECKPOINT.md) includes 328 additional sign sheets.
+The targeted renderer query now finds 333 registered and 211 unregistered paths across 215 wave
+manifests. Of the unregistered paths, 189 are in guarded packs and 22 in flagged packs. These
+are inspection candidates. A loose file alone does not establish an active renderer.
+
+## Historical inventory
+
 At [721d5dfa98](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/721d5dfa98cf9c32c7f11e73f866b71f9273ffc4),
 the recipe guard covered 42,321 paths across 101 namespaces. It only checks registered recipes.
 An unregistered texture can still be visible on a block. The [solid-face follow-up](SOLID-FACES.md)
@@ -64,15 +74,3 @@ were inspected and reproduced for [Rechiseled Create](recheck-rechiseledcreate.m
 [Deeper and Darker](recheck-deeperdarker.md), [Ender IO](recheck-enderio.md) and
 [Forbidden and Arcanus](recheck-forbidden_arcanus.md). The last report identifies four loose
 sign files without corresponding sign blockstates. The original counts above remain historical.
-
-## Unfinished inspections at the earlier checkpoint
-
-- Deeper and Darker still needs its full build and all comparisons, including the pot renderer's ten
-  materials, the stem's pot, the soundproof glass and the seven gel levels.
-- EnderIO needs its first-pass scale and transparency corrections, followed by verification of the
-  glass and conduit bindings, nested JAR and both production outputs.
-- Forbidden and Arcanus still needs the single-sided kiln projection corrected and the remaining
-  renderer sheets and animated views inspected.
-- Rechiseled Create needs the last glass and quartz changes checked in the actual ZIPs.
-
-These four remain pending. Their unfinished local edits are outside the committed art checkpoint.
