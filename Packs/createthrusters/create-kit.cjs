@@ -61,5 +61,5 @@ module.exports = kit => {
     return {w:size,h:size*n,body:times(n,i=>at(0,i*size,fit(0,0,size,size,draw(i,n)))),mcmeta:{animation}}
   }
   return {...kit,g,p,copper,soot,volt,at,turn,fit,rect,box,times,plate,panel,disc,glass,bolts,cog,star,
-    slats,fire,fixed,anim}
+    slats,fire,fixed,anim,...kit.production?.standard}
 }

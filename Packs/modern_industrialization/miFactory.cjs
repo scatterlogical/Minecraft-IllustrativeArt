@@ -1,7 +1,11 @@
 module.exports=k=>{
   const {paint:p,place,steel,brass,amber,wood,leaf,grey,teal,violet,cloth,at,rot,around,rect,poly,line,
-    oct,nut,rail,cog,fan,chip,flakes,raw,drill,ring,wire,coil,ramp,color,alpha,group:g}=k
-  const metal=(m,base=true)=>(base?rect(0,0,128,128,m[0]):'')+p(m,[
+    oct,fan,chip,flakes,raw,drill,ring,wire,coil,ramp,color,alpha,group:g}=k
+  const shared=k.production
+  const nut=shared?.standard.nut||k.nut
+  const rail=shared?.plate||k.rail
+  const cog=shared?(m=>shared.gear(m)):k.cog
+  const metal=(m,base=true)=>shared&&base?shared.sheet(m):(base?rect(0,0,128,128,m[0]):'')+p(m,[
     [3,'M3 3 H125 V125 H3Z'],
     [2,'M3 125 L22 104 77 84 123 13 125 125Z M27 77 L92 12 101 12 71 57Z'],
     [4,'M3 3 H125 L111 15 15 15 3 125Z M15 50 L62 14 85 14 20 77Z'],
@@ -11,12 +15,12 @@ module.exports=k=>{
   const bolts=(m=steel)=>[15,113].map(x=>nut(m,x,15,16)+nut(m,x,113,16)).join('')
   const inset=(m,x=20,y=20,w=88,h=88)=>rect(x,y,w,h,m[0])+rect(x+4,y+4,w-8,h-8,m[1])
   const casing=m=>metal(m)+inset(m,14,14,100,100)+rail(m,17,16,94,94)+bolts()
-  const rocks=m=>rect(0,0,128,128,m[1])+around(3,j=>around(5,i=>
+  const rocks=m=>shared?shared.raw(m):rect(0,0,128,128,m[1])+around(3,j=>around(5,i=>
     at(-1+40*i+15*(j%2),21+42*j,chip(m),12*(i%3-1),1.31)))
   const ore=(m,deep=false,base=true)=>(base?rocks(deep?ramp('454653'):ramp('8c8780')):'')+
     flakes(m,[[23,27,14,.55],[69,19,24,.43],[101,37,-31,.61],[82,85,15,.69],
       [54,67,-12,.45],[105,107,-8,.29],[22,93,22,.52],[36,111,0,.24]])
-  const bricks=m=>rect(0,0,128,128,m[1])+around(4,j=>around(3,i=>
+  const bricks=m=>shared?shared.bricks(m):rect(0,0,128,128,m[1])+around(4,j=>around(3,i=>
     rail(m,i*64-32*(j%2)+2,j*32+2,60,27)))
   const casingPipe=m=>casing(m)+rail(m,45,-1,38,130)+rail(m,-2,45,132,38)+
     place(20,20,88,oct(m))+nut(steel,64,64,50)
@@ -124,12 +128,14 @@ module.exports=k=>{
     }
     if(name==='hatch_placement_overlay')return tank(k.blue)
     if(name==='locked')return place(20,5,86,ring(brass))+rail(brass,22,52,84,66)+nut(steel,64,86,34)
+    if(shared&&name.endsWith('_ore'))return shared.ore(name,color(name.replace(/^deepslate_/,'').slice(0,-4))[3])
     if(name.endsWith('_ore'))return ore(color(name.replace(/^deepslate_/,'').slice(0,-4)),name.startsWith('deep'))
     if(name.endsWith('_block')){
       if(name.startsWith('raw_'))return rocks(color(name.slice(4,-6)))
       const m=color(name.slice(0,-6))
       return /coal|monazite|bauxite|coke|sulfur|salt/.test(name)?rocks(m):metal(m)
     }
+    if(shared&&name==='casings/configurable_tank')return shared.sheet(k.blue)+bolts()
     if(name.endsWith('_tank'))return tank(color(name.slice(0,-5)))
     if(name.includes('_barrel_')){
       const m=color(name.split('_barrel')[0])

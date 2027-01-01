@@ -58,15 +58,17 @@ for(const {ns,name,keys} of entries){
   for(const key of Object.keys(playback)){
     if(!available.has(key))throw Error('Stale animation '+ns+':'+key)
   }
-  const shared=require('./blocks/recipes.cjs').recipes(ns,available)
+  const shared=require('./blocks/recipes.cjs').recipes(ns,available,'stream')
   for(const key of shared.keys()){
+    if(shared.get(key).composition)continue
     if(additional.has(key)||rules[key]||Object.hasOwn(playback,key)){
       throw Error('Remove competing block recipe or metadata '+ns+':'+key)
     }
   }
   for(const key of keys){
     if(!/^[a-z0-9_./-]+$/.test(key)||key.includes('..')||key.startsWith('/'))throw Error(key)
-    const rule=rules[key]
+    const composed=shared.get(key)?.composition
+    const rule=composed?null:rules[key]
     const base=shared.has(key)?shared.get(key).art:additional.has(key)?additional.get(key)():
       Object.hasOwn(particles,key)?require('./particles.cjs')(key,particles[key]):
       Object.hasOwn(controls,key)?require('./actions.cjs')(controls[key]):
@@ -75,7 +77,7 @@ for(const {ns,name,keys} of entries){
       require('./behaviour.cjs')(key,rule,base,surface,surfaces[key]):base
     if(rule&&!art?.mcmeta&&!art?.companion)throw Error('Unapplied texture behaviour '+key)
     if(!art)throw Error('Missing '+ns+':'+key)
-    if(Object.hasOwn(playback,key)){
+    if(!composed&&Object.hasOwn(playback,key)){
       if(!art.mcmeta?.animation)throw Error('Expected animation '+ns+':'+key)
       art.mcmeta={...art.mcmeta,animation:playback[key]}
     }

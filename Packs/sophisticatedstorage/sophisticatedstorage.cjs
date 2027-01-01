@@ -1,5 +1,5 @@
 module.exports=(kit,paths)=>{
-  const f=require('./fittings.cjs')(kit)
+  const f={...require('./fittings.cjs')(kit),...kit.production?.standard}
   const {at,path,plate,ring,gem,gear,pin,repeat,rot,fill,four,ramp,paint:p,timber,metals,boards,mirror,
     slot,tile,steel,brass,leaf,teal,wood,leather,violet,grey,arrow,neutral,group:g,panel,inventory,alpha,paper}=f
   const out={}
@@ -12,9 +12,15 @@ module.exports=(kit,paths)=>{
   const strap=m=>at(0,20,clamp(m))+at(0,95,clamp(m))
   const packing=m=>rot(45,plate(m,-25,52,178,24,3))+rot(-45,plate(m,-25,52,178,24,3))
   const port=(n,m,onlyFrame=false)=>{
+    const recessedWood=(w,h)=>{
+      if(!kit.production)return path(m,3,'M7 7H'+(w-8)+'L8 '+(h-7)+'Z')
+      const planks=boards([m[0],m[1],m[2],m[2],m[4],m[5]],h>80?4:2)
+      const interior='<svg width="128" height="128" overflow="hidden">'+planks+'</svg>'
+      return kit.production.fit(7,7,w-14,h-14,interior)
+    }
     const dent=(x,y,w,h)=>at(x,y,onlyFrame?
       path(m,4,'M0 0H'+w+'V'+h+'H0Z M4 4V'+(h-4)+'H'+(w-4)+'V4Z'):
-      plate(m,0,0,w,h,5,true)+path(m,3,'M7 7H'+(w-8)+'L8 '+(h-7)+'Z'))
+      plate(m,0,0,w,h,5,true)+recessedWood(w,h))
     if(n===1)return dent(12,12,104,104)
     if(n===2)return dent(12,8,104,49)+dent(12,71,104,49)
     return (n===3?dent(12,8,104,49):dent(10,9,47,47)+dent(71,9,47,47))+
@@ -41,7 +47,8 @@ module.exports=(kit,paths)=>{
       [leather,teal,brass,violet].map((m,i)=>rot(90*i,gem(m,47,47,.88))).join('')
     if(name==='fill_indicators')return repeat(2,i=>{
       const h=i?28:68
-      return repeat(h,j=>fill(ramp(j<h*.12?'ed4935':j<h*.27?'f5c53b':'6ac652'),3,3*i,j,3,1))+
+      const foundation=kit.production?fill(leaf,3,3*i,0,3,h):''
+      return foundation+repeat(h,j=>fill(ramp(j<h*.12?'ed4935':j<h*.27?'f5c53b':'6ac652'),3,3*i,j,3,1))+
         fill(paper,5,3*i,0,.42,h)
     })
     const limited=/^limited_(.*?)barrel_(\d)_top/.exec(name)

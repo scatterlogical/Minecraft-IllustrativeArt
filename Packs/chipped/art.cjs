@@ -1,6 +1,7 @@
 // All drawings are indexed by native texture name. CTM sprites remain separate resources.
-module.exports=kit=>{
- const f=require('../../Workshop/fabric.cjs')(kit)
+module.exports=(kit,components)=>{
+ const base=require('../../Workshop/fabric.cjs')(components?components.toolkit(kit):kit)
+ const f=components?components.bind(base):base
  const draw={}
  const lights=require("./lights.cjs")(f)
  const luminous=new Set(require("./lights.json"))

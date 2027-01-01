@@ -24,7 +24,7 @@ function dependencies(files) {
 }
 
 function draw(file,key,entry) {
-  const {draw:render,...checks}=entry;
+  const {draw:render,composition,...checks}=entry;
   const inputs=new Set(),materials=new Set();
   function use(name) {
     if(!/^(?:[a-z0-9_-]+\/)*[a-z0-9_-]+$/.test(name)) throw Error('Invalid generator '+name);
@@ -56,12 +56,29 @@ function draw(file,key,entry) {
   if(!art?.body||typeof art.body!=='string'||/NaN|undefined|Infinity|<script|<image/.test(art.body)) {
     throw Error('Invalid shared drawing '+key);
   }
+  if(composition) {
+    const {w=128,h=w,mcmeta={},fixedResolution=false}=art;
+    const {animation,fusion}=mcmeta;
+    if(animation) {
+      checks.animation=animation;
+      const side=Math.min(w,h);
+      const fw=animation.width??(animation.height?w:side);
+      const fh=animation.height??(animation.width?h:side);
+      checks.frameCount=w/fw*(h/fh);
+      if(fixedResolution) checks.fixedResolution=true;
+    }
+    if(fusion) {
+      const layout=fusion.layout||'full';
+      checks.layout=layout[0].toUpperCase()+layout.slice(1);
+      checks.blankCells=art.blankCells||[];
+    }
+  }
   if(!inputs.size) throw Error('No shared component used for '+key);
-  if(!['opaque','cutout','translucent','blank','sheet'].includes(checks.alpha)) {
+  if(!['opaque','cutout','translucent','blank','sheet','mapped'].includes(checks.alpha)) {
     throw Error('Missing or invalid alpha contract for '+key);
   }
   const allowed=['alpha','state','repeat','distinct','animation','layout','maskLike','blankCells',
-    'original','frameCount','borders'];
+    'original','frameCount','borders','fixedResolution'];
   if(checks.animation&&(!Number.isInteger(checks.frameCount)||checks.frameCount<1)) {
     throw Error('Specify frameCount for '+key);
   }
@@ -72,13 +89,13 @@ function draw(file,key,entry) {
   for(const field of Object.keys(checks)) if(!allowed.includes(field)) throw Error(key+' unknown check '+field);
   if(checks.state||checks.distinct) use('extension/uv');
   if(checks.layout) use('extension/layouts');
-  const sources=dependencies([...inputs,file]);
+  const sources=dependencies(composition?[...inputs]:[...inputs,file]);
   const digest=hash(JSON.stringify([art,checks,...sources.map(f=>[relative(f),sourceHash(f)])]));
   const trace={sources:sources.map(relative),materials:[...materials].sort(),checks,digest};
-  return {art,trace};
+  return {art,trace,composition};
 }
 
-function recipes(ns,available) {
+function recipes(ns,available,mode) {
   const file=path.join(root,'Packs',ns,'block-recipes.cjs');
   const records=new Map();
   if(!fs.existsSync(file)) return records;
@@ -87,7 +104,13 @@ function recipes(ns,available) {
   for(const {key,...entry} of definitions) {
     if(!/^blocks?\/[a-z0-9_./-]+$/.test(key)||key.includes('..')||records.has(key)||
         (available&&!available.has(key))) throw Error('Stale or duplicate block recipe '+ns+':'+key);
-    records.set(key,draw(file,key,entry));
+    if(mode==='stream') {
+      records.set(key,{composition:entry.composition,get art(){return draw(file,key,entry).art;}});
+    } else {
+      const record=draw(file,key,entry);
+      if(mode==='plan') delete record.art;
+      records.set(key,record);
+    }
   }
   return records;
 }
@@ -102,7 +125,7 @@ function legacy(ns,keys,drawings) {
 if(require.main===module) {
   const output={};
   for(const ns of fs.readdirSync(path.join(root,'Packs'))) {
-    const entries=recipes(ns);
+    const entries=recipes(ns,undefined,'plan');
     if(entries.size) output[ns]=Object.fromEntries([...entries].map(([key,value])=>[key,value.trace]));
   }
   process.stdout.write(JSON.stringify(output));

@@ -27,7 +27,7 @@ module.exports=kit=>{
     tyrian_steel:pal('23172f 49205a 7a358f b85bc7 ed96ee ffe6ff'),
     uru_metal:pal('1c1830 302850 554b81 827ec3 bab9eb f7f8ff')
   }
-  const slabs=m=>ground(m,0)+p(m,[
+  const slabs=m=>kit.production?kit.production.sheet(m):ground(m,0)+p(m,[
     [3,'M2 2 L126 2 126 126 2 126Z'],
     [1,'M2 126 L14 112 110 110 115 22 126 2 126 126Z'],
     [4,'M2 2 L126 2 112 15 18 15 9 44 11 87 2 126Z'],
@@ -189,13 +189,48 @@ module.exports=kit=>{
       const shoots=[25,98,63].map((x,i)=>{
         const y=122-[10,35,59,96][stage]+[9,1,-9][i]
         const stalk=`M${x-5} 134 L${x+4} ${(y+128)/2} ${x} ${y}`
-        return stroke(stalk,leaf[0],6)+stroke(stalk,leaf[3],3)+
+        let stem=stroke(stalk,leaf[0],6)+stroke(stalk,leaf[3],3)
+        if(kit.production&&stage>0){
+          const {ribbon}=require('../../BlockGenerators/ribbon.cjs').carving(83+i,0.42)
+          const bend=[8,-7,5][i]*stage/3
+          const stalkArt=ribbon([[x-5,134,1.2],[x+bend,(y+260)/3,1],[x-bend*0.7,(2*y+130)/3,0.8],[x,y,0.6]],6)
+          stem=stalkArt.band(-1,1,leaf[0])+stalkArt.band(-0.65,0.48,leaf[3])+stalkArt.band(-0.6,-0.23,leaf[4])
+        }
+        return stem+
           at(x+2,119,tuft(leaf),0,.44+stage*.1)+
           (stage?at(x+3,y+19,tuft(leaf),i*11-13,.68):'')+
           (stage>1?at(x,y,flower,i*25,stage===2?.51:1):'')
       })
       tile(type+'_plant'+stage,shoots.join(''))
     }
+  }
+  if(kit.production){
+    const {raw,ore,timber}=kit.production
+    tile('raw_azure_silver_block',raw(azure))
+    tile('raw_crimson_iron_block',raw(iron))
+    tile('netherwood_charcoal_block',raw(ash))
+    tile('azure_silver_ore',ore('azure_silver',azure[3],'end'))
+    tile('crimson_iron_ore',ore('crimson_iron',iron[3],'nether'))
+    tile('blackstone_crimson_iron_ore',ore('crimson_iron',iron[3],'blackstone'))
+    tile('bort_ore',ore('bort',bort[3]))
+    tile('deepslate_bort_ore',ore('deepslate_bort',bort[3]))
+    for(const [dye,color] of Object.entries(dyes)){
+      tile(dye+'_fluffy_block',require('../../BlockGenerators/textile.cjs')({color,depth:21,density:3}))
+    }
+    const planks={color:bark[3],boards:4,grain:2,depth:24,seed:35}
+    for(const prefix of ['','stripped_']){
+      const side=prefix?bark:ash,cut=prefix?lava:bark
+      tile(prefix+'netherwood_log',timber({...planks,bark:true,color:side[3],depth:prefix?14:27}))
+      tile(prefix+'netherwood_log_top',timber({...planks,endgrain:true,color:cut[3]}))
+    }
+    tile('netherwood_planks',timber(planks))
+    const halves=require('../../BlockGenerators/extension/furniture.cjs').door({...planks,style:'Lodge',trim:ash[3]})
+    tile('netherwood_door_top',halves[0][0])
+    tile('netherwood_door_bottom',halves[1][0])
+    tile('netherwood_trapdoor',timber(planks)+at(0,12,hinge)+at(0,100,hinge)+pin(106,65,1.56))
+    tile('netherwood_leaves',require('../../BlockGenerators/foliage.cjs')({
+      form:'spear',color:bark[3],variation:43,density:6,size:0.89
+    }))
   }
   return result
 }

@@ -12,6 +12,7 @@ function checkPixels(image,checks,size) {
     if(data[i]===255) solid++;
   }
   const area=width*height;
+  if(checks.alpha==='mapped') assert(empty<area,'Empty UV map');
   if(checks.alpha==='opaque') assert.equal(solid,area,'Opaque surface lost coverage');
   if(checks.alpha==='blank') assert.equal(empty,area,'Technical blank was painted');
   if(checks.alpha==='cutout') assert(empty&&empty<area&&solid,'Expected transparent and solid regions');
@@ -19,14 +20,14 @@ function checkPixels(image,checks,size) {
   if(checks.alpha==='sheet') assert(checks.layout||checks.animation,'Sheet needs layout or animation');
   if(checks.animation) {
     const {animation,frameCount}=checks;
-    const scale=size/128;
+    const scale=checks.fixedResolution?1:size/128;
     const side=Math.min(width,height);
     const w=animation.width===undefined?(animation.height?width:side):animation.width*scale;
     const h=animation.height===undefined?(animation.width?height:side):animation.height*scale;
     assert(w>0&&h>0&&Number.isInteger(w)&&Number.isInteger(h)&&width%w===0&&height%h===0,'Invalid frame geometry');
     assert.equal(width/w*height/h,frameCount,'Frame count changed');
     assert((animation.frametime??1)>0,'Invalid frame time');
-    const frames=animation.frames||Array.from({length:frameCount},(_,i)=>i);
+    const frames=animation.frames?.length?animation.frames:Array.from({length:frameCount},(_,i)=>i);
     const seen=new Set();
     for(const step of frames) {
       const index=step.index??step;
@@ -71,7 +72,7 @@ function checkPixels(image,checks,size) {
         const delta=strip.reduce((sum,v,j)=>sum+Math.abs(v-reference[side][j]),0)/strip.length;
         assert.equal(delta>2,!!(masks[i]&(1<<side)),'Wrong border on cell '+i+' side '+side);
       }
-      assert.equal(paint,masks[i]!==undefined&&!blanks.has(i),'Unexpected coverage in cell '+i);
+      assert.equal(paint,(!blanks.has(i)&&(checks.alpha==='mapped'||masks[i]!==undefined)),'Unexpected coverage in cell '+i);
     }
   }
   // Compare the seam to ordinary one-pixel transitions along the same axis.

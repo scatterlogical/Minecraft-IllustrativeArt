@@ -17,7 +17,9 @@ function render(kit,ns,key,recipe,table){
  let defs='',art=''
  if(poses){
   const data=table||require('./tables.cjs')
-  defs=nib(kind,Math.max(2,Math.min(20,Math.max(w,h)/5)))+
+  if(kit.finish){
+   defs=poses.map((code,id)=>kit.finish.pose(data[code],id,w,h,pigment,kind,seed)).join('')
+  }else defs=nib(kind,Math.max(2,Math.min(20,Math.max(w,h)/5)))+
    poses.map((code,id)=>kind==='token'&&w<=64?
     require('../direct/contours.cjs')(data[code],w,h,id):layer(kind,data[code],seed,id,w,h)).join('')
  }

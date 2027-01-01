@@ -19,6 +19,7 @@ module.exports=kit=>{
   const fill=(m,i,x=0,y=0,w=128,h=w)=>path(m,i,box(x,y,w,h))
   const cut=(w,h,t)=>'M0 '+t+'L'+t+' 0H'+(w-t)+'L'+w+' '+t+'V'+(h-t)+'L'+(w-t)+' '+h+'H'+t+'L0 '+(h-t)+'Z'
   function plate(m,x,y,w,h,t=4,reverse=false){
+    if(kit.joinery)return kit.joinery.plate(m,x,y,w,h,t,reverse)
     const bright=reverse?1:4,dark=reverse?4:1
     const face=path(m,0,cut(w,h,t))+at(t*.35,t*.35,path(m,reverse?2:3,cut(w-t*.7,h-t*.7,t*.9)))
     const glint=path(m,bright,'M.5 '+(t+.4)+'L'+t+' .5H'+(w-t)+'L'+(w-2*t)+' '+t+'H'+(t*1.38)+
@@ -43,6 +44,7 @@ module.exports=kit=>{
   const four=art=>repeat(4,i=>rot(90*i,art))
   // Grain and knots are local to each board. The bevel always faces the light.
   function board(m,x,y,w,h,i=0){
+    if(kit.joinery)return kit.joinery.board(m,x,y,w,h,i)
     const shade=[3,2,3,3,2,3,2][i%7]
     let marks=p(m,[
       [1,'M0 22L21 20 52 22 38 24 71 26 8 25Z M64 10L98 5 93 8Z'],

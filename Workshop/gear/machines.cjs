@@ -1,5 +1,6 @@
 // Machine faces and UV islands use a 128 unit square, with eight drawing units per model UV.
-module.exports = ({paint, group, place, steel, brass, grey, wood, teal, violet, amber, leather, pin, alpha, clip}) => {
+module.exports = kit => {
+  const {paint,group,place,steel,brass,grey,wood,teal,violet,amber,leather,pin,alpha,clip,production}=kit
   const result = {}
   const key = name => 'silentgear/textures/block/'+name
   const tile = (name,body) => { result[key(name)]={body,w:128,h:128} }
@@ -12,7 +13,7 @@ module.exports = ({paint, group, place, steel, brass, grey, wood, teal, violet, 
   const plate = (p,i,x,y,w,h) => paint(p,[[i,'M'+x+' '+y+'h'+w+'v'+h+'h-'+w+'Z']])
   const forge = '191721 272331 3d3643 575367 827884 bdb4b3'.split(' ')
   const fire = '481627 8c2330 d44222 f57926 ffd850 fff8b2'.split(' ')
-  const bevel = (p,reverse=false) => paint(p,[
+  const bevel = (p,reverse=false) => production&&!reverse?production.sheet(p):paint(p,[
     [2,'M0 0H128V128H0Z'],[0,'M0 0H128V128H0ZM3 3H125V125H3Z'],
     [reverse?1:4,'M3 3H125L114 13H13V114L3 125Z'],[reverse?4:1,'M3 125L14 113H113V13L125 3V125Z'],
     [reverse?2:5,'M3 3H69L40 6H8L4 48Z'],[3,'M14 14H112V56L80 42 38 75 40 63 14 85Z'],
@@ -34,12 +35,13 @@ module.exports = ({paint, group, place, steel, brass, grey, wood, teal, violet, 
     [1,'M30 51L50 30H78L94 46 66 39 48 47 30 74Z'],
     [4,'M43 74L70 82 96 66 88 83 77 98H51Z'],[5,'M37 57L51 40 70 42 53 48 44 61Z M72 90L95 72 89 81Z']
   ])
-  const gear = p=>repeat(8,i=>group('rotate('+45*i+' 64 64)',paint(p,[
+  const gear = p=>production?production.gear(p,8):repeat(8,i=>group('rotate('+45*i+' 64 64)',paint(p,[
     [3,'M50 33L53 10 73 7 81 33Z',4],[5,'M53 28L55 12 71 10 59 16Z']
   ])))+place(15,15,98,rim(p))+place(36,36,56,rim(steel))
   const rotor = (x,y,a,p) => place(x,y,68,group('rotate('+a+' 64 64)',gear(p)))
-  const shred = i=>bevel(forge,true)+rotor(-1,24,i*11.25,steel)+rotor(62,30,-i*11.25,steel)
-  const strips = p=>repeat(4,i=>shift(0,i*32,paint(p,[
+  const shred = i=>bevel(forge,true)+(production?production.meshed(steel,64,61,56,i/32):
+    rotor(-1,24,i*11.25,steel)+rotor(62,30,-i*11.25,steel))
+  const strips = p=>production?production.boards(p):repeat(4,i=>shift(0,i*32,paint(p,[
     [2,'M0 0H128V32H0Z'],[4,'M0 1H104L15 5 0 12Z'],[3,'M11 15L77 3 52 13 84 11 21 22Z'],
     [1,'M54 28L125 14 79 26 128 27V31H0Z'],[0,'M0 30H128V32H0Z']
   ])))
@@ -122,7 +124,9 @@ module.exports = ({paint, group, place, steel, brass, grey, wood, teal, violet, 
   tile('recrystallizer_side',frame(brass,teal,ribs(steel,teal)))
   tile('recrystallizer_top',frame(teal,steel,place(18,18,92,rim(steel)+jewel(steel))))
   tile('recrystallizer_top_on',frame(teal,brass,place(18,18,92,rim(brass)+jewel(teal))))
-  tile('refabricator',frame(wood,teal,rotor(19,22,0,steel)+rotor(60,56,15,brass)))
+  const wheels=production?group('rotate(40 64 64)',production.meshed(steel,64,64,46,0,brass)):
+    rotor(19,22,0,steel)+rotor(60,56,15,brass)
+  tile('refabricator',frame(wood,teal,wheels))
   const tread = i=>plate(wood,1,0,0,128,128)+repeat(10,j=>shift(0,j*16-16+i,paint(wood,[
     [2,'M0 1H128V14H0Z'],[4,'M0 2H128V5H0Z'],[3,'M0 5H128L0 12Z']
   ])))

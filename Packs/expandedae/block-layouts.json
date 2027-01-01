@@ -1,0 +1,11 @@
+{
+  "types": ["sususususuffssusuususususususususususususssuussssssssssssssss"],
+  "colors": ["9f9c5b","e0ff47","6866b7","7093ff","b17e61","ffc651","5a9db7","51ffff","6d9d61","7aff56","656c77",
+    "5ca277","b1526c","8f9d5d","c1ff4c","6b57b7","7575ff","ff6b6b","5d9d63","56ff56","b18d5d","ffe54c","6184b7",
+    "60d1ff","b16168","ff8960","5c9d86","56ffa3","7e9d5f","9eff51","8c54b7","bc70ff","af9b59","ffff47","6475b7",
+    "66b2ff","b16f64","ffa85b","5a9daa","51ffea","764e81","3f2048","44334a","5a4163","5c4163","543c5f","b3b3b3",
+    "a7a7a7","afafaf","a3a3a3","a1a1a1","9b9b9b","afafaf","ababab","ababab","aeaeae","9a9a9a","939393","c7c7c7",
+    "c3c3c3","c9c9c9"],
+  "masks": {"43":1,"44":2},
+  "islands": [[16,16,[0,0,16,5,0,11,16,5]],[16,16,[0,0,5,16,11,0,5,16]]]
+}

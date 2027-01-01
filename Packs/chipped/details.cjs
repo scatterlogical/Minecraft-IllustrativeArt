@@ -33,9 +33,11 @@ module.exports=f=>{
   if(has('torch'))return rod(h,52,43,24,85)+place(31,0,66,fire(has('redstone')?r:a))
   if(has('leaves')||has('vine')||has('moss_block')){
    const leaf=has('dead')?h:has('frosted')?g:pick||l
-   const foliage=repeat(33,i=>at((i*47)%128,(i*31)%128,
+   const tree=material.endsWith('_leaves')
+   const foliage=tree?f.foliage({color:leaf[3],density:4,size:.93,seed:name.length*13,
+    form:material.startsWith('spruce')?'spear':material.startsWith('birch')?'broad':'oak'}):repeat(33,i=>at((i*47)%128,(i*31)%128,
     path(leaf,3,'M-19 0L-4 -14 19 -7 8 11 -9 13Z',2)+path(leaf,4,'M-15 0L-4 -12 13 -7 0 -5Z'),1,i*37))
-   return (has('vine')?'':fill(leaf,1))+foliage+(has('apple')||has('cherry')||has('flower')?
+   return (tree||has('vine')?'':fill(leaf,1))+foliage+(has('apple')||has('cherry')||has('flower')?
     repeat(7,i=>gem(has('golden')?b:has('apple')?r:has('cherry')?m:q,8+i*21%119,7+i*43%112,.48)):'')
   }
   if(metals[material]){

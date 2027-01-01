@@ -38,7 +38,7 @@ module.exports=(kit,paths)=>{
     [0,'M0 0H128V128H0ZM4 4V124H124V4Z'],[inset?1:4,'M3 3H125L115 13H13V115L3 125Z'],
     [inset?4:1,'M3 125L13 115H115V13L125 3V125Z'],[inset?2:5,'M3 3H85L59 6H7L4 68Z']
   ])
-  const plate=(m,inset=false)=>field(m)+border(m,inset)
+  const plate=(m,inset=false)=>kit.production&&!inset?kit.production.sheet(m):field(m)+border(m,inset)
   const screws=many(4,i=>pin(i%2?110:18,i>1?110:18,1.12))
   const lens=m=>p(m,[
     [2,'M16 44L42 15H86L112 39V86L86 113H42L16 88Z',5],
@@ -47,7 +47,8 @@ module.exports=(kit,paths)=>{
     [3,'M33 52L50 33H80L96 48V76L75 94H52L33 78Z'],
     [2,'M36 72L70 75 92 56 92 74 74 91H54Z'],[5,'M34 54L50 34H72L53 43 37 64Z M60 21H79L92 28Z']
   ])
-  const gear=m=>many(8,i=>rot(i*45,p(m,[[3,'M48 29L51 7 75 5 78 28Z',4],[5,'M52 23L53 9 72 8 58 13Z']])))+
+  const gear=m=>kit.production?kit.production.gear(m):
+    many(8,i=>rot(i*45,p(m,[[3,'M48 29L51 7 75 5 78 28Z',4],[5,'M52 23L53 9 72 8 58 13Z']])))+
     lens(m)+place(34,34,60,lens(iron))
   const bolt=p(amber,[[4,'M62 10H106L68 54H96L34 119 54 74H27Z',6],[5,'M35 68L65 14H88L67 21Z']])
   const kit2={...kit,p,g,iron,aqua,lime,hot,grape,azure,coal,pale,hue,box,full,rot,shift,fit,many,field,
@@ -188,6 +189,8 @@ module.exports=(kit,paths)=>{
     const p0=hue(name)
     const rock=name.startsWith('deepslate')?coal:name.startsWith('endstone')?linen:steel
     const raw=name.startsWith('raw'),node=name.startsWith('resource_node')
+    if(kit.production&&raw)return kit.production.raw(p0)
+    if(kit.production&&!node)return kit.production.ore(name,p0[3],name.startsWith('endstone')?'end':null)
     return field(raw?p0:rock,2)+p(rock,[
       [1,'M0 42L39 55 62 37 58 49 94 61 116 53 99 73 48 56 34 65Z M57 128L76 91 98 81 81 99Z'],
       [3,'M13 91L36 77 33 93 56 99 21 115Z M110 17L97 40 72 17Z']
@@ -264,6 +267,9 @@ module.exports=(kit,paths)=>{
     const m=name.includes('colorshifting')?[hot,wood,brass,lime,teal,azure,violet,leather][i>>1]:
       name.includes('plasma')?aqua:name.includes('pale')?pale:name.includes('strange')?violet:
       name.includes('gas')?coal:grey
+    if(kit.production)return require('../../BlockGenerators/fluid.cjs')({
+      color:m[3],glow:m[5],flow:name.includes('flow'),
+      phase:i/n,bubbles:6,opacity:/gas|steam/.test(name)?.55:1})
     const offset=i*128/n
     const stripe=p(m,[[2,'M0 0L19 5 49 2 94 10 106 5 128 0V14L99 17 86 25 65 20 49 16 27 19 0 14Z'],
       [4,'M11 11L49 4 66 8 41 9Z M72 21L87 13 112 9 91 20Z'],

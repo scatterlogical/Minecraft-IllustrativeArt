@@ -7,7 +7,11 @@ async function check(r,n){
  const src='png/'+n+'/assets/'+r.ns+'/textures/'+r.key+'.png'
  const {data,info:{width:w,height:h}}=await sharp(src).ensureAlpha().raw().toBuffer({resolveWithObject:true})
  if(r.ns==='rechiseled'&&r.key.startsWith('block/')&&r.key!=='block/template_overlay'){
-   for(let i=3;i<data.length;i+=4)if(data[i]!==255){warn.push([src,'non-opaque block',i]);break}
+   for(let i=3;i<data.length;i+=4){
+     const cell=Math.floor((i>>2)/w/n)*8+Math.floor((i>>2)%w/n)
+     const blank=r.mcmeta?.fusion?.layout==='full'&&cell===41
+     if(data[i]!== (blank?0:255)){warn.push([src,'unexpected coverage',i]);break}
+   }
  }
  if(w!==r.width*n/128||h!==r.height*n/128)throw Error(src)
  const animation=r.mcmeta?.animation
@@ -32,7 +36,7 @@ async function check(r,n){
    let start=4*(w*(j+y*bh)+x*bw)+3
    for(let a=start;a<start+4*bw;a+=4)if(data[a])count++
   }
-  if(count===0)warn.push([src,'empty cell',x,y])
+  if(count===0&&!(r.mcmeta?.fusion?.layout==='full'&&y*columns+x===41))warn.push([src,'empty cell',x,y])
   if(animation)hashes.add(crypto.createHash('sha256').update(data.subarray(y*w*bh*4,(y+1)*w*bh*4)).digest('hex'))
  }
  if(animation&&rows>1&&hashes.size===1)warn.push([src,'static animation',rows])

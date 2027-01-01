@@ -27,8 +27,7 @@ module.exports=f=>{
   const pattern=kind=>pave(m,kind)
   const scale=(count,body)=>repeatGrid(count,count,i=>at(0,0,body,1/count))
   const horn=path(m,2,'M12 8L52 29 38 45 15 30Z',3)
-  const curl=path(m,1,'M32 100L12 53 34 19 88 13 113 56 94 96 53 95 36 66 53 39 84 43 88 69 64 77 '+
-   '56 59 73 62 73 54 58 52 51 65 60 83 87 83 100 58 81 27 40 32 26 55 46 100Z')
+  const curl=f.scroll(m)
   const expressions={
    angry:'M21 34L56 46V60L21 50Z M107 34L72 46V60L107 50Z M33 99L52 78H78L95 99 75 91H53Z',
    glad:'M18 65L40 34 57 62 40 53Z M72 63L88 34 110 65 89 52Z M26 76L64 89 102 76 81 103H47Z',

@@ -64,7 +64,7 @@ module.exports=f=>{
    return art+border(lead,5)
   }
   if(material.endsWith('wool')){
-   let face=base
+   let face=f.wool(m)
    if(has('knitted'))face=pave(m,'clover_paving')
    else if(has('woved'))face=pave(m,'diamond_paving')
    else if(has('patched'))face=pave(m,'flagstone')

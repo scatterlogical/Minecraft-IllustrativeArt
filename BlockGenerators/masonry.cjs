@@ -1,7 +1,7 @@
 const {compose}=require('./surface.cjs');
-const {random,shade,polygon,rectangle,facets,wrap}=require('./core.cjs');
+const {random,shade,polygon,rectangle,facets,wrap,move}=require('./core.cjs');
 module.exports=function masonry({seed=2,rows=2,columns=1,color='848182',mortar='4a4140',joint=2,
-  edge=6,corner=5,stagger=0.5,weather=0,variation=12,depth=26,cracks=0,chipping=0.72,bend=0.76}={}) {
+  edge=6,corner=5,stagger=0.5,weather=0,variation=12,depth=26,cracks=0,chipping=0.72,bend=0.76,bounded=false}={}) {
   if(rows%2 && stagger!==0) throw Error('Staggered bonds require even rows');
   const roll=random(seed);
   const stone=random(seed+32);
@@ -55,7 +55,13 @@ module.exports=function masonry({seed=2,rows=2,columns=1,color='848182',mortar='
         block+=polygon([[x-10,1],[x+13,1],[x+3,6],[x-1,length],[x-4,6]],'50633a',0.86);
       }
     }
-    body+=wrap(col*w+(row%2)*stagger*w,row*h,block,151);
+    const x=col*w+(row%2)*stagger*w;
+    if(bounded) {
+      // Positive rightward stagger. Only the last brick can straddle the horizontal cut.
+      if(stagger<0||stagger>1) throw Error('Bounded masonry requires a stagger in [0,1]');
+      if(x<128) body+=move(x,row*h,block);
+      if(x+w>128) body+=move(x-128,row*h,block);
+    } else body+=wrap(x,row*h,block,151);
   }
   return body;
 };

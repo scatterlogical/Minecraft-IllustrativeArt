@@ -88,7 +88,7 @@ module.exports=(f,swatches,face,glints)=>{
    embossed:()=>end?crest():inset()+plate(m,23,23,82,82,7)+inset(36),
    four:()=>squares(2,8),
    fourornate:()=>squares(2,8)+repeatGrid(2,2,i=>at(0,0,crest(),.5)),
-   gears:()=>fill(ink,2)+gear(m,44,44,.97)+gear(s,99,92,.72)+(end?border():gear(b,18,109,.44)),
+   gears:()=>fill(ink,2)+f.pair(m,s)+(end?border():four(pin(12,12))),
    gem:()=>end?crest():inset()+gem(m,64,64,2.65),
    glyphs:()=>grain()+path(m,2,'M18 31H51V67H29V49H38V58H43V39H26V91H18Z M70 24H98V59H84V78H99V91H72V48H86V34H70Z'),
    goldborder:()=>grain()+border(gold,12),

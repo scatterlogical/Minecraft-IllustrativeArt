@@ -70,7 +70,7 @@ module.exports=f=>{
    if(kind==='vine')return repeat(has('thin')?2:has('thicc')?5:3,i=>at(16+i*(has('thicc')?24:41),0,
     path(m,1,'M-3 0L5 0 0 45 8 86 3 128H-2L2 86 -6 45Z')+
     repeat(has('long')?7:5,j=>at(j%2?9:-6,8+j*(has('long')?18:25),leaf(m),has('thin')?.52:.86,j%2?40:-40))))
-   return fill(m,1)+repeat(44,i=>at(i*47%128,i*71%128,leaf(m),1,i*37+tree*19))+
+   return f.foliage({color:m[3],density:4,size:.92,seed:123+tree*19})+
     repeat(6+tree,i=>gem(b,12+i*37%104,9+i*63%109,.55))
   }
   if(kind==='bone_block'){

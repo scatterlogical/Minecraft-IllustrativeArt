@@ -14,7 +14,7 @@ const sheet={
   ]]
 }
 module.exports=(kit,paths)=>{
-  const f=require('./fittings.cjs')(kit)
+  const f={...require('./fittings.cjs')(kit),...kit.production?.standard}
   const {paint:p,group:g,at,rot,repeat,path,fill,pin,ramp,gear,gem,ring,plate,four,board,boards,alpha,
     brass,steel,leaf,tile,timber,wood,clip}=f
   const materials={
@@ -45,6 +45,7 @@ module.exports=(kit,paths)=>{
     const cobble=(x,y,w,h,i=0)=>face(m,isWood,x,y,w,h,i)
     const sweep=(nx,ny,fn)=>repeat(nx*ny,i=>fn(i%nx,Math.floor(i/nx),i))
     const bond=(nx,ny,offset=0,kind=0)=>{
+      if(kit.production&&!isWood&&(!offset||ny%2===0))return kit.production.bricks(m,nx,ny,offset)
       const w=128/nx,h=128/ny
       return sweep(nx+1,ny,(j,k,i)=>cobble((j-(k%2)*offset)*w,k*h,w,h,i+kind))
     }
@@ -145,7 +146,10 @@ module.exports=(kit,paths)=>{
           (t==='chiseled_pillar'?motif(1,(x,y)=>rosette(x,y,1)):'');break
       case 'pillar_end':case 'slated_end':case 'connecting_end':art=frame+plate(m,23,23,82,82,6)+
         plate(m,35,35,58,58,7,true)+plate(m,46,46,36,36,4);break
-      case 'gears':art=frame+gear(m,47,46,.84)+gear(m,90,87,.61)+gear(m,36,94,.35);break
+      case 'gears':
+        art=frame+(kit.production?kit.production.meshed(m,64,41,46,0,m,true):
+          gear(m,47,46,.84)+gear(m,90,87,.61)+gear(m,36,94,.35))
+        break
       case 'crosses':case 'clovers':case 'decorated':case 'patterned':case 'chiseled_clovers':
         art=polished+motif(2,(x,y)=>rosette(x,y,t==='decorated'?.7:.93,/clover/.test(t)?45:0))+
           (t==='patterned'?rosette(64,64,.7,45):'');break
@@ -167,7 +171,12 @@ module.exports=(kit,paths)=>{
         'M53 59H75V71H88V101H73V87H55V101H40V71H53Z');break
       case 'cracked':case 'sheared':art=polished+four(path(m,1,'M33 0L52 26 48 33 61 54 40 32 44 27Z'));break
       case 'rib':art=frame+repeat(4,i=>at(0,i*20,path(m,5,'M22 39L39 20H89L106 39 85 32H43Z',2)));break
-      case 'spiral_pattern':case 'swirling':art=polished+four(p(m,[
+      case 'spiral_pattern':case 'swirling':
+        if(kit.production){
+          art=require('../../BlockGenerators/relief.cjs')({motif:'scroll',color:m[3],depth:29,irregularity:0.94})
+          break
+        }
+        art=polished+four(p(m,[
         [1,'M0 0H104L34 16 28 66 53 84 16 72Z'],[4,'M0 0L70 3 10 8 18 55Z']
       ]));break
       case 'plating':case 'plated':case 'sheets':case 'reinforced':case 'processed':case 'framed':
@@ -198,7 +207,21 @@ module.exports=(kit,paths)=>{
   }
   function connected(layout,art,m){
     if(!layout)return tile(art)
-    const [cols,rows,edges,corners=[]]=sheet[layout]
+    let [cols,rows,edges,corners=[]]=sheet[layout]
+    if(kit.production){
+      const name=layout[0].toUpperCase()+layout.slice(1)
+      const masks=require('../../BlockGenerators/extension/layouts.cjs').layouts[name][2]
+      edges=masks.map(mask=>mask&15)
+      corners=masks.map(mask=>{
+        if(!['full','pieced'].includes(layout))return 0
+        let bits=0
+        for(let side=0;side<4;side++){
+          const next=(side+1)%4
+          if(mask&(1<<side)&&mask&(1<<next)&&!(mask&(16<<side)))bits|=1<<next
+        }
+        return bits
+      })
+    }
     const trim=p(m,[[0,'M0 0H128L123 5H5Z'],[4,'M1 1H127L124 3H4Z']])
     const shade=p(m,[[0,'M0 0H128L123 5H5Z'],[2,'M1 1H127L124 3H4Z']])
     const notch=path(m,0,'M0 0H6L5 5 0 6Z')+path(m,4,'M1 0H4V3H1Z')

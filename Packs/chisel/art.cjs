@@ -1,6 +1,7 @@
 // Preserve Athena's paths. Individual faces and overview sheets are generated from the same drawings.
-module.exports=kit=>{
- const f=require('../../Workshop/finishes.cjs')(kit)
+module.exports=(kit,components)=>{
+ const base=require('../../Workshop/finishes.cjs')(components?components.toolkit(kit):kit)
+ const f=components?components.bind(base):base
  const {plate,path,paint,fill,gem,repeat,at,rot,mirror,group,frame,alpha,ring,boards,board,flange,
   four,spin,pin,ashlar,pave,repeatGrid,slab,match,ramp,timber,dyes,rock,pulse,gear,place,neutral}=f
  const {d,b,s,h,q}=f.c

@@ -78,9 +78,8 @@ module.exports=f=>{
   if(material.endsWith('log')||material.endsWith('stem')){
    const stripped=material.startsWith('stripped')
    const knot=ring(m,64,64,1.31)+ring(m,64,64,.78)+gem(m,64,64,.64)
-   const end=fill(m,3)+knot+frame(stripped?m:h)
-   const bark=fill(m,1)+repeat(8,i=>at(16*i,0,path(m,stripped?3:2,'M0 0H15L12 75 16 128H1L4 39Z')+
-    path(m,stripped?4:3,'M1 3L9 23 5 93Z')))
+   const end=f.log(m,true,stripped)+frame(stripped?m:h)
+   const bark=f.log(m,false,stripped)
    if(has('bundled')||has('firewood'))return repeatGrid(2,2,()=>place(0,0,64,has('top')?end:bark))+
     (has('bundled')?bar(53,h):'')
    let face=has('top')?end:bark

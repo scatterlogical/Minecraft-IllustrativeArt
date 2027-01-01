@@ -1,7 +1,8 @@
 // Native geometry uses different UV islands for straight runs, junctions and connector plugs.
 module.exports=(kit,paths)=>{
   const {paint:p,at,rot,repeat,fill,path,plate,ring,gear,gem,pin,arrow,ramp,four,tile,panel,inventory,slot,
-    steel,brass,teal,violet,leather,leaf,amber,alpha,group,neutral,grey,wood}=require('./fittings.cjs')(kit)
+    steel,brass,teal,violet,leather,leaf,amber,alpha,group,neutral,grey,wood}=
+    {...require('./fittings.cjs')(kit),...kit.production?.standard}
   const colours={item_pipe:'e89838',fluid_pipe:'25b6cc',lv_cable:'ba4448',mv_cable:'e07737',hv_cable:'efba2d',
     ev_cable:'26c99c',superconductor_cable:'9464d7',invar:'ba4448',electrum:'efba2d',enderium:'26c99c',
     lead:'e07737',signalum:'9464d7'}
@@ -94,7 +95,16 @@ module.exports=(kit,paths)=>{
     const m=ramp(colours[kind==='base'?type:id]||'737e93')
     if(kind==='gui')output[key]=tile(gui[id],256,256,4)
     if(kind==='item')output[key]=tile(items[id]||device(id,metals[id]))
-    if(kind==='block')output[key]=tile(block[id.replace('machine_extender_','')])
+    if(kind==='block'){
+      const part=id.replace('machine_extender_','')
+      const face=block[part]
+      if(kit.production){
+        const stripes=require('../../BlockGenerators/industrial.cjs')({
+          finishType:'hazard',color:'282327',accent:'e6b132',trim:'4b4749',density:3
+        })
+        output[key]=tile(stripes+(part==='column'?'':kit.production.fit(27,27,74,74,face)))
+      }else output[key]=tile(face)
+    }
     if(kind==='attachment')output[key]=tile(plug(metals[name],name,id!==name,true))
     if(kind==='base'||type==='base')output[key]=tile(junction(m,id))
     if(type==='straight')output[key]=tile(tube(m,id))
