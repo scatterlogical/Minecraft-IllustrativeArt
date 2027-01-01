@@ -46,3 +46,23 @@ Ars Elemental passed, with 142 and 179 matching unrelated files respectively.
 Open visual work includes cultivar-by-cultivar comparisons, animated colour progression and in-game confirmation
 of cutouts and tint. Three spare fruit sheets (baobab_mid, coconut_fruit_teen and pandanus) had no direct
 match in the fruit models examined. They use the appropriate pod material inside their own occupied regions.
+
+## Refined Storage 2.0.9
+
+453 block paths. Resolved state and model parents and reviewed the cable, drive, interface and portable
+grid baked models. Compared the mod sheets against vanilla BDcraft observer, lamp, iron, hopper, detector
+and redstone references. Inspected the distinct device designs, shared sides and portable parts at 128 px
+and assembled the light layers on their housings. Colour variants share the drawing.
+
+The first interface had eight slots. DiskInterfaceBakedModel places six starting at y=6, whereas the drive
+places eight starting at y=2. Corrected the racks, moved the portable grid indicator to its exact UV and
+differentiated the relay output from the transmitter. The 64 px render showed fractional cutout boundaries.
+I realigned them and rechecked the assembled faces. The nearly powered and nearly depleted controller states
+swap two quads. Each needs blank frames while the other is lit. Preserved their opposing intervals and
+playback orders. The shared collection helper now accepts explicit blank intervals.
+
+Production builds and pixel checks passed at both sizes. Run check_layers.py here after a standalone build.
+At each size it checked 545 overlay frames for gaps and overlap, 24 pairs of controller phases, four LED
+samples, 14 slot placements and the portable indicator. All 231 other texture and metadata files matched the
+frozen build at each size. The detector and wireless aerial use separate geometry and are outside the
+complementary mask test. In-game cable connections, emissive appearance and installed disks remain untested.

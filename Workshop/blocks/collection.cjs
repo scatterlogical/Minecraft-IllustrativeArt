@@ -34,6 +34,12 @@ module.exports=function collection(references,design) {
       };
       if(!timeline)return draw(0);
       const strip=context.sheet(Array.from({length:frames},(_,i)=>[draw(i)]));
+      if(timeline.blankCells) {
+        const indices=new Set(timeline.blankCells);
+        for(const i of indices)if(!Number.isInteger(i)||i<0||i>=frames)throw Error('Bad blank frame '+key);
+        if(indices.size!==timeline.blankCells.length)throw Error('Duplicate blank frame '+key);
+        strip.blankCells=[...indices];
+      }
       if(timeline.flow) {
         strip.body=context.use('core').group('scale(2)',strip.body);
         strip.w*=2;
