@@ -203,3 +203,47 @@ module.exports=collection(source,face=>{
     } else throw Error('Missing Productive Trees design '+key);
   }
 });
+
+// The soul sign has open slats, paired eye sockets and matching cutouts in the upper rail.
+function soulOpenings() {
+  const rect=(x,y,w,h)=>'M'+x+' '+y+'h'+w+'v'+h+'h-'+w+'Z';
+  let holes='';
+  for(const x of [0,16]) {
+    for(const [y,h] of [[14,2],[18,1],[23,1]]) {
+      holes+=rect(x,y,5,h)+rect(x+11,y,5,h);
+      if(y!==18)holes+=rect(x+6,y,1,h)+rect(x+9,y,1,h);
+    }
+    holes+=rect(x+6,17,4,2)+rect(x+7,19,2,1)+rect(x+8,1,2,1)+rect(x+8,3,1,1);
+  }
+  for(const [x,w] of [[4,1],[8,2],[11,5],[18,3],[24,2],[27,5],[34,2]])holes+=rect(x,2,w,1);
+  return holes;
+}
+
+function signMaterial(ctx,species,hanging) {
+  const {ripples}=ctx.use('surface');
+  switch(species) {
+    case 'soul_tree':return {color:'dddce2',cutout:hanging?soulOpenings():''};
+    case 'brown_amber':return {opacity:hanging?230:179,postOpacity:hanging?230:252,
+      surface:color=>ctx.use('rock')({color,depth:15,variation:9,seed:43,stretch:.79,count:12})};
+    case 'slimy_delight':return {opacity:179,surface:color=>ctx.use('fluid')({
+      color,seed:35,glow:'c6ed7b',bubbles:6,bands:3,bend:.6,depth:12})};
+    case 'foggy_blast':return {opacity:179,postOpacity:hanging?179:204,color:'a3adb4',
+      surface:color=>ripples(color,8,3,.78,0,0)};
+    case 'water_wonder':return {opacity:128,color:'698da1',surface:color=>ripples(color,12,3,.75,.24,0)};
+    default:return {};
+  }
+}
+
+// Both renderer families share the species seed and wood palette with the corresponding planks.
+for(const key of Object.keys(require('./placed-textures.json'))) {
+  const species=key.split('/').at(-1);
+  const color=wood[species];
+  if(!color)throw Error('Missing board colour for '+species);
+  const hanging=key.includes('/hanging/');
+  const translucent=['brown_amber','foggy_blast','slimy_delight','water_wonder'].includes(species);
+  module.exports.push({key,composition:true,alpha:translucent?'translucent':'cutout',draw(ctx) {
+    const options=signMaterial(ctx,species,hanging);
+    const post=ctx.use('core').shade(options.color||color,-21);
+    return ctx.use('composition/signboard')({color,post,seed:seedOf(species),hanging,...options});
+  }});
+}

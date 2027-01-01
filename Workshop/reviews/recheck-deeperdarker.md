@@ -40,5 +40,7 @@ including the vanilla reference under minecraft, the extracted output assets dir
 The orthographic probe uses alpha testing. It cannot reproduce translucency sorting, biome colour, client
 animation, sign text, fossilized amber contents, dynamic pot placement or shader behaviour. No client run.
 
-- 128x ZIP SHA-256 d0fa601136981e25469ec1f2933f843ae1e3f8dff5a3ecaded44ca2c9f88e92a
-- 64x ZIP SHA-256 9613efc7b041f48dad7345751d6da387f11aea1094436f9bb8dc7eab652c1126
+The [shared sign revision](recheck-signboards.md) supersedes the original hashes.
+
+- 128x ZIP SHA-256 fa697eb16ac7e18d06e21caeb9047f31faf663dd99b6db68b908daf9f053c69c
+- 64x ZIP SHA-256 948e63a7760df5b87ed78d566ae1cadd309c0a7836ccf925e315f58bd64441ef

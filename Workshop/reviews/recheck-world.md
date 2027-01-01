@@ -35,6 +35,8 @@ model-input files scanned at this checkpoint.
 
 ## Productive Trees 1.21.1-1.1.1
 
+See the [sign follow-up](recheck-signboards.md) for 328 additional sheets and the revised archive hashes.
+
 2,270 generated block paths and one native empty sprite. I inspected blockstates, fruit parents, the separate
 dangler atlases, crates, door and log models, the display renderer and ClientEventHandler. Compared with the
 vanilla oak, sapling, sweet berry, cocoa, shelf, door and trapdoor references. The tree canopy, stem and fruit
