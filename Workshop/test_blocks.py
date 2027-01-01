@@ -11,7 +11,7 @@ import unittest
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from block_register import atm_scope, recipe_plan, register, stage_blocks
+from block_register import atm_scope, is_block, recipe_plan, register, stage_blocks
 from checkpoints import Checkpoints
 from inventory import ROOT
 
@@ -55,6 +55,13 @@ class Blocks(unittest.TestCase):
         self.assertEqual(result.returncode == 0, success, result.stderr)
         return result.stderr
 
+    def test_connected_scope(self):
+        for namespace in ('mekanism', 'mekanismgenerators'):
+            self.assertTrue(is_block('ctm/panel', namespace))
+            self.assertTrue(is_block('block/panel', namespace))
+            self.assertFalse(is_block('gui/panel', namespace))
+        self.assertFalse(is_block('ctm/panel', 'unrelated'))
+
     def test_archive_and_review(self):
         self.run_build()
         release = self.root / 'release'
@@ -95,28 +102,21 @@ class Blocks(unittest.TestCase):
     def test_master_routes(self):
         targets = {'create_enchantment_industry': 'block/affix_augmentor',
                    'sgearmetalworks': 'block/uru_metal_block'}
+        expected = {('example', key) for key in ('block/on', 'block/off', 'block/rock', 'block/window')}
         for ns, key in targets.items():
             folder = self.root / 'Packs' / ns
             shutil.copytree(ROOT / 'Packs' / ns, folder, ignore=shutil.ignore_patterns('svg', 'png', 'dist'))
-            recipe = "module.exports=[{key:'%s',alpha:'opaque',draw:({tile})=>tile('steel')}];"
-            if ns == 'sgearmetalworks':
-                recipe = '''
-module.exports=[{key:'%s',alpha:'opaque',animation:{frametime:2},frameCount:139,draw({tile,use}){
-  const {move,rectangle}=use('core');
-  const plate=tile('steel');
-  const frames=Array.from({length:139},(_,i)=>move(0,128*i,plate+rectangle(i*0.8,20,8,8,'ffffff')));
-  return {body:frames.join(''),w:128,h:128*frames.length,mcmeta:{animation:{frametime:2}}};
-}}];
-'''
-            (folder / 'block-recipes.cjs').write_text(recipe % key)
+            # These builders skip every contracted block in the non-block pass. Exercise the complete contracts.
+            contracts = json.loads((folder / 'block-contracts.json').read_text())
+            self.assertIn(key, contracts)
+            expected.update((ns, path) for path in contracts)
         (self.root / 'Backlog/existing.json').write_text(json.dumps(list(targets)))
         subprocess.run([sys.executable, 'Workshop/build_all.py'], cwd=self.root, check=True)
         release = self.root / 'out/all'
         with (release / 'block-register.csv').open() as stream:
             rows = [r for r in csv.DictReader(stream) if r['status'] == 'generated']
-        self.assertEqual(len(rows), 6)
-        for ns, key in targets.items():
-            self.assertTrue(any(r['namespace'] == ns and r['path'] == key for r in rows))
+        self.assertEqual(len(rows), len(expected))
+        self.assertEqual({(row['namespace'], row['path']) for row in rows}, expected)
         for size in (64, 128):
             self.assertTrue((release / f'Illustrated-All-{size}x.zip').is_file())
 

@@ -30,7 +30,10 @@ def recipe_plan(root):
     return json.loads(subprocess.check_output(['node', 'Workshop/blocks/recipes.cjs'], cwd=root))
 
 
-def is_block(key):
+def is_block(key, namespace=None):
+    # Mekanism selects connected textures outside the usual block directory from its texture metadata.
+    if namespace in ('mekanism', 'mekanismgenerators') and key.startswith('ctm/'):
+        return True
     return key.startswith(('block/', 'blocks/'))
 
 
@@ -38,7 +41,7 @@ def source_inventory():
     for wave in sorted({batch for batch, _ in assignments().values()}):
         jobs, _ = select(wave)
         for job in jobs:
-            yield job['ns'], {key for key in job['keys'] if is_block(key)}
+            yield job['ns'], {key for key in job['keys'] if is_block(key, job['ns'])}
     # These builders resolve native skips in code. Never regenerate tracked files in the checkout.
     with tempfile.TemporaryDirectory(dir=ROOT / 'out') as work:
         stage = Path(work)
@@ -56,7 +59,7 @@ def source_inventory():
                 prefix = f'assets/{ns}/textures/'
                 keys = [path[len(prefix):] for path in json.loads((folder / 'dimensions.json').read_text())
                         if path.startswith(prefix)]
-            yield ns, {key for key in keys if is_block(key)}
+            yield ns, {key for key in keys if is_block(key, ns)}
 
 
 def released(release, ns, plan, omit=()):
@@ -68,7 +71,7 @@ def released(release, ns, plan, omit=()):
         prefix = f'assets/{ns}/textures/'
         with ZipFile(release / f'{size}x/Illustrated-{ns}-{size}x.zip') as archive:
             keys = {path[len(prefix):-4] for path in archive.namelist()
-                    if path.startswith(prefix) and path.endswith('.png') and is_block(path[len(prefix):])}
+                    if path.startswith(prefix) and path.endswith('.png') and is_block(path[len(prefix):], ns)}
             inventories.append(keys)
             for key, digest in hashes.items():
                 png = prefix + key + '.png'
@@ -113,7 +116,7 @@ def atm_scope(root):
         keys = waves[ns][1]
         digest = hashlib.sha256('\n'.join(sorted(keys)).encode()).hexdigest()
         if digest == entry['paths']:
-            result[ns] = (set(entry['sizes']), {key for key in keys if is_block(key)})
+            result[ns] = (set(entry['sizes']), {key for key in keys if is_block(key, ns)})
     return result
 
 

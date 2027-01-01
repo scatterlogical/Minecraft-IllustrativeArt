@@ -89,10 +89,12 @@ function recipes(ns,available,mode) {
   const file=path.join(root,'Packs',ns,'block-recipes.cjs');
   const records=new Map();
   if(!fs.existsSync(file)) return records;
+  const connected=ns==='mekanism'||ns==='mekanismgenerators';
   const definitions=require(file);
   if(!Array.isArray(definitions)||!definitions.length) throw Error('Expected recipes for '+ns);
   for(const {key,...entry} of definitions) {
-    if(!/^blocks?\/[a-z0-9_./-]+$/.test(key)||key.includes('..')||records.has(key)||
+    const valid=/^blocks?\/[a-z0-9_./-]+$/.test(key)||(connected&&/^ctm\/[a-z0-9_./-]+$/.test(key));
+    if(!valid||key.includes('..')||records.has(key)||
         (available&&!available.has(key))) throw Error('Stale or duplicate block recipe '+ns+':'+key);
     if(mode==='stream') {
       records.set(key,{composition:entry.composition,get art(){return draw(file,key,entry).art;}});

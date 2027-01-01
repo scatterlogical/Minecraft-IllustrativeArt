@@ -79,3 +79,14 @@ The JSON baseline stores the count, SHA-256 of sorted newline-separated keys, an
 Turn the guard on when those dependencies have been removed. A changed name, dropped path or return of a
 flagged renderer in a guarded pack is an error. The inventory counts all paths in a flagged namespace, even
 when some already use good components. A clean result conveys no visual judgement.
+
+## Current recheck scope
+
+The review inventory now contains 46,292 texture paths in 224 namespaces. The original count omitted
+63 connected sheets selected outside the block folder by Mekanism and Mekanism Generators. Their 45 and 18
+paths under ctm are now block inputs in both the planner and evidence tools. These files were already in
+the packs. This change places them under the same review and regression checks as the base faces.
+
+Use the reports named recheck-*.md for the later inspections. The old thumbnail conclusions above remain
+withdrawn. Run python Workshop/test_blocks.py to check the build routes, including both full sets of
+contracted blocks in the dedicated-builder test.

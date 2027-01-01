@@ -7,12 +7,15 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
+import sys
 from struct import unpack
 from subprocess import PIPE, Popen
 from zipfile import ZipFile
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
+sys.path.insert(0, str(HERE.parent))
+from block_register import is_block
 COLUMNS = 16
 SIDE = 56
 PAGE = COLUMNS * 12
@@ -69,7 +72,7 @@ def proof(path, namespace, keys, size, renderer):
     with ZipFile(path) as archive:
         prefix = 'assets/' + namespace + '/textures/'
         inventory = {p[len(prefix):-4] for p in archive.namelist() if p.startswith(prefix) and p.endswith('.png')
-                     and p[len(prefix):].startswith(('block/', 'blocks/'))}
+                     and is_block(p[len(prefix):], namespace)}
         if inventory != set(keys):
             raise ValueError('Review does not match release for ' + namespace)
         for offset in range(0, len(keys), PAGE):
