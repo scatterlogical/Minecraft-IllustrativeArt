@@ -1,79 +1,9 @@
 module.exports=kit=>{
  const f=require('../../Workshop/network.cjs')(kit)
- const {drive, sigil, terminal, spark, bolt, vent, pulse, fill, place}=f
- const {b, a, q}=f.c
+ const {drive, bolt, sigil, fill}=f
+ const {b, a}=f.c
 
  const art={
-  'block/disk/energy_disk':()=>
-   place(2,2,124,drive("energy",0,"disk")),
-  'block/disk/soul_disk':()=>
-   place(2,2,124,drive("soul",0,"disk")),
-  'block/disk/source_disk':()=>
-   place(2,2,124,drive("source",0,"disk")),
-  'block/energy_storage_block/1024k_energy_storage_block':()=>
-   drive("energy",2,"block"),
-  'block/energy_storage_block/1048576k_energy_storage_block':()=>
-   drive("energy",6,"block"),
-  'block/energy_storage_block/256k_energy_storage_block':()=>
-   drive("energy",1,"block"),
-  'block/energy_storage_block/262144k_energy_storage_block':()=>
-   drive("energy",5,"block"),
-  'block/energy_storage_block/64k_energy_storage_block':()=>
-   drive("energy",0,"block"),
-  'block/energy_storage_block/65536k_energy_storage_block':()=>
-   drive("energy",4,"block"),
-  'block/energy_storage_block/8192k_energy_storage_block':()=>
-   drive("energy",3,"block"),
-  'block/energy_storage_block/8388608k_energy_storage_block':()=>
-   drive("energy",7,"block"),
-  'block/energy_storage_block/creative_energy_storage_block':()=>
-   drive("energy",8,"block"),
-  'block/energy_storage_block/infinite_energy_storage_block':()=>
-   drive("energy",9,"block"),
-  'block/network_energizer':()=>
-   pulse(12,(i,x)=>terminal(b,bolt(a)+spark(q,70,43,.4+.3*x))),
-  'block/network_energizer_outside':()=>
-   vent(b),
-  'block/soul_storage_block/1k_soul_storage_block':()=>
-   drive("soul",0,"block"),
-  'block/soul_storage_block/2097152k_soul_storage_block':()=>
-   drive("soul",7,"block"),
-  'block/soul_storage_block/262144k_soul_storage_block':()=>
-   drive("soul",6,"block"),
-  'block/soul_storage_block/32768k_soul_storage_block':()=>
-   drive("soul",5,"block"),
-  'block/soul_storage_block/4096k_soul_storage_block':()=>
-   drive("soul",4,"block"),
-  'block/soul_storage_block/512k_soul_storage_block':()=>
-   drive("soul",3,"block"),
-  'block/soul_storage_block/64k_soul_storage_block':()=>
-   drive("soul",2,"block"),
-  'block/soul_storage_block/8k_soul_storage_block':()=>
-   drive("soul",1,"block"),
-  'block/soul_storage_block/creative_soul_storage_block':()=>
-   drive("soul",8,"block"),
-  'block/soul_storage_block/infinite_soul_storage_block':()=>
-   drive("soul",9,"block"),
-  'block/source_storage_block/1024b_source_storage_block':()=>
-   drive("source",2,"block"),
-  'block/source_storage_block/1048576b_source_storage_block':()=>
-   drive("source",6,"block"),
-  'block/source_storage_block/256b_source_storage_block':()=>
-   drive("source",1,"block"),
-  'block/source_storage_block/262144b_source_storage_block':()=>
-   drive("source",5,"block"),
-  'block/source_storage_block/64b_source_storage_block':()=>
-   drive("source",0,"block"),
-  'block/source_storage_block/65536b_source_storage_block':()=>
-   drive("source",4,"block"),
-  'block/source_storage_block/8192b_source_storage_block':()=>
-   drive("source",3,"block"),
-  'block/source_storage_block/8388608b_source_storage_block':()=>
-   drive("source",7,"block"),
-  'block/source_storage_block/creative_source_storage_block':()=>
-   drive("source",8,"block"),
-  'block/source_storage_block/infinite_source_storage_block':()=>
-   drive("source",9,"block"),
   'gui/sprites/energy_resource_type':()=>
    sigil("energy"),
   'gui/sprites/soul_resource_type':()=>
