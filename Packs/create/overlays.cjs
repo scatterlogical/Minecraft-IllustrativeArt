@@ -13,7 +13,8 @@ function controls(t,key,ctx) {
     rail(3,8,8,2,steel)+plate(2,10,10,6,iron,steel);
   if(key.startsWith('cart_assembler_side_'))return wooden(1,1,14,14,iron,dark)+lamp(5,1,6,4,active)+
     box(5,5,6,5,steel)+stud(8,7.5,1.2,iron);
-  if(key==='chute_smart_top')return rim(0,0,16,16,brass)+rim(1,1,14,14,brass);
+  if(key==='chute_smart_top')return line(0,0,16,16,shade(brass,-29))+
+    rim(0,0,16,16,brass)+rim(1,1,14,14,brass);
   if(key.startsWith('clipboard_model_')) {
     let body=wooden(0,0,11,16,dark)+box(2,1,8,14,'edcd94')+rail(4,0,4,2,steel)+rail(12,0,4,1,steel);
     if(key.endsWith('filled'))for(const y of [5,7,9])body+=line(3,y,1,1,oak)+line(5,y,4,0.7,oak);
@@ -55,7 +56,8 @@ function controls(t,key,ctx) {
     rail(10,6,6,4,iron)+rail(0,10,16,3,violet)+rail(0,14,16,2,violet);
   if(key.startsWith('factory_panel')) {
     const packager=key.endsWith('mode');
-    return rim(0,0,8,8,packager?iron:brass)+rim(1,1,6,6,packager?'435572':brass)+box(9,1,6,6,'e6dfc9')+
+    return line(0,0,8,8,shade(packager?iron:brass,-28))+
+      rim(0,0,8,8,packager?iron:brass)+rim(1,1,6,6,packager?'435572':brass)+box(9,1,6,6,'e6dfc9')+
       plate(0,8,8,7,iron,black)+(packager?box(11,11,4,4,brass):round(10,9,1.5,'7bb355')+
         round(12,9,1.5,'9b312a')+round(14,9,1.5,'ede6d3'));
   }

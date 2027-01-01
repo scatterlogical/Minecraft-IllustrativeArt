@@ -10,7 +10,7 @@ const extra={
 function table({use},key) {
   const {brass,copper,steel,black,iron,compose,dyes}=use('legacy/rolling-stock');
   const {rectangle,polygon,shade,turn}=use('core');
-  const {bolt,strap,tube}=use('hardware');
+  const {bolt,strapFace:strap,tube}=use('hardware');
   const {fit,clip}=compose();
   const metal={brass,copper,andesite:steel}[key];
   let body='';
@@ -42,6 +42,8 @@ function table({use},key) {
     for(let x=8;x<128;x+=16)body+=tube(x,214,8,18,dye,21);
     body+=tube(152,211,8,21,dye,21);
   }
+  // The side fold begins at v=8.45/16, just above the top of the skirt.
+  body+=rectangle(0,135,128,1,metal||'98663c');
   const edge=metal||dyes[key];
   for(const x of [144,176])body+=tube(x,144,16,72,edge,19)+tube(x+8,136,8,8,metal||'a57943',21);
   return {w:256,body:body+rectangle(0,248,128,8,shade(edge,-25))};
@@ -50,7 +52,7 @@ function table({use},key) {
 function seat({use},key,side) {
   const {dyes,brass,steel,compose}=use('legacy/rolling-stock');
   const {rectangle,bevel,shade,polygon}=use('core');
-  const {strap,bolt}=use('hardware');
+  const {strapFace:strap,bolt}=use('hardware');
   const color=extra[key]||dyes[key],{fit,board}=compose();
   if(side)return rectangle(0,64,128,64,shade(color,-24))+strap(0,64,128,32,color,23)+
     board(0,96,128,32,'a87843')+strap(0,97,17,31,steel,22)+strap(111,97,17,31,steel,22);
@@ -65,7 +67,7 @@ function seat({use},key,side) {
 function mailbox({use},key,state) {
   const {rectangle,shade,bevel}=use('core');
   const {rolled,compose,dyes,brass,black,bearing}=use('legacy/rolling-stock');
-  const {tube,bolt,strap}=use('hardware');
+  const {tube,bolt,strapFace:strap}=use('hardware');
   const {fit}=compose(),color=dyes[key];
   function press(x,y,w,h,fill=color) {
     return fit(x,y,w,h,rolled(shade(fill,-15)))+bevel(x+2,y+2,w-4,h-4,8,5,fill,21);
@@ -83,7 +85,7 @@ function mailbox({use},key,state) {
 function toolbox({use},key) {
   const {brass,black,dyes,compose}=use('legacy/rolling-stock');
   const {rectangle,bevel,shade}=use('core');
-  const {strap,bolt,tube}=use('hardware');
+  const {strapFace:strap,bolt,tube}=use('hardware');
   const color=shade(dyes[key],-18),lining=shade(color,-29);
   const {board}=compose();
   const leather=(x,y,w,h)=>rectangle(x,y,w,h,lining)+bevel(x,y,w,h,4,4,color,17);
@@ -124,11 +126,13 @@ module.exports=function furnishings(add) {
   add('sail/frame',({use})=>{
     const {compose,surround}=use('legacy/rolling-stock');
     const {board}=compose();
-    return surround(0,'a07742',18,false)+board(24,24,80,48,'b38b54')+board(0,72,128,32,'a9844e');
+    const {turn,rectangle}=use('core');
+    const joints=[0,90,180,270].map(a=>turn(a,rectangle(0,0,24,24,'745537'))).join('');
+    return joints+surround(0,'a07742',18,false)+board(24,24,80,48,'b38b54')+board(0,72,128,32,'a9844e');
   },'cutout');
   for(const key of [...colors,'andesite','copper','brass'])add('table_cloth/'+key,ctx=>table(ctx,key),'cutout');
   add('table_cloth/price_tag',({use})=>{
-    const {strap,bolt}=use('hardware');
+    const {strapFace:strap,bolt}=use('hardware');
     const {bevel}=use('core');
     let body='';
     for(const x of [0,72]) {

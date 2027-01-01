@@ -68,7 +68,7 @@ for(const [name,diagram] of Object.entries(require('./running-gear.json'))) {
 
 function buffer({use},name,paint) {
   const {bevel,rectangle,shade}=use('core');
-  const {tube,strap,bolt,disk}=use('hardware');
+  const {tube,strapFace:strap,bolt,disk}=use('hardware');
   const {dyes,bearing,girder,steel,black,iron}=use('legacy/rolling-stock');
   const enamel=paint?dyes[paint]:name.includes('monorail')?'464d53':'655f5e';
   const pad=(x,y,w)=>rectangle(x,y,w,w,black)+disk(x+w/2,y+w/2,w*0.49,'343039',8,26,w*0.11,Math.PI/8)+
@@ -115,7 +115,7 @@ for(const kind of ['coalburner','long','oilburner','streamlined','woodburner']) 
 add('smokestack/caboosestyle',ctx=>stack(ctx,'caboosestyle','brass'));
 add('smokestack/diesel',({use})=>{
   const {girder,steel,iron}=use('legacy/rolling-stock');
-  const {strap}=use('hardware');
+  const {strapFace:strap}=use('hardware');
   return strap(0,0,112,16,steel,20)+girder(0,16,128,32,iron,steel)+girder(0,48,112,32,iron,steel)+
     strap(0,80,112,16,iron,22);
 });
@@ -171,7 +171,7 @@ add('portable_fuel_interface',({use})=>{
 });
 add('flagpole',({use})=>use('hardware').tube(0,0,16,112,'383a46',22)+use('hardware').strap(0,0,32,16,'454751',25));
 add('semaphore',({use})=>{
-  const {rectangle}=use('core'),{strap,bolt}=use('hardware');
+  const {rectangle}=use('core'),{strapFace:strap,bolt}=use('hardware');
   const {board}=use('legacy/rolling-stock').compose();
   let body='';
   for(const [x,y,tone] of [[0,0,'b23022'],[48,32,'d69924']]) {
@@ -234,20 +234,21 @@ for(const mode of ['2way_left','2way_right','3way_left','3way_right','3way_strai
   add('track_switch_indicator_'+mode,ctx=>indicator(ctx,mode,true));
 }
 add('track_switch/axis',({use})=>use('hardware').tube(48,0,32,128,'7f7f80',24));
-add('track_switch/axis_top',({use})=>use('core').bevel(48,48,32,32,3,4,'797979'));
-add('track_switch/andesite_switch_flag',({use})=>use('hardware').strap(0,0,64,64,'b32d28',22));
+add('track_switch/axis_top',({use})=>use('core').rectangle(48,48,32,32,'505050')+
+  use('core').bevel(48,48,32,32,3,4,'797979'));
+add('track_switch/andesite_switch_flag',({use})=>use('hardware').strapFace(0,0,64,64,'b32d28',22));
 add('track_switch/andesite_switch_top',({use})=>{
   const {compose,steel,bearing}=use('legacy/rolling-stock');
   return use('core').rectangle(0,0,128,128,steel)+compose().fit(13,13,102,102,
     use('timber')({boards:3,angle:90,color:'795733'}))+bearing(64,64,20,steel);
 },'opaque');
 add('track_switch/andesite_casing_xxshort',({use})=>{
-  const {strap,tube}=use('hardware');
+  const {strapFace:strap,tube}=use('hardware');
   return tube(112,0,16,112,'82837d',18)+tube(88,8,16,104,'70746f',24)+strap(0,72,80,16,'787c77',21)+
     strap(0,88,128,40,'8e908c',22);
 });
 add('track_switch/brass_switch',({use})=>{
-  const {strap,bolt,tube}=use('hardware');
+  const {strapFace:strap,bolt,tube}=use('hardware');
   const {brass,girder}=use('legacy/rolling-stock');
   return {w:256,body:girder(0,0,128,128,'604130',brass)+strap(0,56,128,26,brass,29)+
     bolt(64,76,13,'e2b751')+tube(0,128,128,40,brass,41)+strap(0,168,64,56,'af2a25',26)+

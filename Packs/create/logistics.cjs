@@ -30,7 +30,7 @@ function funnel({use},type,mode) {
   const metal=metals[type];
   const {compose,rolled,bearing,black,iron,surround}=use('legacy/rolling-stock');
   const {rectangle,polygon,shade,bevel,group}=use('core');
-  const {tube,strap,bolt}=use('hardware');
+  const {tube,strapFace:strap,bolt}=use('hardware');
   const {fit}=compose();
   if(mode==='frame')return surround(0,metal,16,false)+
     [0,90,180,270].map(a=>group('rotate('+a+' 64 64)',polygon([[14,14],[30,14],[14,30]],metal))).join('');
@@ -144,7 +144,7 @@ module.exports=function logistics(add) {
     },'cutout');
   }
   add('funnel/funnel_back',({use})=>{
-    const {tube,strap}=use('hardware');
+    const {tube,strapFace:strap}=use('hardware');
     let body=tube(128,64,16,72,'433b36',22);
     for(const [x,w,h] of [[0,120,136],[160,96,128]]) {
       body+=strap(x===0?0:128,0,x===0?120:128,32,'554938',22)+tube(x,120,w,h,'332b26',17)+

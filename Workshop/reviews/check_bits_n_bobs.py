@@ -72,10 +72,10 @@ def check_face(art, original, rect, key):
 
 
 def check_default(root, size):
-    # The 23 original drawings moved to legacy/hydraulics must remain unchanged without a dye.
+    # The 23 undyed Create drawings include solid rail ends after the UV corner correction.
     references = {
-        128: 'b111bb45d6039013f64b123de2fe4e9e0ab0543f774d720f28156d04aafb3900',
-        64: 'f4bccf1d9ca6ed4839ca4e80928e2e10f7da5adf92b092b2abca8fa4d3271067'
+        128: '4ea94afab78075edbab77d963650dfe10852b5bc55e0a27dcc1eae13038e8462',
+        64: '36457b96383fe05e97d46f2afffd6a12a3afc17c272c2e15cfb8f05da232e05d'
     }
     keys = ['boiler_gauge', 'engine', 'fluid_valve', 'glass_fluid_pipe', 'pipes', 'pipes_connected',
             'pump', 'smart_pipe_1', 'smart_pipe_2', 'valve_closed', 'valve_open']

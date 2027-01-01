@@ -109,11 +109,16 @@ function pane({use,sheet},type,color,layout,variant=0,end=false) {
       if(type==='ornate'&&(end||!(mask&1)))body+=horizontal(0,19,128,8);
     }
     if(type==='bamboo'||type==='acacia') {
-      for(const x of type==='acacia'?[27,59,91]:[26,92])body+=vertical(x,0,10,128);
+      for(const x of type==='acacia'?[27,59,91]:[26,92]) {
+        body+=x===59?vertical(56,0,16,128):vertical(x,0,10,128);
+      }
       for(const y of type==='acacia'?[38]:[27,91])body+=horizontal(0,y,128,10);
     }
     if(type==='oak'||type==='jungle'||type==='birch'||type==='vertical_glass'||type==='tiled_glass'||
-      (steel&&!end))body+=tube(59,0,10,128,type==='oak'?glass:color,22);
+      (steel&&!end)){
+      const full=type==='oak'||type==='jungle'||type==='industrial';
+      body+=tube(full?56:59,0,full?16:10,128,type==='oak'?glass:color,22);
+    }
     if(type==='horizontal_glass'||type==='tiled_glass')body+=horizontal(0,59,128,10);
     if(!['warped','cherry','acacia','birch','bamboo','crimson'].includes(type)) {
       const x=type==='mangrove'?41:type==='ornate'?36:23,y=x+(steel?14:0);

@@ -47,7 +47,7 @@ function utility(t,key,ctx) {
     return body;
   }
   if(key==='hatch')return plate(0,0,16,18,iron,steel)+rail(7,3,2,14,black)+rail(18,3,2,14,iron)+
-    rail(21,4,2,12,steel)+rail(29,4,3,11,steel)+plate(3,19,12,11,iron,steel)+rail(19,19,11,11,iron)+
+    rail(21,4,2,12,steel)+rail(29,4,3,11,steel)+plate(3,19,12,11.25,iron,steel)+rail(19,19,11,11,iron)+
     stud(9,23,1);
   if(key==='portable_fluid_interface')return drum(2,0,12,7,copper)+plate(16,0,16,16,iron,copper)+
     plate(0,18,16,14,copper,copper)+plate(17,16,14,14,'552425',copper)+rail(17,30,14,2,copper);

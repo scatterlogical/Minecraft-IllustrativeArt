@@ -26,7 +26,7 @@ function bars({use},name) {
 }
 
 function scaffold({use,sheet},metal,inside,linked) {
-  const {tube,strap,bolt}=use('hardware');
+  const {tube,strapFace:strap,bolt}=use('hardware');
   const {shade,polygon,group}=use('core');
   const {connected}=use('legacy/rolling-stock');
   const color=inside?shade(metal,-43):metal;

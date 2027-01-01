@@ -59,7 +59,8 @@ function track(color,style,material,finish={}) {
     body=tie(0,0,portal?176:208,tone,0)+tie(0,32,176,tone,1)+tie(0,64,176,shade(tone,-12),2);
     if(!bare)for(const x of [98,150])body+=bolt(x,15,5,finish.pin||iron);
     if(portal)body+=tie(0,224,176,fade(0.71),1);
-    body+=strap(176,32,24,32,portal?'bd78fa':iron,31)+bolt(188,48,6,steel);
+    // Mount under the rail foot. Its entire 3 by 4 texel UV is sampled on the end cap.
+    body+=rectangle(176,32,24,32,'56465f')+strap(176,32,24,32,portal?'bd78fa':iron,31)+bolt(188,48,6,steel);
     body+=rail(0,96,208,32,'574b49')+rail(0,136,192,32,iron)+rail(0,176,192,48,metal);
     if(portal) {
       for(const [y,h] of [[96,32],[136,32],[176,48]])for(let i=0;i<12;i++) {

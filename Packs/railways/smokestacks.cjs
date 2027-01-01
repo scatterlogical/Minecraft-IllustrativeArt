@@ -1,7 +1,7 @@
 'use strict';
 module.exports=function stack({use},kind,material) {
   const {rectangle,bevel,shade}=use('core');
-  const {tube,strap}=use('hardware');
+  const {tube,strapFace:strap}=use('hardware');
   const {bearing,cylinder,iron,brass,copper,steel}=use('legacy/rolling-stock');
   const metals={brass,copper,steel};
   const [lip,barrel]=material.split('_cap_');

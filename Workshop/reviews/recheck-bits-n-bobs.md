@@ -56,3 +56,18 @@ I consolidated those masks, rebuilt both ZIPs and checked the same PNG fingerpri
 
 The [cogwheel measurements](bits-gear-conflict.md) record the unresolved 32-tooth mesh and why the
 flanged variant prevents one replacement profile from matching both partners.
+
+## Solid-face follow-up
+
+The occupied-region test passed even when the corner of an otherwise solid metal plate was transparent.
+I checked every sample of 872 originally solid UV rectangles in both packaged sizes. The shared Create
+rail change reduced 91 losses to one. The west throttle face uses a rotated fractional UV ending at
+13.1. Extending the steel by half a source unit on its 32-unit sheet closes the last gap. I reran the
+403-path checks, regenerated the three-way comparisons with the revised Create components and inspected
+all 100 assembled 128x views plus the light cages and diffusers alongside stock and 64x. Glass reflections
+are separate from the filament. The renderer omits translucent pixels under the cutout threshold.
+Both archives changed 196 PNGs each with unchanged inventories and unrelated art. The current
+fingerprints supersede the ones above. The outstanding cogwheel issue is unchanged.
+
+- 128x `078a27a121d03fa33e1b6c815734e19db0375b3a1122ac527ec21803940dff64`
+- 64x `cc9824ee9714bbc9fb3fd1e5df67a33cb6eac635ea78956a8d0bca7fe0e3347f`

@@ -32,8 +32,8 @@ verified every loaded parent, folding door orientation, moving contraption, shad
 Run `python Workshop/reviews/check_create.py OUTPUT PINNED_JARS --evidence PROOFS` on the PNG tree.
 The ordered filename and PNG hash fingerprints from this review are
 
-- 128x `8c25600e6aaa3fd7c41a1c084168920983e340039a35c9a8797e55ca5dfcda3a`
-- 64x `f946df8f7c928a01f64a3d9aab231c5ff551240e45e74b96fff88bbae2fb2f29`
+- 128x `2448b1cfa693f195f9c5f04352d432fa274a69da2b2bea6cfd159ffcff42c671`
+- 64x `f06e6f7fe060b10746c086d1d42c3704a3ad5c549186b575c57e50a2b4ae3168`
 
 The digests include the [shared rail fastening recheck](recheck-track-compat.md).
 
@@ -42,3 +42,5 @@ to support dyeable parts. I compared all 977 generated art objects with the same
 before and after the extraction. They matched exactly. I rerendered the 23 affected paths and the
 PNGs matched byte for byte at 128x and 64x. The optional Create check in check_bits_n_bobs.py
 locks the undyed outputs.
+
+These hashes include the [mount and solid face corrections](recheck-track-uv.md).

@@ -111,7 +111,7 @@ function throttle(t) {
     plate(1,9,12,7,black,iron)+stud(7,14,1.46,steel)+rail(6,16,2,6,black)+
     plate(5,22,4,4,black,steel)+rail(10,18,2,6,iron)+rail(0,30,14,2,'912d3b')+
     rail(14,0,3,11,black)+rail(17,0,14,1,steel)+plate(17,2,14,10,black,steel)+
-    rail(16,14,10,17,black)+rail(26,20,4,4,'ede5d5')+rail(26,24,4,7,steel);
+    line(26,17,0.5,3,steel)+rail(16,14,10,17,black)+rail(26,20,4,4,'ede5d5')+rail(26,24,4,7,steel);
   for(const x of [0,12])body+=rail(x,30,2,2,steel);
   for(const x of [19,29])for(const y of [4,10])body+=stud(x,y,.66,steel);
   for(let y=16;y<30;y+=2)body+=line(19,y,4,.43,steel)+line(18,y+.08,6,.22,iron);

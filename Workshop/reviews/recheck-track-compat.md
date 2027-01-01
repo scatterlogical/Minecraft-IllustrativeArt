@@ -40,13 +40,15 @@ SHA-256 over sorted texture names, PNG digests and playback digests from the che
 
 | Pack | Size | Digest |
 | --- | --- | --- |
-| blue_skies | 64x | `7bff1fa2cdcdb2e637ba867b4b5736030687c31e574bd0cfe8bf6aec18d2a95b` |
-| blue_skies | 128x | `11b43bb550d84b32685a50f3e49af62948d58be60a6836f00a79912222a4efa0` |
-| byg | 64x | `49333dc52492f5c57683497869881d3c44d52479b7c66ecfc3b1b6093076b4d7` |
-| byg | 128x | `70a5dece131f2797eef99274e9bcd31d4e270f079d532081baed7f4313c3f005` |
-| create_dd | 64x | `b6166fbddd5da2cd9e3883294f853a0b0de88a4d29e82ebea23140149bf4f399` |
-| create_dd | 128x | `f79c7619b356b1ad992a4aae6c419d6d72597b2589fa44490948775235928756` |
-| natures_spirit | 64x | `b9f207b03e4e44d8c0d543cbf94c2a9eff680a67b8c04b0c72888d11d88564f4` |
-| natures_spirit | 128x | `8e0daaf963daf9e9b7edbaa0adf2161a35b532160bc3fdc5e4fd9af3b2c401cf` |
-| tfc | 64x | `cb0f3be05f01febda7bda10f5c1d2a06d82f0098a3d3bc98a75d003de394ea37` |
-| tfc | 128x | `5a891874123c9bc3497c2c5b4635a91fabcaa62a63d7e285c180b13af1377f29` |
+| blue_skies | 64x | `eca616ad64c55ebcf26989c3cbb87b1e67a1a7a2ace02000a243c5801ba32ff7` |
+| blue_skies | 128x | `1913f1e91dc9d1cfb5288532be45c0f25da847dfb017133a704ccbd859b63d2d` |
+| byg | 64x | `87eecb8f7ef8d8e06918141b0668eed5309367ed76ebea5eb7aba67790b393ed` |
+| byg | 128x | `00ee9f31cde8b60d7329f1d6ce4fd6cf83d4683915c099f812e686e96aafeee3` |
+| create_dd | 64x | `76d59731bd7d8c973875f6d268531fc374c9515928dffec9d30164164a93de84` |
+| create_dd | 128x | `752f3e86a385a0f5a4c8678b9e26dd35066cd6d2ea8c479207f359a034c60da1` |
+| natures_spirit | 64x | `03c258b25b5b87c895f6c44c7511c7a867f718ec5d7658481ef5fa2a660008c8` |
+| natures_spirit | 128x | `d5548918eedc993aa79e6b355c95e46d910552f78a698394262b3e1407ee1ef9` |
+| tfc | 64x | `ada982519f98308a28cbb428a8919ee68a91de4ce5e4f9c663ca9d9ff1ab8bc1` |
+| tfc | 128x | `6acd38d4c0ccb7336dd8a44d0744dc2ae964a173eab7ba00be83613c377ba12f` |
+
+These hashes include the [mount and solid face corrections](recheck-track-uv.md).

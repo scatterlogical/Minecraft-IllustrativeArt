@@ -6,10 +6,10 @@ const openings=require('./openings.cjs');
 function parts(ctx) {
   const tools=kit(ctx);
   const {fit,panel,slab,bearing,rectangle,polygon,bevel,black,brass,steel,copper,iron,oak,dark,rolled,
-    tube,strap,bolt,disk,plank,signal,surround,cylinder}=tools;
+    tube,strapFace,bolt,disk,plank,signal,surround,cylinder}=tools;
   const scale=draw=>(x,y,w,h,...args)=>draw(x*8,y*8,w*8,h*8,...args);
-  const box=scale(slab),place=scale(fit),line=scale(rectangle),bar=scale(strap),rod=scale(tube);
-  const rail=scale((x,y,w,h,color=steel)=>h>w?tube(x,y,w,h,color,26):strap(x,y,w,h,color,26));
+  const box=scale(slab),place=scale(fit),line=scale(rectangle),bar=scale(strapFace),rod=scale(tube);
+  const rail=scale((x,y,w,h,color=steel)=>h>w?tube(x,y,w,h,color,26):strapFace(x,y,w,h,color,26));
   const round=(x,y,r,color=steel)=>disk(8*x,8*y,8*r,color,9,33);
   const stud=(x,y,r=0.7,color=steel)=>bolt(x*8,y*8,8*r,color);
   const hub=(x,y,r,color=steel)=>bearing(x*8,y*8,8*r,color);
