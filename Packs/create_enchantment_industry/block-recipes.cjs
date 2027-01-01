@@ -81,7 +81,7 @@ module.exports=require('../../BlockGenerators/legacy/contracts.cjs')(contracts,r
       times(4,i=>turn(90*i,rail(brass,0,25,28,6)+pin(7,7,.6),28,28))+
       disc(brass,28,28,18)+disc(soot,28,28,14)+(top?star(m,28,28,13):pin(28,28,1.3)))
     const columns=rail(brass,64,64,16,64)+rail(brass,80,64,16,64)+
-      rail(brass,56,0,16,32)+rail(brass,72,8,20,36)+pin(78,29,1.1)
+      rail(brass,56,0,16,32)+rail(brass,72,0,8,8,1)+rail(brass,72,8,20,36)+pin(78,29,1.1)
     add('block/affix_augmentor'+tail,times(on?2:1,j=>
       rail(brass,j*56,0,56,8)+pad(j*56,8,true)+pad(j*56,64,false))+(on?'':columns))
     const prism=on?pink:indigo

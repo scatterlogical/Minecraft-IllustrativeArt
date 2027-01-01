@@ -22,7 +22,9 @@ module.exports=create(require('./block-contracts.json'),require('./base.cjs'),ki
     times(6,i=>plate(m,i*21,30,20,68,4))
   const dial=plate(soot)+plate(linen,8,8,112,112)+times(11,j=>turn((j-5)*9,
     box(j>7?leather:soot,1,61,18,6,j%2?11:20),64,86))+disc(soot,64,91,15)+pin(64,91,1.2)
-  const needle=p(leather,[[3,'M61 13L68 13 72 96 57 96Z',3],[5,'M63 16L66 18 64 74Z']])+pin(64,99,1.6)
+  // Rotating narrow cuboid. The taper is painted on the blade, from the pivot to its upper edge.
+  const needle=box(leather,1,56,8,16,112)+plate(leather,56,8,16,112,2)+
+    p(amber,[[4,'M61 10L67 10 69 55 59 55Z'],[5,'M62 12H65L63 43Z']])+pin(64,103,1.12)
   const pipe=(m=steel)=>plate(m,0,0,128,128)+box(m,1,0,88,128,34)+box(m,5,0,17,128,12)+
     plate(brass,18,0,21,128,4)+plate(brass,99,0,22,128,4)
   const wires = times(4,i=>at(0,i*32,fit(0,0,128,32,pipe([leather,teal,amber,soot][i]))))
@@ -155,7 +157,8 @@ module.exports=create(require('./block-contracts.json'),require('./base.cjs'),ki
     const edge=plate(wood,0,8,8,112,1)+plate(wood,8,0,80,8,1)+plate(wood,8,120,80,8,1)
     const face=plate(wood,8,8,80,112,5)+plate(dye,15,14,66,99,3)
     const slip=bare?plate(linen,21,26,54,70,3)+times(6,i=>box(wood,1,27,32+i*10,40-i%3*5,2)):''
-    return edge+face+slip+plate(steel,32,8,32,15,3)+pin(48,13,.62)+plate(steel,96,0,32,8,2)
+    const back=box(wood,1,0,8,88,112)+box(wood,1,8,0,80,128)+box(steel,1,96,0,32,8)
+    return back+edge+face+slip+plate(steel,32,8,32,15,3)+pin(48,13,.62)+plate(steel,96,0,32,8,2)
   }
   const frame=(m,detail)=>surface(m)+detail
   const axle=m=>panel(m)+disc(soot,64,64,49)+disc(brass,64,64,38)+plate(soot,42,42,44,44)
@@ -279,7 +282,10 @@ module.exports=create(require('./block-contracts.json'),require('./base.cjs'),ki
       id==='aileron_bearing/body_alt'||id==='alternator/ion_engine_powered'){
       const draw=i=>hardware(id,i)
       if(name==='camera_on')return anim(12,draw,1)
-      if(name==='advanced_contraption_controller_base')return anim(3,draw,5,true)
+      // The bearing has 1/128-wide faces. Keep a complete texel on each even in the smaller export.
+      if(name==='vector_bearing')return fixed(fit(0,0,256,256,draw(0)),256,256)
+      if(name==='advanced_contraption_controller_base')return anim(3,draw,5,true,null,256)
+      if(id.startsWith('alternator/ion_engine'))return fixed(fit(0,0,256,256,draw(0)),256,256)
       if(name==='advanced_contraption_controller_details')return anim(4,draw,1)
       return fixed(draw(0))
     }
@@ -328,7 +334,8 @@ module.exports=create(require('./block-contracts.json'),require('./base.cjs'),ki
     if(name.includes('link_details')){
       const lamp=name.startsWith('gyro')?teal:violet
       return fixed(fit(0,0,50,56,pipe(copper))+fit(50,0,40,56,pipe(steel))+
-        fit(96,0,32,64,panel(lamp))+fit(0,64,64,64,controller(wood))+fit(64,64,48,64,panel(wood)))
+        fit(96,0,32,64,panel(lamp))+fit(0,64,64,64,controller(wood))+fit(64,64,48,64,panel(wood))+
+        (name.startsWith('gyro')?fit(104,68,20,56,hose(wood,false)):''))
     }
     if(name.endsWith('bearing_side'))return fixed(drum(name.includes('windmill')?wood:steel)+
       fit(0,45,128,38,pipe(name.includes('propeller')?copper:brass)))

@@ -196,14 +196,14 @@ function machines(kit){
   tile('gear_smithing_table_top',bevel(wood)+place(18,18,92,bevel(forge,true))+bolts+
     repeat(4,i=>pin(i%2?94:34,i>=2?94:34,1))+place(32,32,64,gear(steel)))
   tile('gear_smithing_table_bottom',strips(wood)+bolts)
-  const pane=(x,y,w,h,shine)=>{
+  const pane=(x,y,w,h,shine,rim=6)=>{
     const glass='132d3e 366174 588393 8eb5c2 c4e7ee f6ffff'.split(' ')
     const rib=(a,b,c,d)=>plate(glass,3,a,b,c,d)+plate(glass,4,a,b,c,1.5)
     const highlight=paint(glass,[[5,'M13 28L15 20 28 9 23 17Z M18 30L24 22 24 25Z']])
-    return shift(x,y,rib(0,0,w,6)+rib(0,h-6,w,6)+rib(0,6,6,h-12)+rib(w-6,6,6,h-12)+
+    return shift(x,y,rib(0,0,w,rim)+rib(0,h-rim,w,rim)+rib(0,rim,rim,h-2*rim)+rib(w-rim,rim,rim,h-2*rim)+
       (shine?highlight+group('translate('+w+' '+h+') rotate(180)',highlight):''))
   }
-  tile('glass_pieces',pane(48,0,80,80,true)+pane(0,24,48,56,false)+pane(32,80,96,48,false))
+  tile('glass_pieces',pane(48,0,80,80,true,8)+pane(0,24,48,56,false,8)+pane(32,80,96,48,false,8))
   tile('glass_small',pane(0,0,96,72,true)+alpha(.15,plate(teal,3,6,6,84,60)))
   const lens=p=>alpha(.84,plate(forge,1,0,0,48,48))+place(1,1,46,rim(steel)+jewel(p))
   tile('grader_lense',lens(steel))

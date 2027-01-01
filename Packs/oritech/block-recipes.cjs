@@ -194,7 +194,7 @@ module.exports=create(contracts,require('./base.cjs'),kit=>{
         return rot(wide?90:0,rail(sheathing)+box(line,2,39,0,50,128)+box(line,4,46,0,13,128))
       }
       if(name.endsWith('_tank_block')){
-        if(part==='content')return pane
+        if(part==='content')return top?cover(iron):pane
         const m=name.startsWith('creative')?grape:copper
         return housing(m,top?connector(iron,m):cover(m))
       }
@@ -237,7 +237,9 @@ module.exports=create(contracts,require('./base.cjs'),kit=>{
         return slender?wire(m):name.endsWith('motor')?tooth(m):name.endsWith('controller')?controller(m):emitter(m)
       }
       if(name.includes('addon')){
-        if(/glass|tank/.test(part))return pane
+        if(part.includes('glass'))return side==='down'?plate(iron):pane
+        if(part.startsWith('tank'))return top?connector(copper,signal):
+          rail(inactive?iron:azure,wide)+pane
         if(part.includes('energy'))return energyCell(signal)
         if(part.includes('chest'))return storage(copper)
         if(part.includes('barrel'))return wire(brassSkin)
@@ -249,7 +251,7 @@ module.exports=create(contracts,require('./base.cjs'),kit=>{
       }
       if(/(fertilizer|destroyer|placer)/.test(name)){
         const tint=name.includes('fertilizer')?leaf:name.includes('destroyer')?hot:aqua
-        if(part==='tank')return pane
+        if(part==='tank')return side==='down'?plate(iron):pane
         if(/laser|ender/.test(part))return wire(tint)
         if(slender)return wire(part==='frame_side'?steel:copper)
         if((main&&side==='north')||part==='core'||uv===leading)
@@ -259,8 +261,11 @@ module.exports=create(contracts,require('./base.cjs'),kit=>{
       }
       if(name.includes('storage'))return slender?wire(part==='cable'?aqua:iron):
         storage(name.startsWith('creative')?grape:copper)
-      if(name.includes('augment_station'))return /page/.test(part)?ceramic:part==='tank'?pane:
-        housing(copper,part==='table'?binder(leather):emitter(name.startsWith('arcane')?grape:aqua))
+      if(name.includes('augment_station')){
+        if(part==='tank')return top?connector(iron,aqua):rail(aqua,wide)+pane
+        if(/page/.test(part))return ceramic
+        return housing(copper,part==='table'?binder(leather):emitter(name.startsWith('arcane')?grape:aqua))
+      }
       if(name.startsWith('spawner_'))return housing(coal,part.includes('brain')?emitter(aqua):rack(copper,3))
       if(name.startsWith('tech_'))return housing(iron,connector(copper,name.endsWith('_on')?lime:hot))
       if(name==='particle_collector_block')return housing(brassSkin,emitter(amber))
