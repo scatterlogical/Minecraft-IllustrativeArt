@@ -1,12 +1,4 @@
 {
-  "block/accumulator/accumulator_old": {"kind":"alloy","grid":[64,64,1,1],"dye":"c32","poses":["0a5cebdffc3f05"]},
-  "block/alternator/alternator_old": {"kind":"alloy","grid":[32,32,1,1],"dye":"g3","poses":["d8e862f9b0fcdc"]},
-  "block/connector/bulb_old_lit": {"kind":"shine","grid":[16,16,1,1],"dye":"g7","poses":["16b3584a7cb96a"]},
-  "block/electric_motor/brass_electric_motor_old": {"kind":"alloy","grid":[32,32,1,1],"dye":"c52","poses":["c122856eb1c00f"]},
-  "block/modular_accumulator/block_connected_old": {"kind":"alloy","grid":[64,64,1,1],"dye":"c42","poses":["70fe404b0182e2"]},
-  "block/modular_accumulator/block_connected_old2": {"kind":"alloy","grid":[64,64,1,1],"dye":"c62","poses":["bf4a9597c5f033"]},
-  "block/modular_accumulator/block_top_connected_old": {"kind":"alloy","grid":[64,64,1,1],"dye":"c42","poses":["eeeeffdf0b2878"]},
-  "block/tesla_coil/tesla_coil_old": {"kind":"alloy","grid":[64,64,1,1],"dye":"c52","poses":["7c590715f11fb6"]},
   "entity/overcharged_hammer_old": {"kind":"shine","grid":[64,32,1,1],"dye":"o23","poses":["a6d4fe960c7b6e"]},
   "entity/soda_can_old": {"kind":"alloy","grid":[16,16,1,1],"dye":"r70","poses":["1d4b913ac45071"]},
   "item/connector_old": {"kind":"token","grid":[16,16,1,1],"dye":"b40","poses":["2db2f4ec74e989"]}

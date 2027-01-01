@@ -56,7 +56,7 @@
   "create_enchantment_industry": [34, "5aacb85129391469f0812fd6b46ff4272ffde114c94b4e2f5cf9636d66f465d8", true],
   "create_high_seas": [26, "8e3b6050b17fb69e6339dc296af52c2ccb5f9c0bc900ec1e7e00433513d24475", false],
   "create_submarine": [66, "ee6578e82d8b9f3e54316be83e6a678294fe8dd36f1d6f1c397f6bdc6f4811ac", false],
-  "createaddition": [75, "0e047a127a8e68a6914767796dc53d903dd5057421bb3297a8d34d6a44c5d717", false],
+  "createaddition": [75, "0e047a127a8e68a6914767796dc53d903dd5057421bb3297a8d34d6a44c5d717", true],
   "createdeliveryrequired": [23, "942c95035e97428f4233621b27aa726b1b262838ddb546c36f22a208c9188e13", false],
   "creategeoresonance": [17, "b9a50c3ef464ad21eb8677d67be65b7dbeee1eed566ac567f696f25498215a82", false],
   "createpropulsion": [61, "30b76e179b3040ed5a0f16ff89e02c766def551b8393cdfc8455535a9a6674cf", false],

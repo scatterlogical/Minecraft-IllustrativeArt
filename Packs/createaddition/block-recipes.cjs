@@ -1,3 +1,12 @@
 'use strict';
-module.exports=require('../../Workshop/blocks/production.cjs')(
-  __dirname,'wave2a','0e047a127a8e68a6',{group:'a',kind:'alloy',contrast:13});
+const entries=[];
+function add(name,draw,alpha='opaque',checks={}) {
+  entries.push({key:'block/'+name,draw,alpha,composition:true,...checks});
+}
+require('./accumulator.cjs')(add);
+require('./motors.cjs')(add);
+require('./terminals.cjs')(add);
+require('./lightning.cjs')(add);
+require('./provisions.cjs')(add);
+require('./older.cjs')(add);
+module.exports=entries;
