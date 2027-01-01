@@ -105,11 +105,17 @@ def check(namespace, jar, pack, scale, folder):
         stock, new = png(jar, member), png(pack, member)
         assert new.size == tuple(x * scale // 16 for x in stock.size), member
         assert stock.getchannel("A").getextrema() == new.getchannel("A").getextrema(), member
+        if member == prefix + "xynergy_core.png":
+            # The icosphere shader consumes the red channel as a scalar field.
+            control = stock.resize(new.size, Image.Resampling.NEAREST)
+            assert new.getchannel("R").tobytes() == control.getchannel("R").tobytes()
         if member + ".mcmeta" in expected:
+            coverage = new.crop((0, 0, new.width, new.width)).getchannel("A").tobytes()
             seen = set()
             for top in range(0, new.height, new.width):
                 frame = new.crop((0, top, new.width, top + new.width))
                 assert frame.getbbox(), member
+                assert frame.getchannel("A").tobytes() == coverage, (member, top)
                 seen.add(sha256(frame.tobytes()).digest())
                 frames += 1
             assert len(seen) == new.height // new.width, (member, len(seen))

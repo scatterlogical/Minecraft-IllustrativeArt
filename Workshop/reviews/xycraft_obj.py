@@ -122,6 +122,31 @@ def draw(polygons, sprites, width, angle):
     return Image.fromarray(pixels)
 
 
+def pipe_proofs(geometry, sprites, size, target):
+    # The mounted parts point down in pipe.obj. Turn each about the centre of the cube.
+    east = np.array([[0, -1, 0], [1, 0, 0], [0, 0, 1]])
+    south = np.array([[1, 0, 0], [0, 0, 1], [0, -1, 0]])
+    rotations = (np.eye(3), east, south, east @ east, east.T, south.T)
+
+    def part(name, orientation=0):
+        return [(obj, key, (xyz - 0.5) @ rotations[orientation].T + 0.5, uv)
+                for obj, key, xyz, uv in geometry if obj == name and key in sprites]
+
+    board = Image.new("RGB", (6 * size, size), "#466595")
+    assemblies = [part("Straight", 1)]
+    for ports in (["Short", "Short"], ["Insert", "Extract", "Short"]):
+        pieces = part("Core")
+        for index in range(6):
+            pieces += part(ports[index] if index < len(ports) else "CoreGlass", index)
+        assemblies.append(pieces)
+    for i, assembly in enumerate(assemblies):
+        for source in (0, 1):
+            atlas = {k: np.asarray(v[source]) for k, v in sprites.items()}
+            view = draw(assembly, atlas, size, 1)
+            board.paste(view, ((2 * i + source) * size, 0), view)
+    board.save(target)
+
+
 def project(jar, pack, ns, folder, scale):
     folder.mkdir(parents=True, exist_ok=True)
     sprites = {}
@@ -142,6 +167,8 @@ def project(jar, pack, ns, folder, scale):
             if crops[0].getbbox():
                 probes[key].add(tuple(bounds.flatten()))
                 assert crops[1].getbbox(), (key, obj, bounds)
+                if crops[0].getchannel("A").getextrema()[0] >= 128:
+                    assert crops[1].getchannel("A").getextrema()[0] >= 128, (key, obj, bounds)
         size = scale * 2
         board = Image.new("RGB", (4 * size, size), "#466595")
         for j, angle in enumerate((1, -1)):
@@ -150,6 +177,8 @@ def project(jar, pack, ns, folder, scale):
                 view = draw(geometry, atlas, size, angle)
                 board.paste(view, ((j * 2 + source) * size, 0), view)
         board.save(folder / (name.replace("/", "-") + ".png"))
+        if spec[0].endswith("/pipe/pipe.obj"):
+            pipe_proofs(geometry, sprites, size, folder / ("choices-" + name.replace("/", "-") + ".png"))
         views += 1
     print(scale, views, "assemblies", len(sprites), "textures", sum(map(len, probes.values())), "populated UV boxes")
 

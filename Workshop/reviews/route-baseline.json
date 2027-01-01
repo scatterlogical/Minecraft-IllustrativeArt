@@ -220,7 +220,7 @@
   "waystones": [22, "39bd5cda9e5e7eddbbe5ba31e97d52feb2d666adfd26deb6ef543d4becc5b5ea", false],
   "xnet": [57, "0837a1e89de3c4ded53b0d548f953bb87098d0320a3f68b41ad5749ed9b799e4", true],
   "xtonesreworked": [549, "3ba45e6aa98fb2f6285fa8f3f8de3741503de2bf40c2dcfefc353624df24bca3", true],
-  "xycraft_machines": [202, "2f3b4348ded35db8c68d2741d3ca236e91691c6d5805b7c9f912188157f9389a", false],
+  "xycraft_machines": [202, "2f3b4348ded35db8c68d2741d3ca236e91691c6d5805b7c9f912188157f9389a", true],
   "xycraft_override": [82, "3c0f5d5434e268e584f6b95bcbed31593da2f0960e2f97859f7a2e48b46a34b6", true],
   "xycraft_world": [104, "4b91a646065037be5e245d83f9829011afbbc64d1b6d4bb0515c75fbb242d92e", true]
 }
