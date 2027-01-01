@@ -93,15 +93,38 @@ def original_index(mods):
     return index
 
 
+def atm_scope(root):
+    """Return only complete profiles whose source lock, pack version and full texture list still match."""
+    manifest = root / 'Workshop/qa/atm-complete.json'
+    sources = root / 'Workshop/setup/sources.json'
+    if not manifest.exists() or not sources.exists():
+        return {}
+    audit = json.loads(manifest.read_text())
+    if hashlib.sha256(sources.read_bytes().replace(b'\r\n', b'\n')).hexdigest() != audit['sources']:
+        return {}
+    waves = assignments()
+    result = {}
+    for ns, entry in audit['complete'].items():
+        spec = root / 'Packs' / ns / 'pack.json'
+        if ns not in waves or not spec.exists() or json.loads(spec.read_text()).get('version') != entry['version']:
+            continue
+        keys = waves[ns][1]
+        digest = hashlib.sha256('\n'.join(sorted(keys)).encode()).hexdigest()
+        if digest == entry['paths']:
+            result[ns] = (set(entry['sizes']), {key for key in keys if is_block(key)})
+    return result
+
+
 def register(output, plan, release=None, namespaces=None, mods=None):
     versions = {ns: json.loads((ROOT / 'Packs' / ns / 'pack.json').read_text()).get('version', '')
                 for ns in plan}
     jobs = sorted(namespaces) if release else sorted(source_inventory())
     originals = original_index(mods)
+    retained = atm_scope(ROOT)
     counts = Counter()
     seen = set()
     rows = [['namespace', 'path', 'original', 'original_jars', 'recipe', 'materials', 'dependencies',
-             'checks', 'status', 'evidence_id', 'visual_review', 'playtest', 'outstanding']]
+             'checks', 'status', 'evidence_id', 'visual_review', 'playtest', 'outstanding', 'atm_sizes']]
     for job in jobs:
         if release:
             ns = job
@@ -112,6 +135,9 @@ def register(output, plan, release=None, namespaces=None, mods=None):
         if ns in seen:
             raise ValueError('Duplicate register namespace ' + ns)
         seen.add(ns)
+        sizes, audited_keys = retained.get(ns, (set(), set()))
+        if keys != audited_keys:
+            sizes = set()
         recipes = plan.get(ns, {})
         if recipes.keys() - keys:
             raise ValueError('Unbuilt recipe in ' + ns)
@@ -126,6 +152,10 @@ def register(output, plan, release=None, namespaces=None, mods=None):
             evidence = ''
             review = reviews.get(key, {})
             status, todo = 'pending', 'replace legacy artwork'
+            if sizes == {128, 64}:
+                status, todo = 'atm', ''
+            elif sizes == {128}:
+                todo = 'replace legacy artwork for 64x'
             if trace:
                 status, todo = 'planned', 'build and check both sizes'
                 if release:
@@ -143,7 +173,8 @@ def register(output, plan, release=None, namespaces=None, mods=None):
             rows.append([ns, key, original, jars or 'unmatched', f'Packs/{ns}/block-recipes.cjs' if trace else '',
                          ';'.join(trace.get('materials', [])), ';'.join(trace.get('sources', [])),
                          json.dumps(checks, sort_keys=True) if checks else '', status, evidence,
-                         current.get('visual_review', ''), current.get('playtest', ''), todo])
+                         current.get('visual_review', ''), current.get('playtest', ''), todo,
+                         ';'.join(map(str, sorted(sizes, reverse=True)))])
     if plan.keys() - seen:
         raise ValueError('Recipes outside built namespaces')
     output.parent.mkdir(parents=True, exist_ok=True)

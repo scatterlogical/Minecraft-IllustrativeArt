@@ -1,5 +1,6 @@
 """Exercise real production paths with disposable recipes. No game assets required."""
 import csv
+import hashlib
 import json
 from pathlib import Path
 import shutil
@@ -10,7 +11,7 @@ import unittest
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from block_register import recipe_plan, register, stage_blocks
+from block_register import atm_scope, recipe_plan, register, stage_blocks
 from checkpoints import Checkpoints
 from inventory import ROOT
 
@@ -141,6 +142,26 @@ module.exports=[{key:'%s',alpha:'opaque',animation:{frametime:2},frameCount:139,
             stream.write('\n// changed dependency\n')
         attempt()
         self.assertEqual(generated, ['example', 'unrelated', 'example'])
+
+    def test_atm_scope_requires_current_full_inventory(self):
+        lock = self.root / 'Workshop/setup/sources.json'
+        lock.parent.mkdir(exist_ok=True)
+        lock.write_bytes(b'{}')
+        keys = ['block/test', 'item/test']
+        entry = {'version': '1', 'sizes': [128, 64],
+                 'paths': hashlib.sha256('\n'.join(keys).encode()).hexdigest()}
+        manifest = {'sources': hashlib.sha256(b'{}').hexdigest(), 'complete': {'example': entry}}
+        (self.root / 'Workshop/qa/atm-complete.json').write_text(json.dumps(manifest))
+        with patch('block_register.assignments', return_value={'example': ('wave0', keys)}):
+            self.assertEqual(atm_scope(self.root), {'example': ({128, 64}, {'block/test'})})
+            keys.append('item/missing')
+            self.assertEqual(atm_scope(self.root), {})
+            keys.pop()
+            lock.write_bytes(b'{"updated":true}')
+            self.assertEqual(atm_scope(self.root), {})
+            lock.write_bytes(b'{}')
+            (self.folder / 'pack.json').write_text('{"version":"2"}')
+            self.assertEqual(atm_scope(self.root), {})
 
     def test_contracts(self):
         subprocess.run(['node', 'Workshop/blocks/test.cjs'], cwd=self.root, check=True)

@@ -1,0 +1,214 @@
+size,namespace,decision,status,matched,required,missing,stock,missing_metadata,extra,blocks_matched,blocks_required,blocks_stock,models,blockstates,missing_native,source_jars
+128,actuallyadditions,redo,partial,347,386,39,0,4,0,169,179,0,0,0,21,actuallyadditions-1.3.26+mc1.21.1.jar
+128,ae2,redo,partial,553,667,114,2,10,142,157,207,0,1,0,0,AE2NetworkAnalyzer-1.21-2.1.5-neoforge.jar;AdvancedAE-1.6.12-1.21.1.jar;ExtendedAE-1.21-2.2.35-neoforge.jar;META-INF/jarjar/ae2addonlib-1.0.3-1.21.1.jar;META-INF/jarjar/ae2wtlib_api-19.2.0.jar;META-INF/jarjar/ae2wtlib_api-19.2.3.jar;META-INF/jarjar/ae2wtlib_api-19.2.5.jar;META-INF/jarjar/de.mari_023.ae2wtlib_api-19.5.1.jar;ae2wtlib-19.5.1.jar;appliedenergistics2-19.2.17.jar;createstockbridge-1.21.1-0.2.0.jar;expandedae-2.1.1.jar;megacells-4.11.0.jar
+128,ae2additions,outside,outside,0,0,0,0,0,95,0,0,0,0,0,0,
+128,ae2things,outside,outside,0,0,0,0,0,11,0,0,0,0,0,0,
+128,ae2wtlib,retain ATM,complete,5,5,0,0,0,0,0,0,0,0,0,0,ae2wtlib-19.5.1.jar
+128,aeinfinitybooster,retain ATM,complete,2,2,0,0,0,0,0,0,0,0,0,0,aeinfinitybooster-neoforge-1.21.1-1.0.0.58.jar
+128,akashictome,retain ATM,complete,2,2,0,0,0,0,0,0,0,0,0,0,AkashicTome-1.8-30.jar
+128,allthecompressed,redo,partial,10,14,4,0,0,0,10,14,0,0,0,0,allthecompressed-1.21.1-4.4.0.jar
+128,allthemodium,redo,partial,236,269,33,0,0,1,115,124,0,9,0,4,allthemodium-3.2.1_mc_1.21.1.jar;atmcompat-1.21.1-1.0.0.jar
+128,alltheores,redo,partial,306,341,35,0,0,19,100,124,0,0,0,0,alltheores-3.2.0_neoforge_1.21.1.jar
+128,allthetweaks,redo,partial,18,48,30,0,1,0,4,5,0,0,0,19,allthetweaks-1.21.1-2.12.1.jar
+128,apothic_attributes,retain ATM,complete,12,12,0,0,0,0,0,0,0,0,0,0,ApothicAttributes-1.21.1-2.11.0.jar
+128,apothic_spawners,redo,partial,1,2,1,0,0,0,0,0,0,0,0,0,ApothicSpawners-1.21.1-1.4.0.jar
+128,appflux,outside,outside,0,0,0,0,0,36,0,0,0,0,0,0,
+128,appleskin,retain ATM,complete,2,2,0,0,0,0,0,0,0,0,0,0,appleskin-neoforge-mc1.21-3.0.9.jar
+128,aquaculture,redo,partial,118,195,77,3,0,1,5,6,0,7,6,0,Aquaculture-1.21.1-2.7.22.jar
+128,ars_nouveau,redo,partial,171,1022,851,0,0,0,118,224,0,17,0,3,META-INF/jarjar/sauce-1.21.1-0.0.16.46.jar;META-INF/jarjar/sauce-1.21.1-0.0.29.73.jar;META-INF/jarjar/sauce-1.21.1-0.0.40.82.jar;META-INF/jarjar/sauce-1.21.1-0.0.50.97.jar;META-INF/jarjar/sauce-1.21.1-0.0.61.100.jar;ars_elemental-1.21.1-0.7.10.4.jar;ars_nouveau-1.21.1-5.13.3.jar;ars_technica-1.21.1-2.7.6.jar;not_enough_glyphs-1.21.1-4.6.2.jar;starbunclemania-1.21.1-1.5.9.jar
+128,bhc,redo,partial,31,40,9,0,0,0,0,0,0,0,0,0,baubley-heart-canisters-1.21.1-1.5.0.jar
+128,bigreactors,redo,partial,311,317,6,3,3,11,283,288,0,0,0,0,ExtremeReactors2-1.21.1-2.4.28.jar
+128,biomeswevegone,outside,outside,0,0,0,0,0,936,0,0,0,0,0,0,
+128,buildinggadgets2,redo,partial,87,142,55,0,0,0,9,9,0,0,0,49,buildinggadgets2-1.3.9.jar
+128,cabletiers,redo,partial,71,90,19,45,0,0,64,72,45,0,0,0,cabletiers-neoforge-1.21.1-0.6.15.jar
+128,chisel,redo,partial,1419,5054,3635,1,1,3,1415,5050,0,2655,1293,0,chisel-neoforge-2.0.1+mc1.21.1.jar
+128,colorfulhearts,redo,stock,110,110,0,68,0,2,0,0,0,0,0,0,colorfulhearts-neoforge-1.21.1-10.5.9.jar
+128,comforts,retain ATM,complete,67,67,0,0,0,0,2,2,0,0,0,0,comforts-neoforge-9.0.5+1.21.1.jar
+128,compactmachines,redo,partial,40,42,2,0,1,18,19,21,0,0,0,0,compactmachines-neoforge-7.0.81.jar
+128,computercraft,outside,outside,0,0,0,0,0,149,0,0,0,120,14,0,
+128,cookingforblockheads,redo,partial,201,202,1,0,0,0,182,183,0,0,0,0,cookingforblockheads-neoforge-1.21.1-21.1.24.jar
+128,cosmeticarmorreworked,retain ATM,complete,1,1,0,0,0,0,0,0,0,0,0,0,cosmeticarmorreworked-1.21.1-v1-neoforge.jar
+128,crafting_on_a_stick,redo,partial,9,10,1,0,0,0,0,0,0,0,0,0,crafting_on_a_stick-1.21.0.6.jar
+128,create,redo,partial,1025,1309,284,0,0,19,798,977,0,28,0,8,Design-n-Decor-1.21.1-2.2b.jar;create-1.21.1-6.0.10.jar
+128,croptopia,outside,outside,0,0,0,0,0,725,0,0,0,0,0,0,
+128,curios,redo,partial,23,26,3,0,0,0,0,0,0,0,0,0,ars_elemental-1.21.1-0.7.10.4.jar;curios-neoforge-9.5.1+1.21.1.jar;extended-industrialization-1.16.4-1.21.1.jar
+128,cyclopscore,redo,partial,3,5,2,0,0,0,0,1,0,0,0,2,cyclopscore-1.21.1-neoforge-1.30.0.jar
+128,domum_ornamentum,redo,partial,19,57,38,0,0,0,17,53,0,0,0,0,domum-ornamentum-1.0.236-snapshot-main.jar
+128,dyenamics,redo,partial,252,270,18,0,0,0,180,180,0,198,0,0,dyenamics-1.21.1-3.5.0.jar
+128,dyenamicsandfriends,redo,partial,234,1539,1305,0,0,90,108,1224,0,18,0,0,dyenamicsandfriends-1.21.1-2.2.2.jar
+128,elevatorid,retain ATM,complete,18,18,0,0,0,0,17,17,0,0,0,0,elevatorid-neoforge-1.21.1-1.11.4.jar
+128,emi,redo,partial,7,8,1,0,0,0,0,0,0,0,0,1,emi-1.1.24+1.21.1+neoforge.jar
+128,endercore,redo,partial,0,1,1,0,0,2,0,0,0,0,0,0,META-INF/jarjar/com.enderio.endercore-8.2.12-beta.jar
+128,enderio,redo,partial,41,630,589,0,0,620,0,192,0,14,4,3,META-INF/jarjar/com.enderio.enderio-modded-conduits-8.2.12-beta.jar;enderio-8.2.12-beta.jar
+128,enderiointegrationforestry,outside,outside,0,0,0,0,0,5,0,0,0,0,0,0,
+128,enderiomachines,outside,outside,0,0,0,0,0,4,0,0,0,0,0,0,
+128,enderstorage,retain ATM,complete,57,57,0,0,0,0,0,0,0,0,0,0,EnderStorage-1.21.1-2.13.0.191.jar
+128,everythingcopper,redo,partial,162,182,20,0,0,7,93,97,0,172,8,0,everythingcopper-1.21.1-2.4.5.jar
+128,evilcraft,redo,partial,187,225,38,1,5,0,61,81,0,0,0,9,evilcraft-1.21.1-neoforge-1.2.99.jar
+128,extendedae,redo,partial,31,166,135,0,0,35,9,113,0,0,0,0,ExtendedAE-1.21-2.2.35-neoforge.jar
+128,extradisks,redo,partial,7,62,55,0,0,37,2,22,0,0,0,0,ExtraDisks-1.21.1-4.0.15.jar
+128,extrastorage,redo,partial,33,45,12,0,0,12,18,22,0,0,0,0,ExtraStorage-1.21.1-5.1.0.jar
+128,farmersdelight,redo,partial,371,428,57,0,0,23,162,205,0,17,0,0,FarmersDelight-1.21.1-1.3.4.jar
+128,fluxnetworks,retain ATM,complete,41,41,0,0,0,0,30,30,0,0,0,0,FluxNetworks-1.21.1-8.0.0.jar
+128,framedblocks,redo,partial,48,64,16,0,0,4,19,24,0,2,0,1,FramedBlocks-10.6.3.jar
+128,ftbquests,redo,partial,50,86,36,0,0,0,11,12,0,0,0,4,ftb-quests-neoforge-2101.1.30.jar
+128,ftbultimine,outside,outside,0,0,0,0,0,1,0,0,0,0,0,0,
+128,functionalstorage,redo,partial,79,89,10,0,0,4,62,68,0,0,0,1,functionalstorage-1.21.1-1.5.8.jar
+128,hostilenetworks,redo,partial,23,39,16,0,0,0,6,11,0,0,0,0,HostileNeuralNetworks-1.21.1-6.5.1.jar
+128,immersiveengineering,redo,partial,608,1159,551,23,0,16,353,538,0,0,0,3,ImmersiveEngineering-1.21.1-12.4.2-194.jar
+128,industrialforegoing,redo,partial,356,365,9,0,3,10,218,222,0,0,0,1,industrialforegoing-1.21-3.6.39.jar
+128,industrialforegoingsouls,outside,outside,0,0,0,0,0,19,0,0,0,0,0,0,
+128,integrateddynamics,redo,partial,15,369,354,2,0,0,13,49,2,0,0,3,integrateddynamics-1.21.1-neoforge-1.38.1.jar
+128,invtweaks,retain ATM,complete,1,1,0,0,0,0,0,0,0,0,0,0,invtweaks-1.21.1-1.3.2.jar
+128,ironfurnaces,retain ATM,complete,168,168,0,0,0,10,126,126,0,45,0,0,ironfurnaces-neoforge-1.21.1-4.3.2.jar
+128,ironjetpacks,retain ATM,complete,13,13,0,0,0,2,0,0,0,0,0,0,IronJetpacks-1.21.1-8.0.11.jar
+128,lollipop,redo,partial,1,25,24,0,0,0,0,0,0,0,0,3,Powah-6.2.10.jar
+128,lootr,redo,partial,13,39,26,0,0,4,8,20,0,0,0,0,lootr-neoforge-1.21.1-1.11.38.127.jar
+128,mcwbridges,redo,partial,7,10,3,0,0,1,6,7,0,0,0,0,mcw-bridges-3.1.2-mc1.21.1neoforge.jar
+128,mcwdoors,redo,partial,448,702,254,0,0,0,426,450,0,1198,235,0,mcw-doors-1.1.5-mc1.21.1neoforge.jar
+128,mcwfences,redo,partial,3,59,56,0,0,7,3,59,0,0,0,0,mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar
+128,mcwroofs,redo,partial,9,32,23,0,0,0,7,30,0,0,0,1,mcw-roofs-2.3.2-mc1.21.1neoforge.jar
+128,mcwtrpdoors,redo,partial,108,169,61,0,0,47,99,157,0,382,0,0,mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar
+128,mcwwindows,redo,partial,69,164,95,0,0,0,64,159,0,0,0,0,mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar
+128,megacells,redo,partial,57,90,33,0,0,47,31,37,0,0,0,0,megacells-4.11.0.jar
+128,mekanism,redo,stock,840,840,0,145,0,375,496,496,110,86,0,0,Mekanism-1.21.1-10.7.19.85.jar
+128,mekanismadditions,outside,outside,0,0,0,0,0,19,0,0,0,0,0,0,
+128,mekanismcovers,redo,stock,2,2,0,2,0,0,2,2,2,0,0,0,mekanismcovers-1.3-BETA+1.21.jar
+128,mekanismgenerators,redo,stock,59,59,0,3,0,0,34,34,0,0,29,0,MekanismGenerators-1.21.1-10.7.19.85.jar
+128,mekanismtools,redo,stock,85,85,0,1,0,0,0,0,0,0,0,0,MekanismTools-1.21.1-10.7.19.85.jar
+128,mekaweapons,outside,outside,0,0,0,0,0,20,0,0,0,0,0,0,
+128,minecraft,outside,outside,0,0,0,0,0,11,0,0,0,0,31,0,
+128,mysticalagradditions,retain ATM,complete,62,62,0,0,0,0,23,23,0,0,0,0,MysticalAgradditions-1.21.1-8.0.15.jar
+128,mysticalagriculture,redo,partial,757,780,23,0,1,29,221,230,0,0,0,0,MysticalAgriculture-1.21.1-8.0.29.jar
+128,naturescompass,retain ATM,complete,32,32,0,0,0,0,0,0,0,0,0,0,NaturesCompass-1.21.1-3.4.0-neoforge.jar
+128,pamhc2crops,outside,outside,0,0,0,0,0,514,0,0,0,0,0,0,
+128,pamhc2foodcore,outside,outside,0,0,0,0,0,152,0,0,0,0,0,0,
+128,pamhc2foodextended,outside,outside,0,0,0,0,0,898,0,0,0,0,0,0,
+128,pamhc2trees,outside,outside,0,0,0,0,0,256,0,0,0,0,0,0,
+128,patchouli,redo,partial,10,17,7,0,0,7,0,0,0,0,0,0,Patchouli-1.21.1-93-NEOFORGE.jar
+128,pipez,outside,outside,0,0,0,0,0,15,0,0,0,0,0,0,
+128,pneumaticcraft,redo,partial,117,531,414,0,0,4,13,72,0,0,0,29,pneumaticcraft-repressurized-8.2.23+mc1.21.1.jar
+128,powah,redo,partial,158,223,65,0,11,6,94,107,0,10,0,15,Powah-6.2.10.jar
+128,productivebees,redo,partial,401,1854,1453,0,2,16,80,680,0,1,0,1,productivebees-1.21.1-13.14.0.jar;sgearmetalworks-1.21.1-1.5.0.jar
+128,productivemetalworks,redo,partial,90,112,22,3,0,2,73,94,2,0,0,0,productivemetalworks-1.21.1-1.15.1.jar
+128,quarryplus,outside,outside,0,0,0,0,0,53,0,0,0,0,0,0,
+128,railcraft,redo,partial,640,1087,447,13,0,15,389,714,0,108,0,0,railcraft-reborn-1.21.1-1.2.16.jar
+128,refurbished_furniture,redo,partial,3,548,545,0,0,8,0,472,0,0,0,12,refurbished_furniture-neoforge-1.21.1-1.0.22.jar
+128,regions_unexplored,outside,outside,0,0,0,0,0,150,0,0,0,0,0,0,
+128,reliquary,redo,partial,157,163,6,0,0,3,12,14,0,0,0,1,reliquary-1.21.1-2.0.81.1579.jar
+128,rftoolsbase,redo,partial,28,29,1,0,0,0,11,11,0,0,0,1,rftoolsbase-1.21-6.0.11.jar
+128,rftoolsbuilder,redo,partial,44,62,18,0,0,0,24,38,0,0,0,0,rftoolsbuilder-1.21-7.0.8.jar
+128,rftoolspower,redo,partial,74,75,1,0,0,0,62,62,0,0,0,1,rftoolspower-1.21-7.0.6.jar
+128,rftoolsutility,redo,partial,135,139,4,0,0,0,55,59,0,0,0,0,rftoolsutility-1.21-7.0.12.jar
+128,shrink,redo,partial,2,3,1,0,0,1,0,0,0,0,0,0,shrink-2.0.1.47-neoforge.jar
+128,silentgems,outside,outside,0,0,0,0,0,203,0,0,0,0,0,0,
+128,sodium,redo,partial,0,4,4,0,0,1,0,0,0,0,0,0,META-INF/jarjar/net.caffeinemc.sodium-neoforge-0.8.13+mc1.21.1-mod.jar
+128,sophisticatedbackpacks,redo,partial,70,93,23,0,0,0,11,12,0,0,0,0,sophisticatedbackpacks-1.21.1-3.26.17.2232.jar
+128,sophisticatedcore,redo,partial,15,18,3,0,0,0,2,2,0,0,0,0,sophisticatedcore-1.21.1-1.5.19.2434.jar
+128,sophisticatedstorage,redo,partial,275,343,68,0,0,0,136,177,0,0,0,0,sophisticatedstorage-1.21.1-1.6.10.2206.jar
+128,stevescarts,redo,partial,385,420,35,0,0,3,82,82,0,0,0,13,stevescarts-1.21-1.2.18-neoforge.jar
+128,tiab,retain ATM,complete,1,1,0,0,0,0,0,0,0,0,0,0,tiab-neoforge-6.5.4.jar
+128,toolbelt,redo,partial,9,10,1,0,0,0,0,0,0,0,0,0,ToolBelt-1.21.1-2.2.10.jar
+128,trashslot,retain ATM,complete,2,2,0,0,0,0,0,0,0,0,0,0,trashslot-neoforge-1.21.1-21.1.11.jar
+128,twilightforest,redo,partial,135,1240,1105,0,0,155,130,543,0,0,0,12,railways-0.2.1+neoforge-mc1.21.1.jar;twilightforest-1.21.1-4.8.3345-universal.jar
+128,universalgrid,redo,partial,2,5,3,0,0,3,0,0,0,0,0,0,universalgrid-neoforge-1.21.1-0.3.2.jar
+128,utilitarian,redo,partial,10,28,18,0,0,1,8,19,0,3,0,0,utilitarian-1.21.1-0.19.2.jar
+128,waystones,redo,partial,13,88,75,0,0,5,7,22,0,0,0,0,waystones-neoforge-1.21.1-21.1.46.jar;waystonessable-1.0.7.jar
+128,wirelesschargers,retain ATM,complete,9,9,0,0,0,0,6,6,0,0,0,0,wirelesschargers-1.0.9a-neoforge-mc1.21.jar
+128,wstweaks,redo,partial,1,2,1,0,0,2,0,0,0,0,0,0,WitherSkeletonTweaks-1.21.1-10.1.1.jar
+128,xnet,retain ATM,complete,62,62,0,0,0,0,57,57,0,0,0,0,xnet-1.21-7.0.7.jar
+128,zerocore,redo,partial,2,3,1,0,0,0,0,0,0,0,0,1,ZeroCore2-1.21.1-2.4.21.jar
+64,ae2additions,outside,outside,0,0,0,0,0,95,0,0,0,0,0,0,
+64,ae2things,outside,outside,0,0,0,0,0,11,0,0,0,0,0,0,
+64,aeinfinitybooster,retain ATM,complete,2,2,0,0,0,0,0,0,0,0,0,0,aeinfinitybooster-neoforge-1.21.1-1.0.0.58.jar
+64,allthecompressed,redo,partial,10,14,4,0,0,0,10,14,0,0,0,0,allthecompressed-1.21.1-4.4.0.jar
+64,allthemodium,redo,partial,236,269,33,0,0,1,115,124,0,9,0,4,allthemodium-3.2.1_mc_1.21.1.jar;atmcompat-1.21.1-1.0.0.jar
+64,alltheores,redo,partial,306,341,35,0,0,19,100,124,0,0,0,0,alltheores-3.2.0_neoforge_1.21.1.jar
+64,allthetweaks,redo,partial,18,48,30,0,1,0,4,5,0,0,0,19,allthetweaks-1.21.1-2.12.1.jar
+64,apothic_attributes,retain ATM,complete,12,12,0,0,0,0,0,0,0,0,0,0,ApothicAttributes-1.21.1-2.11.0.jar
+64,apothic_spawners,redo,partial,1,2,1,0,0,0,0,0,0,0,0,0,ApothicSpawners-1.21.1-1.4.0.jar
+64,appleskin,retain ATM,complete,2,2,0,0,0,0,0,0,0,0,0,0,appleskin-neoforge-mc1.21-3.0.9.jar
+64,aquaculture,redo,partial,118,195,77,3,0,1,5,6,0,7,6,0,Aquaculture-1.21.1-2.7.22.jar
+64,ars_nouveau,redo,partial,171,1022,851,0,0,0,118,224,0,17,0,3,META-INF/jarjar/sauce-1.21.1-0.0.16.46.jar;META-INF/jarjar/sauce-1.21.1-0.0.29.73.jar;META-INF/jarjar/sauce-1.21.1-0.0.40.82.jar;META-INF/jarjar/sauce-1.21.1-0.0.50.97.jar;META-INF/jarjar/sauce-1.21.1-0.0.61.100.jar;ars_elemental-1.21.1-0.7.10.4.jar;ars_nouveau-1.21.1-5.13.3.jar;ars_technica-1.21.1-2.7.6.jar;not_enough_glyphs-1.21.1-4.6.2.jar;starbunclemania-1.21.1-1.5.9.jar
+64,bhc,redo,partial,31,40,9,0,0,0,0,0,0,0,0,0,baubley-heart-canisters-1.21.1-1.5.0.jar
+64,bigreactors,redo,partial,311,317,6,3,3,11,283,288,0,0,0,0,ExtremeReactors2-1.21.1-2.4.28.jar
+64,buildinggadgets2,redo,partial,87,142,55,0,0,0,9,9,0,0,0,49,buildinggadgets2-1.3.9.jar
+64,chisel,redo,partial,1419,5054,3635,1,1,3,1415,5050,0,2655,1293,0,chisel-neoforge-2.0.1+mc1.21.1.jar
+64,colorfulhearts,redo,stock,110,110,0,68,0,2,0,0,0,0,0,0,colorfulhearts-neoforge-1.21.1-10.5.9.jar
+64,comforts,retain ATM,complete,67,67,0,0,0,0,2,2,0,0,0,0,comforts-neoforge-9.0.5+1.21.1.jar
+64,computercraft,outside,outside,0,0,0,0,0,149,0,0,0,120,14,0,
+64,cookingforblockheads,redo,partial,201,202,1,0,0,0,182,183,0,0,0,0,cookingforblockheads-neoforge-1.21.1-21.1.24.jar
+64,cosmeticarmorreworked,retain ATM,complete,1,1,0,0,0,0,0,0,0,0,0,0,cosmeticarmorreworked-1.21.1-v1-neoforge.jar
+64,crafting_on_a_stick,redo,partial,9,10,1,0,0,0,0,0,0,0,0,0,crafting_on_a_stick-1.21.0.6.jar
+64,create,redo,partial,1025,1309,284,0,0,19,798,977,0,28,0,8,Design-n-Decor-1.21.1-2.2b.jar;create-1.21.1-6.0.10.jar
+64,croptopia,outside,outside,0,0,0,0,0,725,0,0,0,0,0,0,
+64,curios,redo,partial,23,26,3,0,0,0,0,0,0,0,0,0,ars_elemental-1.21.1-0.7.10.4.jar;curios-neoforge-9.5.1+1.21.1.jar;extended-industrialization-1.16.4-1.21.1.jar
+64,cyclopscore,redo,partial,3,5,2,0,0,0,0,1,0,0,0,2,cyclopscore-1.21.1-neoforge-1.30.0.jar
+64,domum_ornamentum,redo,partial,19,57,38,0,0,0,17,53,0,0,0,0,domum-ornamentum-1.0.236-snapshot-main.jar
+64,dyenamics,redo,partial,252,270,18,0,0,0,180,180,0,198,0,0,dyenamics-1.21.1-3.5.0.jar
+64,elevatorid,retain ATM,complete,18,18,0,0,0,0,17,17,0,0,0,0,elevatorid-neoforge-1.21.1-1.11.4.jar
+64,emi,redo,partial,7,8,1,0,0,0,0,0,0,0,0,1,emi-1.1.24+1.21.1+neoforge.jar
+64,endercore,redo,partial,0,1,1,0,0,2,0,0,0,0,0,0,META-INF/jarjar/com.enderio.endercore-8.2.12-beta.jar
+64,enderio,redo,partial,41,630,589,0,0,620,0,192,0,14,4,3,META-INF/jarjar/com.enderio.enderio-modded-conduits-8.2.12-beta.jar;enderio-8.2.12-beta.jar
+64,enderiointegrationforestry,outside,outside,0,0,0,0,0,5,0,0,0,0,0,0,
+64,enderiomachines,outside,outside,0,0,0,0,0,4,0,0,0,0,0,0,
+64,enderstorage,retain ATM,complete,57,57,0,0,0,0,0,0,0,0,0,0,EnderStorage-1.21.1-2.13.0.191.jar
+64,everythingcopper,redo,partial,162,182,20,0,0,7,93,97,0,172,8,0,everythingcopper-1.21.1-2.4.5.jar
+64,evilcraft,redo,partial,187,225,38,1,5,0,61,81,0,0,0,9,evilcraft-1.21.1-neoforge-1.2.99.jar
+64,extendedae,redo,partial,31,166,135,0,0,35,9,113,0,0,0,0,ExtendedAE-1.21-2.2.35-neoforge.jar
+64,farmersdelight,redo,partial,371,428,57,0,0,23,162,205,0,17,0,0,FarmersDelight-1.21.1-1.3.4.jar
+64,fluxnetworks,retain ATM,complete,41,41,0,0,0,0,30,30,0,0,0,0,FluxNetworks-1.21.1-8.0.0.jar
+64,framedblocks,redo,partial,48,64,16,0,0,4,19,24,0,2,0,1,FramedBlocks-10.6.3.jar
+64,ftbquests,redo,partial,50,86,36,0,0,0,11,12,0,0,0,4,ftb-quests-neoforge-2101.1.30.jar
+64,ftbultimine,outside,outside,0,0,0,0,0,1,0,0,0,0,0,0,
+64,functionalstorage,redo,partial,79,89,10,0,0,4,62,68,0,0,0,1,functionalstorage-1.21.1-1.5.8.jar
+64,hostilenetworks,redo,partial,23,39,16,0,0,0,6,11,0,0,0,0,HostileNeuralNetworks-1.21.1-6.5.1.jar
+64,industrialforegoing,redo,partial,356,365,9,0,3,10,218,222,0,0,0,1,industrialforegoing-1.21-3.6.39.jar
+64,integrateddynamics,redo,partial,15,369,354,2,0,0,13,49,2,0,0,3,integrateddynamics-1.21.1-neoforge-1.38.1.jar
+64,invtweaks,retain ATM,complete,1,1,0,0,0,0,0,0,0,0,0,0,invtweaks-1.21.1-1.3.2.jar
+64,ironfurnaces,retain ATM,complete,168,168,0,0,0,10,126,126,0,45,0,0,ironfurnaces-neoforge-1.21.1-4.3.2.jar
+64,ironjetpacks,retain ATM,complete,13,13,0,0,0,2,0,0,0,0,0,0,IronJetpacks-1.21.1-8.0.11.jar
+64,lollipop,redo,partial,1,25,24,0,0,0,0,0,0,0,0,3,Powah-6.2.10.jar
+64,lootr,redo,partial,13,39,26,0,0,4,8,20,0,0,0,0,lootr-neoforge-1.21.1-1.11.38.127.jar
+64,mcwbridges,redo,partial,7,10,3,0,0,1,6,7,0,0,0,0,mcw-bridges-3.1.2-mc1.21.1neoforge.jar
+64,mcwfences,redo,partial,3,59,56,0,0,7,3,59,0,0,0,0,mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar
+64,mcwroofs,redo,partial,9,32,23,0,0,0,7,30,0,0,0,1,mcw-roofs-2.3.2-mc1.21.1neoforge.jar
+64,mcwwindows,redo,partial,69,164,95,0,0,0,64,159,0,0,0,0,mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar
+64,megacells,redo,partial,57,90,33,0,0,47,31,37,0,0,0,0,megacells-4.11.0.jar
+64,mekanism,redo,stock,840,840,0,145,0,375,496,496,110,86,0,0,Mekanism-1.21.1-10.7.19.85.jar
+64,mekanismadditions,outside,outside,0,0,0,0,0,19,0,0,0,0,0,0,
+64,mekanismcovers,redo,stock,2,2,0,2,0,0,2,2,2,0,0,0,mekanismcovers-1.3-BETA+1.21.jar
+64,mekanismgenerators,redo,stock,59,59,0,3,0,0,34,34,0,0,29,0,MekanismGenerators-1.21.1-10.7.19.85.jar
+64,mekanismtools,redo,stock,85,85,0,1,0,0,0,0,0,0,0,0,MekanismTools-1.21.1-10.7.19.85.jar
+64,mekaweapons,outside,outside,0,0,0,0,0,20,0,0,0,0,0,0,
+64,minecraft,outside,outside,0,0,0,0,0,9,0,0,0,0,31,0,
+64,mysticalagradditions,retain ATM,complete,62,62,0,0,0,0,23,23,0,0,0,0,MysticalAgradditions-1.21.1-8.0.15.jar
+64,mysticalagriculture,redo,partial,757,780,23,0,1,29,221,230,0,0,0,0,MysticalAgriculture-1.21.1-8.0.29.jar
+64,naturescompass,retain ATM,complete,32,32,0,0,0,0,0,0,0,0,0,0,NaturesCompass-1.21.1-3.4.0-neoforge.jar
+64,pamhc2crops,outside,outside,0,0,0,0,0,514,0,0,0,0,0,0,
+64,pamhc2foodcore,outside,outside,0,0,0,0,0,152,0,0,0,0,0,0,
+64,pamhc2foodextended,outside,outside,0,0,0,0,0,898,0,0,0,0,0,0,
+64,pamhc2trees,outside,outside,0,0,0,0,0,256,0,0,0,0,0,0,
+64,patchouli,redo,partial,10,17,7,0,0,7,0,0,0,0,0,0,Patchouli-1.21.1-93-NEOFORGE.jar
+64,pipez,outside,outside,0,0,0,0,0,15,0,0,0,0,0,0,
+64,pneumaticcraft,redo,partial,117,531,414,0,0,4,13,72,0,0,0,29,pneumaticcraft-repressurized-8.2.23+mc1.21.1.jar
+64,powah,redo,partial,158,223,65,0,11,6,94,107,0,10,0,15,Powah-6.2.10.jar
+64,productivebees,redo,partial,401,1854,1453,0,2,16,80,680,0,1,0,1,productivebees-1.21.1-13.14.0.jar;sgearmetalworks-1.21.1-1.5.0.jar
+64,quarryplus,outside,outside,0,0,0,0,0,53,0,0,0,0,0,0,
+64,railcraft,redo,partial,640,1087,447,13,0,15,389,714,0,108,0,0,railcraft-reborn-1.21.1-1.2.16.jar
+64,refurbished_furniture,redo,partial,3,548,545,0,0,8,0,472,0,0,0,12,refurbished_furniture-neoforge-1.21.1-1.0.22.jar
+64,regions_unexplored,outside,outside,0,0,0,0,0,150,0,0,0,0,0,0,
+64,reliquary,redo,partial,157,163,6,0,0,3,12,14,0,0,0,1,reliquary-1.21.1-2.0.81.1579.jar
+64,shrink,redo,partial,2,3,1,0,0,1,0,0,0,0,0,0,shrink-2.0.1.47-neoforge.jar
+64,sodium,redo,partial,0,4,4,0,0,1,0,0,0,0,0,0,META-INF/jarjar/net.caffeinemc.sodium-neoforge-0.8.13+mc1.21.1-mod.jar
+64,sophisticatedbackpacks,redo,partial,70,93,23,0,0,0,11,12,0,0,0,0,sophisticatedbackpacks-1.21.1-3.26.17.2232.jar
+64,sophisticatedcore,redo,partial,15,18,3,0,0,0,2,2,0,0,0,0,sophisticatedcore-1.21.1-1.5.19.2434.jar
+64,sophisticatedstorage,redo,partial,275,343,68,0,0,0,136,177,0,0,0,0,sophisticatedstorage-1.21.1-1.6.10.2206.jar
+64,tiab,retain ATM,complete,1,1,0,0,0,0,0,0,0,0,0,0,tiab-neoforge-6.5.4.jar
+64,toolbelt,redo,partial,9,10,1,0,0,0,0,0,0,0,0,0,ToolBelt-1.21.1-2.2.10.jar
+64,trashslot,retain ATM,complete,2,2,0,0,0,0,0,0,0,0,0,0,trashslot-neoforge-1.21.1-21.1.11.jar
+64,utilitarian,redo,partial,10,28,18,0,0,1,8,19,0,3,0,0,utilitarian-1.21.1-0.19.2.jar
+64,waystones,redo,partial,13,88,75,0,0,5,7,22,0,0,0,0,waystones-neoforge-1.21.1-21.1.46.jar;waystonessable-1.0.7.jar
+64,wirelesschargers,retain ATM,complete,9,9,0,0,0,0,6,6,0,0,0,0,wirelesschargers-1.0.9a-neoforge-mc1.21.jar
+64,wstweaks,redo,partial,1,2,1,0,0,2,0,0,0,0,0,0,WitherSkeletonTweaks-1.21.1-10.1.1.jar
+64,zerocore,redo,partial,2,3,1,0,0,0,0,0,0,0,0,1,ZeroCore2-1.21.1-2.4.21.jar
