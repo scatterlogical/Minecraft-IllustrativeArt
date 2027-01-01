@@ -41,7 +41,18 @@ module.exports=f=>{
    const expression=expressions[style.split('_')[0]]
    if(expression)return face+path(m,1,expression,3)
    if(has('spider'))return face+spin(8,path(m,1,'M60 55L51 33 62 11 57 34 67 48Z'))+ring(m,64,64,.8)
-   if(has('common_textures'))return base+alpha(.26,rough)+trim(6)
+   if(style==='granite_X') {
+    const granite=ramp('a36754')
+    return fill(granite,3)+alpha(.26,rough)+trim(13)
+   }
+   if(style==='hard_X')return pattern('square_paving')+trim(7)
+   if(style==='scaly_X')return pattern('diamond_paving')+trim(8)
+   if(has('common_textures')){
+    const alternate=['basalt','blackstone','bricks','crying_obsidian','gilded_blackstone','magma_block']
+    const shaft=alternate.includes(material)?2:['mud','packed_mud','mud_bricks'].includes(material)?1:3
+    if(id===shaft)return f.column(m[3],'simple_X_pillar',2)
+    return base+alpha(.26,rough)+trim(6)
+   }
    if(style==='bordered_X'){
     const inset=path(m,2,'M0 64L64 0 128 64 64 128ZM13 64L64 115 115 64 64 13Z')
     const facet=path(m,4,'M13 64L64 13 85 34 64 23Z M64 115L115 64 103 87Z')
@@ -49,6 +60,7 @@ module.exports=f=>{
    }
    if(has('bordered'))return base+(has('brick')?scale(has('tiny')?2:1,pattern('running_bond')):
     has('tiled')?pattern('square_paving'):cut(0,0,128,128))+trim(13)
+   if(style.endsWith('_pillar'))return f.column(m[3],style,id)
    if(has('pillar')&&!has('bricks')||has('column')){
     const inset=has('cut')||has('fine')||has('carved')
     const ribs=has('fine')?8:has('simple')?2:has('smooth')?3:has('fancy')?6:4
@@ -59,7 +71,10 @@ module.exports=f=>{
      :has('curly')?curl:has('tiled')?pattern('square_paving'):''
     return base+flutes+detail+(has('column')?trim(7):id===3?rot(180,cap):id===0?cap:'')
    }
-   if(has('massive'))return id<0?face:base+cut(id%2===1?-128:0,id>=2?-128:0,256,256)
+   if(has('massive')){
+    const large=cut(0,0,128,64,2)+cut(-64,64,128,64,1)+cut(64,64,128,64,1)
+    return id<0?large:at(id%2?-128:0,id>=2?-128:0,large,2)
+   }
    if(has('arrow'))return face+f.arrow(m,64,64,1.81,-90)
    if(has('button'))return face+plate(m,31,43,66,42,6)
    if(has('centered'))return face+ring(m,64,64,.86)
@@ -84,6 +99,7 @@ module.exports=f=>{
    if(has('tiny'))return scale(2,pattern('square_paving'))
    if(has('vertical_disordered'))return rot(90,pattern('flagstone'))
    if(has('disordered'))return pattern('flagstone')+crack
+   if(has('cracked_flat'))return base+repeatGrid(2,2,i=>cut(0,0,64,64,i))+crack
    if(has('cracked'))return pattern(has('tiles')?'square_paving':'running_bond')+crack
    if(has('edged'))return pattern('running_bond')+trim(10)
    if(has('rounded'))return base+repeatGrid(2,3,()=>plate(m,1,1,62,41,12))
@@ -95,7 +111,7 @@ module.exports=f=>{
    if(has('brick'))return pattern('running_bond')+(has('layed')?rough:'')
    if(has('scales')||has('scaly'))return pattern('honeycomb_paving')
    if(has('runic'))return face+curl+four(horn)
-   if(has('inscribed'))return face+spin(4,path(m,1,'M13 16H75V46H42V37H65V26H13Z',2))
+   if(has('inscribed'))return face+repeatGrid(2,2,i=>at(0,0,rot(i*90,curl),.5))
    if(has('spiral'))return face+curl
    if(has('overlapping'))return pattern('basket_weave_paving')+trim(5)
    if(has('mini'))return scale(2,pattern('diamond_paving'))
@@ -121,10 +137,20 @@ module.exports=f=>{
    if(has('star'))return face+mark(m,'star')
    if(has('diamond'))return face+gem(m,64,64,2.4)
    if(has('carved'))return face+four(path(m,1,'M14 14L60 25 22 48Z'))+gem(m,64,64,1.2)
-   return face+relief+spin(6,gem(m,64,37,.71))
+   if(material==='gilded_blackstone'){
+    if(has('ancient'))return face+relief+ring(m,64,64,1.1)
+    if(has('chunky'))return pattern('flagstone')
+    if(has('reinforced'))return face+trim(12)+four(pin(12,12,1.2))
+    if(has('special'))return face+relief+spin(6,gem(f.c.b,64,37,.71))
+   }
+   if(material==='lodestone'&&has('dot'))return face+gem(m,64,64,1.15)
+   if(material==='lodestone'&&has('sea_lantern'))return face+relief+gem(f.c.t,64,64,1.84)
+   if(has('smooth'))return face
+   if(has('placed'))return pattern('running_bond')
+   if(has('fancy'))return face+relief+curl
+   throw Error('No masonry composition '+material+' '+style)
   }
   const art=draw()
-  if(material==='ice')return alpha(.68,art)
   if(material==='gilded_blackstone'||material==='magma_block'||material==='crying_obsidian'){
    const accent=material==='crying_obsidian'?f.c.v:material==='magma_block'?f.c.a:f.c.b
    return art+repeat(7,i=>gem(accent,7+i*47%114,5+i*31%116,.27))

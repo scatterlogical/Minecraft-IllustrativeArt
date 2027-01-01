@@ -16,7 +16,8 @@ module.exports=f=>{
   if(material==='alchemy_book')return book(v)
   if(material==='multimeter')return f.filter(s,bolt(b))
   if(material==='pointed_dripstone'){
-   const stone=color({...rock,packed_ice:'7ca8dd',basalt:'585565',endstone:'d2cb92',netherrack:'853f42'},
+   const stone=color({...rock,packed_ice:'7ca8dd',...(!item?{smooth_basalt:'65626c'}:{}),
+    basalt:'585565',endstone:'d2cb92',netherrack:'853f42'},
     name.split('_pointed_dripstone')[0])
    const w=has('base')?59:has('middle')?41:has('frustum')?34:20
    const top=has('merge')?15:has('tip')||item?2:w*.73
@@ -45,7 +46,11 @@ module.exports=f=>{
    const mat=ramp(metals[material])
    if(has('sheet'))return fill(mat,3)+frame(mat)
    if(has('shuttered'))return vent(mat)
-   if(has('layered')||has('stacked'))return boards(mat,has('stacked')?3:6)
+   if(has('layered')||has('stacked')){
+    const count=has('stacked')?3:6
+    const rails=rot(90,ribs(mat,count))
+    return rails+alpha(.48,path(mat,5,'M0 87L87 0H113L0 113Z M53 128L128 53V60L60 128Z'))
+   }
    if(has('panels'))return pave(mat,'square_paving')
    if(has('pressed'))return slab(mat)+plate(mat,14,14,100,100,8,true)
    if(has('reinforced'))return slab(mat)+four(plate(mat,34,6,60,17,5))
@@ -56,8 +61,10 @@ module.exports=f=>{
   if(has('ladder'))return rod(h,10,0,12,128)+rod(h,106,0,12,128)+repeat(4,i=>plate(h,6,6+i*32,116,12))
   if(has('iron_bars'))return repeat(4,i=>plate(s,10+i*32,0,12,128,2))+plate(s,0,59,128,10,2)
   if(has('cobweb'))return spin(8,plate(y,61,0,6,64,1))+ring(y,64,64,1.32)+ring(y,64,64,.66)
-  if(has('lamp')||has('light')||has('glowstone')||has('sea_lantern')){
-   const tone=has('lamp')&&!has('_on')?h:has('sea')||has('verdant')?g:has('pearl')?m:has('white')?q:a
+  if(/lamp|light|glowstone|sea_lantern/.test(material)){
+   const tones={sea_lantern:'8ed6cd',ochre_froglight:'f4cb79',verdant_froglight:'95e99e',
+    pearlescent_froglight:'ebbbed',shroomlight:'f19454',glowstone:'ecad4f'}
+   const tone=tones[material]?ramp(tones[material]):a
    const face=has('hived')?pave(tone,'honeycomb_paving'):fill(tone,4)+frame(h)
    if(has('smooth'))return fill(tone,4)+frame(tone)
    if(has('ornate'))return face+spin(6,gem(tone,64,29,.88))
@@ -77,6 +84,7 @@ module.exports=f=>{
   if(has('mushroom'))return fill(pick||q,3)+repeatGrid(3,3,i=>gem(q,20,21,.53))
   if(has('bone'))return ribs(q,5)
   if(has('hay')||has('kelp'))return ribs(has('hay')?b:l,9)+plate(h,0,17,128,11)+plate(h,0,100,128,11)
+  if(!item)throw Error('Missing Chipped detail '+name)
   const tone=has('soul')?h:has('wart')?has('warped')?t:r:has('sponge')?b:has('gravel')?s:pick||q
   return fill(tone,3)+repeat(45,i=>at(i*37%128,i*69%128,path(tone,i%2?2:4,'M0 0L3 -6 12 0 6 7Z'),.77,i*29))
  }

@@ -54,3 +54,48 @@ for 5,050 block paths per size. Packs/chisel/check_athena.py checked 306 five-ro
 and 26 sampled rail frames per size. Packs/chisel/check_direct.py verified 5,054 paths including the four
 non-block files and retained openings on 67 glass sprites. The assembly previews use the JAR's slot order.
 All camera directions, negative world coordinates and the client's interpolation remain untested in game.
+
+## Chipped 4.0.2
+
+I inspected 6,981 blockstates, the 9,839 block models and the original sprite families. ChippedClient sets the
+render layers. SpecialLanternBlock and its models choose hanging and standing geometry. Athena 4.0.6 handles
+the quarter tiles, carpet and pane edge choices, giant face parity and the caps on stacked pillars. I looked
+at BDcraft ice, stonework, oak logs, planks, doors, glass, torches, lanterns, redstone lamps and iron before
+comparing the corresponding Chipped designs.
+
+The first inspection found incorrect coverage in the ice and lantern families and three near-opaque spruce door
+halves. The stock ice split matters. There are 61 paths with uniform alpha 191 and 61 solid paths including
+the connected cells and five associated particles. The recipe preserves both. The spruce halves remain closed.
+The other door apertures use the source opening bounds to place the bars or glass. Door pairs now share a
+continuous 128 by 256 composition. The lamp housings stay fixed when powered. The bowl lantern has separate
+standing and hanging planes. The eight large lantern variants follow their own model islands. The seven benches
+use 217 UV regions with separate drawing roles for the materials, tools, flowers, book, thread and kiln.
+Inkscape comparisons exposed overflow on the bench timber. I added explicit local clipping and checked it again.
+
+I inspected 956 representative family sprites at both native sizes beside the originals, plus 23 assembled
+door styles, 26 trapdoor styles, 29 multiframe strips, giant and column assemblies and repeat views. The
+second pass exposed sideways bark, undifferentiated warning marks, wood grain on metal, masonry on cloth,
+torch artwork outside the model, a wheel-like web and incorrect mushroom spots. I revised these, adjusted
+the glazed accents, reworked the stone courses and checked the affected designs again. A further pass
+broke up the straight rows of fungi, restored brown and lead lattice bars and verified the ice alpha split.
+
+Both sizes passed the local pixel checks over 12,040 paths and the distinctness checks. The 259 inventory
+drawing instructions compared byte-for-byte equal with the earlier version. Packs/chipped/check_athena.py
+verified 1,037 edge mappings, 48 border sets, 108 giant layouts and continuity at the middle of 282 pillar
+sets. Packs/chipped/check_glass.py checked 32 glass designs. Packs/chipped/check_surfaces.py compared 694
+door and trapdoor paths, 34 lanterns, 19 torches, 122 ice paths, seven benches and all 30 playback records
+with the JAR. Colour swaps and repeated CTM combinations were checked programmatically. The native-size
+review used representative materials for each family. It did not inspect every tint, every face on a 3D
+bench or each possible neighbour combination in a running client.
+
+## Shared drawing boundary
+
+The initial Chisel and Chipped compositions called Workshop/fittings.cjs for transforms, rings, arrows and
+wood swatches, and Workshop/finishes.cjs for dye and stone swatches and hand-drawn paving. Chipped also
+used the cushion helper. I separated these drawing primitives into BlockGenerators/decor/geometry.cjs.
+It selects named SVG and palette functions from Workshop/base.cjs and hand-drawn motifs and frame clips
+from Workshop/forge.cjs. Shared timber, masonry, textile, foliage, hardware and spiral generators supply
+the surfaces and detail. Neither block recipe invokes pack inventory artwork, colour-run tables, pose data,
+texel bevels or the production fallback. I compared the ordered key, coverage and complete drawing output
+before and after separating the helpers. SHA-256 matched over all 17,090 Chipped and Chisel recipes.
+The dependency audit in Workshop/reviews/routes.cjs reported no flagged dependencies in the three packs.

@@ -75,6 +75,22 @@ module.exports=f=>{
     has('woven')?rot(90,rods):has('zippered')?rot(90,chain):has('railed')?band(s,21)+band(s,95):
     has('supported')?brace(s):has('thorn')?rot(90,rods):band(s,56))+(has('bolted')?studs:'')
   }
+  if(!item&&kind==='cobweb'){
+   const spoke='M0 0L36 32 69 57 128 128 M0 128L33 94 69 57 128 0 M0 64L69 57 128 64 M64 0L69 57 64 128'
+   const threads='M33 94Q51 94 66 100Q79 88 100 94Q94 80 104 61Q95 48 98 29Q79 34 67 21'+
+    'Q50 35 36 32Q44 48 33 61Q43 84 33 94Z'
+   const gap='M33 94Q51 94 66 100 M100 94Q94 80 104 61Q95 48 98 29Q79 34 67 21'+
+    'Q50 35 36 32 M33 61Q43 84 33 94'
+   const silk=has('broken')?gap:threads
+   const strand=has('thick')?7:has('stringy')?2:3.5
+   const loop=k=>at(69,57,at(-69,-57,f.stroke(silk,q[5],strand/k)),k)
+   const web=f.stroke(spoke,q[5],strand)+loop(.49)+loop(1)+loop(1.59)+(has('dense')?loop(.71)+loop(1.31):'')
+   if(has('arch'))return at(-69,-57,web,1.49)
+   if(has('scattered'))return at(0,0,web,.55)+at(64,64,web,.5)
+   if(has('floor'))return at(0,98,web,1.02)
+   if(has('hanging'))return at(0,-35,web)
+   return has('stretched')?at(-32,0,f.group('scale(1.5 1)',web)):web
+  }
   if(kind==='cobweb'){
    const strands=spin(has('dense')?16:has('stringy')?5:8,plate(q,62,0,has('thick')?7:3,64,1))
    const web=strands+loop(q,64,64,52,2)+loop(q,64,64,33,3)+(has('broken')?'':loop(q,64,64,16,5))
@@ -86,6 +102,16 @@ module.exports=f=>{
    const red=has('redstone')
    const m=red?color({crimson:'e23357',green:'4cca49',yellow:'ffca23',blue:'3599ee',lightstick:'d7fce5'},'ed3626'):
     has('glow')?t:a
+   if(!item){
+    // Vanilla template_torch takes the crown from the central 2 by 2 UV units at row six.
+    const active=has('_on')||!red
+    const core=red?(has('crimson')||has('lightstick')?m:h):has('iron')?s:has('glow')?a:wood
+    const shaft=fill(core,active?3:2,56,48,16,80)+fill(core,active?4:3,57,48,3,80)+fill(core,1,69,48,3,80)
+    const crown=fill(m,active?4:1,56,48,16,16)+path(m,active?5:2,'M56 48H69L66 58 56 62Z')
+    const bulb=has('crimson')&&red?fill(m,active?3:1,56,32,16,16):
+     red&&active&&!has('lightstick')?gem(m,64,56,.87):''
+    return shaft+bulb+crown
+   }
    const stick=has('iron')?s:red?d:wood
    return plate(stick,53,44,22,88,4)+plate(m,49,50,30,14,3)+
     (red&&!has('_on')?gem(m,64,41,1.1):f.place(36,1,56,f.fire(m)))

@@ -6,14 +6,11 @@ function coverage(key) {
   if(key.includes('/ice')) return 'translucent';
   return 'opaque';
 }
-const kit=require('../../Workshop/fittings.cjs')(require('../../Workshop/base.cjs'));
 let draw;
 function render({use},key) {
   const components=use('decor/components');
-  if(!draw) {
-    const shared=components.bind(require('../../Workshop/finishes.cjs')(components.toolkit(kit)));
-    draw=compose(shared,components.fit,use('rock'),use('masonry'));
-  }
+  const shared=use('decor/geometry'),rock=use('rock'),masonry=use('masonry');
+  draw??=compose(shared,components.fit,rock,masonry);
   let sprite=draw(key);
   // Atlas overview cells use fractional sizes. Give opaque faces a continuous mortar underlay.
   if(coverage(key)==='opaque'&&typeof sprite==='string') {

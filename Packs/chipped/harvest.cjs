@@ -19,8 +19,8 @@ module.exports=f=>{
  const mouths=['M15 69L42 83 55 72 72 85 83 73 112 67 92 104H32Z',
   'M27 76L49 66H79L101 76 91 106H37Z','M14 64Q64 112 114 64Q66 145 14 64Z',
   'M23 75L45 87 64 70 82 87 105 75 83 102 64 87 44 102Z','M30 101L56 75H81L103 96 69 89Z',
-  'M39 77Q68 92 97 66L87 89 53 96Z']
- const faces={bad_time:[1,0],boo:[2,1],creepy:[0,2],devious:[0,5],end:[4,1],horrified:[1,1],
+  'M39 77Q68 92 97 66L87 89 53 96Z','M33 73L51 78 72 79 96 73 85 85 61 89 40 84Z']
+ const faces={slight_smile:[5,6],bad_time:[1,0],boo:[2,1],creepy:[0,2],devious:[0,5],end:[4,1],horrified:[1,1],
   kitty_faced:[3,3],nether:[4,0],overjoyed:[3,2],owo:[2,3],silly:[3,5],smiling:[5,2],spooky:[2,4],
   squished_cute:[5,3],suspicious:[4,4],tiny_smug:[5,5],traditional:[0,0],upside_down:[0,0],wide_eyed:[2,2]}
  const ribs=(m,count)=>fill(m,1)+repeat(count,i=>at(i*128/count,0,
@@ -52,15 +52,37 @@ module.exports=f=>{
    return end?cut+(has('bundled')?rot(90,strap):''):ribs(m,count)+flecks(m,28,.65)+strap
   }
   if(has('mushroom')){
-   const stem=kind==='mushroom_stem'
-   const m=stem?choice({broken:'bca888',grimy:'a49271',old:'978378',poisonous:'adbd85',
-    smooth:'ead7b9',warm:'dbac86'},'dbcaac'):ramp(has('red_')?
-    has('dark')?'922037':has('light')?'f96758':'cf332d':has('white')?'ead8bc':
-    has('dark')?'75433a':has('light')?'d3a478':'af7554')
-   if(stem)return ribs(m,6)+flecks(m,has('smooth')?4:29,1)
-   const count=has('smooth')?6:has('freckled')?65:has('sprinkled')?35:has('dusted')?89:has('dotted')?17:10
-   return fill(m,3)+flecks(m,23,.88,2)+(has('scaled')?f.pave(m,'square_paving'):
-    flecks(q,count,has('smooth')?.4:has('spotted')?2.8:has('dusted')?.43:1,4))
+   if(kind==='mushroom_stem'){
+    const m=choice({broken:'bca888',grimy:'a49271',old:'978378',poisonous:'adbd85',
+     smooth:'ead7b9',warm:'dbac86'},'dbcaac')
+    if(has('blooming'))return fill(m,3)+flecks(m,18,1,2)+flecks(r,7,1.15,3)
+    return ribs(m,6)+flecks(m,has('smooth')?4:29,1)
+   }
+   const red=kind==='red_mushroom_block'
+   const m=ramp(red?has('dark')?'922037':has('light')?'ed614b':'cf332d':
+    has('dark')?'75433a':has('light')?'c99971':'a8704e')
+   const spots=red||has('white')?ramp('fae7dc'):m
+   const field=fill(m,3)+alpha(.55,flecks(m,21,.96,2))
+   if(has('smooth'))return field
+   if(has('scaled'))return field+repeat(3,i=>at(0,40*i,
+    path(m,2,'M0 4L25 0 64 26 102 0 128 5V15L99 11 64 39 27 12 0 14Z')))
+   const dot=(x,y,k)=>at(x,y,path(m,1,'M-12 2L-6 -9 5 -10 12 2 7 12 -9 11Z')+
+    path(spots,spots===m?2:3,'M-12 0L-5 -10 6 -11 12 0 4 9 -8 8Z')+
+    path(spots,spots===m?3:5,'M-11 0L-5 -10 6 -11 0 -4Z'),k)
+   if(has('freckled'))return field+repeat(16,i=>dot(11+i%4*31+i*7%14,9+Math.floor(i/4)*31+i*11%13,.4+i%3*.19))
+   if(has('spotted'))return field+dot(30,28,.87)+dot(90,59,.95)+dot(55,105,.74)
+   if(has('dotted'))return field+dot(21,95,.84)+dot(104,98,.94)+dot(64,27,1.57)
+   return field+dot(38,38,1.25)+dot(92,84,2)+(has('sprinkled')?dot(28,102,.65)+dot(92,27,.51):'')
+  }
+  if(kind==='moss_block'){
+   const m=choice({old:'77703a',smooth:'819646',blobby:'608137',crunchy:'648136',spongy:'678d44'},'718f39')
+   const face=fill(m,3)+flecks(m,has('smooth')?12:has('blobby')?44:26,has('crunchy')?.9:1.55)
+   if(has('spongy'))return face+flecks(m,15,1.1,1)
+   if(has('sprinkled'))return face+flecks(m,37,.42,5)
+   if(!/^(blue|red|yellow|lime)_/.test(name))return face
+   const bloom=choice({blue:'6fc2e1',red:'d34346',lime:'bed84b',yellow:'f8c840'})
+   return face+repeat(5,i=>at(15+i*43%103,16+i*69%98,
+    at(-64,-64,spin(5,path(bloom,4,'M57 64L55 54 62 46 71 49 69 55 64 64Z',2))+gem(h,64,64,.42)),.56))
   }
   if(has('leaves')||kind==='vine'){
    const tree=['oak','birch','dark_oak','spruce','acacia','jungle']

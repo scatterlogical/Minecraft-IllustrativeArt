@@ -79,7 +79,15 @@ module.exports=f=>{
    const stripped=material.startsWith('stripped')
    const knot=ring(m,64,64,1.31)+ring(m,64,64,.78)+gem(m,64,64,.64)
    const end=f.log(m,true,stripped)+frame(stripped?m:h)
-   const bark=f.log(m,false,stripped)
+   const outside={acacia:'83796c',birch:'ebe5cf',dark_oak:'5f4532',oak:'856143',spruce:'634637',
+    jungle:'78603c',mangrove:'614d45',cherry:'59404c',crimson:'773147',warped:'266268'}
+   const skin=stripped?m:ramp(outside[wood]||timber[wood])
+   const bark=rot(90,f.log(skin,false,stripped))
+   if(!has('top')&&(has('center_cut')||has('edge_cut'))){
+    const strippedFace=rot(90,f.log(m,false,true))
+    const band=has('center_cut')?'M31 0H96V128H31Z':'M0 0H27V128H0Z M104 0H128V128H104Z'
+    return bark+f.clip('fresh',band,strippedFace)
+   }
    if(has('bundled')||has('firewood'))return repeatGrid(2,2,()=>place(0,0,64,has('top')?end:bark))+
     (has('bundled')?bar(53,h):'')
    let face=has('top')?end:bark
@@ -96,7 +104,9 @@ module.exports=f=>{
    if(has('patient'))face+=ring(m,64,64,.88)
    if(has('knotted')||has('center_cut'))face+=knot
    if(has('edge_cut'))face+=plate(m,0,0,30,128,2)
-   if(has('planked')||has('layered'))face=woodwork
+   if(has('planked'))face=has('top')?end+bar(59):upright
+   if(has('layered'))face=has('top')?end:rot(90,boards(m,6))
+   if(has('mixed')&&!has('top'))face+=board(m,21,0,32,128,2)
    if(has('damaged')||has('chipped'))face+=path(m,0,'M12 0H19L41 42 32 67 64 99 25 67 34 44Z')
    if(has('nailed'))face+=four(pin(15,15,1.17))
    if(has('reinforced'))face+=bar(17,s)+bar(96,s)
