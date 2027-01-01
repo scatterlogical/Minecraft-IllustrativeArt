@@ -41,11 +41,17 @@ Both sizes passed alpha and aspect checks on 977 solid and 1,492 cutout drawings
 also passed the cardinal border checks. All 66 scroll strips repeat at the renderer offsets of 0.375 or
 0.5 of the sprite height. Each lamp pair changed all four lenses and preserved the housing.
 
-Run `python Workshop/reviews/check_dndecor.py OUTPUT PINNED_JARS` on the PNG tree. Ordered path and PNG
-hashes for the local Sharp renders were
+The solid UV follow-up caught corner cutouts on nine catwalk edge strips and isolated antialiasing
+losses at fractional UVs on the diagonal support and stepped lever. Backed the full edge and widened
+the two small islands. Compared the eleven changed sprites, the two andesite catwalk states, support
+and lever with stock at both production sizes. Both ZIPs preserved coverage on all 1,690 solid UVs
+in the local block-model scan. The wider check including Create geometry also passed.
 
-- 128x `4b3569710e38d949428672b8ae26cb0b392f687b0f202941baaa9bf2c9c34cf0`
-- 64x `a951d2a2c6d067dfc61ae67e6f11a9bb1116c8a3e179c8817c754c6d6a637107`
+Run `python Workshop/reviews/check_dndecor.py OUTPUT PINNED_JARS` on the PNG tree. Ordered path and PNG
+hashes for the production Inkscape renders were
+
+- 128x `04a4a5f741d95adfcebe24347800188764761824d3ae6e6d4953b9e357315cd5`
+- 64x `fc64dcaae431e9eada89bcc727100fa3175fd3f9d26464d22e9692f51c57c571`
 
 This is a two-dimensional inspection. Material swaps were sampled by design and code checks covered the
 remaining colours and slot combinations. Unbound assets including the wood palettes were reviewed from

@@ -32,6 +32,11 @@ After the first pass I joined miniature lamps to their wires, moved diagonal gar
 sprigs, extended the four icicle drops, enlarged dim bulbs to meet the cap leads and completed the
 ham's scoring. Rechecked the affected projections and animation transitions.
 
+The follow-up UV review found four incomplete solid crops. Added back sprigs to the lamp wreath,
+filled the tiny spruce end caps while retaining gaps between the main needles, and extended the
+cookie crust by a quarter texel where tray sides begin at 4.75. Inspected those projections and
+all six affected drawings at both scales. Both ZIPs retained all 1,816 solid block UVs checked.
+
 ## Evidence and limits
 
 Run `python Workshop/reviews/check_merrymaking.py out/merrymaking <jar-folder> --evidence <folder>`.
@@ -41,8 +46,8 @@ found no rejected renderer. Digests cover the 203 mounted sprites plus metadata 
 
 | Size | Populated UVs | SHA-256 |
 | --- | --- | --- |
-| 128x | 2,657 | `cc7bebf3f06247e76d0a13aea86de9a1aef5dd42068c9854d191fb07ae161aca` |
-| 64x | 2,655 | `304affd91dd2ad7aabe0c74d99d9e55d8dd0a4d0352126d91fb1c74c695929e8` |
+| 128x | 2,657 | `c1653d82e8795e4a454891185c50da6108ca850e38a4acb7d827b17c1fb178fc` |
+| 64x | 2,655 | `219f4433205b4f0cc92f872b91f3957798502f92df812430fefa929111198bd5` |
 
 No client playtest. The reproducible projections omit external assets, most 3D rotations, animated
 vanilla flames, light emission and depth testing. In-game mip edges and occlusion remain unverified.

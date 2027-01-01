@@ -19,7 +19,9 @@ module.exports=function connected(use,key,layout,color) {
       (!(mask&2)?turn(180,get('cap')):''));
   }
   if(has('catwalk')) {
-    if(has('_side'))return strap(0,0,128,24,color,31)+bolt(11,11,5,light)+bolt(117,11,5,light);
+    // The same full profile supplies all three edge strips, including their square corners.
+    if(has('_side'))return rectangle(0,0,128,24,rim)+strap(0,0,128,24,color,31)+
+      bolt(11,11,5,light)+bolt(117,11,5,light);
     const tone=has('bottom')?rim:has('inner')?dark:color;
     const mesh=repeat(4,i=>move(0,i*32+1,rectangle(0,0,128,10,shade(tone,-31))+
       rectangle(0,0,128,2,shade(tone,21))))+

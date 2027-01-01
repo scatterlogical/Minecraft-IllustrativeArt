@@ -20,11 +20,17 @@ function layer(k,layout,mix) {
 }
 function needles(k,variant=0,snow=false) {
   const density=[5,6,7][variant];
-  return k.tile('foliage',{form:'spear',seed:238+variant,color:snow?'d9f0f1':'2a5339',
+  // The miniature tree reuses this corner on its branch endcaps. Keep the rest of the foliage open.
+  const ends=variant===2?k.r(0,0,3,3,snow?'96b7c2':'122e21'):'';
+  return ends+k.tile('foliage',{form:'spear',seed:238+variant,color:snow?'d9f0f1':'2a5339',
     size:variant?0.84:0.74,density,bend:1.07,variation:45});
 }
 function wreath(k,fence) {
-  let body=k.repeat(16,i=>k.spin(22.5*i,8,7.49,k.sprig(5.33,2.96,5,-0.53,2.32,i%2?'255b2e':'206238',i)));
+  // The lamp wreath shares the perimeter with four solid edges. Tuck extra sprigs behind the garland.
+  let body=fence?'':k.repeat(4,i=>k.spin(90*i,8,8,
+    k.r(2,2,12,3,'143c21')+k.sprig(5.89,4.81,-4.83,-3.59,1.87,i%2?'234d2e':'22532a',27+i)+
+    k.sprig(8.24,3.33,5.98,-0.94,1.69,'205733',i+15)));
+  body+=k.repeat(16,i=>k.spin(22.5*i,8,7.49,k.sprig(5.33,2.96,5,-0.53,2.32,i%2?'255b2e':'206238',i)));
   body+=k.repeat(6,i=>k.spin(60*i+29,8,7.49,k.bauble(8,2.43,0.58,berries)));
   body+=k.place(4.69,10.14,6.73,5.86,k.bow(berries));
   return fence?k.place(2.14,2.11,11.68,11.54,body):body;

@@ -68,7 +68,8 @@ module.exports=(add,cut,item)=>{
     const name='food/christmas_cookie_'+shape;
     cut(name,k=>k.atlas(k.crop(cookie(k,shape),...islands[name]),32));
   }
-  cut('food/gingerbread_cookie',k=>k.crop(ginger(k),...islands['food/gingerbread_cookie']));
+  // The tray's side starts a quarter texel before the top of the standalone cookie silhouette.
+  cut('food/gingerbread_cookie',k=>k.crop(ginger(k),...islands['food/gingerbread_cookie'],[4.75,0.5,0.25,0.5]));
   cut('deco/gingerbread_cookie',k=>k.atlas(k.move(8,8,k.crop(ginger(k),...islands['food/gingerbread_cookie'])),32));
   cut('food/ham_tex',k=>{
     const meat=k.r(0,8,32,8,'993c21')+k.r(8,0,16,8,'a54721')+

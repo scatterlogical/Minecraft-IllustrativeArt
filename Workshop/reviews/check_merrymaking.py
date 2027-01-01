@@ -77,7 +77,14 @@ def verify(models, source, images, animations):
     check(mounts == set(ITEMS), 'Mounted props')
     for name in ITEMS + [k for k in images if k.startswith('food/') and k != 'food/sweet_potato_pie']:
         alpha = source[name].getchannel('A').resize(images[name].size, Image.Resampling.NEAREST)
+        if name == 'food/gingerbread_cookie':
+            # A quarter texel of extra crust covers the fractional side and underside UVs of the tray.
+            unit = alpha.width // 16
+            alpha.paste(255, (19 * unit // 4, unit // 2, 5 * unit, unit))
         check(alpha.point(lambda a: 255 if a else 0).tobytes() == images[name].getchannel('A').tobytes(), name)
+    for name, box in [('wreath/wreath', (2, 2, 14, 4.9)), ('wreath/wreath', (2, 2, 4.9, 14)),
+                      ('leaves/tree_leaves', (0, 0, 3, 3))]:
+        check(region(images[name], box).getchannel('A').getextrema() == (255, 255), (name, box))
     check(len({images['present/present_' + str(i)].tobytes() for i in range(1, 21)}) == 20, 'Wrapping designs')
     variants = models.states['present']['variants']['']
     check(len(variants) == 11, 'Gift models')

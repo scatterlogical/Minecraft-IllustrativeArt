@@ -60,9 +60,12 @@ def model_uvs(decor, create):
     return islands
 
 
+def sample(mask, uv):
+    return mask.crop(tuple(round(coord * mask.size[i % 2] / 16) for i, coord in enumerate(uv)))
+
+
 def coverage(mask, uv):
-    coords = tuple(round(coord * mask.size[i % 2] / 16) for i, coord in enumerate(uv))
-    region = mask.crop(coords)
+    region = sample(mask, uv)
     return ImageStat.Stat(region).mean[0] / 255, region.getpixel((region.width // 2, region.height // 2)) > 128
 
 
@@ -106,6 +109,8 @@ def inspect(directory, decor, islands, size):
         for uv in islands.get(key, ()):
             original_mean, original_centre = coverage(original, uv)
             drawn_mean, drawn_centre = coverage(drawn, uv)
+            if sample(original, uv).getextrema()[0] >= 128:
+                require(sample(drawn, uv).getextrema()[0] >= 128, f'{key} incomplete UV {uv}')
             if original_mean > .92:
                 require(drawn_mean >= .91 and (not original_centre or drawn_centre), f'{key} lost UV {uv}')
             elif original_mean > .25:

@@ -48,7 +48,8 @@ module.exports=function equipment(use,color,name) {
       return scale(plate(brass,0,0,2.667,5.333)+strip(brass,0,5.333,5.333,1.334)+
         strip(brass,2.667,4,2.666,1.333)+bar(5.333,2.667,1.334,1.333)+
         plate(dark,5.333,4,3.333,1.333)+bar(6.333,5.333,2.667,1.334)+
-        bar(9,5.333,1.333,2)+strip(brass,6,7,1,1.667)+strip('b94e3c',7,7.667,3.334,.667)+
+        // Extend the thirds of a UV unit to cover the outermost sampled corners at both resolutions.
+        bar(9,5.333,1.333,2)+strip(brass,6,7,1,1.667)+strip('b94e3c',7,7.625,3.375,.75)+
         disk(8,2.65,2.58,'7c876d',10,37,.48)+disk(8,2.65,1.77,'323538',10,-25,.32)+
         polygon([[6.24,3.1],[8.88,.95],[9.21,1.26],[6.72,3.34]],'e6c470')+
         strip('dfc38c',10.667,0,2,2)+strip('dfc38c',12.667,0,2.333,2)+
@@ -61,7 +62,7 @@ module.exports=function equipment(use,color,name) {
     case 'metal_support_top':return scale(box(4,4,8,8));
     case 'diagonal_metal_support':
       return scale(box(0,0,5.333,5.333)+rod(5.667,.333,2.666,4.667)+rod(9,.333,1.333,4.667)+
-        riveted(10.667,0,5.333,1.333)+box(5.333,12.667,3.333,3.333)+rod(9,12.667,1.667,3.333)+
+        riveted(10.625,0,5.375,1.375)+box(5.333,12.667,3.333,3.333)+rod(9,12.667,1.667,3.333)+
         box(0,5.333,16,6.667)+riveted(0,5.333,16,1.667)+riveted(0,10.333,16,1.667));
     case 'diagonal_girder':
       return scale(beam(1,0,6,4)+beam(1,4,6,1)+border(1,5.5,6,3)+box(8.5,5.5,5,5)+
