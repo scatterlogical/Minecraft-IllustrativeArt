@@ -9,6 +9,7 @@ import sys
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
+from zipfile import ZipFile
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from block_register import atm_scope, is_block, recipe_plan, register, stage_blocks
@@ -54,6 +55,45 @@ class Blocks(unittest.TestCase):
                                 cwd=self.root, text=True, capture_output=True)
         self.assertEqual(result.returncode == 0, success, result.stderr)
         return result.stderr
+
+    def test_live_render_targets(self):
+        from build_all import combine
+        from packing import check_render_targets, write_zip
+        from produce import pack
+
+        self.run_build(True)
+        keys = ['block/large_machine/large_wind_generator/base',
+                'block/large_machine/solar_heat_generator/solar_heat_generator']
+        live = ['assets/mekmm/render/large_wind_generator.png', 'assets/mekmm/render/solar_heat_generator.png']
+        rows = [dict(ns='mekmm', key=key, width=128, height=128) for key in keys]
+        job = dict(ns='mekmm', name='Fixture', keys=keys)
+        out = self.root / 'out/example'
+        for size in (64, 128):
+            root = out / 'png' / str(size) / 'assets'
+            for key, fixture in zip(keys, ('rock', 'on')):
+                path = root / 'mekmm/textures' / (key + '.png')
+                path.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(root / 'example/textures/block' / (fixture + '.png'), path)
+            pack(out, 'mekmm', rows, [job], size, standalone_only=True)
+            archive = out / 'dist' / f'Illustrated-mekmm-{size}x.zip'
+            folder = out / f'{size}x'
+            folder.mkdir()
+            shutil.copy2(archive, folder)
+            combine(out, size, ['mekmm'])
+            for file in (archive, out / f'Illustrated-All-{size}x.zip'):
+                with ZipFile(file) as saved:
+                    check_render_targets('mekmm', saved)
+                    data = {key: saved.read(key) for key in saved.namelist()}
+                    for key, target in zip(keys, live):
+                        self.assertEqual(data[target], data['assets/mekmm/textures/' + key + '.png'])
+            data[live[1]] = data[live[0]]
+            write_zip(folder / archive.name, data)
+            with self.assertRaisesRegex(ValueError, 'Different artwork'):
+                combine(out, size, ['mekmm'])
+            del data[live[1]]
+            write_zip(folder / archive.name, data)
+            with self.assertRaisesRegex(ValueError, 'Missing binding'):
+                combine(out, size, ['mekmm'])
 
     def test_connected_scope(self):
         for namespace in ('mekanism', 'mekanismgenerators'):

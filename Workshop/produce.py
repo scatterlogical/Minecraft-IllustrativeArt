@@ -7,7 +7,7 @@ from collections import Counter
 from pathlib import Path
 from xml.etree import ElementTree
 from zipfile import ZIP_STORED
-from packing import encode, asset, scaled_metadata, validate_image, write_zip
+from packing import RENDER_TARGETS, encode, asset, scaled_metadata, validate_image, write_zip
 from inventory import assignments, record, table, ROOT, BACKLOG
 
 HERE = Path(__file__).resolve().parent
@@ -81,7 +81,15 @@ def pack(out, batch, rows, jobs, size, standalone_only=False):
             resources[key] = data
             if row.get('mcmeta'):
                 resources[key + '.mcmeta'] = encode(scaled_metadata(row, size))
-        memory.append([ns, size, len(job['keys']), pixels, round(pixels / 262144, 3)])
+        targets = RENDER_TARGETS.get(ns, {})
+        for block, destination in targets.items():
+            canonical = f'assets/{ns}/textures/{block}.png'
+            if canonical not in resources or destination in resources or canonical + '.mcmeta' in resources:
+                raise ValueError('Invalid standalone render target ' + destination)
+            data = resources[canonical]
+            resources[destination] = data
+            pixels += int.from_bytes(data[16:20], 'big') * int.from_bytes(data[20:24], 'big')
+        memory.append([ns, size, len(job['keys']) + len(targets), pixels, round(pixels / 262144, 3)])
         if full.keys() & resources.keys():
             raise ValueError('Duplicate pack entry')
         if not standalone_only:

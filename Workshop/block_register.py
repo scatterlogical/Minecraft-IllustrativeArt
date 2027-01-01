@@ -11,6 +11,7 @@ from zipfile import ZipFile
 
 from inventory import ROOT, BACKLOG, assignments, record
 from produce import select
+from packing import RENDER_TARGETS, check_render_targets
 
 
 def stage_blocks(root, stage):
@@ -70,12 +71,15 @@ def released(release, ns, plan, omit=()):
             continue
         prefix = f'assets/{ns}/textures/'
         with ZipFile(release / f'{size}x/Illustrated-{ns}-{size}x.zip') as archive:
+            check_render_targets(ns, archive)
             keys = {path[len(prefix):-4] for path in archive.namelist()
                     if path.startswith(prefix) and path.endswith('.png') and is_block(path[len(prefix):], ns)}
             inventories.append(keys)
             for key, digest in hashes.items():
                 png = prefix + key + '.png'
                 members = [png, png + '.mcmeta']
+                if key in RENDER_TARGETS.get(ns, {}):
+                    members.append(RENDER_TARGETS[ns][key])
                 override = 'fusion-overrides/' + png
                 if override in archive.NameToInfo:
                     members.extend([override, override + '.mcmeta'])
@@ -93,7 +97,7 @@ def original_index(mods):
         for file in sorted(mods.glob('*.jar')):
             with ZipFile(file) as archive:
                 for member in archive.namelist():
-                    if '/textures/' in member and member.endswith('.png'):
+                    if ('/textures/' in member or '/render/' in member) and member.endswith('.png'):
                         index[member].append(file.name)
     return index
 
@@ -156,7 +160,8 @@ def register(output, plan, release=None, namespaces=None, mods=None):
         for key in sorted(keys):
             trace = recipes.get(key, {})
             checks = trace.get('checks', {})
-            original = checks.get('original', f'assets/{ns}/textures/{key}.png')
+            source = RENDER_TARGETS.get(ns, {}).get(key, f'assets/{ns}/textures/{key}.png')
+            original = checks.get('original', source)
             evidence = ''
             review = reviews.get(key, {})
             status, todo = 'pending', 'replace legacy artwork'

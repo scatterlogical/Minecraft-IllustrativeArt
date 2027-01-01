@@ -6,6 +6,24 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 LAYOUTS = {'pieced': (5, 1), 'full': (8, 6), 'simple': (4, 4), 'horizontal': (4, 1), 'vertical': (1, 4)}
 
 
+# These two block drawings are bound directly by the Java models, outside the textures directory.
+RENDER_TARGETS = {
+    'mekmm': {
+        'block/large_machine/large_wind_generator/base': 'assets/mekmm/render/large_wind_generator.png',
+        'block/large_machine/solar_heat_generator/solar_heat_generator': 'assets/mekmm/render/solar_heat_generator.png',
+    }
+}
+
+
+def check_render_targets(ns, archive):
+    for key, target in RENDER_TARGETS.get(ns, {}).items():
+        canonical = f'assets/{ns}/textures/{key}.png'
+        if target not in archive.NameToInfo or canonical not in archive.NameToInfo:
+            raise ValueError('Missing binding for ' + target)
+        if archive.read(target) != archive.read(canonical):
+            raise ValueError('Different artwork at ' + target)
+
+
 def encode(value):
     return (json.dumps(value, ensure_ascii=True, separators=(',', ':')) + '\n').encode('ascii')
 

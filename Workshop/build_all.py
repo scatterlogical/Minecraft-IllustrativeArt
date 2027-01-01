@@ -15,7 +15,7 @@ from build_parallel import schedule, workers
 from checkpoints import Checkpoints
 from block_register import register, stage_blocks
 from inventory import ROOT, BACKLOG, assignments, atm_names, record, verify_atm_sources
-from packing import encode
+from packing import check_render_targets, encode
 from produce import select
 
 ATLAS = 'assets/minecraft/atlases/blocks.json'
@@ -75,6 +75,7 @@ def combine(release, size, namespaces):
                     raise ValueError('Duplicate entry for ' + ns)
                 if json.loads(archive.read('pack.mcmeta'))['pack']['pack_format'] != 34:
                     raise ValueError('Wrong pack format for ' + ns)
+                check_render_targets(ns, archive)
                 count = 0
                 for key in sorted(archive.namelist()):
                     if key in ('pack.mcmeta', 'pack.png'):

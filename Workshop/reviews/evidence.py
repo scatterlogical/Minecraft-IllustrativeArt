@@ -16,6 +16,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE.parent))
 from block_register import is_block
+from packing import check_render_targets
 COLUMNS = 16
 SIDE = 56
 PAGE = COLUMNS * 12
@@ -70,6 +71,7 @@ def proof(path, namespace, keys, size, renderer):
     pages = []
     digest = sha256()
     with ZipFile(path) as archive:
+        check_render_targets(namespace, archive)
         prefix = 'assets/' + namespace + '/textures/'
         inventory = {p[len(prefix):-4] for p in archive.namelist() if p.startswith(prefix) and p.endswith('.png')
                      and is_block(p[len(prefix):], namespace)}
