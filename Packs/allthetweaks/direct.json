@@ -1,15 +1,4 @@
 {
-"block/atm_star_block":{
-"kind":"shine",
-"grid":[16,16,1,11],
-"dye":"d53",
-"metadata":{"animation":{"frametime":2}},
-"poses":["a1856758e0d344","6640d7976c1c1c","d8d3755aeb438d","b846cba266cdf5"],
-"indexes":[0,0,0,1,1,1,2,2,2,3,3]
-},
-"block/ender_pearl_block":{"kind":"alloy","grid":[16,16,1,1],"dye":"m33","poses":["7cc9e68182170c"]},
-"block/nether_star_block":{"kind":"shine","grid":[16,16,1,1],"dye":"n90","poses":["7da9f233a8c97d"]},
-"block/trophy_atm":{"kind":"alloy","grid":[32,32,1,1],"dye":"d53","poses":["cc48b0fab36064"]},
 "item/allthecatalystium":{"kind":"token","grid":[16,16,1,1],"dye":"c63","poses":["7c7cb9bb9b0b24"]},
 "item/atm_star":{"kind":"token","grid":[16,16,1,1],"dye":"d53","poses":["61ea9bc1d06dff"]},
 "item/atm_star_shard":{"kind":"tool","grid":[16,16,1,1],"dye":"c53","accent":"d63","opacity":1.0},
