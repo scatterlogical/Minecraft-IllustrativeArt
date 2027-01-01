@@ -1,6 +1,6 @@
 # Block recheck checkpoint
 
-Source commit [3eede53b4b](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/3eede53b4bc78c33561d0ec71a4df3e7d02ea343).
+Source commit [d95b2ec788](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/d95b2ec78859c44428aa23b0a5ac6d84a7de6e68).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -8,8 +8,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 131 | 5,072 | 972 | 169 |
-| Guarded with reports | 93 | 41,273 | 8,361 | 2,220 |
+| Still flagged | 124 | 4,289 | 820 | 111 |
+| Guarded with reports | 100 | 42,119 | 8,513 | 2,278 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -20,15 +20,10 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 
 | Namespace | Paths | Old relief | Old exact grids | Report |
 | --- | ---: | ---: | ---: | --- |
-| evilcraft | 81 | 52 | 19 | Pending |
-| functionalstorage | 67 | 33 | 12 | Pending |
-| justdirethings | 130 | 30 | 11 | Pending |
 | deeperdarker | 97 | 23 | 10 | Pending |
 | draconicevolution | 68 | 31 | 10 | Pending |
 | forbidden_arcanus | 193 | 43 | 8 | Pending |
-| lootr | 20 | 8 | 8 | Pending |
 | morered | 79 | 37 | 8 | Pending |
-| neovitae | 299 | 28 | 8 | Pending |
 | securitycraft | 141 | 17 | 7 | Pending |
 | compactmachines | 21 | 12 | 6 | Pending |
 | iceandfire | 118 | 8 | 6 | Pending |
@@ -149,8 +144,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | vegandelight | 18 | 0 | 0 | Pending |
 | waystones | 22 | 21 | 0 | Pending |
 | xycraft_machines | 202 | 19 | 0 | Pending |
-| xycraft_override | 82 | 1 | 0 | Pending |
-| xycraft_world | 104 | 0 | 0 | Pending |
 
 ## Guarded with reports
 
@@ -188,19 +181,23 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | dyenamics | 180 | 51 | 0 | [Evidence](recheck-world.md) |
 | dyenamicsandfriends | 1,224 | 85 | 14 | [Evidence](recheck-pilot.md) |
 | everythingcopper | 97 | 93 | 19 | [Evidence](recheck-everythingcopper.md) |
+| evilcraft | 86 | 52 | 19 | [Evidence](recheck-evilcraft.md) |
 | excessive_utilities | 708 | 54 | 29 | [Evidence](recheck-excessive_utilities.md) |
 | expandedae | 61 | 5 | 3 | [Evidence](recheck-ae-addons.md) |
 | extendedae | 113 | 34 | 11 | [Evidence](recheck-ae-machines.md) |
 | extradisks | 22 | 2 | 2 | [Evidence](recheck-rs-addons.md) |
 | extrastorage | 22 | 18 | 5 | [Evidence](recheck-rs-addons.md) |
 | farmersdelight | 205 | 171 | 41 | [Evidence](recheck-farmers.md) |
+| functionalstorage | 67 | 33 | 12 | [Evidence](recheck-functionalstorage.md) |
 | handcrafted | 917 | 397 | 0 | [Evidence](recheck-world.md) |
 | herbsandharvest | 527 | 44 | 0 | [Evidence](recheck-herbs.md) |
 | hexcasting | 5 | 1 | 0 | [Evidence](recheck-world.md) |
 | immersiveengineering | 538 | 332 | 94 | [Evidence](recheck-immersive.md) |
 | industrialforegoing | 222 | 196 | 174 | [Evidence](recheck-industrial.md) |
 | interdimensionalwirelesstransmitter | 18 | 17 | 0 | [Evidence](recheck-rs-addons.md) |
+| justdirethings | 130 | 30 | 11 | [Evidence](recheck-justdirethings.md) |
 | little_big_redstone | 73 | 32 | 32 | [Evidence](recheck-little-big-redstone.md) |
+| lootr | 35 | 8 | 8 | [Evidence](recheck-lootr.md) |
 | mcwbridges | 7 | 6 | 0 | [Evidence](recheck-macaw.md) |
 | mcwdoors | 450 | 302 | 62 | [Evidence](recheck-macaw.md) |
 | mcwholidays | 203 | 94 | 19 | [Evidence](recheck-mcwholidays.md) |
@@ -219,6 +216,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | mysticalagriculture | 230 | 58 | 22 | [Evidence](recheck-mysticalagriculture.md) |
 | mysticalautomation | 14 | 1 | 1 | [Evidence](recheck-mysticalautomation.md) |
 | natures_spirit | 68 | 12 | 0 | [Evidence](recheck-track-compat.md) |
+| neovitae | 342 | 28 | 8 | [Evidence](recheck-neovitae.md) |
 | oritech | 431 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | powah | 146 | 66 | 14 | [Evidence](recheck-powah.md) |
 | productivebees | 679 | 74 | 36 | [Evidence](recheck-bees.md) |
@@ -249,3 +247,5 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | twilightforest | 540 | 216 | 40 | [Evidence](recheck-twilight.md) |
 | xnet | 57 | 57 | 36 | [Evidence](recheck-xnet.md) |
 | xtonesreworked | 549 | 0 | 0 | [Evidence](recheck-decor.md) |
+| xycraft_override | 82 | 1 | 0 | [Evidence](recheck-xycraft-override.md) |
+| xycraft_world | 104 | 0 | 0 | [Evidence](recheck-xycraft-world.md) |
