@@ -29,9 +29,13 @@ function strap(x,y,w,h,color,depth,chip=0.57) {
     polygon([[u+lip,v-lip],[u+1.6*lip,v],[u+2*lip,v]],shade(color,depth))+
     polygon([[x+w*0.23,v],[x+w*0.35,y+lip],[x+w*0.45,y+lip],[x+w*0.33,v]],'fff5d8',0.09);
 }
+// A separate UV face needs metal right out to the corners beneath its clipped trim.
+function strapFace(x,y,w,h,color,depth,chip) {
+  return rectangle(x,y,w,h,shade(color,-Math.abs(depth)))+strap(x,y,w,h,color,depth,chip);
+}
 function corners(color,r=5,d=10) {
   let body='';
   for(let i=0;i<4;i++) body+=turn(i*90,bolt(d,d,r,color));
   return body;
 }
-module.exports={outline,disk,bolt,rim,tube,strap,corners};
+module.exports={outline,disk,bolt,rim,tube,strap,strapFace,corners};
