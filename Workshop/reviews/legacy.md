@@ -6,8 +6,8 @@ and Fusion declarations matched. All 2,221 other texture SVGs were byte-identica
 
 I inspected contact sheets covering all block paths at the 128x setting, using the first cell for connected sheets.
 I also inspected the first, middle and last frames of all 54 animations at both sizes. I obtained the nine
-hash-checked mod archives, including the bundle containing Create Thrusters. Of the 1,897 paths, 1,895 had matching
-stock PNGs. I checked coverage and proportions against those sources, then compared representative and high-difference
+hash-checked mod archives, including the bundle containing Create Thrusters. The archives supplied 1,895 originals.
+Scatternauts supplied the two additional overlays. I checked coverage and proportions against those sources, then compared representative and high-difference
 pairs visually. I fitted 349 paths to additional UV masks, rebuilt the affected packs and reviewed the changed sheets.
 The masks store coordinates and a base colour. Generation requires no original art files.
 
@@ -30,8 +30,8 @@ markings than stock. The burner emblem spans several islands and needs an assemb
 
 Checked ore hosts, pipe cap strips, active orange rotors and idle steel faces. I restored a solid blue face to
 the configurable tank and narrowed the lock overlay to its two lower corners. The machine badges intentionally use
-more space than the small stock markings. The two runic_multis front overlays lacked stock matches in 2.5.11.
-I checked those against the previous pack and each other.
+more space than the small stock markings. I compared the two runic_multis faces against the Scatternauts overlays.
+Replaced the earlier motifs with recessed dark runes at rest and pulsing purple in operation.
 
 ## Modern Dynamics (4)
 

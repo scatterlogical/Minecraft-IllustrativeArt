@@ -3,7 +3,7 @@
 I inspected 40 packs using compact sheets across the 3,517 paths and larger selected pairs against the mod textures.
 The first sheets lacked several Supplementaries animation previews. I rechecked representative replacements, including
 the target, active cog and Lumisene. I also checked high coverage differences before and after the second pass.
-Structurize's blocktagsubstitution had no matching stock PNG. The preview sheets show individual faces or first frames.
+I decoded the damaged Structurize reference with Sharp in tolerant mode. The preview sheets show individual faces or first frames.
 They cannot establish how moving parts, tinting or layered models will appear in Minecraft.
 
 The table identifies local changes and visible corrections from the shared UV and animation passes. A retained design
@@ -32,7 +32,7 @@ means I made no further pack-specific adjustment.
 | starbunclemania | 14 | The stonecutter looked wooden. Replaced its side with a short violet housing and gave the top a recessed blade slot. Checked the pot grate separately. |
 | stevescarts | 82 | Retained the differently coloured detector bands, powered and inactive cart assemblies and crystal upgrade insets. |
 | storagedelight | 398 | Inspected the full cabinet families. Drawer pulls, shelf openings, glass and pantry panels stay identifiable from birch through crimson and warped. |
-| structurize | 194 | The cactus door and trapdoor had plain square openings. Revised cutouts restore their centre detail. Checked shingles, diagonals and timber infill. |
+| structurize | 194 | The cactus door and trapdoor had plain square openings. Revised cutouts restore their centre detail. Checked shingles, diagonals and timber infill. The block tag substitution marker retains the crossed tools in purple in place of the original yellow on blue. |
 | supplementaries | 629 | Checked presents, digits, sign arrows, flags and lamps. The first awning side filled its empty lower area. The revised strip clears that space. Reviewed repaired animation samples separately. Reinstated cutouts on the non-square book and sign maps. Verified that empty frame lists use sequential playback. |
 | sushigocrafting | 40 | Matched both avocado cuts to the same end grain. Replaced repeated flowering stems with five crop families. Enlarged seedlings, added cucumber stakes, rice blades and side blossoms after the first comparison. |
 | tempad | 12 | Retained the metronome end dial, time-door projector maps and orange active insert. The workbench islands remain separate. |

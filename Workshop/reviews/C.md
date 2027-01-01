@@ -2,8 +2,8 @@
 
 I inspected contact sheets covering all 7,682 paths at thumbnail size and compared up to ten evenly spaced
 examples per pack against available mod originals. I checked extra families at larger scale where a material,
-symbol or device state looked wrong. Eight original images were unavailable for comparison. The notes below
-identify those gaps. This review covers the first shared render and the focused changes in the C module.
+symbol or device state looked wrong. I checked the last eight references separately, including two
+Scatternauts flower overlays. This review covers the first shared render and the focused changes in the C module.
 The common UV, material and animation passes can affect other faces.
 
 I rerendered the 239 focused changes at 128x and checked their dimensions and metadata against the previous
@@ -23,7 +23,7 @@ selection or shader behaviour. Where no adjustment is described, I made no addit
 | modularrouters | 10 | Open and closed ports read separately through the blue socket and dark cover. The template keeps its opening. Check the red active front against its model overlay. |
 | moonlight | 14 | Milk, honey and XP have distinct values. The potion stays neutral for tinting. Spawn box variants use coloured figure badges in place of the original face symbols. |
 | morered | 79 | The teal and yellow network arms, red logic junctions and bundled strips retain their orientation. The hex display segments stay separate at thumbnail size. |
-| mysticalagriculture | 230 | Replaced 24 smooth storage faces with rough essence, bevelled gemstone and horizontal ingot treatments. Rechecked the colour tiers. Flower silhouettes and spawner bars remain legible. Entro and xychorium gem flowers lacked original images. |
+| mysticalagriculture | 230 | Replaced 24 smooth storage faces with rough essence, bevelled gemstone and horizontal ingot treatments. Rechecked the colour tiers. Flower silhouettes and spawner bars remain legible. Checked the five stacked xychorium gem flower variants. Replaced the Entro flower with a smaller emerald bud on folded leaves. |
 | mysticalautomation | 14 | Checked all seven idle and running pairs. Green symbols shift to teal across the star, book, leaves and drop. The fertiliser casing has more exposed machinery. |
 | natures_spirit | 68 | This group contains compatibility track pieces. The portal and mip sheets show separate wood and rail strips. The crossing layout needs a test on an actual junction. |
 | naturesaura | 109 | Ancient bark, end grain, planks and the rail were distinct. The animal, flower and potion devices share a central gem treatment that makes the fronts harder to tell apart. |
@@ -32,8 +32,8 @@ selection or shader behaviour. Where no adjustment is described, I made no addit
 | occultism | 114 | All chalk signs retain open space around the strokes. The candles have a strong cream silhouette. Confirm flames and the sacrificial bowl on their models. |
 | offroad | 11 | Checked the bearing aperture, gearbox, suspension spring and two tyre sheets. Sidewalls are much smoother than stock. Wheel tread needs a rolling-model check. |
 | oritechthings | 7 | The add-on sheets retain separate copper, green and cyan details. The processing unit has a central collar. The same coloured edge may be sampled differently on rotated models. |
-| parcool | 1 | The zipline hook has separated timber and grey hardware regions. No original sprite was available. The clamp position needs a model comparison. |
-| pipez | 5 | Energy, fluid, gas and item pipes are copper, blue, green and yellow. Universal is neutral. Inspected all five UV sheets without originals. Check straight, elbow and multi-way connections in game. |
+| parcool | 1 | The zipline hook has separated timber and grey hardware regions. The painted strips correspond to the stock sheet. Retained the layout. Check clamp placement on the model. |
+| pipez | 5 | Energy, fluid, gas and item pipes are copper, blue, green and yellow. Universal is neutral. Checked all five sets of branch regions against the mod originals and kept the layouts. Check straight, elbow and multi-way connections in game. |
 | pneumaticcraft | 72 | Compared the aerial interface, chest panels, compressed masonry, reinforced brick, frame and lagging. The frame centre stays clear. Some chest faces are broad, plain metal. |
 | powah | 107 | Reworked 37 faces after the first pass hid the energy tiers. Checked rotating ender indicators, tier lamps, solar grids and generator cores. Poor, regular and dense uraninite now differ by deposit size and count on both rock hosts. |
 | productivebees | 679 | The repeated hive fronts keep their entrance and coloured lip across timber families. Reviewed front and side pieces, the honey overlay and the comb palette. Confirm the seam between stacked hive sections on the model. |

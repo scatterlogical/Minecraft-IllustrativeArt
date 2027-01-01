@@ -1,7 +1,7 @@
 # Block review from Actually Additions through Dyson Cube Project
 
-I inspected thumbnail pairs for 8,795 block paths from 70 packs. The comparisons cover 8,778 original
-mod images. The 17 Create Georesonance originals were unavailable. I used larger samples to check
+I inspected thumbnail pairs for 8,795 block paths from 70 packs. The first comparison covered 8,778 originals.
+I checked the remaining 17 Create GeoResonance originals separately. I used larger samples to check
 the old artwork, the first shared render and the focused revisions. Animated previews show the first
 frame. The dense sheets use 18 to 22 pixel thumbnails, so they show misplaced colour, lost shapes and
 large gaps more reliably than fine details.
@@ -71,7 +71,7 @@ glass and UV refinements. Rows without a further adjustment received the shared 
 | create_submarine | 66 | Reviewed the coloured floats, hatches, vents and propeller islands. The diffuser initially covered the entire sheet. The shared pass cut this back to about 20% versus 18% in stock. The illustrated details inside those small islands still need model inspection. |
 | createaddition | 75 | Compared accumulator, connector, brass variants, coils and heater. The red connector arms and dark heater openings remain distinct. On the small heater atlas the copper highlights compete with the tiny hot areas. |
 | createdeliveryrequired | 23 | The market, terminal and creative price devices use different rim colours and panel signs. The P2P front reads as three bars and four status lamps where stock has a dark display. |
-| creategeoresonance | 17 | Reviewed all 17 generated faces against the prior artwork only. Magnetite and galena differ in value, and the waveform plate separates the projector from the press. No matching stock images were available. |
+| creategeoresonance | 17 | Compared all 17 faces with stock. Magnetite and galena differ in value. I refitted the brass block and four hammer pieces after finding incorrect painted areas. The pole and body side share one banded metal face. |
 | createpropulsion | 61 | Compared thrusters, fuel states, blades and glass. A filled blue panel obscured the tank opening. The shared pass brought the single window to the original 12.5% coverage. Raw platinum is much more cyan than stock. |
 | createtransmission | 5 | The chain runs looked like flat diagonal plates. Added a repeating four or six tread belt with bright direction marks. Checked the two casings and narrow scroll strip separately. The moving join still needs a model test. |
 | crittersandcompanions | 2 | The pale silk cocoon sheet retains the ring and small corner islands. The sea bunny slime shifts from speckled green to a larger translucent patch. Verify tint under water. |

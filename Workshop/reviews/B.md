@@ -28,8 +28,8 @@ Where a note describes the result without a further change, I kept the first sha
 | framedblocks | 24 | Kept the X brace, torch slivers and target readable. Cut five masks back to their used regions. Thin corners need a check on sloped frames. |
 | ftbquests | 12 | Energy and loot inputs looked like masonry. Replaced them with a bolt and a braced crate, added slatted ports and separated the detector lamps. Kept the animated barrier sheets. |
 | functionalstorage | 67 | Several woods lost their storage divisions. Rebuilt drawer fronts with one, two or four recesses and restrained handles. Checked the separate fluid and framed variants. |
-| gastronomancy | 1 | Reviewed the packer sheet as an atlas. It retains separate food and casing regions. The mod PNG was unavailable, so placement on the packer still needs a direct comparison. |
-| gatezero | 3 | Air mail, enamel and the shipping forecast have different silhouettes. I could not obtain these three originals. The current check covers the generated faces only. |
+| gastronomancy | 1 | Reviewed the packer sheet as an atlas. It retains separate food and casing regions. Compared the 128 by 256 sheet with the original. Both cover 68.1% by mean opacity. Kept the layout. |
+| gatezero | 3 | The original sheets supply colours by region. Replaced three whole-face motifs with the 24 enamel swatches in three rows and four quadrants apiece for air mail and shipping forecast. Rechecked all three layouts. |
 | handcrafted | 917 | Compared wood families, bench islands, drawers, bed sheets, books and trophies. Refitted 156 cutouts. The thinnest trim and shelf islands are hard to judge without the furniture models. |
 | herbsandharvest | 527 | Looked through seedlings, ripe fruit, cheese, jars and plated foods. Replaced two fluid strips, refined 114 cutouts and stopped treating dessert holly as a full leaf block. |
 | hexcasting | 5 | Violet rail heads and end caps remain distinct. Two track masks required adjustment. The track joints need an assembled view. |
@@ -44,7 +44,7 @@ Where a note describes the result without a further change, I kept the first sha
 | interdimensionalwirelesstransmitter | 18 | Checked all dye variants along the narrow upper strip. Adjusted a mask. Their low coverage follows the atlas layout. |
 | interiors | 23 | The chair backs looked like painted boards. Switched the upholstery to a woven surface. The foot, kelp parts and seatwood retain their own treatments. |
 | justdirethings | 130 | Checked tier changes, time crystals, fluid placers, flame and skull faces. Corrected 11 masks, the moving fluid and an intentionally invisible gate texture. |
-| kubejs | 56 | The cells separate by colour, with distinct air, water and detector motifs. Changed four fluids. Only nine of 56 stock PNGs were available, so 47 are reviewed from generated sheets alone. |
+| kubejs | 56 | The cells separate by colour, with distinct air, water and detector motifs. Changed four fluids. The last 47 references exposed a layout error. Rebuilt 37 full-face drive textures as small contacts and lamps. Verified that each fits the top-left six by two texels of a 16 by 16 face at both sizes. |
 | laserbridges | 6 | Five cutouts needed to follow the corners of the fence sources. The pane has open space around the white glints. Check joins where beam and fence meet. |
 | laserio | 4 | The gold and grey connectors stay distinct. The two node sheets use little of their full rectangles. Their relative placement merits a model check. |
 | ldlib2 | 4 | The thin bloom lines were too faint relative to the coil. Added a translucent warm backing to the two emissive layers. Their brightness with shaders remains untested. |
