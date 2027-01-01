@@ -1,0 +1,197 @@
+{
+  "keys": [
+    "creative_screenframe_icon",
+    "effects/blueglow",
+    "effects/floatingsphere",
+    "effects/redglow",
+    "effects/yellowglow",
+    "logic/machineanalogtop",
+    "logic/machinecountertop",
+    "logic/machineinvchecker",
+    "logic/machinelogictop",
+    "logic/machineoutput",
+    "logic/machineoutput_0",
+    "logic/machineoutput_1",
+    "logic/machineoutput_2",
+    "logic/machineoutput_3",
+    "logic/machineoutput_4",
+    "logic/machineoutput_5",
+    "logic/machineoutput_6",
+    "logic/machineoutput_7",
+    "logic/machineoutput_8",
+    "logic/machineoutput_9",
+    "logic/machineoutput_a",
+    "logic/machineoutput_b",
+    "logic/machineoutput_c",
+    "logic/machineoutput_d",
+    "logic/machineoutput_e",
+    "logic/machineoutput_f",
+    "logic/machineredstonereceiver",
+    "logic/machineredstonetransmitter",
+    "logic/machinesensor",
+    "logic/machinesequencertop",
+    "logic/machinetimertop",
+    "logic/machinewiretop",
+    "machinebeamer",
+    "machinebeameroff",
+    "machinecrafter1",
+    "machinecrafter2",
+    "machinecrafter3",
+    "machinedestinationanalyzer",
+    "machinedialingdevice",
+    "machineenvironmentalcontroller",
+    "machinematterbooster",
+    "machinereceiver",
+    "machinescreencontroller",
+    "machinesimpledialer",
+    "machinespawner",
+    "machineteleporter",
+    "machineteleporterunknown",
+    "machineteleporterwarn",
+    "machinetransmitter",
+    "screenframe_icon",
+    "tank0",
+    "tank1",
+    "tank2",
+    "tank3",
+    "tank4",
+    "tank5",
+    "tank6",
+    "tank7",
+    "tank8"
+  ],
+  "motion": {
+    "logic/machineoutput_0": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "logic/machineoutput_1": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "logic/machineoutput_2": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "logic/machineoutput_3": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "logic/machineoutput_4": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "logic/machineoutput_5": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "logic/machineoutput_6": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "logic/machineoutput_7": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "logic/machineoutput_8": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "logic/machineoutput_9": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "logic/machineoutput_a": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "logic/machineoutput_b": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "logic/machineoutput_c": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "logic/machineoutput_d": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "logic/machineoutput_e": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "logic/machineoutput_f": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "machinereceiver": {
+      "count": 10,
+      "animation": {
+        "frametime": 3
+      }
+    },
+    "machinespawner": {
+      "count": 10,
+      "animation": {
+        "frametime": 3
+      }
+    },
+    "machineteleporter": {
+      "count": 10,
+      "animation": {
+        "frametime": 3
+      }
+    },
+    "machineteleporterunknown": {
+      "count": 10,
+      "animation": {
+        "frametime": 3
+      }
+    },
+    "machineteleporterwarn": {
+      "count": 10,
+      "animation": {
+        "frametime": 3
+      }
+    },
+    "machinetransmitter": {
+      "count": 10,
+      "animation": {
+        "frametime": 3
+      }
+    }
+  }
+}
