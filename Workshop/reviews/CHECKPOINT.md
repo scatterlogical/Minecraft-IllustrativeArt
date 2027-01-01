@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [6556cfdda1](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/6556cfdda189f12dc4b2052bd241e0a4bac3ed23).
+Source commit [ec5fcb134f](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/ec5fcb134f1dfcf0ffba14fd30dca26cc46368b1).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 117 | 3,256 | 661 | 88 |
-| Guarded with reports | 107 | 43,503 | 8,672 | 2,301 |
+| Still flagged | 112 | 3,185 | 616 | 67 |
+| Guarded with reports | 112 | 43,574 | 8,717 | 2,322 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -25,16 +25,11 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | draconicevolution | 68 | 31 | 10 | Pending |
 | morered | 79 | 37 | 8 | Pending |
 | securitycraft | 141 | 17 | 7 | Pending |
-| compactmachines | 21 | 12 | 6 | Pending |
 | iceandfire | 118 | 8 | 6 | Pending |
 | coasterfins | 23 | 10 | 5 | Pending |
-| hostilenetworks | 11 | 6 | 5 | Pending |
-| create_central_kitchen | 15 | 15 | 4 | Pending |
-| utilitarian | 19 | 8 | 4 | Pending |
 | apotheosis | 20 | 13 | 3 | Pending |
 | domum_ornamentum | 53 | 8 | 3 | Pending |
 | integrateddynamics | 49 | 10 | 3 | Pending |
-| allthetweaks | 5 | 4 | 2 | Pending |
 | ars_additions | 30 | 17 | 2 | Pending |
 | create_dragons_plus | 6 | 2 | 2 | Pending |
 | kubejs | 56 | 5 | 2 | Pending |
@@ -151,6 +146,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | aether | 82 | 54 | 21 | [Evidence](recheck-aether.md) |
 | allthecompressed | 14 | 9 | 0 | [Evidence](recheck-pilot.md) |
 | allthemodium | 124 | 59 | 26 | [Evidence](recheck-world.md) |
+| allthetweaks | 5 | 4 | 2 | [Evidence](recheck-allthetweaks.md) |
 | another_furniture | 18 | 0 | 0 | [Evidence](recheck-pilot.md) |
 | appmek | 1 | 1 | 0 | [Evidence](recheck-mek-addons.md) |
 | aquaculture | 6 | 5 | 2 | [Evidence](recheck-pilot.md) |
@@ -166,8 +162,10 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | cataclysm | 142 | 53 | 31 | [Evidence](recheck-cataclysm.md) |
 | chipped | 12,040 | 0 | 0 | [Evidence](recheck-decor.md) |
 | chisel | 5,050 | 0 | 0 | [Evidence](recheck-decor.md) |
+| compactmachines | 21 | 12 | 6 | [Evidence](recheck-compactmachines.md) |
 | cookingforblockheads | 183 | 115 | 18 | [Evidence](recheck-cooking.md) |
 | create | 977 | 669 | 135 | [Evidence](recheck-create.md) |
+| create_central_kitchen | 15 | 15 | 4 | [Evidence](recheck-create_central_kitchen.md) |
 | create_dd | 20 | 20 | 0 | [Evidence](recheck-track-compat.md) |
 | create_enchantment_industry | 34 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | createaddition | 75 | 72 | 21 | [Evidence](recheck-createaddition.md) |
@@ -190,6 +188,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | handcrafted | 917 | 397 | 0 | [Evidence](recheck-world.md) |
 | herbsandharvest | 527 | 44 | 0 | [Evidence](recheck-herbs.md) |
 | hexcasting | 5 | 1 | 0 | [Evidence](recheck-world.md) |
+| hostilenetworks | 11 | 6 | 5 | [Evidence](recheck-hostilenetworks.md) |
 | immersiveengineering | 538 | 332 | 94 | [Evidence](recheck-immersive.md) |
 | industrialforegoing | 222 | 196 | 174 | [Evidence](recheck-industrial.md) |
 | interdimensionalwirelesstransmitter | 18 | 17 | 0 | [Evidence](recheck-rs-addons.md) |
@@ -246,6 +245,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | tfc | 100 | 0 | 0 | [Evidence](recheck-track-compat.md) |
 | titanium | 6 | 0 | 0 | [Evidence](recheck-industrial.md) |
 | twilightforest | 540 | 216 | 40 | [Evidence](recheck-twilight.md) |
+| utilitarian | 19 | 8 | 4 | [Evidence](recheck-utilitarian.md) |
 | xnet | 57 | 57 | 36 | [Evidence](recheck-xnet.md) |
 | xtonesreworked | 549 | 0 | 0 | [Evidence](recheck-decor.md) |
 | xycraft_machines | 202 | 19 | 0 | [Evidence](recheck-xycraft-machines.md) |
