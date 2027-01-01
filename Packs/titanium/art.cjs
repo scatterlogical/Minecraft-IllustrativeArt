@@ -6,10 +6,7 @@ module.exports=kit=>{
   const n=key.split('/').pop(),has=x=>n.includes(x),folder=x=>key.includes('/'+x+'/')
   const item=key.startsWith('item/'),index=Number(n.match(/[0-9]+$/)?.[0]||0)
   const c=f.hueFor(key,q)
-  if(!item){
-   if(folder('creative'))return has('side')?f.control(v,f.bolt(q)):slab(has('top')?v:d)
-   return folder('resource')?f.neutral(slab(q)):has('side')?f.strip(s):slab(s)
-  }
+  if(!item)throw Error('Expected an item '+key)
   if(folder('tool')){
    const head=n.split('_')[1],size=head==='hammer'?104:['axe','hoe'].includes(head)?112:128
    if(has('handle'))return f.neutral(small(rot(39,plate(q,56,head==='sword'?77:32,16,head==='sword'?45:90)),

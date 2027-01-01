@@ -1,0 +1,876 @@
+{
+  "keys": [
+    "advanced_black_hole_tank_front",
+    "advanced_black_hole_unit_front",
+    "animal_growth_increaser_front",
+    "animal_independence_selector_front_back",
+    "animal_independence_selector_side",
+    "animal_resource_harvester_back",
+    "animal_resource_harvester_side",
+    "animal_stock_increaser_front_back",
+    "animal_stock_increaser_side",
+    "base/advanced/bottom",
+    "base/advanced/side",
+    "base/advanced/top",
+    "base/bottom",
+    "base/bottom_pity",
+    "base/pity/bottom",
+    "base/pity/side",
+    "base/pity/top",
+    "base/side",
+    "base/side_pity",
+    "base/simple/bottom",
+    "base/simple/side",
+    "base/simple/top",
+    "base/supreme/bottom",
+    "base/supreme/side",
+    "base/supreme/side_alt",
+    "base/supreme/top",
+    "base/top",
+    "base/top_pity",
+    "biofuel_generator_side",
+    "biofuel_generator_top",
+    "bioreactor_side",
+    "bioreactor_top",
+    "black_hole_controller_top",
+    "black_hole_tank_side",
+    "black_hole_tank_side_overlay",
+    "black_hole_unit_controller_side",
+    "black_hole_unit_label",
+    "black_hole_unit_side",
+    "black_hole_unit_top",
+    "block_destroyer_back",
+    "block_destroyer_side",
+    "block_placer_back",
+    "block_placer_side",
+    "catears",
+    "common_black_hole_tank_front",
+    "common_black_hole_unit_front",
+    "conveyor_black",
+    "conveyor_blinking_upgrade",
+    "conveyor_bouncing_upgrade_east",
+    "conveyor_bouncing_upgrade_north",
+    "conveyor_bouncing_upgrade_south",
+    "conveyor_bouncing_upgrade_west",
+    "conveyor_color",
+    "conveyor_color_fast",
+    "conveyor_color_inverted",
+    "conveyor_color_inverted_fast",
+    "conveyor_detection_upgrade",
+    "conveyor_dropping_upgrade",
+    "crop_recolector_back",
+    "crop_recolector_side",
+    "dark_glass",
+    "dark_glass_ctm",
+    "dissolution_chamber_front",
+    "dye_mixer_front",
+    "dye_mixer_top",
+    "enchantment_aplicator_front",
+    "enchantment_aplicator_side",
+    "enchantment_aplicator_top",
+    "enchantment_extractor_front",
+    "enchantment_extractor_side",
+    "enchantment_extractor_top",
+    "enchantment_invoker_front",
+    "enchantment_invoker_side",
+    "enchantment_invoker_top",
+    "enchantment_refiner_top",
+    "energy_field_provider_side",
+    "fluid_collector_front",
+    "fluid_collector_side",
+    "fluid_crafter_side",
+    "fluid_crafter_top",
+    "fluid_laser_base_side",
+    "fluid_placer_front",
+    "fluid_placer_side",
+    "fluid_pump_bottom",
+    "fluid_pump_side",
+    "fluiddictionary_side",
+    "fluids/biofuel_flow",
+    "fluids/biofuel_still",
+    "fluids/essence_flow",
+    "fluids/essence_still",
+    "fluids/ether_gas_flow",
+    "fluids/ether_gas_still",
+    "fluids/latex_flow",
+    "fluids/latex_still",
+    "fluids/meat_flow",
+    "fluids/meat_still",
+    "fluids/milk_flow",
+    "fluids/milk_still",
+    "fluids/pink_slime_flow",
+    "fluids/pink_slime_still",
+    "fluids/raw_ore_meat_flow",
+    "fluids/raw_ore_meat_still",
+    "fluids/sewage_flow",
+    "fluids/sewage_still",
+    "fluids/sludge_flow",
+    "fluids/sludge_still",
+    "froster",
+    "generators/generator_front_crimed",
+    "generators/generator_front_culinary",
+    "generators/generator_front_death",
+    "generators/generator_front_disenchantment",
+    "generators/generator_front_ender",
+    "generators/generator_front_explosive",
+    "generators/generator_front_frosty",
+    "generators/generator_front_furnace",
+    "generators/generator_front_halitosis",
+    "generators/generator_front_magmatic",
+    "generators/generator_front_meatallurgic",
+    "generators/generator_front_netherstar",
+    "generators/generator_front_pink",
+    "generators/generator_front_potion",
+    "generators/generator_front_rocket",
+    "generators/generator_front_slimey",
+    "generators/generator_side",
+    "generators/generator_side_crimed",
+    "generators/generator_side_culinary",
+    "generators/generator_side_death",
+    "generators/generator_side_disenchantment",
+    "generators/generator_side_ender",
+    "generators/generator_side_explosive",
+    "generators/generator_side_frosty",
+    "generators/generator_side_furnace",
+    "generators/generator_side_halitosis",
+    "generators/generator_side_magmatic",
+    "generators/generator_side_meatallurgic",
+    "generators/generator_side_netherstar",
+    "generators/generator_side_pink",
+    "generators/generator_side_potion",
+    "generators/generator_side_rocket",
+    "generators/generator_side_slimey",
+    "hydrator_side",
+    "hydroponic_bed_side",
+    "hydroponic_bed_top",
+    "infinity_charger_side",
+    "item_splitter",
+    "laser_base_bottom",
+    "laser_base_side",
+    "laser_base_top",
+    "laser_drill_back",
+    "laser_drill_bottom",
+    "laser_drill_front",
+    "laser_drill_top",
+    "latex_processing_unit_front",
+    "lava_fabricator_side",
+    "lava_fabricator_top",
+    "material_stonework_front",
+    "mechanical_dirt_side",
+    "mechanical_dirt_top",
+    "mob_detector_back",
+    "mob_detector_side",
+    "mob_duplicator_side",
+    "mob_duplicator_top",
+    "mob_relocator_back",
+    "mob_slaughter_factory_back",
+    "mob_slaughter_factory_side",
+    "mycelial",
+    "mycelial_clean",
+    "nose",
+    "ore_fermenter",
+    "ore_processor_front",
+    "ore_processor_side",
+    "ore_sieve",
+    "ore_washer",
+    "oredictionary_converter_side",
+    "oredictionary_converter_top",
+    "petrified_fuel_generator_front",
+    "pink_slime_block",
+    "pitiful_fuel_generator_front",
+    "pity_black_hole_tank_front",
+    "pity_black_hole_unit_front",
+    "plant_fertilizer_back",
+    "plant_fertilizer_side",
+    "plant_interactor_front",
+    "plant_interactor_side",
+    "plant_sower_side",
+    "plant_sower_top",
+    "potion_enervator_back",
+    "potion_enervator_front",
+    "potion_enervator_side",
+    "protein_generator_side",
+    "protein_generator_top",
+    "proteinreactor_side",
+    "proteinreactor_top",
+    "reactor_front_mycelial",
+    "reactor_side_mycelial",
+    "reactor_top_mycelial",
+    "resourceful_furnace_front",
+    "sewage_composter_side",
+    "sewer_side",
+    "sewer_top",
+    "simple_black_hole_tank_front",
+    "simple_black_hole_unit_front",
+    "simulated_hydroponic_bed_side",
+    "sludge_refiner_side",
+    "sludge_refiner_top",
+    "spores_recreator_front",
+    "spores_recreator_top",
+    "stasis_chamber_side",
+    "supreme_black_hole_tank_front",
+    "supreme_black_hole_unit_front",
+    "transporters/fluid",
+    "transporters/item",
+    "transporters/particle",
+    "transporters/world",
+    "tree_fluid_extractor_back",
+    "villager_trade_exchanger_front",
+    "water_condensator_side",
+    "water_condensator_top",
+    "water_resources_collector_bottom",
+    "water_resources_collector_side",
+    "wither_builder_side",
+    "wither_builder_top"
+  ],
+  "motion": {
+    "animal_growth_increaser_front": {
+      "count": 8,
+      "animation": {}
+    },
+    "animal_independence_selector_front_back": {
+      "count": 9,
+      "animation": {}
+    },
+    "animal_resource_harvester_back": {
+      "count": 19,
+      "animation": {}
+    },
+    "animal_stock_increaser_front_back": {
+      "count": 8,
+      "animation": {}
+    },
+    "block_destroyer_back": {
+      "count": 6,
+      "animation": {}
+    },
+    "block_placer_back": {
+      "count": 6,
+      "animation": {}
+    },
+    "conveyor_color": {
+      "count": 8,
+      "animation": {
+        "frametime": 1,
+        "interpolate": true
+      }
+    },
+    "conveyor_color_fast": {
+      "count": 4,
+      "animation": {
+        "interpolate": true
+      }
+    },
+    "conveyor_color_inverted": {
+      "count": 8,
+      "animation": {
+        "frametime": 1,
+        "frames": [
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "interpolate": true
+      }
+    },
+    "conveyor_color_inverted_fast": {
+      "count": 4,
+      "animation": {
+        "frames": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "interpolate": true
+      }
+    },
+    "crop_recolector_back": {
+      "count": 3,
+      "animation": {}
+    },
+    "dye_mixer_front": {
+      "count": 10,
+      "animation": {}
+    },
+    "energy_field_provider_side": {
+      "count": 20,
+      "animation": {}
+    },
+    "fluid_pump_bottom": {
+      "count": 8,
+      "animation": {}
+    },
+    "fluids/biofuel_flow": {
+      "count": 16,
+      "animation": {
+        "frametime": 3
+      },
+      "flow": true
+    },
+    "fluids/biofuel_still": {
+      "count": 20,
+      "animation": {
+        "frametime": 2,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    "fluids/essence_flow": {
+      "count": 16,
+      "animation": {
+        "frametime": 3
+      },
+      "flow": true
+    },
+    "fluids/essence_still": {
+      "count": 20,
+      "animation": {
+        "frametime": 2,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    "fluids/ether_gas_flow": {
+      "count": 39,
+      "animation": {
+        "frametime": 3
+      },
+      "flow": true
+    },
+    "fluids/ether_gas_still": {
+      "count": 49,
+      "animation": {
+        "frametime": 2,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    "fluids/latex_flow": {
+      "count": 16,
+      "animation": {
+        "frametime": 3
+      },
+      "flow": true
+    },
+    "fluids/latex_still": {
+      "count": 20,
+      "animation": {
+        "frametime": 2,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    "fluids/meat_flow": {
+      "count": 16,
+      "animation": {
+        "frametime": 3
+      },
+      "flow": true
+    },
+    "fluids/meat_still": {
+      "count": 20,
+      "animation": {
+        "frametime": 2,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    "fluids/milk_flow": {
+      "count": 32,
+      "animation": {},
+      "flow": true
+    },
+    "fluids/milk_still": {
+      "count": 32,
+      "animation": {
+        "frametime": 2
+      }
+    },
+    "fluids/pink_slime_flow": {
+      "count": 16,
+      "animation": {
+        "frametime": 3
+      },
+      "flow": true
+    },
+    "fluids/pink_slime_still": {
+      "count": 20,
+      "animation": {
+        "frametime": 2,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    "fluids/raw_ore_meat_flow": {
+      "count": 16,
+      "animation": {
+        "frametime": 3
+      },
+      "flow": true
+    },
+    "fluids/raw_ore_meat_still": {
+      "count": 20,
+      "animation": {
+        "frametime": 2,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    "fluids/sewage_flow": {
+      "count": 16,
+      "animation": {
+        "frametime": 3
+      },
+      "flow": true
+    },
+    "fluids/sewage_still": {
+      "count": 20,
+      "animation": {
+        "frametime": 2,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    "fluids/sludge_flow": {
+      "count": 39,
+      "animation": {
+        "frametime": 3
+      },
+      "flow": true
+    },
+    "fluids/sludge_still": {
+      "count": 39,
+      "animation": {
+        "frametime": 2,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    "froster": {
+      "count": 4,
+      "animation": {}
+    },
+    "laser_drill_back": {
+      "count": 20,
+      "animation": {}
+    },
+    "material_stonework_front": {
+      "count": 4,
+      "animation": {}
+    },
+    "mob_detector_back": {
+      "count": 16,
+      "animation": {}
+    },
+    "mob_relocator_back": {
+      "count": 4,
+      "animation": {}
+    },
+    "mob_slaughter_factory_back": {
+      "count": 3,
+      "animation": {}
+    },
+    "ore_fermenter": {
+      "count": 10,
+      "animation": {
+        "frametime": 3,
+        "interpolate": true
+      }
+    },
+    "ore_processor_front": {
+      "count": 4,
+      "animation": {}
+    },
+    "ore_sieve": {
+      "count": 4,
+      "animation": {
+        "interpolate": true
+      }
+    },
+    "plant_fertilizer_back": {
+      "count": 8,
+      "animation": {}
+    },
+    "plant_interactor_front": {
+      "count": 10,
+      "animation": {}
+    },
+    "reactor_front_mycelial": {
+      "count": 2,
+      "animation": {
+        "interpolate": true,
+        "frametime": 40
+      }
+    },
+    "reactor_side_mycelial": {
+      "count": 2,
+      "animation": {
+        "interpolate": true,
+        "frametime": 40
+      }
+    },
+    "reactor_top_mycelial": {
+      "count": 2,
+      "animation": {
+        "interpolate": true,
+        "frametime": 40
+      }
+    },
+    "tree_fluid_extractor_back": {
+      "count": 3,
+      "animation": {}
+    },
+    "water_resources_collector_bottom": {
+      "count": 8,
+      "animation": {}
+    }
+  }
+}

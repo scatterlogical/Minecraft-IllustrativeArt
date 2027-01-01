@@ -14,7 +14,7 @@ function resolve(root,id,seen=new Set()) {
   if(seen.has(id))throw Error('Circular parent '+id);
   seen.add(id);
   const file=resource(root,id,'models','.json');
-  if(!fs.existsSync(file)&&id==='minecraft:block/cube') {
+  if(!fs.existsSync(file)&&['block/cube','minecraft:block/cube'].includes(id)) {
     const names=['up','down','north','south','east','west'];
     const faces=Object.fromEntries(names.map(n=>[n,{texture:'#'+n}]));
     return {elements:[{from:[0,0,0],to:[16,16,16],faces}]};
@@ -59,8 +59,33 @@ function defaultUV({from:[x,y,z],to:[u,v,w]},side) {
 function project([x,y,z]) {
   return [-0.883*x+0.47*z,-0.91*y-0.19*x-0.36*z,0.407*y-0.428*x-0.804*z];
 }
+function catalogue(output) {
+  const file=path.resolve(output,'../../../catalog.json');
+  if(!fs.existsSync(file))return new Map();
+  const rows=JSON.parse(fs.readFileSync(file,'utf8'));
+  return new Map(rows.map(r=>[r.ns+':'+r.key,r.mcmeta]));
+}
+async function sprite(file,entry,step=0) {
+  const adjacent=file+'.mcmeta';
+  const meta=fs.existsSync(adjacent)?JSON.parse(fs.readFileSync(adjacent,'utf8')):entry;
+  const animation=meta?.animation;
+  const source=sharp(file);
+  if(animation) {
+    const {width:w,height:h}=await source.metadata();
+    const width=animation.width??(animation.height?w:Math.min(w,h));
+    const height=animation.height??(animation.width?h:Math.min(w,h));
+    const cols=w/width,count=cols*h/height;
+    if(w%width||h%height||width<=0||height<=0)throw Error('Invalid animation dimensions '+file);
+    const order=animation.frames;
+    const selected=order?.length?order[step%order.length]:step%count;
+    const i=selected?.index??selected;
+    if(!Number.isInteger(i)||i<0||i>=count)throw Error('Invalid frame '+file);
+    source.extract({left:(i%cols)*width,top:Math.floor(i/cols)*height,width,height});
+  }
+  return source.ensureAlpha().raw().toBuffer({resolveWithObject:true});
+}
 async function raster(root,output,model,side=256) {
-  const vertices=[],faces=[],images=new Map();
+  const vertices=[],faces=[],images=new Map(),entries=catalogue(output);
   const parts=Array.isArray(model)?model:[{model}];
   for(const part of parts) {
     if(part.uvlock)throw Error('Requires UV locking '+part.model);
@@ -75,11 +100,10 @@ async function raster(root,output,model,side=256) {
     }
     for(const element of definition.elements)for(const [name,face]of Object.entries(element.faces)) {
       const id=bind(definition.textures,face.texture);
-      if(!images.has(id)) {
+      const step=part.step??0,cacheKey=id+'@'+step;
+      if(!images.has(cacheKey)) {
         const file=resource(output,id,'textures','.png');
-        const image=await sharp(file).ensureAlpha().raw().toBuffer({resolveWithObject:true});
-        if(fs.existsSync(file+'.mcmeta'))throw Error('Select an animation frame for '+file);
-        images.set(id,image);
+        images.set(cacheKey,await sprite(file,entries.get(id),step));
       }
       const points=corners(element,name).map(place);
       vertices.push(...points);
@@ -87,7 +111,7 @@ async function raster(root,output,model,side=256) {
       if(x===u||y===v)continue;
       const coords=[[x,y],[u,y],[u,v],[x,v]];
       for(let i=0;i<(face.rotation||0)/90;i++)coords.push(coords.shift());
-      faces.push({points,coords,image:images.get(id),name});
+      faces.push({points,coords,image:images.get(cacheKey),name});
     }
   }
   const min=[0,1].map(i=>Math.min(...vertices.map(v=>v[i])));
@@ -130,4 +154,4 @@ async function proof(root,output,file,...models) {
   await sharp({create}).composite(layers).png().toFile(file);
 }
 if(require.main===module)proof(...process.argv.slice(2));
-module.exports={raster,resolve,bind};
+module.exports={raster,resolve,bind,sprite};
