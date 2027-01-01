@@ -124,7 +124,7 @@
   "mcwdoors": [450, "fe1f0e47588bef8d9940d16719482cbce90c120e712ec9cef855a697166d4532", true],
   "mcwfences": [59, "1b70fdf50e8a568a01ae655045b83cde3e6562a7bd737affa238ca18b3e9a0aa", false],
   "mcwfurnitures": [17, "f7200f814b6cf9afe2171a92a61880d2dde1fa95ecbe0cc75bd3413b84cda0a9", false],
-  "mcwholidays": [203, "3cc952daf483a314de7515dda45f02e498eb8f2352ebfb70a08715c2e129415f", false],
+  "mcwholidays": [203, "3cc952daf483a314de7515dda45f02e498eb8f2352ebfb70a08715c2e129415f", true],
   "mcwlights": [57, "06db071cc11789606401783b87f0bca4b519b76ad4ae3cca0908ce1678ccc9af", false],
   "mcwpaths": [146, "aa8ba07b84b891a6a5838e8e7105e731553dbc0780671ca3c87fcfa8ec00fa55", true],
   "mcwroofs": [29, "870f4f79f308a62c2dd80f470a5fb5824fd872138443b3ee8f0acf1095ebbfb2", false],
