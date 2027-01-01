@@ -1,3 +1,9 @@
 'use strict';
-module.exports=require('../../Workshop/blocks/production.cjs')(
-  __dirname,'wave2d','1605bd3de7b960d6',{group:'a',kind:'alloy',contrast:13});
+
+// Dyenamics and Friends ships this item atlas in another_furniture. The placed panels have separate recipes.
+const {dyes}=require('../../BlockGenerators/pilot/drapery.cjs');
+module.exports=Object.entries(dyes).map(([dye,color])=>({
+  key:'block/curtain/'+dye,
+  alpha:'cutout',
+  draw:({use})=>use('pilot/drapery').item(color)
+}));
