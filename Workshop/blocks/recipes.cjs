@@ -40,17 +40,7 @@ function draw(file,key,entry) {
     const spec=material(name,options);
     return use(spec.generator)(spec.options);
   }
-  function sheet(rows) {
-    const height=rows.length,width=rows[0].length;
-    if(!width||rows.some(row=>row.length!==width)) throw Error('Non-rectangular sheet '+key);
-    const body=rows.map((row,y)=>row.map((cell,x)=>{
-      const prefix='tile'+x+'_'+y+'_';
-      const scoped=cell.replace(/id="([^"]+)"/g,'id="'+prefix+'$1"')
-        .replace(/url\(#([^)]+)\)/g,'url(#'+prefix+'$1)');
-      return '<svg x="'+128*x+'" y="'+128*y+'" width="128" height="128" overflow="hidden">'+scoped+'</svg>';
-    }).join('')).join('');
-    return {body,w:128*width,h:128*height};
-  }
+  const sheet=require('./sheet.cjs');
   const result=render({tile,material,use,sheet},key);
   const art=typeof result==='string'?{body:result}:result;
   if(!art?.body||typeof art.body!=='string'||/NaN|undefined|Infinity|<script|<image/.test(art.body)) {
