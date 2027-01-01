@@ -1,6 +1,5 @@
 module.exports=kit=>{
  const f=require('../../Workshop/ars.cjs')(kit)
- const blocks=require('./blocks.cjs')(f)
  const {h,s,d,b,v,k,t,e,j,a,q,u,w,m,l,z}=f.c
  const {plate,ring,round,gem,place,rot,repeat,path,spark,rune,small}=f
  const pigments={...f.metals,invictus:'75ca73',nihilum:'9851cd',ruina:'eb533b',vindicta:'ebe06d',raw:'4baabb',
@@ -25,7 +24,6 @@ module.exports=kit=>{
  return key=>{
   const name=key.split('/').pop(),has=x=>name.includes(x),n=Number(name.at(-1))||0
   const c=f.match(pigments,name)?f.color(pigments,name):j
-  if(key.startsWith('block/'))return blocks(key,c)
   if(key.startsWith('mob_effect/'))return rune(has('heavy')||has('obsidian')?d:c,effects[name])
   if(key.includes('lex_vitae'))return has('base')?f.book(c):small(tool(name,c),has('in_hand')?128:84)
   if(has('blood_orb')){
