@@ -67,3 +67,5 @@ module.exports=function collection(references,design) {
   if(absent.length||entries.length!==references.keys.length)throw Error('Unbound designs '+JSON.stringify(absent));
   return entries;
 };
+
+module.exports.deduplicate=deduplicate;

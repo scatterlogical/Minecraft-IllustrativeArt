@@ -38,3 +38,8 @@ Use `--angles 34 -146` for front and reverse comparisons. The ordered PNG finger
 
 - 128x `288a13a2168e1dcca6969874fcbd6656bf5a9b8e1bb83404583e478d433056f0`
 - 64x `be336120131983adb302b993385e490d76678f83cb689c2085c7ee45157f839c`
+
+Clean export follow-up. The workbench let seven drawings reuse identical clip IDs when repeating smelter
+sections and treated window surrounds. Shared each identical definition and added a test that rejects
+conflicts. Both production ZIPs now pass. The block fingerprints above still match, as do all 621 unrelated
+entries at each size.

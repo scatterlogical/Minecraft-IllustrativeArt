@@ -64,3 +64,8 @@ for(const form of ['standard_track','standard_track_mip','standard_track_crossin
   assert.deepEqual(result.blankCells,[1]);
   assert.equal(result.w,result.h*2);
 }
+
+const {deduplicate}=require('./collection.cjs');
+const cut='<defs><clipPath id="rim"><rect width="4"/></clipPath></defs>';
+assert.equal(deduplicate(cut+'<g/>'+cut+'<g/>'),cut+'<g/><g/>');
+assert.throws(()=>deduplicate(cut+cut.replace('"4"','"3"')),/Conflicting clip paths/);
