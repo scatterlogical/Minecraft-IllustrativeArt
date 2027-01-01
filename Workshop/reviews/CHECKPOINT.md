@@ -1,6 +1,6 @@
 # Block recheck checkpoint
 
-Source commit [12c014ab22](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/12c014ab22e4e367a8b1c2df52cc405322ea4118).
+Source commit [c4c60f6c2f](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/c4c60f6c2fb00c0888f5f732f618de54248b1a42).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -8,8 +8,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 154 | 8,774 | 2,069 | 445 |
-| Guarded with reports | 70 | 37,560 | 7,264 | 1,944 |
+| Still flagged | 149 | 7,632 | 1,749 | 366 |
+| Guarded with reports | 75 | 38,702 | 7,584 | 2,023 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -20,8 +20,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 
 | Namespace | Paths | Old relief | Old exact grids | Report |
 | --- | ---: | ---: | ---: | --- |
-| twilightforest | 540 | 216 | 40 | Pending |
-| xnet | 57 | 57 | 36 | Pending |
 | little_big_redstone | 73 | 32 | 32 | Pending |
 | cataclysm | 142 | 53 | 31 | Pending |
 | mysticalagriculture | 230 | 58 | 22 | Pending |
@@ -60,7 +58,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | modularrouters | 10 | 2 | 2 | Pending |
 | occultism | 114 | 29 | 2 | Pending |
 | reliquary | 14 | 12 | 2 | Pending |
-| rftoolsstorage | 8 | 2 | 2 | Pending |
 | sfm | 23 | 3 | 2 | Pending |
 | undergarden | 179 | 13 | 2 | Pending |
 | apothic_enchanting | 86 | 1 | 1 | Pending |
@@ -69,7 +66,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | merrymaking | 192 | 37 | 1 | Pending |
 | mysticalautomation | 14 | 1 | 1 | Pending |
 | redstonepen | 26 | 5 | 1 | Pending |
-| rftoolsbase | 10 | 1 | 1 | Pending |
 | tempad | 12 | 8 | 1 | Pending |
 | theurgy | 39 | 6 | 1 | Pending |
 | additional_lights | 6 | 0 | 0 | Pending |
@@ -118,7 +114,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | ftbquests | 12 | 5 | 0 | Pending |
 | gastronomancy | 1 | 1 | 0 | Pending |
 | gatezero | 3 | 0 | 0 | Pending |
-| herbsandharvest | 527 | 44 | 0 | Pending |
 | industrialization_overdrive | 4 | 0 | 0 | Pending |
 | integratedscripting | 3 | 0 | 0 | Pending |
 | integratedterminals | 2 | 0 | 0 | Pending |
@@ -211,6 +206,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | extrastorage | 22 | 18 | 5 | [Evidence](recheck-rs-addons.md) |
 | farmersdelight | 205 | 171 | 41 | [Evidence](recheck-farmers.md) |
 | handcrafted | 917 | 397 | 0 | [Evidence](recheck-world.md) |
+| herbsandharvest | 527 | 44 | 0 | [Evidence](recheck-herbs.md) |
 | hexcasting | 5 | 1 | 0 | [Evidence](recheck-world.md) |
 | immersiveengineering | 538 | 332 | 94 | [Evidence](recheck-immersive.md) |
 | industrialforegoing | 222 | 196 | 174 | [Evidence](recheck-industrial.md) |
@@ -241,6 +237,8 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | refinedstorage_mekanism_integration | 6 | 1 | 0 | [Evidence](recheck-mek-addons.md) |
 | refinedtypes | 35 | 3 | 0 | [Evidence](recheck-rs-addons.md) |
 | refurbished_furniture | 475 | 249 | 0 | [Evidence](recheck-refurbished-furniture.md) |
+| rftoolsbase | 10 | 1 | 1 | [Evidence](recheck-xnet.md) |
+| rftoolsstorage | 8 | 2 | 2 | [Evidence](recheck-rftoolsstorage.md) |
 | sgearmetalworks | 1 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | silentgear | 92 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | sophisticatedstorage | 177 | 0 | 0 | [Evidence](recheck-legacy.md) |
@@ -248,4 +246,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | storagedelight | 398 | 0 | 0 | [Evidence](recheck-cabinets.md) |
 | structurize | 194 | 66 | 64 | [Evidence](recheck-structurize.md) |
 | titanium | 6 | 0 | 0 | [Evidence](recheck-industrial.md) |
+| twilightforest | 540 | 216 | 40 | [Evidence](recheck-twilight.md) |
+| xnet | 57 | 57 | 36 | [Evidence](recheck-xnet.md) |
 | xtonesreworked | 549 | 0 | 0 | [Evidence](recheck-decor.md) |
