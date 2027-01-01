@@ -1,0 +1,243 @@
+{
+  "keys": [
+    "ancient_vase",
+    "bloom_door_bottom",
+    "bloom_door_top",
+    "bloom_planks",
+    "bloom_trapdoor",
+    "blooming_moss_block",
+    "blooming_sculk_stone",
+    "blooming_sculk_stone_top",
+    "blooming_stem",
+    "blooming_stem_thin",
+    "bordered_lite_block",
+    "chiseled_gloomslate",
+    "chiseled_sculk_stone",
+    "cobbled_gloomslate",
+    "cobbled_sculk_stone",
+    "crystallized_amber_inner",
+    "crystallized_amber_outer",
+    "cut_gloomslate",
+    "cut_sculk_stone",
+    "echo_door_bottom",
+    "echo_door_top",
+    "echo_leaves",
+    "echo_log",
+    "echo_log_top",
+    "echo_planks",
+    "echo_sapling",
+    "echo_soil",
+    "echo_trapdoor",
+    "enriched_gloomslate_bricks",
+    "gleam_gel_block",
+    "glooming_sculk",
+    "glooming_sculk_top",
+    "gloomslate",
+    "gloomslate_bricks",
+    "gloomslate_coal_ore",
+    "gloomslate_copper_ore",
+    "gloomslate_diamond_ore",
+    "gloomslate_emerald_ore",
+    "gloomslate_gold_ore",
+    "gloomslate_iron_ore",
+    "gloomslate_lapis_ore",
+    "gloomslate_light",
+    "gloomslate_redstone_ore",
+    "gloomslate_tiles",
+    "gloomy_cactus_side",
+    "gloomy_cactus_top",
+    "gloomy_geyser",
+    "gloomy_grass",
+    "gloomy_sculk",
+    "glowing_flowers",
+    "glowing_flowers_stem",
+    "glowing_grass",
+    "glowing_roots",
+    "glowing_roots_plant",
+    "glowing_vines",
+    "glowing_vines_plant",
+    "glowing_vines_plant_berries",
+    "ice_lily",
+    "lily_flower",
+    "lite_block",
+    "otherside_portal",
+    "polished_gloomslate",
+    "polished_sculk_stone",
+    "porous_sculk_gleam_0",
+    "porous_sculk_gleam_1",
+    "porous_sculk_gleam_2",
+    "porous_sculk_gleam_3",
+    "porous_sculk_gleam_4",
+    "porous_sculk_gleam_5",
+    "porous_sculk_gleam_6",
+    "sculk_gleam",
+    "sculk_grime",
+    "sculk_grime_bricks",
+    "sculk_jaw",
+    "sculk_jaw_biting",
+    "sculk_jaw_side",
+    "sculk_stone",
+    "sculk_stone_bricks",
+    "sculk_stone_coal_ore",
+    "sculk_stone_copper_ore",
+    "sculk_stone_diamond_ore",
+    "sculk_stone_emerald_ore",
+    "sculk_stone_gold_ore",
+    "sculk_stone_iron_ore",
+    "sculk_stone_lapis_ore",
+    "sculk_stone_redstone_ore",
+    "sculk_stone_tiles",
+    "sculk_tendrils",
+    "sculk_tendrils_plant",
+    "sculk_vines",
+    "sculk_vines_plant",
+    "smooth_gloomslate",
+    "smooth_sculk_stone",
+    "soundproof_glass",
+    "stripped_blooming_stem",
+    "stripped_echo_log",
+    "stripped_echo_log_top"
+  ],
+  "motion": {
+    "echo_leaves": {
+      "count": 2,
+      "animation": {
+        "frametime": 30,
+        "interpolate": true
+      }
+    },
+    "gloomslate_light": {
+      "count": 2,
+      "animation": {
+        "frametime": 30,
+        "interpolate": true
+      }
+    },
+    "gloomy_sculk": {
+      "count": 4,
+      "animation": {
+        "frametime": 20,
+        "interpolate": true
+      }
+    },
+    "glowing_roots": {
+      "count": 2,
+      "animation": {
+        "frametime": 20,
+        "interpolate": true
+      }
+    },
+    "glowing_roots_plant": {
+      "count": 2,
+      "animation": {
+        "frametime": 20,
+        "interpolate": true
+      }
+    },
+    "otherside_portal": {
+      "count": 32,
+      "animation": {}
+    },
+    "porous_sculk_gleam_0": {
+      "count": 2,
+      "animation": {
+        "frametime": 30,
+        "interpolate": true
+      }
+    },
+    "porous_sculk_gleam_1": {
+      "count": 2,
+      "animation": {
+        "frametime": 30,
+        "interpolate": true
+      }
+    },
+    "porous_sculk_gleam_2": {
+      "count": 2,
+      "animation": {
+        "frametime": 30,
+        "interpolate": true
+      }
+    },
+    "porous_sculk_gleam_3": {
+      "count": 2,
+      "animation": {
+        "frametime": 30,
+        "interpolate": true
+      }
+    },
+    "porous_sculk_gleam_4": {
+      "count": 2,
+      "animation": {
+        "frametime": 30,
+        "interpolate": true
+      }
+    },
+    "porous_sculk_gleam_5": {
+      "count": 2,
+      "animation": {
+        "frametime": 30,
+        "interpolate": true
+      }
+    },
+    "porous_sculk_gleam_6": {
+      "count": 2,
+      "animation": {
+        "frametime": 30,
+        "interpolate": true
+      }
+    },
+    "sculk_gleam": {
+      "count": 2,
+      "animation": {
+        "frametime": 30,
+        "interpolate": true
+      }
+    },
+    "sculk_tendrils": {
+      "count": 4,
+      "animation": {
+        "frametime": 20,
+        "interpolate": true
+      }
+    },
+    "sculk_tendrils_plant": {
+      "count": 4,
+      "animation": {
+        "frametime": 20,
+        "interpolate": true
+      }
+    },
+    "soundproof_glass": {
+      "count": 8,
+      "animation": {
+        "frametime": 2,
+        "interpolate": false
+      }
+    }
+  },
+  "masks": {
+    "blooming_stem": 1,
+    "stripped_blooming_stem": 1
+  },
+  "boundaries": [
+    [
+      16,
+      16,
+      [
+        5,
+        0,
+        6,
+        5,
+        0,
+        5,
+        16,
+        6,
+        5,
+        11,
+        6,
+        5
+      ]
+    ]
+  ]
+}
