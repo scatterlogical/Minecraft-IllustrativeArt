@@ -66,3 +66,22 @@ At each size it checked 545 overlay frames for gaps and overlap, 24 pairs of con
 samples, 14 slot placements and the portable indicator. All 231 other texture and metadata files matched the
 frozen build at each size. The detector and wireless aerial use separate geometry and are outside the
 complementary mask test. In-game cable connections, emissive appearance and installed disks remain untested.
+
+### Handcrafted
+
+I checked 917 paths against the mod sprites and resolved cuboid UVs. The model sheets put chair rails, legs,
+upholstery, crockery and trophy features in different places. The cupboard, drawer and oven use whole faces.
+The crockery renderer also positions items above the surface. I studied the vanilla wood, furniture, stone
+and cloth references and used shared joinery, carving, upholstery and cabinet parts. The faces for each
+drawer arrangement, paired cupboard handles, shelf contents and lit oven have their own compositions.
+
+I inspected the flat artwork, then projected the mod models with the new model-check.cjs tool. I compared
+all 19 trophy assemblies with the originals and checked eight oak furniture assemblies including the counter,
+three seat types and the book and web shelves. I strengthened the webs and changed the fire shape after the
+first pass. The assembled comparison caught coloured features on carved statues, missing mounting details,
+and the missing skull, bones and TNT on the half-open Creeper. I fixed them and checked the revised models.
+
+The two production renders passed the workshop checks. All 917 aspect ratios matched. All 553 constrained
+masks matched the source at an alpha threshold of 128 in both sizes. The 16 shelf overlays have newly drawn
+silhouettes. Both sizes preserved all 60 non-block paths byte for byte. The preview uses textured cuboids
+with a fixed camera, without client lighting, dynamic item stacks or the full set of wood and dye combinations.
