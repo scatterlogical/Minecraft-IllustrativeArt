@@ -28,6 +28,7 @@ def resources(archive, ns, folder):
 class Models:
     def __init__(self, archive, ns):
         self.prefix = ns + ':block/'
+        self.item_prefix = ns + ':item/'
         self.models = resources(archive, ns, 'models/block')
         self.states = resources(archive, ns, 'blockstates')
         self.rectangles = defaultdict(set)
@@ -54,17 +55,19 @@ class Models:
             tex = model['textures'].get(tex[1:], tex)
         if tex.startswith(self.prefix):
             return tex[len(self.prefix):]
+        if tex.startswith(self.item_prefix):
+            return 'item/' + tex[len(self.item_prefix):]
 
-    def view(self, name, facing, tiles, size):
+    def view(self, name, facing, tiles, size, pad=0):
         """Draw the axis-aligned faces using their source UVs, including UV rotations and flips."""
         model = self.resolve(name)
         axis = {'north': 2, 'south': 2, 'east': 0, 'west': 0, 'up': 1, 'down': 1}[facing]
-        result = Image.new('RGBA', (size, size))
+        result = Image.new('RGBA', (size + 2 * pad, size + 2 * pad))
 
         def project(x, y, z):
             u, v = {'north': (16 - x, 16 - y), 'south': (x, 16 - y), 'east': (16 - z, 16 - y),
                     'west': (z, 16 - y), 'up': (x, z), 'down': (x, 16 - z)}[facing]
-            return round(u * size / 16), round(v * size / 16)
+            return pad + round(u * size / 16), pad + round(v * size / 16)
 
         for element in sorted(model['elements'], key=lambda e: e['from'][axis], reverse=facing in ('north',
                               'west', 'down')):
@@ -86,16 +89,26 @@ class Models:
                 tile = tile.transpose(Image.Transpose.FLIP_TOP_BOTTOM)
             tile = tile.rotate(-face.get('rotation', 0), expand=True)
             tile = tile.resize((abs(c - a), abs(d - b)), Image.Resampling.NEAREST)
-            result.alpha_composite(tile, (min(a, c), min(b, d)))
+            position = (min(a, c), min(b, d))
+            rotation = element.get('rotation', {})
+            if rotation.get('angle') and rotation.get('axis') == 'z' and facing in ('north', 'south'):
+                plane = Image.new('RGBA', result.size)
+                plane.alpha_composite(tile, position)
+                angle = rotation['angle'] * (-1 if facing == 'north' else 1)
+                result.alpha_composite(plane.rotate(angle, center=project(*rotation['origin'])))
+            else:
+                result.alpha_composite(tile, position)
         return result
 
 
-def inspect(archive, ns, pack, models, size, skipped):
+def inspect(archive, ns, pack, models, size, skipped, items=()):
     prefix = f'assets/{ns}/textures/block/'
+    extra = {f'assets/{ns}/textures/{item}.png': item for item in items}
     images, originals, animations = {}, {}, {}
 
     def paths(z):
-        return {key for key in z.namelist() if key.startswith(prefix) and not key.endswith('/')}
+        return {key for key in z.namelist() if key in extra or (
+            key.startswith(prefix) and not key.endswith(('/', '/desktop.ini')))}
 
     wanted = paths(archive) - {prefix + name + '.png' for name in skipped}
     check(paths(pack) == wanted, 'Block inventory changed')
@@ -107,14 +120,14 @@ def inspect(archive, ns, pack, models, size, skipped):
         if not key.endswith('.png'):
             check(json.loads(data) == json.loads(archive.read(key)), key + ' animation timing')
             continue
-        name = key[len(prefix):-4]
+        name = extra.get(key, key[len(prefix):-4])
         source = Image.open(BytesIO(archive.read(key))).convert('RGBA')
         atlas = Image.open(BytesIO(data)).convert('RGBA')
         check(atlas.size == tuple(v * size // 16 for v in source.size), name + ' layout')
         if key + '.mcmeta' in wanted:
             n = atlas.height // atlas.width
             frames = [atlas.crop((0, i * atlas.width, atlas.width, (i + 1) * atlas.width)) for i in range(n)]
-            check(len({frame.tobytes() for frame in frames}) > 1, name + ' no animation')
+            check(n == 1 or len({frame.tobytes() for frame in frames}) > 1, name + ' no animation')
             animations[name] = frames
             atlas = frames[0]
             source = source.crop((0, 0, source.width, source.width))
