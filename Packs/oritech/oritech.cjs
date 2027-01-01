@@ -180,112 +180,6 @@ module.exports=(kit,paths)=>{
     const edge=width>=256?512:small?width*6:sparse?256:width===64?384:512
     return {body:g('scale('+(edge/width)+')',body),w:edge,h:edge}
   }
-  const orePebble=m=>p(m,[
-    [3,'M13 53L44 12 96 18 113 52 94 98 44 110 21 85Z',8],
-    [1,'M25 82L66 74 101 42 109 55 91 96 44 106Z'],
-    [4,'M18 54L46 16 91 22 59 33 42 57Z'],[5,'M24 49L44 19 63 20 47 30Z M67 90L89 75 84 86Z']
-  ])
-  function ore(name){
-    const p0=hue(name)
-    const rock=name.startsWith('deepslate')?coal:name.startsWith('endstone')?linen:steel
-    const raw=name.startsWith('raw'),node=name.startsWith('resource_node')
-    if(kit.production&&raw)return kit.production.raw(p0)
-    if(kit.production&&!node)return kit.production.ore(name,p0[3],name.startsWith('endstone')?'end':null)
-    return field(raw?p0:rock,2)+p(rock,[
-      [1,'M0 42L39 55 62 37 58 49 94 61 116 53 99 73 48 56 34 65Z M57 128L76 91 98 81 81 99Z'],
-      [3,'M13 91L36 77 33 93 56 99 21 115Z M110 17L97 40 72 17Z']
-    ])+(raw?place(-8,-5,84,orePebble(p0))+place(53,-18,100,orePebble(p0))+
-      place(-6,63,88,orePebble(p0))+place(55,63,80,orePebble(p0)):node?
-      place(3,3,122,gear(iron))+place(13,13,102,orePebble(p0)):
-      place(8,2,54,orePebble(p0))+place(69,13,40,orePebble(p0))+place(91,60,32,orePebble(p0))+
-      place(32,54,65,orePebble(p0))+place(5,85,29,orePebble(p0)))
-  }
-  function tile(name,mode='empty'){
-    const m=name==='reactor_wall'?coal:hue(name),glass=name.includes('glass')
-    const b=glass?p(teal,[[5,'M8 47L42 16H56L8 58Z M36 45L59 26 49 41Z M91 104L120 75V85Z']]):
-      field(m)+p(m,[[3,'M0 87L19 82 26 86 63 79 36 97 0 94Z']])
-    const rail=p(glass?steel:m,[[1,'M0 0H128V11H0Z'],[4,'M0 2H128V6H0Z'],[3,'M0 6H128V8H0Z']])
-    const etch=name.startsWith('reactor')?p(iron,[[2,'M0 31H128V44H0Z M0 84H128V97H0Z'],
-      [4,'M0 30H128V34H0Z M0 83H128V87H0Z']]):
-      name.startsWith('capacitor')?many(3,k=>box(brass,2,17+k*39,0,10,128)+box(brass,4,19+k*39,0,3,128)):
-      name.startsWith('carbon')?alpha(.34,many(4,j=>many(4,k=>shift(j*32,k*32,p(coal,[
-        [4,'M0 0H15V15H0Z M16 16H31V31H16Z'],[1,'M16 0H31V15H16Z M0 16H15V31H0Z']]))))):''
-    if(glass){
-      const strip=p(steel,[[1,'M0 0H128V8H0Z'],[4,'M0 1H128V4H0Z'],[3,'M0 4H128V6H0Z']])
-      const edges=strip+rot(180,strip)
-      const corners=many(4,j=>rot(j*90,box(steel,3,0,0,8,8)))
-      return b+(mode==='particle'?edges+rot(90,edges):mode==='horizontal'?edges:
-        mode==='vertical'?rot(90,edges):mode==='center'?corners:'')
-    }
-    return b+etch+(['horizontal','empty','particle'].includes(mode)?rail+rot(180,rail):'')+
-      (['vertical','empty','particle'].includes(mode)?rot(90,rail)+rot(-90,rail):'')+
-      (['empty','particle'].includes(mode)?screws:'')
-  }
-  const core=(m,tier)=>plate(iron)+place(3,3,122,rim(m,tier))+screws
-  const rim=(m,tier)=>place(10,10,108,lens(m))+many(tier,i=>rot(360*i/tier,p(steel,[
-    [1,'M48 28L52 8H76L81 28Z',3],[4,'M50 21L54 10H73L58 16Z']
-  ])))+place(30,30,68,lens(teal))
-  function crop(n){
-    const art=p(leaf,[[2,'M58 128L52 77 65 33 72 78 68 128Z',3],[4,'M61 122L57 75 63 57Z']])+
-      many(n+2,i=>g('translate(64 '+(112-i*11)+') scale('+(i%2?-1:1)+' 1)',p(violet,[
-        [2,'M0 0L-36 -5 -55 -32 -23 -25Z',3],[4,'M-6 -6L-49 -28 -21 -21Z']
-      ])))+(n>2?place(43-n*4,19-n*4,40+n*8,lens(coal)+place(21,21,86,lens(violet))):'')
-    const size=49+n*15
-    return place(64-size/2,128-size,size,art)
-  }
-  function ordinary(name,i){
-    const m=hue(name)
-    if(/_ore|^resource_node_|^raw_/.test(name))return ore(name)
-    if(name.startsWith('wither_crop_block_stage'))return crop(Number(name.at(-1)))
-    if(name.includes('plating'))return tile(name)
-    if(name.includes('machine_core_'))return core([iron,steel,brass,teal,azure,violet,hot][+name.at(-1)-1],+name.at(-1))
-    if(name.includes('nuke'))return plate(iron)+screws+place(8,8,112,lens(name==='nuke'?amber:lime))+
-      many(3,n=>rot(n*120,p(iron,[[0,'M56 48L45 29 62 24 85 28 73 48Z']])) )+pin(64,64,1.72)
-    if(name.includes('indicator'))return plate(iron)+place(10,10,108,lens(name.includes('hot')?hot:
-      name.includes('cold')?aqua:name.includes('medium')?amber:teal))
-    if(name==='uranium_crystal')return items('uranium_gem',0)
-    if(name.includes('beam'))return plate(iron)+fit(34,0,60,128,plate(brass))
-    if(name.includes('duct')||name==='generic_pipe')return plate(iron)+screws+
-      place(5,5,118,lens(groups[name.split('_')[0]]||steel))+place(25,25,78,lens(coal))
-    if(name.includes('extender'))return plate(iron)+screws+place(16,16,96,gear(name.endsWith('off')?steel:amber))
-    if(name==='accelerator_ring')return plate(iron)+screws+
-      many(8,k=>rot(45*k,p(aqua,[[3,'M45 16H82L76 35H51Z',4],[5,'M50 19H77L54 26Z']])))
-    if(name==='machine_particle_texture')return field(iron)
-    if(name.includes('motor')||name.includes('grinder')||name.includes('condenser')||name.includes('ring'))
-      return plate(iron)+screws+rot(i*22.5,gear(name.includes('motor')?brass:m))
-    if(name.includes('biomass'))return field(leaf)+many(10,k=>shift(k%3*42,Math.floor(k/3)*33,
-      p(leaf,[[2,'M-10 26L4 4 41 9 18 28Z',2],[4,'M-6 22L6 7 37 11 11 13Z'],[1,'M1 25L30 13 19 24Z']])))
-    if(name.includes('dust'))return field(m)+many(12,k=>
-      place(3+(k%4)*30,7+Math.floor(k/4)*38,35+k%3*5,orePebble(m)))
-    if(name.startsWith('plastic'))return plate(pale)+(name.endsWith('side')?box(cloth,3,0,82,128,18):'')
-    if(name.endsWith('_block')||name==='machine_particle_texture')
-      return plate(name==='machine_particle_texture'?iron:m)+
-      p(m,[[5,'M15 49L49 15H77L15 68Z M15 88L88 15H99L15 100Z'],[1,'M64 108L110 63V79L79 108Z']])
-    throw Error('No block design for '+name)
-  }
-  function liquid(name,i,n){
-    const m=name.includes('colorshifting')?[hot,wood,brass,lime,teal,azure,violet,leather][i>>1]:
-      name.includes('plasma')?aqua:name.includes('pale')?pale:name.includes('strange')?violet:
-      name.includes('gas')?coal:grey
-    if(kit.production)return require('../../BlockGenerators/fluid.cjs')({
-      color:m[3],glow:m[5],flow:name.includes('flow'),
-      phase:i/n,bubbles:6,opacity:/gas|steam/.test(name)?.55:1})
-    const offset=i*128/n
-    const stripe=p(m,[[2,'M0 0L19 5 49 2 94 10 106 5 128 0V14L99 17 86 25 65 20 49 16 27 19 0 14Z'],
-      [4,'M11 11L49 4 66 8 41 9Z M72 21L87 13 112 9 91 20Z'],
-      [5,'M44 24L51 18 57 22 52 28Z']])
-    const vapour=/gas|steam/.test(name)
-    const swirl=many(5,k=>{
-      const x=(k*41+offset)%128,y=(k*21+offset)%128
-      const bubble=p(m,[
-      [vapour?4:2,'M0 10L10 1 25 3 33 11 24 22 8 21Z'],[5,'M4 10L11 3 24 5 14 7Z']])
-      const copies=shift(x,y,bubble)+(x>95?shift(x-128,y,bubble):'')
-      return copies+(y>106?shift(0,-128,copies):'')
-    })
-    if(vapour)return alpha(.55,full(m,3)+swirl)
-    const body=full(m,3)+many(9,k=>shift(0,k*32-160+offset,k%2?g('translate(128 0) scale(-1 1)',stripe):stripe))
-    return /strange|molten_metal/.test(name)?body+swirl:body
-  }
   for(const path of paths){
     const name=path.split('/').pop()
     if(path.startsWith('gui/')||path.startsWith('entity/portal')){sprites[path]=gui(path);continue}
@@ -294,10 +188,8 @@ module.exports=(kit,paths)=>{
     const [count,animation]=path==='block/superconductor'?[1]:timing[name]||[1]
     const draw=i=>{
       if(id)return workshop(path,id,i)
-      if(path.startsWith('block/fluid/'))return {body:liquid(name,i,count),w:128,h:128}
       if(path.startsWith('item/'))return {body:items(name,i),w:128,h:128}
-      if(path.split('/').length===3)return {body:tile(path.split('/')[1],name),w:128,h:128}
-      return {body:ordinary(name,i),w:128,h:128}
+      throw Error('Unexpected item '+path)
     }
     const first=draw(0)
     if(!animation){sprites[path]=first;continue}

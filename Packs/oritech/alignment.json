@@ -1,40 +1,28 @@
 {
-  "block/accelerator_controller": {"kind":"alloy","grid":[64,64,1,1],"dye":"y41","poses":["f843a85ab36805"]},
-  "block/accelerator_motor": {"kind":"alloy","grid":[64,64,1,1],"dye":"g3","poses":["4f499af7d7ddb3"]},
-  "block/accelerator_ring": {"kind":"alloy","grid":[64,64,1,1],"dye":"b50","poses":["5ca32adb58ecfc"]},
-  "block/black_hole_block": {"kind":"alloy","grid":[64,64,1,1],"dye":"e70","poses":["454ffbdc82cd6d"]},
-  "block/block_destroyer_head": {"kind":"alloy","grid":[64,64,1,1],"dye":"c41","poses":["06545dcff0e95b"]},
-  "block/block_fertilizer_head": {"kind":"alloy","grid":[32,32,1,1],"dye":"b41","poses":["f7eb3602d02b33"]},
-  "block/block_placer_head": {"kind":"alloy","grid":[32,32,1,1],"dye":"c41","poses":["fea7277249c435"]},
-  "block/charger_block": {"kind":"shine","grid":[128,128,1,1],"dye":"m31","poses":["3b2b7a7941f3be"]},
-  "block/creative_tank_block": {"kind":"alloy","grid":[64,64,1,1],"dye":"s61","poses":["8babc527611a18"]},
-  "block/crop_filter_addon_off": {"kind":"alloy","grid":[64,64,1,1],"dye":"b40","poses":["a50ac153d83128"]},
-  "block/crop_filter_addon_on": {"kind":"shine","grid":[64,64,1,1],"dye":"b40","poses":["65a944bf2a2d8c"]},
-  "block/destroyer_block": {"kind":"alloy","grid":[128,128,1,1],"dye":"d50","poses":["d161fd6c423376"]},
-  "block/fertilizer_block": {"kind":"alloy","grid":[64,64,1,1],"dye":"g4","poses":["d6d32d93379ef1"]},
-  "block/frame_gantry_arm": {"kind":"alloy","grid":[32,32,1,1],"dye":"c53","poses":["f9745e68345dc0"]},
-  "block/large_storage_block": {"kind":"alloy","grid":[128,128,1,1],"dye":"f41","poses":["6fb51581db210d"]},
-  "block/machine_acceptor_addon_off": {"kind":"alloy","grid":[128,128,1,1],"dye":"g3","poses":["06ed6ce73bc6ed"]},
-  "block/machine_acceptor_addon_on": {"kind":"shine","grid":[128,128,1,1],"dye":"g3","poses":["5d656304a8b04a"]},
-  "block/machine_capacitor_addon_off": {"kind":"alloy","grid":[64,64,1,1],"dye":"c41","poses":["7e1e329d802eb5"]},
-  "block/machine_capacitor_addon_on": {"kind":"shine","grid":[64,64,1,1],"dye":"c40","poses":["0d2ed49d540483"]},
-  "block/machine_fluid_addon_off": {"kind":"alloy","grid":[64,64,1,1],"dye":"b40","poses":["e95ece5dce0ceb"]},
-  "block/machine_fluid_addon_on": {"kind":"shine","grid":[64,64,1,1],"dye":"c40","poses":["384946b539cc68"]},
-  "block/machine_frame": {"kind":"alloy","grid":[32,32,1,1],"dye":"c53","poses":["26022166441851"]},
-  "block/metal_beam_block": {"kind":"shine","grid":[64,64,1,1],"dye":"a52","poses":["9cb050b6ce556d"]},
-  "block/particle_collector_block": {"kind":"alloy","grid":[64,64,1,1],"dye":"b42","poses":["baabb94dcf49f6"]},
-  "block/placer_block": {"kind":"alloy","grid":[64,64,1,1],"dye":"c41","poses":["4cd3d56c436e66"]},
-  "block/quarry_beam": {"kind":"shine","grid":[32,32,1,1],"dye":"f41","poses":["46ce2a4a533326"]},
-  "block/reactor_absorber_port": {"kind":"alloy","grid":[64,64,1,1],"dye":"d20","poses":["e263528c1bf27b"]},
-  "block/reactor_controller": {"kind":"alloy","grid":[128,128,1,1],"dye":"n20","poses":["f185f45c6958e6"]},
-  "block/reactor_energy_port": {"kind":"shine","grid":[64,64,1,1],"dye":"l20","poses":["67f548b7088ed5"]},
-  "block/reactor_fuel_port": {"kind":"alloy","grid":[64,64,1,1],"dye":"i20","poses":["d82de6dacca7cc"]},
-  "block/reactor_redstone_port": {"kind":"stone","grid":[64,64,1,1],"dye":"b30","poses":["e8e9463d5a138d"]},
-  "block/reactor_rod": {"kind":"shine","grid":[32,32,1,1],"dye":"h42","poses":["cf226863366365"]},
-  "block/small_tank_block": {"kind":"alloy","grid":[64,64,1,1],"dye":"b50","poses":["3b998eb780594d"]},
-  "block/spawner_controller_block": {"kind":"alloy","grid":[64,64,1,1],"dye":"f40","poses":["a7fb0ea60d7544"]},
-  "block/superconductor": {"kind":"alloy","grid":[64,64,1,1],"dye":"o31","poses":["ccf611bdb5b49d"]},
-  "block/transparent_item_pipe": {"kind":"alloy","grid":[64,64,1,1],"dye":"c51","poses":["aca57eda505fac"]},
-  "item/electric_mace": {"kind":"alloy","grid":[32,32,1,1],"dye":"o40","poses":["4f700e4215ba41"]},
-  "item/magnetic_coil": {"kind":"alloy","grid":[16,16,1,1],"dye":"b42","poses":["5babf0f156f0b6"]}
+  "item/electric_mace": {
+    "kind": "alloy",
+    "grid": [
+      32,
+      32,
+      1,
+      1
+    ],
+    "dye": "o40",
+    "poses": [
+      "4f700e4215ba41"
+    ]
+  },
+  "item/magnetic_coil": {
+    "kind": "alloy",
+    "grid": [
+      16,
+      16,
+      1,
+      1
+    ],
+    "dye": "b42",
+    "poses": [
+      "5babf0f156f0b6"
+    ]
+  }
 }
