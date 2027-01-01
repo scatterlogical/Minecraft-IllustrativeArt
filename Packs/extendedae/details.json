@@ -1,22 +1,4 @@
 {
-  "block/circuit_cutter/saw_on": {"kind":"shine","grid":[16,16,1,3],"dye":"g9","metadata":{"animation":{"interpolate":false,"frametime":1}},"poses":["0730e622eee179","a84168acf55f1b"],"indexes":[0,0,1]},
-  "block/crystal_assembler/on": {"kind":"alloy","grid":[16,16,1,4],"dye":"s52","metadata":{"animation":{"frametime":3,"frames":[0,1,2,3]}},"poses":["f5cae479d7dffc","c6118db0df080c","fe94d47192c7d4","a8274e12bc5f18"],"indexes":[0,1,2,3]},
-  "block/fishbig/arm": {"kind":"alloy","grid":[16,16,1,1],"dye":"o81","poses":["0e02b2fc98b6db"]},
-  "block/fishbig/body": {"kind":"alloy","grid":[16,16,1,1],"dye":"o71","poses":["cafb0f5ddc8528"]},
-  "block/fishbig/button": {"kind":"alloy","grid":[32,32,1,1],"dye":"o72","poses":["058467ac7169bf"]},
-  "block/fishbig/hair": {"kind":"alloy","grid":[32,32,1,1],"dye":"o81","poses":["e201ca26896ca3"]},
-  "block/fishbig/hair2": {"kind":"alloy","grid":[32,32,1,1],"dye":"m72","poses":["da1a6fc250cdfd"]},
-  "block/fishbig/head": {"kind":"alloy","grid":[32,32,1,1],"dye":"o81","poses":["675bad0c3f05df"]},
-  "block/fishbig/leg": {"kind":"alloy","grid":[16,16,1,1],"dye":"p80","poses":["1579d976af6ead"]},
-  "block/fishbig/leg2": {"kind":"alloy","grid":[16,16,1,1],"dye":"p80","poses":["f66c4f43fef377"]},
-  "block/mddyue/arm": {"kind":"alloy","grid":[16,16,1,1],"dye":"y70","poses":["3652ae08d53557"]},
-  "block/mddyue/body": {"kind":"alloy","grid":[16,16,1,1],"dye":"o71","poses":["b9b674940b1e49"]},
-  "block/mddyue/button": {"kind":"alloy","grid":[32,32,1,1],"dye":"o62","poses":["c167138797d552"]},
-  "block/mddyue/hair": {"kind":"alloy","grid":[32,32,1,1],"dye":"g9","poses":["21edc7d2fbf9c2"]},
-  "block/mddyue/hair2": {"kind":"alloy","grid":[32,32,1,1],"dye":"g8","poses":["294b4d04904c40"]},
-  "block/mddyue/head": {"kind":"alloy","grid":[32,32,1,1],"dye":"g9","poses":["64b501b75b2b16"]},
-  "block/mddyue/leg": {"kind":"alloy","grid":[16,16,1,1],"dye":"l70","poses":["417243be4db0ba"]},
-  "block/mddyue/leg2": {"kind":"alloy","grid":[16,16,1,1],"dye":"l70","poses":["6178580a05de74"]},
   "part/active_formation_plane_on": {"kind":"shine","grid":[16,16,1,16],"dye":"p61","metadata":{"animation":{"interpolate":true,"frametime":3}},"poses":["ae623658edbc23"]},
   "part/smart_annihilation_plane_on": {"kind":"shine","grid":[16,16,1,16],"dye":"y20","metadata":{"animation":{"interpolate":true,"frametime":3}},"poses":["ab074d68f6d382"]}
 }

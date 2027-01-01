@@ -1,6 +1,4 @@
 {
-  "block/circuit_cutter/frame": {"kind":"alloy","grid":[32,32,1,1],"dye":"q60","poses":["7f9e4d1b4c2a94"]},
-  "block/circuit_cutter/saw_off": {"kind":"alloy","grid":[16,16,1,1],"dye":"g9","poses":["0730e622eee179"]},
   "item/packing_tool": {"kind":"alloy","grid":[32,32,1,1],"dye":"b50","poses":["fd6acc7b5444e8"]},
   "part/oversize_interface_sides": {"kind":"alloy","grid":[16,16,1,1],"dye":"g7","poses":["275c607808a0ff"]}
 }

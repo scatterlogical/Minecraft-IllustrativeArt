@@ -1,7 +1,7 @@
 {
   "actuallyadditions": [179, "79f76f17a0dde3c48a45cc448976a1f8cd706d34086412f5f6ee01268ac0a239", true],
   "additional_lights": [6, "b596698d446c0fb4c7ddc26f83239f54eb810d6af9cf05a1f9b7f1071a2b9e02", false],
-  "advanced_ae": [41, "d94872fdf2ca4196480111fd0a22a9fdc75307df97cdd0cdf2db740ac3ea621e", false],
+  "advanced_ae": [41, "d94872fdf2ca4196480111fd0a22a9fdc75307df97cdd0cdf2db740ac3ea621e", true],
   "ae2": [207, "d730462c51b0034af11e1cd516ed68ee02cfcf93b74244975ed74400fe44df44", true],
   "ae2addonlib": [3, "241f2cea96d94e6b22a53498539aa114290cb4e052c9d857bb2c4e9ccfafa8f2", true],
   "aeronautics": [59, "98ebadffa512ec6bcc61ca723a502423ee0dd2419a8f206b128d609bcfb59747", false],
@@ -83,7 +83,7 @@
   "expandedae": [61, "f61620259c9905966e11f069eeec367f9e41bf093cb5912822cf5b631349902f", true],
   "exposure": [16, "a4ab1682b1b14605e1b0ac38382cf6b163f8edaff600ffa86d7fad42b1aeb744", false],
   "extended_industrialization": [87, "305107f1bd901d217ab764d21cc27232519701c8d346a6582f1265752bdfa017", false],
-  "extendedae": [113, "e88452a2d5c6a70ba10eda8767433f77d3f6bfe50b74105864cd4c62d76de948", false],
+  "extendedae": [113, "e88452a2d5c6a70ba10eda8767433f77d3f6bfe50b74105864cd4c62d76de948", true],
   "extradisks": [22, "eb6f90829b714309246915fbb138635afe1bcb80b6d4582fea01279072ebcf99", false],
   "extrastorage": [22, "e48225a23634f0dac7fed0065b54826c25c3f4fb57e7a5484e52e8ca23b94597", false],
   "farmersdelight": [205, "9816dc01508bff4c06114a5449af039f6bfbdafd30cea8201ed48baee8c3762f", false],
