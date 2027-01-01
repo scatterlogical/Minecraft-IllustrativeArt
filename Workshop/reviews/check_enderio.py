@@ -254,6 +254,7 @@ def check_housings(models, current, size, output):
     check(len(devices) == 12, 'powered face count')
     gallery = Image.new('RGB', (8 * size, len(devices) // 2 * size), '#727583')
     count = 0
+    thumbnails = {}
     for row, device in enumerate(devices):
         variants = models.states[device]['variants']
         for rotation, facing in enumerate(('north', 'east', 'south', 'west')):
@@ -279,6 +280,11 @@ def check_housings(models, current, size, output):
                 check(address == expected, (device, state, address))
                 count += 1
                 if facing == 'north':
+                    # A model can select two different texture names and still show identical pixels.
+                    small = view.convert('RGB').resize((32, 32), Image.Resampling.BOX)
+                    fingerprint = small.tobytes()
+                    check(fingerprint not in thumbnails, (device, on, thumbnails.get(fingerprint)))
+                    thumbnails[fingerprint] = (device, on)
                     gallery.paste(view, ((row % 2 * 4 + int(on)) * size, row // 2 * size), view)
                     if not on and device != 'powered_spawner':
                         for column, direction in ((2, 'east'), (3, 'south')):

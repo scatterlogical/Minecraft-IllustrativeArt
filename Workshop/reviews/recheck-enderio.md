@@ -36,6 +36,27 @@ caught interrupted reflections across capacitor banks. Extended them over both e
 a diagonal seam test. Reinspected the affected designs. The final rerender changed only those
 15 bank sprites in each archive.
 
+## Machine revision after 96af82c
+
+I revisited the registrations, the composite powered models and the original sheets against
+the vanilla BDcraft furnace, blast furnace, smoker, dispenser and observer. The three-slot
+drawing made four machines hard to distinguish. The new designs use a cutting drum, pigment
+reservoirs and roller, shears and sample vial, or a gem in binding arms. The Stirling engine
+uses a moving crank with a fixed rod length and the Soul Engine has a horned mask.
+These are interpretations of the functions. The original power selectors and frame times remain.
+
+I reviewed idle and active pairs, the individual animation frames and the spawner assembled
+on its frame. I revised the blade travel, connected the side pipes on the Crafter, linked the
+crank pin to the flywheel and added a low contrast eye to the shared side vents. The Niard
+renderer still draws the actual fluid through its openings. Farming Station and Niard have
+experimental registrations. I found no local model binding for the enhanced casing pair.
+
+Both ZIPs have the same inventories as before, with 35 PNGs changed per size and no metadata
+changes. The check now rejects identical first-frame appearances across the 24 machine states
+after reducing them to 32 pixels. It cannot establish legibility on its own. The updated
+receipts below supersede the first Ender IO pass. The targeted route check covers 190 Ender IO
+and 111 Deeper and Darker paths. The previous full census remains a separate checkpoint.
+
 ## Production evidence
 
 The route audit found no rejected drawing dependencies. Standalone production packaged 627
@@ -48,8 +69,8 @@ resource paths, a NUL separator and packaged bytes, including animation metadata
 
 | Size | SHA-256 |
 | --- | --- |
-| 128x | `e636048f4d565d817f4739dfebcee1d3c9e47107907c3e67017847cd9317517f` |
-| 64x | `bd8f63524abd5596adaca2f8742fac974fe079896dc2b2e5561be18191deb627` |
+| 128x | `2317439fb2626edd921b8a9cbc914fefd5559124ce3c25f8e8b098d9d4b07a75` |
+| 64x | `a4429e2898416c6df94a09c93aa4a6b841a10a51fbd6f8cb008ef7b0d4f5f27e` |
 
 Run from the repository root with the pinned JAR and PureBDcraft 128x MC121 ZIP.
 
