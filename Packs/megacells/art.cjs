@@ -2,6 +2,7 @@ module.exports=kit=>{
  const f=require('../../Workshop/network.cjs')(kit)
  const {u,b,s,t,d,v,l,m,e}=f.c
  return key=>{
+  if(key.startsWith('block/'))throw Error(key)
   const has=k=>key.includes(k)
   const c=has('bronze')?f.c.o:has('osmium')?e:has('fluid')?u:has('chemical')?l:has('experience')?b:
    has('soul')?t:has('source')?v:has('mana')?m:s
@@ -17,6 +18,6 @@ module.exports=kit=>{
   if(has('interface'))return f.terminal(v,f.spark(t))
   if(has('workbench'))return f.filter(t,f.gear(b,64,64))
   const kind=has('chemical')?'chemical':'item'
-  return f.drive(kind,has('bulk')?9:has('tiers')?6:has('misc')?4:5,key.startsWith('block/')?'block':'disk')
+  return f.drive(kind,has('bulk')?9:has('tiers')?6:has('misc')?4:5,'disk')
  }
 }

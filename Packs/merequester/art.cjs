@@ -4,10 +4,6 @@ module.exports=kit=>{
  const {s, t, v, y, d, g}=f.c
 
  const art={
-  'block/requester':()=>
-   terminal(s,arrow(y,64,64,1.8)),
-  'block/requester_active':()=>
-   pulse(2,i=>terminal(i?t:g,arrow(g,60+i*11,64,1.8))),
   'item/wireless_requester_terminal':()=>
    filter(v,arrow(g,64,64,1.4)),
   'part/requester_terminal':()=>

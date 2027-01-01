@@ -4,12 +4,6 @@ module.exports=kit=>{
  const {s, b, t, v, d, m}=f.c
 
  const art={
-  'block/me_source_jar':()=>
-   glass(v)+frame(b)+place(22,21,84,jar(v)),
-  'block/source_acceptor':()=>
-   port(v,arrow(m,64,64,1.7)),
-  'block/source_drive_cell':()=>
-   terminal(v,jewel(m)),
   'item/portable_source_cell_housing':()=>
    plate(t,15,4,98,19,5)+plate(s,9,17,110,101,13)+inset(d,24),
   'item/source_cell_housing':()=>

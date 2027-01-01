@@ -1,6 +1,4 @@
 {
-  "block/crafting/exp_crafting_accelerator_1m": {"kind":"alloy","grid":[16,16,1,38],"dye":"g4","metadata":{"animation":{"frametime":20,"interpolate":true}},"poses":["76755db5b01591","e1822505acc18a","fdb33da41f31ff","4f483ae48eb5a5","a2f60182730a4b"],"indexes":[0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,4,4,4,4,4,4]},
-  "block/crafting/exp_crafting_accelerator_1m_light": {"kind":"shine","grid":[16,16,1,38],"dye":"j51","metadata":{"animation":{"frametime":20,"interpolate":true}},"poses":["7db6a9a000fac9","048754c088e809","76f3ad70d40f64","88855270e55b8c","df0e8c3f50d45d"],"indexes":[0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,4,4,4,4,4,4]},
   "item/artificial_universe_cell": {"kind":"alloy","grid":[16,16,1,20],"dye":"u20","metadata":{"animation":{"frametime":1}},"poses":["bf6846b361d870","a10d2901ccfe06","b01de11e418c0a","f26493a43e5f06","dad9d991b005b6"],"indexes":[0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4]},
   "item/artificial_universe_cell_blank": {"kind":"alloy","grid":[16,320,1,1],"dye":"u20","poses":["1d75300efefcc6"]},
   "item/unused/base_card": {"kind":"alloy","grid":[32,32,1,1],"dye":"g5","poses":["52131e271e46b7"]},
