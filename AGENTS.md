@@ -28,3 +28,21 @@ The block or device as it appears up close in the world is the unit of work.
    Never turn a successful build, a recorded dependency or a matching mask into a visual sign-off.
 7. Keep review evidence tied to the output and invalidate stale sign-offs. Commit at regular, recoverable
    milestones. Include the reusable verification tools and report any outstanding scope explicitly.
+
+## Applying the pilot during the second review
+
+- Follow a placed block from its registry entry to state, parent, face and sampler. Search the other
+  pinned archives, nested mods, alternate texture directories and connected layouts. Check actual resource
+  priority, including any vanilla parent or UV overrides in the reference pack. A matching filename alone
+  does not establish which material the player sees. A loose historical sprite can be reported separately.
+- Check the smallest visible part. An item-looking sheet can be a machine badge with cropped UVs.
+  An apparent face can be an inventory atlas. Resolve renderer subclasses and dynamic model selection before
+  assigning islands. Use the original model independently of the drawing coordinates for the projection.
+  Compare the same view from the source and the new export. Check state pairs and opposing faces together.
+- Test seams across the variants that can actually meet, including mixed rotations and random selections.
+  Check animation at frame boundaries, with the correct transparency and tint. Keep a change to a stock
+  binding narrow, verify it inside both packaged archives and record exactly why it was needed.
+- Run Workshop/reviews/routes.cjs for affected namespaces before committing. Lock each replaced namespace
+  in route-baseline.json and include the review, verification code and dependencies in the checkpoint.
+  Run the complete census on a clean checkout between batches. Record the last verified commit and any
+  artwork still depending on a rejected renderer. Treat the first migration's sign-offs as withdrawn.
