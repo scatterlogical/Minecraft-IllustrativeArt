@@ -46,3 +46,9 @@ The block or device as it appears up close in the world is the unit of work.
   in route-baseline.json and include the review, verification code and dependencies in the checkpoint.
   Run the complete census on a clean checkout between batches. Record the last verified commit and any
   artwork still depending on a rejected renderer. Treat the first migration's sign-offs as withdrawn.
+
+For a placed model that samples a texture outside the block tree, record the exact extensionless path and
+the selecting renderer or model in the pack's placed-textures.json. Supply the drawing as a block recipe,
+check every other use of the same sprite and update the path guard. Keep genuinely unrelated icons out.
+Use the actual production packager for both sizes. A raster made in isolation can miss invalid SVG IDs,
+blank animation slots, serialization problems and bindings omitted from the ZIP.

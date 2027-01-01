@@ -90,6 +90,14 @@ function recipes(ns,available,mode) {
   const records=new Map();
   if(!fs.existsSync(file)) return records;
   const connected=ns==='mekanism'||ns==='mekanismgenerators';
+  const extra=path.join(root,'Packs',ns,'placed-textures.json');
+  const bindings=fs.existsSync(extra)?require(extra):{};
+  if(fs.existsSync(extra)&&(!bindings||typeof bindings!=='object'||Array.isArray(bindings)||
+      !Object.keys(bindings).length))throw Error('Expected placed texture mapping for '+ns);
+  for(const [key,source] of Object.entries(bindings)) {
+    if(!/^[a-z0-9_-][a-z0-9_./-]*$/.test(key)||key.includes('..')||key.endsWith('/')||key.endsWith('.png')||
+        typeof source!=='string'||!source.trim())throw Error('Invalid placed texture '+ns+':'+key);
+  }
   const definitions=require(file);
   if(!Array.isArray(definitions)||!definitions.length) throw Error('Expected recipes for '+ns);
   for(const {key,...entry} of definitions) {
@@ -99,7 +107,7 @@ function recipes(ns,available,mode) {
     const prop=ns==='merrymaking'&&(['item/apple','item/berry_string','item/mint_cocoa',
       'item/mug','item/potato_carrots'].includes(key)||
       /^item\/gift_bow(_cyan|_green|_magenta|_white|_yellow)?$/.test(key));
-    const valid=placed||overlay||prop||
+    const valid=placed||overlay||prop||Object.hasOwn(bindings,key)||
       /^blocks?\/[a-z0-9_./-]+$/.test(key)||(connected&&/^ctm\/[a-z0-9_./-]+$/.test(key));
     if(!valid||key.includes('..')||records.has(key)||
         (available&&!available.has(key))) throw Error('Stale or duplicate block recipe '+ns+':'+key);
@@ -110,6 +118,9 @@ function recipes(ns,available,mode) {
       if(mode==='plan') delete record.art;
       records.set(key,record);
     }
+  }
+  for(const key of Object.keys(bindings)) {
+    if(!records.has(key))throw Error('Missing placed drawing '+ns+':'+key);
   }
   return records;
 }

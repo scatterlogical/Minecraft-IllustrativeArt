@@ -132,6 +132,22 @@ class Blocks(unittest.TestCase):
             self.assertFalse(is_block(key, 'unrelated'))
         self.assertFalse(is_block('misc/icon', 'refurbished_furniture'))
 
+    def test_sampler_declarations(self):
+        with TemporaryDirectory() as work, patch('block_register.ROOT', Path(work)):
+            for i, key in enumerate(['chest', 'model/portal_bases', 'entity/blook', '../invalid', 'model/bad.png']):
+                ns = 'sample' + str(i)
+                folder = Path(work) / 'Packs' / ns
+                folder.mkdir(parents=True)
+                (folder / 'placed-textures.json').write_text(json.dumps({key: 'SampleRenderer'}))
+                if i > 2:
+                    with self.assertRaises(ValueError):
+                        is_block(key, ns)
+                    continue
+                self.assertTrue(is_block(key + '.png', ns))
+                self.assertTrue(is_block(key, ns))
+                self.assertFalse(is_block('entity/other', ns))
+                self.assertFalse(is_block(key, 'other'))
+
     def test_merrymaking_props(self):
         for name in ('apple', 'berry_string', 'mint_cocoa', 'mug', 'potato_carrots', 'gift_bow',
                      'gift_bow_cyan', 'gift_bow_green', 'gift_bow_magenta', 'gift_bow_white', 'gift_bow_yellow'):

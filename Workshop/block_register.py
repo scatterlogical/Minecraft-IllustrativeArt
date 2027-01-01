@@ -1,6 +1,8 @@
 """Inventory the exact generated block scope, with evidence bound to both release sizes."""
 import argparse
 from collections import Counter, defaultdict
+from functools import lru_cache
+import re
 import hashlib
 import json
 from pathlib import Path
@@ -31,6 +33,21 @@ def recipe_plan(root):
     return json.loads(subprocess.check_output(['node', 'Workshop/blocks/recipes.cjs'], cwd=root))
 
 
+@lru_cache(maxsize=None)
+def placed_textures(folder):
+    path = folder / 'placed-textures.json'
+    if not path.exists():
+        return frozenset()
+    bindings = json.loads(path.read_text(encoding='utf-8'))
+    if not isinstance(bindings, dict) or not bindings:
+        raise ValueError('Expected a placed texture mapping in ' + str(path))
+    for key, renderer in bindings.items():
+        if (not re.fullmatch(r'[a-z0-9_-][a-z0-9_./-]*', key) or '..' in key or key.endswith(('/', '.png'))
+                or not isinstance(renderer, str) or not renderer.strip()):
+            raise ValueError('Invalid placed texture in ' + str(path) + ' ' + key)
+    return frozenset(bindings)
+
+
 def is_block(key, namespace=None):
     # Mekanism selects connected textures outside the usual block directory from its texture metadata.
     if namespace in ('mekanism', 'mekanismgenerators') and key.startswith('ctm/'):
@@ -48,7 +65,11 @@ def is_block(key, namespace=None):
             'item/gift_bow', 'item/gift_bow_cyan', 'item/gift_bow_green', 'item/gift_bow_magenta',
             'item/gift_bow_white', 'item/gift_bow_yellow'}:
         return True
-    return key.startswith(('block/', 'blocks/'))
+    if key.startswith(('block/', 'blocks/')):
+        return True
+    if not namespace or not re.fullmatch(r'[a-z0-9_-]+', namespace):
+        return False
+    return key.removesuffix('.png') in placed_textures(ROOT / 'Packs' / namespace)
 
 
 def source_inventory():
