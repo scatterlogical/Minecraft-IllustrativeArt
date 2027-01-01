@@ -1,9 +1,0 @@
-{
-  "block/coconut_sprout": {"kind":"alloy","grid":[16,16,1,1],"dye":"d31","poses":["f8258991036ea6"]},
-  "block/door/rowan_bottom": {"kind":"join","grid":[16,16,1,1],"dye":"c51","poses":["07274e819668dc"]},
-  "block/door/rowan_top": {"kind":"join","grid":[16,16,1,1],"dye":"c61","poses":["5b396c4fa383a4"]},
-  "block/door/sweet_chestnut_bottom": {"kind":"join","grid":[16,16,1,1],"dye":"c61","poses":["1570b0ffc699f6"]},
-  "block/door/sweet_chestnut_top": {"kind":"join","grid":[16,16,1,1],"dye":"c61","poses":["e35146cff9895a"]},
-  "block/door/wenge_bottom": {"kind":"join","grid":[16,16,1,1],"dye":"c21","poses":["3f4f5a25b095ca"]},
-  "block/fruit/sparkle_cherry/stage_7": {"kind":"join","grid":[16,192,1,1],"dye":"a81","poses":["ddbd40829ca39f"]}
-}

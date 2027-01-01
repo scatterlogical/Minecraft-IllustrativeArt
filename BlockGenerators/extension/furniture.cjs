@@ -40,7 +40,7 @@ function door(p) {
     body+=move(0,y,polygon([[0,-10],[23,-10],[37,-5],[74,-4],[85,1],[73,7],[32,7],[21,12],[0,12]],
       shade(trim,-35))+strap(0,-7,30,16,trim,d)+strap(17,-4,56,8,trim,d)+bolt(11,0,5,trim)+bolt(62,0,4,trim));
   }
-  body+=handle(99,145,p);
+  body+=handle(p.handleX??99,145,p);
   if(p.flip) body=group('translate(128 0) scale(-1 1)',body);
   return [[body],[move(0,-128,body)]];
 }
