@@ -1,6 +1,6 @@
 'use strict';
 // Offline orthographic inspection for cuboid models. Pass an extracted assets folder and a built assets folder.
-// Does not emulate custom loaders, blockstate transforms, item rendering, neighbour selection or shaders.
+// Does not emulate custom loaders, uvlock, item rendering, neighbour selection or shaders.
 const path=require('node:path');
 const fs=require('node:fs');
 const sharp=require('sharp');
@@ -19,7 +19,7 @@ function resolve(root,id,seen=new Set()) {
     const faces=Object.fromEntries(names.map(n=>[n,{texture:'#'+n}]));
     return {elements:[{from:[0,0,0],to:[16,16,16],faces}]};
   }
-  if(['block/block','minecraft:block/block'].includes(id))return {};
+  if(['block/block','minecraft:block/block','block/thin_block','minecraft:block/thin_block'].includes(id))return {};
   const a=JSON.parse(fs.readFileSync(file,'utf8'));
   if(a.loader)throw Error('Custom loader '+a.loader+' in '+id);
   const b=a.parent?resolve(root,a.parent,seen):{};
@@ -60,24 +60,35 @@ function project([x,y,z]) {
   return [-0.883*x+0.47*z,-0.91*y-0.19*x-0.36*z,0.407*y-0.428*x-0.804*z];
 }
 async function raster(root,output,model,side=256) {
-  const definition=resolve(root,model);
-  if(!definition.elements?.length)throw Error('No cuboids '+model);
   const vertices=[],faces=[],images=new Map();
-  for(const element of definition.elements)for(const [name,face]of Object.entries(element.faces)) {
-    const id=bind(definition.textures,face.texture);
-    if(!images.has(id)) {
-      const file=resource(output,id,'textures','.png');
-      const image=await sharp(file).ensureAlpha().raw().toBuffer({resolveWithObject:true});
-      if(fs.existsSync(file+'.mcmeta'))throw Error('Select an animation frame for '+file);
-      images.set(id,image);
+  const parts=Array.isArray(model)?model:[{model}];
+  for(const part of parts) {
+    if(part.uvlock)throw Error('Requires UV locking '+part.model);
+    const definition=resolve(root,part.model);
+    if(!definition.elements?.length)throw Error('No cuboids '+part.model);
+    function place(point) {
+      const origin=[8,8,8];
+      for(const axis of ['x','y']) {
+        if(part[axis])point=rotate(...point,{origin,axis,angle:-part[axis]});
+      }
+      return project(point.map((v,i)=>v+(part.offset?.[i]||0)));
     }
-    const points=corners(element,name).map(project);
-    vertices.push(...points);
-    const [x,y,u,v]=face.uv||defaultUV(element,name);
-    if(x===u||y===v)continue;
-    const coords=[[x,y],[u,y],[u,v],[x,v]];
-    for(let i=0;i<(face.rotation||0)/90;i++)coords.push(coords.shift());
-    faces.push({points,coords,image:images.get(id),name});
+    for(const element of definition.elements)for(const [name,face]of Object.entries(element.faces)) {
+      const id=bind(definition.textures,face.texture);
+      if(!images.has(id)) {
+        const file=resource(output,id,'textures','.png');
+        const image=await sharp(file).ensureAlpha().raw().toBuffer({resolveWithObject:true});
+        if(fs.existsSync(file+'.mcmeta'))throw Error('Select an animation frame for '+file);
+        images.set(id,image);
+      }
+      const points=corners(element,name).map(place);
+      vertices.push(...points);
+      const [x,y,u,v]=face.uv||defaultUV(element,name);
+      if(x===u||y===v)continue;
+      const coords=[[x,y],[u,y],[u,v],[x,v]];
+      for(let i=0;i<(face.rotation||0)/90;i++)coords.push(coords.shift());
+      faces.push({points,coords,image:images.get(id),name});
+    }
   }
   const min=[0,1].map(i=>Math.min(...vertices.map(v=>v[i])));
   const span=min.map((l,i)=>Math.max(...vertices.map(v=>v[i]))-l);

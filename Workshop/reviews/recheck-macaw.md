@@ -1,0 +1,51 @@
+# Macaw's model and material checks
+
+I compared the JAR sprites, variants, model parents and explicitly mapped face regions with the vanilla
+BDcraft door, ironwork, plank, trapdoor and glass references. The shared openings module draws rails, spars,
+short and long hinges, braces and glazing. The recipes choose these parts according to the individual design.
+The only imported masks in these three packs are the stepped UV islands of the Western doors and the tied
+curtains. The openings and glass highlights are independently drawn.
+
+## Doors 1.1.5
+
+I inspected representatives of each design including the paired shoji textures, the upper and lower images
+and the portcullis pieces. I projected closed and open barn, waffle, Western and portcullis assemblies
+alongside the stock models. I widened the crossbars to fill the sampled strips, shifted the modern glazing
+inward by a pixel, restored the lower edge of the waffle cutout, added the Western pivot and moved handles
+away from the top edge UV. I drew the handles last where raised panels had covered them.
+
+All 450 recipes passed both production sizes. The solid region check first found 11 exposed modern edges.
+All 1,488 fully covered regions passed after correction. All 252 unrelated assets matched at both sizes.
+The JAR includes a cherry waffle door blockstate referencing four absent models. It supplies no corresponding
+cherry waffle PNGs. I left this upstream discrepancy open. The two doornew sprites and standalone glass image
+lack local model references, so I inspected those as flat artwork only.
+
+## Trapdoors 1.1.5
+
+I examined all 18 designs including the metal warning hatch, separated slats, glass and paper and assembled
+both states of the beach and mystic models. I added the missing metal fasteners and narrowed the beach opening
+by two output pixels at 128x. That corrected ten strips sampled by the thickness faces. All 157 recipes passed
+at each size with 222 solid regions retained. Two references outside the pack were skipped. All 12 other
+assets matched at both sizes.
+
+## Windows 2.4.2
+
+The shutter face uses eleven units of the atlas. Its return uses the last two. I checked the shutter, curtain,
+pane and mosaic sheets and projected the oak and birch models in both states. The first pass cut apertures
+in three solid shutters. I restored the pale birch infill, dark oak panels and iron-strapped spruce separately.
+The one-way glass has a solid back and translucent front. I also corrected the different brown mosaic opacity
+and removed a reflection that ended abruptly between stacked panels. All 159 recipes passed at each size
+with 2,424 solid regions retained. All five other assets matched.
+
+## Reproduction and limits
+
+Use the folders containing assets as the PNG roots. Run the scripts from the repository root.
+
+    python Workshop/reviews/check_uv.py mcwdoors JAR PNG128 PNG64
+    node Workshop/reviews/check_openings.cjs SOURCE_ASSETS BUILT_ASSETS doors.png mcwdoors oak_barn_door oak_waffle_door
+    node Workshop/reviews/check_openings.cjs SOURCE_ASSETS BUILT_ASSETS hatches.png mcwtrpdoors oak_beach_trapdoor
+
+The region test checks alpha at 128 for unique fully covered rectangles in explicit local JSON faces.
+It skips partial, implicit and subpixel regions. The model previews apply the selected blockstate rotations
+and use binary alpha. They do not simulate blending, lighting, motion or gameplay. I sampled colour variants
+visually and checked all paths programmatically. I have not run Minecraft.
