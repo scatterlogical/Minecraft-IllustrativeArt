@@ -36,6 +36,7 @@ function bind(textures,id) {
 }
 function rotate(x,y,z,rotation) {
   if(!rotation)return [x,y,z];
+  if(Array.isArray(rotation))return rotation.reduce((p,r)=>rotate(...p,r),[x,y,z]);
   const {origin,axis,rescale,angle}=rotation;
   const a=angle*Math.PI/180,s=Math.sin(a),c=Math.cos(a),i='xyz'.indexOf(axis);
   const j=(i+1)%3,k=(i+2)%3,p=[x,y,z];
@@ -89,7 +90,7 @@ async function raster(root,output,model,side=256) {
   const parts=Array.isArray(model)?model:[{model}];
   for(const part of parts) {
     if(part.uvlock)throw Error('Requires UV locking '+part.model);
-    const definition=resolve(root,part.model);
+    const definition=part.definition||resolve(root,part.model);
     if(!definition.elements?.length)throw Error('No cuboids '+part.model);
     function place(point) {
       const origin=[8,8,8];

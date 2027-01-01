@@ -1,6 +1,0 @@
-{
-  "block/air_turret": {"kind":"alloy","grid":[32,32,1,1],"dye":"d62","poses":["f32a808c087fd6"]},
-  "block/fluid_jar": {"kind":"alloy","grid":[64,64,1,1],"dye":"o50","poses":["026d017af0dbc2"]},
-  "block/planarium": {"kind":"alloy","grid":[64,64,1,1],"dye":"g5","poses":["378ad4b64bd1b9"]},
-  "block/starbuncle_plush": {"kind":"shine","grid":[32,32,1,1],"dye":"d51","poses":["c5e79ee118970f"]}
-}
