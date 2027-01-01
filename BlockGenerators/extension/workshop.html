@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scatternauts | Block Workshop</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1500px;background:#171d20;color:#f5f0e5;
+font:15px/1.45 system-ui,sans-serif;padding:2vw 3vw 5vw}
+header,nav,.bar{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{justify-content:space-between}
+h1{font-size:clamp(26px,3.4vw,47px);letter-spacing:-.04em;margin:5px 0}h2{margin:0;font-size:21px}
+small,.eyebrow{color:#e6b879;font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:12px}
+p{color:#bccbc8;margin:8px 0 16px}a{color:#9bd9ca}button,select,input{font:inherit;color:inherit;cursor:pointer;
+background:#2a3437;border:1px solid #425053;border-radius:6px;padding:7px 10px}
+button:hover,select:hover{border-color:#e6b879}button[aria-pressed=true],.cta{background:#ebc089;color:#211d17}
+nav{margin:16px 0;gap:6px}nav button{font-size:14px}#cards{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+#cards button{display:grid;padding:0;overflow:hidden;text-align:left;align-content:start}
+#cards span{padding:7px 9px;font-weight:600}#cards button[aria-pressed=true]{outline:2px solid #ebc089}
+.art{background:repeating-conic-gradient(#525d60 0 25%,#495457 0 50%) 50%/24px 24px;
+display:grid;place-items:center;aspect-ratio:1;min-width:0;width:100%}
+img,canvas{image-rendering:pixelated;display:block;max-width:100%}
+.art img{height:100%;min-height:0;object-fit:contain;width:100%}
+main{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr);gap:18px;margin-top:22px}
+article,aside{padding:18px;border:1px solid #354043;background:#1d2528;border-radius:10px;min-width:0}
+#stage{margin:14px 0;min-height:300px;height:min(54vh,540px);aspect-ratio:auto;overflow:hidden}
+#stage canvas{width:100%;height:100%;object-fit:contain;min-height:0}
+label{display:grid;grid-template-columns:1fr 1.3fr 44px;gap:7px;align-items:center;padding:8px 0;
+border-bottom:1px solid #344044;text-transform:capitalize}label select{grid-column:2/4}
+input,select{width:100%;min-width:0;accent-color:#e9bb80}input[type=color]{padding:2px;height:31px}
+input[type=checkbox]{height:20px}#controls{margin:10px 0 20px}output{color:#e7c697;text-align:right}
+#result{margin:14px 0;color:#9be3c2}#result.warn{color:#ffc389}table{width:100%;text-align:left;font-size:13px}
+td{border-bottom:1px solid #3e4748;padding:4px}#view,#part{width:auto;max-width:100%}
+@media(max-width:780px){#cards{grid-template-columns:repeat(3,1fr)}main{grid-template-columns:1fr}
+article,aside{padding:12px}#stage{height:40vh}body{padding:16px}#cards span{font-size:13px}}
+</style></head>
+<body><header><div><div class="eyebrow">Scatternauts &nbsp; / &nbsp; 128x &nbsp; / &nbsp; Series 05</div>
+<h1>Block Workshop</h1></div><a href="Block-Workshop.html">Original 38 families &#8599;</a></header>
+<nav id="tabs"></nav><p id="intro"></p><div id="cards"></div>
+<main><article><div class="bar"><h2 id="title"></h2><select id="view" aria-label="Preview"></select>
+<select id="part" aria-label="Select cell or UV"></select></div>
+<div class="art" id="stage"><canvas id="preview"></canvas></div><div id="caption"></div>
+<div id="result" aria-live="polite"></div>
+<div class="bar"><button class="cta" id="png">PNG</button><button id="svg">SVG</button>
+<button id="recipe">Recipe</button><button id="sheet">Full sheet</button></div></article>
+<aside><small>Parameters</small><div id="controls"></div><button id="reset">Reset variant</button>
+<p id="hint"></p><details id="local" hidden><summary>Check two local PNGs</summary>
+<p>Choose off and on sprites with the same dimensions. All processing stays in this tab.
+Paste UV rectangles in model coordinates from 0 to 16.</p>
+<label>Off<input type="file" accept="image/png" id="before"></label>
+<label>On<input type="file" accept="image/png" id="after"></label>
+<textarea aria-label="UV rectangles" id="regions" rows="4" style="width:100%"></textarea>
+<button id="check">Check files</button><div id="localResult" aria-live="polite"></div>
+</details></aside></main>
+<script>/*bundle*/</script></body></html>
