@@ -57,3 +57,11 @@ function scatter(seed,count,draw) {
   return body;
 }
 module.exports={fill,regular,path,ripples,compose,trim,scatter,tau};
+
+// Give each tile its own clip identifiers when embedding several drawings in one SVG.
+module.exports.cell=function cell(body,column,row) {
+  const prefix='cell'+column+'_'+row+'_';
+  const scoped=body.replace(/id="([^"]+)"/g,'id="'+prefix+'$1"')
+    .replace(/url\(#([^)]+)\)/g,'url(#'+prefix+'$1)');
+  return group('translate('+128*column+' '+128*row+')',scoped);
+};

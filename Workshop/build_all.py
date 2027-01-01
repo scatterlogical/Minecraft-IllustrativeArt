@@ -12,7 +12,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 from concurrent.futures import ThreadPoolExecutor
 from functools import partial
 from build_parallel import schedule, workers
-from checkpoints import Checkpoints
+from checkpoints import block_sources, Checkpoints
 from inventory import ROOT, BACKLOG, assignments, record
 from packing import encode
 from produce import select
@@ -114,6 +114,13 @@ def wave(stage, batch, jobs):
     shutil.rmtree(output)
 
 
+def stage_blocks(root, stage):
+    for source in block_sources(root):
+        target = stage / source.relative_to(root)
+        target.parent.mkdir(exist_ok=True)
+        shutil.copy2(source, target)
+
+
 def build(stage, checkpoints):
     legacy_names = set(json.loads((BACKLOG / 'existing.json').read_text()))
     assigned = assignments()
@@ -123,6 +130,7 @@ def build(stage, checkpoints):
     ignore = shutil.ignore_patterns('__pycache__', '*.png', '*.svg')
     shutil.copytree(ROOT / 'Workshop', stage / 'Workshop', ignore=ignore)
     shutil.copytree(BACKLOG, stage / 'Backlog')
+    stage_blocks(ROOT, stage)
     limit, renderers = workers()
     os.environ['ILLUSTRATED_RENDERERS'] = str(renderers)
     print(f'{limit} concurrent batches, up to {renderers} Inkscape workers per wave', flush=True)

@@ -18,6 +18,11 @@ def digest(path):
     return result.hexdigest()
 
 
+def block_sources(root):
+    # The workshop HTML, renders and node_modules are never production inputs.
+    return sorted((root / 'BlockGenerators').glob('*.cjs'))
+
+
 def fingerprint(root):
     result = sha256()
     for folder in ('Workshop', 'Backlog', 'Packs'):
@@ -26,6 +31,9 @@ def fingerprint(root):
                 continue
             result.update(path.relative_to(root).as_posix().encode() + b'\0')
             result.update(bytes.fromhex(digest(path)))
+    for path in block_sources(root):
+        result.update(path.relative_to(root).as_posix().encode() + b'\0')
+        result.update(bytes.fromhex(digest(path)))
     result.update((root / 'package.json').read_bytes())
     result.update(sys.version.encode())
     for command in (['node', '-p', 'JSON.stringify([process.version,require("sharp").versions])'],
