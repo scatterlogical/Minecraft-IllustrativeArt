@@ -1,7 +1,3 @@
 {
-  "block/player_chest/side": {"kind":"join","grid":[16,16,1,1],"dye":"d41","poses":["999c5288b65050"]},
-  "block/player_chest/top": {"kind":"join","grid":[16,16,1,1],"dye":"c41","poses":["ff789059789b1f"]},
-  "block/redstone_lantern/numbers": {"kind":"stone","grid":[32,32,1,1],"dye":"a43","poses":["b52f6727956eaf"]},
-  "block/terraformer/antenna/side": {"kind":"alloy","grid":[16,16,1,1],"dye":"o40","poses":["a49c932a2fe583"]},
   "item/kikoku": {"kind":"alloy","grid":[32,32,1,1],"dye":"g5","poses":["ddf1c69af2723b"]}
 }

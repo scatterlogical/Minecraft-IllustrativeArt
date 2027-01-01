@@ -1,8 +1,0 @@
-{
-"block/compressed/16":{"kind":"alloy","grid":[16,16,1,1],"dye":"g0","poses":["d560e7eabba0a6"]},
-"block/glowing_glass/center":{"kind":"pane","grid":[16,16,1,1],"dye":"d72","poses":["1d5edb84658a71"]},
-"block/glowing_glass/horizontal":{"kind":"pane","grid":[16,16,1,1],"dye":"d71","poses":["1c2eb34fe42c02"]},
-"block/glowing_glass/particle":{"kind":"pane","grid":[16,16,1,1],"dye":"d81","poses":["83dbb71d83bdbf"]},
-"block/glowing_glass/vertical":{"kind":"pane","grid":[16,16,1,1],"dye":"d71","poses":["2dfb241d78c4f6"]},
-"block/sandy_glass":{"kind":"pane","grid":[16,16,1,1],"dye":"e80","poses":["8fa5cd2945b867"]}
-}
