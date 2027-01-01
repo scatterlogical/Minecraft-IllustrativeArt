@@ -1,0 +1,75 @@
+{
+  "keys": [
+    "antenna",
+    "antenna_dish",
+    "cable0/advanced_connector",
+    "cable0/connector",
+    "cable0/normal_corner_netcable",
+    "cable0/normal_cross_netcable",
+    "cable0/normal_end_netcable",
+    "cable0/normal_netcable",
+    "cable0/normal_none_netcable",
+    "cable0/normal_three_netcable",
+    "cable1/advanced_connector",
+    "cable1/connector",
+    "cable1/normal_corner_netcable",
+    "cable1/normal_cross_netcable",
+    "cable1/normal_end_netcable",
+    "cable1/normal_netcable",
+    "cable1/normal_none_netcable",
+    "cable1/normal_three_netcable",
+    "cable2/advanced_connector",
+    "cable2/connector",
+    "cable2/normal_corner_netcable",
+    "cable2/normal_cross_netcable",
+    "cable2/normal_end_netcable",
+    "cable2/normal_netcable",
+    "cable2/normal_none_netcable",
+    "cable2/normal_three_netcable",
+    "cable3/advanced_connector",
+    "cable3/connector",
+    "cable3/normal_corner_netcable",
+    "cable3/normal_cross_netcable",
+    "cable3/normal_end_netcable",
+    "cable3/normal_netcable",
+    "cable3/normal_none_netcable",
+    "cable3/normal_three_netcable",
+    "cable4/advanced_connector",
+    "cable4/connector",
+    "cable4/normal_corner_netcable",
+    "cable4/normal_cross_netcable",
+    "cable4/normal_end_netcable",
+    "cable4/normal_netcable",
+    "cable4/normal_none_netcable",
+    "cable4/normal_three_netcable",
+    "connector_side",
+    "facade",
+    "machine_bottom",
+    "machine_controller",
+    "machine_controller_error",
+    "machine_front_template",
+    "machine_proxy",
+    "machine_router",
+    "machine_router_error",
+    "machine_side",
+    "machine_top",
+    "machine_wireless_router",
+    "machine_wireless_router_error",
+    "netcable",
+    "terminal"
+  ],
+  "motion": {
+    "machine_controller": {
+      "count": 8,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "machine_controller_error": {
+      "count": 8,
+      "animation": {
+        "frametime": 5
+      }
+    }
+  }
+}

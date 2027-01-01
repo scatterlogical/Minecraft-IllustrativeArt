@@ -6,6 +6,7 @@ from argparse import ArgumentParser
 
 HERE = Path(__file__).resolve().parent
 REPORTS = {
+    'xnet': 'xnet rftoolsbase',
     'twilight': 'twilightforest',
     'actually': 'actuallyadditions',
     'ae-addons': 'ae2addonlib arseng expandedae megacells merequester',
