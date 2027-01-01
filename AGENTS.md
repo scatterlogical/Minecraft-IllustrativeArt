@@ -52,3 +52,18 @@ the selecting renderer or model in the pack's placed-textures.json. Supply the d
 check every other use of the same sprite and update the path guard. Keep genuinely unrelated icons out.
 Use the actual production packager for both sizes. A raster made in isolation can miss invalid SVG IDs,
 blank animation slots, serialization problems and bindings omitted from the ZIP.
+
+## Checking a shared change
+
+- Inspect the stock UVs on the selected model, including parent substitutions. For ordinary cuboids,
+  run Workshop/reviews/check_uv.py on the pinned JAR and both packaged sizes. Check the entire sampled
+  rectangle through every stored frame. A centre sample can pass while a corner is missing. Back a
+  chamfer only inside the material it belongs to. Keep intentional holes, cutouts and translucent areas.
+- Follow each warning into geometry. Check fractional UVs, repeated crops, thin and zero-area faces and
+  occlusion before changing the art. Explain any accepted exception with a reproducible measurement.
+  Review partial regions, external parents, connected sheets and custom renderers independently.
+- Find every consumer of a changed shared drawing. Compare the previous and current ZIP inventories and
+  rendered pixels for each one. Inspect the affected assemblies and compare neighbouring variants in the
+  same view. Check that colour or state changes still communicate the intended difference.
+- Record which results supersede earlier receipts. Keep the last complete clean-checkout scan separate
+  from subsequent targeted checks. For examples see [the solid face review](Workshop/reviews/SOLID-FACES.md).
