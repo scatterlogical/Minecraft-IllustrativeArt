@@ -9,6 +9,7 @@ const paths=fs.readFileSync('meta/'+ns+'.txt','utf8').trim().split(/\r?\n/)
 if(new Set(paths).size!==count||paths.length!==count)throw Error(ns+' inventory')
 const drawings=require('./'+ns+'.cjs')(kit,paths)
 require('../../Workshop/alignment/legacy.cjs')(ns,require('./alignment.json'),drawings)
+require('../../Workshop/blocks/recipes.cjs').legacy(ns,paths,drawings)
 let made=0
 for(const key of paths){
   if(!/^[a-z0-9_./-]+$/.test(key)||key.includes('..'))throw Error(key)

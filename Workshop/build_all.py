@@ -13,6 +13,7 @@ from concurrent.futures import ThreadPoolExecutor
 from functools import partial
 from build_parallel import schedule, workers
 from checkpoints import Checkpoints
+from block_register import register, stage_blocks
 from inventory import ROOT, BACKLOG, assignments, record
 from packing import encode
 from produce import select
@@ -122,6 +123,7 @@ def build(stage, checkpoints):
         raise ValueError('Check pack folders against Backlog manifests')
     ignore = shutil.ignore_patterns('__pycache__', '*.png', '*.svg')
     shutil.copytree(ROOT / 'Workshop', stage / 'Workshop', ignore=ignore)
+    stage_blocks(ROOT, stage)
     shutil.copytree(BACKLOG, stage / 'Backlog')
     limit, renderers = workers()
     os.environ['ILLUSTRATED_RENDERERS'] = str(renderers)
@@ -147,6 +149,8 @@ def build(stage, checkpoints):
         for rows in pool.map(lambda size: combine(release, size, built), SIZES):
             report.extend(rows)
     record(release / 'packs.csv', report)
+    mods = os.environ.get('ILLUSTRATED_MODS')
+    register(release / 'block-register.csv', checkpoints.plan, release, built, Path(mods) if mods else None)
     print(f'Verified {len(built)} packs at both sizes. Skipped {len(known - built)} folders without artwork.')
 
 

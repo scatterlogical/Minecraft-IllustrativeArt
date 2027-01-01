@@ -73,6 +73,7 @@ const keys=[]
 const dimensions={}
 const alignment=namespace==='silentgear'?require('../../Packs/silentgear/alignment.json'):{}
 const aligned=new Set()
+const shared=require('../blocks/recipes.cjs').recipes(namespace)
 function save(name,body,w=128,h=w,mcmeta) {
   if(name.startsWith('studies/') && namespace!=='silentgear')return
   if(name.startsWith('assets/') && !name.startsWith('assets/'+namespace+'/'))return
@@ -86,6 +87,14 @@ function save(name,body,w=128,h=w,mcmeta) {
     w=replacement.w
     h=replacement.h
     aligned.add(key)
+  }
+  if(name.startsWith('assets/')&&shared.has(key)){
+    const replacement=shared.get(key).art
+    body=replacement.body
+    w=replacement.w??128
+    h=replacement.h??w
+    mcmeta=replacement.mcmeta
+    shared.delete(key)
   }
   const scale=name.includes('/textures/gui/')?4:
     /textures\/(models|entity)\/|item\/(trident\/model|shield_base)$/.test(name)?8:1
@@ -121,6 +130,7 @@ for(const moduleName of ['terrain','machines','armour','entity','interface']){
     save(key.startsWith('studies/')?key:'assets/'+key,body,w,h,mcmeta)
   }
 }
+if(shared.size)throw Error('Stale gear recipe '+[...shared.keys()])
 if(aligned.size!==Object.keys(alignment).length)throw Error('Stale UV repair')
 const rest=fs.readFileSync('more.txt','utf8').trim().split(/\r?\n/)
 const expected=[...inventory.filter(x=>!helpers.includes(x.split('/item/')[1])),

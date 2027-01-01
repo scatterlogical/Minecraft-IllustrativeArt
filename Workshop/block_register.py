@@ -1,0 +1,155 @@
+"""Inventory the exact generated block scope, with evidence bound to both release sizes."""
+import argparse
+from collections import Counter, defaultdict
+import hashlib
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import tempfile
+from zipfile import ZipFile
+
+from inventory import ROOT, BACKLOG, assignments, record
+from produce import select
+
+
+def stage_blocks(root, stage):
+    source = root / 'BlockGenerators'
+    for path in source.rglob('*'):
+        relative = path.relative_to(source)
+        if {'node_modules', 'out'} & set(relative.parts) or path.suffix not in ('.cjs', '.json'):
+            continue
+        target = stage / 'BlockGenerators' / relative
+        target.parent.mkdir(exist_ok=True, parents=True)
+        shutil.copy2(path, target)
+
+
+def recipe_plan(root):
+    if not any((root / 'Packs').glob('*/block-recipes.cjs')):
+        return {}
+    return json.loads(subprocess.check_output(['node', 'Workshop/blocks/recipes.cjs'], cwd=root))
+
+
+def is_block(key):
+    return key.startswith(('block/', 'blocks/'))
+
+
+def source_inventory():
+    for wave in sorted({batch for batch, _ in assignments().values()}):
+        jobs, _ = select(wave)
+        for job in jobs:
+            yield job['ns'], {key for key in job['keys'] if is_block(key)}
+    # These builders resolve native skips in code. Never regenerate tracked files in the checkout.
+    with tempfile.TemporaryDirectory(dir=ROOT / 'out') as work:
+        stage = Path(work)
+        stage_blocks(ROOT, stage)
+        shutil.copytree(ROOT / 'Workshop', stage / 'Workshop', ignore=shutil.ignore_patterns('__pycache__'))
+        for ns in json.loads((BACKLOG / 'existing.json').read_text()):
+            folder = stage / 'Packs' / ns
+            shutil.copytree(ROOT / 'Packs' / ns, folder, ignore=shutil.ignore_patterns(
+                'png', 'svg', 'dist', '*.zip', 'catalog.json', 'dimensions.json'))
+            subprocess.run(['node', 'build.cjs'], cwd=folder, check=True, stdout=subprocess.DEVNULL)
+            catalog = folder / 'catalog.json'
+            if catalog.exists():
+                keys = [row['key'] for row in json.loads(catalog.read_text()) if not row.get('skip')]
+            else:
+                prefix = f'assets/{ns}/textures/'
+                keys = [path[len(prefix):] for path in json.loads((folder / 'dimensions.json').read_text())
+                        if path.startswith(prefix)]
+            yield ns, {key for key in keys if is_block(key)}
+
+
+def released(release, ns, plan):
+    inventories = []
+    hashes = {key: hashlib.sha256(trace['digest'].encode()) for key, trace in plan.items()}
+    for size in (64, 128):
+        prefix = f'assets/{ns}/textures/'
+        with ZipFile(release / f'{size}x/Illustrated-{ns}-{size}x.zip') as archive:
+            keys = {path[len(prefix):-4] for path in archive.namelist()
+                    if path.startswith(prefix) and path.endswith('.png') and is_block(path[len(prefix):])}
+            inventories.append(keys)
+            for key, digest in hashes.items():
+                png = prefix + key + '.png'
+                for member in (png, png + '.mcmeta'):
+                    data = archive.read(member) if member in archive.NameToInfo else b''
+                    digest.update(hashlib.sha256(data).digest())
+    if inventories[0] != inventories[1]:
+        raise ValueError('Block inventory differs by resolution for ' + ns)
+    return inventories[0], {key: value.hexdigest() for key, value in hashes.items()}
+
+
+def original_index(mods):
+    index = defaultdict(list)
+    if mods:
+        for file in sorted(mods.glob('*.jar')):
+            with ZipFile(file) as archive:
+                for member in archive.namelist():
+                    if '/textures/' in member and member.endswith('.png'):
+                        index[member].append(file.name)
+    return index
+
+
+def register(output, plan, release=None, namespaces=None, mods=None):
+    versions = {ns: json.loads((ROOT / 'Packs' / ns / 'pack.json').read_text()).get('version', '')
+                for ns in plan}
+    jobs = sorted(namespaces) if release else sorted(source_inventory())
+    originals = original_index(mods)
+    counts = Counter()
+    seen = set()
+    rows = [['namespace', 'path', 'original', 'original_jars', 'recipe', 'materials', 'dependencies',
+             'checks', 'status', 'evidence_id', 'visual_review', 'playtest', 'outstanding']]
+    for job in jobs:
+        if release:
+            ns = job
+            keys, hashes = released(release, ns, plan.get(ns, {}))
+        else:
+            ns, keys = job
+            hashes = {}
+        if ns in seen:
+            raise ValueError('Duplicate register namespace ' + ns)
+        seen.add(ns)
+        recipes = plan.get(ns, {})
+        if recipes.keys() - keys:
+            raise ValueError('Unbuilt recipe in ' + ns)
+        review_file = ROOT / 'Packs' / ns / 'block-reviews.json'
+        reviews = json.loads(review_file.read_text()) if review_file.exists() else {}
+        if reviews.keys() - recipes.keys():
+            raise ValueError('Review without recipe in ' + ns)
+        for key in sorted(keys):
+            trace = recipes.get(key, {})
+            checks = trace.get('checks', {})
+            original = checks.get('original', f'assets/{ns}/textures/{key}.png')
+            evidence = ''
+            review = reviews.get(key, {})
+            status, todo = 'pending', 'replace legacy artwork'
+            if trace:
+                status, todo = 'planned', 'build and check both sizes'
+                if release:
+                    evidence = hashlib.sha256((str(versions[ns]) + hashes[key]).encode()).hexdigest()
+                    status, todo = 'generated', 'compare original, reference and rendered output'
+                    if review and review.get('evidence_id') != evidence:
+                        todo = 'stale review after source or output change'
+                    elif review.get('visual_review', '').strip():
+                        status, todo = 'verified', 'playtest'
+                        if review.get('playtest', '').strip():
+                            status, todo = 'playtested', ''
+            current = review if evidence and review.get('evidence_id') == evidence else {}
+            counts[status] += 1
+            jars = ';'.join(originals.get(original, [])) if mods else 'unchecked'
+            rows.append([ns, key, original, jars or 'unmatched', f'Packs/{ns}/block-recipes.cjs' if trace else '',
+                         ';'.join(trace.get('materials', [])), ';'.join(trace.get('sources', [])),
+                         json.dumps(checks, sort_keys=True) if checks else '', status, evidence,
+                         current.get('visual_review', ''), current.get('playtest', ''), todo])
+    if plan.keys() - seen:
+        raise ValueError('Recipes outside built namespaces')
+    output.parent.mkdir(parents=True, exist_ok=True)
+    record(output, rows)
+    print('Block register:', len(rows)-1, 'paths in', len({r[0] for r in rows[1:]}), 'namespaces', dict(counts))
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--mods', type=Path)
+    args = parser.parse_args()
+    (ROOT / 'out').mkdir(exist_ok=True)
+    register(ROOT / 'out/block-register.csv', recipe_plan(ROOT), mods=args.mods)

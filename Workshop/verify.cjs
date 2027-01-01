@@ -64,6 +64,8 @@ async function check(r,n){
  }))
  // Compare decoded pixels only for explicitly distinct variants. Reuse elsewhere is intentional.
  for(const ns of new Set(list.map(row=>row.ns))){
+  const records=require('./blocks/recipes.cjs').recipes(ns)
+  await require('./blocks/verify.cjs').verifyBlocks(ns,records,list)
   const file=path.join(__dirname,'..','Packs',ns,'distinct.json')
   if(!fs.existsSync(file))continue
   const groups=JSON.parse(fs.readFileSync(file,'utf8'))

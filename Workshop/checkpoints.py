@@ -9,6 +9,8 @@ import sys
 from tempfile import TemporaryDirectory
 from zipfile import BadZipFile, ZipFile
 
+from block_register import recipe_plan
+
 
 def digest(path):
     result = sha256()
@@ -37,12 +39,15 @@ def fingerprint(root):
 class Checkpoints:
     def __init__(self, root, stage):
         self.stage = stage
+        self.plan = recipe_plan(root)
         self.folder = root / 'out' / '.resume' / fingerprint(root)
         self.folder.mkdir(parents=True, exist_ok=True)
         self.fresh = os.environ.get('ILLUSTRATED_FRESH') == '1'
 
     def run(self, name, namespaces, sizes, generate):
         paths = [f'{size}x/Illustrated-{ns}-{size}x.zip' for ns in sorted(namespaces) for size in sizes]
+        dependencies = {ns: {key: row['digest'] for key, row in self.plan[ns].items()}
+                        for ns in namespaces if ns in self.plan}
         target = self.folder / (name + '.zip')
         release = self.stage / 'release'
         if not self.fresh and target.is_file():
@@ -51,6 +56,8 @@ class Checkpoints:
                     if saved.namelist() != paths + ['hashes.json']:
                         raise BadZipFile('Unexpected batch contents')
                     hashes = json.loads(saved.read('hashes.json'))
+                    if hashes.get('shared_blocks') != dependencies:
+                        raise BadZipFile('Shared block inputs changed')
                     for path in paths:
                         output = Path(work) / path
                         output.parent.mkdir(exist_ok=True)
@@ -72,7 +79,7 @@ class Checkpoints:
         generate()
         pending = self.stage / (name + '.pending.zip')
         with ZipFile(pending, 'w') as archive:
-            hashes = {}
+            hashes = {'shared_blocks': dependencies}
             for path in paths:
                 source = release / path
                 hashes[path] = digest(source)

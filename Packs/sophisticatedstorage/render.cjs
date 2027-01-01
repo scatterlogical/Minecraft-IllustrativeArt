@@ -51,4 +51,5 @@ Promise.all(Array.from({length:workers},(_,i)=>worker(i))).then(()=>{
     if(b.readUInt32BE(16)!==width||b.readUInt32BE(20)!==height)throw Error('Wrong export size '+file)
   }
   console.log('Exported both sizes for',all.length,'paths,',jobs.length,'distinct SVG inputs.')
+  if(fs.existsSync('block-recipes.cjs'))return require('../../Workshop/blocks/verify.cjs').legacy(all[0].ns)
 }).catch(err=>{console.error(err);process.exitCode=1})

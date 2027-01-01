@@ -1,0 +1,110 @@
+'use strict';
+const fs=require('node:fs');
+const path=require('node:path');
+const {createHash}=require('node:crypto');
+const root=path.resolve(__dirname,'../..');
+const library=path.join(root,'BlockGenerators');
+const hash=value=>createHash('sha256').update(value).digest('hex');
+const digests=new Map();
+function sourceHash(file) {
+  if(!digests.has(file)) digests.set(file,hash(fs.readFileSync(file)));
+  return digests.get(file);
+}
+const relative=file=>path.relative(root,file).split(path.sep).join('/');
+
+function dependencies(files) {
+  const seen=new Set();
+  function visit(mod) {
+    if(!mod||seen.has(mod.filename)) return;
+    seen.add(mod.filename);
+    for(const child of mod.children) visit(child);
+  }
+  for(const file of files) visit(require.cache[file]);
+  return [...seen].filter(file=>file.startsWith(library+path.sep)).sort();
+}
+
+function draw(file,key,entry) {
+  const {draw:render,...checks}=entry;
+  const inputs=new Set(),materials=new Set();
+  function use(name) {
+    if(!/^(?:[a-z0-9_-]+\/)*[a-z0-9_-]+$/.test(name)) throw Error('Invalid generator '+name);
+    const source=require.resolve(path.join(library,name+'.cjs'));
+    inputs.add(source);
+    return require(source);
+  }
+  function material(name,options) {
+    materials.add(name);
+    return use('materials')(name,options);
+  }
+  function tile(name,options) {
+    const spec=material(name,options);
+    return use(spec.generator)(spec.options);
+  }
+  function sheet(rows) {
+    const height=rows.length,width=rows[0].length;
+    if(!width||rows.some(row=>row.length!==width)) throw Error('Non-rectangular sheet '+key);
+    const body=rows.map((row,y)=>row.map((cell,x)=>{
+      const prefix='tile'+x+'_'+y+'_';
+      const scoped=cell.replace(/id="([^"]+)"/g,'id="'+prefix+'$1"')
+        .replace(/url\(#([^)]+)\)/g,'url(#'+prefix+'$1)');
+      return '<svg x="'+128*x+'" y="'+128*y+'" width="128" height="128" overflow="hidden">'+scoped+'</svg>';
+    }).join('')).join('');
+    return {body,w:128*width,h:128*height};
+  }
+  const result=render({tile,material,use,sheet},key);
+  const art=typeof result==='string'?{body:result}:result;
+  if(!art?.body||typeof art.body!=='string'||/NaN|undefined|Infinity|<script|<image/.test(art.body)) {
+    throw Error('Invalid shared drawing '+key);
+  }
+  if(!inputs.size) throw Error('No shared component used for '+key);
+  if(!['opaque','cutout','translucent','blank','sheet'].includes(checks.alpha)) {
+    throw Error('Missing or invalid alpha contract for '+key);
+  }
+  const allowed=['alpha','state','repeat','distinct','animation','layout','maskLike','blankCells',
+    'original','frameCount','borders'];
+  if(checks.animation&&(!Number.isInteger(checks.frameCount)||checks.frameCount<1)) {
+    throw Error('Specify frameCount for '+key);
+  }
+  if(checks.alpha==='blank') art.blankCells=[0];
+  if(checks.borders&&!checks.layout) throw Error('Border check needs layout '+key);
+  if(checks.blankCells&&!checks.layout) throw Error('Blank cells need layout '+key);
+  if(checks.layout&&art.mcmeta?.fusion) art.blankCells=checks.blankCells||[];
+  for(const field of Object.keys(checks)) if(!allowed.includes(field)) throw Error(key+' unknown check '+field);
+  if(checks.state||checks.distinct) use('extension/uv');
+  if(checks.layout) use('extension/layouts');
+  const sources=dependencies([...inputs,file]);
+  const digest=hash(JSON.stringify([art,checks,...sources.map(f=>[relative(f),sourceHash(f)])]));
+  const trace={sources:sources.map(relative),materials:[...materials].sort(),checks,digest};
+  return {art,trace};
+}
+
+function recipes(ns,available) {
+  const file=path.join(root,'Packs',ns,'block-recipes.cjs');
+  const records=new Map();
+  if(!fs.existsSync(file)) return records;
+  const definitions=require(file);
+  if(!Array.isArray(definitions)||!definitions.length) throw Error('Expected recipes for '+ns);
+  for(const {key,...entry} of definitions) {
+    if(!/^blocks?\/[a-z0-9_./-]+$/.test(key)||key.includes('..')||records.has(key)||
+        (available&&!available.has(key))) throw Error('Stale or duplicate block recipe '+ns+':'+key);
+    records.set(key,draw(file,key,entry));
+  }
+  return records;
+}
+
+function legacy(ns,keys,drawings) {
+  for(const [key,{art}] of recipes(ns,new Set(keys))) {
+    if(drawings[key]?.skip) throw Error('Native block '+ns+':'+key);
+    drawings[key]=art;
+  }
+}
+
+if(require.main===module) {
+  const output={};
+  for(const ns of fs.readdirSync(path.join(root,'Packs'))) {
+    const entries=recipes(ns);
+    if(entries.size) output[ns]=Object.fromEntries([...entries].map(([key,value])=>[key,value.trace]));
+  }
+  process.stdout.write(JSON.stringify(output));
+}
+module.exports={recipes,legacy};

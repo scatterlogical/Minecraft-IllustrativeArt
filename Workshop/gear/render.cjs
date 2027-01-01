@@ -26,6 +26,7 @@ async function render(){
     const sharp=require('sharp')
     for(const {source,file,n} of jobs)await sharp(source).resize(n).png().toFile(file)
   }
+  if(fs.existsSync('block-recipes.cjs'))await require('../blocks/verify.cjs').legacy(namespace)
   console.log('Completed both sizes for '+keys.length+' SVGs.')
 }
 render().catch(error=>{console.error(error);process.exitCode=1})

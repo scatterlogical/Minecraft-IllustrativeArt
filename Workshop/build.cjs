@@ -56,10 +56,16 @@ for(const {ns,name,keys} of entries){
   for(const key of Object.keys(playback)){
     if(!available.has(key))throw Error('Stale animation '+ns+':'+key)
   }
+  const shared=require('./blocks/recipes.cjs').recipes(ns,available)
+  for(const key of shared.keys()){
+    if(additional.has(key)||rules[key]||Object.hasOwn(playback,key)){
+      throw Error('Remove competing block recipe or metadata '+ns+':'+key)
+    }
+  }
   for(const key of keys){
     if(!/^[a-z0-9_./-]+$/.test(key)||key.includes('..')||key.startsWith('/'))throw Error(key)
     const rule=rules[key]
-    const base=additional.has(key)?additional.get(key)():
+    const base=shared.has(key)?shared.get(key).art:additional.has(key)?additional.get(key)():
       Object.hasOwn(particles,key)?require('./particles.cjs')(key,particles[key]):
       Object.hasOwn(controls,key)?require('./actions.cjs')(controls[key]):
       Object.hasOwn(surfaces,key)?surface(key,surfaces[key]):render(key,rule)
