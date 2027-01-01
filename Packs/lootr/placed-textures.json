@@ -1,0 +1,17 @@
+{
+  "chest": "LootrChestBlockRenderer",
+  "chest_opened": "LootrChestBlockRenderer",
+  "chest_trapped": "LootrChestBlockRenderer",
+  "chest_trapped_opened": "LootrChestBlockRenderer",
+  "old_chest": "LootrChestBlockRenderer",
+  "old_chest_opened": "LootrChestBlockRenderer",
+  "old_chest_trapped": "LootrChestBlockRenderer",
+  "old_chest_trapped_opened": "LootrChestBlockRenderer",
+  "shulker": "LootrShulkerBlockRenderer",
+  "shulker_opened": "LootrShulkerBlockRenderer",
+  "old_shulker": "LootrShulkerBlockRenderer",
+  "old_shulker_opened": "LootrShulkerBlockRenderer",
+  "entity/loot_pot": "LootrDecoratedPotRenderer",
+  "entity/loot_pot_open": "LootrDecoratedPotRenderer",
+  "entity/decorated_pot/loot_pottery_pattern": "LootrDecoratedPotRenderer"
+}
