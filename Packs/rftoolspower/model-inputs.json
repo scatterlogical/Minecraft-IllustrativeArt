@@ -1,0 +1,212 @@
+{
+  "keys": [
+    "blazing/blazing_agitator_side",
+    "blazing/blazing_generator_busy",
+    "blazing/blazing_generator_idle",
+    "blazing/blazing_infuser",
+    "coalgenerator",
+    "coalgenerator_glow",
+    "dimcell/dimensionalcell",
+    "dimcell/dimensionalcelladvanced",
+    "dimcell/dimensionalcellcreative",
+    "dimcell/dimensionalcellin",
+    "dimcell/dimensionalcellinadvanced",
+    "dimcell/dimensionalcellincreative",
+    "dimcell/dimensionalcellinsimple",
+    "dimcell/dimensionalcellout",
+    "dimcell/dimensionalcelloutadvanced",
+    "dimcell/dimensionalcelloutcreative",
+    "dimcell/dimensionalcelloutsimple",
+    "dimcell/dimensionalcellsimple",
+    "dimcell/dimensionalcellwindows",
+    "endergenic/blueglow",
+    "endergenic/ender_monitor",
+    "endergenic/endergenic",
+    "endergenic/floatingpearl",
+    "endergenic/floatingsphere",
+    "endergenic/pearl_injector",
+    "endergenic/redflash",
+    "endergenic/redglow",
+    "endergenic/whiteflash",
+    "monitor/power_level",
+    "monitor/power_monitor0",
+    "monitor/power_monitor1",
+    "monitor/power_monitor2",
+    "monitor/power_monitor3",
+    "monitor/power_monitor4",
+    "monitor/power_monitor5",
+    "monitor/powerlevel_0",
+    "monitor/powerlevel_1",
+    "monitor/powerlevel_2",
+    "monitor/powerlevel_3",
+    "monitor/powerlevel_4",
+    "monitor/powerlevel_5",
+    "monitor/powerlevel_6",
+    "monitor/powerlevel_7",
+    "monitor/powerlevel_8",
+    "monitor/powerlevel_9",
+    "powercell/cell",
+    "powercell/cellboth_t1",
+    "powercell/cellboth_t2",
+    "powercell/cellboth_t3",
+    "powercell/cellhoriz_t1",
+    "powercell/celllower_t1",
+    "powercell/celllower_t2",
+    "powercell/celllower_t3",
+    "powercell/cellmiddle_t1",
+    "powercell/cellmiddle_t2",
+    "powercell/cellmiddle_t3",
+    "powercell/cellupper_t1",
+    "powercell/cellupper_t2",
+    "powercell/cellupper_t3",
+    "powercell/inputmask",
+    "powercell/outputmask",
+    "top"
+  ],
+  "motion": {
+    "blazing/blazing_generator_busy": {
+      "count": 4,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "coalgenerator_glow": {
+      "count": 4,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "monitor/powerlevel_0": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "monitor/powerlevel_1": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "monitor/powerlevel_2": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "monitor/powerlevel_3": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "monitor/powerlevel_4": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "monitor/powerlevel_5": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "monitor/powerlevel_6": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "monitor/powerlevel_7": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "monitor/powerlevel_8": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "monitor/powerlevel_9": {
+      "count": 1,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "powercell/cellboth_t1": {
+      "count": 4,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "powercell/cellboth_t2": {
+      "count": 4,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "powercell/cellboth_t3": {
+      "count": 4,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "powercell/celllower_t1": {
+      "count": 4,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "powercell/celllower_t2": {
+      "count": 4,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "powercell/celllower_t3": {
+      "count": 4,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "powercell/cellmiddle_t1": {
+      "count": 4,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "powercell/cellmiddle_t2": {
+      "count": 4,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "powercell/cellmiddle_t3": {
+      "count": 4,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "powercell/cellupper_t1": {
+      "count": 4,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "powercell/cellupper_t2": {
+      "count": 4,
+      "animation": {
+        "frametime": 5
+      }
+    },
+    "powercell/cellupper_t3": {
+      "count": 4,
+      "animation": {
+        "frametime": 5
+      }
+    }
+  }
+}
