@@ -40,8 +40,10 @@ The fingerprints cover the ordered block names, exported PNGs and animation meta
 
 | Size | SHA-256 |
 | --- | --- |
-| 128x | `7413ffade6c296988087f6dc951a4afe36836af9f954c3c0626d944f80aed131` |
-| 64x | `b599cf328fad192d947246119f1da3e5bba4abba93c4889eb3b1b082c2f82209` |
+| 128x | `4c468fa0d068a7030f76b6ac40cb103b94d6095df0789170bbd8cf802fa6ec20` |
+| 64x | `21ef1b89d18432b1a5f2cb2b497d499540745e7cb803752dddd8ee05ec858bf6` |
 
 No client playtest. The projections and sample tints cannot confirm live biome gradients, the
 anomaly's dynamically selected replacement block, shader blending, moving fluids or all track slopes.
+
+The digests include the [shared rail fastening recheck](recheck-track-compat.md).

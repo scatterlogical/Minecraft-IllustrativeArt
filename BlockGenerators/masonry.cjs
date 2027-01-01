@@ -41,7 +41,11 @@ module.exports=function masonry({seed=2,rows=2,columns=1,color='848182',mortar='
       const dark=polygon(side(0).concat(side(-1.6).reverse()),mortar)+polygon(fork,mortar);
       const light=polygon(side(1.45).concat(side(-0.25).reverse()),shade(tone,depth*0.83));
       // Clip both lips in local coordinates before repeating a staggered block.
-      block+=compose({mask:'M'+outer.map(pair=>pair.join(' ')).join('L')+'Z',body:light+dark});
+      const cut=compose({mask:'M'+outer.map(pair=>pair.join(' ')).join('L')+'Z',body:light+dark});
+      // Define the mask once. Both halves of a brick crossing the edge reference the same local cut.
+      const split=cut.indexOf('</defs>')+7;
+      body+=cut.slice(0,split);
+      block+=cut.slice(split);
     }
     if(weather) {
       const moss=shade('51673a',-10);

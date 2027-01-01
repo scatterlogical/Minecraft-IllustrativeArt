@@ -29,5 +29,7 @@ Bogey movement, portal fades, mip transitions, semaphore glow and load order sti
 Run `python Workshop/reviews/check_railways.py OUTPUT PINNED_JARS --evidence PROOFS` on the PNG tree.
 The ordered filename and PNG hash fingerprints from this pass are
 
-- 128x `f7bec1430d9475e730b7d2874f8249423338dba98cb127c7f892cd537b78d803`
-- 64x `c56a4b70f113903bfddebd97b0bcd8c55d76724e35d5466e3e8b3d5eb75e1a7a`
+- 128x `fd156ea127bd6df68d69a6bcdcac8d47262dd84ee25c24160350ad9fb8a35f34`
+- 64x `66a7303e176b81832a26605fd6d4ac7b95eccab18b38d8effcb90782db0789fb`
+
+The digests include the [shared rail fastening recheck](recheck-track-compat.md).

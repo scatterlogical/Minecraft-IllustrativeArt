@@ -45,5 +45,7 @@ with the extracted mod assets and repeat with a final `180` for the opposite vie
 use `node Workshop/reviews/twilight-parents.cjs ASSETS OUTPUT PROOFS` with the vanilla reference models and
 textures alongside the mod in ASSETS. The ordered block PNG fingerprints are
 
-- 128x `13f3e20edfff359efbc0f9eb98e88b20222f726d00488df72a256cfec808bd8e`
-- 64x `2ab5ed691cb603fa9083a3b1e8ece2d4771ac4bd95a412d0d4be208bb2efb216`
+- 128x `ad8368f3074c57800db7af1d12f9a14f336d6a9fffbacc98074647fa9509f24a`
+- 64x `5cdb819994388bc84486d363197d54833acbe91fbcdc68c3cd620d735973d8ed`
+
+The digests include the [shared rail fastening recheck](recheck-track-compat.md).

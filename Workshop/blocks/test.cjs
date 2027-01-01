@@ -50,3 +50,17 @@ for(const size of [64,128]) {
   assert.throws(()=>checkPixels(blank,{alpha:'mapped'},size),/Empty UV/);
   checkPixels(blank,{alpha:'blank'},size);
 }
+
+for(const bounded of [false,true]) {
+  const masonry=require('../../BlockGenerators/masonry.cjs')({bounded,cracks:1,rows:2,columns:2});
+  const ids=Array.from(masonry.matchAll(/ id="([^"]+)"/g),match=>match[1]);
+  assert.equal(ids.length,4);
+  assert.equal(new Set(ids).size,4);
+  for(const m of masonry.matchAll(/url\(#([^)]+)\)/g))assert(ids.includes(m[1]));
+}
+const makeTrack=require('../../BlockGenerators/legacy/tracks.cjs');
+for(const form of ['standard_track','standard_track_mip','standard_track_crossing','portal_track','portal_track_mip']) {
+  const result=makeTrack('3e4c93',form,'phantom');
+  assert.deepEqual(result.blankCells,[1]);
+  assert.equal(result.w,result.h*2);
+}

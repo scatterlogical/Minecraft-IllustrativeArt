@@ -1,5 +1,4 @@
-// Create track surfaces use separate UV bands for sleeper sides, rail sides and rail heads.
-// The mip plane spans both sleepers, including the open gap between them.
+// Inventory and cargo only. The live rails are built by BlockGenerators/legacy/tracks.cjs.
 module.exports=kit=>{
  const f=require('./finishes.cjs')(kit)
  const {at,plate,board,rot,repeat,fill,pin,ring,gem,place}=f
@@ -18,19 +17,6 @@ module.exports=kit=>{
   monorail:'9aa2a2',phantom:'85c2cf',stripped_bamboo:'e6bd47',tieless:'514350',ancient:'875c46',azalea:'c98963',
   blossom:'e49fa6',canopy:'87633a',darkwood:'674142',minewood:'afa897',sortingwood:'bb8868',timewood:'88745c',
   transwood:'87b6bd',twilight_oak:'ae7748'}
- const rail=(metal,x,y,w,height)=>plate(metal,x,y,w,height,2)+fill(metal,5,x+2,y+2,w-4,2)
- const track=(wood,key)=>{
-  const m=f.ramp(woods[wood]),portal=key.includes('portal'),metal=portal?v:s
-  if(key.includes('crossing')){
-   const bars=repeat(2,i=>rail(s,8,8+96*i,112,16)+pin(16,16+96*i,.68)+pin(112,16+96*i,.68))
-   return f.four(board(m,24,24,80,17))+bars+rot(90,bars)+plate(d,40,40,48,48,4)+f.gear(b,64,64,.42)
-  }
-  if(key.includes('_mip_'))return repeat(portal?3:2,i=>at(0,12+32*i,
-   board(m,0,0,88,16,i)+plate(m,88,0,17,16,2)+pin(62,8,.63)))
-  const span=portal?96:64
-  return fill(m,2)+repeat(3,i=>board(m,0,16*i,104,16,i))+rail(d,0,48,span,16)+
-   rail(s,0,68,span,16)+rail(metal,0,92,span,16)+board(m,0,112,96,16,3)
- }
  const icon=(wood,key)=>{
   const m=f.ramp(woods[wood]),half=key.endsWith('wide')?43:key.endsWith('narrow')?20:32
   const partial=key.includes('incomplete'),iron=wood==='ender'?t:wood==='phantom'?f.c.e:s
@@ -52,7 +38,7 @@ module.exports=kit=>{
  }
  return key=>{
   const [type,group,wood]=key.split('/'),name=key.split('/').pop()
-  if(type==='block')return track(wood,key)
+  if(type==='block')throw Error('Missing placed track design '+key)
   if(group.startsWith('track'))return icon(name.replace(/^track_(incomplete_)?/,'').replace(/_(wide|narrow)$/,''),key)
   if(name.endsWith('boat')||name.endsWith('sign'))return cargo(name,name.replace(/_(chest_boat|hanging_sign)$/,''))
   if(name==='buffer')return plate(d,22,11,84,36)+plate(s,49,46,30,65)+plate(f.c.j,13,92,102,22)

@@ -32,5 +32,7 @@ verified every loaded parent, folding door orientation, moving contraption, shad
 Run `python Workshop/reviews/check_create.py OUTPUT PINNED_JARS --evidence PROOFS` on the PNG tree.
 The ordered filename and PNG hash fingerprints from this review are
 
-- 128x `f78afe7c5911454401bc8b29d83bb2152ef7cb9fb1f9c4e53cb9d8ea06ce8bc4`
-- 64x `cd038154f7012f65d53af06a6f35eb9352adb456625b74a55a44d7ebee586f4d`
+- 128x `8c25600e6aaa3fd7c41a1c084168920983e340039a35c9a8797e55ca5dfcda3a`
+- 64x `f946df8f7c928a01f64a3d9aab231c5ff551240e45e74b96fff88bbae2fb2f29`
+
+The digests include the [shared rail fastening recheck](recheck-track-compat.md).

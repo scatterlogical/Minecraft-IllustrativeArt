@@ -6,6 +6,7 @@ from argparse import ArgumentParser
 
 HERE = Path(__file__).resolve().parent
 REPORTS = {
+    'track-compat': 'blue_skies byg create_dd natures_spirit tfc',
     'little-big-redstone': 'little_big_redstone',
     'herbs': 'herbsandharvest',
     'xnet': 'xnet rftoolsbase',
