@@ -49,10 +49,15 @@ function hanging(color,state) {
   if(state==='middle')return cut(folds(color,[128,126,131,128])+hem(color,18,128),
     [[0,0,16,4],[1,4,6,1],[9,4,6,1],[2,5,4,1],[10,5,4,1]]);
   // Both models sample the same single panel. Mirroring belongs to the model.
-  if(state==='open_top')return cut(folds(color,[128,128,124,116,99,85,59])+hem(color,2,128),
-    [[0,0,16,5],[0,5,15,2],[0,7,14,2],[0,9,13,2],[0,11,12,1],[0,12,11,1],[0,13,10,1],[0,14,9,1],[0,15,8,1]]);
-  if(state==='open_bottom')return cut(folds(color,[59,43,48,43,48,48])+hem(color,101,48)+hem(color,13,48),
-    [[0,0,7,1],[0,1,6,1],[0,2,5,1],[0,3,6,3],[0,6,5,2],[0,8,6,7]]);
+  // Retain the silhouette at the mod's cell centres and run the folds through the join.
+  if(state==='open_top')return compose({
+    body:folds(color,[128,128,125,115,102,83,60])+hem(color,2,128),
+    mask:'M0 0H128V29L124 40L120 52L114 60L111 68L105 77L102 85L86 102L75 114L60 126V128H0Z'
+  });
+  if(state==='open_bottom')return compose({
+    body:folds(color,[60,41,48,43,49,48])+hem(color,101,48)+hem(color,13,48),
+    mask:'M0 0H60V2L46 13L41 20L48 28L47 43L40 52L42 61L47 67L49 94L48 120H0Z'
+  });
   throw Error('Unknown hanging curtain '+state);
 }
 

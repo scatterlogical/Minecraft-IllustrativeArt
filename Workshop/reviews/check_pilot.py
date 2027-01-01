@@ -46,6 +46,11 @@ def check(size, folder, ae, dyes, proof):
         path = f'assets/{namespace}/textures/block/{key}.png'
         original = load(BytesIO(archive.read(path)))
         generated = face(key, namespace)
+        if namespace == 'dyenamicsandfriends' and key.endswith(('_open_top', '_open_bottom')):
+            # Free edges can run between texel centres. Preserve the opening at every original cell.
+            sampled = generated.resize(original.size, Image.Resampling.BOX)
+            require(mask(sampled).tobytes() == mask(original).tobytes(), f'{path} changed opening at {size}')
+            return
         target = original.resize(generated.size, Image.Resampling.NEAREST)
         require(mask(target).tobytes() == mask(generated).tobytes(), f'{path} changed UV footprint at {size}')
 
@@ -108,6 +113,11 @@ def check(size, folder, ae, dyes, proof):
         check_shape('another_furniture', 'curtain/' + dye, dyes)
         for part in ['closed_top', 'closed_bottom', 'open_top', 'open_bottom', 'middle']:
             check_shape('dyenamicsandfriends', 'another_furniture/curtain/' + dye + '_' + part, dyes)
+        prefix = 'another_furniture/curtain/' + dye + '_open_'
+        top = mask(face(prefix + 'top', 'dyenamicsandfriends'))
+        lower = mask(face(prefix + 'bottom', 'dyenamicsandfriends'))
+        require(top.crop((0, size-1, size, size)).tobytes() == lower.crop((0, 0, size, 1)).tobytes(),
+                f'Gap at gathered seam for {dye} at {size}')
 
     if not proof:
         return

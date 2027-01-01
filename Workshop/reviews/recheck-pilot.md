@@ -57,8 +57,11 @@ and sails, Handcrafted cushion, Supplementaries presents, Productive Bees petrif
 candle and sack templates. I used vanilla wool, glass, candle, lantern, glazed clay, honey and planks as
 material references. I inspected the distinct face designs, including the smaller nine-dye families.
 I adjusted cushion boundaries, overlapped the shingle courses, rebalanced glazing and corrected the curtain
-folds and colour. Open tops and bottoms now pull to the same edge. All 90 placed curtain footprints match
-the originals. I inspected a mirrored pair alongside a closed pair in Cherenkov. The beaded strings have
+folds and colour. The comparison exposed stair steps along the open panels, where I had retained the
+16-pixel outlines too literally. The new free edges interpolate between the original cells. I compared all
+36 open halves with their source silhouettes at the original resolution and checked that the two halves
+meet pixel for pixel at 128x and 64x. The other 54 panels and all 18 item atlases retain their exact
+cutouts. I inspected a mirrored pair alongside a closed pair in Cherenkov. The beaded strings have
 new silhouettes. They are not identical alpha masks. Several optional parents including Another Furniture
 and Furnish were unavailable, so those shapes were checked against sprites and available child references.
 I did not visually compare all 1,224 colour permutations.
