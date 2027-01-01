@@ -9,14 +9,6 @@ module.exports=kit=>{
   [3,'M10 36H72L62 114H53V84L10 53Z'],[5,'M15 43H26L39 73 16 52Z']])+plate(color,5,13,118,26,7)
  const pot=bucket(o)+plate(o,22,99,25,22)+plate(o,81,99,25,22)+plate(d,6,26,116,15)
  const art={
-  'block/copper_cauldron_bottom':()=>
-   slab(o),
-  'block/copper_cauldron_inner':()=>
-   inset(o,1),
-  'block/copper_cauldron_side':()=>
-   vent(o),
-  'block/oxidised_copper_hopper_inside':()=>
-   inset(t,1),
   'item/copper_bucket':()=>
    bucket(o),
   'item/copper_cauldron':()=>
