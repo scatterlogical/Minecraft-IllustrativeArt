@@ -6,8 +6,12 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 LAYOUTS = {'pieced': (5, 1), 'full': (8, 6), 'simple': (4, 4), 'horizontal': (4, 1), 'vertical': (1, 4)}
 
 
-# These two block drawings are bound directly by the Java models, outside the textures directory.
+# Extra resources selected by Java. Unqualified WoodType names select the minecraft sign atlas.
 RENDER_TARGETS = {
+    'deeperdarker': {
+        'entity/signs/' + name: 'assets/minecraft/textures/entity/signs/' + name + '.png'
+        for name in ('bloom', 'echo', 'hanging/bloom', 'hanging/echo')
+    },
     'mekmm': {
         'block/large_machine/large_wind_generator/base': 'assets/mekmm/render/large_wind_generator.png',
         'block/large_machine/solar_heat_generator/solar_heat_generator': 'assets/mekmm/render/solar_heat_generator.png',

@@ -6,16 +6,12 @@ module.exports=kit=>{
   energetic:'ef973b',energized:'e88c33',vibrant:'b5da43',soularium:'856754',soul:'579998',enhanced:'75618b',
   void:'513273',ensouled:'4bb29c',soulless:'675879',prescient:'4bc0cf',enticing:'9d72e2',ender:'378674',
   advanced:'e7a637',creative:'a170dc',basic:'97a5ad',combustive:'bc6440',weather:'8ed4ee',infinity:'575161'})
- const machines={alloy:'fire',crafter:'gear',drain:'water',impulse:'down',niard:'up',painting:'bloom',powered:'death',
-  sag:'spike',slice:'blade',soul_binder:'link',soul_engine:'mist',
-  stirling:'fire',vat:'flask',wired:'bolt',wireless:'rays'}
  const upgrades={direct:'arrow',elytra:'wing',empowered:'bolt',fork:'cross',glider:'wind',gogglesofrevealing:'eye',
   inv:'earth',jump:'up',nightvision:'eye',padding:'shield',penetration:'blade',solar:'spark',sounddetector:'music',
   speedboost:'rays',spoon:'item',step:'boot',swim:'wave',chest:'chest',feet:'boot',legs:'field',tnt:'fire',
   top:'star',travel:'portal',extraction:'pull',blank:'',anvil:'gear'}
  const gates={and:'pull',counting:'field',nand:'no',nor:'repel',not:'back',or:'twin',sensor:'eye',timer:'time',
   toggle:'down',xnor:'link',xor:'cross',base:'gem'}
- const conduit={chemical:l,energy:j,heat:a,fluid:u,me:v,rs:e,redstone:j}
  const gauges=require('./gauges.json')
  const gauge=require('../../Workshop/gauges.cjs')
  const cycles=require('./cycles.json')
@@ -25,50 +21,6 @@ module.exports=kit=>{
   if(Object.hasOwn(gauges,key))return gauge(key,gauges[key])
   const name=key.split('/').pop(),has=x=>name.includes(x),c=color(name),n=Number(name.at(-1))||0
   if(has('soul_chain'))return repeat(3,i=>ring(t,64,26+i*38,.59))+plate(s,59,26,10,76)
-  if(key.startsWith('block/')){
-   if(key.includes('/conduit/')){
-    const shade=conduit[Object.keys(conduit).find(has)]
-    return f.pipe(has('active')?a:shade,has('redstone')?q:
-     has('ender')?t:has('dense')||has('enhanced')?b:has('pressurized')?s:d)
-   }
-   if(key.includes('overlay/'))return has('selected')?frame(b):small(rune(has('push')?a:t,
-    has('disabled')?'no':has('push_pull')?'twin':has('pull')?'back':'arrow'))
-   if(has('capacitor_bank')&&!has('bar')){
-    const base=slab(c)+plate(d,9,9,110,110,10)
-    if(has('empty'))return base
-    if(has('horizontal')||has('vertical'))return rot(has('vertical')?90:0,f.strip(c))
-    return base+f.battery(c,has('basic')?1:has('advanced')?2:has('vibrant')?3:4)
-   }
-   if(has('clear_glass')||has('fused_quartz'))return f.glass(has('clear')?e:q)+frame(c)
-   if(has('front')){
-    const id=Object.keys(machines).find(x=>name.startsWith(x)),on=has('active')
-    return f.panel(has('stirling')?h:c,rune(on?l:has('niard')?e:b,machines[id]),on)
-   }
-   if(has('bars'))return f.grille(c,true)+plate(c,0,56,128,15)
-   if(has('door'))return f.draw(key,c,c)
-   if(has('ladder'))return f.ladder(c)
-   if(has('pressure_plate'))return f.strip(c)
-   if(has('fluid_tank'))return f.tank(has('pressurized')?d:s)
-   if(has('frame'))return has('inner')?f.small(frame(d),96):frame(s)
-   if(has('chassis'))return frame(c)+f.four(plate(c,17,18,94,13))
-   if(has('block'))return slab(c)
-   if(has('item_conduit'))return small(f.arrowAt(name.endsWith('out')?a:t,name.endsWith('out')?0:180),
-    has('in_out')?83:121)
-   if(has('conduit'))return has('box')?slab(d):f.port(s)
-   if(name.endsWith('back'))return f.port(c)
-   if(has('bottom'))return slab(d)+frame(c)
-   if(has('top'))return slab(has('vat')?h:has('crafter')?b:c)+f.inset(d)
-   if(has('side'))return f.vent(has('farming')?l:has('crafter')?b:c)
-   if(has('brick'))return f.pave(j,'running_bond')
-   if(has('dish'))return ring(s,64,64,1.59)+round(n===1?d:v,64,64,.81)
-   if(has('button'))return plate(b,18,18,92,92,12)
-   if(has('insulation'))return f.cushion(d)
-   if(has('enderface'))return f.eye(v)
-   if(has('power'))return f.machine(v,f.bolt(b))
-   if(has('enchanter'))return f.boards(h)+f.book(v)
-   if(has('anchor'))return slab(d)+rune(t,'portal')
-   throw Error(key)
-  }
   if(has('upgrade')){
    const id=Object.keys(upgrades).find(has),rank=n||(has('_5_')?5:has('pocket')?3:has('mini')?2:has('micro')?1:0)
    const icon=upgrades[id]

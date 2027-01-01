@@ -15,7 +15,7 @@ from build_parallel import schedule, workers
 from checkpoints import Checkpoints
 from block_register import register, stage_blocks
 from inventory import ROOT, BACKLOG, assignments, atm_names, record, verify_atm_sources
-from packing import check_render_targets, encode
+from packing import RENDER_TARGETS, check_render_targets, encode
 from produce import select
 
 ATLAS = 'assets/minecraft/atlases/blocks.json'
@@ -93,7 +93,7 @@ def combine(release, size, namespaces):
                                 or 'fusion-overrides/' + texture not in archive.NameToInfo
                                 or 'fusion-overrides/' + texture + '.mcmeta' not in archive.NameToInfo):
                             raise ValueError('Invalid Fusion override ' + key)
-                    if not base.startswith(f'assets/{ns}/'):
+                    if not base.startswith(f'assets/{ns}/') and key not in RENDER_TARGETS.get(ns, {}).values():
                         raise ValueError('Unexpected path ' + key)
                     add(key, archive.read(key))
                     count += key.endswith('.png')
