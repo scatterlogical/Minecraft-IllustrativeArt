@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [ab2de2dc4f](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/ab2de2dc4fa3906546d7f4980a0f6a0a6f3df029).
+Source commit [6556cfdda1](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/6556cfdda189f12dc4b2052bd241e0a4bac3ed23).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 119 | 3,411 | 684 | 91 |
-| Guarded with reports | 105 | 43,348 | 8,649 | 2,298 |
+| Still flagged | 117 | 3,256 | 661 | 88 |
+| Guarded with reports | 107 | 43,503 | 8,672 | 2,301 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -34,7 +34,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | apotheosis | 20 | 13 | 3 | Pending |
 | domum_ornamentum | 53 | 8 | 3 | Pending |
 | integrateddynamics | 49 | 10 | 3 | Pending |
-| mininggadgets | 5 | 5 | 3 | Pending |
 | allthetweaks | 5 | 4 | 2 | Pending |
 | ars_additions | 30 | 17 | 2 | Pending |
 | create_dragons_plus | 6 | 2 | 2 | Pending |
@@ -127,7 +126,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | sabletrees | 3 | 0 | 0 | Pending |
 | sauce | 6 | 1 | 0 | Pending |
 | sawmill | 11 | 0 | 0 | Pending |
-| simplylight | 150 | 18 | 0 | Pending |
 | simulated | 176 | 30 | 0 | Pending |
 | simulatedcoasters | 31 | 5 | 0 | Pending |
 | sliceanddice | 8 | 5 | 0 | Pending |
@@ -211,6 +209,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | mekmm | 212 | 49 | 0 | [Evidence](recheck-mekmm.md) |
 | merequester | 2 | 0 | 0 | [Evidence](recheck-ae-addons.md) |
 | merrymaking | 203 | 37 | 1 | [Evidence](recheck-merrymaking.md) |
+| mininggadgets | 5 | 5 | 3 | [Evidence](recheck-mininggadgets.md) |
 | modern_industrialization | 278 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | moderndynamics | 4 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | mysticalagriculture | 230 | 58 | 22 | [Evidence](recheck-mysticalagriculture.md) |
@@ -238,6 +237,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | rftoolsutility | 59 | 58 | 18 | [Evidence](recheck-rftoolsutility.md) |
 | sgearmetalworks | 1 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | silentgear | 92 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| simplylight | 150 | 18 | 0 | [Evidence](recheck-simplylight.md) |
 | sophisticatedstorage | 177 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | stevescarts | 82 | 80 | 64 | [Evidence](recheck-stevescarts.md) |
 | storagedelight | 398 | 0 | 0 | [Evidence](recheck-cabinets.md) |
