@@ -57,7 +57,15 @@ Deeper and Darker 1.4.1 JAR registers unqualified bloom and echo wood types. It 
 and hanging sign sheets under assets/minecraft/textures/entity/signs. Those four paths are outside
 these totals. Check them as part of that pack, including validation of the combined archive.
 
-## Unfinished inspections at this checkpoint
+## Recovery at 41b8b3f
+
+The [current checkpoint](CHECKPOINT.md) supersedes the unfinished list below. Both production sizes
+were inspected and reproduced for [Rechiseled Create](recheck-rechiseledcreate.md),
+[Deeper and Darker](recheck-deeperdarker.md), [Ender IO](recheck-enderio.md) and
+[Forbidden and Arcanus](recheck-forbidden_arcanus.md). The last report identifies four loose
+sign files without corresponding sign blockstates. The original counts above remain historical.
+
+## Unfinished inspections at the earlier checkpoint
 
 - Deeper and Darker still needs its full build and all comparisons, including the pot renderer's ten
   materials, the stem's pot, the soundproof glass and the seven gel levels.
