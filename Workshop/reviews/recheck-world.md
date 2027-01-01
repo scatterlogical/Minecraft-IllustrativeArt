@@ -92,6 +92,10 @@ three seat types and the book and web shelves. I strengthened the webs and chang
 first pass. The assembled comparison caught coloured features on carved statues, missing mounting details,
 and the missing skull, bones and TNT on the half-open Creeper. I fixed them and checked the revised models.
 
+A follow-up flagged one fractional UV on the tropical fish trophy wall. All seven references to that
+region are upward faces of fins with zero X or Z thickness. They have no drawable area. I checked the
+top projection against the JAR at both sizes and kept the existing plate and fin boundaries.
+
 The two production renders passed the workshop checks. All 917 aspect ratios matched. All 553 constrained
 masks matched the source at an alpha threshold of 128 in both sizes. The 16 shelf overlays have newly drawn
 silhouettes. Both sizes preserved all 60 non-block paths byte for byte. The preview uses textured cuboids

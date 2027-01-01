@@ -33,6 +33,11 @@ quadrants. Occupied source pixel centres matched exactly on 379 paths at 128x an
 include redrawn foliage, glints, cage openings and an isolated unused dot omitted from the eight standard
 tracks. All four board variants of each of the eight species agree along both side margins.
 
+A second UV pass caught two thin gaps on the sorting door's end faces. The corrected top and bottom
+parents sample the full three units of each cross rail. Extended and backed both rails, inspected both
+faces in the stock and revised projections and checked the two packaged sizes. The wider scan found
+complete coverage on all 1,300 previously solid explicit block UV regions.
+
 These are offline checks. I did not test in Minecraft. The projections omit biome colours, animated light
 blending, dynamically attached lids and candles, snow overlays, an unseen vanilla uncrafting table underside,
 and live connection selection. The 64x comparison used the supplied 128x reference parents. The ironwood,
@@ -45,7 +50,7 @@ with the extracted mod assets and repeat with a final `180` for the opposite vie
 use `node Workshop/reviews/twilight-parents.cjs ASSETS OUTPUT PROOFS` with the vanilla reference models and
 textures alongside the mod in ASSETS. The ordered block PNG fingerprints are
 
-- 128x `ad8368f3074c57800db7af1d12f9a14f336d6a9fffbacc98074647fa9509f24a`
-- 64x `5cdb819994388bc84486d363197d54833acbe91fbcdc68c3cd620d735973d8ed`
+- 128x `0142246561794b3da586d0c671400922d9b0a022aee51c7764b7f9dad0f45818`
+- 64x `243a4c7a6a1f449e51f506e03729e01364efaa032a062716c753bd7a045684c9`
 
 The digests include the [shared rail fastening recheck](recheck-track-compat.md).

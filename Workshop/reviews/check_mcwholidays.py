@@ -26,6 +26,8 @@ SAMPLES = [(CHRISTMAS + model, side) for model in [
 def verify(models, images, animations):
     check(len(animations) == 7 and len(images) == 203, 'Inventory')
     check(len(models.models) == 488 and len(models.states) == 334, 'Unexpected models')
+    for uv in ((6, 7, 10, 11), (6, 12, 10, 16)):
+        check(region(images['green_potion'], uv).getchannel('A').getextrema() == (255, 255), 'Potion end caps')
     for key, frames in animations.items():
         check(len(frames) == 2, key + ' frames')
         plain = images[key[:-3]]

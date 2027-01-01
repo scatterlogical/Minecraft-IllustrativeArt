@@ -184,6 +184,10 @@ def verify(directory, jars, size, playback, evidence):
     def load(key):
         return sprite((folder / (key + '.png')).read_bytes())
 
+    thickness = size * 3 // 16
+    for half, y in (('upper', 0), ('lower', size - thickness)):
+        face = load('wood/door/sort_' + half).getchannel('A').crop((0, y, size, y + thickness))
+        require(face.getextrema() == (255, 255), 'Incomplete sorting door end rail ' + half)
     pane = load('canopy_window').getchannel('A')
     post = pane.crop((7 * size // 16, 0, 9 * size // 16, size))
     require(post.getextrema() == (255, 255), 'Pane post must fill the middle two texels')

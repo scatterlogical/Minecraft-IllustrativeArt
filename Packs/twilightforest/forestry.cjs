@@ -81,9 +81,11 @@ function core(t,name,on) {
 
 function slotted(t,color,height) {
   const count=height===256?5:4;
-  let body=t.fill('25180e',0);
+  // Corrected door models sample a full three units of the end rails on the top and bottom faces.
+  const rail=height===256?24:22;
+  let body=height===256?t.rectangle(0,0,128,rail,color)+t.rectangle(0,height-rail,128,rail,color):'';
   for(const x of [0,108])body+=t.bevel(x,0,20,height,1,3,color,24);
-  for(const y of [0,height-22])body+=t.strap(0,y,128,22,color,22);
+  for(const y of [0,height-rail])body+=t.strap(0,y,128,rail,color,22);
   for(let i=1;i<count;i++) {
     const x=i*108/count+4;
     body+=t.bevel(x,15,12,height*0.49,2,3,color)+t.bevel(x,0.51*height,12,height*0.49-15,2,3,color);

@@ -22,6 +22,10 @@ the superseded block renderer and layout tables. The candy cane inventory input 
   the two trailing web designs. The 64x webs lost full opacity on thin spokes. Added a solid knot
   and rechecked the renders at both scales.
 
+- A follow-up found clipped corners in the red and blue potion cap UVs. Backed all three caps in
+  glass colours and compared the pair and triple models from the sampled directions at both sizes.
+  The production ZIPs retained all 1,677 originally solid explicit block UV regions.
+
 ## Verification and limits
 
 Run `python Workshop/reviews/check_mcwholidays.py out/mcwholidays <jar-folder> --evidence <folder>`.
@@ -31,8 +35,8 @@ matched for every first frame and 96 masks matched exactly. The route check flag
 
 | Size | SHA-256 over ordered block paths and member digests including metadata |
 | --- | --- |
-| 128x | `fa4db6532542b8a1814252f66d7d68648fae899faa25cd60516f7e72eac0619a` |
-| 64x | `b6048c55bb412fcc34f53ec2f774deb632b968f7faf12c23f5ba00decdb99cd2` |
+| 128x | `e3681f5268c1ccbc7a3051b0528e0a4adb2a3a1291cf1d9c48040d55f5882d59` |
+| 64x | `86be47a41670b825c18f58c61a0e4f78a982dad42e49c3e0acf0d62dfa2d49d1` |
 
 No client playtest. The projections omit external materials, element tilt and lighting. They
 cannot confirm in-game depth order or biome colour on inherited tinted crosses.
