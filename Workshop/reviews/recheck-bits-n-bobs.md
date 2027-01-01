@@ -53,3 +53,6 @@ in all three asset trees. The OBJ helper uses NumPy and Pillow.
 
 The standalone production run also caught repeated identical clip definitions in the grating stencil.
 I consolidated those masks, rebuilt both ZIPs and checked the same PNG fingerprints again.
+
+The [cogwheel measurements](bits-gear-conflict.md) record the unresolved 32-tooth mesh and why the
+flanged variant prevents one replacement profile from matching both partners.
