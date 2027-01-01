@@ -30,11 +30,60 @@ const control=require('./control.cjs');
 const fastener=require('./fastener.cjs');
 const structure=require('./structure.cjs');
 const mesh=require('./mesh.cjs');
+const textile=require('./textile.cjs');
+const vegetation=require('./vegetation.cjs');
+const organic=require('./organic.cjs');
+const relief=require('./relief.cjs');
+const magic=require('./magic.cjs');
+const weathering=require('./weathering.cjs');
 const samples={
+  Textiles:{
+    Wool:textile(),Carpet:textile({fabric:'carpet',color:'266982',depth:16}),
+    Canvas:textile({fabric:'canvas',density:8,color:'b2966b',depth:15}),
+    Banner:textile({fabric:'drape',color:'dedddb',depth:22,density:2}),
+    Satin:textile({fabric:'satin',color:'7a2737',depth:18,density:5,angle:90}),
+    Quilted:textile({fabric:'quilt',color:'5f3552',depth:19,density:4})
+  },
+  Vegetation:{
+    Poppy:vegetation(),Daisy:vegetation({bloom:'ebe8de',heart:'dec822',petals:12,seed:41}),
+    Grass:vegetation({plant:'grass',color:'777b71',density:14,seed:298}),
+    Vines:vegetation({plant:'vine',color:'536632',density:3,seed:572,bend:1}),
+    Shoots:vegetation({plant:'crop',stage:2,density:12,color:'588033',bloom:'edc453'}),
+    Wheat:vegetation({plant:'crop',density:12,color:'bf914a',bloom:'edc453'})
+  },
+  Organic:{
+    Bone:organic(),Marrow:organic({tissue:'marrow',depth:28}),
+    Flesh:organic({tissue:'flesh',color:'780c24',accent:'c72a41',density:5,depth:33}),
+    Scales:organic({tissue:'scales',color:'284b43',depth:24}),
+    Shell:organic({tissue:'shell',color:'d0a161',accent:'fff3bf',depth:19}),
+    Mushroom:organic({tissue:'cap',color:'b21d18',accent:'ecbaa1',depth:28,density:3})
+  },
+  Relief:{
+    Quartz:relief(),Keystone:relief({motif:'stone',color:'817873',depth:29}),
+    Scroll:relief({motif:'scroll',color:'525756',depth:31,width:6}),
+    Frieze:relief({motif:'border',color:'c59e67',width:5,depth:25}),
+    Rosette:relief({motif:'rosette',color:'a19483',recess:false,width:6}),
+    Embossed:relief({motif:'cross',color:'c76c45',recess:false,depth:35,width:11})
+  },
+  Magic:{
+    Sigil:magic(),Rune:magic({spell:'rune',color:'3a2f4b',glow:'bd79ff',width:7}),
+    Tendrils:magic({spell:'tendrils',color:'21172b',glow:'6612af',width:9,power:0.53}),
+    Sculk:magic({spell:'sculk',color:'0b1721',glow:'1c8292',depth:12,base:'solid'}),
+    Altar:magic({spell:'altar',color:'841516',glow:'d19116',base:'solid',width:4,power:0.39}),
+    Portal:magic({spell:'portal',color:'386358',glow:'dae49b',base:'solid',depth:45})
+  },
+  Weathering:{
+    Exposed:weathering({amount:0.33}),Patina:weathering({amount:0.79}),
+    Rust:weathering({wear:'rust',color:'827f74',stain:'883c20',amount:0.54}),
+    Soot:weathering({wear:'soot',base:'planks',color:'8a573b',stain:'261d19',amount:0.71}),
+    Fracture:weathering({wear:'fracture',base:'brick',color:'858283',stain:'514a4d',amount:0.8}),
+    Moss:weathering({wear:'moss',base:'brick',color:'858283',stain:'51643c',amount:0.85})
+  },
   Pipes:{
-    Union:pipe(),Elbow:pipe({connections:[true,true,false,false],color:'929083',trim:'53534c'}),
+    Straight:pipe({junction:false,collars:false}),
+    Elbow:pipe({junction:false,connections:[true,true,false,false],color:'929083',trim:'53534c'}),
     Tee:pipe({connections:[true,true,false,true],fitting:'glass',color:'9c7a46',trim:'574631'}),
-    Cable:pipe({fitting:'cable',color:'393843',trim:'666469',band:'d34e35',angle:90,bore:27}),
+    Cable:pipe({junction:false,fitting:'cable',color:'393843',trim:'666469',band:'d34e35',angle:90,bore:27}),
     Duct:pipe({fitting:'duct',color:'52575b',trim:'323437',band:'caa868',bore:46,angle:90}),
     Valve:pipe({fitting:'valve',connections:[true,true,true,true],band:'b12921',color:'888884',trim:'4d4945'})
   },

@@ -8,7 +8,7 @@ async function render(body,size) {
   return sharp(Buffer.from(core.svg(body,size))).ensureAlpha().raw().toBuffer();
 }
 async function verify() {
-  assert.equal(Object.keys(samples).length,26);
+  assert.equal(Object.keys(samples).length,32);
   for(const size of [64,128]) {
     const unique=new Set();
     for(const [family,variants] of Object.entries(samples)) {
@@ -21,7 +21,7 @@ async function verify() {
         assert(data.equals(await render(body,size)));
         unique.add(data.toString('base64'));
         const transparent=data.some((value,index)=>index%4===3&&value===0);
-        const cutout=['Pipes','Mechanical','Fasteners','Mesh'].includes(family)||
+        const cutout=['Vegetation','Pipes','Mechanical','Fasteners','Mesh'].includes(family)||
           (family==='Structure'&&!['Girder','Beam'].includes(name))||name==='Chamber';
         assert.equal(transparent,cutout||
           ["Fringe","Amethyst","Citrine","Bud","Clear","Ribbon","Porthole"].includes(name)||
@@ -35,7 +35,7 @@ async function verify() {
         }
       }
     }
-    assert.equal(unique.size,156);
+    assert.equal(unique.size,192);
   }
   // Move the coordinate origin to put all four original corners at the centre.
   // Compare against the same shift performed on the finished raster.
@@ -62,7 +62,7 @@ async function verify() {
       assert(mean<0.4,name+' shifted error '+mean);
     }
   }
-  console.log('312 renders, alpha, unique outputs, ore host edges and shifted repeats passed.');
+  console.log('384 renders, alpha, unique outputs, ore host edges and shifted repeats passed.');
 }
 verify().catch(error=>{console.error(error);process.exitCode=1;});
 

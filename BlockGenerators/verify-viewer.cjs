@@ -19,7 +19,7 @@ document.querySelector('#size').value=128;
 document.querySelector('#repeat').value=3;
 const code=fs.readFileSync('out/Block-Workshop.html','utf8').split('<script>')[1].split('</script>')[0];
 new Function("document","Image","Option","window",code)(document,Node,class Option{},{addEventListener(){}});
-if(buttons.length!==156) throw Error('Expected 156 viewer presets');
+if(buttons.length!==192) throw Error('Expected 192 viewer presets');
 for(const b of buttons){
   b.onclick();
   if(b.children[1]==="Farmland") {
@@ -35,7 +35,7 @@ for(const b of buttons){
   nodes['#close'].onclick();
 }
 
-for(const button of buttons.slice(0,48)){
+for(const button of buttons.slice(0,84)){
   button.onclick();
   const before=nodes['#save'].href;
   const depth=nodes['#fields'].children.find(label=>label.textContent==='Depth');
@@ -45,5 +45,28 @@ for(const button of buttons.slice(0,48)){
   if(nodes['#save'].href===before||nodes['#error'].textContent) throw Error('Edit failed '+button.children[1]);
   nodes['#reset'].onclick();
   if(nodes['#save'].href!==before) throw Error('Reset failed '+button.children[1]);
+  nodes['#close'].onclick();
+}
+
+for(const name of ['Straight','Cable','Elbow']) {
+  const button=buttons.find(item=>item.children[1]===name);
+  button.onclick();
+  const field=label=>nodes['#fields'].children.find(item=>item.textContent===label);
+  const junction=field('Junction').children[0];
+  const ports=field('Connections').children.filter(item=>item.tag==='input');
+  const original=nodes['#save'].href;
+  if(junction.checked||ports.length!==4) throw Error(name+' must open as a continuous run');
+  junction.checked=true;
+  junction.oninput();
+  if(original===nodes['#save'].href) throw Error(name+' missing junction');
+  junction.checked=false;
+  junction.oninput();
+  const unused=ports.find(item=>!item.checked);
+  unused.checked=true;
+  unused.onchange();
+  if(!field('Junction').hidden) throw Error('Tee should always include a junction');
+  unused.checked=false;
+  unused.onchange();
+  if(field('Junction').hidden||original!==nodes['#save'].href) throw Error('Run was not restored');
   nodes['#close'].onclick();
 }

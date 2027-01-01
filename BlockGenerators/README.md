@@ -52,7 +52,7 @@ For identical edges across variants, keep the host fixed and vary only interior 
 Panels and devices retain deliberate boundaries. Frame edges can be omitted for connected surfaces.
 These are static studies. Game tinting, animation, UV mapping and connected model selection are separate work.
 
-The viewer smoke test selects all 156 presets in a simulated DOM and checks their SVG output.
+The viewer smoke test selects all 192 presets in a simulated DOM and checks their SVG output.
 It does not exercise a real browser or Minecraft.
 
 
@@ -103,3 +103,34 @@ Connections are ordered top, right, bottom and left before the angle is applied.
 Elbows and tees need neighbours with matching ports. Shafts snap to quarter turns.
 The viewer tests edits and reset for each machinery preset. Connection tests compare opposite
 pipe ends in four orientations and check continuous cage bars at every supported pitch.
+
+## Priority 3
+
+Six families add 36 presets at the top of the workshop. The reference names below identify the
+vanilla PureBDcraft textures studied for the drawing conventions. No reference images are bundled.
+
+| Module | References and treatment |
+| --- | --- |
+| textile | Wool colours, bed and banner. Scalloped courses, diagonal light, folds and alternating threads. |
+| vegetation | Poppy, oxeye daisy, short grass, vine and wheat. Staged silhouettes with shaded contours. |
+| organic | Bone side and top, nether wart, dark prismarine and mushrooms. Separate shaft, pore and skin patterns. |
+| relief | Chiseled quartz, tuff, stone bricks, copper and deepslate. Mirrored cuts and reversible relief. |
+| magic | Enchanting table, respawn anchor, sculk, end portal frame and crying obsidian. Faceted light inlays. |
+| weathering | Copper stages and cracked and mossy stone bricks. Tinted metal, runoff and deposits at joints. |
+
+Crop stages range from 0 to 7. Keep the seed and density constant to preserve root positions.
+Vines repeat vertically. Grounded plants occupy a single block height. Canvas rounds up to an even
+thread count to preserve the weave. The drape, carpet and framed reliefs have deliberate borders.
+Weathering uses the base selector. Brick has its own joint-aware treatment. Choose an empty base
+for a standalone ornament or stain. Magic power affects baked colours and does not emit game light.
+
+## Continuous runs and carved surfaces
+
+For exactly two ports, clear Junction for a straight or curved run. Opposite ports give a straight,
+adjacent ports give an elbow. Collars are independent. The four connection boxes use top, right,
+bottom and left order before rotation. Other port counts keep the central fitting.
+
+Magic and Relief share ribbon.cjs. Seed and Irregularity control the contours and thickness.
+Repeating tendrils keep fixed terminals. Masonry clips both sides of a fracture to the local
+brick outline before laying out the courses. The tests cover mortar clearance, tendril alpha at
+the borders, straight profiles and all four turns across five fittings and four bore sizes.

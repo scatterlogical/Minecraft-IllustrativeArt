@@ -9,7 +9,7 @@ function capture(file) {
 const $=selector=>document.querySelector(selector);
 const sets={form:['broad','oak','spear','star','maple'],kind:['vent','kiln','socket','tank'],
   style:['diamond','square'],angle:[0,90,180,270]};
-const limits={turns:[2,8,0.05],facetsCount:[4,10],
+const limits={irregularity:[0,1,0.01],turns:[2,8,0.05],facetsCount:[4,10],
   bend:[0,1],chipping:[0,1],seed:[0,99999],count:[4,28],stretch:[0.6,3],roughness:[0,0.6],gap:[0,0.26],
   bevel:[0.1,0.55],variation:[0,90],rounded:[0,0.4],coreLight:[-25,25],depth:[1,60],sides:[3,8],
   scale:[0.3,1.4],aspect:[0.6,1.6],tilt:[-180,180],scatter:[0.6,1],rows:[2,4,2],columns:[1,3],
@@ -34,6 +34,13 @@ Object.assign(sets,{
 });
 Object.assign(limits,{moss:[0,1,0.01],bore:[18,46],teeth:[6,20],spokes:[3,8],hub:[12,24],marks:[4,16],
   heads:[2,7],span:[12,30],rungs:[1,6],pitch:[2,10],wire:[3,12]});
+Object.assign(sets,{
+  fabric:['wool','carpet','canvas','drape','satin','quilt'],plant:['flower','grass','crop','vine'],
+  tissue:['bone','marrow','flesh','scales','shell','cap'],
+  motif:['quartz','stone','scroll','border','rosette','cross'],
+  spell:['sigil','rune','tendrils','sculk','altar','portal'],wear:['patina','rust','soot','grime','fracture','moss']
+});
+Object.assign(limits,{stage:[0,7],petals:[4,16],power:[0,1,0.01],amount:[0,1,0.01]});
 const storageKey=id=>'block-workshop-2/'+id;
 function saved(id) {
   try{return JSON.parse(localStorage.getItem(storageKey(id)))||{};}catch{return {};}
@@ -87,13 +94,20 @@ function inspect(family,name,body,thumb) {
   const phaseFields=[];
   function updateVisibility() {
     const {part,instrument,member,hardware,fitting}=params;
+    const {plant,tissue,fabric,spell}=params;
     const visibility={
+      textile:{accent:['carpet','quilt'].includes(fabric),seed:fabric==='canvas',
+        bend:!['canvas','quilt'].includes(fabric)},
+      vegetation:{petals:plant==='flower',heart:plant==='flower',bloom:['crop','flower'].includes(plant),
+        density:plant!=='flower',bend:plant!=='crop'},
+      organic:{density:tissue!=='bone',seed:tissue!=='bone',accent:['shell','flesh','cap'].includes(tissue)},
+      magic:{width:!['sculk','portal'].includes(spell)},
       mechanical:{teeth:['gear','pinion'].includes(part),spokes:part!=='shaft',trim:true},
       control:{level:['gauge','dial'].includes(instrument),marks:['gauge','dial'].includes(instrument),
         active:instrument!=='gauge'},
       structure:{rungs:['ladder','scaffold'].includes(member)},
       fastener:{heads:hardware==='strap'},
-      pipe:{band:fitting!=='union'}
+      pipe:{junction:params.connections?.filter(Boolean).length===2,band:fitting!=='union'}
     }[key];
     if(visibility) for(const label of fields.children) label.hidden=visibility[label.htmlFor.slice(6)]===false;
   }
@@ -109,7 +123,9 @@ function inspect(family,name,body,thumb) {
       value.forEach((flag,index)=>{
         const box=document.createElement('input');
         box.type='checkbox';box.checked=flag;box.title=['Top','Right','Bottom','Left'][index];
-        box.onchange=()=>{value[index]=box.checked;refresh(field);};
+        box.setAttribute('aria-label',box.title);
+        box.onchange=()=>{value[index]=box.checked;refresh(field);updateVisibility();};
+        if(field==='connections') label.append(' '+box.title[0]);
         label.append(box);
       });
       continue;
@@ -123,7 +139,8 @@ function inspect(family,name,body,thumb) {
     } else if(typeof value==='boolean') {
       input.type='checkbox';input.checked=value;
     } else if(typeof value==='number') {
-      const custom={crystal:{count:[1,7],spread:[0,60]},cover:{density:[10,64],height:[10,72]},
+      const custom={vegetation:{density:[2,18]},magic:{width:[2,12]},relief:{width:[3,12]},
+        crystal:{count:[1,7],spread:[0,60]},cover:{density:[10,64],height:[10,72]},
         granular:{stones:[params.farmland?1:0,60],moisture:[0,1,0.01]},
         fastener:{width:[15,29]},soil:{count:[4,35]},glass:{width:[2,18]},ceramic:{width:[1,12]}};
       const [min,max,step]=custom[key]?.[field]||limits[field];
@@ -175,9 +192,10 @@ function start(data) {
   $('dialog').onclose=stop;
   const rows=[];
   for(const [family,variants] of Object.entries(data)) {
-    if([0,8,16,18].includes(rows.length)) {
+    if([0,6,14,22,24].includes(rows.length)) {
       const label=document.createElement('small');
-      label.textContent=({0:'Machinery',8:'Materials',16:'Tools',18:'Original set'})[rows.length];
+      label.textContent=({0:'Priority 3',6:'Machinery',14:'Materials',22:'Tools',
+        24:'Original set'})[rows.length];
       $('menu').append(label);
     }
     const heading=document.createElement('h2');

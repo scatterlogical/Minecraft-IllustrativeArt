@@ -1,3 +1,4 @@
+const {compose}=require('./surface.cjs');
 const {random,shade,polygon,rectangle,facets,wrap}=require('./core.cjs');
 module.exports=function masonry({seed=2,rows=2,columns=1,color='848182',mortar='4a4140',joint=2,
   edge=6,corner=5,stagger=0.5,weather=0,variation=12,depth=26,cracks=0,chipping=0.72,bend=0.76}={}) {
@@ -31,10 +32,16 @@ module.exports=function masonry({seed=2,rows=2,columns=1,color='848182',mortar='
     if(roll()<cracks) {
       const x=w*(0.24+roll()*0.38);
       const direction=(row+col)%2?-1:1;
-      const vertices=[[x,0],[x+direction*8,h*0.3],[x-direction*4,h*0.61],[x+direction*4,h]];
-      const crack=vertices.concat(vertices.map(([u,v])=>[u-3,v]).reverse());
-      block+=polygon(crack.map(([u,v])=>[u+3,v]),shade(tone,22))+polygon(crack,mortar);
-      block+=polygon([[x,h*0.44],[x+9,h*0.5],[x+19,h*0.31],[x+11,h*0.56],[x,h*0.52]],mortar);
+      const dx=direction*Math.min(1,w/72);
+      const vertices=[[x,0],[x+dx*9,h*0.29],[x+dx*5,h*0.44],[x-dx*4,h*0.61],
+        [x+dx*2,h*0.73],[x+dx*5,h]];
+      const side=sign=>vertices.map(([u,v],i)=>[u+sign*[1.5,2.2,1.6,1.9,1.5,1.1][i],v]);
+      const [a,b]=vertices[2];
+      const fork=[[a,b],[a+dx*9,b+h*0.05],[a+dx*19,h*0.31],[a+dx*10,b+h*0.1],[a,b+2]];
+      const dark=polygon(side(0).concat(side(-1.6).reverse()),mortar)+polygon(fork,mortar);
+      const light=polygon(side(1.45).concat(side(-0.25).reverse()),shade(tone,depth*0.83));
+      // Clip both lips in local coordinates before repeating a staggered block.
+      block+=compose({mask:'M'+outer.map(pair=>pair.join(' ')).join('L')+'Z',body:light+dark});
     }
     if(weather) {
       const moss=shade('51673a',-10);
@@ -52,3 +59,4 @@ module.exports=function masonry({seed=2,rows=2,columns=1,color='848182',mortar='
   }
   return body;
 };
+
