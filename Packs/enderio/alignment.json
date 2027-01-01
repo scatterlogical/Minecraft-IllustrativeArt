@@ -1,8 +1,0 @@
-{
-  "block/dialing_device_button": {"kind":"alloy","grid":[16,16,1,1],"dye":"n30","poses":["be76d6fc386003"]},
-  "block/fluid_tank": {"kind":"alloy","grid":[16,16,1,1],"dye":"g5","poses":["9e11dc4b8212a1"]},
-  "block/hollow_core_frame": {"kind":"stone","grid":[32,32,1,1],"dye":"n30","poses":["2d27df92fe9924"]},
-  "block/hollow_core_frame_inner": {"kind":"stone","grid":[32,32,1,1],"dye":"n11","poses":["538bd61f7b91d4"]},
-  "block/pressurized_fluid_tank": {"kind":"alloy","grid":[16,16,1,1],"dye":"g2","poses":["39ddf74221ea8d"]},
-  "block/soul_chain": {"kind":"alloy","grid":[16,16,1,1],"dye":"c32","poses":["ec2fe680a11d92"]}
-}
