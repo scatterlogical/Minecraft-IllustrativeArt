@@ -65,13 +65,18 @@ class Placed(Kitchen):
         self.cubes = {'block/cube_all', 'block/cube', 'block/cube_column', 'block/orientable',
                       'block/cube_bottom_top', 'block/orientable_with_bottom'}
 
-    def inventory(self, count, extras, sizes=None):
+    def inventory(self, count, extras, sizes=None, native=()):
         sizes = sizes or {}
         block = self.root + 'block/'
         paths = {p.removeprefix(self.root)[:-4] for p in self.archive.namelist()
                  if p.startswith(block) and p.endswith('.png')}
+        require(set(native) <= paths, 'Missing native map')
+        paths -= set(native)
         require(len(paths) == count, 'Block inventory')
         with ZipFile(self.render / 'dist' / f'Illustrated-{self.ns}-{self.size}x.zip') as pack:
+            exported = {p.removeprefix(self.root)[:-4] for p in pack.namelist()
+                        if p.startswith(block) and p.endswith('.png')}
+            require(exported == paths, 'Unexpected exported block maps ' + str(exported ^ paths))
             for key in sorted(paths | set(extras)):
                 path = self.root + key + '.png'
                 source = load(BytesIO(self.archive.read(path)))
