@@ -168,7 +168,7 @@
   "railways": [699, "db2f3182f5b2132d11eb93793f0ee93f4385ce13dc21a36dfeba4a2ea305235f", true],
   "rangedpumps": [3, "8e96e214c720ad48f39c319badda97c0d3de9a284654a9d755e77dc672b5fd92", false],
   "rechiseled": [656, "1a8c6f001c5b32fd67042deb8d91148cfb0350d88e057ab67626acf8072ef0b9", true],
-  "rechiseledcreate": [196, "471214fdebb3b1facab52242a42f24c61415040576c9b1f04085a1823fb2ddff", false],
+  "rechiseledcreate": [196, "471214fdebb3b1facab52242a42f24c61415040576c9b1f04085a1823fb2ddff", true],
   "redstone_computer": [1, "ea3cb948dfd264e1190c4719ec4d6c4fc99e1ece5a52912d0ebd0637b4b13c8f", false],
   "redstonepen": [26, "83cbf552f23e4fc88148e58f1f221dccb149ebdb4c37f46b404c03e8b9009873", false],
   "refinedstorage": [453, "1dd7e9f10cd3ffd4ac63d295b6e8336585cfeeb2e9bce05dc28cd320baa0ab78", true],
