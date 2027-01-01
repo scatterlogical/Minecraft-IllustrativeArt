@@ -84,56 +84,6 @@ module.exports=(kit,paths)=>{
     [2,'M11 38L75 7 116 66 111 92 49 120 11 63Z',5],[5,'M15 48L54 93 113 67 108 85 49 110 15 62Z']
   ])+p(wood,[[3,'M11 36L76 6 120 64 55 94Z',4],[4,'M15 37L72 11 39 31 62 85Z']])+
     turn(-26,star(brass,66,47,30),66,47)+pin(66,47,1.3))
-  // Book model UVs, 64x32 units. Two 6x10 covers, spine, page blocks and turning leaves.
-  const pages=box(linen,4,0,0,48,80)+times(6,i=>box(linen,2,4,9+11*i,36-i%3*5,3))
-  add('block/blaze_enchanter_book',box(leather,2,0,0,224,80)+
-    fit(0,0,48,80,folio(leather))+fit(128,0,48,80,folio(leather))+
-    plate(brass,96,0,16,80,3)+at(0,80,box(linen,3,0,0,272,72)+at(8,0,fit(0,0,40,72,pages))+
-    at(104,0,fit(0,0,40,72,pages)))+at(192,0,pages)+at(240,0,pages),512,256)
-  const shelf = n=>box(soot,0,0,0,128,128)+times(2,r=>at(0,r*64,
-    times(6,j=>{
-      const x=6+j*19,h=30+((n*11+j*17+r*47)%20)
-      const m=[wood,teal,brass,violet,leather,leaf][(j+n+r*2)%6]
-      return plate(m,x,56-h,18,h,3)+box(brass,4,x+2,47-h/2,14,3)+box(brass,3,x+2,49,14,2)
-    })+plate(brass,0,56,128,8,2)))+plate(brass,0,0,7,128,1)+plate(brass,121,0,7,128,1)
-  for(let i=1;i<=4;i++)add('block/brass_bookshelf_side_'+i,shelf(i))
-  add('block/brass_bookshelf_top',panel(brass)+plate(wood,12,12,104,104)+bolts()+star(brass))
-  add('block/brass_bookshelf_bottom',panel(wood)+plate(brass,0,49,128,30)+bolts())
-  add('block/creative_bookshelf',shelf(3)+plate(violet,0,55,128,16,3)+star(violet,64,62,27))
-  add('block/copper_belt_casing',panel(copper)+slats(steel,4)+bolts(steel))
-  add('block/experience_lantern_bottom',plate(brass,8,8,112,112)+disc(soot)+glass(volt,27))
-  add('block/experience_lantern_bulb',box(volt,3,0,0,128,128)+glass(volt,59)+star(volt,54,55,34))
-  add('block/experience_lantern_side',plate(brass,0,16,112,14,3)+plate(brass,0,112,112,16,3)+
-    times(3,j=>plate(brass,j*48,28,16,86,3)+pin(j*48+8,70,.86)))
-  add('block/experience_hatch',panel(copper)+disc(brass,64,64,53)+glass(volt,32)+bolts())
-  add('block/experience_hatch_open',plate(steel,16,24,96,88)+plate(soot,24,32,80,72)+
-    fit(21,30,86,78,slats(volt,3)))
-  for(const [name,m] of Object.entries({composer:teal,enchanter:violet,forger:copper})){
-    for(const small of [false,true]){
-      const h=small?76:99,w=small?64:80
-      const hat=panel(m)+plate(brass,0,76,128,23,4)+star(brass,66,78,25)+pin(66,78,1.6)
-      add('block/'+name+'_hat'+(small?'_small':''),name==='enchanter'?fit(0,0,w,h,hat):
-        fit(0,0,small?88:120,112,hat))
-    }
-  }
-  const woven=panel(teal)+times(5,j=>stroke('M12 '+(19+j*19)+'h102',teal[2],4))
-  add('block/ender_woven_bag_body',times(3,j=>fit(48*(j%2),48*(j>>1),48,48,woven)))
-  add('block/ender_woven_bag_light',box(volt,4,20,0,8,96)+box(volt,5,20,0,3,96))
-  add('block/ender_woven_bag_frame',times(4,j=>plate(brass,0,16*j,128,16,3)+pin(11,16*j+8,.9)))
-  add('block/ender_woven_bag_pocket',times(2,i=>at(0,64*i,plate(wood,0,0,64,64)+pin(32,28,1.4))))
-  add('block/ender_woven_bag_item',fit(0,0,108,128,woven+plate(wood,0,48,128,28)+glass(violet,16)))
-  for(const on of [true,false]){
-    const tail=on?'_powered':'',m=on?volt:soot
-    add('block/affix_augmentor'+tail,fit(0,0,96,128,panel(violet)+disc(brass,64,64,52)+star(m,64,64,48)+bolts()))
-    add('block/gem_cutter'+tail,panel(steel)+times(4,j=>turn(j*90,plate(brass,48,0,32,58,4)))+
-      shard(on?indigo:teal,64,64,39))
-  }
-  add('block/infuser_body',panel(copper)+slats(brass,6)+plate(teal,48,0,32,128,5)+glass(volt,16))
-  add('block/infuser_head',panel(steel)+disc(brass,64,64,55)+glass(volt,34)+bolts())
-  add('block/mechanical_grinder_front',fit(0,24,128,104,panel(steel)+cog(brass,10,54)+bolts()))
-  add('block/mechanical_grinder_back',fit(0,24,128,104,panel(steel)+slats(copper,4)+bolts()))
-  art['block/super_experience_block']=anim(16,i=>panel(volt)+disc(leaf,64,64,55)+
-    turn(90*i/16,star(volt,64,64,52))+glass(volt,11)+bolts(volt),3)
   add('gui/icons',fit(0,0,64,64,folio(volt))+fit(64,0,64,64,shard(amber,64,64,60))+
     fit(128,0,64,64,star(violet,64,64,57)+glass(violet,15)),1024,1024)
   return art

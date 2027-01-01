@@ -1,10 +1,1 @@
-{
-  "block/aluminum_tank": {"kind":"alloy","grid":[16,16,1,1],"dye":"o62","poses":["49750430db8cba"]},
-  "block/bronze_tank": {"kind":"alloy","grid":[16,16,1,1],"dye":"d53","poses":["8e6f87d077c04c"]},
-  "block/creative_tank": {"kind":"alloy","grid":[16,16,1,1],"dye":"v53","poses":["9e4f9c8595af7c"]},
-  "block/iron_tank": {"kind":"alloy","grid":[16,16,1,1],"dye":"g6","poses":["af132ae4a2edd7"]},
-  "block/quantum_tank": {"kind":"alloy","grid":[16,16,1,1],"dye":"g9","poses":["6a3a0933d623fd"]},
-  "block/stainless_steel_tank": {"kind":"alloy","grid":[16,16,1,1],"dye":"r70","poses":["885bca803f77bd"]},
-  "block/steel_tank": {"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["7327abadf1d34b"]},
-  "block/titanium_tank": {"kind":"alloy","grid":[16,16,1,1],"dye":"v71","poses":["8477c2c3340592"]}
-}
+{}

@@ -7,7 +7,8 @@ process.chdir(__dirname)
 const rows=[]
 const paths=fs.readFileSync('meta/'+ns+'.txt','utf8').trim().split(/\r?\n/)
 if(new Set(paths).size!==count||paths.length!==count)throw Error(ns+' inventory')
-const drawings=require('./'+ns+'.cjs')(kit,paths)
+const contracts=require('./block-contracts.json')
+const drawings=require('./'+ns+'.cjs')(kit,paths.filter(key=>!Object.hasOwn(contracts,key)))
 require('../../Workshop/alignment/legacy.cjs')(ns,require('./alignment.json'),drawings)
 require('../../Workshop/blocks/recipes.cjs').legacy(ns,paths,drawings)
 let made=0

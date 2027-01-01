@@ -140,7 +140,6 @@ module.exports=(kit,paths)=>{
   for(const key of paths){
     const [family,name,part]=key.split('/')
     if(family==='item')out[key]=tile(items(part||name))
-    if(family==='block')out[key]=tile(part?mainBoards(nameForBreak(part),'side'):block(name))
     if(family==='entity')out[key]=chest(part,name==='shulker_box')
     if(family==='gui')out[key]=gui[name]
   }

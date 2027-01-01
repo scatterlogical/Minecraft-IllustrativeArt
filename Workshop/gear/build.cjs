@@ -103,7 +103,8 @@ function save(name,body,w=128,h=w,mcmeta) {
   const dest=path.join('svg',name+'.svg')
   fs.mkdirSync(path.dirname(dest),{recursive:true})
   const document=svg(body,w,h)
-  fs.writeFileSync(dest,aligned.has(key)?document.replace('<svg ','<svg xmlns:xlink="http://www.w3.org/1999/xlink" '):
+  fs.writeFileSync(dest,aligned.has(key)||key.startsWith('block/')?
+    document.replace('<svg ','<svg xmlns:xlink="http://www.w3.org/1999/xlink" '):
     document)
   keys.push(name)
 }
@@ -124,7 +125,8 @@ for(const key of inventory){
   save('assets/'+key,drawing)
 }
 for(const [name,body] of Object.entries(guides))save('studies/'+name,body)
-for(const moduleName of ['terrain','machines','armour','entity','interface']){
+for(const key of [...shared.keys()])save('assets/'+namespace+'/textures/'+key)
+for(const moduleName of ['armour','entity','interface']){
   const additional=require('./'+moduleName+'.cjs')(kit)
   for(const [key,{body,w,h,mcmeta}] of Object.entries(additional)){
     save(key.startsWith('studies/')?key:'assets/'+key,body,w,h,mcmeta)

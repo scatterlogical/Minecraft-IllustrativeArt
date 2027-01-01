@@ -59,10 +59,6 @@ module.exports=(kit,paths)=>{
   const items={wrench:wrench(steel),debug_tool:wrench(violet)+gear(brass,93,88,.73),
     relay:plate(steel,14,25,100,83,12)+ring(brass,64,64,1)+gem(teal,64,64,1.05)+
       repeat(3,i=>pin(35+i*29,107,1.4))}
-  const wall=plate(steel,0,0,128,128,6)+four(pin(13,13,1.3))
-  const braces=repeat(3,i=>plate(steel,8+39*i,0,34,128,4)+plate(teal,16+39*i,16,18,96,3,true))
-  const block={column:braces,end:wall+gear(brass,64,64,1.12),side:wall+plate(steel,24,17,80,94,7,true)+
-    repeat(5,i=>plate(teal,31,26+i*16,66,12,3)),side_top:wall+arrow(brass,64,65,1.63,-90)}
   const yes=path(leaf,4,'M-7 0L-4 -3 -1 0 5 -7 8 -4 -1 7Z',1.1)
   const chip=plate(steel,-6,-7,12,14,1.4)+fill(teal,1,-4,-6,7,5)+fill(steel,5,-4,1,8,4)
   const book=path(teal,3,'M-8 -2L0 -7 8 -4V2L0 7 -8 3Z',1)+path(teal,5,'M-7 0L0 4 7 0V2L0 6 -7 2Z')
@@ -95,16 +91,6 @@ module.exports=(kit,paths)=>{
     const m=ramp(colours[kind==='base'?type:id]||'737e93')
     if(kind==='gui')output[key]=tile(gui[id],256,256,4)
     if(kind==='item')output[key]=tile(items[id]||device(id,metals[id]))
-    if(kind==='block'){
-      const part=id.replace('machine_extender_','')
-      const face=block[part]
-      if(kit.production){
-        const stripes=require('../../BlockGenerators/industrial.cjs')({
-          finishType:'hazard',color:'282327',accent:'e6b132',trim:'4b4749',density:3
-        })
-        output[key]=tile(stripes+(part==='column'?'':kit.production.fit(27,27,74,74,face)))
-      }else output[key]=tile(face)
-    }
     if(kind==='attachment')output[key]=tile(plug(metals[name],name,id!==name,true))
     if(kind==='base'||type==='base')output[key]=tile(junction(m,id))
     if(type==='straight')output[key]=tile(tube(m,id))

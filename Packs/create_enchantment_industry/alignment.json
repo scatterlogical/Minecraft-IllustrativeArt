@@ -1,10 +1,1 @@
-{
-  "block/affix_augmentor": {"kind":"alloy","grid":[32,32,1,1],"dye":"c51","poses":["9c32ea9fd5d05d"]},
-  "block/affix_augmentor_powered": {"kind":"shine","grid":[32,32,1,1],"dye":"c42","poses":["772a281e13e5db"]},
-  "block/copper_belt_casing": {"kind":"alloy","grid":[64,64,1,1],"dye":"c31","poses":["e65c235845dbc2"]},
-  "block/ender_woven_bag_frame": {"kind":"alloy","grid":[32,32,1,1],"dye":"c42","poses":["0382be7e3f60ed"]},
-  "block/experience_lantern_side": {"kind":"shine","grid":[16,16,1,1],"dye":"b52","poses":["885bc1c85a9c3b"]},
-  "block/gem_cutter": {"kind":"alloy","grid":[32,32,1,1],"dye":"y70","poses":["996c1b50356888"]},
-  "block/gem_cutter_powered": {"kind":"shine","grid":[32,32,1,1],"dye":"x70","poses":["d08e19fa9f1d39"]},
-  "block/infuser_body": {"kind":"alloy","grid":[32,32,1,1],"dye":"c52","poses":["d2d5ec0050f722"]}
-}
+{}

@@ -1,5 +1,1 @@
-{
-  "block/glass_pieces": {"kind":"pane","grid":[16,16,1,1],"dye":"n80","poses":["2ca64bc9f31808"]},
-  "block/grader_lense": {"kind":"pane","grid":[16,16,1,1],"dye":"p10","poses":["b33e1d4bf77b14"]},
-  "block/small": {"kind":"alloy","grid":[16,16,1,1],"dye":"n80","poses":["03c833cfa1d07b"]}
-}
+{}

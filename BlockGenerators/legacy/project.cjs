@@ -1,6 +1,6 @@
 'use strict';
-const {rectangle,group,move}=require('../core.cjs');
-module.exports=function project(art,[columns,rows,fit,rects],color) {
+const {group,move}=require('../core.cjs');
+module.exports=function project(art,[columns,rows,fit,rects]) {
   const {w,h}=art;
   const side=art.mcmeta?.animation?w:h;
   const scaleX=w/columns,scaleY=side/rows;
@@ -23,5 +23,5 @@ module.exports=function project(art,[columns,rows,fit,rects],color) {
   const defs='<defs><clipPath id="legacyUV">'+mask+'</clipPath>'+
     (fit?'<clipPath id="legacyCell"><path d="M0 0H'+w+'V'+side+'H0Z"/></clipPath>'+
       '<g id="legacyDrawing">'+art.body+'</g>':'')+'</defs>';
-  return {...art,body:defs+'<g clip-path="url(#legacyUV)">'+rectangle(0,0,w,h,color)+(fit?body:art.body)+'</g>'};
+  return {...art,body:defs+'<g clip-path="url(#legacyUV)">'+(fit?body:art.body)+'</g>'};
 };
