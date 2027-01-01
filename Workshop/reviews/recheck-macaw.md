@@ -49,3 +49,19 @@ The region test checks alpha at 128 for unique fully covered rectangles in expli
 It skips partial, implicit and subpixel regions. The model previews apply the selected blockstate rotations
 and use binary alpha. They do not simulate blending, lighting, motion or gameplay. I sampled colour variants
 visually and checked all paths programmatically. I have not run Minecraft.
+
+## Paths and Pavings 1.1.1
+
+I checked the 146 source textures and the stone, engraved, stair, carpet, plank and paving models.
+I compared them with vanilla BDcraft stone, brick, moss, cut stone, wood and granular ground. The cutout
+pavers use their actual paving courses and model silhouettes. Both wooden planks on the model use the same
+six-unit interval. I kept the two strips in the texture. I replaced the flat central diamond with stone
+planes and added a second lip to the clover. The cobbled deepslate dumble mask was displaced by one unit in
+the stock sprite relative to the model. I aligned it to the shared dumble parent and inspected that assembly
+beside the andesite version.
+
+I compared stock and generated assemblies for six paving layouts, the second dumble material and oak
+planks. I examined the full faces by design at 128x including soil, gravel, podzol, both sands, running
+bond and moss. Both production sizes passed, including 4,784 fully covered explicit regions. The check
+excluded two references outside the pack and 52 partial or subpixel regions. I did not test every material
+in both stair orientations or playtest the mod.
