@@ -35,6 +35,9 @@ def is_block(key, namespace=None):
     # Mekanism selects connected textures outside the usual block directory from its texture metadata.
     if namespace in ('mekanism', 'mekanismgenerators') and key.startswith('ctm/'):
         return True
+    # Powah draws its placed cables and machine bodies with a block entity renderer.
+    if namespace == 'powah' and key.startswith('model/tile/'):
+        return True
     return key.startswith(('block/', 'blocks/'))
 
 

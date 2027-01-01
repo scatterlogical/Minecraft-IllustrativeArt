@@ -93,7 +93,8 @@ function recipes(ns,available,mode) {
   const definitions=require(file);
   if(!Array.isArray(definitions)||!definitions.length) throw Error('Expected recipes for '+ns);
   for(const {key,...entry} of definitions) {
-    const valid=/^blocks?\/[a-z0-9_./-]+$/.test(key)||(connected&&/^ctm\/[a-z0-9_./-]+$/.test(key));
+    const placed=ns==='powah'&&/^model\/tile\/[a-z0-9_./-]+$/.test(key);
+    const valid=placed||/^blocks?\/[a-z0-9_./-]+$/.test(key)||(connected&&/^ctm\/[a-z0-9_./-]+$/.test(key));
     if(!valid||key.includes('..')||records.has(key)||
         (available&&!available.has(key))) throw Error('Stale or duplicate block recipe '+ns+':'+key);
     if(mode==='stream') {

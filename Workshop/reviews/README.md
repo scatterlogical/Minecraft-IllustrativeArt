@@ -82,10 +82,12 @@ when some already use good components. A clean result conveys no visual judgemen
 
 ## Current recheck scope
 
-The review inventory now contains 46,292 texture paths in 224 namespaces. The original count omitted
+The review inventory now contains 46,331 texture paths in 224 namespaces. The original count omitted
 63 connected sheets selected outside the block folder by Mekanism and Mekanism Generators. Their 45 and 18
 paths under ctm are now block inputs in both the planner and evidence tools. These files were already in
-the packs. This change places them under the same review and regression checks as the base faces.
+the packs. Another 39 Powah model/tile paths cover placed parts including cables, reactors and overlays.
+The Powah book images stay outside this inventory.
+This change places them under the same review and regression checks as the base faces.
 
 Use the reports named recheck-*.md for the later inspections. The old thumbnail conclusions above remain
 withdrawn. Run python Workshop/test_blocks.py to check the build routes, including both full sets of

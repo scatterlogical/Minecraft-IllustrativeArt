@@ -95,6 +95,12 @@ class Blocks(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'Missing binding'):
                 combine(out, size, ['mekmm'])
 
+    def test_placed_model_scope(self):
+        self.assertTrue(is_block('model/tile/cable', 'powah'))
+        self.assertFalse(is_block('model/tile/cable', 'unrelated'))
+        self.assertFalse(is_block('model/item/cable', 'powah'))
+        self.assertFalse(is_block('gui/book/images/energy_cable', 'powah'))
+
     def test_connected_scope(self):
         for namespace in ('mekanism', 'mekanismgenerators'):
             self.assertTrue(is_block('ctm/panel', namespace))
