@@ -78,9 +78,15 @@ def released(release, ns, plan, omit=()):
             keys = {path[len(prefix):-4] for path in archive.namelist()
                     if path.startswith(prefix) and path.endswith('.png') and is_block(path[len(prefix):], ns)}
             inventories.append(keys)
+            models = {}
+            for path in sorted(archive.namelist()):
+                if path.startswith(f'assets/{ns}/models/block/') and path.endswith('.json'):
+                    for texture in set(json.loads(archive.read(path)).get('textures', {}).values()):
+                        if texture.startswith(ns + ':'):
+                            models.setdefault(texture.split(':', 1)[1], []).append(path)
             for key, digest in hashes.items():
                 png = prefix + key + '.png'
-                members = [png, png + '.mcmeta']
+                members = [png, png + '.mcmeta', *models.get(key, [])]
                 if key in RENDER_TARGETS.get(ns, {}):
                     members.append(RENDER_TARGETS[ns][key])
                 override = 'fusion-overrides/' + png

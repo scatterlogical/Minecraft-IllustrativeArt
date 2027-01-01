@@ -81,6 +81,13 @@ def pack(out, batch, rows, jobs, size, standalone_only=False):
             resources[key] = data
             if row.get('mcmeta'):
                 resources[key + '.mcmeta'] = encode(scaled_metadata(row, size))
+            for name, model in row.get('models', {}).items():
+                if not re.fullmatch(r'[a-z0-9_-]+', name) or not row['key'].startswith('block/'):
+                    raise ValueError('Invalid block model binding ' + name)
+                target = f'assets/{ns}/models/block/{name}.json'
+                if target in resources or ns + ':' + row['key'] not in model['textures'].values():
+                    raise ValueError('Duplicate or unbound block model ' + target)
+                resources[target] = encode(model)
         targets = RENDER_TARGETS.get(ns, {})
         for block, destination in targets.items():
             canonical = f'assets/{ns}/textures/{block}.png'

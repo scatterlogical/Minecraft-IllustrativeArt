@@ -4,6 +4,7 @@ module.exports=kit=>{
  const {plate,fill,small,gem,rune,repeat,rot,slab,frame,ring,port,round,place,path,spin,line,leaf}=f
  const woods=f.palette({ancient:'65535d',azalea:'9b9054',blossom:'d79293'})
  return key=>{
+  if(key.startsWith('block/'))throw Error('Placed artwork belongs in block-recipes.cjs')
   if(key.startsWith('entity_icon/'))return require('./faces.cjs')(key)
   const n=key.split('/').pop(),has=x=>n.includes(x),folder=x=>key.includes('/'+x+'/')
   const item=key.startsWith('item/'),index=Number(n.match(/[0-9]+$/)?.[0]||0)
