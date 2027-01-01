@@ -2,14 +2,14 @@
 const wiring=require('./winding.cjs');
 
 function tesla(ctx,old) {
-  const {slot,box,mount,cover,frame,stator,iron,coil,brass,copper,group,tube,clip,bolt}=wiring(ctx);
+  const {slot,box,mount,cover,frame,stator,iron,coil,brass,copper,group,tube,bolt}=wiring(ctx);
   const tone=old?'9f723a':brass;
   const spindle=slot(18,2,12,12,stator(5.33,copper));
   const socket=frame(32,16,16,16,tone)+mount(35,19,10,10,brass,-28);
   function bore(x,y,start,size,art) {
-    const edge=(size-4)/2;
-    return clip(8*x,8*y,size*8,edge*8,art)+clip(8*x,8*(start+4),size*8,edge*8,art)+
-      clip(8*x,8*start,edge*8,32,art)+clip(8*(x+edge+4),8*start,edge*8,32,art);
+    const outer='M'+8*x+' '+8*y+'h'+8*size+'v'+8*size+'h-'+8*size+'Z';
+    const inner='M'+8*(x+(size-4)/2)+' '+8*start+'h32v32h-32Z';
+    return ctx.use('surface').compose({body:art,mask:outer+inner});
   }
   const surface=old?socket+mount(38,22,4,4,iron):bore(32,16,22,16,socket);
   let body=box(0,0,16,4,copper)+group('translate(96 0) rotate(90)',coil(0,0,4,12,9))+

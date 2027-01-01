@@ -33,3 +33,7 @@ minecraft smooth stone reference in all three trees. Ordered block PNG fingerpri
 
 - 128x `a2359df84ba135d7b60011a7f1f3cfe67f5faaf3f77c73e7be3d9013ee112010`
 - 64x `72e429075048f6b7a34fe2a2655b1fb7035a50add22809010684a7f58d260886`
+
+A later clean production export caught repeated clip IDs where the Tesla spindle was drawn through
+four adjoining rectangles. Switched the centre bore to one mask. Rebuilt both sizes, inspected the
+two coil sheets and reran the checker. All ZIP members matched the reviewed output byte for byte.
