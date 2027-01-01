@@ -70,3 +70,12 @@ snapshot. These flags never suppress a build or mark an individual texture as ve
 The release checks included all 37 Python tests and the Node block checks. In Chromium, all sheets
 decoded, texture search selected the Sawmill blade, pagination reached page two of Chipped and the narrow
 layout fit a 380-pixel viewport. The two fingerprints were also checked separately for change detection.
+
+## Rechecking the drawing inputs
+
+Run `node Workshop/reviews/routes.cjs` at the repository root, optionally followed by namespace names.
+It checks the exact path set against e240f1e and reports namespaces that load suspect dependencies.
+The JSON baseline stores the count, SHA-256 of sorted newline-separated keys, and a regression guard.
+Turn the guard on when those dependencies have been removed. A changed name, dropped path or return of a
+flagged renderer in a guarded pack is an error. The inventory counts all paths in a flagged namespace, even
+when some already use good components. A clean result conveys no visual judgement.
