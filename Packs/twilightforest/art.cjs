@@ -1,7 +1,6 @@
 module.exports=kit=>{
  const f=require('../../Workshop/ars.cjs')(kit)
  const track=require('../../Workshop/tracks.cjs')(kit)
- const blocks=require('./blocks.cjs')(f)
  const {s,d,b,q,v,k,t,e,l,h,w,j,u,a,m}=f.c
  const {rot,repeat,plate,place,path,gem,ring,round,rune,small}=f
  const colors={...f.dyes,...f.metals,arctic:'d3dae4',yeti:'88c9de',canopy:'87633a',dark:'674142',darkwood:'674142',
@@ -24,7 +23,6 @@ module.exports=kit=>{
   if(Object.hasOwn(cycles,key))return animated(key,cycles[key])
   const name=key.split('/').pop(),has=x=>name.includes(x),n=Number(name.at(-1))||0
   const c=f.match(colors,name)?f.color(colors,name):s
-  if(key.startsWith('block/'))return blocks(key,c)
   if(key.startsWith('item/track'))return track(key)
   if(has('frosted'))return rune(e,'frost')
   if(key.includes('moon_dial/')){

@@ -1,18 +1,1 @@
-{
-  "block/blue_force_field": {"kind":"alloy","grid":[16,16,1,1],"dye":"o53","poses":["b90f08f9c534f9"]},
-  "block/candelabra": {"kind":"alloy","grid":[16,16,1,1],"dye":"r20","poses":["81632e79452291"]},
-  "block/canopy_window": {"kind":"pane","grid":[16,16,1,1],"dye":"c31","poses":["044e6efaaf00ba"]},
-  "block/fiery_pattern": {"kind":"alloy","grid":[32,32,1,1],"dye":"d72","poses":["603338858f0f12"]},
-  "block/green_force_field": {"kind":"alloy","grid":[16,16,1,1],"dye":"h53","poses":["3ffc97161098e0"]},
-  "block/jar_top": {"kind":"alloy","grid":[16,16,1,1],"dye":"g8","poses":["7dd0e4e0f1d92a"]},
-  "block/ladder_iron": {"kind":"join","grid":[16,16,1,1],"dye":"g5","poses":["eecffe1777f4d6"]},
-  "block/orange_force_field": {"kind":"alloy","grid":[16,16,1,1],"dye":"b53","poses":["2cd1e5011d6030"]},
-  "block/pedestal/hydra": {"kind":"alloy","grid":[16,16,1,1],"dye":"o21","poses":["a891123becadc3"]},
-  "block/pedestal/lich": {"kind":"alloy","grid":[16,16,1,1],"dye":"d42","poses":["53f6245a74625a"]},
-  "block/pedestal/naga": {"kind":"alloy","grid":[16,16,1,1],"dye":"f21","poses":["9b9d3fd4de237e"]},
-  "block/pedestal/snow_queen": {"kind":"stone","grid":[16,16,1,1],"dye":"r50","poses":["e5ee21861797f4"]},
-  "block/pedestal/ur-ghast": {"kind":"alloy","grid":[16,16,1,1],"dye":"g4","poses":["d1deff55490b20"]},
-  "block/pink_force_field": {"kind":"alloy","grid":[16,16,1,1],"dye":"x53","poses":["ac753a128ab24c"]},
-  "block/violet_force_field": {"kind":"alloy","grid":[16,16,1,1],"dye":"u33","poses":["394fb3b39944e8"]},
-  "block/wrought_iron": {"kind":"alloy","grid":[16,16,1,1],"dye":"r20","poses":["1ee06f44e99a46"]}
-}
+{}

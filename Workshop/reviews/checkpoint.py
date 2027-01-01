@@ -6,6 +6,7 @@ from argparse import ArgumentParser
 
 HERE = Path(__file__).resolve().parent
 REPORTS = {
+    'twilight': 'twilightforest',
     'actually': 'actuallyadditions',
     'ae-addons': 'ae2addonlib arseng expandedae megacells merequester',
     'ae-machines': 'advanced_ae extendedae',
