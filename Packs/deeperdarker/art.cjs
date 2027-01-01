@@ -1,9 +1,11 @@
+const placed=require('./placed-textures.json')
 module.exports=kit=>{
  const f=require('../../Workshop/caverns.cjs')(kit)
  const {at,plate,place,gem,ring,round,path,fill,repeat,rot,ramp,ashlar}=f
  const {t,g,q,d,b,e,h,u,j,v,m,l}=f.c
  const shale=ramp('3f3854'),sculk=ramp('1f4751'),echo=ramp('345775'),bloom=ramp('945483')
  return key=>{
+  if(key.startsWith('block/')||Object.hasOwn(placed,key))throw Error('Expected a placed recipe for '+key)
   const has=k=>key.includes(k)
   const stone=has('gloom')?shale:has('grime')?echo:sculk
   const c=has('ore')&&has('_ore')?f.metal(key.split('_').slice(-2)[0]):has('echo')?echo:has('bloom')?bloom:
@@ -52,8 +54,6 @@ module.exports=kit=>{
   if(has('gel_block'))return fill(t,3)+f.glass(g)+f.four(gem(g,23,16,.67))
   if(has('lite_block')||has('gel'))return fill(g,4)+(has('bordered')?f.frame(d):f.glass(g))
   if(has('geyser'))return f.pave(sculk,'flagstone')+ring(d,64,64,1.22)+ring(t,64,64,.66)
-  if(has('block/'))return ashlar(stone,0,0,128,128)+(has('/sculk_stone')||has('/gloomslate')?'':
-   repeat(has('top')?24:13,i=>gem(has('gleam')||has('light')?g:has('bloom')?m:t,7+i*47%114,6+i*31%116,.42)))
   throw Error(key)
  }
 }

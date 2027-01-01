@@ -124,3 +124,41 @@ tile('fungyss_block_inside',c=>c.use('rock')({color:'b4aec2',seed:77,depth:10,co
 for(let i=0;i<7;i++)cut('golden_orchid_stage'+i,c=>wood(c).orchid(i));
 cut('yellow_orchid',c=>wood(c).orchid(6,true));
 cut('nipa',c=>wood(c).palm());
+
+for(let tier=1;tier<=5;tier++) {
+  const base='hephaestus_forge/tier_'+tier+'/';
+  for(const part of ['bottom','side','cloth_side','side_layer','top','top_layer']) {
+    if(part==='cloth_side'&&tier===1)continue;
+    if(part.endsWith('_layer')&&tier>=4) {
+      loop(base+part,2,{interpolate:true,frametime:18},(c,i)=>forge(c).forge(tier,part,i));
+    } else map(base+part,c=>forge(c).forge(tier,part));
+  }
+}
+for(const fire of ['enchanted_fire','fire','soul_fire']) {
+  const prefix='clibano/'+fire+'/clibano_';
+  loop(prefix+'center_front',8,{interpolate:true,frametime:2},(c,i)=>forge(c).furnace(fire,i));
+  loop(prefix+'side',5,{interpolate:true,frametime:6},(c,i)=>forge(c).channel(fire,i));
+}
+add('clibano/clibano_center_front_off',c=>forge(c).furnace(null,0));
+add('clibano/clibano_center_side',c=>forge(c).center(false));
+add('clibano/clibano_center_top',c=>forge(c).center(true));
+add('clibano/clibano_corner',c=>forge(c).corner());
+add('clibano/clibano_side_off',c=>forge(c).channel(null,0));
+for(const enchanted of [false,true]) {
+  for(const stage of ['lower','upper','middle','top']) {
+    const base='obelisk/'+(enchanted?'corrupted_':'')+'arcane_crystal_obelisk_';
+    map(base+stage,c=>forge(c).spire(enchanted,stage));
+  }
+  const key='pedestal/'+(enchanted?'magnetized_':'')+'darkstone_pedestal';
+  map(key,c=>forge(c).pedestal(enchanted));
+  map(key+'_top',c=>forge(c).pedestal(enchanted,true));
+}
+map('pedestal/pedestal_bottom',c=>c.use('core').move(8,8,c.use('pilot/monument').slab(112,112,'252634',22,9)+
+  stone(c).frame(12,12,88,88,'353740',6,-27)));
+map('obelisk_lower',c=>forge(c).socket());
+add('obelisk_base',c=>stone(c).carved('altar')+c.use('hardware').corners('ecb646',6,9));
+add('black_hole',c=>c.use('surface').fill('07040b'));
+for(let i=0;i<3;i++)map('black_hole_aura_'+i,c=>({
+  body:c.use('core').group('scale(2)',forge(c).aura(i)),w:256,h:256}));
+for(const top of [false,true])loop('whirlwind_'+(top?'top':'side'),top?6:16,
+  {interpolate:true,frametime:1},(c,i)=>forge(c).whirlwind(top,i));

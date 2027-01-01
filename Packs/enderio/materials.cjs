@@ -54,12 +54,13 @@ module.exports=({add,cut})=>{
     const base=k.metal(c,{rim:flat?13:9,studs:flat?2:1,recess:flat,depth:flat?16:22,shine:flat?0.045:0.12});
     return base+(name==='copper_alloy'?k.repeat(2,i=>k.trim(0,4+i*6,16,1.53,c)):'');
   });
-  const frames=[...Array(15).fill(0),1,2,3,4,5,5,4,3,2,1];
+  const frames=[...Array(16).fill(0),1,2,3,4,5,5,4,3,2,1];
   add('end_steel_block',(k,i)=>{
-    const glaze=k.metal(pale,{studs:0,rim:15,recess:false,shine:0.13});
+    const glaze=k.metal(k.shade(pale,-2*i),{studs:0,rim:15,recess:false,shine:0.13});
     const points=[[4,9],[9,4],[11.7,10]];
-    return k.compose({body:glaze,opacity:242/255})+k.corners('d8cea0')+
+    const body=glaze+k.corners('d8cea0')+
       points.map(([x,y],n)=>k.star(x,y,0.2+Math.max(0,4-Math.abs(i-1-2*n))*0.31,'fffbe1',4,0.1)).join('');
+    return k.compose({body,opacity:i===3?242/255:1});
   },'translucent',16,[6,{frametime:2,frames}]);
   add('reinforced_obsidian_block',k=>k.tile('rock',{aggregate:true,color:'231c34',count:12,depth:18,gap:0.11})+
     bars(k,'373540'));
