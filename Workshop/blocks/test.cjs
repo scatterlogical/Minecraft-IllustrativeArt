@@ -14,6 +14,12 @@ for(const size of [64,128]) {
   assert.throws(()=>compare(original,changed,{regions:profiles.Mixer}),/outside/);
   changed.data[0]=255;
   compare(original,changed,{regions:profiles.Mixer});
+  const animated=solid(size,size*2);
+  const state={regions:profiles.Mixer,eachFrame:true};
+  animated.data.set(changed.data);
+  assert.throws(()=>compare(animated,original,state),/No visible/);
+  animated.data.set(changed.data,changed.data.length);
+  compare(animated,original,state);
   changed.data[4*(size*size/16+size/4)+3]=0;
   assert.throws(()=>compare(original,changed,{regions:profiles.Mixer}),/mask/);
   assert.throws(()=>checkPixels(original,{alpha:'cutout'},size),/transparent/);

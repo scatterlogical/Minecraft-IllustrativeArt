@@ -96,6 +96,15 @@ function checkPixels(image,checks,size) {
 }
 
 function compare(image,other,state) {
+  if(state.eachFrame) {
+    assert.equal(image.width,other.width);
+    assert.equal(image.height%other.height,0);
+    const stride=other.data.length;
+    for(let offset=0;offset<image.data.length;offset+=stride) {
+      compare({...other,data:image.data.subarray(offset,offset+stride)},other,{...state,eachFrame:false});
+    }
+    return;
+  }
   assert(image.width===other.width&&image.height===other.height,'State dimensions differ');
   const {verify}=require('../../BlockGenerators/extension/uv.cjs');
   const {regions,threshold=12}=state;

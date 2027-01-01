@@ -1,0 +1,378 @@
+{
+  "block/black_fire_bricks": {
+    "evidence_id": "ddb93f022cb3d94f9047f809759b5c9614b7d1bf49515d1b4957edf28d21b8e6",
+    "visual_review": "Dye, chipped edges, staggered brick repeat (64/128 sheets)"
+  },
+  "block/black_foundry_capacitor_front": {
+    "evidence_id": "1a984ce32932d0703f39e808a4d4c5ea4cb737a7fcef730aa2d3d7ce34518a15",
+    "visual_review": "Dyed backing, rail and six-unit display clearance (64/128 sheets)"
+  },
+  "block/black_foundry_tank_front": {
+    "evidence_id": "9f3a820881bb6c512b8496b6027037a0d968d9d071ac085b6a59e494b74997a2",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/black_foundry_window_front": {
+    "evidence_id": "049baae793cbbb174cd97a7919028837dd093199feda319e816149715fbf6e4c",
+    "visual_review": "Open glass, dyed perimeter and glint clearance (64/128 sheets)"
+  },
+  "block/blue_fire_bricks": {
+    "evidence_id": "7844a7be99b90a1e6e0baeac0e8a8bc756b5823495cfec7a462de1bdf6a03b77",
+    "visual_review": "Dye, chipped edges, staggered brick repeat (64/128 sheets)"
+  },
+  "block/blue_foundry_capacitor_front": {
+    "evidence_id": "a8783d2728db65e5119909030ae350e98141e3cf46f7d067929fcb09e0708f10",
+    "visual_review": "Dyed backing, rail and six-unit display clearance (64/128 sheets)"
+  },
+  "block/blue_foundry_tank_front": {
+    "evidence_id": "8c1ee6652ba3844ecf1dfc210840cafe66cd3472ee4b9a4160a6ab782619fd83",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/blue_foundry_window_front": {
+    "evidence_id": "e17c220be2c4960685fb5c63040b01e9ba4a3511750da09cc13b4168cecf9318",
+    "visual_review": "Open glass, dyed perimeter and glint clearance (64/128 sheets)"
+  },
+  "block/bone": {
+    "evidence_id": "26f6806a813306559707e65f5b1abf1f6c2c414d969eea5c78a9791623059594",
+    "visual_review": "Cross mask and pale facets (64/128 sheets)"
+  },
+  "block/brown_fire_bricks": {
+    "evidence_id": "0bcde6e9f6af8e21e6b6f55fd47a3b3d7147bee44585d6b387326a28d042a97b",
+    "visual_review": "Dye, chipped edges, staggered brick repeat (64/128 sheets)"
+  },
+  "block/brown_foundry_capacitor_front": {
+    "evidence_id": "5a6129b6e6661174e60d420683c8d0a1bba35ae5364105335eb0dff92969ff27",
+    "visual_review": "Dyed backing, rail and six-unit display clearance (64/128 sheets)"
+  },
+  "block/brown_foundry_tank_front": {
+    "evidence_id": "c8744377764de47b0a19a1612a94d202facf9805e215c3c4ee185781d51a8714",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/brown_foundry_window_front": {
+    "evidence_id": "12bbe8b59feb113c9aa335167396b0c12370e31db9d31a8d3e1bfa6fd6105f3e",
+    "visual_review": "Open glass, dyed perimeter and glint clearance (64/128 sheets)"
+  },
+  "block/casting_basin_bottom": {
+    "evidence_id": "4f223e393d94a6fa7ca58ce62682e4c3023d4e840527e963683e435cba7fdb19",
+    "visual_review": "Dark cast iron and open top rim (64/128 sheets)"
+  },
+  "block/casting_basin_side": {
+    "evidence_id": "f1541cecccd7537b9db2010c7ace5572496288e453ab14905345a38c5f3cab3d",
+    "visual_review": "Dark cast iron and open top rim (64/128 sheets)"
+  },
+  "block/casting_basin_top": {
+    "evidence_id": "461c0116a62cc9736f87f8c7d4f72891d4106ab6b2b53b04f08fea7e505b23c4",
+    "visual_review": "Dark cast iron and open top rim (64/128 sheets)"
+  },
+  "block/casting_table_bottom": {
+    "evidence_id": "4f223e393d94a6fa7ca58ce62682e4c3023d4e840527e963683e435cba7fdb19",
+    "visual_review": "Slab, legs and open space between legs (64/128 sheets)"
+  },
+  "block/casting_table_side": {
+    "evidence_id": "10418d97006725ed1207d36301c0e05fbb2315b68d6dd4f7743bc1294682bcd4",
+    "visual_review": "Slab, legs and open space between legs (64/128 sheets)"
+  },
+  "block/casting_table_top": {
+    "evidence_id": "768a0ddbe5e8f67b2cc85b3220f8658fe7be190a4fa0c99cbdde36a066e17cb9",
+    "visual_review": "Slab, legs and open space between legs (64/128 sheets)"
+  },
+  "block/cyan_fire_bricks": {
+    "evidence_id": "96d26ed85adc6d286448b042a3cd9e026ccbf8c1b2fd745e63879c44b752a7c0",
+    "visual_review": "Dye, chipped edges, staggered brick repeat (64/128 sheets)"
+  },
+  "block/cyan_foundry_capacitor_front": {
+    "evidence_id": "3457a9a71c9e5efab0cae2f3fe120b2727b34ed90b66c7ac52d7a78ebb69ce15",
+    "visual_review": "Dyed backing, rail and six-unit display clearance (64/128 sheets)"
+  },
+  "block/cyan_foundry_tank_front": {
+    "evidence_id": "645557da6c107c6c27661cb8af1b57bb5da583e0e97c430d68451d3bbe3170c7",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/cyan_foundry_window_front": {
+    "evidence_id": "a357d14b26659f50bb9aff71395b5884bb1f215d78ec831d36092ed45bc738ca",
+    "visual_review": "Open glass, dyed perimeter and glint clearance (64/128 sheets)"
+  },
+  "block/fire_clay": {
+    "evidence_id": "adca3deb1531d3331d85229fae609117e1a26f20c65425d486be513e2eb9e0ad",
+    "visual_review": "Low contrast clay facets and repeat (64/128 sheets)"
+  },
+  "block/fluid/molten_metal": {
+    "evidence_id": "b28e6a1ced7147b24e0481a506ec21ff54f99b3770b6a4802a2989f5bdd08a7b",
+    "visual_review": "Neutral ripple sequence, tint readiness and frame proportions (64/128 sheets)"
+  },
+  "block/fluid/molten_metal_flow": {
+    "evidence_id": "f8a4bd0f8efbcb4efdb31f0ad4b5149d7c7e3a254368a4cf83da4e1462b33c3f",
+    "visual_review": "Neutral ripple sequence, tint readiness and frame proportions (64/128 sheets)"
+  },
+  "block/foundry_controller_front_off": {
+    "evidence_id": "c8794ae3e52051bc1b9cdec8ccd19a8215bed29bdf4b4692116f8d74fce94a19",
+    "visual_review": "Cutout, dark and lit vents over brick (64/128 sheets)"
+  },
+  "block/foundry_controller_front_on": {
+    "evidence_id": "8708fa53c15e29cf96a50f9c7005d00a262b959728ee2b18a3eaefcdbb2f6d57",
+    "visual_review": "Cutout, dark and lit vents over brick (64/128 sheets)"
+  },
+  "block/foundry_drain_front": {
+    "evidence_id": "8455560cda087575bf531e04ac800e8193d4070d3c6d9eaf099222334a004f37",
+    "visual_review": "Central opening and transparent overlay margin (64/128 sheets)"
+  },
+  "block/foundry_tank_front": {
+    "evidence_id": "90f4c4717f34872039d81ff27e42fd46b65cc5d08ccf39b011ea9b8ed8d9699b",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/foundry_tap": {
+    "evidence_id": "7e990ebbc8d903ce0f6ee25ef1f97e0383e0a863f44d13c56724a9fc96c4c5c4",
+    "visual_review": "Atlas islands and outlet against tap UVs (64/128 sheets)"
+  },
+  "block/gray_fire_bricks": {
+    "evidence_id": "51accd72c1bbc0c105d340739dade75cd36314a851fc69449a65e7b6031e4914",
+    "visual_review": "Dye, chipped edges, staggered brick repeat (64/128 sheets)"
+  },
+  "block/gray_foundry_capacitor_front": {
+    "evidence_id": "8f407427f217d10b8c8d9b6fe1704f63c6a801859e3fda1ec616fb45c46241ef",
+    "visual_review": "Dyed backing, rail and six-unit display clearance (64/128 sheets)"
+  },
+  "block/gray_foundry_tank_front": {
+    "evidence_id": "4a3655c0852606244560889eb2388038b2cd405124cf394e912a854bfb227857",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/gray_foundry_window_front": {
+    "evidence_id": "dd3a32d12ae80f1b5b47205da1617b9ff20eb7a8b3ef6018e2c28f066daf0928",
+    "visual_review": "Open glass, dyed perimeter and glint clearance (64/128 sheets)"
+  },
+  "block/green_fire_bricks": {
+    "evidence_id": "9138685f66e6c2aa77c8940c451238c2fa3fdc7125835aab8fb60f757c1fd75d",
+    "visual_review": "Dye, chipped edges, staggered brick repeat (64/128 sheets)"
+  },
+  "block/green_foundry_capacitor_front": {
+    "evidence_id": "dbd60f6dd602ac89944ed0ca011b68a123fbffdf43821b78df3ad898b757acfb",
+    "visual_review": "Dyed backing, rail and six-unit display clearance (64/128 sheets)"
+  },
+  "block/green_foundry_tank_front": {
+    "evidence_id": "fd818effb8f9ac0d23b4d314824453ef6a1c3f9908a24ec136e4fd3617dfe8af",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/green_foundry_window_front": {
+    "evidence_id": "d6e10ae16e52cc8393dc947266b8168ebfed0792d32be8b091327654d0bc308f",
+    "visual_review": "Open glass, dyed perimeter and glint clearance (64/128 sheets)"
+  },
+  "block/high_powered_heating_coil_side_off": {
+    "evidence_id": "da3fe5ea7e7da3cb5a00c50c5450e0184f76e7478a54c93c2eae64e3f5859285",
+    "visual_review": "Channel pattern, idle contrast and hot state sequence (64/128 sheets)"
+  },
+  "block/high_powered_heating_coil_side_on": {
+    "evidence_id": "5ec3ecbfa576ee4a626f870bdb5ded5e3c67dbd838db7004556b74975a5f1522",
+    "visual_review": "Channel pattern, idle contrast and hot state sequence (64/128 sheets)"
+  },
+  "block/high_powered_heating_coil_top_off": {
+    "evidence_id": "dce695c98b001e679f8b30d4c52cb5466f94eace05acfac9a27bceab4bc89013",
+    "visual_review": "Channel pattern, idle contrast and hot state sequence (64/128 sheets)"
+  },
+  "block/high_powered_heating_coil_top_on": {
+    "evidence_id": "cc2a7bd475971a69c9c20fe16694b9bc566fdd51d0b6abf909ba39d8ebfbe04a",
+    "visual_review": "Channel pattern, idle contrast and hot state sequence (64/128 sheets)"
+  },
+  "block/light_blue_fire_bricks": {
+    "evidence_id": "492e8ccf07832fbc910da8d66ea8f229adc9a98decaa57d62317a87f8cc462af",
+    "visual_review": "Dye, chipped edges, staggered brick repeat (64/128 sheets)"
+  },
+  "block/light_blue_foundry_capacitor_front": {
+    "evidence_id": "7aff2a8d43ea6799879fac26d700bc77782ac45c2ba43e123dd31168ae669788",
+    "visual_review": "Dyed backing, rail and six-unit display clearance (64/128 sheets)"
+  },
+  "block/light_blue_foundry_tank_front": {
+    "evidence_id": "cf9e45b9c0cab74bf1b318ccf5a9c79c31e49827dff3f825e9f640a46d32475c",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/light_blue_foundry_window_front": {
+    "evidence_id": "a5b5e227eb3fe9edd35c9692b13cc50bbc43289c76089655c9a7e36e5ec98da0",
+    "visual_review": "Open glass, dyed perimeter and glint clearance (64/128 sheets)"
+  },
+  "block/light_gray_fire_bricks": {
+    "evidence_id": "e72ad5a5724bd974c0dc9c874e2f464e6e54f206db3ed9dd0f5936ef06542a71",
+    "visual_review": "Dye, chipped edges, staggered brick repeat (64/128 sheets)"
+  },
+  "block/light_gray_foundry_capacitor_front": {
+    "evidence_id": "3a3000ece832069960546ebb45dd52c0ae747bd695d5f627e353d4eb904618d3",
+    "visual_review": "Dyed backing, rail and six-unit display clearance (64/128 sheets)"
+  },
+  "block/light_gray_foundry_tank_front": {
+    "evidence_id": "b9dc8e7bccc7bf2128b925261ffea0f56e0739681f67abe2206efbcd1bc1b3e8",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/light_gray_foundry_window_front": {
+    "evidence_id": "1fded515f8aa9cf8a9907ba329c042407809d7f424a4c980d5699bbf3470fca4",
+    "visual_review": "Open glass, dyed perimeter and glint clearance (64/128 sheets)"
+  },
+  "block/lime_fire_bricks": {
+    "evidence_id": "7d647667b1c5c31d7110a3ecf3f99d6174a036fed9852a8a9ed1b784e3e285eb",
+    "visual_review": "Dye, chipped edges, staggered brick repeat (64/128 sheets)"
+  },
+  "block/lime_foundry_capacitor_front": {
+    "evidence_id": "3c072b6a341fef499d5f45b0367ef02b8a9d25a84274f149dc68ae3760af8d65",
+    "visual_review": "Dyed backing, rail and six-unit display clearance (64/128 sheets)"
+  },
+  "block/lime_foundry_tank_front": {
+    "evidence_id": "f65561a2ad0f1a2adb6f62e34713fe5aeb7d7c7b29e70c47f0054d9d277fc054",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/lime_foundry_window_front": {
+    "evidence_id": "b40ba9595ac431d06e349520a6c477640e3b47277ab573410d57565ddbbf4eca",
+    "visual_review": "Open glass, dyed perimeter and glint clearance (64/128 sheets)"
+  },
+  "block/liquid_heating_coil_side_off": {
+    "evidence_id": "c99506e67e7f0b6f08e391909deee61509b24e4b2dd82a8ecd4360f7dad066d2",
+    "visual_review": "Channel pattern, idle contrast and hot state sequence (64/128 sheets)"
+  },
+  "block/liquid_heating_coil_side_on": {
+    "evidence_id": "17734716557fe899e5d6662146312ec513fadff128bf7376c4ff82af239da2d1",
+    "visual_review": "Channel pattern, idle contrast and hot state sequence (64/128 sheets)"
+  },
+  "block/liquid_heating_coil_top_off": {
+    "evidence_id": "4dc8a67ce9f3797ed940d3d7869f27602028711d80d618678666f4bf9302c5d0",
+    "visual_review": "Channel pattern, idle contrast and hot state sequence (64/128 sheets)"
+  },
+  "block/liquid_heating_coil_top_on": {
+    "evidence_id": "a82ccefcb6a135ac8e026c63df933b96c98c43721c9e2c05a92d16db4f40a7ba",
+    "visual_review": "Channel pattern, idle contrast and hot state sequence (64/128 sheets)"
+  },
+  "block/magenta_fire_bricks": {
+    "evidence_id": "a648ce1cb0df092410fe29118b6acbc4b6a834b246aad1710a3cf6f1c5d70a57",
+    "visual_review": "Dye, chipped edges, staggered brick repeat (64/128 sheets)"
+  },
+  "block/magenta_foundry_capacitor_front": {
+    "evidence_id": "c16b9cc5af4176cc043fd19241abfdf70a3c713df740fecebea710b641fad93d",
+    "visual_review": "Dyed backing, rail and six-unit display clearance (64/128 sheets)"
+  },
+  "block/magenta_foundry_tank_front": {
+    "evidence_id": "a79b8ebbb8ea80e6912f1ebd48566204125803fc302bce08662b2d10415ccbb8",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/magenta_foundry_window_front": {
+    "evidence_id": "fb43532647ffd8770b9fc5e2f6e6191adfc258ad20f14d2fb25e438899454fed",
+    "visual_review": "Open glass, dyed perimeter and glint clearance (64/128 sheets)"
+  },
+  "block/meat_block_side": {
+    "evidence_id": "95e13a0279eededae89233ce5398badfc1599024e7b1244e63d1772d14b015a8",
+    "visual_review": "Marbling and central marrow on end grain (64/128 sheets)"
+  },
+  "block/meat_block_top": {
+    "evidence_id": "1e26271db78b6d785d3c695cf9b227debe1dce4904430000c346114cd5900fe6",
+    "visual_review": "Marbling and central marrow on end grain (64/128 sheets)"
+  },
+  "block/orange_fire_bricks": {
+    "evidence_id": "25210fb1ec503a7f7880dcd9d3213dea0a5b55d67cabb3e1dd1b497e3dad5a0f",
+    "visual_review": "Dye, chipped edges, staggered brick repeat (64/128 sheets)"
+  },
+  "block/orange_foundry_capacitor_front": {
+    "evidence_id": "7518c217cc84f985f46df182ccdc4c6ab0e441395f477eaf7e3fed93665e1093",
+    "visual_review": "Dyed backing, rail and six-unit display clearance (64/128 sheets)"
+  },
+  "block/orange_foundry_tank_front": {
+    "evidence_id": "8d5bf27b92e1fa345c163e7835c809d05deba0e9f51488fcba4d51cca3ca9836",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/orange_foundry_window_front": {
+    "evidence_id": "7e5cb0ff1586780c979d06b1e1a1d0a3665b1370df52e0f3842fe131bfd94c4c",
+    "visual_review": "Open glass, dyed perimeter and glint clearance (64/128 sheets)"
+  },
+  "block/pink_fire_bricks": {
+    "evidence_id": "c13bd4a326d7e943696f032d4dad95a250cb959e2721f0cc06af000d98287c1b",
+    "visual_review": "Dye, chipped edges, staggered brick repeat (64/128 sheets)"
+  },
+  "block/pink_foundry_capacitor_front": {
+    "evidence_id": "076612dcae9fefa6ef2bee3f079fb3133c9bad3e45efdf22c1764f17fabd85ac",
+    "visual_review": "Dyed backing, rail and six-unit display clearance (64/128 sheets)"
+  },
+  "block/pink_foundry_tank_front": {
+    "evidence_id": "01f50e927fe2c3bf211a38d7db76a3222acf25396dd2383adde9405da8e2616e",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/pink_foundry_window_front": {
+    "evidence_id": "dad59212f5f906febe98a9eb3481ff39f19e92715ea4251d1ade9e7eb390e771",
+    "visual_review": "Open glass, dyed perimeter and glint clearance (64/128 sheets)"
+  },
+  "block/power_level": {
+    "evidence_id": "16fd5303cd202fa247257d0ced1921b15e7ec7b4c74be6a3251aa9650cf7683d",
+    "visual_review": "Fill strip, 6 by 12 UV bounds and charge mock-up (64/128 sheets)"
+  },
+  "block/powered_heating_coil_side_off": {
+    "evidence_id": "da3fe5ea7e7da3cb5a00c50c5450e0184f76e7478a54c93c2eae64e3f5859285",
+    "visual_review": "Channel pattern, idle contrast and hot state sequence (64/128 sheets)"
+  },
+  "block/powered_heating_coil_side_on": {
+    "evidence_id": "c8d7c0fa36a4c013851127a9c9e353bb9d3197c13016b64aee0f9eb6898e344f",
+    "visual_review": "Channel pattern, idle contrast and hot state sequence (64/128 sheets)"
+  },
+  "block/powered_heating_coil_top_off": {
+    "evidence_id": "dce695c98b001e679f8b30d4c52cb5466f94eace05acfac9a27bceab4bc89013",
+    "visual_review": "Channel pattern, idle contrast and hot state sequence (64/128 sheets)"
+  },
+  "block/powered_heating_coil_top_on": {
+    "evidence_id": "75a82ed19efcdb2c022b148dad54714f235377dd148318cb33301c8d43b2c904",
+    "visual_review": "Channel pattern, idle contrast and hot state sequence (64/128 sheets)"
+  },
+  "block/purple_fire_bricks": {
+    "evidence_id": "c3579beb6f9861b4dec53fe24cc98c4ba9ba07bcd5bf58ecba8c75aecf597acc",
+    "visual_review": "Dye, chipped edges, staggered brick repeat (64/128 sheets)"
+  },
+  "block/purple_foundry_capacitor_front": {
+    "evidence_id": "203c8328b7ae95a97d782af5bab75dbddbb321ef71f15afc8b870276060daff4",
+    "visual_review": "Dyed backing, rail and six-unit display clearance (64/128 sheets)"
+  },
+  "block/purple_foundry_tank_front": {
+    "evidence_id": "a362acde28c9fb3ec9598f6692c7ed15dce4ce3a30546b2594aa38d67e6ca656",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/purple_foundry_window_front": {
+    "evidence_id": "db14425229c5bf4ff3b55db6e942abc50be5af78933014c87229b295d605e843",
+    "visual_review": "Open glass, dyed perimeter and glint clearance (64/128 sheets)"
+  },
+  "block/red_fire_bricks": {
+    "evidence_id": "81bb0b575d513a943b6ab5788999f6a0eb848e55bd4d91d85b1ee228f9d4fae7",
+    "visual_review": "Dye, chipped edges, staggered brick repeat (64/128 sheets)"
+  },
+  "block/red_foundry_capacitor_front": {
+    "evidence_id": "3d7080df45e45e53244cd4bae8e8fcc9461df108dfe4df02e2e3143c80b1a31f",
+    "visual_review": "Dyed backing, rail and six-unit display clearance (64/128 sheets)"
+  },
+  "block/red_foundry_tank_front": {
+    "evidence_id": "c8334626322f7815a767c97e91e6f4735537b08d5d1fc2e3b43e354879c18120",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/red_foundry_window_front": {
+    "evidence_id": "cd57b0bc35970f5c0150fcc28d754f92faf5011895ca8c47b8a91dd18722312b",
+    "visual_review": "Open glass, dyed perimeter and glint clearance (64/128 sheets)"
+  },
+  "block/white_fire_bricks": {
+    "evidence_id": "d3e15a335eb921faec02244fe2eb61694676c58a2f45551d5b78428430ef69c5",
+    "visual_review": "Dye, chipped edges, staggered brick repeat (64/128 sheets)"
+  },
+  "block/white_foundry_capacitor_front": {
+    "evidence_id": "5f29f86a71f57246e4ce3198a98f14433384b8d4aaa2ed25364ba294ebc92eab",
+    "visual_review": "Dyed backing, rail and six-unit display clearance (64/128 sheets)"
+  },
+  "block/white_foundry_tank_front": {
+    "evidence_id": "37d2a46cebecb0b16d7e13219f86b54ea5f98687f21d698a591ff7997d8764c1",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/white_foundry_window_front": {
+    "evidence_id": "797f2aa3d00ad1543e90d8e466aa51216d655a8572db0f687964fdabf9f70679",
+    "visual_review": "Open glass, dyed perimeter and glint clearance (64/128 sheets)"
+  },
+  "block/yellow_fire_bricks": {
+    "evidence_id": "1059e4c2f702216e64dd56d0fd60fd9fbab8c3efb20053300e99aa7c987c4b6e",
+    "visual_review": "Dye, chipped edges, staggered brick repeat (64/128 sheets)"
+  },
+  "block/yellow_foundry_capacitor_front": {
+    "evidence_id": "e110eb2a393a37c9ba2adc660b028ef0f2f0c51a72a88fcddfdf1262c8a3116e",
+    "visual_review": "Dyed backing, rail and six-unit display clearance (64/128 sheets)"
+  },
+  "block/yellow_foundry_tank_front": {
+    "evidence_id": "6c6016fd1ce357064e6183fa80076ecb9303ce60b020eb64c2560695d888b150",
+    "visual_review": "Open fluid channel, crossbars and end trim (64/128 sheets)"
+  },
+  "block/yellow_foundry_window_front": {
+    "evidence_id": "ef6952413aaf2c291f7e5f1a507f615afa1b660d6b5edcbcc7ee6f1938e3384f",
+    "visual_review": "Open glass, dyed perimeter and glint clearance (64/128 sheets)"
+  }
+}

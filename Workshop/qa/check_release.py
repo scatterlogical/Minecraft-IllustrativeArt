@@ -54,7 +54,8 @@ def check(release, size, expected, hashes, cases, root):
                 if sum(k.endswith('.png') for k in keys) != expected[ns] or not keys:
                     raise ValueError('Unexpected texture count ' + ns)
                 for key in keys:
-                    if key not in remaining or not key.startswith(f'assets/{ns}/'):
+                    base = key.removeprefix('fusion-overrides/')
+                    if key not in remaining or not base.startswith(f'assets/{ns}/'):
                         raise ValueError('Missing, duplicate or foreign resource ' + key)
                     remaining.remove(key)
                     raw = archive.read(key)

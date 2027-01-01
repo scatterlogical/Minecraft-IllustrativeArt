@@ -54,6 +54,13 @@ def select(batch):
     return jobs, report
 
 
+def metadata(label, resources):
+    result = {'pack': {'pack_format': 34, 'description': label}}
+    if any(path.startswith('fusion-overrides/') for path in resources):
+        result['fusion'] = {'overrides_folder': 'fusion-overrides'}
+    return encode(result)
+
+
 def pack(out, batch, rows, jobs, size, standalone_only=False):
     full, collection, memory = {}, {}, []
     for job in jobs:
@@ -64,7 +71,10 @@ def pack(out, batch, rows, jobs, size, standalone_only=False):
             if row['ns'] != ns:
                 continue
             key = asset(row) + '.png'
-            data = (out / 'png' / str(size) / key).read_bytes()
+            folder = row.get('folder', '')
+            data = (out / folder / 'png' / str(size) / key).read_bytes()
+            if folder:
+                key = folder + '/' + key
             validate_image(row, data, size)
             scale = 128 if row.get('fixedResolution') else size
             pixels += row['width'] * row['height'] * scale ** 2 // 128 ** 2
@@ -77,14 +87,14 @@ def pack(out, batch, rows, jobs, size, standalone_only=False):
         if not standalone_only:
             full.update(resources)
         label = f"Illustrated | {job['name']} | {size}x | MC 1.21.1"
-        resources['pack.mcmeta'] = encode({'pack': {'pack_format': 34, 'description': label}})
+        resources['pack.mcmeta'] = metadata(label, resources)
         filename = f'Illustrated-{ns}-{size}x.zip'
         file = out / 'dist' / filename
         write_zip(file, resources)
         collection[filename] = b'' if standalone_only else file.read_bytes()
     if not standalone_only and (len(jobs) > 1 or batch.startswith('wave')):
         label = f'Illustrated | {batch} | {size}x | MC 1.21.1'
-        full['pack.mcmeta'] = encode({'pack': {'pack_format': 34, 'description': label}})
+        full['pack.mcmeta'] = metadata(label, full)
         write_zip(out / f'Illustrated-{batch}-{size}x.zip', full)
     return collection, memory
 
@@ -101,16 +111,19 @@ def run(batch, audit=False, standalone_only=False):
         return
     (out / 'selection.json').write_bytes(encode(jobs))
 
-    def stage(name):
-        subprocess.run(['node', str(HERE / (name + '.cjs')), str(out)], check=True)
+    def stage(name, directory=out):
+        subprocess.run(['node', str(HERE / (name + '.cjs')), str(directory)], check=True)
 
     stage('build')
     rows = json.loads((out / 'catalog.json').read_text())
     targets = [(j['ns'], key) for j in jobs for key in j['keys']]
     if targets != [(r['ns'], r['key']) for r in rows]:
         raise ValueError('Inventory drift')
+    folder = out / 'fusion-overrides'
+    overrides = json.loads((folder / 'catalog.json').read_text())
+    rows.extend(dict(row, folder=folder.name) for row in overrides)
     for row in rows:
-        source = out / 'svg' / (asset(row) + '.svg')
+        source = out / row.get('folder', '') / 'svg' / (asset(row) + '.svg')
         tree = ElementTree.parse(source)
         ids = [node.get('id') for node in tree.iter() if node.get('id')]
         if len(set(ids)) != len(ids):
@@ -124,6 +137,9 @@ def run(batch, audit=False, standalone_only=False):
                         raise ValueError('Unresolved paint or clip in ' + str(source))
     stage('render')
     stage('verify')
+    if overrides:
+        stage('render', folder)
+        stage('verify', folder)
     if not standalone_only:
         stage('gallery')
     collection = {}

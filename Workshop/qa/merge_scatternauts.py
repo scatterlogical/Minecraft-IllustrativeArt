@@ -76,7 +76,14 @@ def validate_art(archive, paths):
     textures = {path for path in paths if TEXTURE.fullmatch(path)}
     references = set()
     for path in paths:
-        if path.endswith('.png.mcmeta') and path[:-7] not in textures:
+        base = path.removeprefix('fusion-overrides/')
+        if base != path:
+            folder = json.loads(archive.read('pack.mcmeta')).get('fusion', {}).get('overrides_folder')
+            png = path.removesuffix('.mcmeta')
+            if (folder != 'fusion-overrides' or base.removesuffix('.mcmeta') not in textures
+                    or png not in paths or png + '.mcmeta' not in paths):
+                raise ValueError('Invalid Fusion pair ' + path)
+        if base.endswith('.png.mcmeta') and base[:-7] not in textures:
             raise ValueError('Orphaned metadata ' + path)
         if '/models/' in path and path.endswith('.json'):
             model = json.loads(archive.read(path))
@@ -94,7 +101,15 @@ def validate_art(archive, paths):
 
 def choose_donors(paths, originals, folder, size):
     if originals is None:
-        if sha256('\n'.join(sorted(paths)).encode('utf8')).hexdigest() != REFERENCE_PATHS:
+        # The approved companion set extends the locked path list without replacing any vanilla fallback.
+        extras = {name for name in paths if name.startswith('fusion-overrides/')}
+        colors = ('black blue brown cyan gray green light_blue light_gray lime magenta orange '
+                  'pink purple red white yellow')
+        prefix = 'fusion-overrides/assets/productivemetalworks/textures/block/'
+        expected = {f'{prefix}{dye}_foundry_{kind}_front.png{suffix}'
+                    for dye in colors.split() for kind in ('window', 'tank') for suffix in ('', '.mcmeta')}
+        digest = sha256('\n'.join(sorted(set(paths) - extras)).encode('utf8')).hexdigest()
+        if digest != REFERENCE_PATHS or (extras and extras != expected):
             raise ValueError('Illustrated contents differ from the reference. Rebuild or audit with --mods')
         return {}
     native = native_paths()

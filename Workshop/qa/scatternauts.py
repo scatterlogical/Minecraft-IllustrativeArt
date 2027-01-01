@@ -64,12 +64,19 @@ def selection(archive, active, legacy):
     for name in paths:
         if name in {'pack.mcmeta', 'pack.png'}:
             continue
-        parts = name.split('/')
+        base = name.removeprefix('fusion-overrides/')
+        if base != name:
+            folder = json.loads(archive.read('pack.mcmeta')).get('fusion', {}).get('overrides_folder')
+            png = name.removesuffix('.mcmeta')
+            if (folder != 'fusion-overrides' or base.removesuffix('.mcmeta') not in textures
+                    or png not in entries or png + '.mcmeta' not in entries):
+                raise ValueError('Invalid Fusion override ' + name)
+        parts = base.split('/')
         if len(parts) < 4 or parts[0] != 'assets' or set(parts) & {'', '..', '.'} or chr(92) in name:
             raise ValueError('Unexpected archive member ' + name)
-        if name.endswith('.png.mcmeta') and name[:-7] not in textures:
+        if name.endswith('.png.mcmeta') and base[:-7] not in textures:
             raise ValueError('Orphaned metadata ' + name)
-        if name.removesuffix('.mcmeta') in legacy:
+        if base.removesuffix('.mcmeta') in legacy:
             continue
         if parts[1] not in namespaces and name != ATLAS:
             raise ValueError('Review resource outside the active namespaces ' + name)
@@ -117,6 +124,8 @@ def export(release, destination, size, active, legacy):
     with ZipFile(source) as master:
         verify_master(release, size, master)
         resources = list(selection(master, active, legacy))
+        if any(path.startswith('fusion-overrides/') for path in resources):
+            metadata['fusion'] = {'overrides_folder': 'fusion-overrides'}
         for name in legacy:
             master.read(name)
             if name + '.mcmeta' in master.NameToInfo:

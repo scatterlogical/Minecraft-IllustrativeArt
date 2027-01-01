@@ -57,6 +57,19 @@ class MergeTest(unittest.TestCase):
     def merge(self):
         build(self.folder, self.root, self.target, mods=self.jar)
 
+    def test_fusion_companions(self):
+        info = json.loads(METADATA)
+        info['fusion'] = {'overrides_folder': 'fusion-overrides'}
+        override = 'fusion-overrides/' + NEW
+        self.art.update({'pack.mcmeta': json.dumps(info), NEW: SPRITE, override: SPRITE,
+                         override + '.mcmeta': '{"fusion":{"type":"fusion:connecting"}}'})
+        write(self.source, self.art)
+        self.merge()
+        with ZipFile(self.output) as result:
+            self.assertEqual(json.loads(result.read('pack.mcmeta'))['fusion'], info['fusion'])
+            self.assertEqual(result.read(override), SPRITE)
+            self.assertIn(override + '.mcmeta', result.namelist())
+
     def test_overlays_and_priority(self):
         loader = self.root / 'config/openloader/packs'
         loader.mkdir(parents=True)

@@ -70,7 +70,11 @@ def released(release, ns, plan):
             inventories.append(keys)
             for key, digest in hashes.items():
                 png = prefix + key + '.png'
-                for member in (png, png + '.mcmeta'):
+                members = [png, png + '.mcmeta']
+                override = 'fusion-overrides/' + png
+                if override in archive.NameToInfo:
+                    members.extend([override, override + '.mcmeta'])
+                for member in members:
                     data = archive.read(member) if member in archive.NameToInfo else b''
                     digest.update(hashlib.sha256(data).digest())
     if inventories[0] != inventories[1]:

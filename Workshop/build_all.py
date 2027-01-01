@@ -82,7 +82,17 @@ def combine(release, size, namespaces):
                     if key == ATLAS:
                         sources.extend(json.loads(archive.read(key))['sources'])
                         continue
-                    if not key.startswith(f'assets/{ns}/'):
+                    base = key.removeprefix('fusion-overrides/')
+                    if base != key:
+                        fusion = json.loads(archive.read('pack.mcmeta')).get('fusion', {})
+                        texture = base.removesuffix('.mcmeta')
+                        if (fusion.get('overrides_folder') != 'fusion-overrides' or texture not in archive.NameToInfo
+                                or not texture.startswith(f'assets/{ns}/textures/block/')
+                                or not texture.endswith('.png')
+                                or 'fusion-overrides/' + texture not in archive.NameToInfo
+                                or 'fusion-overrides/' + texture + '.mcmeta' not in archive.NameToInfo):
+                            raise ValueError('Invalid Fusion override ' + key)
+                    if not base.startswith(f'assets/{ns}/'):
                         raise ValueError('Unexpected path ' + key)
                     add(key, archive.read(key))
                     count += key.endswith('.png')
@@ -92,7 +102,10 @@ def combine(release, size, namespaces):
         if sources:
             add(ATLAS, encode({'sources': sources}))
         label = f'Illustrated | {len(namespaces)} mods | {size}x | MC 1.21.1'
-        add('pack.mcmeta', encode({'pack': {'description': label, 'pack_format': 34}}))
+        metadata = {'pack': {'description': label, 'pack_format': 34}}
+        if any(name.startswith('fusion-overrides/') for name in digests):
+            metadata['fusion'] = {'overrides_folder': 'fusion-overrides'}
+        add('pack.mcmeta', encode(metadata))
     with ZipFile(path) as archive:
         if archive.namelist() != list(digests):
             raise ValueError('Combined path mismatch')

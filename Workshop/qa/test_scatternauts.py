@@ -32,6 +32,34 @@ class DistributionTest(unittest.TestCase):
                 for key in (NEW, PIPE):
                     archive.writestr(key + '.mcmeta', '{"animation":{}}')
 
+            self.sync_standalone(size)
+
+    def sync_standalone(self, size):
+        folder = self.source / f'{size}x'
+        folder.mkdir(exist_ok=True)
+        (folder / f'Illustrated-fixture-{size}x.zip').write_bytes(self.master(size).read_bytes())
+
+    def test_fusion_tracks_base_selection(self):
+        for size in SIZES:
+            with ZipFile(self.master(size)) as archive:
+                entries = {name: archive.read(name) for name in archive.namelist()}
+            metadata = json.loads(entries['pack.mcmeta'])
+            metadata['fusion'] = {'overrides_folder': 'fusion-overrides'}
+            entries['pack.mcmeta'] = json.dumps(metadata)
+            for name in (PIPE, NEW):
+                entries['fusion-overrides/' + name] = SPRITE
+                entries['fusion-overrides/' + name + '.mcmeta'] = '{"fusion":{"type":"fusion:connecting"}}'
+            with ZipFile(self.master(size), 'w') as archive:
+                for name, value in entries.items():
+                    archive.writestr(name, value)
+            self.sync_standalone(size)
+        build(self.source, self.output)
+        for path in self.paths:
+            with ZipFile(path) as archive:
+                self.assertEqual(json.loads(archive.read('pack.mcmeta'))['fusion'], metadata['fusion'])
+                self.assertIn('fusion-overrides/' + NEW + '.mcmeta', archive.namelist())
+                self.assertNotIn('fusion-overrides/' + PIPE, archive.namelist())
+
     def master(self, size):
         return self.source / f'Illustrated-All-{size}x.zip'
 
@@ -55,6 +83,7 @@ class DistributionTest(unittest.TestCase):
         originals = [p.read_bytes() for p in self.paths]
         with ZipFile(self.master(128), 'a') as pack:
             pack.writestr('assets/jei/textures/extra.png', SPRITE)
+        self.sync_standalone(128)
         with self.assertRaisesRegex(ValueError, 'Scope'):
             build(self.source, self.output)
         self.assertEqual(originals, [p.read_bytes() for p in self.paths])
@@ -62,6 +91,7 @@ class DistributionTest(unittest.TestCase):
     def test_orphaned_animation(self):
         with ZipFile(self.master(64), 'a') as pack:
             pack.writestr(NEW + '.missing.png.mcmeta', '{}')
+        self.sync_standalone(64)
         with self.assertRaisesRegex(ValueError, 'Orphaned'):
             build(self.source, self.output)
 

@@ -15,6 +15,11 @@ async function check(r,n){
  if(r.ns==='twilightforest'&&r.key.startsWith('entity/chest_boat/')&&(w<128||w%128||w!==h))throw Error(src)
  const animation=r.mcmeta?.animation
  const fusion=r.mcmeta?.fusion
+ if(path.basename(process.cwd())==='fusion-overrides'){
+  const layout={full:'Full',vertical:'Vertical'}[fusion.layout||'full']
+  require('./blocks/verify.cjs').checkPixels({data,width:w,height:h},
+   {alpha:'sheet',layout,blankCells:r.blankCells,borders:true},n)
+ }
  const side=Math.min(w,h)
  const fw=animation?.width?animation.width*scale:animation?.height?w:side
  const fh=animation?.height?animation.height*scale:animation?.width?h:side
@@ -47,8 +52,10 @@ async function check(r,n){
   if(digest)hashes.add(digest.digest('hex'))
  }
  // These stills multiply each RGB channel by the fluid's own tint. Coloured stone is a regression.
- if(r.key==='block/fluid/molten_metal'&&['productivemetalworks','alltheores','allthemodium'].includes(r.ns)){
-  if(bw!==n||bh!==n||hashes.size!==20)warn.push([src,'expected 20 different molten frames',hashes.size])
+ const flow=r.ns==='productivemetalworks'&&r.key==='block/fluid/molten_metal_flow'
+ if(flow||(r.key==='block/fluid/molten_metal'&&['productivemetalworks','alltheores','allthemodium'].includes(r.ns))){
+  const frameSize=flow?2*n:n
+  if(bw!==frameSize||bh!==frameSize||hashes.size!==(flow?16:20))warn.push([src,'molten frame mismatch',hashes.size])
   for(let i=0;i<data.length;i+=4){
    if(data[i]!==data[i+1]||data[i]!==data[i+2]||data[i+3]!==255){
     warn.push([src,'expected opaque neutral molten metal',i])
@@ -64,6 +71,7 @@ async function check(r,n){
  }))
  // Compare decoded pixels only for explicitly distinct variants. Reuse elsewhere is intentional.
  for(const ns of new Set(list.map(row=>row.ns))){
+  if(path.basename(process.cwd())==='fusion-overrides')continue
   const records=require('./blocks/recipes.cjs').recipes(ns)
   await require('./blocks/verify.cjs').verifyBlocks(ns,records,list)
   const file=path.join(__dirname,'..','Packs',ns,'distinct.json')

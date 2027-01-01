@@ -3,7 +3,9 @@ const path=require('node:path')
 const kit=require('./fittings.cjs')(require('./base.cjs'))
 const out=path.resolve(process.argv[2])
 const entries=JSON.parse(fs.readFileSync(path.join(out,'selection.json'),'utf8'))
-const rows=[]
+const rows=[],overrides=[]
+const folderOverride=path.join(out,'fusion-overrides')
+fs.mkdirSync(folderOverride,{recursive:true})
 for(const {ns,name,keys} of entries){
   const folder=path.join(__dirname,'..','Packs',ns)
   const moduleFile=path.join(folder,'art.cjs')
@@ -80,6 +82,15 @@ for(const {ns,name,keys} of entries){
     const {body,w=128,h=w,mcmeta}=typeof art==='string'?{body:art}:art
     if(!body||/NaN|undefined|Infinity|<script|<image/.test(body))throw Error(ns+' '+key)
     if(w%2||h%2||w<=0||h<=0)throw Error('Invalid size '+ns+' '+key)
+    if(shared.has(key)&&art.fusion){
+      const {body,w,h,mcmeta,blankCells}=art.fusion
+      if(!body||/NaN|undefined|Infinity|<script|<image/.test(body)||
+          mcmeta?.fusion?.type!=='fusion:connecting')throw Error('Invalid Fusion override '+key)
+      const target=path.join(folderOverride,'svg/assets',ns,'textures',key+'.svg')
+      fs.mkdirSync(path.dirname(target),{recursive:true})
+      fs.writeFileSync(target,kit.svg(body,w,h))
+      overrides.push({ns,name,key,width:w,height:h,mcmeta,blankCells})
+    }
     const file=path.join(out,'svg/assets',ns,'textures',key+'.svg')
     const svg=kit.svg(body,w,h).replace('<svg ','<svg xmlns:xlink="http://www.w3.org/1999/xlink" ')
     fs.mkdirSync(path.dirname(file),{recursive:true})
@@ -89,4 +100,5 @@ for(const {ns,name,keys} of entries){
   }
 }
 fs.writeFileSync(path.join(out,'catalog.json'),JSON.stringify(rows,null,2)+'\n')
+fs.writeFileSync(path.join(folderOverride,'catalog.json'),JSON.stringify(overrides))
 console.log('Generated',rows.length,'SVGs')
