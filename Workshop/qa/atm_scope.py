@@ -36,7 +36,7 @@ def audit(inventory, output):
 
     # Reconcile the six newer Mystical Agriculture integration sprites absent from the December snapshot.
     required = by_namespace(originals)
-    waves = assignments()
+    waves = assignments(include_atm=True)
     for key in waves['mysticalagriculture'][1]:
         required['mysticalagriculture'].add(f'assets/mysticalagriculture/textures/{key}.png')
     reference = Path(__file__).parent / '2026-12-31/donor-coverage.csv'
@@ -76,12 +76,18 @@ def audit(inventory, output):
                     raise ValueError('Review namespace ownership or inventory for ' + ns)
                 decision = 'retain ATM'
                 spec = ROOT / 'Packs' / ns / 'pack.json'
+                if not spec.exists():
+                    spec = ROOT / 'Deferred/ATM' / ns / 'pack.json'
                 entry = allow.setdefault(ns, {
                     'version': json.loads(spec.read_text())['version'],
                     'paths': hashlib.sha256('\n'.join(sorted(waves[ns][1])).encode()).hexdigest(),
                     'sizes': [],
+                    'members': {},
                 })
                 entry['sizes'].append(size)
+                prefix = f'assets/{ns}/'
+                selected = {key: value for key, value in assets.items() if key.startswith(prefix)}
+                entry['members'][size] = hashlib.sha256(json.dumps(selected, sort_keys=True).encode()).hexdigest()
             rows.append([size, ns, decision, status, result['matched'], len(paths), result['missing'],
                          result['stock_matches'], result['missing_metadata'], result['extra'],
                          len(blocks & assets.keys()), len(blocks), len(stock), result['models'],

@@ -11,7 +11,7 @@ from zipfile import ZipFile
 
 WORKSHOP = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(WORKSHOP / 'guiart'))
-from test_guiart import read_recipes
+from test_guiart import DONORS, read_recipes
 
 ATLAS = 'assets/minecraft/atlases/blocks.json'
 
@@ -83,11 +83,16 @@ def main():
     cases = set(read_recipes(['guiart', 'panels']))
     with TemporaryDirectory() as directory:
         root = Path(directory)
+        if not manifest or any(row['resolution'] not in {'64', '128'} for row in manifest):
+            raise ValueError('Invalid release manifest')
+        namespaces = {row['namespace'] for row in manifest}
         for size in (64, 128):
             expected = {row['namespace']: int(row['textures']) for row in manifest if int(row['resolution']) == size}
-            if 2 * len(expected) != len(manifest):
+            if (len(expected) != sum(int(row['resolution']) == size for row in manifest)
+                    or expected.keys() != namespaces - DONORS[size]):
                 raise ValueError('Incomplete or duplicate records')
-            check(args.release, size, expected, hashes, cases, root)
+            required = {case for case in cases if case.split('/')[1] not in DONORS[size]}
+            check(args.release, size, expected, hashes, required, root)
         for name in ('test_guiart.py', 'test_panels.py'):
             subprocess.run([sys.executable, '-B', WORKSHOP / 'guiart' / name, '--png', root], check=True)
 

@@ -11,8 +11,15 @@ The PNG directory must contain 128/assets and 64/assets. Pass --family guiart or
 import argparse
 import json
 import struct
+import sys
 import zipfile
 from pathlib import Path
+
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from inventory import atm_names
+
+DONORS = {size: atm_names(size) for size in (64, 128)}
 
 
 def png_size(stream):
@@ -59,7 +66,7 @@ def validate_layout(path, item, png):
             for length, axis in zip(dimensions, ("width", "height")):
                 if frame[axis] <= 0 or frame[axis] % divisor or length % (frame[axis] // divisor):
                     raise ValueError(f"{path} has a partial animation cell")
-        if png:
+        if png and path.split('/')[1] not in DONORS[density]:
             with (png / str(density) / path).open("rb") as stream:
                 if dimensions != png_size(stream):
                     raise ValueError(f"{path} does not match expected dimensions {dimensions} at {density}")

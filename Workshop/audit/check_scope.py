@@ -6,12 +6,15 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
+import sys
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
 from inputs import expand
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / 'Workshop'))
+from inventory import atm_textures
 OVERLAY = 'Scatternauts-overlays.jar'
 ASSET = re.compile(r'assets/([^/]+)/textures/(.+)\.png')
 
@@ -112,14 +115,26 @@ def main():
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     active, legacy = scope(args.mods, args.output)
+    def donated(size):
+        return {path.split('/')[1] + ':' + path.split('/textures/')[1][:-4]
+                for keys in atm_textures(size).values() for path in keys}
+
     illustrated = packaged(args.release, 64)
-    if packaged(args.release, 128) != illustrated:
+    full = packaged(args.release, 128)
+    lite_atm, full_atm = donated(64), donated(128)
+    if illustrated & lite_atm or full & full_atm or not full_atm <= active:
+        raise ValueError('Stale ATM assignments')
+    if full | full_atm != illustrated | lite_atm:
         raise ValueError('Coverage differs at 128x')
     counts = Counter()
     with (args.output / 'scope.csv').open('w', encoding='utf8', newline='') as stream:
         writer = csv.writer(stream)
         writer.writerow(['id', 'source', 'disposition', 'reason'])
-        for row in classify(active, legacy, illustrated, exceptions()):
+        for row in classify(active, legacy, illustrated | lite_atm, exceptions()):
+            if row[0] in lite_atm:
+                row = (row[0], row[1], 'atm', 'Supplied by ATM at both resolutions')
+            elif row[0] in full_atm:
+                row = (row[0], row[1], 'illustrated', 'Illustrated at 64x, supplied by ATM at 128x')
             writer.writerow(row)
             counts[row[1] + '-' + row[2]] += 1
     print(json.dumps(counts, indent=2))

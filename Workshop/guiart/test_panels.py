@@ -9,7 +9,7 @@ from pathlib import Path
 
 from PIL import Image
 
-from test_guiart import read_recipes, validate_layout
+from test_guiart import DONORS, read_recipes, validate_layout
 
 
 def region(image, scale, x, y, width, height):
@@ -95,7 +95,6 @@ def main():
         "assets/apotheosis/textures/gui/reforge_animation.png",
         "assets/emi/textures/gui/pieces.png",
         "assets/create/textures/gui/trainmap_sprite_sheet.png",
-        "assets/fluxnetworks/textures/gui/inventory_configuration.png",
         "assets/refurbished_furniture/textures/gui/container/post_box.png",
     }
     if required.difference(recipes):
@@ -106,7 +105,8 @@ def main():
         families = {"railways/textures/gui/bogey_icons/": 34, "parcool/textures/gui/sprites/hud/stamina_": 11,
                     "curios/textures/gui/curios/cosmetic_": 4}
         cells = {name: [] for name in families}
-        for path, item in recipes.items():
+        selected = {p: item for p, item in recipes.items() if p.split('/')[1] not in DONORS[int(density)]}
+        for path, item in selected.items():
             with Image.open(root / density / path) as source:
                 image = source.convert("RGBA")
             check_sheet(path, image, item)
@@ -115,8 +115,8 @@ def main():
                     cells[prefix].append(image)
         for prefix, expected in families.items():
             check_distinct(prefix, cells[prefix], expected)
-        count = sum(len(item["parts"]) for item in recipes.values())
-        print(f"{density}x passed {len(recipes)} panels, {count} regions, sprite sheets and state checks")
+        count = sum(len(item["parts"]) for item in selected.values())
+        print(f"{density}x passed {len(selected)} panels, {count} regions, sprite sheets and state checks")
 
 
 if __name__ == "__main__":

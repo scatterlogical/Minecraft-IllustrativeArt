@@ -14,7 +14,7 @@ from functools import partial
 from build_parallel import schedule, workers
 from checkpoints import Checkpoints
 from block_register import register, stage_blocks
-from inventory import ROOT, BACKLOG, assignments, record
+from inventory import ROOT, BACKLOG, assignments, atm_names, record, verify_atm_sources
 from packing import encode
 from produce import select
 
@@ -128,7 +128,19 @@ def wave(stage, batch, jobs):
     shutil.rmtree(output)
 
 
+def release_scopes(release, built):
+    # Checkpoints hold complete pairs for render QA. Only publish the active profiles.
+    result = {}
+    for size in SIZES:
+        omit = built & atm_names(size)
+        result[size] = built - omit
+        for ns in omit:
+            (release / f'{size}x/Illustrated-{ns}-{size}x.zip').unlink()
+    return result
+
+
 def build(stage, checkpoints):
+    verify_atm_sources()
     legacy_names = set(json.loads((BACKLOG / 'existing.json').read_text()))
     assigned = assignments()
     known = {p.parent.name for p in (ROOT / 'Packs').glob('*/pack.json')}
@@ -157,14 +169,16 @@ def build(stage, checkpoints):
         built.update(namespaces)
     schedule(tasks, limit)
     release = stage / 'release'
+    scopes = release_scopes(release, built)
     report = [['namespace', 'resolution', 'textures']]
     with ThreadPoolExecutor(max_workers=min(2, limit)) as pool:
-        for rows in pool.map(lambda size: combine(release, size, built), SIZES):
+        for rows in pool.map(lambda size: combine(release, size, scopes[size]), SIZES):
             report.extend(rows)
     record(release / 'packs.csv', report)
     mods = os.environ.get('ILLUSTRATED_MODS')
     register(release / 'block-register.csv', checkpoints.plan, release, built, Path(mods) if mods else None)
-    print(f'Verified {len(built)} packs at both sizes. Skipped {len(known - built)} folders without artwork.')
+    print(f'Verified {len(scopes[64])} Lite and {len(scopes[128])} Full packs. '
+          f'Skipped {len(known - built)} folders without artwork.')
 
 
 def main():

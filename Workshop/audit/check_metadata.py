@@ -59,9 +59,9 @@ def compare(row):
         raise ValueError('Unaudited or invalid source ' + key)
     timeline, settings, kind = expected(row)
     notes = {kind}
-    if row['metadata64'].get('gui') != row['metadata128'].get('gui'):
+    if not row.get('atm128') and row['metadata64'].get('gui') != row['metadata128'].get('gui'):
         raise ValueError('Different GUI settings ' + key)
-    for resolution in ('64', '128'):
+    for resolution in (('64',) if row.get('atm128') else ('64', '128')):
         actual = row['metadata' + resolution].copy()
         if frame_contract(row[resolution], actual) != timeline:
             raise ValueError('Unexpected timeline or grid ' + key)

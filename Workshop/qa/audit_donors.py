@@ -8,6 +8,7 @@ from pathlib import Path
 from zipfile import ZipFile
 
 from scatternauts import ROOT, SIZES, TEXTURE
+from inventory import atm_textures
 
 COLUMNS = ('size', 'pack', 'namespace', 'required', 'illustrated', 'native', 'gaps', 'supplied', 'matched',
            'missing', 'extra', 'stock_matches', 'unknown_stock', 'missing_metadata', 'models', 'blockstates',
@@ -191,7 +192,8 @@ def audit(args):
             art = set(archive.namelist())
         if args.inventory:
             textures = {key for key in art if TEXTURE.fullmatch(key)}
-            active, originals, snapshot = reference(args.inventory, textures, native)
+            complete = set().union(*atm_textures(size).values())
+            active, originals, snapshot = reference(args.inventory, textures | complete, native)
             required = by_namespace(active)
         packs = candidates(args.resourcepacks, size, snapshot)
         yield from coverage(size, packs, required, originals, art, native)

@@ -13,6 +13,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "Workshop"))
 from build_parallel import workers
+from inventory import atm_names
 SIZES = (64, 128)
 ICON = 'assets/aeronautics/textures/item/aviators_goggles.png'
 ATLAS = 'assets/minecraft/atlases/blocks.json'
@@ -38,7 +39,7 @@ def scope(table):
             if key in seen:
                 raise ValueError('Duplicate scope entry ' + key)
             seen.add(key)
-            if row['disposition'] == 'native':
+            if row['disposition'] in ('native', 'atm'):
                 continue
             if row['disposition'] != 'illustrated' or row['source'] not in ('active', 'legacy'):
                 raise ValueError('Unknown disposition for ' + key)
@@ -151,12 +152,20 @@ def export(release, destination, size, active, legacy):
 
 def build(release, destination, table=None):
     active, legacy = scope(table) if table else profile(release)
+    # Lite carries three complete namespaces which the Full profile receives from ATM.
+    retired = atm_names(64)
+    if any(path.split('/')[1] in retired for path in active):
+        raise ValueError('Stale Lite selection. Rebuild the master and regenerate scope.csv')
+    omitted = {size: atm_names(size) for size in SIZES}
     destination.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=destination) as temp:
         stage = Path(temp)
         limit = min(2, workers()[0])
         with ThreadPoolExecutor(max_workers=limit) as pool:
-            outputs = list(pool.map(lambda size: export(release, stage, size, active, legacy), SIZES))
+            def run(size):
+                paths = {path for path in active if path.split('/')[1] not in omitted[size]}
+                return export(release, stage, size, paths, legacy)
+            outputs = list(pool.map(run, SIZES))
         for path in outputs:
             path.replace(destination / path.name)
 

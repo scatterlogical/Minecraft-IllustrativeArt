@@ -1,6 +1,7 @@
 """Read original and replacement textures without installing mods or extracting assets."""
 import hashlib
 import json
+import sys
 from io import BytesIO
 from pathlib import Path
 from struct import unpack_from
@@ -8,6 +9,9 @@ from zlib import crc32
 from zipfile import ZipFile
 
 from PIL import Image, ImageChops
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from inventory import atm_textures
 
 GRIDS = {"pieced": (5, 1), "full": (8, 6), "simple": (4, 4), "horizontal": (4, 1), "vertical": (1, 4)}
 
@@ -124,8 +128,10 @@ def compare(stock, new):
 
 
 def image_rows(packs, sources):
-    keys = [{k for k in pack.namelist() if k.endswith(".png") and "/textures/" in k} for pack in packs]
-    if keys[0] != keys[1] or not keys[0]:
+    keys = [{k for k in pack.namelist() if k.startswith("assets/") and k.endswith(".png") and "/textures/" in k}
+            for pack in packs]
+    lite_only = set().union(*atm_textures(128).values()) - set().union(*atm_textures(64).values())
+    if keys[0] - lite_only != keys[1] or not keys[0]:
         raise ValueError("Texture sets differ or are empty")
     for path in sorted(keys[0]):
         key = texture_id(path)
@@ -155,6 +161,11 @@ def image_rows(packs, sources):
             row["original"] = original[0]
         row["sourceMetadata"] = meta
         for size, pack in zip((64, 128), packs):
+            if size == 128 and path in lite_only:
+                row["128"] = None
+                row["metadata128"] = {}
+                row["atm128"] = True
+                continue
             data = pack.read(path)
             replacement = pixels(data)
             actual = read_json(pack.read(meta_path)) if meta_path in pack.NameToInfo else {}

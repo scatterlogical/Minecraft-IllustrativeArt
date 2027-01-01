@@ -8,6 +8,7 @@ from zipfile import BadZipFile, ZIP_DEFLATED, ZipFile, ZipInfo
 
 from audit_donors import by_namespace, candidates, coverage, installed, native_paths, supplements, usable_donor
 from scatternauts import ATLAS, ICON, ROOT, SIZES, TEXTURE
+from inventory import atm_manifest, atm_textures, verify_atm_sources
 
 FIXES = {
     'Scatternauts-Bed-Icons.zip': ('template_bed',),
@@ -99,6 +100,30 @@ def validate_art(archive, paths):
     return textures
 
 
+def retained_donors(paths, folder, size):
+    # Only pull the audited namespace directories, including their models and metadata, from a local copy.
+    verify_atm_sources()
+    manifest = atm_manifest()
+    filename = manifest['packs'][str(size)]
+    source = folder / filename
+    if not source.is_file():
+        raise ValueError(f'Local ATM donor required for {size}x: {source}')
+    selected = {}
+    with ZipFile(source) as archive:
+        names, _ = files(archive, donor=True)
+        for ns, required in atm_textures(size).items():
+            prefix = f'assets/{ns}/'
+            if any(path.startswith(prefix) for path in paths) or not required <= names:
+                raise ValueError('Conflicting or incomplete donor namespace ' + ns)
+            entries = {k: [i.file_size, f'{i.CRC:08x}'] for k, i in archive.NameToInfo.items()
+                       if k in names and k.startswith(prefix)}
+            digest = sha256(json.dumps(entries, sort_keys=True).encode()).hexdigest()
+            if digest != manifest['complete'][ns]['members'][str(size)]:
+                raise ValueError('Changed ATM resources for ' + ns + '. Audit with --mods')
+            selected[ns] = filename
+    return selected
+
+
 def choose_donors(paths, originals, folder, size):
     if originals is None:
         # The approved companion set extends the locked path list without replacing any vanilla fallback.
@@ -108,10 +133,16 @@ def choose_donors(paths, originals, folder, size):
         prefix = 'fusion-overrides/assets/productivemetalworks/textures/block/'
         expected = {f'{prefix}{dye}_foundry_{kind}_front.png{suffix}'
                     for dye in colors.split() for kind in ('window', 'tank') for suffix in ('', '.mcmeta')}
-        digest = sha256('\n'.join(sorted(set(paths) - extras)).encode('utf8')).hexdigest()
-        if digest != REFERENCE_PATHS or (extras and extras != expected):
+        # Compare to the pre-migration reference with exactly the retired entries restored.
+        retired = atm_textures(size)
+        metadata = json.loads((ROOT / 'Workshop/qa/atm-former-metadata.json').read_text())
+        omitted = set().union(*retired.values())
+        omitted.update(key for key in metadata if key.split('/')[1] in retired)
+        actual = set(paths) - extras
+        digest = sha256('\n'.join(sorted(actual | omitted)).encode('utf8')).hexdigest()
+        if digest != REFERENCE_PATHS or actual & omitted or (extras and extras != expected):
             raise ValueError('Illustrated contents differ from the reference. Rebuild or audit with --mods')
-        return {}
+        return retained_donors(paths, folder, size)
     native = native_paths()
     required = by_namespace(originals)
     if all(not (keys - paths - native) for keys in required.values()):
@@ -167,7 +198,8 @@ def export(illustrated, base, overrides, target, size, originals=None):
             if sha256(check.read(path)).digest() != digest:
                 raise ValueError('Changed during merge ' + path)
     print(len(textures), 'Illustrated textures,', len(expected), 'verified files', flush=True)
-    return textures
+    required = atm_textures(size) if originals is None else by_namespace(originals)
+    return textures.union(*(required[ns] for ns in donors))
 
 
 def build(folder, release, destination, size=None, mods=None):

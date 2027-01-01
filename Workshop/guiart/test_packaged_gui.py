@@ -17,7 +17,7 @@ from contextlib import nullcontext
 from itertools import groupby
 from pathlib import Path
 
-from test_guiart import read_recipes, validate_layout
+from test_guiart import DONORS, read_recipes, validate_layout
 
 
 HERE = Path(__file__).resolve().parent
@@ -53,7 +53,7 @@ def verify(build, recipes, batch_size, report):
         validate_layout(path, recipes[path], None)
     if report:
         report.writerow(["path", "density", "source", "zip", "status"])
-    errors = 0
+    errors = checks = 0
     for offset in range(0, len(paths), batch_size):
         batch = paths[offset:offset + batch_size]
         with tempfile.TemporaryDirectory(prefix="gui-check-") as temporary:
@@ -62,6 +62,9 @@ def verify(build, recipes, batch_size, report):
             for namespace, entries in groupby(batch, key=lambda path: path.split("/")[1]):
                 members = list(entries)
                 for density in (64, 128):
+                    if namespace in DONORS[density]:
+                        continue
+                    checks += len(members)
                     filename = f"Illustrated-{namespace}-{density}x.zip"
                     archive = build / f"{density}x" / filename
                     for row in compare_pack(directory, archive, members, density):
@@ -72,7 +75,7 @@ def verify(build, recipes, batch_size, report):
                             print(f"{filename} {row[0]} {row[-1]}")
     if errors:
         raise ValueError(f"{errors} packaged GUI entries failed the source comparison")
-    print(f"Matched {len(paths)} GUI recipes at both densities, {2 * len(paths)} SHA-256 checks")
+    print(f"Matched {len(paths)} GUI recipes across active densities, {checks} SHA-256 checks")
 
 
 def main():

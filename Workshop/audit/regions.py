@@ -41,7 +41,8 @@ def check_regions(paths, release, output):
                     continue
                 path = "assets/" + key.replace(":", "/textures/") + ".png"
                 images = []
-                for archive in [jars[row["jars"][0]], *packs]:
+                targets = packs[:1] if row.get('atm128') else packs
+                for archive in [jars[row["jars"][0]], *targets]:
                     with Image.open(BytesIO(archive.read(path))) as src:
                         images.append(src.convert("RGBA").getchannel("A"))
                 for box in sorted(boxes[key]):

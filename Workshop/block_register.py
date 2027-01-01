@@ -59,10 +59,12 @@ def source_inventory():
             yield ns, {key for key in keys if is_block(key)}
 
 
-def released(release, ns, plan):
+def released(release, ns, plan, omit=()):
     inventories = []
     hashes = {key: hashlib.sha256(trace['digest'].encode()) for key, trace in plan.items()}
     for size in (64, 128):
+        if size in omit:
+            continue
         prefix = f'assets/{ns}/textures/'
         with ZipFile(release / f'{size}x/Illustrated-{ns}-{size}x.zip') as archive:
             keys = {path[len(prefix):-4] for path in archive.namelist()
@@ -77,7 +79,7 @@ def released(release, ns, plan):
                 for member in members:
                     data = archive.read(member) if member in archive.NameToInfo else b''
                     digest.update(hashlib.sha256(data).digest())
-    if inventories[0] != inventories[1]:
+    if any(keys != inventories[0] for keys in inventories[1:]):
         raise ValueError('Block inventory differs by resolution for ' + ns)
     return inventories[0], {key: value.hexdigest() for key, value in hashes.items()}
 
@@ -128,7 +130,10 @@ def register(output, plan, release=None, namespaces=None, mods=None):
     for job in jobs:
         if release:
             ns = job
-            keys, hashes = released(release, ns, plan.get(ns, {}))
+            omitted, expected = retained.get(ns, (set(), set()))
+            keys, hashes = released(release, ns, plan.get(ns, {}), omitted)
+            if omitted and keys != expected:
+                raise ValueError('ATM block coverage changed for ' + ns)
         else:
             ns, keys = job
             hashes = {}
@@ -152,12 +157,10 @@ def register(output, plan, release=None, namespaces=None, mods=None):
             evidence = ''
             review = reviews.get(key, {})
             status, todo = 'pending', 'replace legacy artwork'
-            if sizes == {128, 64}:
-                status, todo = 'atm', ''
-            elif sizes == {128}:
+            if sizes == {128}:
                 todo = 'replace legacy artwork for 64x'
             if trace:
-                status, todo = 'planned', 'build and check both sizes'
+                status, todo = 'planned', 'build and check 64x' if sizes == {128} else 'build and check both sizes'
                 if release:
                     evidence = hashlib.sha256((str(versions[ns]) + hashes[key]).encode()).hexdigest()
                     status, todo = 'generated', 'compare original, reference and rendered output'

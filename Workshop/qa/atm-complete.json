@@ -1,6 +1,9 @@
 {
   "complete": {
     "ae2wtlib": {
+      "members": {
+        "128": "85ab6187184f037d256a252e58650eb6a183a2ba1c6e0f04feb4a6e8fd4ec93d"
+      },
       "paths": "86d35a51836648110af54b03d99c07033746efc891e0d572c0a6f14b99bc082e",
       "sizes": [
         128
@@ -8,6 +11,10 @@
       "version": "19.5.1"
     },
     "aeinfinitybooster": {
+      "members": {
+        "64": "3bf510d0492b5b4f909e386c7cabdc1b6f211ae12f8219d9fd39817987d7cae4",
+        "128": "544c14b1fc0504d12aebf7a184a014cfd1fb69dff67b6cf0592b7ca0a47c0aad"
+      },
       "paths": "7ec2be1f9a7d3f767330a762a0fee10df02849c87d6d776314db44e9ae3c3997",
       "sizes": [
         128,
@@ -16,6 +23,9 @@
       "version": "1.21.1-1.0.0.58"
     },
     "akashictome": {
+      "members": {
+        "128": "991127d582ba26f6d1e6437864b40d78b6423e48070833e2e9960dd7d4c8b165"
+      },
       "paths": "2c3cb98915e07c6c6d7de58941d37c8ceab143441df06eb2f60ad3c78020d9cb",
       "sizes": [
         128
@@ -23,6 +33,10 @@
       "version": "1.8-30"
     },
     "apothic_attributes": {
+      "members": {
+        "64": "7415868a3f1df78d4c28089f8698b4269f11289de0354434e9a154a4baa1d9c3",
+        "128": "7415868a3f1df78d4c28089f8698b4269f11289de0354434e9a154a4baa1d9c3"
+      },
       "paths": "c083b624766ae22cae4e3bd1fe04f9c9d6efc906b42505708d2d39582446ab76",
       "sizes": [
         128,
@@ -31,6 +45,10 @@
       "version": "2.11.0"
     },
     "appleskin": {
+      "members": {
+        "64": "c81bb499d2193ca2a49f1c5b4ff6ce059d108ab4b7c582a332abd1325288a588",
+        "128": "c81bb499d2193ca2a49f1c5b4ff6ce059d108ab4b7c582a332abd1325288a588"
+      },
       "paths": "b5c5b7b917d4895dd21d5ae405aa4f772740851909d75bf78d797ca6aec2825b",
       "sizes": [
         128,
@@ -39,6 +57,10 @@
       "version": "3.0.9+mc1.21"
     },
     "comforts": {
+      "members": {
+        "64": "bbe9b8540da3bec7eb0c047896949a643cba338c8ad77834cee31da796b77e62",
+        "128": "488cc80525246cee9b1274f8005e52aa7293fa639f9e202e98a0f891ce67d5b3"
+      },
       "paths": "ae007fa30ce3725d159213470a3b93b17976e39d3d5c5e6b8b40a1335b38a42f",
       "sizes": [
         128,
@@ -47,6 +69,10 @@
       "version": "9.0.5+1.21.1"
     },
     "cosmeticarmorreworked": {
+      "members": {
+        "64": "751d5d6d2bf5b4ae6f3ca98df75ef45a902555cbd6917ba935f7ce595a9488e4",
+        "128": "751d5d6d2bf5b4ae6f3ca98df75ef45a902555cbd6917ba935f7ce595a9488e4"
+      },
       "paths": "af47630b92ce96313fd65da6fb7212db688283de1e2d04bc8639825029ea3fb2",
       "sizes": [
         128,
@@ -55,6 +81,10 @@
       "version": "1.21.1-v1-neoforge"
     },
     "elevatorid": {
+      "members": {
+        "64": "c57cff5990722893fa7934fbcbbaf209eba18091ae779d791add1a19359725f2",
+        "128": "d9f63841901f71d5bdd2589862f069ed66db4256acfeb8a3be9bf2a29002bb5a"
+      },
       "paths": "7cba8e066878b37e62f31ee0080663c9421163de186a553e57dd865d3cc56ae9",
       "sizes": [
         128,
@@ -63,6 +93,10 @@
       "version": "1.21.1-1.11.4"
     },
     "enderstorage": {
+      "members": {
+        "64": "c3218a9bd1450fcb5cf5ba82c1de6ccd39468735b0b150c8ae376be281326a2e",
+        "128": "86afc724738d868a194bdd658afe9a799354bcf58b19a72e381f4425d8ede2cc"
+      },
       "paths": "6b490fc26553bf30e65f6355fb08f0516416ceb0033503f92205d0874903d9cf",
       "sizes": [
         128,
@@ -71,6 +105,10 @@
       "version": "2.13.0.191"
     },
     "fluxnetworks": {
+      "members": {
+        "64": "a7bd9204a4f627ad70c902978e243b25d51bcbbe93c2877f5bbed7da763890d2",
+        "128": "d05a90bc853a62877e8b76f8b214fca68e5a1d1806dde94b5f4a0563afa3e201"
+      },
       "paths": "4c5634b50bc85c8d7e2d4ef178b9968e2c0c69c5be9c5bdc934920f5b6a904ef",
       "sizes": [
         128,
@@ -79,6 +117,10 @@
       "version": "8.0.0"
     },
     "invtweaks": {
+      "members": {
+        "64": "98dded938fb3fdfe1be3d6bd6b55a32474c8c7ac7f0c0f219fcb21f2a1b78c1c",
+        "128": "98dded938fb3fdfe1be3d6bd6b55a32474c8c7ac7f0c0f219fcb21f2a1b78c1c"
+      },
       "paths": "493feaf4a29b763782d3b6a80e71cdc8615a058d858c4ef4ad688c62e7570c3e",
       "sizes": [
         128,
@@ -87,6 +129,10 @@
       "version": "1.21.1-1.3.2"
     },
     "ironfurnaces": {
+      "members": {
+        "64": "d0e5013715df1bdb21c25ab9eba34e62b0ca3707b2045b0b62b2bda0f6bc4ec7",
+        "128": "c711ea5cd3102e0783e0775f6efc8b520e9cc463a22d1b2d4b7e26c256f163a5"
+      },
       "paths": "191f4b7f8c1732c122e92227fa1ebe257b3d2c81089ce1132275c38308b90037",
       "sizes": [
         128,
@@ -95,6 +141,10 @@
       "version": "4.3.2"
     },
     "ironjetpacks": {
+      "members": {
+        "64": "75509947c7670cb8cb10737da0cc61c6ee00ebf1fed4e0d4a4c8bf73cfb12b9d",
+        "128": "a54e426e49c36ecd6631b210eb76f0ce469970e3ba7b74f95aac90ae360e6230"
+      },
       "paths": "b0b2bb67646fea0f037518bb960c48e7e693b899f44c86c26533375888fcaa76",
       "sizes": [
         128,
@@ -103,6 +153,10 @@
       "version": "8.0.11"
     },
     "mysticalagradditions": {
+      "members": {
+        "64": "8d1dd9fd094b6e633e09c7dfb511233abde231497a2da288ec8fd231ca3a29c6",
+        "128": "7df8291a75160bebfa10033cc7f1e35b4b3bbc7c8dec5e18d1edc0082ccb8dd1"
+      },
       "paths": "7b790ebbcc8023925ecf5df99f73177cbe5ad14fa255d5a09d0bf747d29afac0",
       "sizes": [
         128,
@@ -111,6 +165,10 @@
       "version": "8.0.15"
     },
     "naturescompass": {
+      "members": {
+        "64": "7721fa409fc3502f2d21eabce83de18100e816a77dd05616473f95ee6b982794",
+        "128": "acfd919827c8a20a25766206bfa6934eecb73bbf4a7042d66eb26f0c4698658f"
+      },
       "paths": "4c6d93cd2e5928dfb1f7e9806c14b745a2227543567989e3044813b45d62c8f6",
       "sizes": [
         128,
@@ -119,6 +177,10 @@
       "version": "1.21.1-3.4.0-neoforge"
     },
     "tiab": {
+      "members": {
+        "64": "b217a9068c10a5c9f6e5923e1b01b3316e7457bb4619b248b60977c4a9d82951",
+        "128": "b217a9068c10a5c9f6e5923e1b01b3316e7457bb4619b248b60977c4a9d82951"
+      },
       "paths": "fe2c85877f50843221175c6c8d9a7e872ad778d4be5ea55aa0704660a89b1344",
       "sizes": [
         128,
@@ -127,6 +189,10 @@
       "version": "6.5.4"
     },
     "trashslot": {
+      "members": {
+        "64": "33f6365d3b7b0573fccf1f7b494c2453981fc946d36172822a01d1228b7d925a",
+        "128": "33f6365d3b7b0573fccf1f7b494c2453981fc946d36172822a01d1228b7d925a"
+      },
       "paths": "249ff2c338e371bb9c069c48a547ea9ede649598722d985f14672d8ca34e5c71",
       "sizes": [
         128,
@@ -135,6 +201,10 @@
       "version": "21.1.11"
     },
     "wirelesschargers": {
+      "members": {
+        "64": "9e07e784505069f3c4d5f40c41a4785f19f998ebb91b59996aaaf56de62bc7d3",
+        "128": "ca5914e3629118f64f63dcac19a4b0d878aa6c7ef8e0803f0a84eaf89325b4bd"
+      },
       "paths": "a05d224d92dc79871b8f58b2069ec93435daa8640a9b6cbc1671a55457094d1b",
       "sizes": [
         128,
@@ -143,6 +213,9 @@
       "version": "1.0.9+a"
     },
     "xnet": {
+      "members": {
+        "128": "e9268fffa4d19116c18635e8531a62daadc2a9bed45ed3cc0ddcbc0c976b254f"
+      },
       "paths": "49ec21f4e268d79f4785d0ef72aae0c77f2a39c62c161269d5c5c7e4749ee312",
       "sizes": [
         128
