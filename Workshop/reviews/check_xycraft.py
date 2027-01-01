@@ -25,12 +25,12 @@ def assignments(adjacent):
 
 
 def cells(single, connected, size):
-    tiles = [single.resize((size, size), Image.Resampling.NEAREST)]
+    tiles = [single.resize((size, size), Image.Resampling.BOX)]
     side = connected.width // 2
     for j in range(2):
         for i in range(2):
             cell = connected.crop((i * side, j * side, (i + 1) * side, (j + 1) * side))
-            tiles.append(cell.resize((size, size), Image.Resampling.NEAREST))
+            tiles.append(cell.resize((size, size), Image.Resampling.BOX))
     return tiles
 
 
@@ -129,7 +129,10 @@ def check(namespace, jar, pack, scale, folder):
         old, art = [cells(*(png(z, prefix + key + ".png") for key in (single, connected)), scale)
                     for z in (jar, pack)]
         check_centres(connected, art)
-        assert all(assemble(art, pattern).getbbox() for pattern in patterns), connected
+        for pattern in patterns:
+            # Fully surrounded glass or a cloud frame can leave its entire top layer clear.
+            expected = bool(assemble(old, pattern).getbbox())
+            assert bool(assemble(art, pattern).getbbox()) == expected, (connected, pattern)
         if folder:
             proof(folder, connected, wall(old), wall(art))
     print(namespace, scale, sprites, "sprites", frames, "frames", len(bindings), "CTM pairs", digest.hexdigest())
