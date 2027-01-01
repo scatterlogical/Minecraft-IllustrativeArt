@@ -31,6 +31,7 @@ article{padding:24px clamp(16px,3vw,50px)}
 #pager{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 #pager button{padding:6px 12px}
 #page{font-variant-numeric:tabular-nums;font-size:14px}
+#changed{color:#ffca82;font-weight:650}
 figure{margin:20px 0;max-width:100%}
 #grid{position:relative;cursor:crosshair;max-width:100%}
 img{display:block;width:100%;border-radius:4px}
@@ -63,6 +64,7 @@ footer{font-size:14px;max-width:48rem;color:#9fb1b3;border-top:1px solid #384346
 <button id="prev">Previous</button><span id="page"></span><button id="next">Next</button>
 </div>
 </div>
+<p id="changed" hidden>These files differ from the review snapshot. The notes describe the earlier build.</p>
 <p id="note"></p>
 <figure>
 <div id="grid">
@@ -107,6 +109,7 @@ function show(n,page=0,selected=0){
   const record=data[n];
   const cells=record.pages[page];
   byId('title').textContent=n;
+  byId('changed').hidden=record.matched;
   byId('note').textContent=record.note;
   byId('tag').textContent=record.size+'x export / '+record.count.toLocaleString('en-AU')+' paths';
   byId('page').textContent=(index+1)+' / '+record.pages.length;

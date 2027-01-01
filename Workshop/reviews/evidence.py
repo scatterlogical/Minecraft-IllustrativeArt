@@ -94,14 +94,29 @@ def proof(path, namespace, keys, size, renderer):
     return dict(size=size, digest=digest.hexdigest(), pages=pages)
 
 
+def fingerprint(evidence_ids):
+    return sha256('\n'.join(sorted(evidence_ids)).encode()).hexdigest()
+
+
+def review_status(baseline, namespace, record, evidence_ids):
+    reference = baseline.get(namespace, {})
+    return (reference.get('preview') == record['digest']
+            and reference.get('register') == fingerprint(evidence_ids))
+
+
 def generate(release, output):
     notes = review_notes()
+    baseline = json.loads((HERE / 'reviewed.json').read_text('utf-8'))
+    evidence = defaultdict(list)
     groups = defaultdict(list)
     with (release / 'block-register.csv').open(encoding='utf-8-sig') as handle:
         for row in csv.DictReader(handle):
             if not row['dependencies'] or row['status'] in ('pending', 'planned'):
                 raise ValueError('Expected a rendered shared recipe for ' + row['path'])
+            if not row['evidence_id']:
+                raise ValueError('Missing release evidence for ' + row['path'])
             groups[row['namespace']].append(row['path'])
+            evidence[row['namespace']].append(row['evidence_id'])
     if set(groups) != set(notes):
         raise ValueError('Review set mismatch ' + str(set(groups) ^ set(notes)))
     records = {}
@@ -116,7 +131,10 @@ def generate(release, output):
                     if path.is_file():
                         break
                 record = proof(path, namespace, sorted(keys), size, renderer)
-                records[namespace] = dict(note=note, count=count, **record)
+                matched = review_status(baseline, namespace, record, evidence[namespace])
+                if not matched:
+                    print('Review may be stale', namespace)
+                records[namespace] = dict(note=note, count=count, matched=matched, **record)
                 if len(records) % 20 == 0:
                     print('Reviewed packs in proof', len(records), flush=True)
         finally:

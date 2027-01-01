@@ -13,21 +13,41 @@ are in commit f9dd82f. The shared migration is in 93dd683. See the per-pack note
 | [Dedicated pack builders](legacy.md) | 9 | 1,897 |
 | [Productive Metalworks](../../Packs/productivemetalworks/block-reviews.json) | 1 | 94 |
 
-## Verification checkpoint
+## Release check on 1 January 2027
 
-The thumbnail reviews cover all block paths. The notes distinguish individual fixes and shared material
-changes. Detailed visual comparisons were sampled. They do not certify every frame or model in Minecraft.
-Keep the per-path register independent of this pack review. Its verified status requires individual evidence.
-The Productive Metalworks pilot was rebuilt and both ZIP files match the previously tested versions exactly.
+The migration uses 46,229 shared recipes, each with at least one library dependency. A fresh run of the
+recipe planner reproduced the entire release plan. Many recipes preserve the mod-specific drawings that
+define a pose or where a machine face sits on its model. In the 211 standard packs, 23,115 paths use this
+composition route. It combines those layouts with shared components, surface finishes, cutouts or new
+animation strips. The generation step needs no donor textures.
 
-The 211 standard packs have dual-size raster checks, including animation geometry, 796 named state comparisons
-and 1,647 paths in explicit distinctness groups. Checked 26,522 matching mod PNGs for alpha coverage.
-The nine dedicated builders and three decorative packs have separate checks documented in their notes.
+The reference check found 46,178 matching PNG paths in the pinned mod archives, including nested JARs.
+Scatternauts supplies the other 51 through overlays for KubeJS, Modern Industrialization and Mystical Agriculture.
+Those matches establish which source to compare. We inspected thumbnails across every pack, then examined
+selected original and rendered pairs at larger sizes. Most overviews show the first frame. The 211 standard
+packs also had raster checks at both resolutions, including 796 named state comparisons and 1,647 paths in
+distinctness groups. See the decorative and dedicated builder reports for their separate checks.
 
-The full master rebuild started from the 93dd683 snapshot. Four late visual changes to Crystalix, Sawmill,
-Mekanism Generators and Productive Trees passed separate 64x and 128x Inkscape builds. Verify the final
-combined release with these four replacements before distributing. Run Build-All.cmd on this branch to
-reproduce the release from scratch. Leave the existing vanilla packs and deployed profiles in place.
+The Inkscape master build used 93dd683. Nine packs received further corrections in c8b0e8f and c1bb41d.
+We rebuilt each at both sizes and compared all members against the master run. Exactly 57 block PNGs
+changed at each size. The file lists, remaining images and metadata matched. After recombining, both
+master archives passed verification. The resource counts include metadata and non-block artwork.
+
+| Profile | Active packs | Packs with blocks | Block paths | ZIP entries |
+| --- | ---: | ---: | ---: | ---: |
+| Lite 64x | 349 | 224 | 46,229 | 78,370 |
+| Full 128x | 346 | 223 | 46,172 | 78,299 |
+
+The saved ATM audit moved 16 complete namespaces into Deferred/ATM. Full also omits AE2WTLib, Akashic
+Tome and XNet. Lite still needs them. XNet accounts for the 57 block paths unique to Lite. The audit used
+the recorded ATM inventory. This check did not rebuild the donor merge or change the installed profiles.
+AllTheOres had 100 of 124 required block paths in ATM. The separate Quark and Biomes O' Plenty packs
+were outside that inventory, so both Illustrated packs remain active.
+
+The register keeps individual evidence separate from these pack reviews. It records 46,135 generated
+paths and 94 individually verified Productive Metalworks paths. Both Productive Metalworks archives
+match the earlier test builds byte for byte. The migration did not include a new Minecraft run. Test Fusion
+and Athena joins, tinted foliage, Chipped lantern edges, Oritech motors and moving parts on their models.
 
 ## Reproduce the contact sheets
 
@@ -37,6 +57,12 @@ It uses the 128x standalone archive, falling back to 64x for Lite-only packs. No
 The report checks that the review count, register and archive path list agree. Search by namespace or texture key.
 Hover over a thumbnail for its key and original export dimensions. Each page holds up to 192 textures.
 
-The images are compressed previews. The block set fingerprint covers sorted paths, PNGs and metadata in
-the selected standalone pack. The written observations apply to this migration, even if someone later rebuilds
-the proof against newer artwork. Use the evidence identifiers in block-register.csv for per-path sign-off.
+The 409 sheets are compressed previews. The snapshot in reviewed.json records two fingerprints per pack.
+One covers the selected preview archive's block names, PNGs and metadata. The other covers the sorted
+evidence identifiers for both release sizes where applicable. The report flags a mismatch beside the original
+note. A different renderer or encoding can change the bytes, so inspect flagged packs before replacing a
+snapshot. These flags never suppress a build or mark an individual texture as verified.
+
+The release checks included all 37 Python tests and the Node block checks. In Chromium, all sheets
+decoded, texture search selected the Sawmill blade, pagination reached page two of Chipped and the narrow
+layout fit a 380-pixel viewport. The two fingerprints were also checked separately for change detection.
