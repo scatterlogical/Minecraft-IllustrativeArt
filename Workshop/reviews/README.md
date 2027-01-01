@@ -1,4 +1,12 @@
-# First migration review (withdrawn)
+# Block recheck
+
+[Open the pack index](CHECKPOINT.md) for the last clean scan and individual review reports.
+The index identifies the commit it measures. Later work can be verified by running
+`node Workshop/reviews/routes.cjs` in a clean checkout. Save the JSON and use
+`python Workshop/reviews/checkpoint.py <scan.json> <full-commit>` to regenerate the index.
+Only the historical counts come from the old build. Do not load the old artwork into drawing recipes.
+
+## First migration review (withdrawn)
 
 > The pack-wide visual conclusions from e240f1e are unreliable. The original checks missed repeated bevels on
 > colour cells, material misclassification and misplaced model artwork. These reports are retained as history.

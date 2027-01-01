@@ -1,0 +1,251 @@
+# Block recheck checkpoint
+
+Source commit [12c014ab22](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/12c014ab22e4e367a8b1c2df52cc405322ea4118).
+The dependency check covers the registered block recipes. Read each report for the actual
+visual checks, corrections and limits. Counts include atlases and strips once per texture path.
+A guarded pack has a regression check against the rejected drawing routes. This says nothing
+about game testing. The previous master archives and first-round reviews are superseded.
+
+| Group | Namespaces | Paths | Old relief | Old exact grids |
+| --- | ---: | ---: | ---: | ---: |
+| Still flagged | 154 | 8,774 | 2,069 | 445 |
+| Guarded with reports | 70 | 37,560 | 7,264 | 1,944 |
+
+Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
+Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
+The two historical columns overlap. They help prioritise work. They do not measure current defects.
+A flag applies to the whole namespace if any recipe depends on a rejected module.
+
+## Still flagged
+
+| Namespace | Paths | Old relief | Old exact grids | Report |
+| --- | ---: | ---: | ---: | --- |
+| twilightforest | 540 | 216 | 40 | Pending |
+| xnet | 57 | 57 | 36 | Pending |
+| little_big_redstone | 73 | 32 | 32 | Pending |
+| cataclysm | 142 | 53 | 31 | Pending |
+| mysticalagriculture | 230 | 58 | 22 | Pending |
+| aether | 82 | 54 | 21 | Pending |
+| createaddition | 75 | 72 | 21 | Pending |
+| evilcraft | 81 | 52 | 19 | Pending |
+| mcwholidays | 203 | 94 | 19 | Pending |
+| rftoolsutility | 59 | 58 | 18 | Pending |
+| rftoolspower | 62 | 49 | 17 | Pending |
+| functionalstorage | 67 | 33 | 12 | Pending |
+| justdirethings | 130 | 30 | 11 | Pending |
+| deeperdarker | 97 | 23 | 10 | Pending |
+| draconicevolution | 68 | 31 | 10 | Pending |
+| supplementaries | 629 | 93 | 10 | Pending |
+| forbidden_arcanus | 193 | 43 | 8 | Pending |
+| lootr | 20 | 8 | 8 | Pending |
+| morered | 79 | 37 | 8 | Pending |
+| neovitae | 299 | 28 | 8 | Pending |
+| securitycraft | 141 | 17 | 7 | Pending |
+| compactmachines | 21 | 12 | 6 | Pending |
+| iceandfire | 118 | 8 | 6 | Pending |
+| coasterfins | 23 | 10 | 5 | Pending |
+| hostilenetworks | 11 | 6 | 5 | Pending |
+| create_central_kitchen | 15 | 15 | 4 | Pending |
+| rftoolsbuilder | 38 | 34 | 4 | Pending |
+| utilitarian | 19 | 8 | 4 | Pending |
+| apotheosis | 20 | 13 | 3 | Pending |
+| domum_ornamentum | 53 | 8 | 3 | Pending |
+| integrateddynamics | 49 | 10 | 3 | Pending |
+| mininggadgets | 5 | 5 | 3 | Pending |
+| allthetweaks | 5 | 4 | 2 | Pending |
+| ars_additions | 30 | 17 | 2 | Pending |
+| create_dragons_plus | 6 | 2 | 2 | Pending |
+| enderio | 190 | 51 | 2 | Pending |
+| kubejs | 56 | 5 | 2 | Pending |
+| modularrouters | 10 | 2 | 2 | Pending |
+| occultism | 114 | 29 | 2 | Pending |
+| reliquary | 14 | 12 | 2 | Pending |
+| rftoolsstorage | 8 | 2 | 2 | Pending |
+| sfm | 23 | 3 | 2 | Pending |
+| undergarden | 179 | 13 | 2 | Pending |
+| apothic_enchanting | 86 | 1 | 1 | Pending |
+| createpropulsion | 61 | 29 | 1 | Pending |
+| mahoutsukai | 26 | 8 | 1 | Pending |
+| merrymaking | 192 | 37 | 1 | Pending |
+| mysticalautomation | 14 | 1 | 1 | Pending |
+| redstonepen | 26 | 5 | 1 | Pending |
+| rftoolsbase | 10 | 1 | 1 | Pending |
+| tempad | 12 | 8 | 1 | Pending |
+| theurgy | 39 | 6 | 1 | Pending |
+| additional_lights | 6 | 0 | 0 | Pending |
+| aeronautics | 59 | 12 | 0 | Pending |
+| aeroworks | 63 | 2 | 0 | Pending |
+| alltheores | 124 | 0 | 0 | Pending |
+| amendments | 4 | 0 | 0 | Pending |
+| ars_creo | 1 | 0 | 0 | Pending |
+| ars_ocultas | 2 | 0 | 0 | Pending |
+| ars_technica | 5 | 0 | 0 | Pending |
+| bellsandwhistles | 52 | 49 | 0 | Pending |
+| bibliocraft | 74 | 6 | 0 | Pending |
+| bits_n_bobs | 403 | 105 | 0 | Pending |
+| blue_skies | 30 | 5 | 0 | Pending |
+| botanypots | 61 | 0 | 0 | Pending |
+| buildinggadgets2 | 8 | 4 | 0 | Pending |
+| byg | 140 | 0 | 0 | Pending |
+| charginggadgets | 5 | 0 | 0 | Pending |
+| cloudglass | 32 | 0 | 0 | Pending |
+| coastersengineered | 20 | 3 | 0 | Pending |
+| coasterssimulatedextratypes | 8 | 3 | 0 | Pending |
+| cobblegengalore | 21 | 0 | 0 | Pending |
+| copycats | 8 | 6 | 0 | Pending |
+| create_abyss | 11 | 7 | 0 | Pending |
+| create_aeronautics_ftb_chunks | 1 | 0 | 0 | Pending |
+| create_aquatic_ambitions | 5 | 1 | 0 | Pending |
+| create_dd | 20 | 20 | 0 | Pending |
+| create_high_seas | 26 | 7 | 0 | Pending |
+| create_submarine | 66 | 16 | 0 | Pending |
+| createdeliveryrequired | 23 | 0 | 0 | Pending |
+| creategeoresonance | 17 | 2 | 0 | Pending |
+| createtransmission | 5 | 1 | 0 | Pending |
+| crittersandcompanions | 2 | 2 | 0 | Pending |
+| crystalix | 24 | 0 | 0 | Pending |
+| dashpanels | 28 | 9 | 0 | Pending |
+| disenchanting_table | 2 | 0 | 0 | Pending |
+| dysoncubeproject | 6 | 0 | 0 | Pending |
+| easy_villagers | 1 | 0 | 0 | Pending |
+| energymeter | 32 | 0 | 0 | Pending |
+| entangled | 2 | 1 | 0 | Pending |
+| exposure | 16 | 3 | 0 | Pending |
+| extended_industrialization | 87 | 6 | 0 | Pending |
+| farmingforblockheads | 12 | 0 | 0 | Pending |
+| forgeendertech | 3 | 0 | 0 | Pending |
+| framedblocks | 24 | 19 | 0 | Pending |
+| ftbquests | 12 | 5 | 0 | Pending |
+| gastronomancy | 1 | 1 | 0 | Pending |
+| gatezero | 3 | 0 | 0 | Pending |
+| herbsandharvest | 527 | 44 | 0 | Pending |
+| industrialization_overdrive | 4 | 0 | 0 | Pending |
+| integratedscripting | 3 | 0 | 0 | Pending |
+| integratedterminals | 2 | 0 | 0 | Pending |
+| interiors | 23 | 3 | 0 | Pending |
+| laserbridges | 6 | 0 | 0 | Pending |
+| laserio | 4 | 4 | 0 | Pending |
+| ldlib2 | 4 | 0 | 0 | Pending |
+| let_it_walk | 23 | 10 | 0 | Pending |
+| livingthings | 3 | 0 | 0 | Pending |
+| logisticsnetworks | 2 | 1 | 0 | Pending |
+| luminax | 16 | 0 | 0 | Pending |
+| mcwfences | 59 | 5 | 0 | Pending |
+| mcwfurnitures | 17 | 0 | 0 | Pending |
+| mcwlights | 57 | 20 | 0 | Pending |
+| mcwroofs | 29 | 2 | 0 | Pending |
+| mffs | 6 | 0 | 0 | Pending |
+| mob_grinding_utils | 40 | 8 | 0 | Pending |
+| modularbees | 30 | 0 | 0 | Pending |
+| moonlight | 14 | 4 | 0 | Pending |
+| natures_spirit | 68 | 12 | 0 | Pending |
+| naturesaura | 109 | 3 | 0 | Pending |
+| numismatics | 39 | 2 | 0 | Pending |
+| offroad | 11 | 7 | 0 | Pending |
+| oritechthings | 7 | 1 | 0 | Pending |
+| parcool | 1 | 1 | 0 | Pending |
+| pipez | 5 | 5 | 0 | Pending |
+| pneumaticcraft | 72 | 13 | 0 | Pending |
+| rangedpumps | 3 | 0 | 0 | Pending |
+| rechiseledcreate | 196 | 0 | 0 | Pending |
+| redstone_computer | 1 | 0 | 0 | Pending |
+| relics | 1 | 0 | 0 | Pending |
+| restrictions | 6 | 0 | 0 | Pending |
+| rootsclassic | 21 | 3 | 0 | Pending |
+| sable_kardanwelle | 1 | 1 | 0 | Pending |
+| sabletrees | 3 | 0 | 0 | Pending |
+| sauce | 6 | 1 | 0 | Pending |
+| sawmill | 11 | 0 | 0 | Pending |
+| simplylight | 150 | 18 | 0 | Pending |
+| simulated | 176 | 30 | 0 | Pending |
+| simulatedcoasters | 31 | 5 | 0 | Pending |
+| sliceanddice | 8 | 5 | 0 | Pending |
+| solargeneration | 14 | 0 | 0 | Pending |
+| sophisticatedbackpacks | 12 | 11 | 0 | Pending |
+| sophisticatedcore | 2 | 0 | 0 | Pending |
+| starbunclemania | 14 | 4 | 0 | Pending |
+| sushigocrafting | 40 | 3 | 0 | Pending |
+| tesseract_api | 1 | 0 | 0 | Pending |
+| tfc | 100 | 0 | 0 | Pending |
+| torchmaster | 3 | 0 | 0 | Pending |
+| treetap | 10 | 4 | 0 | Pending |
+| vegandelight | 18 | 0 | 0 | Pending |
+| waystones | 22 | 21 | 0 | Pending |
+| xycraft_machines | 202 | 19 | 0 | Pending |
+| xycraft_override | 82 | 1 | 0 | Pending |
+| xycraft_world | 104 | 0 | 0 | Pending |
+
+## Guarded with reports
+
+| Namespace | Paths | Old relief | Old exact grids | Report |
+| --- | ---: | ---: | ---: | --- |
+| actuallyadditions | 179 | 163 | 119 | [Evidence](recheck-actually.md) |
+| advanced_ae | 41 | 40 | 22 | [Evidence](recheck-ae-machines.md) |
+| ae2 | 207 | 183 | 98 | [Evidence](recheck-pilot.md) |
+| ae2addonlib | 3 | 0 | 0 | [Evidence](recheck-ae-addons.md) |
+| allthecompressed | 14 | 9 | 0 | [Evidence](recheck-pilot.md) |
+| allthemodium | 124 | 59 | 26 | [Evidence](recheck-world.md) |
+| another_furniture | 18 | 0 | 0 | [Evidence](recheck-pilot.md) |
+| appmek | 1 | 1 | 0 | [Evidence](recheck-mek-addons.md) |
+| aquaculture | 6 | 5 | 2 | [Evidence](recheck-pilot.md) |
+| ars_elemental | 53 | 20 | 12 | [Evidence](recheck-world.md) |
+| ars_nouveau | 223 | 173 | 24 | [Evidence](recheck-ars-nouveau.md) |
+| arseng | 3 | 1 | 0 | [Evidence](recheck-ae-addons.md) |
+| bigreactors | 287 | 148 | 112 | [Evidence](recheck-bigreactors.md) |
+| biomesoplenty | 385 | 263 | 24 | [Evidence](recheck-biomesoplenty.md) |
+| cabletiers | 72 | 64 | 0 | [Evidence](recheck-rs-addons.md) |
+| chipped | 12,040 | 0 | 0 | [Evidence](recheck-decor.md) |
+| chisel | 5,050 | 0 | 0 | [Evidence](recheck-decor.md) |
+| cookingforblockheads | 183 | 115 | 18 | [Evidence](recheck-cooking.md) |
+| create | 977 | 669 | 135 | [Evidence](recheck-create.md) |
+| create_enchantment_industry | 34 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| createthrusters | 224 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| dndecor | 2,469 | 284 | 4 | [Evidence](recheck-dndecor.md) |
+| dyenamics | 180 | 51 | 0 | [Evidence](recheck-world.md) |
+| dyenamicsandfriends | 1,224 | 85 | 14 | [Evidence](recheck-pilot.md) |
+| everythingcopper | 97 | 93 | 19 | [Evidence](recheck-everythingcopper.md) |
+| excessive_utilities | 708 | 54 | 29 | [Evidence](recheck-excessive_utilities.md) |
+| expandedae | 61 | 5 | 3 | [Evidence](recheck-ae-addons.md) |
+| extendedae | 113 | 34 | 11 | [Evidence](recheck-ae-machines.md) |
+| extradisks | 22 | 2 | 2 | [Evidence](recheck-rs-addons.md) |
+| extrastorage | 22 | 18 | 5 | [Evidence](recheck-rs-addons.md) |
+| farmersdelight | 205 | 171 | 41 | [Evidence](recheck-farmers.md) |
+| handcrafted | 917 | 397 | 0 | [Evidence](recheck-world.md) |
+| hexcasting | 5 | 1 | 0 | [Evidence](recheck-world.md) |
+| immersiveengineering | 538 | 332 | 94 | [Evidence](recheck-immersive.md) |
+| industrialforegoing | 222 | 196 | 174 | [Evidence](recheck-industrial.md) |
+| interdimensionalwirelesstransmitter | 18 | 17 | 0 | [Evidence](recheck-rs-addons.md) |
+| mcwbridges | 7 | 6 | 0 | [Evidence](recheck-macaw.md) |
+| mcwdoors | 450 | 302 | 62 | [Evidence](recheck-macaw.md) |
+| mcwpaths | 146 | 1 | 0 | [Evidence](recheck-macaw.md) |
+| mcwtrpdoors | 157 | 95 | 17 | [Evidence](recheck-macaw.md) |
+| mcwwindows | 159 | 97 | 65 | [Evidence](recheck-macaw.md) |
+| megacells | 37 | 32 | 21 | [Evidence](recheck-ae-addons.md) |
+| mekanism | 541 | 462 | 137 | [Evidence](recheck-mekanism.md) |
+| mekanismcovers | 2 | 2 | 1 | [Evidence](recheck-mek-addons.md) |
+| mekanismgenerators | 52 | 32 | 12 | [Evidence](recheck-mekanismgenerators.md) |
+| mekmm | 212 | 49 | 0 | [Evidence](recheck-mekmm.md) |
+| merequester | 2 | 0 | 0 | [Evidence](recheck-ae-addons.md) |
+| modern_industrialization | 278 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| moderndynamics | 4 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| oritech | 431 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| powah | 146 | 66 | 14 | [Evidence](recheck-powah.md) |
+| productivebees | 679 | 74 | 36 | [Evidence](recheck-bees.md) |
+| productivemetalworks | 94 | 0 | 0 | [Evidence](../../Packs/productivemetalworks/block-reviews.json) |
+| productivetrees | 2,270 | 190 | 74 | [Evidence](recheck-world.md) |
+| quark | 431 | 335 | 106 | [Evidence](recheck-quark.md) |
+| railcraft | 714 | 353 | 109 | [Evidence](recheck-railcraft.md) |
+| railways | 699 | 696 | 154 | [Evidence](recheck-railways.md) |
+| rechiseled | 656 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| refinedstorage | 453 | 420 | 20 | [Evidence](recheck-world.md) |
+| refinedstorage_mekanism_integration | 6 | 1 | 0 | [Evidence](recheck-mek-addons.md) |
+| refinedtypes | 35 | 3 | 0 | [Evidence](recheck-rs-addons.md) |
+| refurbished_furniture | 475 | 249 | 0 | [Evidence](recheck-refurbished-furniture.md) |
+| sgearmetalworks | 1 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| silentgear | 92 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| sophisticatedstorage | 177 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| stevescarts | 82 | 80 | 64 | [Evidence](recheck-stevescarts.md) |
+| storagedelight | 398 | 0 | 0 | [Evidence](recheck-cabinets.md) |
+| structurize | 194 | 66 | 64 | [Evidence](recheck-structurize.md) |
+| titanium | 6 | 0 | 0 | [Evidence](recheck-industrial.md) |
+| xtonesreworked | 549 | 0 | 0 | [Evidence](recheck-decor.md) |
