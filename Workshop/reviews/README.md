@@ -1,4 +1,8 @@
-# Block migration review
+# First migration review (withdrawn)
+
+> The pack-wide visual conclusions from e240f1e are unreliable. The original checks missed repeated bevels on
+> colour cells, material misclassification and misplaced model artwork. These reports are retained as history.
+> The Productive Metalworks pilot has separate evidence. Use the recheck reports for later work.
 
 Scope is the 46,229 generated block paths across 224 namespaces on the migration branch. The ATM exclusions
 are in commit f9dd82f. The shared migration is in 93dd683. See the per-pack notes in this directory.
