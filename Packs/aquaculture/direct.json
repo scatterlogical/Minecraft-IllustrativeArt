@@ -1,9 +1,4 @@
 {
-"block/neptunium_block":{"kind":"alloy","grid":[16,16,1,1],"dye":"m63","poses":["b698ae540cb4e3"]},
-"block/worm_farm_bottom":{"kind":"alloy","grid":[16,16,1,1],"dye":"k31","poses":["e51b8aad6d979d"]},
-"block/worm_farm_compost":{"kind":"alloy","grid":[16,16,1,1],"dye":"c12","poses":["ffbb7980b78481"]},
-"block/worm_farm_side":{"kind":"alloy","grid":[16,16,1,1],"dye":"j31","poses":["1e897d6fd0c5de"]},
-"block/worm_farm_top":{"kind":"alloy","grid":[16,16,1,1],"dye":"k41","poses":["e4c4ab8c6492f6"]},
 "item/acacia_fish_mount":{"kind":"token","grid":[16,16,1,1],"dye":"b42","poses":["a357971fbdfe32"]},
 "item/algae":{"kind":"token","grid":[16,16,1,1],"dye":"h32","poses":["0b09528c80cdb3"]},
 "item/arapaima":{"kind":"token","grid":[16,16,1,1],"dye":"h60","poses":["fecfef667963c2"]},
