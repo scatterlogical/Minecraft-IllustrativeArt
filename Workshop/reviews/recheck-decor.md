@@ -99,3 +99,23 @@ the surfaces and detail. Neither block recipe invokes pack inventory artwork, co
 texel bevels or the production fallback. I compared the ordered key, coverage and complete drawing output
 before and after separating the helpers. SHA-256 matched over all 17,090 Chipped and Chisel recipes.
 The dependency audit in Workshop/reviews/routes.cjs reported no flagged dependencies in the three packs.
+
+### Chipped torch follow-up
+
+The earlier shaft check missed two issues. PureBDcraft's standing and wall templates sample
+separate cap islands that the held sprite does not have. The JAR routes lit and unlit states
+to the same model on all five redstone varieties. ModBlocks registers RedstoneTorchBlock and
+RedstoneWallTorchBlock, so both states are live. ChippedClient selects the cutout layer.
+
+I redrew the 19 sprites using the original wood and flame pairings, separate signal crystals
+and capped light sticks. Both orientations take their bands and caps from the continuous
+item drawing. Ten multipart bindings select the existing on paths with the original rotations.
+The first pass sampled the tip of the flame on the upper cap. I shortened the UV to stay
+inside the flame and moved the light stick wall bracket onto the metal end of the tube.
+
+I inspected the source, the held sprites, all 95 trial poses and the affected final pairs.
+chipped-torches.cjs tested the 95 combinations against both actual archives. All 3,192 face
+samples per size stayed in opaque regions. check_surfaces.py passed again. The full production
+rebuild changed 19 existing PNGs and added 38 models and ten state bindings per pack. All
+other archive entries were byte-identical. These comparisons use offline model projections.
+Particle placement, light levels and redstone timing have not been checked in a game client.

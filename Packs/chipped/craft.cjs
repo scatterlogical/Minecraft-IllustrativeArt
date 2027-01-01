@@ -102,16 +102,6 @@ module.exports=f=>{
    const red=has('redstone')
    const m=red?color({crimson:'e23357',green:'4cca49',yellow:'ffca23',blue:'3599ee',lightstick:'d7fce5'},'ed3626'):
     has('glow')?t:a
-   if(!item){
-    // Vanilla template_torch takes the crown from the central 2 by 2 UV units at row six.
-    const active=has('_on')||!red
-    const core=red?(has('crimson')||has('lightstick')?m:h):has('iron')?s:has('glow')?a:wood
-    const shaft=fill(core,active?3:2,56,48,16,80)+fill(core,active?4:3,57,48,3,80)+fill(core,1,69,48,3,80)
-    const crown=fill(m,active?4:1,56,48,16,16)+path(m,active?5:2,'M56 48H69L66 58 56 62Z')
-    const bulb=has('crimson')&&red?fill(m,active?3:1,56,32,16,16):
-     red&&active&&!has('lightstick')?gem(m,64,56,.87):''
-    return shaft+bulb+crown
-   }
    const stick=has('iron')?s:red?d:wood
    return plate(stick,53,44,22,88,4)+plate(m,49,50,30,14,3)+
     (red&&!has('_on')?gem(m,64,41,1.1):f.place(36,1,56,f.fire(m)))

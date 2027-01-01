@@ -118,7 +118,7 @@ function createMotifs(shared,column,textile,organic) {
   };
 }
 function drawFace(forms,key,material,name,style,index) {
-  if(material.endsWith('torch')||material==='cobweb')return forms.fixture(material,name,false);
+  if(material==='cobweb')return forms.fixture(material,name,false);
   if(plants.has(key))return forms.plant(material,name);
   if(name.startsWith('slight_smile_')||material.endsWith('_mushroom_block')||material==='moss_block') {
     return forms.crop(material,name);
@@ -160,6 +160,7 @@ function render({use},key) {
   if(key===clearPane) return use('core').rectangle(0,0,128,128,'ffffff',0);
   const [,material,part,pattern,slot]=key.split('/');
   const name=pattern||part;
+  if(material.endsWith('torch'))return require('./torches.cjs')(use,key);
   const style=name.replace(material,'X').replace(/_ctm$/,'');
   const index=slot===undefined?-1:Number(slot);
   if(name==='bulby_sponge')return use('organic')({tissue:'flesh',color:'daba4e',accent:'755a2a',density:6});
