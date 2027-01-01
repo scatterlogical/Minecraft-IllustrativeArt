@@ -84,6 +84,10 @@ function timber(ctx,key,i) {
 
 function canopy(ctx,key,i) {
   const species=key.split('/')[1];
+  // The translucent leaf cube is also the complete resin face for the puddle and eight growth stages.
+  if(species==='brown_amber') {
+    return ctx.use('fluid')({seed:37,color:'792c00',glow:'b65719',bands:4,bend:0.48,bubbles:15,depth:12});
+  }
   const open=/^(ash|beliy_naliv_apple|brazilwood|red_delicious_apple|sand_pear|zebrano)$/.test(species);
   const seed=open?species.length*89+species.charCodeAt(0):seedOf(species);
   const form=open?(species.includes('apple')?'broad':'oak'):
@@ -155,7 +159,7 @@ module.exports=collection(source,face=>{
       face(key,alpha,(ctx,i,t)=>{
         const art=kind==='leaves'?canopy(ctx,key,i):timber(ctx,key,i);
         return windowed(ctx,key,magic(ctx,key,art,i,t));
-      });
+      },key==='leaves/brown_amber'?{repeat:['x','y']}:{});
     } else if(kind==='crate') {
       if(part)face(key,part==='bottom'?'opaque':'cutout',ctx=>crate(ctx,name,part));
       else face(key,'opaque',(ctx,i,t)=>magic(ctx,key,

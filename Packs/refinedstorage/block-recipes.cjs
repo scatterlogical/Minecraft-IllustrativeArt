@@ -71,7 +71,9 @@ function screenGlow(ctx,unit,side,hue,i,t) {
   }
   if(unit==='detector')return lit?disk(64,51,15,color,7,35):bevel(56,40,16,24,2,2,color);
   if(unit==='wireless_transmitter') {
-    return lit?disk(64,64,16,color,7,36):bevel(56,48,16,16,3,2,color);
+    // Both #cutout models sample the mast cap separately at U7..9, V6..8.
+    const cap=rectangle(56,48,16,16,shade(color,-18));
+    return cap+(lit?disk(64,64,16,color,7,36):bevel(56,48,16,16,3,2,color));
   }
   if(unit==='security_manager'&&side==='top') {
     return rectangle(24,24,80,80,'292635')+slotsWithKey(ctx,color);
@@ -147,7 +149,7 @@ function hardware(ctx,unit,name) {
       if(name==='side')return rectangle(0,0,128,128,rim)+bevel(0,88,128,40,1,5,steel)+
         bevel(56,56,16,32,2,3,'746559');
       return name==='bottom'?casework(unit,'bottom'):cover()+disk(64,64,24,dark,8,24);
-    case 'wireless_transmitter':return bevel(56,64,16,64,1,3,steel);
+    case 'wireless_transmitter':return rectangle(56,64,16,64,rim)+bevel(56,64,16,64,1,3,steel);
     case 'storage_monitor':return cover()+bevel(11,11,106,106,6,5,ink,-32);
     case 'disk_drive':return rack(true);
     case 'machine_casing':return name==='end'?cover()+bevel(20,20,88,88,6,4,rim,-26):

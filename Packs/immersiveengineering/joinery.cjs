@@ -80,7 +80,12 @@ function brasswork(t,key) {
 function bench(t,key) {
   const {iron,steel,black,oak,polished,brass,blue,enamel,cream,dark,copper,rail,wood,plate,panel,stud,lamp,
     socket,grille,line,ribs,opacity,navy,planked}=t;
-  if(key==='blueprint_roll')return rail(0,1,3,15,navy)+rail(0,13,15,3,blue);
+  if(key==='blueprint_roll') {
+    // Three distinct UVs are shared by all nine slots, including a square view down the roll.
+    const edge=t.use('hardware').strapFace(24,104,96,24,blue,22);
+    const layers=t.use('core').spiral(12,116,9,9,2.15,6,'86afd5');
+    return rail(0,1,3,12,navy)+edge+plate(0,13,3,3,navy)+layers;
+  }
   if(key==='workbench')return planked(0,0,32,16,oak,dark,0)+rail(32,0,6,16,oak)+
     rail(0,16,32,3,iron)+panel(0,19,14,6,steel,iron)+rail(4,21,6,1.7,polished)+plate(14,19,14,6,steel)+
     panel(18,25,14,14)+plate(0,25,18,14,enamel)+plate(0,25,8,2,black)+plate(15,25,2,2,brass)+
