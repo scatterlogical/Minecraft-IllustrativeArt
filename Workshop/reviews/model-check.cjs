@@ -99,11 +99,16 @@ async function raster(root,output,model,side=256) {
       return project(point.map((v,i)=>v+(part.offset?.[i]||0)));
     }
     for(const element of definition.elements)for(const [name,face]of Object.entries(element.faces)) {
-      const id=bind(definition.textures,face.texture);
+      // Some upstream models deliberately bind hidden faces to #missing.
+      // The caller can request a conspicuous marker and check that none of it is visible.
+      const probe=part.missing==='qa:missing'&&face.texture==='#missing'&&!definition.textures?.missing;
+      const id=probe?'qa:missing':bind(definition.textures,face.texture);
       const step=part.step??0,cacheKey=id+'@'+step;
       if(!images.has(cacheKey)) {
         const file=resource(output,id,'textures','.png');
-        images.set(cacheKey,await sprite(file,entries.get(id),step));
+        const image=probe?{data:Buffer.from([255,0,255,255]),info:{width:1,height:1}}:
+          await sprite(file,entries.get(id),step);
+        images.set(cacheKey,image);
       }
       const points=corners(element,name).map(place);
       vertices.push(...points);

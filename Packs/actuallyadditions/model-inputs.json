@@ -1,0 +1,627 @@
+{
+  "keys": [
+    "advanced_esd_side",
+    "advanced_esd_top",
+    "animal_feeder_side_chicken",
+    "animal_feeder_side_cow",
+    "animal_feeder_side_pig",
+    "animal_feeder_side_sheep",
+    "atomic_reconstructor_front",
+    "atomic_reconstructor_side",
+    "base_texture",
+    "base_texture_arrow",
+    "base_texture_back",
+    "base_texture_large",
+    "base_texture_panel",
+    "base_texture_small",
+    "base_texture_vent",
+    "battery_box_side",
+    "battery_box_top",
+    "bioreactor_front",
+    "bioreactor_side",
+    "bioreactor_top_animation",
+    "black_quartz_block",
+    "black_quartz_block_top",
+    "black_quartz_brick_block",
+    "black_quartz_deepslate_ore",
+    "black_quartz_ore",
+    "black_quartz_pillar_block",
+    "black_quartz_pillar_block_top",
+    "block_breaker_front",
+    "block_breaker_front_extended",
+    "block_breaker_side",
+    "block_breaker_side_extended",
+    "block_dropper_front",
+    "block_dropper_side",
+    "block_greenhouse_glass",
+    "block_placer_front",
+    "block_placer_side",
+    "canola_press",
+    "canola_stage_1",
+    "canola_stage_2",
+    "canola_stage_3",
+    "canola_stage_4",
+    "canola_top",
+    "chiseled_black_quartz_block",
+    "chiseled_black_quartz_block_top",
+    "coal_generator_fire_animated",
+    "coal_generator_front",
+    "coffee_stage_1",
+    "coffee_stage_2",
+    "coffee_stage_3",
+    "coffee_stage_4",
+    "crusher_front",
+    "crusher_front_double",
+    "crusher_rotation_animation",
+    "crusher_side",
+    "diamatine_crystal_block",
+    "display_stand_side",
+    "display_stand_top",
+    "emeradic_crystal_block",
+    "empowered_diamatine_crystal_block",
+    "empowered_emeradic_crystal_block",
+    "empowered_enori_crystal_block",
+    "empowered_palis_crystal_block",
+    "empowered_restonia_crystal_block",
+    "empowered_void_crystal_block",
+    "empowerer_side",
+    "empowerer_top",
+    "ender_casing",
+    "energizer_side",
+    "energizer_top",
+    "enervator_side",
+    "enervator_top",
+    "enori_crystal_block",
+    "ethetic_green_block",
+    "ethetic_white_block",
+    "exp_solidifier_side",
+    "exp_solidifier_top",
+    "farmer_front",
+    "farmer_front_animation",
+    "farmer_top_animation",
+    "feeder_top",
+    "firework_box_side",
+    "firework_box_top",
+    "flax_stage_1",
+    "flax_stage_2",
+    "flax_stage_3",
+    "flax_stage_4",
+    "fluid/canola_oil_flowing",
+    "fluid/canola_oil_still",
+    "fluid/crystallized_oil_flowing",
+    "fluid/crystallized_oil_still",
+    "fluid/empowered_oil_flowing",
+    "fluid/empowered_oil_still",
+    "fluid/refined_canola_oil_flowing",
+    "fluid/refined_canola_oil_still",
+    "fluid_collector_front",
+    "fluid_collector_side",
+    "fluid_placer_front",
+    "fluid_placer_side",
+    "generator_top",
+    "heat_collector_glow_animated",
+    "heat_collector_side",
+    "iron_casing",
+    "item_interface_hopper",
+    "item_interface_side",
+    "item_interface_top",
+    "lamp_black",
+    "lamp_black_on",
+    "lamp_blue",
+    "lamp_blue_on",
+    "lamp_brown",
+    "lamp_brown_on",
+    "lamp_controller_front",
+    "lamp_controller_side",
+    "lamp_cyan",
+    "lamp_cyan_on",
+    "lamp_gray",
+    "lamp_gray_on",
+    "lamp_green",
+    "lamp_green_on",
+    "lamp_light_blue",
+    "lamp_light_blue_on",
+    "lamp_light_gray",
+    "lamp_light_gray_on",
+    "lamp_lime",
+    "lamp_lime_on",
+    "lamp_magenta",
+    "lamp_magenta_on",
+    "lamp_orange",
+    "lamp_orange_on",
+    "lamp_pink",
+    "lamp_pink_on",
+    "lamp_purple",
+    "lamp_purple_on",
+    "lamp_red",
+    "lamp_red_on",
+    "lamp_white",
+    "lamp_white_on",
+    "lamp_yellow",
+    "lamp_yellow_on",
+    "lava_factory_top_animation",
+    "leaf_gen_animated",
+    "leaf_gen_front",
+    "models/coffee_machine",
+    "models/diamatine_crystal",
+    "models/emeradic_crystal",
+    "models/enori_crystal",
+    "models/fermentation_barrel",
+    "models/laser_relay",
+    "models/model_phantom_booster",
+    "models/palis_crystal",
+    "models/restonia_crystal",
+    "models/void_crystal",
+    "oil_generator_front_animation",
+    "oil_generator_top_animation",
+    "palis_crystal_block",
+    "phantomface_breaker",
+    "phantomface_energy",
+    "phantomface_liquid",
+    "phantomface_placer",
+    "phantomface_redstone",
+    "phantomface_standard",
+    "player_interface",
+    "powered_furnace_front",
+    "powered_furnace_front_animation",
+    "powered_furnace_top",
+    "ranged_collector_glow",
+    "restonia_crystal_block",
+    "rice_stage_1",
+    "rice_stage_2",
+    "rice_stage_3",
+    "rice_stage_4",
+    "shock_absorber_springs",
+    "smooth_black_quartz_block",
+    "tiny_torch",
+    "vertical_digger_front",
+    "vertical_digger_side_a",
+    "vertical_digger_top_animation",
+    "void_crystal_block",
+    "wood_casing"
+  ],
+  "motion": {
+    "bioreactor_top_animation": {
+      "count": 2,
+      "animation": {
+        "interpolate": true,
+        "frametime": 10
+      }
+    },
+    "coal_generator_fire_animated": {
+      "count": 4,
+      "animation": {
+        "interpolate": true,
+        "frametime": 10
+      }
+    },
+    "crusher_rotation_animation": {
+      "count": 10,
+      "animation": {
+        "interpolate": false,
+        "frametime": 2
+      }
+    },
+    "empowered_diamatine_crystal_block": {
+      "count": 2,
+      "animation": {
+        "frametime": 20,
+        "interpolate": true
+      }
+    },
+    "empowered_emeradic_crystal_block": {
+      "count": 2,
+      "animation": {
+        "frametime": 20,
+        "interpolate": true
+      }
+    },
+    "empowered_enori_crystal_block": {
+      "count": 2,
+      "animation": {
+        "frametime": 20,
+        "interpolate": true
+      }
+    },
+    "empowered_palis_crystal_block": {
+      "count": 2,
+      "animation": {
+        "frametime": 20,
+        "interpolate": true
+      }
+    },
+    "empowered_restonia_crystal_block": {
+      "count": 2,
+      "animation": {
+        "frametime": 20,
+        "interpolate": true
+      }
+    },
+    "empowered_void_crystal_block": {
+      "count": 2,
+      "animation": {
+        "frametime": 20,
+        "interpolate": true
+      }
+    },
+    "farmer_front_animation": {
+      "count": 6,
+      "animation": {
+        "interpolate": false,
+        "frametime": 2
+      }
+    },
+    "farmer_top_animation": {
+      "count": 6,
+      "animation": {
+        "interpolate": false,
+        "frametime": 2
+      }
+    },
+    "fluid/canola_oil_flowing": {
+      "count": 32,
+      "animation": {},
+      "flow": true
+    },
+    "fluid/canola_oil_still": {
+      "count": 32,
+      "animation": {
+        "frametime": 2
+      }
+    },
+    "fluid/crystallized_oil_flowing": {
+      "count": 32,
+      "animation": {},
+      "flow": true
+    },
+    "fluid/crystallized_oil_still": {
+      "count": 32,
+      "animation": {
+        "frametime": 2
+      }
+    },
+    "fluid/empowered_oil_flowing": {
+      "count": 32,
+      "animation": {},
+      "flow": true
+    },
+    "fluid/empowered_oil_still": {
+      "count": 32,
+      "animation": {
+        "frametime": 2
+      }
+    },
+    "fluid/refined_canola_oil_flowing": {
+      "count": 32,
+      "animation": {},
+      "flow": true
+    },
+    "fluid/refined_canola_oil_still": {
+      "count": 32,
+      "animation": {
+        "frametime": 2
+      }
+    },
+    "heat_collector_glow_animated": {
+      "count": 2,
+      "animation": {
+        "interpolate": true,
+        "frametime": 10
+      }
+    },
+    "lava_factory_top_animation": {
+      "count": 2,
+      "animation": {
+        "interpolate": true,
+        "frametime": 10
+      }
+    },
+    "leaf_gen_animated": {
+      "count": 4,
+      "animation": {
+        "frametime": 4,
+        "interpolate": false
+      }
+    },
+    "oil_generator_front_animation": {
+      "count": 4,
+      "animation": {
+        "interpolate": true,
+        "frametime": 10
+      }
+    },
+    "oil_generator_top_animation": {
+      "count": 4,
+      "animation": {
+        "interpolate": true,
+        "frametime": 10
+      }
+    },
+    "powered_furnace_front_animation": {
+      "count": 2,
+      "animation": {
+        "interpolate": true,
+        "frametime": 10
+      }
+    },
+    "ranged_collector_glow": {
+      "count": 2,
+      "animation": {
+        "interpolate": true,
+        "frametime": 10
+      }
+    },
+    "vertical_digger_top_animation": {
+      "count": 8,
+      "animation": {
+        "frametime": 2,
+        "interpolate": false
+      }
+    }
+  },
+  "masks": {
+    "canola_press": 1,
+    "canola_top": 2,
+    "models/coffee_machine": 3,
+    "models/diamatine_crystal": 4,
+    "models/emeradic_crystal": 4,
+    "models/enori_crystal": 4,
+    "models/fermentation_barrel": 5,
+    "models/laser_relay": 6,
+    "models/model_phantom_booster": 7,
+    "models/palis_crystal": 4,
+    "models/restonia_crystal": 4,
+    "models/void_crystal": 4,
+    "tiny_torch": 8
+  },
+  "boundaries": [
+    [
+      16,
+      16,
+      [
+        1,
+        0,
+        2,
+        1,
+        13,
+        0,
+        2,
+        1,
+        1,
+        1,
+        14,
+        15
+      ]
+    ],
+    [
+      16,
+      16,
+      [
+        0,
+        0,
+        12,
+        12,
+        13,
+        0,
+        3,
+        14
+      ]
+    ],
+    [
+      32,
+      32,
+      [
+        0,
+        0,
+        32,
+        11,
+        0,
+        11,
+        25,
+        3,
+        26,
+        11,
+        6,
+        3,
+        0,
+        14,
+        32,
+        7,
+        0,
+        21,
+        26,
+        1,
+        30,
+        21,
+        2,
+        1,
+        0,
+        22,
+        32,
+        3,
+        0,
+        25,
+        30,
+        3,
+        0,
+        28,
+        12,
+        4,
+        16,
+        28,
+        14,
+        2,
+        31,
+        28,
+        1,
+        4,
+        20,
+        30,
+        10,
+        2
+      ]
+    ],
+    [
+      32,
+      32,
+      [
+        0,
+        0,
+        22,
+        6,
+        24,
+        0,
+        8,
+        12,
+        0,
+        6,
+        14,
+        4,
+        0,
+        10,
+        8,
+        8,
+        10,
+        10,
+        4,
+        4,
+        28,
+        12,
+        4,
+        4,
+        0,
+        18,
+        4,
+        2
+      ]
+    ],
+    [
+      64,
+      64,
+      [
+        0,
+        0,
+        48,
+        28,
+        0,
+        28,
+        24,
+        12
+      ]
+    ],
+    [
+      32,
+      32,
+      [
+        0,
+        0,
+        10,
+        4,
+        0,
+        4,
+        18,
+        2,
+        0,
+        6,
+        10,
+        1,
+        0,
+        7,
+        26,
+        2,
+        0,
+        9,
+        22,
+        4,
+        0,
+        13,
+        14,
+        7,
+        6,
+        20,
+        8,
+        1
+      ]
+    ],
+    [
+      16,
+      16,
+      [
+        0,
+        0,
+        16,
+        1,
+        0,
+        1,
+        4,
+        1,
+        10,
+        1,
+        6,
+        1,
+        0,
+        2,
+        16,
+        1,
+        0,
+        3,
+        4,
+        1,
+        10,
+        3,
+        6,
+        1,
+        0,
+        4,
+        16,
+        1,
+        0,
+        5,
+        4,
+        1,
+        10,
+        5,
+        6,
+        1,
+        0,
+        6,
+        16,
+        1,
+        0,
+        7,
+        4,
+        1,
+        10,
+        7,
+        6,
+        1,
+        0,
+        8,
+        16,
+        1,
+        0,
+        9,
+        8,
+        4,
+        10,
+        9,
+        6,
+        3,
+        0,
+        13,
+        12,
+        3
+      ]
+    ],
+    [
+      16,
+      16,
+      [
+        7,
+        11,
+        2,
+        5
+      ]
+    ]
+  ]
+}
