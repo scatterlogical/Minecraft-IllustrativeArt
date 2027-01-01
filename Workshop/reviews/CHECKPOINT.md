@@ -1,6 +1,6 @@
 # Block recheck checkpoint
 
-Source commit [1017219719](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/1017219719033331b4fa56d6566217801419e6c4).
+Source commit [3eede53b4b](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/3eede53b4bc78c33561d0ec71a4df3e7d02ea343).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -8,8 +8,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 141 | 6,452 | 1,352 | 241 |
-| Guarded with reports | 83 | 39,882 | 7,981 | 2,148 |
+| Still flagged | 131 | 5,072 | 972 | 169 |
+| Guarded with reports | 93 | 41,273 | 8,361 | 2,220 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -20,10 +20,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 
 | Namespace | Paths | Old relief | Old exact grids | Report |
 | --- | ---: | ---: | ---: | --- |
-| cataclysm | 142 | 53 | 31 | Pending |
-| aether | 82 | 54 | 21 | Pending |
 | evilcraft | 81 | 52 | 19 | Pending |
-| mcwholidays | 203 | 94 | 19 | Pending |
 | functionalstorage | 67 | 33 | 12 | Pending |
 | justdirethings | 130 | 30 | 11 | Pending |
 | deeperdarker | 97 | 23 | 10 | Pending |
@@ -56,7 +53,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | apothic_enchanting | 86 | 1 | 1 | Pending |
 | createpropulsion | 61 | 29 | 1 | Pending |
 | mahoutsukai | 26 | 8 | 1 | Pending |
-| merrymaking | 192 | 37 | 1 | Pending |
 | redstonepen | 26 | 5 | 1 | Pending |
 | tempad | 12 | 8 | 1 | Pending |
 | theurgy | 39 | 6 | 1 | Pending |
@@ -70,11 +66,8 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | ars_technica | 5 | 0 | 0 | Pending |
 | bellsandwhistles | 52 | 49 | 0 | Pending |
 | bibliocraft | 74 | 6 | 0 | Pending |
-| bits_n_bobs | 403 | 105 | 0 | Pending |
-| blue_skies | 30 | 5 | 0 | Pending |
 | botanypots | 61 | 0 | 0 | Pending |
 | buildinggadgets2 | 8 | 4 | 0 | Pending |
-| byg | 140 | 0 | 0 | Pending |
 | charginggadgets | 5 | 0 | 0 | Pending |
 | cloudglass | 32 | 0 | 0 | Pending |
 | coastersengineered | 20 | 3 | 0 | Pending |
@@ -84,7 +77,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | create_abyss | 11 | 7 | 0 | Pending |
 | create_aeronautics_ftb_chunks | 1 | 0 | 0 | Pending |
 | create_aquatic_ambitions | 5 | 1 | 0 | Pending |
-| create_dd | 20 | 20 | 0 | Pending |
 | create_high_seas | 26 | 7 | 0 | Pending |
 | create_submarine | 66 | 16 | 0 | Pending |
 | createdeliveryrequired | 23 | 0 | 0 | Pending |
@@ -125,7 +117,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | mob_grinding_utils | 40 | 8 | 0 | Pending |
 | modularbees | 30 | 0 | 0 | Pending |
 | moonlight | 14 | 4 | 0 | Pending |
-| natures_spirit | 68 | 12 | 0 | Pending |
 | naturesaura | 109 | 3 | 0 | Pending |
 | numismatics | 39 | 2 | 0 | Pending |
 | offroad | 11 | 7 | 0 | Pending |
@@ -153,7 +144,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | starbunclemania | 14 | 4 | 0 | Pending |
 | sushigocrafting | 40 | 3 | 0 | Pending |
 | tesseract_api | 1 | 0 | 0 | Pending |
-| tfc | 100 | 0 | 0 | Pending |
 | torchmaster | 3 | 0 | 0 | Pending |
 | treetap | 10 | 4 | 0 | Pending |
 | vegandelight | 18 | 0 | 0 | Pending |
@@ -170,6 +160,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | advanced_ae | 41 | 40 | 22 | [Evidence](recheck-ae-machines.md) |
 | ae2 | 207 | 183 | 98 | [Evidence](recheck-pilot.md) |
 | ae2addonlib | 3 | 0 | 0 | [Evidence](recheck-ae-addons.md) |
+| aether | 82 | 54 | 21 | [Evidence](recheck-aether.md) |
 | allthecompressed | 14 | 9 | 0 | [Evidence](recheck-pilot.md) |
 | allthemodium | 124 | 59 | 26 | [Evidence](recheck-world.md) |
 | another_furniture | 18 | 0 | 0 | [Evidence](recheck-pilot.md) |
@@ -180,11 +171,16 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | arseng | 3 | 1 | 0 | [Evidence](recheck-ae-addons.md) |
 | bigreactors | 287 | 148 | 112 | [Evidence](recheck-bigreactors.md) |
 | biomesoplenty | 385 | 263 | 24 | [Evidence](recheck-biomesoplenty.md) |
+| bits_n_bobs | 403 | 105 | 0 | [Evidence](recheck-bits-n-bobs.md) |
+| blue_skies | 30 | 5 | 0 | [Evidence](recheck-track-compat.md) |
+| byg | 140 | 0 | 0 | [Evidence](recheck-track-compat.md) |
 | cabletiers | 72 | 64 | 0 | [Evidence](recheck-rs-addons.md) |
+| cataclysm | 142 | 53 | 31 | [Evidence](recheck-cataclysm.md) |
 | chipped | 12,040 | 0 | 0 | [Evidence](recheck-decor.md) |
 | chisel | 5,050 | 0 | 0 | [Evidence](recheck-decor.md) |
 | cookingforblockheads | 183 | 115 | 18 | [Evidence](recheck-cooking.md) |
 | create | 977 | 669 | 135 | [Evidence](recheck-create.md) |
+| create_dd | 20 | 20 | 0 | [Evidence](recheck-track-compat.md) |
 | create_enchantment_industry | 34 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | createaddition | 75 | 72 | 21 | [Evidence](recheck-createaddition.md) |
 | createthrusters | 224 | 0 | 0 | [Evidence](recheck-legacy.md) |
@@ -207,6 +203,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | little_big_redstone | 73 | 32 | 32 | [Evidence](recheck-little-big-redstone.md) |
 | mcwbridges | 7 | 6 | 0 | [Evidence](recheck-macaw.md) |
 | mcwdoors | 450 | 302 | 62 | [Evidence](recheck-macaw.md) |
+| mcwholidays | 203 | 94 | 19 | [Evidence](recheck-mcwholidays.md) |
 | mcwpaths | 146 | 1 | 0 | [Evidence](recheck-macaw.md) |
 | mcwtrpdoors | 157 | 95 | 17 | [Evidence](recheck-macaw.md) |
 | mcwwindows | 159 | 97 | 65 | [Evidence](recheck-macaw.md) |
@@ -216,10 +213,12 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | mekanismgenerators | 52 | 32 | 12 | [Evidence](recheck-mekanismgenerators.md) |
 | mekmm | 212 | 49 | 0 | [Evidence](recheck-mekmm.md) |
 | merequester | 2 | 0 | 0 | [Evidence](recheck-ae-addons.md) |
+| merrymaking | 203 | 37 | 1 | [Evidence](recheck-merrymaking.md) |
 | modern_industrialization | 278 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | moderndynamics | 4 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | mysticalagriculture | 230 | 58 | 22 | [Evidence](recheck-mysticalagriculture.md) |
 | mysticalautomation | 14 | 1 | 1 | [Evidence](recheck-mysticalautomation.md) |
+| natures_spirit | 68 | 12 | 0 | [Evidence](recheck-track-compat.md) |
 | oritech | 431 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | powah | 146 | 66 | 14 | [Evidence](recheck-powah.md) |
 | productivebees | 679 | 74 | 36 | [Evidence](recheck-bees.md) |
@@ -245,6 +244,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | storagedelight | 398 | 0 | 0 | [Evidence](recheck-cabinets.md) |
 | structurize | 194 | 66 | 64 | [Evidence](recheck-structurize.md) |
 | supplementaries | 629 | 93 | 10 | [Evidence](recheck-supplementaries.md) |
+| tfc | 100 | 0 | 0 | [Evidence](recheck-track-compat.md) |
 | titanium | 6 | 0 | 0 | [Evidence](recheck-industrial.md) |
 | twilightforest | 540 | 216 | 40 | [Evidence](recheck-twilight.md) |
 | xnet | 57 | 57 | 36 | [Evidence](recheck-xnet.md) |
