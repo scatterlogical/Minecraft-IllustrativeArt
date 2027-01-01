@@ -1,0 +1,16 @@
+{
+  "entity/gloomslate_pot/brittle_pottery_pattern": "GloomslatePotRenderer.PATTERNS",
+  "entity/gloomslate_pot/dark_heart_pottery_pattern": "GloomslatePotRenderer.PATTERNS",
+  "entity/gloomslate_pot/gloomslate_pot_base": "GloomslatePotRenderer.POT_BASE_MATERIAL",
+  "entity/gloomslate_pot/gloomslate_pot_side": "GloomslatePotRenderer.POT_SIDE_MATERIAL",
+  "entity/gloomslate_pot/listener_pottery_pattern": "GloomslatePotRenderer.PATTERNS",
+  "entity/gloomslate_pot/snapper_pottery_pattern": "GloomslatePotRenderer.PATTERNS",
+  "entity/gloomslate_pot/temple_pottery_pattern": "GloomslatePotRenderer.PATTERNS",
+  "entity/gloomslate_pot/transmission_pottery_pattern": "GloomslatePotRenderer.PATTERNS",
+  "entity/gloomslate_pot/ward_pottery_pattern": "GloomslatePotRenderer.PATTERNS",
+  "entity/gloomslate_pot/wayfinder_pottery_pattern": "GloomslatePotRenderer.PATTERNS",
+  "entity/signs/bloom": "DDBlocks.WoodType bloom in minecraft via RENDER_TARGETS",
+  "entity/signs/echo": "DDBlocks.WoodType echo in minecraft via RENDER_TARGETS",
+  "entity/signs/hanging/bloom": "DDBlocks.WoodType bloom in minecraft via RENDER_TARGETS",
+  "entity/signs/hanging/echo": "DDBlocks.WoodType echo in minecraft via RENDER_TARGETS"
+}
