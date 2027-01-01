@@ -1,0 +1,11 @@
+{
+  "effect/magic_circle/inner/union": "HephaestusForgeRenderer",
+  "effect/magic_circle/inner/origin": "HephaestusForgeRenderer",
+  "effect/magic_circle/outer/pure": "HephaestusForgeRenderer",
+  "effect/magic_circle/outer/pactum": "HephaestusForgeRenderer",
+  "effect/magic_circle/valid_ritual_indicator": "ValidRitualIndicator",
+  "entity/forbiddenomicon": "ResearchDeskRenderer",
+  "entity/lost_soul/lost_soul": "EssenceUtremJarRenderer",
+  "entity/quantum_injector": "QuantumInjectorRenderer",
+  "entity/quantum_injector_layer": "QuantumInjectorRenderer"
+}
