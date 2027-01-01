@@ -119,3 +119,27 @@ samples per size stayed in opaque regions. check_surfaces.py passed again. The f
 rebuild changed 19 existing PNGs and added 38 models and ten state bindings per pack. All
 other archive entries were byte-identical. These comparisons use offline model projections.
 Particle placement, light levels and redstone timing have not been checked in a game client.
+
+### Chipped lantern and workbench follow-up
+
+The occupancy check hid small gaps on the loom, cap corners and model walls. I compared Chipped 4.0.2
+with the PureBDcraft lantern templates and the actual UVs. The ring lantern already has a physical
+opening. A second hole in the drawing cut through its inner walls. I backed the metal, redrew the
+windings, changed the botanist's drape and book to blue and green, and added paper curls and tassels.
+
+Three hanging variants take the chain and cap from the pane. Their common parent omits the north
+glass face. The wrought iron hook samples the lid. Four local child models now use the existing
+dimensions, separate cap and chain UVs and complete panes. The tube faces now light up. On a second
+comparison the checkered lantern looked identical to the burning coal from the front. I separated
+iron lattice and embers, covered the lid UV required by PureBDcraft and moved the jar light off the cork.
+
+I compared 90 poses from the source and both exports, inspecting changed views again after the second
+build. Run chipped-lamps.cjs with the extracted assets directory and output PNG. Include the vanilla
+reference pack's lantern parents in all trees and overlay the full Illustrated ZIP on the export trees.
+The helpers now follow bare numeric face slots when the named texture exists. These are offline
+projections. Client layer handling, numeric binding at runtime and actual illumination remain untested.
+
+Relative to the torch checkpoint, each ZIP changed 34 lantern sheets and two bench sheets and added
+four models. The other entries matched. check_surfaces.py and the 12,040-path recipe check passed.
+check_uv.py found no gaps across 463 solid source regions. Its 152 partial or subpixel regions are
+outside that count. That test uses stock geometry. The projections use the packaged models.

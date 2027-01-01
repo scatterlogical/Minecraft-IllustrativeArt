@@ -124,6 +124,8 @@ def inspect(ns, archive, rendered):
         for element in elements:
             for face in element.get('faces', {}).values():
                 texture = face.get('texture', '')
+                if texture.isdecimal() and texture in textures:
+                    texture = '#' + texture
                 visited = set()
                 while texture.startswith('#'):
                     if texture in visited:

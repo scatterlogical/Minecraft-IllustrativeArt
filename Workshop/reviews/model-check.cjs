@@ -26,6 +26,7 @@ function resolve(root,id,seen=new Set()) {
   return {...b,...a,textures:{...b.textures,...a.textures}};
 }
 function bind(textures,id) {
+  if(/^\d+$/.test(id)&&Object.hasOwn(textures,id))id="#"+id;
   const seen=new Set();
   while(id.startsWith('#')) {
     if(seen.has(id)||!textures[id.slice(1)])throw Error('Cannot resolve '+id);

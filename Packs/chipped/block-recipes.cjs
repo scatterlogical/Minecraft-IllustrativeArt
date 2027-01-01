@@ -52,7 +52,7 @@ const benchesByRole={
     cover:[8,9,10,15,16,18],post:[13,14],pot:[17],potTop:[19],page:[20,22,23,24,25],beam:[21]
   }],
   botanist_workbench:['75462e',{
-    timber:[0,1],cloth:[2],fringe:[3],apron:[4,5,7,13],flower:[6],bloom:[8],cover:[9,24],
+    timber:[0,1],herbal:[2],herbalEdge:[3],apron:[4,5,7,13],flower:[6],bloom:[8],leafBook:[9],cover:[24],
     pot:[10,14,16,18,25,26,31,32,33,35,36,38,40,43],potTop:[11,12,15,19,37],beam:[17,20],
     tincture:[21,22,23,29,39,41,42],page:[28,34],brass:[27,30]
   }],
@@ -85,15 +85,38 @@ function workbench(use,name) {
 const isLantern=type=>/^(special_)?(soul_)?lantern$/.test(type);
 const shades={blue:'36529c',golden:'ddad33',dark_blue:'2d3981',red:'bc353d',white:'e2ddd9',
   purple:'993bb5',green:'4a7c3f',lime:'a6c84e',gray:'787578',yellow:'e8b139',orange:'d86d2a'};
+// The hanging parent samples both lid and chain from a pane, and its north pane has
+// only two zero-area side faces. Keep the source dimensions and isolate these four bindings.
+function hangingCage(key) {
+  const lantern='chipped:'+key;
+  const face=uv=>({texture:'#lantern',uv});
+  const sides=uv=>Object.fromEntries(['north','east','south','west'].map(direction=>[direction,face(uv)]));
+  const cap=y=>({from:[5,y,5],to:[11,y+1,11],faces:{
+    ...sides([0,12,6,13]),up:face([0,10,6,16]),down:face([0,10,6,16])
+  }});
+  const panel=face([0,0,6,10]),link=face([11,1,15,4]);
+  const rotation={axis:'y',angle:-45,origin:[0,0,0]};
+  const elements=[
+    cap(2),cap(13),
+    {from:[7,3,7],to:[9,10,9],faces:{...sides([7,3,9,10]),up:face([7,3,9,5])}},
+    ...[5,11].map(x=>({from:[x,3,5],to:[x,13,11],faces:{east:panel,west:panel}})),
+    ...[5,11].map(z=>({from:[5,3,z],to:[11,13,z],faces:{north:panel,south:panel}})),
+    {from:[9.5,14,0],to:[13.5,17,0],rotation,faces:{north:link,south:link}},
+    {from:[11.5,14,-2],to:[11.5,17,2],rotation,faces:{east:link,west:link}}
+  ];
+  return {textures:{lantern,particle:lantern},render_type:'minecraft:cutout',elements};
+}
 function lamp(use,key,material,name) {
   const light=use('decor/lantern');
   const tint=shades[name.startsWith('dark_blue')?'dark_blue':name.split('_')[name.startsWith('small_')?1:0]];
   const {animation,frameCount}=timeline(key);
   const frame=index=>light(name,{soul:material.includes('soul'),specialAtlas:material.startsWith('special'),
     tint,frame:index});
-  if(!animation)return frame(0);
+  const cages=['ender_lantern','yellow_tube_lantern','blue_tube_soul_lantern','wrought_iron_lantern'];
+  const binding=cages.includes(name)?{models:{[name+'_hanging']:hangingCage(key)}}:{};
+  if(!animation)return {body:frame(0),...binding};
   const body=Array.from({length:frameCount},(_,i)=>use('core').move(0,128*i,frame(i))).join('');
-  return {body,h:128*frameCount,mcmeta:{animation}};
+  return {body,h:128*frameCount,mcmeta:{animation},...binding};
 }
 
 const fixtures=new Set(require('./craft.json'));
