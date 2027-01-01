@@ -21,9 +21,10 @@ module.exports=function storage({container='barrel',color='79522d',metal='39312d
       for(const angle of [45,-45]) body+=turn(angle,strap(-22,54,172,20,shade(color,7),depth));
       body+=bolt(64,64,11,accent);
     }
-    if(container==='lid') {
+    if(container==='lid'||container==='bottom') {
       body+=compose({body:rectangle(10,10,108,108,'1d0c03',0.29),
-        mask:outline(regular(64,66,51,10)),reverse:true})+bolt(34,71,10,metal);
+        mask:outline(regular(64,66,51,10)),reverse:true});
+      if(container==='lid') body+=bolt(34,71,10,metal);
     }
     if(container==='chest') {
       body+=strap(-5,36,138,16,metal,depth)+bevel(48,30,32,47,7,5,accent,depth)+

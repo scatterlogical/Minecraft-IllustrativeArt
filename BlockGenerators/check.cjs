@@ -152,3 +152,88 @@ async function checkRevisions() {
   }
 }
 checkRevisions();
+
+async function checkAssemblies() {
+  const connected=require('./connected.cjs');
+  const patterns=new Set();
+  for(let mask=0;mask<256;mask++) {
+    const bits=start=>Array.from({length:4},(_,index)=>Boolean(mask&(1<<(index+start))));
+    patterns.add(connected({joins:bits(0),diagonals:bits(4)}));
+  }
+  assert.equal(patterns.size,47);
+  const raster=body=>sharp(Buffer.from(svg(body))).ensureAlpha().raw().toBuffer();
+  const lighting=require('./lighting.cjs');
+  for(const fixture of ['lantern','lamp','bulb','ocean','beacon','strip']) {
+    const mask=async mode=>(await raster(lighting({fixture,mode,emissive:true}))).filter((_,i)=>i%4===0);
+    assert.equal((await mask('idle')).some(Boolean),false,fixture);
+    assert((await mask('powered')).includes(255),fixture);
+  }
+  const industrial=require('./industrial.cjs');
+  for(const finishType of ['belt','rollers']) {
+    const frame=phase=>raster(industrial({finishType,phase}));
+    assert((await frame(0)).equals(await frame(1)));
+    assert(!(await frame(0)).equals(await frame(0.25)));
+  }
+  const joinery=require('./joinery.cjs');
+  for(const joineryType of ['door','iron','diamond','window','hatch','shutter']) {
+    for(const piece of ['upper','lower']) {
+      const render=position=>raster(joinery({joineryType,piece,position}));
+      const intact=await render('closed'),broken=await render('damaged');
+      assert(!intact.equals(broken));
+      assert(intact.every((value,index)=>index%4!==3||value===broken[index]));
+    }
+  }
+  const {blockFaces}=require('./studies.cjs');
+  const geometry=body=>body.replace(/#[0-9a-f]{6}|opacity="[^"]+"/gi,'');
+  for(const machine of ['smelter','mill','pump','press','mixer','console']) {
+    const idle=blockFaces('machinery',{machine,mode:'idle'});
+    const powered=blockFaces('machinery',{machine,mode:'powered'});
+    assert.notEqual(idle.front,powered.front);
+    for(const face of require('./assembly.cjs').faces) {
+      assert(idle[face]&&geometry(idle[face])===geometry(powered[face]),machine+' '+face);
+    }
+  }
+}
+checkAssemblies();
+
+// Compare the actual polygonal tooth outlines across one complete revolution.
+function checkMill() {
+  const {profile,mesh}=require('./spur.cjs');
+  const teeth=12;
+  const {tooth,root}=profile(teeth);
+  const mill=phase=>require('./machinery.cjs')({machine:'mill',phase});
+  assert.equal(mill(0),mill(1));
+  assert.notEqual(mill(0),mill(0.25));
+  for(let step=0;step<1440;step++) {
+    const {scale,wheels}=mesh(teeth,step/1440);
+    assert((root+61)*scale<wheels[1].x-wheels[0].x);
+    const [left,right]=wheels.map(({x,tilt})=>{
+      const edges=[];
+      for(let i=0;i<teeth;i++) {
+        const angle=(tilt+i*360/teeth)*Math.PI/180;
+        const cosine=Math.cos(angle)*scale,sine=Math.sin(angle)*scale;
+        if(Math.abs(x-64+61*sine)>6) continue;
+        let last;
+        for(const [u,v] of tooth) {
+          const point=[x+(u-64)*cosine-(v-64)*sine,(v-64)*cosine+(u-64)*sine];
+          if(last) edges.push([...last,...point]);
+          last=point;
+        }
+      }
+      return edges;
+    });
+    let closest=Infinity;
+    for(const [first,second] of [[left,right],[right,left]]) {
+      for(const [a,b,c,d] of first) for(const [x,y,u,v] of second) {
+        const cross=(c-a)*(v-y)-(d-b)*(u-x);
+        const t=((x-a)*(v-y)-(y-b)*(u-x))/cross;
+        const s=((x-a)*(d-b)-(y-b)*(c-a))/cross;
+        assert(!(t>0&&t<1&&s>0&&s<1),'Crossed teeth at '+step);
+        const fraction=Math.max(0,Math.min(1,((a-x)*(u-x)+(b-y)*(v-y))/((u-x)**2+(v-y)**2)));
+        closest=Math.min(closest,(a-x-fraction*(u-x))**2+(b-y-fraction*(v-y))**2);
+      }
+    }
+    assert(closest<0.03**2,'Lost contact at '+step+' distance '+Math.sqrt(closest));
+  }
+}
+checkMill();

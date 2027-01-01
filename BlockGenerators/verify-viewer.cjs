@@ -19,7 +19,7 @@ document.querySelector('#size').value=128;
 document.querySelector('#repeat').value=3;
 const code=fs.readFileSync('out/Block-Workshop.html','utf8').split('<script>')[1].split('</script>')[0];
 new Function("document","Image","Option","window",code)(document,Node,class Option{},{addEventListener(){}});
-if(buttons.length!==192) throw Error('Expected 192 viewer presets');
+if(buttons.length!==228) throw Error('Expected 228 viewer presets');
 for(const b of buttons){
   b.onclick();
   if(b.children[1]==="Farmland") {
@@ -35,7 +35,7 @@ for(const b of buttons){
   nodes['#close'].onclick();
 }
 
-for(const button of buttons.slice(0,84)){
+for(const button of buttons.slice(0,120)){
   button.onclick();
   const before=nodes['#save'].href;
   const depth=nodes['#fields'].children.find(label=>label.textContent==='Depth');
@@ -70,3 +70,17 @@ for(const name of ['Straight','Cable','Elbow']) {
   if(field('Junction').hidden||original!==nodes['#save'].href) throw Error('Run was not restored');
   nodes['#close'].onclick();
 }
+
+buttons.find(button=>button.children[1]==='Mill').onclick();
+const phase=nodes['#fields'].children.find(label=>label.textContent==='Phase');
+const play=nodes['#play'];
+if(play.hidden||phase.hidden) throw Error('Missing Mill controls');
+const still=nodes['#save'].href;
+play.onclick();
+setTimeout(()=>{
+  play.onclick();
+  if(play.textContent!=='Play'||nodes['#save'].href===still) throw Error('Mill did not advance');
+  nodes['#reset'].onclick();
+  if(nodes['#save'].href!==still) throw Error('Mill did not reset');
+  nodes['#close'].onclick();
+},150);

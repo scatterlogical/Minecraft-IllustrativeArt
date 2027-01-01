@@ -52,7 +52,7 @@ For identical edges across variants, keep the host fixed and vary only interior 
 Panels and devices retain deliberate boundaries. Frame edges can be omitted for connected surfaces.
 These are static studies. Game tinting, animation, UV mapping and connected model selection are separate work.
 
-The viewer smoke test selects all 192 presets in a simulated DOM and checks their SVG output.
+The viewer smoke test selects all 228 presets in a simulated DOM and checks their SVG output.
 It does not exercise a real browser or Minecraft.
 
 
@@ -134,3 +134,23 @@ Magic and Relief share ribbon.cjs. Seed and Irregularity control the contours an
 Repeating tendrils keep fixed terminals. Masonry clips both sides of a fracture to the local
 brick outline before laying out the courses. The tests cover mortar clearance, tendril alpha at
 the borders, straight profiles and all four turns across five fittings and four bore sizes.
+
+## Priority 4
+
+36 presets across six families. Visual references from the vanilla pack were studied separately.
+No original images are loaded or bundled.
+
+- Connected uses glass, tinted glass, iron, chiseled copper, smooth stone and stone bricks.
+  Joins run clockwise from north. Diagonals start at northeast. Joined wall and Inside corners
+  calculate the neighbours for every tile independently.
+- Joinery follows oak and iron door halves and oak and spruce trapdoors. Door pairs stacks the
+  halves for each position. Open is an edge-on preview of a hinged leaf, not a game model.
+- Machinery uses the blast furnace and crafter for face and state alignment.
+- Electrical draws on repeaters, comparators, observers, daylight detectors and redstone lines.
+- Lighting references lamps, copper bulbs, lanterns and sea lanterns. White marks emitting areas.
+- Industrial extrapolates from rails, pistons, hoppers, copper grates and iron trapdoors.
+
+Choose a palette to set compatible base, trim and accent colours together for the selected preset.
+Use the same palette on another preset to coordinate them. Individual colours remain editable.
+The comparison selector offers related states, face layouts or assemblies where supported.
+Sheet PNG exports use 128 pixels per cell. Single PNG and SVG exports follow the selected parameters.

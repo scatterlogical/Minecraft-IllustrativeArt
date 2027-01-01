@@ -41,6 +41,48 @@ Object.assign(sets,{
   spell:['sigil','rune','tendrils','sculk','altar','portal'],wear:['patina','rust','soot','grime','fracture','moss']
 });
 Object.assign(limits,{stage:[0,7],petals:[4,16],power:[0,1,0.01],amount:[0,1,0.01]});
+const assembly=require('./assembly.cjs');
+const studies=require('./studies.cjs');
+Object.assign(sets,{
+  surface:['window','smoke','plate','brick','stone','planks'],joineryType:['door','iron','diamond','window',
+    'shutter','hatch'],piece:['upper','lower'],position:assembly.positions,
+  face:assembly.faces,mode:assembly.modes,machine:['smelter','mill','pump','press','mixer','console'],
+  circuit:['relay','coil','board','bank','solar','terminal'],
+  fixture:['lantern','lamp','bulb','ocean','beacon','strip'],
+  finishType:['belt','hazard','ribs','rollers','rubber','lagging']
+});
+limits.windings=[3,10];
+const paletteBox=$('#palette');
+for(const name of Object.keys(assembly.palettes)) paletteBox.add(new Option(name,name));
+
+function compareTiles(key,draw,params,choice) {
+  const {rows,caption}=studies.study(key,draw,params,choice);
+  const canvas=document.createElement('canvas');
+  canvas.width=128*rows[0].length;
+  canvas.height=128*rows.length;
+  canvas.style.backgroundColor=$('#back').value;
+  $('#comparison').replaceChildren();
+  $('#comparison').append(canvas);
+  $('#caption').textContent=caption;
+  $('#sheet').hidden=true;
+  const context=canvas.getContext('2d');
+  const tiles=[];
+  rows.forEach((row,y)=>row.forEach((body,x)=>{
+    if(!body) return;
+    const tile=new Image();
+    tiles.push(new Promise((resolve,reject)=>{
+      tile.onload=()=>{context.drawImage(tile,128*x,128*y);resolve();};
+      tile.onerror=reject;
+    }));
+    tile.src=urlFor(body);
+  }));
+  Promise.all(tiles).then(()=>{
+    if(!canvas.isConnected) return;
+    $('#sheet').href=canvas.toDataURL();
+    $('#sheet').download=key+'-'+choice.replaceAll(' ','-')+'.png';
+    $('#sheet').hidden=false;
+  }).catch(()=>{$('#error').textContent='Unable to render the comparison.';});
+}
 const storageKey=id=>'block-workshop-2/'+id;
 function saved(id) {
   try{return JSON.parse(localStorage.getItem(storageKey(id)))||{};}catch{return {};}
@@ -62,9 +104,46 @@ function inspect(family,name,body,thumb) {
   const fields=$('#fields');
   fields.replaceChildren();
   $('strong').textContent=family+' / '+name;
+  const select=$('#study');
+  const comparison=$('#comparison');
+  const controls={};
+  function updateStudies() {
+    const current=select.value;
+    const choices=studies.choices(key,params);
+    select.replaceChildren();
+    select.add(new Option('Selected tile',''));
+    choices.forEach(label=>select.add(new Option(label,label)));
+    select.hidden=!choices.length;
+    select.value=choices.includes(current)?current:'';
+    $('#play').hidden=!(key==='fluid'||key==='tank'||
+      key==='machinery'&&params.machine==='mill'&&params.face==='front'||
+      key==='industrial'&&['belt','rollers'].includes(params.finishType));
+  }
+  select.value='';
+  updateStudies();
+  select.onchange=()=>refresh();
+  paletteBox.value='';
+  $('#paletteRow').hidden=!Object.keys(studies.applyPalette(params,'steel')).length;
+  paletteBox.onchange=()=>{
+    if(!paletteBox.value) return;
+    const changes=studies.applyPalette(params,paletteBox.value);
+    for(const [key,value] of Object.entries(changes)) {
+      controls[key].value='#'+value;
+      edits[key]=params[key]=value;
+    }
+    refresh(Object.keys(changes)[0]);
+  };
   function refresh(field) {
     try {
       const url=urlFor(require(file)(params));
+      const comparing=!!select.value;
+      comparison.hidden=$('#caption').hidden=!comparing;
+      $('#wall').hidden=$('#repeat').hidden=comparing;
+      if(comparing) compareTiles(key,require(file),params,select.value);
+      else {
+        comparison.replaceChildren();
+        $('#sheet').hidden=true;
+      }
       const preview=new Image();
       preview.onload=()=>{
         if(preview!==latest) return;
@@ -96,6 +175,11 @@ function inspect(family,name,body,thumb) {
     const {part,instrument,member,hardware,fitting}=params;
     const {plant,tissue,fabric,spell}=params;
     const visibility={
+      machinery:{slots:params.machine==='smelter',phase:params.machine==='mill'&&params.face==='front'},
+      electrical:{windings:params.circuit==='coil'},
+      joinery:{piece:studies.isDoor(params),boards:params.joineryType!=='iron'},
+      industrial:{phase:['belt','rollers'].includes(params.finishType)},
+      connected:{seed:['stone','planks','brick'].includes(params.surface)},
       textile:{accent:['carpet','quilt'].includes(fabric),seed:fabric==='canvas',
         bend:!['canvas','quilt'].includes(fabric)},
       vegetation:{petals:plant==='flower',heart:plant==='flower',bloom:['crop','flower'].includes(plant),
@@ -122,10 +206,12 @@ function inspect(family,name,body,thumb) {
     if(Array.isArray(value)) {
       value.forEach((flag,index)=>{
         const box=document.createElement('input');
-        box.type='checkbox';box.checked=flag;box.title=['Top','Right','Bottom','Left'][index];
+        box.type='checkbox';box.checked=flag;box.title=field==='diagonals'?['NE','SE','SW','NW'][index]:
+          ['Top','Right','Bottom','Left'][index];
         box.setAttribute('aria-label',box.title);
         box.onchange=()=>{value[index]=box.checked;refresh(field);updateVisibility();};
-        if(field==='connections') label.append(' '+box.title[0]);
+        if(field==='connections'||field==='joins') label.append(' '+box.title[0]);
+        if(field==='diagonals') label.append(' '+box.title);
         label.append(box);
       });
       continue;
@@ -133,13 +219,15 @@ function inspect(family,name,body,thumb) {
     const choices=typeof value==='boolean'?null:sets[field];
     const input=document.createElement(choices?'select':'input');
     input.id=label.htmlFor;
+    controls[field]=input;
     if(choices) {
       for(const item of choices) input.add(new Option(item,item));
       input.value=value;
     } else if(typeof value==='boolean') {
       input.type='checkbox';input.checked=value;
     } else if(typeof value==='number') {
-      const custom={vegetation:{density:[2,18]},magic:{width:[2,12]},relief:{width:[3,12]},
+      const custom={machinery:{phase:[0,1,0.001]},connected:{width:[5,19]},industrial:{density:[2,8]},
+        vegetation:{density:[2,18]},magic:{width:[2,12]},relief:{width:[3,12]},
         crystal:{count:[1,7],spread:[0,60]},cover:{density:[10,64],height:[10,72]},
         granular:{stones:[params.farmland?1:0,60],moisture:[0,1,0.01]},
         fastener:{width:[15,29]},soil:{count:[4,35]},glass:{width:[2,18]},ceramic:{width:[1,12]}};
@@ -162,17 +250,20 @@ function inspect(family,name,body,thumb) {
       if(!input.checkValidity()||input.value==='') return;
       params[field]=typeof value==='number'?Number(input.value):input.type==='checkbox'?input.checked:
         input.value.replace('#','');
+      if(input.type==='color') paletteBox.value='';
+      if(choices) {stop();updateStudies();}
       refresh(field);
       updateVisibility();
     };
   }
   updateVisibility();
-  $('#play').hidden=!['fluid','tank'].includes(key);
+
   $('#play').onclick=()=>{
     if(clock) return stop();
     $('#play').textContent='Pause';
     clock=setInterval(()=>{
-      params.phase=(Math.round(params.phase*100)+2)%100/100;
+      const steps=key==='machinery'?200:50;
+      params.phase=(Math.round(params.phase*steps)+1)%steps/steps;
       phaseFields.forEach(el=>el.value=params.phase);
       refresh();
     },65);
@@ -192,10 +283,10 @@ function start(data) {
   $('dialog').onclose=stop;
   const rows=[];
   for(const [family,variants] of Object.entries(data)) {
-    if([0,6,14,22,24].includes(rows.length)) {
+    if([0,6,12,20,28,30].includes(rows.length)) {
       const label=document.createElement('small');
-      label.textContent=({0:'Priority 3',6:'Machinery',14:'Materials',22:'Tools',
-        24:'Original set'})[rows.length];
+      label.textContent=({0:'Priority 4',6:'Priority 3',12:'Components',20:'Materials',28:'Tools',
+        30:'Original set'})[rows.length];
       $('menu').append(label);
     }
     const heading=document.createElement('h2');

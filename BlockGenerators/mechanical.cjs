@@ -1,4 +1,5 @@
-const {turn,polygon,bevel,shade}=require('./core.cjs');
+const {profile}=require('./spur.cjs');
+const {turn,polygon,bevel,shade,facets}=require('./core.cjs');
 const {regular}=require('./surface.cjs');
 const {tube,strap,rim,disk,bolt}=require('./hardware.cjs');
 module.exports=function mechanical({part='gear',color='b58445',trim='574736',depth=35,teeth=12,
@@ -20,17 +21,19 @@ module.exports=function mechanical({part='gear',color='b58445',trim='574736',dep
     for(let i=0;i<spokes;i++) body+=turn(i*360/spokes,bolt(64,32,6,trim));
   } else {
     const gear=part==='gear'||part==='pinion';
-    const radius=gear?49:60;
-    if(gear) for(let i=0;i<teeth;i++) {
-      const w=83/teeth;
-      body+=turn(i*360/teeth,bevel(64-w,3,w*2,23,Math.min(4,w/2),Math.min(3,w*0.45),color,depth));
+    const {root,tooth}=profile(teeth);
+    const radius=gear?root:60;
+    if(gear) {
+      const edge=tooth.map(([x,y])=>[64+(x-64)*0.57,y+(64-y-root)*0.2]);
+      const raised=facets(tooth,edge,color,depth);
+      for(let i=0;i<teeth;i++) body+=turn(i*360/teeth,raised);
     }
     for(let i=0;i<spokes;i++) {
-      const spoke=strap(16,57,53,14,trim,depth,0.36+i*0.052);
+      const spoke=strap(gear?69-radius:16,57,gear?radius:53,14,trim,depth,0.36+i*0.052);
       body+=turn(360*i/spokes,spoke);
     }
-    if(part==='pinion') body+=disk(64,64,45,trim,12,-depth);
-    body+=rim(radius,radius-13,color,gear?teeth*2:16,depth);
+    if(part==='pinion') body+=disk(64,64,radius-3,trim,12,-depth);
+    body+=rim(radius,radius-13,color,gear?teeth*6:16,depth);
     for(let i=0;i<spokes;i++) body+=turn(360*i/spokes,bolt(70-radius,64,3.4,trim));
   }
   body+=disk(64,64,hub+5,trim,10,-depth,4)+disk(64,64,hub,color,8,depth,4)+

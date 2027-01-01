@@ -8,7 +8,7 @@ async function render(body,size) {
   return sharp(Buffer.from(core.svg(body,size))).ensureAlpha().raw().toBuffer();
 }
 async function verify() {
-  assert.equal(Object.keys(samples).length,32);
+  assert.equal(Object.keys(samples).length,38);
   for(const size of [64,128]) {
     const unique=new Set();
     for(const [family,variants] of Object.entries(samples)) {
@@ -21,7 +21,9 @@ async function verify() {
         assert(data.equals(await render(body,size)));
         unique.add(data.toString('base64'));
         const transparent=data.some((value,index)=>index%4===3&&value===0);
-        const cutout=['Vegetation','Pipes','Mechanical','Fasteners','Mesh'].includes(family)||
+        const cutout=['Glazing','Oak','Foundry','Casement','Hatch','Lantern'].includes(name)&&
+          ['Connected','Joinery','Lighting'].includes(family)||
+          ['Vegetation','Pipes','Mechanical','Fasteners','Mesh'].includes(family)||
           (family==='Structure'&&!['Girder','Beam'].includes(name))||name==='Chamber';
         assert.equal(transparent,cutout||
           ["Fringe","Amethyst","Citrine","Bud","Clear","Ribbon","Porthole"].includes(name)||
@@ -35,7 +37,7 @@ async function verify() {
         }
       }
     }
-    assert.equal(unique.size,192);
+    assert.equal(unique.size,228);
   }
   // Move the coordinate origin to put all four original corners at the centre.
   // Compare against the same shift performed on the finished raster.
@@ -62,7 +64,7 @@ async function verify() {
       assert(mean<0.4,name+' shifted error '+mean);
     }
   }
-  console.log('384 renders, alpha, unique outputs, ore host edges and shifted repeats passed.');
+  console.log('456 renders, alpha, unique outputs, ore host edges and shifted repeats passed.');
 }
 verify().catch(error=>{console.error(error);process.exitCode=1;});
 

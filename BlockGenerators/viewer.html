@@ -46,6 +46,9 @@ section button{font-size:14px;text-indent:4px}}
 #wall{max-width:43vh}#stage{position:static}menu{display:none}.layout{display:block}header svg{display:none}
 button{font-size:14px}dialog{padding:13px}h1{font-size:17px}header input{font-size:13px}#jump{display:block}}
 @media(min-width:891px){#jump{display:none}}
+#comparison canvas{width:100%;display:block;image-rendering:pixelated;margin:auto;max-height:58vh;object-fit:contain}
+#caption{font-size:14px;text-align:center}#paletteRow{margin:5px 0 9px}
+#sheet{background:#345449}#fields label{gap:6px}#fields input[type=checkbox]{margin:0}
 </style>
 <header>
 <svg viewBox="0 0 40 44" aria-hidden="true"><path fill="#a4e7c5" d="M20 1 39 11 20 21 1 11Z"/>
@@ -59,11 +62,16 @@ button{font-size:14px}dialog{padding:13px}h1{font-size:17px}header input{font-si
 <div id="fallback"></div></main></div>
 <dialog><div class="bar"><strong></strong><button id="reset">Reset</button>
 <a id="save">SVG</a><a id="png">PNG</a><button id="close">Close</button></div>
-<article><div id="stage"><div id="wall"></div><nav>
+<article><div id="stage"><div id="wall"></div>
+<div id="comparison" hidden></div><p id="caption" hidden></p><nav>
+<select id="study" aria-label="Compare related tiles"></select>
+<a id="sheet" hidden>Sheet PNG</a>
 <select id="repeat" aria-label="Repeat"><option value="1">Single tile</option>
 <option value="3">3 x 3 wall</option><option value="5">5 x 5 wall</option></select>
 <label>Backdrop <input type="color" value="#89928f" id="back"></label><button id="play" hidden>Play</button>
-</nav></div><aside><small>PARAMETERS</small><div id="fields"></div><p id="error"></p>
+</nav></div><aside>
+<label id="paletteRow">Material palette<select id="palette"><option value="">Custom</option></select></label>
+<small>PARAMETERS</small><div id="fields"></div><p id="error"></p>
 <p id="note">Edits stay in this browser. Reset restores the selected preset.</p>
 </aside></article></dialog>
 <script>
