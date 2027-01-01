@@ -1,0 +1,98 @@
+{
+  "keys": [
+    "effects/black",
+    "machinebuilder",
+    "machinecomposer",
+    "machinemover",
+    "machinemovercontroller",
+    "machineprojector",
+    "machinescanner",
+    "machineshieldprojector",
+    "machinespacechamber",
+    "machinespacechambercontroller",
+    "machinevehiclebuilder",
+    "movercontrol",
+    "movercontrol2",
+    "movercontrol3",
+    "movercontrol4",
+    "moverstatus",
+    "shield/shield0",
+    "shield/shield1",
+    "shield/shield2",
+    "shield/shield3",
+    "shield/shieldfull",
+    "shield/shieldtransparent",
+    "shieldstripes/shield0",
+    "shieldstripes/shield1",
+    "shieldstripes/shield2",
+    "shieldstripes/shield3",
+    "shieldtemplate",
+    "shieldtemplate1",
+    "shieldtemplate2",
+    "shieldtemplate3",
+    "shieldtest/shield0",
+    "shieldtest/shield1",
+    "shieldtest/shield2",
+    "shieldtest/shield3",
+    "shieldtexture",
+    "supportblock",
+    "supportredblock",
+    "supportyellowblock"
+  ],
+  "motion": {
+    "machineprojector": {
+      "count": 10,
+      "animation": {
+        "frametime": 3
+      }
+    },
+    "shield/shield0": {
+      "count": 51,
+      "animation": {
+        "frametime": 2
+      }
+    },
+    "shield/shield1": {
+      "count": 51,
+      "animation": {
+        "frametime": 2
+      }
+    },
+    "shield/shield2": {
+      "count": 51,
+      "animation": {
+        "frametime": 2
+      }
+    },
+    "shield/shield3": {
+      "count": 51,
+      "animation": {
+        "frametime": 2
+      }
+    },
+    "shieldstripes/shield0": {
+      "count": 8,
+      "animation": {
+        "frametime": 2
+      }
+    },
+    "shieldstripes/shield1": {
+      "count": 8,
+      "animation": {
+        "frametime": 2
+      }
+    },
+    "shieldstripes/shield2": {
+      "count": 8,
+      "animation": {
+        "frametime": 2
+      }
+    },
+    "shieldstripes/shield3": {
+      "count": 8,
+      "animation": {
+        "frametime": 2
+      }
+    }
+  }
+}
