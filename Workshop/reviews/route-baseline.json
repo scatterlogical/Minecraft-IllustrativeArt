@@ -50,7 +50,7 @@
   "create_abyss": [11, "0a960747e0e47b64027ee0702d593c2f0c2a12ffbcc37c5c3982bc89399c770b", false],
   "create_aeronautics_ftb_chunks": [1, "3bbc503d94a627cad2adef57d736ad1ff937ac008c3f4feee9062b16421647d6", false],
   "create_aquatic_ambitions": [5, "5cfd5b24a13b6afc94e4110a2f1f612b6ccbb44d5c70760ff466b7ca40f133b5", false],
-  "create_central_kitchen": [15, "635107051a7428b4412271d9e564d98abf04f8e1f9a353ddd369382317219e89", false],
+  "create_central_kitchen": [15, "635107051a7428b4412271d9e564d98abf04f8e1f9a353ddd369382317219e89", true],
   "create_dd": [20, "f1b040f7e08f8fa8972ddc3a826c1c73c1dfc38a95a271a46c19641a5474ea45", true],
   "create_dragons_plus": [6, "0b89575cdcf4d225baba18276d1cfa6938c4aa44a52b965f3d19111e056f6681", false],
   "create_enchantment_industry": [34, "5aacb85129391469f0812fd6b46ff4272ffde114c94b4e2f5cf9636d66f465d8", true],
