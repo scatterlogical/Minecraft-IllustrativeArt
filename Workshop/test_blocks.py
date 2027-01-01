@@ -98,6 +98,14 @@ class Blocks(unittest.TestCase):
     def test_animation_clip_and_strip_boundaries(self):
         subprocess.run(['node', str(ROOT / 'Workshop/blocks/sheet-test.cjs')], cwd=ROOT, check=True)
 
+    def test_nested_model_paths(self):
+        from produce import block_model_path
+        key = 'cheese/wedges/cheddar_4'
+        self.assertEqual(block_model_path('example', key), 'assets/example/models/block/' + key + '.json')
+        for invalid in ('', '/', '/nested', 'trailing/', '../model', 'nested/../model', 'a//b', r'a\b', 'a.json'):
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                block_model_path('example', invalid)
+
     def test_placed_model_scope(self):
         self.assertTrue(is_block('model/tile/cable', 'powah'))
         self.assertFalse(is_block('model/tile/cable', 'unrelated'))

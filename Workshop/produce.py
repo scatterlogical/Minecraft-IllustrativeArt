@@ -15,6 +15,13 @@ INDEX = {row['namespace']: row for row in table(BACKLOG / 'inventory.csv')}
 HEADER = ['namespace', 'version', 'path', 'treatment', 'note']
 
 
+def block_model_path(namespace, name):
+    # Model keys are relative to models/block. Validate each component before constructing a member name.
+    if not re.fullmatch(r'[a-z0-9_-]+(?:/[a-z0-9_-]+)*', name):
+        raise ValueError('Invalid block model binding ' + name)
+    return f'assets/{namespace}/models/block/{name}.json'
+
+
 def select(batch):
     if re.fullmatch(r'wave[0-9]+[a-z]?', batch):
         inventory = {ns: keys for ns, (name, keys) in assignments().items()
@@ -82,9 +89,9 @@ def pack(out, batch, rows, jobs, size, standalone_only=False):
             if row.get('mcmeta'):
                 resources[key + '.mcmeta'] = encode(scaled_metadata(row, size))
             for name, model in row.get('models', {}).items():
-                if not re.fullmatch(r'[a-z0-9_-]+', name) or not row['key'].startswith('block/'):
+                if not row['key'].startswith('block/'):
                     raise ValueError('Invalid block model binding ' + name)
-                target = f'assets/{ns}/models/block/{name}.json'
+                target = block_model_path(ns, name)
                 if target in resources or ns + ':' + row['key'] not in model['textures'].values():
                     raise ValueError('Duplicate or unbound block model ' + target)
                 resources[target] = encode(model)
