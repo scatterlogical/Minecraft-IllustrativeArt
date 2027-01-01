@@ -6,6 +6,7 @@ from argparse import ArgumentParser
 
 HERE = Path(__file__).resolve().parent
 REPORTS = {
+    'xycraft-override': 'xycraft_override',
     'bits-n-bobs': 'bits_n_bobs',
     'track-compat': 'blue_skies byg create_dd natures_spirit tfc',
     'little-big-redstone': 'little_big_redstone',
