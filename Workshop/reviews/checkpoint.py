@@ -6,6 +6,7 @@ from argparse import ArgumentParser
 
 HERE = Path(__file__).resolve().parent
 REPORTS = {
+    'herbs': 'herbsandharvest',
     'xnet': 'xnet rftoolsbase',
     'twilight': 'twilightforest',
     'actually': 'actuallyadditions',
