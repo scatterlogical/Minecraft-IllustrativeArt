@@ -1,0 +1,368 @@
+{
+  "keys": [
+    "blazegold_block",
+    "blockbreakert1_bottom",
+    "blockbreakert1_side",
+    "blockbreakert1_top",
+    "blockbreakert1_top_active",
+    "blockbreakert2_bottom",
+    "blockbreakert2_side",
+    "blockbreakert2_top",
+    "blockbreakert2_top_active",
+    "blockplacert1_bottom",
+    "blockplacert1_side",
+    "blockplacert1_top",
+    "blockplacert2_bottom",
+    "blockplacert2_side",
+    "blockplacert2_top",
+    "blockswappert1_bottom",
+    "blockswappert1_side",
+    "blockswappert1_top",
+    "blockswappert2_bottom",
+    "blockswappert2_side",
+    "blockswappert2_top",
+    "celestigem_block",
+    "charcoal",
+    "clickert1_bottom",
+    "clickert1_side",
+    "clickert1_top",
+    "clickert2_bottom",
+    "clickert2_side",
+    "clickert2_top",
+    "coalblock_t1",
+    "coalblock_t2",
+    "coalblock_t3",
+    "coalblock_t4",
+    "droppert1_bottom",
+    "droppert1_side",
+    "droppert1_top",
+    "droppert2_bottom",
+    "droppert2_side",
+    "droppert2_top",
+    "eclipsealloy_block",
+    "eclipsegateblock",
+    "energytransmitter",
+    "energytransmitter_animation",
+    "experienceholder",
+    "experienceholder_animation",
+    "ferricore_block",
+    "fluid_flowing",
+    "fluid_overlay",
+    "fluid_source",
+    "fluidcollectort1_bottom",
+    "fluidcollectort1_side",
+    "fluidcollectort1_top",
+    "fluidcollectort2_bottom",
+    "fluidcollectort2_side",
+    "fluidcollectort2_top",
+    "fluidplacert1_bottom",
+    "fluidplacert1_side",
+    "fluidplacert1_top",
+    "fluidplacert2_bottom",
+    "fluidplacert2_side",
+    "fluidplacert2_top",
+    "generatorfluidt1_bottom",
+    "generatorfluidt1_side",
+    "generatorfluidt1_top",
+    "generatort1_bottom",
+    "generatort1_side",
+    "generatort1_top",
+    "gooblock_tier1",
+    "gooblock_tier1_dead",
+    "gooblock_tier2",
+    "gooblock_tier2_dead",
+    "gooblock_tier3",
+    "gooblock_tier3_dead",
+    "gooblock_tier4",
+    "gooblock_tier4_dead",
+    "goofarmland_tier1",
+    "goofarmland_tier1_moist",
+    "goofarmland_tier2",
+    "goofarmland_tier2_moist",
+    "goofarmland_tier3",
+    "goofarmland_tier3_moist",
+    "goofarmland_tier4",
+    "goofarmland_tier4_moist",
+    "goopatterns/goopatterblock_bottom",
+    "goopatterns/goopatterblock_top",
+    "goopatterns/goorender_blank",
+    "goopatterns/goorender_full",
+    "goopatterns/goorender_side0",
+    "goopatterns/goorender_side1",
+    "goopatterns/goorender_side2",
+    "goopatterns/goorender_side3",
+    "goopatterns/goorender_side4",
+    "goopatterns/goorender_side5",
+    "goopatterns/goorender_side6",
+    "goopatterns/goorender_side7",
+    "goopatterns/goorender_side8",
+    "goosoilside_tier1",
+    "goosoilside_tier2",
+    "goosoilside_tier3",
+    "goosoilside_tier4",
+    "inventory_holder",
+    "itemcollector",
+    "paradoxmachine_bottom",
+    "paradoxmachine_side",
+    "paradoxmachine_top",
+    "playeraccessor",
+    "portal_shader",
+    "raw_blazegold_ore",
+    "raw_celestigem_ore",
+    "raw_coal_t1_ore",
+    "raw_coal_t2_ore",
+    "raw_coal_t3_ore",
+    "raw_coal_t4_ore",
+    "raw_eclipsealloy_ore",
+    "raw_ferricore_ore",
+    "sensort1_bottom",
+    "sensort1_side",
+    "sensort1_top",
+    "sensort2_bottom",
+    "sensort2_side",
+    "sensort2_top",
+    "time_crystal_block",
+    "time_crystal_budding_block",
+    "time_crystal_budding_block_state_0",
+    "time_crystal_budding_block_state_1",
+    "time_crystal_budding_block_state_2",
+    "time_crystal_cluster",
+    "time_crystal_cluster_large",
+    "time_crystal_cluster_medium",
+    "time_crystal_cluster_small"
+  ],
+  "motion": {
+    "blockbreakert1_top_active": {
+      "count": 10,
+      "animation": {
+        "interpolate": false,
+        "frametime": 2
+      }
+    },
+    "blockbreakert2_top_active": {
+      "count": 10,
+      "animation": {
+        "interpolate": false,
+        "frametime": 2
+      }
+    },
+    "energytransmitter_animation": {
+      "count": 5,
+      "animation": {
+        "interpolate": true,
+        "frametime": 4,
+        "frames": [
+          4,
+          0,
+          1,
+          2,
+          3,
+          {
+            "index": 4,
+            "time": 15
+          }
+        ]
+      }
+    },
+    "experienceholder_animation": {
+      "count": 6,
+      "animation": {
+        "interpolate": true,
+        "frametime": 4,
+        "frames": [
+          5,
+          0,
+          1,
+          2,
+          3,
+          4,
+          {
+            "index": 5,
+            "time": 15
+          }
+        ]
+      }
+    },
+    "fluid_flowing": {
+      "count": 32,
+      "animation": {},
+      "flow": true
+    },
+    "fluid_source": {
+      "count": 32,
+      "animation": {
+        "frametime": 2
+      }
+    },
+    "gooblock_tier1": {
+      "count": 4,
+      "animation": {
+        "interpolate": true,
+        "frames": [
+          {
+            "index": 0,
+            "time": 10
+          },
+          {
+            "index": 1,
+            "time": 15
+          },
+          {
+            "index": 2,
+            "time": 20
+          },
+          {
+            "index": 3,
+            "time": 20
+          },
+          {
+            "index": 2,
+            "time": 20
+          },
+          {
+            "index": 1,
+            "time": 15
+          }
+        ]
+      }
+    },
+    "gooblock_tier2": {
+      "count": 4,
+      "animation": {
+        "interpolate": true,
+        "frames": [
+          {
+            "index": 0,
+            "time": 10
+          },
+          {
+            "index": 1,
+            "time": 15
+          },
+          {
+            "index": 2,
+            "time": 20
+          },
+          {
+            "index": 3,
+            "time": 20
+          },
+          {
+            "index": 2,
+            "time": 20
+          },
+          {
+            "index": 1,
+            "time": 15
+          }
+        ]
+      }
+    },
+    "gooblock_tier3": {
+      "count": 4,
+      "animation": {
+        "interpolate": true,
+        "frames": [
+          {
+            "index": 0,
+            "time": 10
+          },
+          {
+            "index": 1,
+            "time": 15
+          },
+          {
+            "index": 2,
+            "time": 20
+          },
+          {
+            "index": 3,
+            "time": 20
+          },
+          {
+            "index": 2,
+            "time": 20
+          },
+          {
+            "index": 1,
+            "time": 15
+          }
+        ]
+      }
+    },
+    "gooblock_tier4": {
+      "count": 4,
+      "animation": {
+        "interpolate": true,
+        "frames": [
+          {
+            "index": 0,
+            "time": 10
+          },
+          {
+            "index": 1,
+            "time": 15
+          },
+          {
+            "index": 2,
+            "time": 20
+          },
+          {
+            "index": 3,
+            "time": 20
+          },
+          {
+            "index": 2,
+            "time": 20
+          },
+          {
+            "index": 1,
+            "time": 15
+          }
+        ]
+      }
+    },
+    "sensort1_bottom": {
+      "count": 8,
+      "animation": {
+        "interpolate": true,
+        "frametime": 2
+      }
+    },
+    "sensort1_side": {
+      "count": 4,
+      "animation": {
+        "interpolate": true,
+        "frametime": 2
+      }
+    },
+    "sensort1_top": {
+      "count": 10,
+      "animation": {
+        "interpolate": true,
+        "frametime": 2
+      }
+    },
+    "sensort2_bottom": {
+      "count": 8,
+      "animation": {
+        "interpolate": true,
+        "frametime": 2
+      }
+    },
+    "sensort2_side": {
+      "count": 4,
+      "animation": {
+        "interpolate": true,
+        "frametime": 2
+      }
+    },
+    "sensort2_top": {
+      "count": 10,
+      "animation": {
+        "interpolate": true,
+        "frametime": 2
+      }
+    }
+  }
+}
