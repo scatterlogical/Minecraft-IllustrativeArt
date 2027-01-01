@@ -1,6 +1,6 @@
 # Block recheck checkpoint
 
-Source commit [c4c60f6c2f](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/c4c60f6c2fb00c0888f5f732f618de54248b1a42).
+Source commit [1017219719](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/1017219719033331b4fa56d6566217801419e6c4).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -8,8 +8,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 149 | 7,632 | 1,749 | 366 |
-| Guarded with reports | 75 | 38,702 | 7,584 | 2,023 |
+| Still flagged | 141 | 6,452 | 1,352 | 241 |
+| Guarded with reports | 83 | 39,882 | 7,981 | 2,148 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -20,20 +20,14 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 
 | Namespace | Paths | Old relief | Old exact grids | Report |
 | --- | ---: | ---: | ---: | --- |
-| little_big_redstone | 73 | 32 | 32 | Pending |
 | cataclysm | 142 | 53 | 31 | Pending |
-| mysticalagriculture | 230 | 58 | 22 | Pending |
 | aether | 82 | 54 | 21 | Pending |
-| createaddition | 75 | 72 | 21 | Pending |
 | evilcraft | 81 | 52 | 19 | Pending |
 | mcwholidays | 203 | 94 | 19 | Pending |
-| rftoolsutility | 59 | 58 | 18 | Pending |
-| rftoolspower | 62 | 49 | 17 | Pending |
 | functionalstorage | 67 | 33 | 12 | Pending |
 | justdirethings | 130 | 30 | 11 | Pending |
 | deeperdarker | 97 | 23 | 10 | Pending |
 | draconicevolution | 68 | 31 | 10 | Pending |
-| supplementaries | 629 | 93 | 10 | Pending |
 | forbidden_arcanus | 193 | 43 | 8 | Pending |
 | lootr | 20 | 8 | 8 | Pending |
 | morered | 79 | 37 | 8 | Pending |
@@ -44,7 +38,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | coasterfins | 23 | 10 | 5 | Pending |
 | hostilenetworks | 11 | 6 | 5 | Pending |
 | create_central_kitchen | 15 | 15 | 4 | Pending |
-| rftoolsbuilder | 38 | 34 | 4 | Pending |
 | utilitarian | 19 | 8 | 4 | Pending |
 | apotheosis | 20 | 13 | 3 | Pending |
 | domum_ornamentum | 53 | 8 | 3 | Pending |
@@ -64,7 +57,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | createpropulsion | 61 | 29 | 1 | Pending |
 | mahoutsukai | 26 | 8 | 1 | Pending |
 | merrymaking | 192 | 37 | 1 | Pending |
-| mysticalautomation | 14 | 1 | 1 | Pending |
 | redstonepen | 26 | 5 | 1 | Pending |
 | tempad | 12 | 8 | 1 | Pending |
 | theurgy | 39 | 6 | 1 | Pending |
@@ -194,6 +186,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | cookingforblockheads | 183 | 115 | 18 | [Evidence](recheck-cooking.md) |
 | create | 977 | 669 | 135 | [Evidence](recheck-create.md) |
 | create_enchantment_industry | 34 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| createaddition | 75 | 72 | 21 | [Evidence](recheck-createaddition.md) |
 | createthrusters | 224 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | dndecor | 2,469 | 284 | 4 | [Evidence](recheck-dndecor.md) |
 | dyenamics | 180 | 51 | 0 | [Evidence](recheck-world.md) |
@@ -211,6 +204,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | immersiveengineering | 538 | 332 | 94 | [Evidence](recheck-immersive.md) |
 | industrialforegoing | 222 | 196 | 174 | [Evidence](recheck-industrial.md) |
 | interdimensionalwirelesstransmitter | 18 | 17 | 0 | [Evidence](recheck-rs-addons.md) |
+| little_big_redstone | 73 | 32 | 32 | [Evidence](recheck-little-big-redstone.md) |
 | mcwbridges | 7 | 6 | 0 | [Evidence](recheck-macaw.md) |
 | mcwdoors | 450 | 302 | 62 | [Evidence](recheck-macaw.md) |
 | mcwpaths | 146 | 1 | 0 | [Evidence](recheck-macaw.md) |
@@ -224,6 +218,8 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | merequester | 2 | 0 | 0 | [Evidence](recheck-ae-addons.md) |
 | modern_industrialization | 278 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | moderndynamics | 4 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| mysticalagriculture | 230 | 58 | 22 | [Evidence](recheck-mysticalagriculture.md) |
+| mysticalautomation | 14 | 1 | 1 | [Evidence](recheck-mysticalautomation.md) |
 | oritech | 431 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | powah | 146 | 66 | 14 | [Evidence](recheck-powah.md) |
 | productivebees | 679 | 74 | 36 | [Evidence](recheck-bees.md) |
@@ -238,13 +234,17 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | refinedtypes | 35 | 3 | 0 | [Evidence](recheck-rs-addons.md) |
 | refurbished_furniture | 475 | 249 | 0 | [Evidence](recheck-refurbished-furniture.md) |
 | rftoolsbase | 10 | 1 | 1 | [Evidence](recheck-xnet.md) |
+| rftoolsbuilder | 38 | 34 | 4 | [Evidence](recheck-rftoolsbuilder.md) |
+| rftoolspower | 62 | 49 | 17 | [Evidence](recheck-rftoolspower.md) |
 | rftoolsstorage | 8 | 2 | 2 | [Evidence](recheck-rftoolsstorage.md) |
+| rftoolsutility | 59 | 58 | 18 | [Evidence](recheck-rftoolsutility.md) |
 | sgearmetalworks | 1 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | silentgear | 92 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | sophisticatedstorage | 177 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | stevescarts | 82 | 80 | 64 | [Evidence](recheck-stevescarts.md) |
 | storagedelight | 398 | 0 | 0 | [Evidence](recheck-cabinets.md) |
 | structurize | 194 | 66 | 64 | [Evidence](recheck-structurize.md) |
+| supplementaries | 629 | 93 | 10 | [Evidence](recheck-supplementaries.md) |
 | titanium | 6 | 0 | 0 | [Evidence](recheck-industrial.md) |
 | twilightforest | 540 | 216 | 40 | [Evidence](recheck-twilight.md) |
 | xnet | 57 | 57 | 36 | [Evidence](recheck-xnet.md) |
