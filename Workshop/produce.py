@@ -22,6 +22,19 @@ def block_model_path(namespace, name):
     return f'assets/{namespace}/models/block/{name}.json'
 
 
+def multipart_path(namespace, key, name, state):
+    if not key.startswith('block/') or not re.fullmatch(r'[a-z0-9_-]+', name):
+        raise ValueError('Invalid blockstate owner ' + name)
+    parts = state.get('multipart')
+    if not parts or not isinstance(parts, list) or set(state) != {'multipart'}:
+        raise ValueError('Expected multipart definition ' + name)
+    for part in parts:
+        model = part.get('apply', {}).get('model', '')
+        if not re.fullmatch(re.escape(namespace) + r':block/[a-z0-9_-]+(?:/[a-z0-9_-]+)*', model):
+            raise ValueError('Invalid multipart model ' + model)
+    return f'assets/{namespace}/blockstates/{name}.json'
+
+
 def select(batch):
     if re.fullmatch(r'wave[0-9]+[a-z]?', batch):
         inventory = {ns: keys for ns, (name, keys) in assignments().items()
@@ -95,6 +108,11 @@ def pack(out, batch, rows, jobs, size, standalone_only=False):
                 if target in resources or ns + ':' + row['key'] not in model['textures'].values():
                     raise ValueError('Duplicate or unbound block model ' + target)
                 resources[target] = encode(model)
+            for name, state in row.get('blockstates', {}).items():
+                target = multipart_path(ns, row['key'], name, state)
+                if target in resources:
+                    raise ValueError('Duplicate multipart definition ' + target)
+                resources[target] = encode(state)
         targets = RENDER_TARGETS.get(ns, {})
         for block, destination in targets.items():
             canonical = f'assets/{ns}/textures/{block}.png'

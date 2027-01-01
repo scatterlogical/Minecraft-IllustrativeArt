@@ -106,6 +106,18 @@ class Blocks(unittest.TestCase):
             with self.subTest(invalid=invalid), self.assertRaises(ValueError):
                 block_model_path('example', invalid)
 
+    def test_multipart_scope(self):
+        from produce import multipart_path
+        state = {'multipart': [{'apply': {'model': 'example:block/storage/meter'}}]}
+        path = multipart_path('example', 'block/bay', 'storage', state)
+        self.assertEqual(path, 'assets/example/blockstates/storage.json')
+        for key, name in [('item/bay', 'storage'), ('block/bay', '../storage'), ('block/bay', 'storage.json')]:
+            with self.assertRaises(ValueError):
+                multipart_path('example', key, name, state)
+        for model in ['other:block/meter', 'example:item/meter', 'example:block/../meter', '']:
+            with self.assertRaises(ValueError):
+                multipart_path('example', 'block/bay', 'storage', {'multipart': [{'apply': {'model': model}}]})
+
     def test_placed_model_scope(self):
         self.assertTrue(is_block('model/tile/cable', 'powah'))
         self.assertFalse(is_block('model/tile/cable', 'unrelated'))

@@ -181,7 +181,7 @@
   "rftoolsbase": [10, "f6c04c891007a8103581682887df5a45c78017e2c80be15f68f7103d94f23cfb", true],
   "rftoolsbuilder": [38, "5a728fa49647e418b5ea3654c70b73fc1a2379617dc4c70e6f41c621e46c92d2", false],
   "rftoolspower": [62, "c22ce3c9898e318572a17a83f37d0dc07881bf0a98253972efcc5f80d4b3028b", false],
-  "rftoolsstorage": [8, "bb27cdc4b118560692c32f13f31009fe27e0fecdc73e71045e676b1bded34a57", false],
+  "rftoolsstorage": [8, "bb27cdc4b118560692c32f13f31009fe27e0fecdc73e71045e676b1bded34a57", true],
   "rftoolsutility": [59, "5b7463e2a00561b4d4e89773ebb834b8b528a093bfd31fba8140c498afff867e", false],
   "rootsclassic": [21, "f601c60f1f226818ab78745395fd89b12cf7861cbbabe4ff4de5810bb076e46c", false],
   "sable_kardanwelle": [1, "7e160a20d0f8f2a7b595fa5b1dec6d8e7b853c13fe3683c80be90eaebd1e249c", false],

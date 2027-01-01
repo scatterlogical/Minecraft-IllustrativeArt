@@ -88,9 +88,12 @@ def released(release, ns, plan, omit=()):
                     for texture in set(json.loads(archive.read(path)).get('textures', {}).values()):
                         if texture.startswith(ns + ':'):
                             models.setdefault(texture.split(':', 1)[1], []).append(path)
+            # Changing the face selection affects every participating overlay in the namespace.
+            states = sorted(name for name in archive.namelist()
+                            if name.startswith(f'assets/{ns}/blockstates/') and name.endswith('.json'))
             for key, digest in hashes.items():
                 png = prefix + key + '.png'
-                members = [png, png + '.mcmeta', *models.get(key, [])]
+                members = [png, png + '.mcmeta', *models.get(key, []), *states]
                 if key in RENDER_TARGETS.get(ns, {}):
                     members.append(RENDER_TARGETS[ns][key])
                 override = 'fusion-overrides/' + png
