@@ -165,7 +165,7 @@
   "productivetrees": [2270, "b9a20317d882576086a1225c753890d1042ff4b1d960ed4510969b755730b41f", true],
   "quark": [431, "5945dafe524fb4bf905ac6b0e067f64c9aa49016f002b2b644fcfbb523b42536", false],
   "railcraft": [714, "0d1cecb02bf966f33b3b4126b55c142513c5e9b27aeadd63a34ee39aa8a5d010", false],
-  "railways": [699, "db2f3182f5b2132d11eb93793f0ee93f4385ce13dc21a36dfeba4a2ea305235f", false],
+  "railways": [699, "db2f3182f5b2132d11eb93793f0ee93f4385ce13dc21a36dfeba4a2ea305235f", true],
   "rangedpumps": [3, "8e96e214c720ad48f39c319badda97c0d3de9a284654a9d755e77dc672b5fd92", false],
   "rechiseled": [656, "1a8c6f001c5b32fd67042deb8d91148cfb0350d88e057ab67626acf8072ef0b9", true],
   "rechiseledcreate": [196, "471214fdebb3b1facab52242a42f24c61415040576c9b1f04085a1823fb2ddff", false],

@@ -1,6 +1,4 @@
 {
-  "block/bogeys/standard/radial_body": {"kind":"alloy","grid":[64,64,1,1],"dye":"g3","poses":["23c0c69f3cf32f"]},
-  "block/smokestack/diesel": {"kind":"alloy","grid":[16,16,1,1],"dye":"g4","poses":["61ac1203f73ee4"]},
   "item/dev_caps/bosbesballon": {"kind":"alloy","grid":[32,32,1,1],"dye":"c61","poses":["016214dc39ee9b"]},
   "item/dev_caps/crown": {"kind":"alloy","grid":[32,16,1,1],"dye":"c61","poses":["2d5cf7a0cc5abe"]},
   "item/dev_caps/demon": {"kind":"alloy","grid":[16,16,1,1],"dye":"a23","poses":["f435ce88bee045"]},
