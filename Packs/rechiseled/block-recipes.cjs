@@ -18,7 +18,15 @@ module.exports=require('../../BlockGenerators/legacy/contracts.cjs')(contracts,r
   }
   for(const [name,value] of Object.entries(timber))materials[name+'_planks']=value
   const face=(m,isWood,x,y,w,h,i)=>{
-    if(isWood)return board(m,x,y,w,h,i)
+    if(isWood){
+      // Timber is continuous along the grain. A cut plank needs an end joint at each end.
+      const join=p(m,[
+        [1,'M0 0H4L3 17 6 20 3 27V45H0Z M125 0H128V46H122L125 25 124 20Z'],
+        [4,'M4 2H7L5 15 9 21 5 33V42H3V27L6 20 3 17Z'],
+        [0,'M0 0H1V45H0Z M127 0H128V45H127Z']
+      ])
+      return board(m,x,y,w,h,i)+at(x,y,g('scale('+w/128+' '+h/48+')',join))
+    }
     const j=[3,3,2,3,3,2,3][i%7]
     const light=[0,7,-4,9,-6][i%5]
     const planes=p(m,[

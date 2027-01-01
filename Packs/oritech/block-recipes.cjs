@@ -16,8 +16,9 @@ module.exports=create(contracts,require('./base.cjs'),kit=>{
   const azure=pal('171e33 1d3270 295699 397ccc 68baff d7f7ff')
   const coal=pal('16151d 22202c 33303e 444150 635d73 aa9fb7')
   const pale=pal('30283b 725977 b3a2b5 dfd4d9 fff9de ffffff')
+  const emerald=pal('10281e 11542e 1c8839 38ce52 94f681 e6ffca')
   const materials={adamant:azure,biosteel:leaf,duratium:iron,electrum:brass,energite:grape,fluxite:violet,nickel:brass,
-    platinum:aqua,steel,uranium:lime,iron:steel,carbon:coal,copper:wood,gold:amber,emerald:teal,diamond:aqua,
+    platinum:aqua,steel,uranium:lime,iron:steel,carbon:coal,copper:wood,gold:amber,emerald,diamond:aqua,
     lapis:azure,coal,silicon:iron,redstone:hot,plutonium:violet,prometheum:hot,netherite:coal,camo:leaf,sculk:teal,
     white:pale,industrial:iron,orange:amber,quartz:pale,biomass:leaf,machine:iron,reactor:steel,capacitor:aqua}
   function hue(name){
@@ -251,7 +252,8 @@ module.exports=create(contracts,require('./base.cjs'),kit=>{
         if(part==='tank')return pane
         if(/laser|ender/.test(part))return wire(tint)
         if(slender)return wire(part==='frame_side'?steel:copper)
-        if((main&&side==='north')||part==='core'||uv===leading)return name.includes('destroyer')?emitter(tint):name.includes('fertilizer')?
+        if((main&&side==='north')||part==='core'||uv===leading)
+          return name.includes('destroyer')?emitter(tint):name.includes('fertilizer')?
           plate(iron)+place(17,17,94,addonGlyph('crop',tint)):connector(copper,tint)
         return cover(iron)
       }
@@ -315,13 +317,40 @@ module.exports=create(contracts,require('./base.cjs'),kit=>{
   const rim=(m,tier)=>place(10,10,108,lens(m))+many(tier,i=>rot(360*i/tier,p(steel,[
     [1,'M48 28L52 8H76L81 28Z',3],[4,'M50 21L54 10H73L58 16Z']
   ])))+place(30,30,68,lens(teal))
-  function crop(n){
-    const art=p(leaf,[[2,'M58 128L52 77 65 33 72 78 68 128Z',3],[4,'M61 122L57 75 63 57Z']])+
-      many(n+2,i=>g('translate(64 '+(112-i*11)+') scale('+(i%2?-1:1)+' 1)',p(violet,[
-        [2,'M0 0L-36 -5 -55 -32 -23 -25Z',3],[4,'M-6 -6L-49 -28 -21 -21Z']
-      ])))+(n>2?place(43-n*4,19-n*4,40+n*8,lens(coal)+place(21,21,86,lens(violet))):'')
-    const size=49+n*15
-    return place(64-size/2,128-size,size,art)
+  // The Soul Flower has two pale stems. Minecraft's crop model repeats them in parallel planes.
+  function crop(stage){
+    const heights=[29,43,60,79,96,121]
+    const bloom=(x,height,flip)=>{
+      const stem=p(linen,[
+        [2,'M-7 129L-6 95 1 61 -4 27 4 31 11 59 3 96 7 129Z',3],
+        [4,'M-4 129L-4 96 3 65 1 80 -1 99 1 129Z M3 59L-2 30 4 39 7 58Z']
+      ])
+      const bud=p(azure,[
+        [2,'M-11 52L-27 32 -19 6 -2 16 13 3 26 22 18 46 2 55Z',3],
+        [4,'M-22 30L-16 11 -5 19 -17 22 -12 39Z M3 17L12 8 19 18Z'],
+        [1,'M-10 42L7 36 21 20 16 43 2 51Z']
+      ])
+      const petals=p(azure,[
+        [3,'M-26 38L-30 15 -11 1 8 6 24 1 29 19 19 43 -4 52Z',3],
+        [1,'M-24 31L-8 38 13 27 27 14 17 41 -4 49Z'],
+        [4,'M-26 18L-10 4 4 8 -12 12 -22 27Z M10 9L23 5 18 15 1 19Z'],
+        [5,'M-22 17L-11 7 -6 9 -19 20Z']
+      ])
+      const soul=p(aqua,[[4,'M-12 28L-17 17 -8 22 0 12 4 24 12 18 9 31 -3 35Z'],
+        [5,'M-7 29L0 21 2 29 6 27 2 33Z']])
+      const width=(.48+.096*stage)*(flip?-1:1)
+      return g('translate('+x+' '+(128-height)+') scale('+width+' '+height/128+')',
+        stem+(stage<3?bud:petals)+(stage===5?soul:''))
+    }
+    return bloom(30,heights[stage]*.88,false)+bloom(94,heights[stage],true)
+  }
+  function crystals(){
+    const shard=p(emerald,[
+      [3,'M16 128L9 42 57 2 105 16 122 128Z',5],[2,'M50 46L105 16 122 128H68Z'],
+      [1,'M82 128L89 96 98 108 103 64 120 128Z'],[4,'M9 42L57 2 105 16 54 47Z'],
+      [5,'M15 41L58 6 70 10 37 32 23 72Z']
+    ])
+    return fit(27,6,68,122,shard)+fit(0,69,53,59,shard)+fit(75,48,52,80,shard)
   }
   function ordinary(name,i,use){
     const m=hue(name)
@@ -331,11 +360,7 @@ module.exports=create(contracts,require('./base.cjs'),kit=>{
     if(name.includes('machine_core_'))return core([iron,steel,brass,teal,azure,violet,hot][+name.at(-1)-1],+name.at(-1))
     if(name.includes('nuke'))return plate(iron)+screws+place(8,8,112,lens(name==='nuke'?amber:lime))+
       many(3,n=>rot(n*120,p(iron,[[0,'M56 48L45 29 62 24 85 28 73 48Z']])) )+pin(64,64,1.72)
-    if(name==='uranium_crystal')return many(3,n=>shift(0,[26,5,32][n],
-      place(3+35*n,12,[48,62,42][n],p(lime,[
-        [3,'M17 40L61 1 99 19 115 106 63 122 21 99Z',5],
-        [1,'M63 122L71 49 99 19 115 106Z'],[5,'M17 40L61 4 89 18 42 43 25 91Z']
-      ]))))
+    if(name==='uranium_crystal')return crystals()
     if(name==='machine_frame_block')return plate(iron)+many(4,n=>rot(90*n,
       p(steel,[[3,'M0 0H23L72 61 59 68Z'],[4,'M3 0H14L46 43Z']])) )+screws
     if(name==='machine_efficiency_addon')return plate(hot)+place(11,11,106,gear(iron))
@@ -360,7 +385,8 @@ module.exports=create(contracts,require('./base.cjs'),kit=>{
   }
   function liquid(name,i,n,use){
     const m=name.includes('colorshifting')?[hot,wood,brass,lime,teal,azure,violet,leather][i>>1]:
-      name==='fluid_molten'?amber:name.includes('plasma')?hot:name.includes('pale')?pale:name.includes('strange')?violet:
+      name==='fluid_molten'?amber:name.includes('plasma')?hot:name.includes('pale')?pale:
+      name.includes('strange')?violet:
       name.includes('gas')?coal:grey
     return use('fluid')({
       color:m[3],glow:m[5],flow:name.includes('flow'),

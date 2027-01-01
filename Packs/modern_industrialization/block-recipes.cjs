@@ -80,6 +80,24 @@ module.exports=require('../../BlockGenerators/legacy/contracts.cjs')(contracts,r
     const teeth=rot(i*11,cog(m))
     const valve=rot(i*30,ring(fill))+nut(m)
     const drum=at(0,wave*4,coil(m))
+    const pilot=hot?leaf:wood
+    const controls=rail(grey,8,9,18,102)+nut(pilot,17,22,14)+nut(steel,17,41,12)+
+      around(3,j=>rail(steel,11,61+j*11,12,7,1))
+    const burner=()=>{
+      const long=id==='large_boiler',brick=id==='coke_oven'
+      const front=brick?shared.clip(bricks(color('fire_clay'))):long?coil(steel):vents(steel,6)
+      const bed=rail(steel,16,24,96,73,7,true)+inset(steel,19,27,90,64)
+      const bars=around(3,j=>rail(steel,30,48+j*13,68,7))
+      const grate=around(5,j=>rail(steel,24+17*j,84,12,20,2))
+      return body(front+bed+(hot?place(24,15,80,flame(amber,i)):bars)+grate+nut(pilot,17,15,15))
+    }
+    const column=(x,m)=>rail(steel,x,9,27,106,5,true)+rect(x+5,16,17,92,m[1])+
+      rect(x+5,hot?37:82,17,hot?71:26,m[3])+rect(x+6,19,4,79,m[5])+
+      around(5,j=>rect(x+15,27+j*16,8,3,steel[5]))
+    const terminal=mark=>body(controls+inset(steel,33,12,80,92)+place(34,18,74,mark)+rail(grey,15,104,87,9))
+    const ram=(inlet,outlet)=>rail(steel,10,0,108,17)+
+      around(2,j=>rail(inlet,21+63*j,16,23,25+5*wave))+
+      rail(outlet,12,36+5*wave,104,18)+rail(steel,13,82,102,18)+rail(steel,26,100,76,15)
     const sides=face.startsWith('overlay_side')
     const top=face.startsWith('overlay_top')
     if(sides&&id==='replicator')return body(rot(i*36,target(fill)))
@@ -89,11 +107,11 @@ module.exports=require('../../BlockGenerators/legacy/contracts.cjs')(contracts,r
     if(sides&&id==='mixer')return body(rot(i*18,fan(fill)))
     if(sides&&id==='compressor')return body(vents(m))
     if(sides&&id==='distillery')return body(coil(brass)+place(27,23,78,drop(fill)))
-    if(sides&&id==='electrolyzer')return body(bolt(fill))
-    if(sides&&id==='fluid_extractor')return body(rot(90,arrow(fill)))
+    if(sides&&id==='electrolyzer')return body(column(20,fill)+column(81,fill)+place(37,29,58,bolt(m)))
+    if(sides&&id==='fluid_extractor')return body(column(25,fill)+place(53,29,61,rot(90,arrow(fill))))
     if(top&&id==='mixer')return dial(rotor+nut(fill,64,64,53))
     if(top&&id==='assembler')return body(vents(steel)+arrow(m))
-    if(top&&id==='compressor')return body(rail(m,6,43,116,43))
+    if(top&&id==='compressor')return dial(ring(m)+place(32,32,64,oct(grey))+nut(m))
     if(top&&id==='water_pump')return dial(valve)
     if(top&&id==='diesel_generator')return dial(rotor+nut(brass,64,64,38))
     if(top&&id==='fluid_extractor')return dial(drop(fill)+rail(m,11,94,106,16))
@@ -102,27 +120,37 @@ module.exports=require('../../BlockGenerators/legacy/contracts.cjs')(contracts,r
     if(top&&id==='polarizer')return body(poly(m,3,'15 19H43V83H85V19H113V89L90 112H38L15 89',4)+
       rail(wood,14,12,30,27)+rail(teal,84,12,30,27))
     if(top&&id==='transformer')return body(coil(wood))
-    if(/furnace|boiler|coke_oven/.test(id))return body(flame(m,i)+rail(steel,14,97,100,11))
+    if(/furnace|boiler|coke_oven/.test(id))return burner()
     if(/quarry|drilling/.test(id))return body(at(0,8*wave,drill(m)))
     if(/turbine|centrifuge|mixer/.test(id))return dial(rotor)
     if(/fusion|nuclear|runic|replicator/.test(id)){
       const plasma=hot?({fusion_reactor:teal,nuclear_reactor:leaf,runic_multis:violet,replicator:cloth})[id]:steel
       return dial(rot(i*29,k.sun(3,poly(plasma,4,'-8 -8 L-39 -38 2 -56 27 -37 6 -11',4)))+nut(m,64,64,28))
     }
-    if(id==='transformer'||id==='electric_storage'||id==='hatch_energy')return body(bolt(m))
+    if(id==='transformer')return body(coil(wood)+place(20,9,88,bolt(amber)))
+    if(id==='electric_storage')return body(controls+place(27,13,91,k.battery(amber)))
+    if(id==='hatch_energy')return terminal(bolt(m))
     if(id==='smiley')return body(nut(m,39,39)+nut(m,89,39)+line('M32 84L64 102 94 84',m,6))
-    if(id==='distillation_tower'||id==='heat_exchanger')return body(drum)
+    if(id==='distillation_tower')return body(controls+column(73,fill)+column(38,hot?amber:steel))
+    if(id==='heat_exchanger')return body(column(4,fill)+column(97,hot?wood:steel)+place(32,28,66,drum))
     if(id==='vacuum_freezer')return dial(k.sun(6,line('M0 0V-50 M-13 -36L0 -22 13 -36',hot?cloth:steel,5)))
-    if(id==='chemical_reactor'||id==='electrolyzer')return body(drop(fill)+place(36,35,75,bolt(m)))
-    if(/fluid|tank|distillery|water/.test(id))return dial(at(0,6*wave,drop(fill)))
-    if(id==='packer'||id==='unpacker'||id==='hatch_item')return body(rot(id==='packer'?180:0,arrow(m)))
+    if(id==='electrolyzer')return body(rail(steel,4,82,118,30)+column(13,fill)+column(87,fill)+
+      place(32,25,64,bolt(m)))
+    if(id==='chemical_reactor')return body(controls+place(30,11,93,drop(fill)+place(36,35,75,bolt(m))))
+    if(id==='distillery'||id==='large_tank')return body(column(15,fill)+place(49,12,77,drop(fill))+
+      rail(m,55,96,54,11))
+    if(id==='hatch_fluid')return terminal(drop(steel))
+    if(/fluid|water/.test(id))return dial(at(0,6*wave,drop(fill)))
+    if(id==='hatch_item')return terminal(arrow(brass))
+    if(id==='packer'||id==='unpacker')return body(rail(grey,14,25,100,78,5,true)+
+      inset(steel,21,32,86,64)+place(21,19,85,rot(id==='packer'?180:0,arrow(m)))+nut(pilot,108,17,14))
     if(id==='wiremill')return body(wire(m))
     if(id==='macerator')return dial(teeth)
     if(id==='cutting_machine')return dial(k.sun(12,poly(m,3,'-15 -37L-2 -60 1 -45 14 -32',3))+
       place(13,13,102,oct(m))+nut(steel,64,64,38))
     if(id==='polarizer')return body(rot(-34,ring(m))+rail(m,15,50,99,23))
-    if(id==='compressor'||id==='pressurizer')return body(place(0,0,62,rot(90,arrow(m)))+
-      place(64,60,62,rot(-90,arrow(m)))+rail(steel,12,57,104,16))
+    if(id==='compressor')return body(ram(steel,m))
+    if(id==='pressurizer')return body(ram(brass,m)+place(37,58,52,ring(teal)))
     if(id==='assembler')return body(teeth+place(63,61,60,arrow(fill)))
     if(id==='diesel_generator')return dial(rotor+place(30,30,72,bolt(m)))
     throw Error(name)

@@ -8,13 +8,16 @@ const {createHash}=require('node:crypto');
 const {spawnSync}=require('node:child_process');
 const sharp=require('sharp');
 const {recipes}=require('../blocks/recipes.cjs');
+const check=require('./legacy-linkage.cjs');
 const {checkPixels}=require('../blocks/verify.cjs');
 const [destination,...names]=process.argv.slice(2);
 assert(destination&&names.length);
 const output=path.resolve(destination);
-const temporary=path.join(output,'vectors');
+const packs=require('../../Backlog/existing.json');
+assert(names.every(ns=>packs.includes(ns)));
+fs.mkdirSync(output,{recursive:true});
+const temporary=fs.mkdtempSync(path.join(output,'legacy-vectors-'));
 const digest=data=>createHash('sha256').update(data).digest('hex');
-fs.mkdirSync(temporary,{recursive:true});
 async function review(ns) {
   const gear=ns==='silentgear'||ns==='sgearmetalworks';
   const kit=require((gear?'../gear':'../../Packs/'+ns)+'/base.cjs');
@@ -48,7 +51,7 @@ async function review(ns) {
   for(const [key,record] of records) {
     const {body,w=128,h=w,scale=(w%2||h%2)?2:1}=record.art;
     const vector=kit.svg(body,w,h).replace('<svg ','<svg xmlns:xlink="http://www.w3.org/1999/xlink" ');
-    const local='vectors/'+jobs.length+'.svg';
+    const local=path.basename(temporary)+'/'+jobs.length+'.svg';
     fs.writeFileSync(path.join(output,local),vector);
     let command='file-open:'+local;
     results[key]={identity:checks.get(key).trace.digest};
@@ -67,6 +70,12 @@ async function review(ns) {
   if(jobs.length)await flush();
   const index=JSON.stringify(results);
   fs.writeFileSync(path.join(output,ns+'-render.json'),index);
-  console.log(ns,records.size,digest(index));
+  await check(ns,output,results);
 }
-(async()=>{for(const ns of names)await review(ns);})();
+(async()=>{
+  try {
+    for(const ns of names)await review(ns);
+  } finally {
+    fs.rmSync(temporary,{recursive:true,force:true});
+  }
+})();
