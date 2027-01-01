@@ -5,6 +5,7 @@ module.exports=kit=>{
  const gauges=require('./gauges.json')
  const gauge=require('../../Workshop/gauges.cjs')
  return key=>{
+  if(key.startsWith('block/'))throw Error('Missing Aether design '+key)
   if(Object.hasOwn(gauges,key))return gauge(key,gauges[key])
   const n=key.split('/').pop(),has=x=>n.includes(x),folder=x=>key.includes('/'+x+'/')
   const item=key.startsWith('item/'),index=Number(n.match(/[0-9]+$/)?.[0]||0)
