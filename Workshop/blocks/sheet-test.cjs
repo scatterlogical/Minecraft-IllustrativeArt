@@ -31,6 +31,22 @@ async function test() {
       assert(isolated.equals(await crop.raw().toBuffer()),'Adjacent frame affected '+x+','+y+' at '+size);
     }
   }
+  const collection=require('./collection.cjs');
+  const masks={test:1};
+  const motion={test:{count:2,animation:{frametime:7,frames:[0,0,1]}}};
+  const refs={keys:['test'],masks,motion,boundaries:[[4,8,[0,0,3,2,1,3,2,2,2,5,2,3]]]};
+  const [fixture]=collection(refs,face=>face('test','cutout',()=>opaque));
+  const use=name=>require('../../BlockGenerators/'+name+'.cjs');
+  const strip=fixture.draw({use,sheet});
+  assert.deepEqual(strip.mcmeta.animation,motion.test.animation);
+  for(const size of [64,128]) {
+    const alpha=await render(strip,size).extractChannel('alpha').raw().toBuffer();
+    for(let y=0;y<2*size;y++)for(let x=0;x<size;x++) {
+      const u=Math.floor(4*x/size),v=Math.floor(4*y/size);
+      const visible=(v<2&&u<3)||(v>=3&&v<5&&u>=1&&u<3)||(v>=5&&u>=2);
+      assert.equal(alpha[y*size+x],visible?255:0,'Frame mask '+x+','+y+' at '+size);
+    }
+  }
   assert.throws(()=>sheet([['a'],['b','c']]),/Non-rectangular/);
 }
 test().finally(()=>fs.rmSync(temp,{recursive:true,force:true}));

@@ -95,6 +95,9 @@ class Blocks(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'Missing binding'):
                 combine(out, size, ['mekmm'])
 
+    def test_animation_clip_and_strip_boundaries(self):
+        subprocess.run(['node', str(ROOT / 'Workshop/blocks/sheet-test.cjs')], cwd=ROOT, check=True)
+
     def test_placed_model_scope(self):
         self.assertTrue(is_block('model/tile/cable', 'powah'))
         self.assertFalse(is_block('model/tile/cable', 'unrelated'))

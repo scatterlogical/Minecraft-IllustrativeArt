@@ -22,6 +22,17 @@ The archwood effects use the source playback sequences. The urn, shrine, mirror,
 original occupied regions to bound new drawing. Verify installed lenses, changing prism angles, glow layers
 and the full animation cycles in the client.
 
+### Correction after the assembled urn check
+
+I missed a hole in the Everfull Urn during the first review. The clip applied a 16 by 32 strip to each
+square frame. Projecting the model revealed the lower part of the pot floating below its body. The common
+collection reader now splits a strip mask at the physical frame boundaries, even when a run crosses the cut.
+I also placed the ceramic rim, opening, neck and foot into their separate slots. I viewed both drawn frames
+on the model, including the repeated first frame in the playback sequence. The 250 comparable solid regions
+passed at both sizes and the 179 other texture files were unchanged at each size. The same error would affect
+the eight Everything Copper lanterns. No other registered non-square masks were paired with motion in the
+model-input files scanned at this checkpoint.
+
 ## Productive Trees 1.21.1-1.1.1
 
 2,270 generated block paths and one native empty sprite. I inspected blockstates, fruit parents, the separate

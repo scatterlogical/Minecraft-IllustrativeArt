@@ -13,6 +13,20 @@ function deduplicate(body) {
   });
 }
 
+// reference.collect records alpha runs in source pixels over the *whole* strip.
+// Intersect each run with this frame before scaling its coordinates to the drawing.
+function frameBounds(bounds,frames,index,key) {
+  const [width,height,runs]=bounds;
+  if(frames===1||width===height)return bounds;
+  if(height!==width*frames)throw Error('Mask layout disagrees with animation '+key);
+  const start=index*width,end=start+width,local=[];
+  for(let j=0;j<runs.length;j+=4) {
+    const y=runs[j+1],top=Math.max(y,start),bottom=Math.min(y+runs[j+3],end);
+    if(bottom>top)local.push(runs[j],top-start,runs[j+2],bottom-top);
+  }
+  return [width,width,local];
+}
+
 module.exports=function collection(references,design) {
   const entries=[];
   const seen=new Set();
@@ -30,7 +44,7 @@ module.exports=function collection(references,design) {
         if(!mask)return art;
         if(typeof art!=='string')throw Error('Expected one UV face '+key);
         const bounds=references.boundaries[mask-1];
-        return context.use('composition/bounds').clip(art,bounds);
+        return context.use('composition/bounds').clip(art,frameBounds(bounds,frames,i,key));
       };
       if(!timeline)return draw(0);
       const strip=context.sheet(Array.from({length:frames},(_,i)=>[draw(i)]));

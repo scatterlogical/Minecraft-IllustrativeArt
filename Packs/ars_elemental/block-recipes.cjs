@@ -105,10 +105,23 @@ module.exports=collection(contract,face=>{
     for(let i=0;i<8;i++)body+=turn(i*45,polygon([[62,65],[56,43],[65,24],[70,44],[68,62]],'ffdf68'));
     return body+fruit(64,62,'fff286',15);
   });
-  open('everfull_urn',({use})=>use('ceramic')({color:'905041',depth:21})+
-    use('hardware').strap(0,67,95,6,'db9d5c',15));
-  open('everfull_urn_0',({use},i)=>use('core').rectangle(0,0,128,128,'955946')+
-    use('hardware').strap(0,30+i*4,96,8,'d59671',17));
+  open('everfull_urn',({use})=>{
+    const {bevel,rectangle}=use('core');
+    const {strap,tube}=use('hardware');
+    return rectangle(0,0,128,128,'98523d')+bevel(0,0,72,72,0,6,'aa6350',26)+
+      strap(-4,64,80,8,'b4794f',18)+bevel(0,72,56,56,0,6,'9b5442',25)+
+      bevel(11,83,34,34,6,5,'401f27',-24)+strap(53,72,55,16,'c4794e',25)+
+      tube(56,88,48,32,'8e4738',25);
+  });
+  open('everfull_urn_0',({use},i)=>{
+    const {rectangle,bevel,polygon}=use('core');
+    const {strap}=use('hardware');
+    const band=i?'ce8560':'b26a50';
+    return rectangle(0,0,128,128,'94503f')+bevel(0,0,96,72,0,5,'ac6150',21)+
+      strap(-4,6,104,9,'cb8458',19)+strap(-4,59,104,8,'7d4135',19)+
+      polygon([[0,31],[25,31],[45,46],[72,23],[85,32],[96,32],[96,39],
+        [82,39],[72,32],[45,55],[23,38],[0,38]],band);
+  });
   for(let i=0;i<3;i++){
     open('yellow_archwood_leaves'+(i?'_'+i:''),({use})=>use('foliage')({
       form:'maple',color:'caa724',size:1.04,seed:15+i*28,density:6,variation:40
