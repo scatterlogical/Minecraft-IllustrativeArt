@@ -85,3 +85,27 @@ The two production renders passed the workshop checks. All 917 aspect ratios mat
 masks matched the source at an alpha threshold of 128 in both sizes. The 16 shelf overlays have newly drawn
 silhouettes. Both sizes preserved all 60 non-block paths byte for byte. The preview uses textured cuboids
 with a fixed camera, without client lighting, dynamic item stacks or the full set of wood and dye combinations.
+
+### Hex Casting compatibility tracks
+
+These five files are supplied by Railways 0.2.1. I checked HexCastingTrackCompat, the edified track
+parents, the ascending material map, the stock sprites and the vanilla BDcraft rail. I used the same
+32-unit track layout as Steam 'n' Rails, with purple sleepers and the portal fade. I inspected all five
+full sheets, then added opaque end-cap corners and the extra narrow strip at the right of the edified
+portal. Both resolutions passed the workshop checks and all six non-block entries matched at both sizes.
+An isolated stock texel outside the standard rail strips is left clear. I did not test portal travel.
+
+### Dyenamics 3.5.0
+
+I checked the 180 sprite definitions, candle variants, glass pane edges, carpet and glazed facing models
+and the shulker renderer. Its box texture here is the particle. The entity uses a separately selected sheet.
+The mod supplies the same 18 dyes as the furniture set. I reused that palette, studied the vanilla dyed
+materials, and drew 18 individual glazes from the stock motifs. I inspected all of those at 128x plus
+the material and wax families. I added broad reflections to the fired glaze after the first pass and
+continued the glass diagonals onto opposite edges. I checked the updated glazes and dye samples again.
+
+Both production sizes passed, including lit and unlit candle distinctions and matching silhouettes.
+The glass reflection silhouettes and opacity intentionally differ from the flat stock panes.
+All 90 unrelated assets matched in each size. The mod points to vanilla candle template parents.
+Those parent JSONs were unavailable locally. I used the original wick and body bounds and inspected
+the sheets. I did not verify the four candle counts in a client or every combination of rotated tiles.

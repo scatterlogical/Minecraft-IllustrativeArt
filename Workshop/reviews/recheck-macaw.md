@@ -65,3 +65,14 @@ planks. I examined the full faces by design at 128x including soil, gravel, podz
 bond and moss. Both production sizes passed, including 4,784 fully covered explicit regions. The check
 excluded two references outside the pack and 52 partial or subpixel regions. I did not test every material
 in both stair orientations or playtest the mod.
+
+## Bridges 3.1.2
+
+The seven local textures supply the iron plate, mesh deck, X brace, horizontal and hanging leads, stepped
+lead and red wood. I resolved the iron middle, pillar and rope parents and compared the faces with the
+chain, log, plank and metal references. The stair and level ropes sample different vertical intervals.
+I corrected the lower branch of each rope loop and rotated the grain on the stripped wood after the first
+export. The new iron span, pier, oak level span and oak stair were projected alongside the pinned models.
+The remaining wood on those assemblies comes from Minecraft references in the models. Both exports matched
+all seven source silhouettes, all 169 solid regions and the three unrelated files. I did not test a bridge
+spanning multiple chunks in a client.
