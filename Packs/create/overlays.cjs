@@ -1,7 +1,10 @@
 'use strict';
 const {parts,register}=require('./parts.cjs');
 
-function controls(t,key) {
+function controls(t,key,ctx) {
+  if(['smart_pipe_1','smart_pipe_2','valve_closed','valve_open'].includes(key)) {
+    return ctx.use('legacy/hydraulics').fitting(t,key);
+  }
   const {plate,stud,line,box,facet,rail,lamp,rod,wooden,rim,round,hub,drum,timber,place,grid,gel,
     copper,oak,brass,iron,steel,black,off,on,violet,turn,polygon,rectangle,rolled,dark,shade,clip}=t;
   const active=key.endsWith('_powered')||key.endsWith('_on');
@@ -94,8 +97,6 @@ function controls(t,key) {
     box(0,5,14,8,steel)+rail(0,13,16,3,steel);
   if(key==='schematic_table_top')return wooden(0,2,16,12,dark);
   if(key==='schematicannon')return drum(0,0,12,8,steel)+plate(0,8,8,8,black,iron);
-  if(key==='smart_pipe_1')return plate(3,3,10,10,copper,brass);
-  if(key==='smart_pipe_2')return rail(0,0,6,7,copper)+rail(7,0,9,8,brass)+rail(0,8,8,8,copper)+plate(8,8,8,8,brass,oak);
   if(key==='smart_pipe_3')return box(3,3,10,10,'743324',-22);
   if(key==='spout_nozzle')return rail(4,0,8,4,copper)+drum(4,4,8,10,'383332')+rail(5,14,6,2,black);
   if(key.startsWith('sticker_side')) {
@@ -120,11 +121,6 @@ function controls(t,key) {
     if(key.includes('dual'))body+=t.move(0,-13,arrow)+turn(180,t.move(0,-13,arrow));
     else body+=key.includes('station')?rail(5,4,6,1,steel)+t.move(0,14,arrow):arrow;
     return body;
-  }
-  if(key.startsWith('valve_')) {
-    const open=key.endsWith('open');
-    return plate(2,2,12,12,'f3e1c0',oak)+rail(7,3,2,10,open?off:on)+rail(3,7,10,2,open?'6db657':'263826')+
-      round(8,8,1.7,copper);
   }
   throw Error('No control '+key);
 }

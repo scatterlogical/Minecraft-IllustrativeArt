@@ -4,6 +4,9 @@ const {parts,register}=require('./parts.cjs');
 function utility(t,key,ctx) {
   const {box,rail,wooden,plate,aperture,drum,round,hub,line,stud,facet,rim,rod,lamp,gel,timber,place,shade,
     black,brass,steel,iron,copper,dark,oak,grid}=t;
+  if(['boiler_gauge','engine','fluid_valve','pipes','pipes_connected','pump'].includes(key)) {
+    return ctx.use('legacy/hydraulics').fitting(t,key);
+  }
   const glass='a6c9cd';
   if(key==='basin')return plate(0,0,16,14,iron,iron)+hub(8,2,1.5,steel)+rail(18,0,12,14,iron)+
     rail(2,14,12,2,steel)+rim(0,16,16,16,iron)+plate(18,18,12,12,black,iron);
@@ -13,14 +16,6 @@ function utility(t,key,ctx) {
       rail(1,5,14,2,iron)+rail(1,14,14,2,iron)+rail(18,16,12,4,iron)+plate(18,20,12,12,iron,black)+
       rail(30,16,2,16,black);
     for(const x of [1,12])body+=rail(x,5,3,11,iron);
-    return body;
-  }
-  if(key==='boiler_gauge') {
-    let body=rim(1,1,14,14,copper)+rim(2,2,12,12,glass)+rail(6,8,4,7,copper)+rail(3,11,10,2,copper)+
-      plate(1,17,14,14,'f6e7c6',copper)+facet([[2,18],[8,27],[2,27]],'597fa8')+
-      facet([[8,27],[14,18],[14,27]],'9d302b')+rail(1,27,14,4,copper)+rail(30,8,1,7,iron);
-    for(const x of [17,21,25])for(const y of [1,17])body+=rail(x,y,3,14,copper);
-    for(let i=0;i<7;i++)body+=stud(8+5*Math.cos(i*Math.PI/6),25-5*Math.sin(i*Math.PI/6),0.4,iron);
     return body;
   }
   if(key==='chute')return plate(0,0,16,16,iron,black)+rim(3,2,10,12,glass)+rail(16,0,16,8,iron)+
@@ -42,12 +37,6 @@ function utility(t,key,ctx) {
     return place(1,1,30,14,grid())+place(1,17,14,14,grid())+place(17,16,14,16,grid())+
       (side?rail(1,4,30,3,'9a49a5')+rail(1,20,14,3,'9a49a5'):round(24,24,3,'995198'));
   }
-  if(key==='engine')return drum(3,1,10,12,copper)+rail(1,13,14,3,copper)+plate(14,1,8,8,copper,copper)+
-    hub(18,5,2,copper)+plate(20,2,8,10,copper,copper)+stud(24,7,1.4,copper)+
-    plate(1,17,14,14,copper,copper)+plate(19,19,10,10,'582221',copper);
-  if(key==='fluid_valve')return rim(2,2,12,12,copper)+rim(3,3,10,10,glass)+rail(15,2,2,12,copper)+
-    [0,90,180,270].map(a=>t.turn(a,rail(3,3,2,2,glass))).join('')+
-    aperture(17,2,13,12,copper)+rail(4,15,7,1,iron)+plate(2,18,12,12,'4c201e',copper);
   if(key==='gauge') {
     let body=plate(0,0,16,14,steel,steel)+rail(0,16,10,2,steel)+rail(0,18,16,2,steel)+aperture(0,20,12,12,oak)+
       plate(18,10,10,10,iron,steel)+timber(18,20,14,12)+rail(15,21,1,11,steel)+rail(27,8,5,1,black);
@@ -60,14 +49,6 @@ function utility(t,key,ctx) {
   if(key==='hatch')return plate(0,0,16,18,iron,steel)+rail(7,3,2,14,black)+rail(18,3,2,14,iron)+
     rail(21,4,2,12,steel)+rail(29,4,3,11,steel)+plate(3,19,12,11,iron,steel)+rail(19,19,11,11,iron)+
     stud(9,23,1);
-  if(key==='pipes')return drum(0,0,8,16,copper,0)+drum(8,0,8,16,copper)+plate(24,16,8,6,copper,copper)+
-    plate(2,22,10,10,copper,copper)+rail(18,22,3,10,copper)+plate(22,22,10,10,'4c2020',copper);
-  if(key==='pipes_connected') {
-    let body=plate(16,0,16,16,copper,copper)+hub(24,8,4,copper)+rail(0,16,8,8,copper)+rail(8,16,8,8,copper)+
-      plate(24,16,8,8,black,copper);
-    for(const x of [0,8])for(const y of [0,8])body+=box(x,y,8,8,copper);
-    return body;
-  }
   if(key==='portable_fluid_interface')return drum(2,0,12,7,copper)+plate(16,0,16,16,iron,copper)+
     plate(0,18,16,14,copper,copper)+plate(17,16,14,14,'552425',copper)+rail(17,30,14,2,copper);
   if(key==='portable_storage_interface') {
@@ -75,8 +56,6 @@ function utility(t,key,ctx) {
     for(const x of [2,18])body+=drum(x+1,0,10,7,iron)+plate(x,7,12,9,iron,black)+lamp(x+3,8,6,2,x===18);
     return body+rail(31,1,1,12,steel);
   }
-  if(key==='pump')return plate(0,0,12,12,'562024',copper)+rail(13,0,3,12,copper)+rail(0,13,18,3,steel)+
-    rail(20,13,10,3,steel)+plate(0,18,18,10,iron,steel)+plate(20,18,10,5,steel,iron);
   if(key==='spout')return drum(2,0,12,16,copper)+plate(5,4,5,8,iron,glass)+rail(17,4,14,8,iron)+
     rail(22,1,4,14,iron)+plate(17,17,14,14,copper,steel)+drum(1,18,14,12,copper)+rail(6,19,4,10,iron);
   throw Error('Unknown device '+key);

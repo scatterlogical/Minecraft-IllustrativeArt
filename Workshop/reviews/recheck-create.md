@@ -36,3 +36,9 @@ The ordered filename and PNG hash fingerprints from this review are
 - 64x `f946df8f7c928a01f64a3d9aab231c5ff551240e45e74b96fff88bbae2fb2f29`
 
 The digests include the [shared rail fastening recheck](recheck-track-compat.md).
+
+During the Bits 'n' Bobs migration I moved 23 hydraulic and tank drawings into legacy/hydraulics
+to support dyeable parts. I compared all 977 generated art objects with the same shared rail code
+before and after the extraction. They matched exactly. I rerendered the 23 affected paths and the
+PNGs matched byte for byte at 128x and 64x. The optional Create check in check_bits_n_bobs.py
+locks the undyed outputs.

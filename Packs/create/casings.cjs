@@ -38,25 +38,6 @@ function casing(ctx,key,linked) {
   return linked?connected(ctx.sheet,creative?'rectangle':'omni',draw):draw(0);
 }
 
-function tank(ctx,kind,linked) {
-  const {connected,copper,violet,rolled,surround,rectangle,shade,turn,polygon}=kit(ctx);
-  const metal=kind==='creative_fluid_tank'?violet:copper;
-  const inner=kind==='fluid_tank_inner',top=kind==='fluid_tank_top';
-  function draw(mask) {
-    if((inner||top)&&Boolean(mask&10)!==Boolean(mask&5))return '';
-    let body=rolled(shade(metal,inner?0:-5));
-    if(!inner&&!top)for(let x=14;x<128;x+=26)body+=rectangle(x,0,5,128,shade(metal,8));
-    if(top) {
-      for(let i=0;i<4;i++)if(!(mask&1<<i)&&!(mask&1<<((i+1)%4))) {
-        body+=turn(i*90,polygon([[110,10],[121,10],[70,62],[61,62]],shade(metal,-29))+
-          polygon([[110,10],[116,10],[65,62],[58,62]],shade(metal,23)));
-      }
-    }
-    return body+surround(mask,metal,top?19:inner?11:16,!inner);
-  }
-  return linked?connected(ctx.sheet,'rectangle',draw):draw(0);
-}
-
 function machine(ctx,name) {
   const {rectangle,bevel,shade,slab,plank,oak,dark,steel,iron,brass,black,gel,casing,panel,fit,turn,strap,bolt,
     tube,bearing,surround,fill,signal,board,polygon}=kit(ctx);
@@ -127,20 +108,12 @@ module.exports=function casings(add) {
       omni?{layout:'Create',borders:true}:{});
   }
   for(const name of ['fluid_tank','fluid_tank_top','fluid_tank_inner','creative_fluid_tank']) {
-    add(name,ctx=>tank(ctx,name));
-    add(name+'_connected',ctx=>tank(ctx,name,true),name.endsWith('tank')?'opaque':'cutout');
+    add(name,ctx=>ctx.use('legacy/hydraulics').tank(ctx,kit(ctx),name));
+    add(name+'_connected',ctx=>ctx.use('legacy/hydraulics').tank(ctx,kit(ctx),name,true),
+      name.endsWith('tank')?'opaque':'cutout');
     if(name.endsWith('tank'))for(const single of [true,false]) {
-      add(name+'_window'+(single?'_single':''),ctx=>{
-        const {tube,strap,polygon}=kit(ctx);
-        const h=single?64:128,color=name.startsWith('creative')?'bf87ce':'b0d0d0';
-        let body=tube(0,0,8,h,color,21)+tube(56,0,single?8:16,h,color,21)+
-          strap(0,0,64,8,color,21)+strap(0,h-8,64,8,color,21);
-        if(!single)body+=tube(120,0,8,128,color,21);
-        if(!single||name==='fluid_tank')body+=polygon([[7,7],[20,7],[7,22]],color)+
-          polygon([[56,h-7],[40,h-7],[56,h-24]],color)+
-          polygon([[56,8],[40,8],[56,22]],color)+polygon([[7,h-8],[21,h-8],[7,h-22]],color);
-        return body;
-      },'cutout');
+      add(name+'_window'+(single?'_single':''),
+        ctx=>ctx.use('legacy/hydraulics').window(kit(ctx),name,single),'cutout');
     }
   }
   for(const key of ['andesite_encased_cogwheel_side','brass_encased_cogwheel_side','crafter_side']) {

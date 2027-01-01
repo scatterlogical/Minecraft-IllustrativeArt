@@ -36,7 +36,8 @@ function door(t,type,side) {
     reflection(6.2,7.2);
 }
 
-function fittings(t,key) {
+function fittings(t,key,ctx) {
+  if(key==='glass_fluid_pipe')return ctx.use('legacy/hydraulics').fitting(t,key);
   const {plate,box,line,rail,timber,wooden,brass,copper,steel,iron,oak,dark,black,aperture,facet,stud,hub,
     rim,round,turn,fill,plank,bar,rod,strap,casing,board,fit}=t;
   if(['axis','cogwheel_axis'].includes(key))return rail(6,0,4,16,steel);
@@ -97,8 +98,6 @@ function fittings(t,key) {
     return body;
   }
   if(key==='waterwheel_metal')return rail(0,0,3,12,iron)+stud(1,4)+stud(1,8)+plate(10,0,6,8,iron,iron);
-  if(key==='glass_fluid_pipe')return rail(0,0,16,2,copper)+rail(0,6,16,4,copper)+rail(0,14,16,2,copper)+
-    rail(0,9,3,6,copper)+rail(13,9,3,6,copper)+rail(3,7,10,1,'9cbac2')+rim(2,9,12,7,'a7c7c9');
   if(key==='item_drain_side')return plate(0,3,16,13,copper,copper)+rail(0,3,16,2,iron);
   if(key==='depot_side')return wooden(0,5,16,11);
   if(key==='depot_top')return plate(1,0,14,16,iron,steel)+box(5,4,6,7,iron,-22);
