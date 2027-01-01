@@ -33,8 +33,8 @@ function gleam(ctx,frame,level=6) {
 function amberShell(ctx) {
   const {compose,ripples,trim}=ctx.use('surface');
   const {turn}=ctx.use('core');
-  const body=compose({body:turn(90,ripples('e38929',24,5,.68,.28,0)),opacity:.4},
-    {body:trim({width:6,color:'f9b04e',depth:28}),opacity:.69});
+  const body=compose({body:turn(90,ripples('e38929',24,5,.68,.28,0))+
+    trim({width:6,color:'f9b04e',depth:28}),opacity:.6});
   // Scope the parent replacement to this child. A parent that hardcodes honey bypasses all three slots.
   const elements=[0,1].map(offset=>{
     const faces={};
@@ -107,7 +107,7 @@ module.exports=collection(inputs,face=>{
   });
   face('gleam_gel_block','translucent',ctx=>ctx.use('surface').compose({opacity:.62,
     body:ctx.use('rock')({color:'ceceae',count:18,variation:9,depth:19,rounded:.55})}));
-  face('crystallized_amber_inner','translucent',ctx=>ctx.use('surface').compose({opacity:.6,
+  face('crystallized_amber_inner','translucent',ctx=>ctx.use('surface').compose({opacity:140/255,
     body:ctx.use('rock')({color:'ce7628',stretch:.7,variation:11,depth:31,count:18})}));
   face('crystallized_amber_outer','translucent',amberShell);
   face('otherside_portal','translucent',(ctx,i,t)=>portal(ctx,t));

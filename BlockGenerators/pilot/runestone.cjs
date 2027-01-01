@@ -38,8 +38,13 @@ function brick(cracked,tiled) {
   return course+compose({body:stone(),opacity:0.37});
 }
 function frame(x,y,w,h,color,lip=6,depth=32) {
-  return compose({body:bevel(x,y,w,h,lip,lip*0.6,color,depth),
-    mask:outline([[x+lip,y+lip],[x+w-lip,y+lip],[x+w-lip,y+h-lip],[x+lip,y+h-lip]]),reverse:true});
+  const north=shade(color,depth),south=shade(color,-depth);
+  const west=shade(color,0.58*depth),east=shade(color,-0.64*depth);
+  return move(x,y,polygon([[0,0],[w,0],[w-lip,lip],[lip,lip]],north)+
+    polygon([[0,0],[lip,lip],[lip,h-lip],[0,h]],west)+
+    polygon([[0,h],[lip,h-lip],[w-lip,h-lip],[w,h]],south)+
+    polygon([[w,0],[w,h],[w-lip,h-lip],[w-lip,lip]],east)+
+    polygon([[0,0],[w,0],[w-lip*0.3,lip*0.3],[lip*0.3,lip*0.3]],color,0.65));
 }
 function carved(type) {
   const arcane=type==='arcane'||type==='altar',metal=type!=='plain';

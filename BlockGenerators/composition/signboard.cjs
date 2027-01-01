@@ -2,12 +2,13 @@
 const timber=require('../timber.cjs');
 const {group,move,rectangle,shade,polygon}=require('../core.cjs');
 const {strapFace}=require('../hardware.cjs');
-const {path}=require('../surface.cjs');
+const {path,compose}=require('../surface.cjs');
 // Sign and hanging sign unwraps use a 64 by 32 model grid. Keep the writing surface subdued.
 module.exports=function signboard({color,post,chain='4a4b53',hanging=false,seed=77}) {
   function panel(x,y,w,h) {
-    return move(x,y,group('scale('+w/128+' '+h/128+')',
-      timber({color,grain:1,depth:9,seed,boards:2,groove:4})));
+    const mask='M'+x+' '+y+'h'+w+'v'+h+'h-'+w+'Z';
+    const grain=timber({color,grain:1,depth:9,seed,boards:2,groove:4});
+    return compose({mask,body:move(x,y,group('scale('+w/128+' '+h/128+')',grain))});
   }
   const board=(y,width,h)=>{
     let wood=rectangle(2,y,2*width,2,shade(color,7))+rectangle(0,y+2,width*2+4,h,post);

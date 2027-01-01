@@ -86,7 +86,8 @@ function shoot(ctx,{dark=false,tendril=false,roots=false,berries=false,tip=false
     const spurs=[[a,29+anchor,dir],[b,end*.62,-dir]];
     if(!tip)spurs.push([x-dir*5,94,dir]);
     for(const [j,[u,v,side]] of spurs.entries()) {
-      const light=tendril&&frame===j?shade(glow,86):glow;
+      const pulse=tip?[[87,0],[36,18],[0,87],[0,12]]:[[87,3,0],[4,87,3],[0,3,87],[0,0,13]];
+      const light=tendril?shade(glow,pulse[frame][j]):glow;
       const blade=polygon([[-2,-3],[11,-9],[20,-6],[17,2],[6,7],[0,3]],shade(stem,-12))+
         polygon([[0,0],[11,-9],[18,-6],[10,0]],light)+polygon([[0,1],[18,-6],[11,4]],shade(light,-25));
       body+=move(u,v,group('scale('+side+' 1)',blade));
@@ -106,7 +107,7 @@ module.exports=function living(face) {
   }
   for(const stripped of [false,true]) {
     const prefix=stripped?'stripped_':'';
-    face(prefix+'echo_log','opaque',ctx=>ctx.use('timber')({seed:18,bark:true,boards:stripped?3:6,
+    face(prefix+'echo_log','opaque',ctx=>ctx.use('timber')({seed:18,bark:true,angle:90,boards:stripped?3:6,
       depth:stripped?9:18,color:stripped?'afb590':'615e73',grain:stripped?1:3}));
     face(prefix+'echo_log_top','opaque',ctx=>ctx.use('timber')({seed:18,color:stripped?'b6bc98':'989d80',
       endgrain:true,depth:18,turns:4.1})+(stripped?'':ctx.use('surface').trim({color:'5a5869',width:12})));
@@ -121,9 +122,20 @@ module.exports=function living(face) {
   face('echo_leaves','cutout',(ctx,i)=>ctx.use('foliage')({form:'spear',seed:63,
     size:.92,density:7,color:i?'7660c9':'543390',variation:44}));
   face('echo_sapling','cutout',ctx=>{
-    const {polygon,group,move}=ctx.use('core');
-    return polygon([[53,128],[61,76],[31,48],[67,65],[74,31],[81,71],[70,93],[69,128]],'565069')+
-      move(18,6,group('scale(.7 .54)',ctx.use('foliage')({form:'broad',color:'7152ed',density:6})));
+    const {polygon,group,move,shade}=ctx.use('core');
+    const {carving,carved}=ctx.use('ribbon');
+    const {ribbon}=carving(56,.56);
+    let body=carved(ribbon([[58,132,1.3],[66,89],[58,71],[71,24,.3]],13),'635871',21);
+    for(const [x,y,angle,scale] of [[66,41,-16,1.1],[60,69,-62,1.34],[61,74,54,1.38],
+      [53,66,-33,1.04],[67,56,44,1.08],[67,86,72,.86],[60,80,-69,.82],[60,67,10,.97]]) {
+      const color=shade('6a45ce',angle/4);
+      const leaf=polygon([[0,5],[-11,-9],[-9,-24],[0,-35],[9,-22],[13,-8]],shade(color,-52))+
+        polygon([[0,3],[-10,-10],[-7,-23],[0,-32],[9,-19],[10,-8]],color)+
+        polygon([[0,2],[-10,-10],[-7,-23],[0,-32],[-2,-14]],shade(color,40))+
+        polygon([[0,1],[-3,-12],[0,-19]],'b69aff');
+      body+=move(x,y,group('rotate('+angle+') scale('+scale+')',leaf));
+    }
+    return body;
   });
   face('glowing_flowers_stem','cutout',ctx=>ctx.use('core').bevel(0,32,8,24,0,2,'a9b3b6',28));
   face('glowing_flowers','cutout',ctx=>[[98,97,20],[34,55,24],[43,100,13],[68,29,12],[108,52,11]]

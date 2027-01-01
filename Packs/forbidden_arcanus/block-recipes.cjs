@@ -162,3 +162,39 @@ for(let i=0;i<3;i++)map('black_hole_aura_'+i,c=>({
   body:c.use('core').group('scale(2)',forge(c).aura(i)),w:256,h:256}));
 for(const top of [false,true])loop('whirlwind_'+(top?'top':'side'),top?6:16,
   {interpolate:true,frametime:1},(c,i)=>forge(c).whirlwind(top,i));
+
+for(const [name,color] of [['deorum','ce8c29'],['runic','999bbb'],['dark_runic','4a374c']]) {
+  cut(name+'_glass',c=>relic(c).glass(color,name==='deorum'));
+  map(name+'_glass_pane_top',c=>c.use('hardware').tube(56,0,16,128,color,20));
+}
+map('deorum_chain',c=>relic(c).chain());
+for(const soul of [false,true])loop('deorum_'+(soul?'soul_':'')+'lantern',3,{frametime:8},
+  (c,i)=>relic(c).lantern(soul,i));
+for(const part of ['top','bottom','side'])map('utrem_jar/utrem_jar_'+part,c=>relic(c).jar(part));
+map('mortar',c=>relic(c).mortar());
+for(const top of [true,false])map('arcane_dragon_egg_'+(top?'top':'side'),c=>relic(c).egg(top));
+for(const part of ['back','bottom','front','side','top','inside','research_desk_back','research_desk_side']) {
+  map('desk/'+(part.startsWith('research')?'':'desk_')+part,c=>relic(c).desk(part));
+}
+for(const part of ['inside','front','back','side'])map('forbiddenomicon/forbiddenomicon_'+part,
+  c=>relic(c).bookEnd(part));
+for(const variant of ['','aurealic','eternal','cracked','fragmented','fading']) {
+  map('obsidian_skull/'+(variant?variant+'_':'')+'obsidian_skull',c=>relic(c).skull(variant));
+}
+loop('quantum_core',2,{interpolate:true,frametime:14},(c,i)=>{
+  const {move}=c.use('core'),{quantum}=relic(c);
+  return quantum(0,!!i)+move(64,0,quantum(1,false))+move(0,64,quantum(2,!!i));
+});
+loop('quantum_injector',5,{frametime:6,interpolate:true,
+  frames:[0,0,0,1,1,0,0,0,0,0,2,2,0,0,0,0,0,3,3,0,0,0,0,0,4,4,0,0]},(c,i)=>{
+  let body='';
+  for(let j=0;j<4;j++)body+=c.use('core').move(j%2*64,(j>>1)*64,relic(c).quantum(j,i===j+1));
+  return body;
+});
+extra('entity/forbiddenomicon',c=>relic(c).book());
+extra('entity/lost_soul/lost_soul',c=>relic(c).soul());
+extra('entity/quantum_injector',c=>relic(c).injector(false));
+extra('entity/quantum_injector_layer',c=>relic(c).injector(true));
+for(const name of ['inner/union','outer/pure','inner/origin','outer/pactum','valid_ritual_indicator']) {
+  extra('effect/magic_circle/'+name,c=>forge(c).circle(name));
+}
