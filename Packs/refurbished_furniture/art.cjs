@@ -1,7 +1,7 @@
 module.exports=kit=>{
  const f=require('../../Workshop/joinery.cjs')(kit)
- const {at,plate,paint,fill,path,repeat,rot,gem,ring,pin,board,boards,place,round}=f
- const {d,h,b,q,s,a,u,j,l,w,t,v}=f.c
+ const {at,plate,paint,path,repeat,rot,gem,ring,pin,place,round}=f
+ const {d,h,b,q,s,a,j,l,w}=f.c
  const food=key=>{
   const jam=key.includes('sweet')?j:a
   if(key.endsWith('_jam'))return f.jar(jam)
@@ -36,19 +36,6 @@ module.exports=kit=>{
    if(name==='wrench')return rot(39,plate(s,55,32,18,87)+path(s,3,'M36 12V42L64 57 92 40V12L68 33 58 31Z',5))
    return food(name)
   }
-  if(name==='door_mat')return f.cushion(h)+f.four(plate(q,22,14,84,6,2))
-  if(name==='doorbell')return plate(b,0,0,128,128,15)+ring(d,64,64,1.37)+round(q,64,64,.73)
-  if(name.endsWith('plate'))return f.pottery(({apricity:b,cerulean:u,tuscan:w,stardust:v})[name.split('_')[0]]||q,
-   name)
-  const m=f.color(f.swatches,key)
-  if(name.endsWith('lightswitch'))return fill(m,3)+plate(m,3,3,122,122)+plate(s,40,22,48,84,8,true)+plate(q,44,26,40,54)
-  if(name.endsWith('ceiling_light'))return fill(m,3)+plate(m,0,0,128,128,8)+round(q,64,64,1.24)
-  if(name.endsWith('crate'))return boards(m,5)+rot(45,board(m,-20,53,168,22))+f.four(board(m,0,0,128,16)+pin(8,8,.76))
-  if(name.endsWith('sofa')||name.endsWith('stool'))return f.cushion(m)
-  if(name.endsWith('drawer'))return f.cabinet(m,key,3)
-  if(/cabinet/.test(name))return f.cabinet(m,key,1,2)
-  if(name.endsWith('cutting_board'))return rot(90,boards(m,7))+path(m,1,'M12 33L54 69 27 40 96 79Z')
-  if(name.endsWith('chair'))return rot(90,boards(m,5))
-  return f.surface(m,key)
+  throw Error('No item art for '+key)
  }
 }
