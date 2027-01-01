@@ -1,5 +1,4 @@
 {
-  "block/flower/xychorium_gem_flower": {"kind":"alloy","grid":[32,160,1,1],"dye":"o40","poses":["b55bdcb0c04262"]},
   "item/essence/xychorium_gem_essence": {"kind":"alloy","grid":[16,80,1,1],"dye":"g4","poses":["81b65eec57daa8"]},
   "item/seeds/xychorium_gem_seeds": {"kind":"alloy","grid":[16,80,1,1],"dye":"g4","poses":["e991d3ffbe2069"]}
 }
