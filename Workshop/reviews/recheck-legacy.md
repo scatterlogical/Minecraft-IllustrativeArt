@@ -134,3 +134,8 @@ sgearmetalworks 2d1950cc72b054c1289131c283ced178211a3f319718834358211e236f08fb01
 silentgear 2dbb7277b12ca55f3075994aee049d8bce8d42e293aed317bf49eec5deacee97
 sophisticatedstorage 943e24182d043524728521bb59075b6c858035bf6b5ae074693b2a66132de63a
 ```
+
+A subsequent isolated master-build check found an absent frame sequence represented as an explicit
+undefined property in Silent Gear's in-memory contract. Omitted that property when using the default
+sequence. Both production packages now pass, including the ten animations. The active alloy forge
+retains interpolation and ten ticks per frame with the default sequence.

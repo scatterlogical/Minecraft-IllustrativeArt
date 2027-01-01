@@ -128,7 +128,9 @@ function machines(kit){
   const repeat = (n,draw) => Array.from({length:n},(_,i)=>draw(i)).join('')
   function animate(name,count,frametime,draw,interpolate=false,frames) {
     const body = repeat(count,i=>shift(0,128*i,clip(name+i,'M0 0H128V128H0Z',draw(i))))
-    result[key(name)]={body,w:128,h:128*count,mcmeta:{animation:{frametime,interpolate,frames}}}
+    const animation={frametime,interpolate}
+    if(frames!==undefined)animation.frames=frames
+    result[key(name)]={body,w:128,h:128*count,mcmeta:{animation}}
   }
   const plate = (p,i,x,y,w,h) => paint(p,[[i,'M'+x+' '+y+'h'+w+'v'+h+'h-'+w+'Z']])
   const forge = '191721 272331 3d3643 575367 827884 bdb4b3'.split(' ')

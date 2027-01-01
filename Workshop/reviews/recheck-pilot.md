@@ -74,3 +74,7 @@ This expects the workshop catalogue and both PNG trees. It checks selected atlas
 the occupancy of all controller light and conflict passes, pylon partitions, dye channels, 15 glass masks and
 108 curtain masks. The proof PNGs show flat assemblies at each native resolution. The script deliberately
 does not assign aesthetic approval.
+
+A clean production run subsequently flagged the intentionally dark phases in five AE2 overlays.
+I marked the 40 empty frames from their pulse schedules in the export metadata. The JAR comparison
+and production checks now pass at both sizes, including 480 unchanged non-block entries per size.

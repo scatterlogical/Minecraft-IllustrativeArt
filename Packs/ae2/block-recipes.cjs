@@ -7,7 +7,11 @@ function add(key,draw,alpha='opaque',checks={}) {
 function animate(key,count,animation,draw,alpha='opaque',checks={}) {
   add(key,context=>{
     const frames=Array.from({length:count},(_,i)=>[draw(context,i)]);
-    return {...context.sheet(frames),mcmeta:{animation}};
+    // Glow overlays intentionally disappear between pulses. Preserve the vacant cells in both exports.
+    const strip={...context.sheet(frames),mcmeta:{animation}};
+    const blank=frames.flatMap(([art],i)=>art===''?[i]:[]);
+    if(blank.length)strip.blankCells=blank;
+    return strip;
   },alpha,{...checks,frameCount:count,animation});
 }
 const pulse={interpolate:true,frames:[{index:0,time:32},{index:1,time:4}]};
