@@ -1,21 +1,10 @@
 module.exports=kit=>{
  const f=require('../../Workshop/network.cjs')(kit)
- const {terminal, port, bolt, seal, filter, figure, pulse, plate, arrow}=f
- const {s, b, l, r, a, v, k, g}=f.c
- const screen=pulse(8,(i,x)=>terminal(v,figure(k)+plate(g,11,7+i*15,106,9,2)),2)
+ const {seal, filter, figure, arrow}=f
+ const {s, b, v, k}=f.c
  const dir=(color,angle)=>arrow(color,64,64,1.84,angle)
  const fab=(color,angle)=>seal(color,dir(color,angle))
  const art={
-  'block/data_center_io_port_energy':()=>
-   port(b,bolt(a)),
-  'block/data_center_io_port_inputs':()=>
-   port(l,arrow(l,64,64,1.6,90)),
-  'block/data_center_io_port_models':()=>
-   port(v,figure(v)),
-  'block/data_center_io_port_outputs':()=>
-   port(r,arrow(r,64,64,1.6,-90)),
-  'block/data_center_north':()=>
-   screen,
   'gui/sprites/widget/fab_left':()=>
    fab(s,180),
   'gui/sprites/widget/fab_left_hovered':()=>

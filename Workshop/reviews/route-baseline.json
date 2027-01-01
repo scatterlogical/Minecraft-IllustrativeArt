@@ -98,7 +98,7 @@
   "handcrafted": [917, "ec07d222b69e7acea65eb6b750b87a5127c6a2a50fd05f330d4df89276f9862f", true],
   "herbsandharvest": [527, "2fa13ecd390558fb876f5cc929016689276c8d7b9e1cf5375e124b3a421b9d74", true],
   "hexcasting": [5, "e43685912e6d0d3f0d14df8a3f8a0f4c33b4e09997707111858962d65e056779", true],
-  "hostilenetworks": [11, "c26aaf5ce4f8c20bdd5d92c545c053aafadee7e6ea631d417da13449495277c4", false],
+  "hostilenetworks": [11, "c26aaf5ce4f8c20bdd5d92c545c053aafadee7e6ea631d417da13449495277c4", true],
   "iceandfire": [118, "51a8d44f0cf7602f5e892a8b0a4e2df6a63b8fa44fb88178e4bbc01d77add1c4", false],
   "immersiveengineering": [538, "0689fe81c56856141c0d47e85c227ed7e7bf59ce4783d09f3cfb2ab9c5cfcba2", true],
   "industrialforegoing": [222, "507a95d683dab96a843d4c9901b64f88c3bacda20299b2e24e95e5b42adf4a35", true],
