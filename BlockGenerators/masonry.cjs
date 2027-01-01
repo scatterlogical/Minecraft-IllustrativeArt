@@ -1,11 +1,13 @@
 const {compose}=require('./surface.cjs');
 const {random,shade,polygon,rectangle,facets,wrap,move}=require('./core.cjs');
 module.exports=function masonry({seed=2,rows=2,columns=1,color='848182',mortar='4a4140',joint=2,
-  edge=6,corner=5,stagger=0.5,weather=0,variation=12,depth=26,cracks=0,chipping=0.72,bend=0.76,bounded=false}={}) {
+  edge=6,corner=5,stagger=0.5,weather=0,variation=12,depth=26,cracks=0,chipping=0.72,bend=0.76,bounded=false,
+  openMortar=false}={}) {
   if(rows%2 && stagger!==0) throw Error('Staggered bonds require even rows');
   const roll=random(seed);
   const stone=random(seed+32);
-  let body=rectangle(0,0,128,128,mortar);
+  // An independently rendered backing, such as XyCraft's emissive cloud, shows through the joints.
+  let body=openMortar?'':rectangle(0,0,128,128,mortar);
   const w=128/columns,h=128/rows;
   for(let row=0;row<rows;row++) for(let col=0;col<columns;col++) {
     const tone=shade(color,(stone()-0.5)*variation);

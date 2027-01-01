@@ -63,7 +63,7 @@ function planes(cell,roll,color,depth,bevel,roughness,chipping) {
 
 module.exports=function rock({seed=23,count=15,color='79736f',depth=17,stretch=1,roughness=0.47,
   gap=0.012,bevel=0.31,variation=2,rounded=0,coreLight=0,chipping=0.57,openPlanes=true,aggregate=false,
-  interiorSeed}={}) {
+  interiorSeed,openMortar=false}={}) {
   const layout=random(seed);
   const sites=[];
   while (sites.length<count) {
@@ -76,8 +76,8 @@ module.exports=function rock({seed=23,count=15,color='79736f',depth=17,stretch=1
     }
     sites.push(best);
   }
-  const loose=!aggregate&&openPlanes && !rounded && gap<0.05;
-  let body=rectangle(0,0,128,128,
+  const loose=!openMortar&&!aggregate&&openPlanes && !rounded && gap<0.05;
+  let body=openMortar?'':rectangle(0,0,128,128,
     loose?color:shade(color,-depth*(aggregate?1.13:0.61)));
   for(let site=0;site<sites.length;site++) {
     let [x,y]=sites[site];
