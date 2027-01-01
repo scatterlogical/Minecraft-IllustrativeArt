@@ -19,7 +19,7 @@ module.exports=create(require('./block-contracts.json'),require('./base.cjs'),ki
   const port=(n,m,onlyFrame=false)=>{
     const recessedWood=(w,h)=>{
       const planks=boards([m[0],m[1],m[2],m[2],m[4],m[5]],h>80?4:2)
-      const interior='<svg width="128" height="128" overflow="hidden">'+planks+'</svg>'
+      const interior=kit.production.clip(planks)
       return kit.production.fit(7,7,w-14,h-14,interior)
     }
     const dent=(x,y,w,h)=>at(x,y,onlyFrame?
@@ -50,9 +50,9 @@ module.exports=create(require('./block-contracts.json'),require('./base.cjs'),ki
       path(steel,0,'M53 75L55 65 64 61 74 67 75 78 69 82 73 101H55L59 82Z')
     if(name==='decoration_table'){
       const fit=kit.production.fit
-      const tabletop=boards(wood)+frame(wood)+port(1,wood)
+      const tabletop=kit.production.clip(boards(wood)+frame(wood)+port(1,wood))
       const surface=fit(0,0,32,32,tabletop)+fit(0,32,32,32,tabletop)+
-        fit(32,0,28,28,boards(wood,3))+fit(32,28,28,28,boards(wood,3))
+        fit(32,0,28,28,kit.production.clip(boards(wood,3)))+fit(32,28,28,28,kit.production.clip(boards(wood,3)))
       const skirt=plate(wood,32,56,32,8,2)+repeat(7,i=>plate(wood,60,8*i,i<3?32:28,8,1.5))
       const posts=repeat(10,i=>plate(wood,6*i,64,6,16,1))+repeat(3,i=>plate(wood,64+6*i,56,6,16,1)+
         plate(wood,60+6*i,72,6,16,1))+repeat(6,i=>plate(wood,6*i,80,6,6,1))+

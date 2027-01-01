@@ -38,10 +38,12 @@ function plate(m,x=0,y=0,w=128,h=128,b=5,reverse=false) {
 }
 const sheet=m=>panel({color:m[3],rim:13,corner:6,studs:0,shine:0.095,depth:28});
 const boards=(m,count=4)=>timber({color:m[3],boards:count,grain:2,groove:3,depth:23});
+// Inkscape can let nested SVG viewport content spill into adjacent model regions.
+const clip=body=>'<g clip-path="url(#legacySquare)">'+body+'</g>';
 function board(m,x,y,w,h,i=0) {
   // Single planks may be diagonal and scaled. Clip their grain to the board before transforming.
   const art=timber({color:m[3],seed:35+i%5,boards:1,grain:2,groove:10,depth:23});
-  const clipped='<svg width="128" height="128" overflow="hidden">'+art+'</svg>';
+  const clipped=clip(art);
   return fit(x,y,w,h,clipped);
 }
 function bricks(m,columns=2,rows=4,stagger=0.5) {
@@ -88,6 +90,6 @@ function fittings(kit) {
     bolts:(m=kit.brass,d=15,r=6)=>[0,90,180,270].map(a=>turn(a,bolt(d,d,r,m[3]))).join(''),
     nut:(m,x=64,y=64,d=22)=>bolt(x,y,d*0.43,m[3],6)
   };
-  return {...kit,paint,pin,production:{standard,bricks,raw,sheet,gear,meshed,ore,timber,boards,fit,plate}};
+  return {...kit,paint,pin,production:{standard,clip,bricks,raw,sheet,gear,meshed,ore,timber,boards,fit,plate}};
 }
 module.exports={fittings,fit,ore,raw,sheet,bricks,plate,board,gear,meshed};

@@ -11,6 +11,10 @@ module.exports=function contracts(keys,kit,compose,projection) {
       const value=typeof drawings==='function'?drawings(key,context):drawings[key];
       if(!value||value.skip)throw Error('Missing composition '+key);
       const art=typeof value==='string'?{body:value,w:128,h:128}:value;
+      if(art.body.includes('url(#legacySquare)')) {
+        const square='<defs><clipPath id="legacySquare"><rect width="128" height="128"/></clipPath></defs>';
+        art.body=square+art.body;
+      }
       if(!projection||projection.faces[key]===undefined)return art;
       const mask=projection.masks[projection.faces[key]];
       return context.use('legacy/project')(art,mask);

@@ -1,48 +1,28 @@
 {
-  "block/advanced_controller/contraption_controller": {"kind":"alloy","grid":[64,64,1,1],"dye":"d50","poses":["f9c6f847cb8093"]},
-  "block/advanced_navigation_table/navigation_table_item": {"kind":"join","grid":[32,32,1,1],"dye":"c32","poses":["90aa78c0b2e099"]},
-  "block/advanced_portable_controller/advanced_controller_base": {"kind":"join","grid":[64,64,1,1],"dye":"b41","poses":["07bc130e05449b"]},
-  "block/aileron_bearing/body": {"kind":"alloy","grid":[32,32,1,1],"dye":"g3","poses":["609466fd34f7dc"]},
-  "block/bidirectional_gearshift/bi-directional-gearshift": {"kind":"alloy","grid":[64,64,1,1],"dye":"d51","poses":["af1238eaf165c6"]},
-  "block/claw/claw_part": {"kind":"alloy","grid":[16,16,1,1],"dye":"e40","poses":["8a961b410fbe9f"]},
-  "block/creative_rcsthruster": {"kind":"alloy","grid":[16,16,1,1],"dye":"u31","poses":["fbb9539f172c47"]},
-  "block/fuel_oxidizer/fuel_oxidizer_main": {"kind":"alloy","grid":[32,32,1,1],"dye":"g3","poses":["ef87690da31e60"]},
-  "block/fuel_oxidizer/fuel_oxidizer_scoop": {"kind":"alloy","grid":[32,32,1,1],"dye":"y30","poses":["593d77ba7c7c72"]},
-  "block/joystick_handle": {"kind":"alloy","grid":[16,16,1,1],"dye":"c31","poses":["fefb55445278ee"]},
-  "block/portable_controller/analogue_controller_base": {"kind":"join","grid":[64,64,1,1],"dye":"b41","poses":["07bc130e05449b"]},
-  "block/portable_controller/prtbl_cntrptn_cntrl_a": {"kind":"join","grid":[16,16,1,1],"dye":"g5","poses":["7ffc71fc4e72c3"]},
-  "block/portable_controller/prtbl_cntrptn_ctrlr_b": {"kind":"join","grid":[16,16,1,1],"dye":"b50","poses":["d7a791c4a8d1e1"]},
-  "block/ratchet_cogwheel/large_ratchet_cogwheel": {"kind":"alloy","grid":[64,64,1,1],"dye":"d40","poses":["3d3c8147b858a8"]},
-  "block/ratchet_cogwheel/ratchet_cogwheel": {"kind":"alloy","grid":[32,32,1,1],"dye":"c41","poses":["c67d05e09d5e03"]},
-  "block/rcsthruster": {"kind":"alloy","grid":[16,16,1,1],"dye":"b31","poses":["3425facb0853d9"]},
-  "block/scissor_piston/base": {"kind":"alloy","grid":[32,32,1,1],"dye":"i20","poses":["133054a775feb4"]},
-  "block/ship_docking_connector/dock": {"kind":"alloy","grid":[32,32,1,1],"dye":"b21","poses":["6b54208a751a26"]},
-  "block/ship_docking_connector/dock_2": {"kind":"alloy","grid":[32,32,1,1],"dye":"g2","poses":["9ac319207d7666"]},
-  "block/ship_port": {"kind":"alloy","grid":[32,32,1,1],"dye":"c51","poses":["041659bc8772d5"]},
-  "block/shipping_manifest_model": {"kind":"alloy","grid":[16,16,1,1],"dye":"i31","poses":["ead131300607c8"]},
-  "block/shipping_manifest_model_black": {"kind":"alloy","grid":[16,16,1,1],"dye":"c21","poses":["b512836e1cf876"]},
-  "block/shipping_manifest_model_blue": {"kind":"alloy","grid":[16,16,1,1],"dye":"s30","poses":["0cacceb4bddcfa"]},
-  "block/shipping_manifest_model_brown": {"kind":"alloy","grid":[16,16,1,1],"dye":"c32","poses":["70877fdd0d4bbe"]},
-  "block/shipping_manifest_model_cyan": {"kind":"alloy","grid":[16,16,1,1],"dye":"m31","poses":["1a33aee054b7a4"]},
-  "block/shipping_manifest_model_gray": {"kind":"shine","grid":[16,16,1,1],"dye":"c40","poses":["6405d71e7aa3cd"]},
-  "block/shipping_manifest_model_green": {"kind":"alloy","grid":[16,16,1,1],"dye":"i31","poses":["ead131300607c8"]},
-  "block/shipping_manifest_model_light_blue": {"kind":"shine","grid":[16,16,1,1],"dye":"n31","poses":["cfc8df1548bf9a"]},
-  "block/shipping_manifest_model_light_gray": {"kind":"shine","grid":[16,16,1,1],"dye":"c50","poses":["87819f4887b45f"]},
-  "block/shipping_manifest_model_lime": {"kind":"alloy","grid":[16,16,1,1],"dye":"j42","poses":["6621eab33bc178"]},
-  "block/shipping_manifest_model_magenta": {"kind":"alloy","grid":[16,16,1,1],"dye":"x42","poses":["eb3fa97c11d59e"]},
-  "block/shipping_manifest_model_orange": {"kind":"alloy","grid":[16,16,1,1],"dye":"c33","poses":["66303b303d0b48"]},
-  "block/shipping_manifest_model_pink": {"kind":"alloy","grid":[16,16,1,1],"dye":"x51","poses":["4204f1246087ff"]},
-  "block/shipping_manifest_model_purple": {"kind":"alloy","grid":[16,16,1,1],"dye":"w31","poses":["a92339984b0e92"]},
-  "block/shipping_manifest_model_red": {"kind":"alloy","grid":[16,16,1,1],"dye":"b32","poses":["d0cb7bffa6c5d7"]},
-  "block/shipping_manifest_model_white": {"kind":"alloy","grid":[16,16,1,1],"dye":"c60","poses":["dc41f9db03817a"]},
-  "block/shipping_manifest_model_yellow": {"kind":"alloy","grid":[16,16,1,1],"dye":"d33","poses":["1c7f7422e05b18"]},
-  "block/thruster/ion_engine": {"kind":"alloy","grid":[32,32,1,1],"dye":"c41","poses":["b841a6c1177534"]},
-  "block/thruster/ion_engine_powered": {"kind":"shine","grid":[32,32,1,1],"dye":"c41","poses":["c788fb9399a7cc"]},
-  "block/thruster/thruster_fluid_powered": {"kind":"shine","grid":[64,64,1,1],"dye":"b40","poses":["b351bf9b56945f"]},
-  "block/thruster/thruster_fluid_unpowered": {"kind":"shine","grid":[64,64,1,1],"dye":"b40","poses":["4e8040a38a19e6"]},
-  "block/thruster/truncated_thruster_powered": {"kind":"shine","grid":[64,64,1,1],"dye":"b41","poses":["2db5383c6a0df9"]},
-  "block/thruster/truncated_thruster_unpowered": {"kind":"shine","grid":[64,64,1,1],"dye":"b41","poses":["ea44021337e7a5"]},
-  "block/vector_bearing": {"kind":"alloy","grid":[128,128,1,1],"dye":"d40","poses":["9bb769fa932c7c"]},
-  "item/contraption_network_linker": {"kind":"alloy","grid":[32,32,1,1],"dye":"g1","poses":["ce515cf236203a"]},
-  "item/physics_staff": {"kind":"alloy","grid":[16,16,1,1],"dye":"c50","poses":["abf301a19edc4e"]}
+  "item/contraption_network_linker": {
+    "kind": "alloy",
+    "grid": [
+      32,
+      32,
+      1,
+      1
+    ],
+    "dye": "g1",
+    "poses": [
+      "ce515cf236203a"
+    ]
+  },
+  "item/physics_staff": {
+    "kind": "alloy",
+    "grid": [
+      16,
+      16,
+      1,
+      1
+    ],
+    "dye": "c50",
+    "poses": [
+      "abf301a19edc4e"
+    ]
+  }
 }
