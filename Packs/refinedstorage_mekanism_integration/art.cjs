@@ -3,18 +3,6 @@ module.exports=kit=>{
  const {drive, sigil, place}=f
 
  const art={
-  'block/chemical_storage_block/1024b_chemical_storage_block':()=>
-   drive("chemical",2,"block"),
-  'block/chemical_storage_block/256b_chemical_storage_block':()=>
-   drive("chemical",1,"block"),
-  'block/chemical_storage_block/64b_chemical_storage_block':()=>
-   drive("chemical",0,"block"),
-  'block/chemical_storage_block/8192b_chemical_storage_block':()=>
-   drive("chemical",3,"block"),
-  'block/chemical_storage_block/creative_chemical_storage_block':()=>
-   drive("chemical",8,"block"),
-  'block/disk/chemical_disk':()=>
-   place(2,2,124,drive("chemical",0,"disk")),
   'gui/sprites/chemical_resource_type':()=>
    sigil("chemical"),
   'item/1024b_chemical_storage_disk':()=>

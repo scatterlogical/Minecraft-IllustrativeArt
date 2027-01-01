@@ -169,18 +169,11 @@ add('cell_workbench_top',c=>{
 
 // The capacities and the two cell families share one atlas. Leave the LED at the left of each
 // 6x2 label free for the CellLedRenderer quad. DriveBakedModel has five rows at a 3-unit pitch.
-const tiers=['426ecd','8bd8ff','2bcbaa','1ab263','92df53'];
-function cartridge(c,color,fluid) {
-  const {rectangle,bevel,polygon}=c.use('core');
-  const {iron,enamel,ceramic}=flux(c);
-  return rectangle(0,0,48,16,ceramic)+bevel(1,1,46,14,2,2,fluid?'a64b32':enamel,26)+
-    bevel(8,8,8,8,1,1,ceramic,-19)+rectangle(20,1,5,14,iron)+bevel(25,1,16,14,1,2,color,32)+
-    polygon([[29,3],[37,3],[31,10],[27,10]],'ffffff',0.49);
-}
+const cartridge=(c,color,fluid)=>c.use('pilot/cartridge').cartridge(color,fluid?'a64b32':undefined);
 add('drive/drive_cells',c=>{
   const {move}=c.use('core');
   let body=move(0,96,cartridge(c,'df7ec5',false));
-  tiers.forEach((color,row)=>{
+  c.use('pilot/cartridge').tiers.forEach((color,row)=>{
     body+=move(0,row*16,cartridge(c,color,false))+move(48,row*16,cartridge(c,color,true));
   });
   return body;
@@ -285,10 +278,12 @@ function monitorLight(c,level) {
     radial(rectangle(32,32,16,8,'ededed')+rectangle(32,40,8,8,'ededed'));
 }
 for(const level of ['bright','dark','medium'])add(craft+'monitor_light_'+level,c=>monitorLight(c,level),'cutout');
-const processors={'1k_storage':tiers[0],'4k_storage':tiers[1],'16k_storage':tiers[2],
-  '64k_storage':tiers[3],'256k_storage':tiers[4],accelerator:'bc6bc9',monitor:'dda8ee',unit:'b4bdd2'};
-for(const [name,color] of Object.entries(processors)) {
+const processors={'1k_storage':0,'4k_storage':1,'16k_storage':2,
+  '64k_storage':3,'256k_storage':4,accelerator:'bc6bc9',monitor:'dda8ee',unit:'b4bdd2'};
+for(const [name,tone] of Object.entries(processors)) {
+  const tint=c=>typeof tone==='number'?c.use('pilot/cartridge').tiers[tone]:tone;
   add(craft+name,c=>{
+    const color=tint(c);
     const {lid,prism,radial,enamel}=flux(c);
     const {bevel,polygon,shade}=c.use('core');
     let body=lid(enamel,'454359')+tracks(c,'75758a',9);
@@ -297,7 +292,7 @@ for(const [name,color] of Object.entries(processors)) {
     if(name==='accelerator')return body+radial(polygon([[52,32],[78,40],[73,56],[70,46],[46,45]],'efd3ff'));
     return body+prism(64,64,27,color,5);
   });
-  if(!['unit','monitor'].includes(name))add(craft+name+'_light',c=>tracks(c,color,8,true),'cutout');
+  if(!['unit','monitor'].includes(name))add(craft+name+'_light',c=>tracks(c,tint(c),8,true),'cutout');
 }
 
 // The directional pattern provider uses a different end, output and arrow face.
