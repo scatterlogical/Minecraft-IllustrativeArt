@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Illustrated | Block review</title>
+<style>
+*{box-sizing:border-box}
+:root{background:#121819;color:#f5f0e8;font:16px/1.5 system-ui,sans-serif;color-scheme:dark}
+body{margin:0}
+header{padding:20px 4vw;background:#1c2526;border-bottom:1px solid #384346}
+.wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+h1{margin:0;font-size:24px;font-weight:650}
+h2{font-size:24px;margin:.3rem 0;overflow-wrap:anywhere}
+small,label,.tag{color:#f2bf82;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+p{max-width:48rem;margin:12px 0;color:#d0dbdc}
+main{display:grid;grid-template-columns:minmax(244px,22vw) minmax(0,1fr);max-width:1550px;margin:auto}
+nav,article{min-width:0;padding:24px}
+nav{background:#192122;border-right:1px solid #384346;max-height:calc(100vh - 90px);position:sticky;top:0}
+input,button{font:inherit;color:inherit;border:1px solid #425353;border-radius:6px;padding:9px 12px;background:#202d2f}
+button{cursor:pointer}
+button:disabled{opacity:.45;cursor:default}
+button:hover:enabled{background:#324243}
+button[aria-current=true],button[aria-current=true]:hover{background:#efbd81;color:#1b2223}
+input{width:100%;margin:9px 0 12px}
+#packs{overflow:auto;max-height:calc(100vh - 230px)}
+#packs button{width:100%;margin:2px 0;display:flex;justify-content:space-between;gap:10px;
+ text-align:left;font-size:14px;overflow-wrap:anywhere;border:0;align-items:center}
+#packs span{opacity:.77;font-variant-numeric:tabular-nums}
+article{padding:24px clamp(16px,3vw,50px)}
+#pager{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#pager button{padding:6px 12px}
+#page{font-variant-numeric:tabular-nums;font-size:14px}
+figure{margin:20px 0;max-width:100%}
+#grid{position:relative;cursor:crosshair;max-width:100%}
+img{display:block;width:100%;border-radius:4px}
+#focus{border:2px solid #ffda85;box-shadow:0 0 0 1px #121819;position:absolute;pointer-events:none}
+figcaption{padding:10px 0;font:14px/1.6 monospace;color:#ffc986;overflow-wrap:anywhere}
+footer{font-size:14px;max-width:48rem;color:#9fb1b3;border-top:1px solid #384346;padding-top:16px}
+@media(max-width:750px){
+ main{display:block}
+ nav{position:static;max-height:245px;padding:15px}
+ #packs{max-height:125px}
+ h2{font-size:20px}
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+<div><small>Illustrated &nbsp; / &nbsp; Scatternauts</small><h1>Block texture review</h1></div>
+<div id="totals"></div>
+</header>
+<main>
+<nav>
+<label for="query">Find a pack or texture</label>
+<input id="query" type="search" placeholder="e.g. saw_blade" autocomplete="off">
+<div id="packs"></div>
+</nav>
+<article>
+<div class="wrap">
+<div><div id="tag" class="tag"></div><h2 id="title"></h2></div>
+<div id="pager">
+<button id="prev">Previous</button><span id="page"></span><button id="next">Next</button>
+</div>
+</div>
+<p id="note"></p>
+<figure>
+<div id="grid">
+<img id="sheet" alt="Generated block faces" draggable="false">
+<div id="focus"></div>
+</div>
+<figcaption id="selection" aria-live="polite"></figcaption>
+</figure>
+<footer>
+Point to a tile or tap it to read its texture key and exported dimensions. The background shows transparency.
+The sheets use the first physical cell for animation strips and Fusion sheets. Other atlases appear as a whole.
+Small previews show shape, grouping and colour. They cannot confirm lighting, timing, exact seams or model placement.
+<p id="digest"></p>
+</footer>
+</article>
+</main>
+<script>
+'use strict';
+const data=/*DATA*/{};
+const byId=id=>document.getElementById(id);
+const names=Object.keys(data);
+const count=names.reduce((sum,n)=>sum+data[n].count,0);
+byId('totals').textContent=names.length+' packs / '+count.toLocaleString('en-AU')+' block paths';
+let current='productivemetalworks',index=0;
+const grid=byId('grid');
+const sheet=byId('sheet');
+function point(i){
+  const {cols,keys}=data[current].pages[index];
+  if(!keys[i])return;
+  const rows=Math.ceil(keys.length/cols);
+  const [key,w,h,type]=keys[i];
+  const box=byId('focus').style;
+  box.width=100/cols+'%';
+  box.height=100/rows+'%';
+  box.left=i%cols*100/cols+'%';
+  box.top=Math.floor(i/cols)*100/rows+'%';
+  byId('selection').textContent=current+':'+key+'  /  '+w+' x '+h+' px  /  '+type;
+}
+function show(n,page=0,selected=0){
+  current=n;
+  index=page;
+  const record=data[n];
+  const cells=record.pages[page];
+  byId('title').textContent=n;
+  byId('note').textContent=record.note;
+  byId('tag').textContent=record.size+'x export / '+record.count.toLocaleString('en-AU')+' paths';
+  byId('page').textContent=(index+1)+' / '+record.pages.length;
+  byId('prev').disabled=index===0;
+  byId('next').disabled=index===record.pages.length-1;
+  byId('digest').textContent='Block set SHA-256 / '+record.digest.slice(0,16);
+  grid.style.width=(cells.cols*86)+'px';
+  sheet.src='data:image/webp;base64,'+cells.image;
+  for(const b of byId('packs').children)b.setAttribute('aria-current',String(b.dataset.name===n));
+  point(selected);
+}
+function move(event){
+  const {cols,keys}=data[current].pages[index];
+  const bounds=grid.getBoundingClientRect();
+  const x=Math.floor((event.clientX-bounds.left)*cols/bounds.width);
+  const y=Math.floor((event.clientY-bounds.top)*Math.ceil(keys.length/cols)/bounds.height);
+  if(x>=0&&x<cols)point(x+y*cols);
+}
+grid.onpointermove=move;
+grid.onpointerdown=move;
+byId('prev').onclick=()=>show(current,index-1);
+byId('next').onclick=()=>show(current,index+1);
+function list(){
+  const q=byId('query').value.trim().toLowerCase().replaceAll(' ','_');
+  const nav=byId('packs');
+  nav.replaceChildren();
+  for(const name of names){
+    let page=0,item=0;
+    if(!name.includes(q)){
+      page=data[name].pages.findIndex(p=>p.keys.some(([k])=>k.includes(q)));
+      if(page<0)continue;
+      item=data[name].pages[page].keys.findIndex(([k])=>k.includes(q));
+    }
+    const b=document.createElement('button');
+    b.textContent=name;
+    b.dataset.name=name;
+    const badge=document.createElement('span');
+    badge.textContent=data[name].count.toLocaleString('en-AU');
+    b.append(badge);
+    b.onclick=()=>show(name,page,item);
+    b.setAttribute('aria-current',String(name===current));
+    nav.append(b);
+  }
+  if(!nav.childElementCount)nav.textContent='No matches';
+  else if(q)nav.firstElementChild.click();
+}
+byId('query').oninput=list;
+list();
+if(names.length)show(data[current]?current:names[0]);
+</script>
+</body>
+</html>

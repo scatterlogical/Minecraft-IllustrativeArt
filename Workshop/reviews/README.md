@@ -28,3 +28,15 @@ The full master rebuild started from the 93dd683 snapshot. Four late visual chan
 Mekanism Generators and Productive Trees passed separate 64x and 128x Inkscape builds. Verify the final
 combined release with these four replacements before distributing. Run Build-All.cmd on this branch to
 reproduce the release from scratch. Leave the existing vanilla packs and deployed profiles in place.
+
+## Reproduce the contact sheets
+
+After Build-All.cmd, run `python Workshop/reviews/evidence.py` from the repository root.
+The offline report at `out/Block-Migration-Evidence.html` pairs the pack notes with the generated faces.
+It uses the 128x standalone archive, falling back to 64x for Lite-only packs. No mod or donor ZIP is needed.
+The report checks that the review count, register and archive path list agree. Search by namespace or texture key.
+Hover over a thumbnail for its key and original export dimensions. Each page holds up to 192 textures.
+
+The images are compressed previews. The block set fingerprint covers sorted paths, PNGs and metadata in
+the selected standalone pack. The written observations apply to this migration, even if someone later rebuilds
+the proof against newer artwork. Use the evidence identifiers in block-register.csv for per-path sign-off.
