@@ -1,9 +1,4 @@
 {
-"block/modificationtable_bottom":{"kind":"join","grid":[16,16,1,1],"dye":"g6","poses":["5cfa2a34e9865c"]},
-"block/modificationtable_front":{"kind":"join","grid":[16,16,1,1],"dye":"g7","poses":["5cbcd3555667bb"]},
-"block/modificationtable_side":{"kind":"join","grid":[16,16,1,1],"dye":"g8","poses":["18152ecd4bb357"]},
-"block/modificationtable_top":{"kind":"join","grid":[16,16,1,1],"dye":"g6","poses":["3d8cfd252a7f3e"]},
-"block/modificationtable_top_2":{"kind":"join","grid":[16,16,1,1],"dye":"g5","poses":["9abbcc90546fb7"]},
 "item/gadget/v1_laser_animation":{
 "kind":"token",
 "grid":[32,32,1,4],
