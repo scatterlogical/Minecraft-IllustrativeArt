@@ -132,6 +132,15 @@ class Blocks(unittest.TestCase):
             self.assertFalse(is_block(key, 'unrelated'))
         self.assertFalse(is_block('misc/icon', 'refurbished_furniture'))
 
+    def test_merrymaking_props(self):
+        for name in ('apple', 'berry_string', 'mint_cocoa', 'mug', 'potato_carrots', 'gift_bow',
+                     'gift_bow_cyan', 'gift_bow_green', 'gift_bow_magenta', 'gift_bow_white', 'gift_bow_yellow'):
+            key = 'item/' + name
+            self.assertTrue(is_block(key, 'merrymaking'))
+            self.assertTrue(is_block(key + '.png', 'merrymaking'))
+            self.assertFalse(is_block(key, 'unrelated'))
+        self.assertFalse(is_block('item/gift_bow_pink', 'merrymaking'))
+
     def test_connected_scope(self):
         for namespace in ('mekanism', 'mekanismgenerators'):
             self.assertTrue(is_block('ctm/panel', namespace))

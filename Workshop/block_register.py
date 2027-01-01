@@ -42,6 +42,12 @@ def is_block(key, namespace=None):
     if namespace == 'refurbished_furniture' and key.removesuffix('.png') in {
             'misc/electricity_nodes', 'misc/powerable_area', 'misc/unpowerable_area'}:
         return True
+    # The placed feast and gift models sample inventory artwork on actual cuboid faces.
+    if namespace == 'merrymaking' and key.removesuffix('.png') in {
+            'item/apple', 'item/berry_string', 'item/mint_cocoa', 'item/mug', 'item/potato_carrots',
+            'item/gift_bow', 'item/gift_bow_cyan', 'item/gift_bow_green', 'item/gift_bow_magenta',
+            'item/gift_bow_white', 'item/gift_bow_yellow'}:
+        return True
     return key.startswith(('block/', 'blocks/'))
 
 
