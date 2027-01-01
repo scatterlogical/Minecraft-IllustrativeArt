@@ -13,7 +13,7 @@ selection or shader behaviour. Where no adjustment is described, I made no addit
 
 | Pack | Paths | Observations and second pass |
 | --- | ---: | --- |
-| mekmm | 212 | CNC sides looked like unmarked plates. Rebuilt 11 front and side drawings for the lathe, mill and stamper with moving tooling, matching idle positions and active lamps. Command displays still suggest text by colour alone. |
+| mekmm | 212 | CNC sides looked like unmarked plates. Rebuilt 11 front and side drawings for the lathe, mill and stamper with moving tooling, matching idle positions and active lamps. Command displays still suggest text by colour alone. Fitted the wind and solar generator islands to the larger model sheets. |
 | merequester | 2 | Replaced the arrow with the original three-by-three indicator layout. The idle cells are slate and both active frames pulse pink. |
 | merrymaking | 192 | Wreath leaves, bows and diagonal lights read clearly at small size. The beetroot is rounder and paler than stock. Check the segmented garland joins on a wall. |
 | mffs | 6 | The field had lost its lattice. Restored a repeating translucent hexagon with a 24-frame pulse. Replaced the generic banded machine with dark metal, paired vents, a red status light and a blue active vertical lens. |
@@ -37,7 +37,7 @@ selection or shader behaviour. Where no adjustment is described, I made no addit
 | pneumaticcraft | 72 | Compared the aerial interface, chest panels, compressed masonry, reinforced brick, frame and lagging. The frame centre stays clear. Some chest faces are broad, plain metal. |
 | powah | 107 | Reworked 37 faces after the first pass hid the energy tiers. Checked rotating ender indicators, tier lamps, solar grids and generator cores. Poor, regular and dense uraninite now differ by deposit size and count on both rock hosts. |
 | productivebees | 679 | The repeated hive fronts keep their entrance and coloured lip across timber families. Reviewed front and side pieces, the honey overlay and the comb palette. Confirm the seam between stacked hive sections on the model. |
-| productivetrees | 2,270 | Checked fruit growth, small blossom clusters, foliage, plank and door families, bark and spiral end grain. The bright gum and cherry colours are conspicuous beside the dark woods. Tree tint and fruit placement need a world view. |
+| productivetrees | 2,270 | Checked fruit growth, small blossom clusters, foliage, plank and door families, bark and spiral end grain. The bright gum and cherry colours are conspicuous beside the dark woods. Tree tint and fruit placement need a world view. Restored openings on 181 door halves and reduced crown density on six cultivars after the opacity review. |
 | quark | 431 | The furnace still has a bright opening and the limestone reads separately from the cut granite. Bookshelf grain, crystal centres, magnets and stool sheets were visible. The chiselled granite detail is less pronounced than stock. |
 | railcraft | 714 | Inspected junctions and switched variants, tank walls and windows, detectors and throttle pieces. The window glints are brighter than the originals. Track switching and tank joins depend on the assembled models. |
 | railways | 699 | Bogey and axle sheets preserve small disconnected parts. Riveted pillars and wrapped boiler panels retain contrasting bands. Fine diagonal hatching on connected slashed faces is subdued. |
@@ -48,7 +48,7 @@ selection or shader behaviour. Where no adjustment is described, I made no addit
 | refinedstorage | 453 | Checked repeated coloured bar masks, inactive variants, disk lights, fluid centres and terminal frames. Cutout positions are consistent across the dye series. The darker status bars have low contrast. |
 | refinedstorage_mekanism_integration | 6 | The chemical flask and tier trim remain distinct across the five sizes. The disk is a narrow horizontal part. Its installed alignment remains untested. |
 | refinedtypes | 35 | Energy, soul and source are differentiated by bolt, flame and crystal. The capacity bars and trim remain visible through the large range of sizes. |
-| refurbished_furniture | 472 | Compared basins, kitchen storage, microwaves, table stock, plates and stepping stones. Ceramic and timber sections stay separate on the sheets. Inspect drawer edges and handles on assembled furniture. |
+| refurbished_furniture | 472 | Compared basins, kitchen storage, microwaves, table stock, plates and stepping stones. Ceramic and timber sections stay separate on the sheets. Inspect drawer edges and handles on assembled furniture. Refitted ten table atlases after the coverage comparison flagged opaque unused space. |
 | relics | 1 | Replaced the masonry silhouette with low-contrast violet stone planes. Preserved uniform source opacity of 140 out of 255. |
 | reliquary | 14 | The two altar states, wraith node and lily pad remain distinct. The cauldron water is neutral. The pedestal overlay and XP liquid still need renderer checks. |
 | restrictions | 6 | Restored four green inward and red outward arrows. Checked the open centre on one-way variants and kept the corner marks on the clear side. |

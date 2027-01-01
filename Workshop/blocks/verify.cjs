@@ -72,7 +72,8 @@ function checkPixels(image,checks,size) {
         const delta=strip.reduce((sum,v,j)=>sum+Math.abs(v-reference[side][j]),0)/strip.length;
         assert.equal(delta>2,!!(masks[i]&(1<<side)),'Wrong border on cell '+i+' side '+side);
       }
-      assert.equal(paint,(!blanks.has(i)&&(checks.alpha==='mapped'||masks[i]!==undefined)),'Unexpected coverage in cell '+i);
+      const expected=!blanks.has(i)&&(checks.alpha==='mapped'||masks[i]!==undefined);
+      assert.equal(paint,expected,'Unexpected coverage in cell '+i);
     }
   }
   // Compare the seam to ordinary one-pixel transitions along the same axis.

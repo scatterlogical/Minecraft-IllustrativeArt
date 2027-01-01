@@ -19,8 +19,8 @@ means I made no further pack-specific adjustment.
 | sable_kardanwelle | 1 | The cardan connector uses multiple metal islands. The centre section stays distinct, though the small shaft ends need an assembled check. |
 | sabletrees | 3 | Replaced three opaque pebble faces with translucent dirt patches. The successive stages now cover about 10%, 25% and 39% by average opacity. |
 | sauce | 6 | Retained the purple and brass jar parts. The transparent corner leaves the liquid visible. The white Source strip is for tinting. |
-| sawmill | 11 | The initial saw disc extended well past the blade UV. The revised strip only paints the narrow blade area. The front recess stays clear. |
-| securitycraft | 141 | Compared keypads, glass tints and scanner. The first scanner frame had no material above the recess. The second pass restores the top band. |
+| sawmill | 11 | The initial saw disc extended well past the blade UV. The revised strip only paints the narrow blade area. The front recess stays clear. A close view still showed part of the old orange hub. Redrew the moving blade with two staggered sets of steel teeth and checked both frames. |
+| securitycraft | 141 | Compared keypads, glass tints and scanner. The first scanner frame had no material above the recess. The second pass restores the top band. The lock states initially matched. Added red and green lamps inside the used strip and checked them at both resolutions. |
 | sfm | 23 | Retained the flask, droplet and X identification marks. Checked the separate faces on standard and tough cable maps. |
 | simplylight | 150 | Retained the coloured illumination panels, ribbed posts and four-cell slabs. The thin omni corner pieces remain separate from the body. |
 | simulated | 176 | Retained the dyed handles, nameplate and redstone bit masks. The winch scroll still reads as a flat band compared with the braided original. |
@@ -33,7 +33,7 @@ means I made no further pack-specific adjustment.
 | stevescarts | 82 | Retained the differently coloured detector bands, powered and inactive cart assemblies and crystal upgrade insets. |
 | storagedelight | 398 | Inspected the full cabinet families. Drawer pulls, shelf openings, glass and pantry panels stay identifiable from birch through crimson and warped. |
 | structurize | 194 | The cactus door and trapdoor had plain square openings. Revised cutouts restore their centre detail. Checked shingles, diagonals and timber infill. |
-| supplementaries | 629 | Checked presents, digits, sign arrows, flags and lamps. The first awning side filled its empty lower area. The revised strip clears that space. Reviewed repaired animation samples separately. |
+| supplementaries | 629 | Checked presents, digits, sign arrows, flags and lamps. The first awning side filled its empty lower area. The revised strip clears that space. Reviewed repaired animation samples separately. Reinstated cutouts on the non-square book and sign maps. Verified that empty frame lists use sequential playback. |
 | sushigocrafting | 40 | Matched both avocado cuts to the same end grain. Replaced repeated flowering stems with five crop families. Enlarged seedlings, added cucumber stakes, rice blades and side blossoms after the first comparison. |
 | tempad | 12 | Retained the metronome end dial, time-door projector maps and orange active insert. The workbench islands remain separate. |
 | tesseract_api | 1 | The cube overlay has cyan corner marks with a clear centre. It is sparser than the original continuous perimeter. |

@@ -55,7 +55,8 @@ function surface(context,{ns,key,color,solid,woods,leaves,spec}) {
   if(!solid)return;
   if((orchard&&['planks','log','log_top','stripped'].includes(family))||
       /_(planks|log|log_top|stem|stem_top)$/.test(name)&&!name.includes('connected')) {
-    const species=orchard?wood.replace(/_top$/,''):name.replace(/_(planks|log|stem)(_top)?$/,'').replace(/^stripped_/,'');
+    const species=orchard?wood.replace(/_top$/,''):
+      name.replace(/_(planks|log|stem)(_top)?$/,'').replace(/^stripped_/,'');
     const endgrain=family==='log_top'||name.endsWith('_top');
     const bark=!endgrain&&family!=='planks'&&!name.endsWith('_planks');
     const stripped=family==='stripped'||name.startsWith('stripped_');

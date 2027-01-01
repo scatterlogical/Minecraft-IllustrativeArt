@@ -38,3 +38,15 @@ for(const size of [64,128]) {
   assert.throws(()=>checkPixels(tank,layout,size),/cell 0/);
   checkPixels(tank,{...layout,blankCells:[0]},size);
 }
+
+// The resource loader interprets an empty frame list as the complete strip in order.
+for(const size of [64,128]) {
+  const image=solid(size,size*2);
+  const checks={alpha:'opaque',animation:{frames:[]},frameCount:2};
+  assert.throws(()=>checkPixels(image,checks,size),/static/);
+  image.data[0]=0;
+  checkPixels(image,checks,size);
+  const blank={...image,data:Buffer.alloc(image.data.length)};
+  assert.throws(()=>checkPixels(blank,{alpha:'mapped'},size),/Empty UV/);
+  checkPixels(blank,{alpha:'blank'},size);
+}
