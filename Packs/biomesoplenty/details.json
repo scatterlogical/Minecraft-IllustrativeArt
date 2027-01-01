@@ -1,14 +1,4 @@
 {
-  "block/anomaly": {"kind":"alloy","grid":[16,16,1,16],"dye":"g5","metadata":{"animation":{"frametime":1}},"poses":["90021202271d4d","02109f4f9712db","0f9ed92385440c","c4fad1d563a9f3"],"indexes":[0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3]},
-  "block/liquid_null_flow": {"kind":"liquid","grid":[32,32,1,16],"dye":"v23","metadata":{"animation":{"frametime":3}},"opacity":1.0},
-  "block/liquid_null_still": {"kind":"liquid","grid":[16,16,1,9],"dye":"v23","metadata":{"animation":{"frametime":4,"frames":[0,1,2,3,4,4,4,4,4,4,3,2,1,0,5,6,7,8,8,8,8,8,8,7,6,5]}},"opacity":1.0},
-  "block/liquid_null_underwater": {"kind":"shine","grid":[16,16,1,1],"dye":"v23","poses":["66344c87ba32ed"]},
-  "block/null_block": {"kind":"alloy","grid":[16,16,1,1],"dye":"v23","poses":["66344c87ba32ed"]},
-  "block/null_overlay": {"kind":"alloy","grid":[16,16,1,1],"dye":"g0","poses":["e1725b92f60c68"]},
-  "block/null_overlay_alt": {"kind":"alloy","grid":[16,16,1,1],"dye":"v53","poses":["0624bce8b7f904"]},
-  "block/null_plant": {"kind":"alloy","grid":[16,16,1,1],"dye":"v23","poses":["84fe4cf54177a5"]},
-  "block/null_plant_alt": {"kind":"alloy","grid":[16,16,1,1],"dye":"v23","poses":["85420c8cdc420a"]},
-  "block/wispjelly": {"kind":"alloy","grid":[16,16,1,1],"dye":"m70","poses":["0f13364c0553c1"]},
   "particle/null_0": {"kind":"dust","grid":[8,8,1,1],"dye":"v23","opacity":1.0},
   "particle/null_1": {"kind":"dust","grid":[8,8,1,1],"dye":"g0","opacity":1.0},
   "particle/null_2": {"kind":"dust","grid":[8,8,1,1],"dye":"v53","opacity":1.0}
