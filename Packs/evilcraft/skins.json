@@ -1,6 +1,4 @@
 {
-"entity/beam":["shine",16,256,[["u51",255,"5ecddc9afa"]]],
-"entity/blook":["fur",64,32,[["b12",255,"bc99b177de"]]],
 "entity/controlled_zombie":[
 "fur",
 64,
@@ -56,19 +54,6 @@
 ]
 ],
 "entity/zombie_villager/profession/werewolf":["cloth",64,64,[["x40",255,"c57780d726"],["y40",255,"90dc0c303d"]]],
-"model/blood_chest":[
-"cloth",
-64,
-64,
-[
-["b32",255,"5586607c82"],
-["a22",255,"d6b59e0ed3"],
-["a32",255,"d671dcf050"],
-["b31",255,"0905a3c19d"]
-]
-],
-"model/colossal_blood_chest":
-["cloth",192,192,[["b33",255,"cddaabb8a2"],["b13",255,"2ac0b69610"],["b23",255,"2770c0cde5"]]],
 "model/wand_cap_blood":["fur",32,32,[["b33",255,"6c20e64b4d"],["a23",255,"ea67542062"]]],
 "models/armor/spectral_glasses_layer_1":
 ["plate",128,64,[["u52",191,"c549512011"],["u23",255,"6c6974a90a"],["u13",255,"5f9b1448a2"]]]

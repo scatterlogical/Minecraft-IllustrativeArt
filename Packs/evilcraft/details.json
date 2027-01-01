@@ -1,7 +1,4 @@
 {
-  "block/eternal_water_block": {"kind":"shine","grid":[16,16,1,4],"dye":"r21","metadata":{"animation":{"frametime":4,"frames":[0,1,2,3]}},"poses":["24830c58ab098c","7d6348efb0fb26","11f2059f27273f","43faed4ff1ca2c"],"indexes":[0,1,2,3]},
-  "block/eternal_water_block_bottom": {"kind":"shine","grid":[16,16,1,4],"dye":"r21","metadata":{"animation":{"frametime":4,"frames":[0,1,2,3]}},"poses":["9357f24ee33a25","86d95e5753d3a5","acb58b3dffe85d","6552c1ba52c985"],"indexes":[0,1,2,3]},
-  "block/eternal_water_block_top": {"kind":"shine","grid":[16,16,1,4],"dye":"r21","metadata":{"animation":{"frametime":4,"frames":[0,1,2,3]}},"poses":["3ac82fdac90df2","695f70f78215e6","10502e3f17ffed","64c6e979bd358b"],"indexes":[0,1,2,3]},
   "broom_part/cap_gem": {"kind":"alloy","grid":[16,16,1,1],"dye":"g7","poses":["81175763bc32b7"]},
   "broom_part/cap_head_player": {"kind":"alloy","grid":[32,32,1,1],"dye":"c22","poses":["282b8eb32428c9"]},
   "broom_part/cap_metal": {"kind":"alloy","grid":[16,16,1,1],"dye":"g7","poses":["3c9e56676ca27e"]},

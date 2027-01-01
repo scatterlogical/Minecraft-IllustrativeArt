@@ -1,0 +1,7 @@
+{
+  "model/blood_chest": "RenderBlockEntityBloodChest",
+  "model/colossal_blood_chest": "RenderBlockEntityColossalBloodChest",
+  "model/portal_bases": "RenderBlockEntitySpiritPortal",
+  "entity/blook": "RenderBlockEntityPurifier",
+  "entity/beam": "RenderBlockEntityBoxOfEternalClosure"
+}
