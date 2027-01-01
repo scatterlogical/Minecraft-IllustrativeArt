@@ -1,6 +1,3 @@
 {
-  "backpack/cabinet": {"kind":"join","grid":[32,32,1,1],"dye":"c42","poses":["7d255b467f23fc"]},
-  "misc/electricity_nodes": {"kind":"alloy","grid":[32,32,1,1],"dye":"g8","poses":["a722b56dbfd5b6"]},
-  "misc/powerable_area": {"kind":"shine","grid":[64,64,1,1],"dye":"c62","poses":["58d2034bdb3765"]},
-  "misc/unpowerable_area": {"kind":"shine","grid":[64,64,1,1],"dye":"a52","poses":["679053830dfbf9"]}
+  "backpack/cabinet": {"kind":"join","grid":[32,32,1,1],"dye":"c42","poses":["7d255b467f23fc"]}
 }

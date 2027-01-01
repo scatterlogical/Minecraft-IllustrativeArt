@@ -94,7 +94,9 @@ function recipes(ns,available,mode) {
   if(!Array.isArray(definitions)||!definitions.length) throw Error('Expected recipes for '+ns);
   for(const {key,...entry} of definitions) {
     const placed=ns==='powah'&&/^model\/tile\/[a-z0-9_./-]+$/.test(key);
-    const valid=placed||/^blocks?\/[a-z0-9_./-]+$/.test(key)||(connected&&/^ctm\/[a-z0-9_./-]+$/.test(key));
+    const overlay=ns==='refurbished_furniture'&&
+      ['misc/electricity_nodes','misc/powerable_area','misc/unpowerable_area'].includes(key);
+    const valid=placed||overlay||/^blocks?\/[a-z0-9_./-]+$/.test(key)||(connected&&/^ctm\/[a-z0-9_./-]+$/.test(key));
     if(!valid||key.includes('..')||records.has(key)||
         (available&&!available.has(key))) throw Error('Stale or duplicate block recipe '+ns+':'+key);
     if(mode==='stream') {

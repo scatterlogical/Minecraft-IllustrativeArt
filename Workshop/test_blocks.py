@@ -104,6 +104,14 @@ class Blocks(unittest.TestCase):
         self.assertFalse(is_block('model/item/cable', 'powah'))
         self.assertFalse(is_block('gui/book/images/energy_cable', 'powah'))
 
+    def test_furniture_overlays(self):
+        for name in ('electricity_nodes', 'powerable_area', 'unpowerable_area'):
+            key = 'misc/' + name
+            self.assertTrue(is_block(key, 'refurbished_furniture'))
+            self.assertTrue(is_block(key + '.png', 'refurbished_furniture'))
+            self.assertFalse(is_block(key, 'unrelated'))
+        self.assertFalse(is_block('misc/icon', 'refurbished_furniture'))
+
     def test_connected_scope(self):
         for namespace in ('mekanism', 'mekanismgenerators'):
             self.assertTrue(is_block('ctm/panel', namespace))

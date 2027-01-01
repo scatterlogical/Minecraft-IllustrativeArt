@@ -22,8 +22,13 @@ This makes the largest sheet 1024 by 512. No imported artwork is needed to build
   the hood sides, bin, grill, post box, seat corners and toaster lever. Rechecked the affected views.
 - Read ClientBootstrap and the block entity renderers for dynamic layers. The stove retains a
   neutral burner for the lit tint. The fan blade, light falloff, electric node states, glass apertures
-  and TV picture area stay separate. No block animation sidecars. The existing 64 generated non-block
-  entries retained the same input digest. Twelve native TV channels remain untouched.
+  and TV picture area stay separate. No block animation sidecars. Twelve native TV channels and 61 unrelated
+  generated entries remain unchanged.
+- Also replaced three in-world link overlays under `misc/`. DeferredElectricRenderer uses a quarter
+  of the second row for vertex tint. The previous lightning pattern appeared there and the lamps
+  missed the slots. The tint field is now white and the lamps reuse the model design. LinkHandler
+  scrolls V with an additive blend. I replaced the stamped shapes with clean repeating bands and
+  inspected the two by two repeats at both sizes.
 
 ## Evidence and limits
 
@@ -37,6 +42,11 @@ for 536 generated entries per size. The visual review applies to these ordered b
 | --- | --- |
 | 128x | `d16ff83a5a634a77987b8552074717aa2ce248be85eab9739ec6f3f8c1285aa6` |
 | 64x | `9f7aa52e456de253c204cd13a08ba8e904fe15e3f88658b31b8cd3ee1bde7577` |
+
+The verifier also checks overlay masks, node alignment, tint and stripe repeats. Overlay digests are
+
+- 128x `9437255253c935f1539dd41806edc0ae21dfcd70f49a8b00790c74992f09b265`
+- 64x `84fbbb25ecbdfde038363e5c66edb3780f3d92f8d1c6bb8bf1ee6e0435b81913`
 
 The source has 20 zero-area lattice edge regions and 32 trampoline regions outside the image
 (two per dye, U 32 to 35 on a 32-unit sheet). Those models are unchanged and these regions

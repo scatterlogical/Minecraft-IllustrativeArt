@@ -38,6 +38,10 @@ def is_block(key, namespace=None):
     # Powah draws its placed cables and machine bodies with a block entity renderer.
     if namespace == 'powah' and key.startswith('model/tile/'):
         return True
+    # Furniture power and link tools render these sprites on the actual device and its working area.
+    if namespace == 'refurbished_furniture' and key.removesuffix('.png') in {
+            'misc/electricity_nodes', 'misc/powerable_area', 'misc/unpowerable_area'}:
+        return True
     return key.startswith(('block/', 'blocks/'))
 
 

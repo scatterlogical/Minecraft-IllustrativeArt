@@ -120,6 +120,38 @@ def state_regions(key):
         yield [(11, 3, 9, 9), (20, 7, 9, 9)]
 
 
+OVERLAYS = {'misc/electricity_nodes', 'misc/powerable_area', 'misc/unpowerable_area'}
+
+
+def overlays(folder, archive, scale):
+    root = folder / 'png' / str(scale) / TEXTURES
+    digest = sha256()
+    for key in sorted(OVERLAYS):
+        name = key + '.png'
+        data = (root / name).read_bytes()
+        digest.update(name.encode() + b'\0' + sha256(data).digest())
+        original = Image.open(BytesIO(archive.read(TEXTURES + name))).convert('RGBA')
+        image = Image.open(BytesIO(data)).convert('RGBA')
+        alpha = original.getchannel('A').resize(image.size, Image.Resampling.NEAREST)
+        require(alpha.tobytes() == image.getchannel('A').tobytes(), key + ' opacity')
+        if key == 'misc/electricity_nodes':
+            require(image.size == (scale * 2,) * 2, key + ' dimensions')
+            model = Image.open(root / 'block/electric_node.png').convert('RGBA')
+            row = (0, 0, image.width, scale // 2)
+            require(image.crop(row).tobytes() == model.crop(row).tobytes(), 'Node UV mismatch')
+            field = image.crop((0, scale // 2, image.width, image.height))
+            require(field.getextrema() == ((255, 255),) * 4, 'Vertex tint field')
+        else:
+            require(image.size == (scale, scale), key + ' size')
+            top = image.crop((0, 0, scale, scale // 2))
+            lower = image.crop((0, scale // 2, scale, scale))
+            require(top.tobytes() == lower.tobytes(), key + ' vertical repeat')
+            left = image.crop((0, 0, 1, scale))
+            right = image.crop((scale - 1, 0, scale, scale))
+            require(left.tobytes() == right.tobytes(), key + ' horizontal repeat')
+    print(scale, 'link overlays', digest.hexdigest())
+
+
 def inspect(folder, archive, scale, sizes, uv):
     counts = Counter()
     seen = set()
@@ -187,6 +219,8 @@ if __name__ == '__main__':
     require(sha256(jar.read_bytes()).hexdigest() == pins[JAR][0], 'Check pinned source')
     catalog = json.loads((args.folder / 'catalog.json').read_text())
     meta = {r['key']: r.get('mcmeta') for r in catalog if r['ns'] == NS and r['key'].startswith('block/')}
+    require({r['key'] for r in catalog if r['ns'] == NS and r['key'].startswith('misc/')} == OVERLAYS,
+            'Electric overlay inventory changed')
     with ZipFile(jar) as archive:
         sizes = {p[len(TEXTURES):-4]: Image.open(BytesIO(archive.read(p))).size
                  for p in archive.namelist() if p.startswith(TEXTURES + 'block/') and p.endswith('.png')}
@@ -194,3 +228,4 @@ if __name__ == '__main__':
         regions = inventory(archive, sizes)
         for resolution in (128, 64):
             inspect(args.folder, archive, resolution, sizes, regions)
+            overlays(args.folder, archive, resolution)

@@ -23,8 +23,18 @@ module.exports=function electrical(t) {
     return pack(32,16,art,[[1,0,3,1],[6,0,3,1],[10,0,22,1],[0,1,32,11],[0,12,18,3],[0,15,10,1],[22,12,10,4]],
       [[23,1,3,3]],opaque(23,1,3,3,steel,50)+bloom(18,12,3));
   }
-  if(part==='electric_node')return pack(32,32,[glow,red,green,'4acbd1'].map((a,i)=>
-    metal(i*8,0,8,8,iron)+eye(a,i*8+4,4,3.15)).join(''));
+  if(part==='electric_node'||part==='electricity_nodes') {
+    const nodes=[glow,red,green,'4acbd1'].map((a,i)=>metal(i*8,0,8,8,iron)+eye(a,i*8+4,4,3.15)).join('');
+    // DeferredElectricRenderer samples a solid white quarter below the first lamp for vertex tinting.
+    return pack(32,32,nodes+(part==='electricity_nodes'?box(0,8,32,24,'ffffff'):''));
+  }
+  if(part==='powerable_area'||part==='unpowerable_area') {
+    // LinkHandler scrolls V in block units and adds its own alpha. Leave the horizontal ends open.
+    const color=part==='powerable_area'?'fbb248':'bf3f3c';
+    const stripe=y=>box(0,y,16,2,color)+box(0,y,16,.45,shade(color,26))+
+      box(0,y+1.55,16,.45,shade(color,-36));
+    return pack(16,16,stripe(0)+stripe(8));
+  }
   if(part==='doorbell'||part==='lightswitch') {
     const bell=part==='doorbell',m=bell?steel:c;
     const toggle=(x,y,on)=>metal(x,y,6,8,m)+metal(x+1,y+1,4,6,iron,-20)+
