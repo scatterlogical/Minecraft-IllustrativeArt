@@ -1,9 +1,5 @@
 {
-  "block/archwood_lantern": {"kind":"join","grid":[16,16,1,3],"dye":"b50","metadata":{"animation":{"frametime":8}},"poses":["4c1ee564dc5d04","b221cb1fd387d8"],"indexes":[0,0,1]},
-  "block/golden_lantern": {"kind":"shine","grid":[16,16,1,3],"dye":"d52","metadata":{"animation":{"frametime":8}},"poses":["0edc5f3f375604","15db5c431876db","81db835943853d"],"indexes":[0,1,2]},
-  "block/polished_sourcestone_lantern": {"kind":"stone","grid":[16,16,1,3],"dye":"x41","metadata":{"animation":{"frametime":8}},"poses":["b44522934d90b5","fd3eb598469dd8","5912d375e30c33"],"indexes":[0,1,2]},
-  "block/sourcestone_lantern": {"kind":"stone","grid":[16,16,1,3],"dye":"x30","metadata":{"animation":{"frametime":8}},"poses":["4175d6623ccf35","6dbbe69926ebc0","37e221dd0da6bc"],"indexes":[0,1,2]},
-  "item/dispel_protection_charm": {"kind":"charm","grid":[16,16,1,8],"dye":"r62","metadata":{"animation":{"frametime":4,"interpolate":true,"frames":[0,1,2,3,4,5,6,7]}},"opacity":1.0},
+"item/dispel_protection_charm": {"kind":"charm","grid":[16,16,1,8],"dye":"r62","metadata":{"animation":{"frametime":4,"interpolate":true,"frames":[0,1,2,3,4,5,6,7]}},"opacity":1.0},
   "item/exploration_warp_scroll": {"kind":"figurine","grid":[16,16,1,14],"dye":"c51","metadata":{"animation":{"frametime":4,"interpolate":false,"frames":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]}},"poses":["9d03a6d9716ab6","351fd298cabc53","b61a59179300a9","fe9a255183ad28","c60ec9a5adf8d4"],"indexes":[0,0,0,1,1,1,2,2,2,3,3,3,4,4]},
   "item/fire_resistance_charm": {"kind":"charm","grid":[16,16,1,8],"dye":"c41","metadata":{"animation":{"frametime":4,"interpolate":false,"frames":[0,1,2,3,4,5,6,7]}},"opacity":1.0},
   "item/memory_crystal": {"kind":"figurine","grid":[16,16,1,5],"dye":"t61","metadata":{"animation":{"frametime":4,"interpolate":false,"frames":[0,1,2,3,4]}},"poses":["5900356993d811","ff32635dfa9092","3a5ff2ea484ab6"],"indexes":[0,0,1,2,2]},

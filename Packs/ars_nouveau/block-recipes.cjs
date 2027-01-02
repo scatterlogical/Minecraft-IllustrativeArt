@@ -2,7 +2,6 @@
 const collection=require('../../Workshop/blocks/collection.cjs');
 const inputs=require('./model-inputs.json');
 const botanical=require('./archwood.cjs');
-const stonework=require('./stonework.cjs');
 const {device}=require('./devices.cjs');
 const sigil=require('./sigils.cjs');
 
@@ -16,7 +15,7 @@ const entries=collection(inputs,face=>{
       /leaves|sapling|sourceberry\/|manabloom|grate_|fire_\d|^runes|greater_rune|_transparent|spell_sensor/.test(key);
     const alpha=
       mapped?'mapped':clipped?'cutout':['warp_portal','source_gem_block'].includes(key)?'translucent':'opaque';
-    const draw=plant?botanical:brick?stonework:mapped?device:sigil;
+    const draw=plant?botanical:brick?((ctx,name)=>ctx.use('sourcestone')(ctx,name)):mapped?device:sigil;
     face(key,alpha,(ctx,i,t)=>draw(ctx,key,i,t));
   }
 });
