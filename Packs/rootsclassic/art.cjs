@@ -1,17 +1,10 @@
 module.exports=kit=>{
  const f=require('../../Workshop/arcana.cjs')(kit)
  const {d,q,b,h,t,l,j,m,v,a,s,w}=f.c
- const stones={accelerator:'bolt',aesthetic:'bloom',altar:'star',attuned:'link',brazier:'fire',entangler:'paw',
-  grower:'plant',healer:'heal',igniter:'fire',imbuer:'water',mundane:'earth',poisoner:'spore',repulsor:'repel',
-  vacuum:'pull',plate:'gem'}
  return key=>{
   const name=key.split('/').pop(),has=x=>name.includes(x),c=has('sylvan')?l:h
   if(has('mortar'))return f.plate(s,18,45,92,61,19)+f.plate(d,9,34,110,30,11)
   if(has('pouch'))return f.bag(h,true)
-  if(key.startsWith('block/')){
-   if(/orchid|bloom|daisy/.test(key))return f.sprig(l,has('orchid')?a:has('daisy')?b:v)
-   return f.ashlar(s,0,0,128,128)+f.small(f.rune(has('bottom')?d:has('brazier')?a:t,stones[name.split('_')[0]]),89)
-  }
   if(has('staff'))return has('glow')?f.spark(has('crystal')?t:l,91,31,has('1')?.53:.79):
    f.wand(h,f.jewel(has('crystal')?t:l))
   if(has('living'))return f.tool(l,key)
