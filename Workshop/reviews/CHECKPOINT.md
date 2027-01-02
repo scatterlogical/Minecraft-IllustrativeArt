@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [5a002b660b](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/5a002b660b1811099ce1690250bb6a9eb8a76c27).
+Source commit [fab64f14d2](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/fab64f14d2b9e39423c50f541bf74a28f9b97445).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 49 | 2,588 | 507 | 61 |
-| Guarded with reports | 175 | 44,176 | 8,826 | 2,328 |
+| Still flagged | 44 | 2,475 | 475 | 60 |
+| Guarded with reports | 180 | 44,289 | 8,858 | 2,329 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -39,7 +39,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | createpropulsion | 61 | 29 | 1 | Pending |
 | mahoutsukai | 26 | 8 | 1 | Pending |
 | redstonepen | 26 | 5 | 1 | Pending |
-| tempad | 12 | 8 | 1 | Pending |
 | theurgy | 39 | 6 | 1 | Pending |
 | aeronautics | 59 | 12 | 0 | Pending |
 | aeroworks | 63 | 2 | 0 | Pending |
@@ -47,7 +46,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | bellsandwhistles | 52 | 49 | 0 | Pending |
 | bibliocraft | 74 | 6 | 0 | Pending |
 | coastersengineered | 20 | 3 | 0 | Pending |
-| cobblegengalore | 21 | 0 | 0 | Pending |
 | create_submarine | 66 | 16 | 0 | Pending |
 | createdeliveryrequired | 23 | 0 | 0 | Pending |
 | creategeoresonance | 17 | 2 | 0 | Pending |
@@ -68,9 +66,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | rootsclassic | 21 | 3 | 0 | Pending |
 | simulated | 176 | 30 | 0 | Pending |
 | simulatedcoasters | 31 | 5 | 0 | Pending |
-| sushigocrafting | 40 | 3 | 0 | Pending |
-| vegandelight | 18 | 0 | 0 | Pending |
-| waystones | 22 | 21 | 0 | Pending |
 
 ## Guarded with reports
 
@@ -109,6 +104,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | chisel | 5,050 | 0 | 0 | [Evidence](recheck-decor.md) |
 | cloudglass | 32 | 0 | 0 | [Evidence](recheck-cloudglass.md) |
 | coasterssimulatedextratypes | 8 | 3 | 0 | [Evidence](recheck-coasterssimulatedextratypes.md) |
+| cobblegengalore | 21 | 0 | 0 | [Evidence](recheck-cobblegengalore.md) |
 | compactmachines | 21 | 12 | 6 | [Evidence](recheck-compactmachines.md) |
 | cookingforblockheads | 183 | 115 | 18 | [Evidence](recheck-cooking.md) |
 | copycats | 8 | 6 | 0 | [Evidence](recheck-copycats.md) |
@@ -239,6 +235,8 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | storagedelight | 398 | 0 | 0 | [Evidence](recheck-cabinets.md) |
 | structurize | 194 | 66 | 64 | [Evidence](recheck-structurize.md) |
 | supplementaries | 629 | 93 | 10 | [Evidence](recheck-supplementaries.md) |
+| sushigocrafting | 40 | 3 | 0 | [Evidence](recheck-sushigocrafting.md) |
+| tempad | 12 | 8 | 1 | [Evidence](recheck-tempad.md) |
 | tesseract_api | 1 | 0 | 0 | [Evidence](recheck-tesseract_api.md) |
 | tfc | 100 | 0 | 0 | [Evidence](recheck-track-compat.md) |
 | titanium | 6 | 0 | 0 | [Evidence](recheck-industrial.md) |
@@ -246,6 +244,8 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | treetap | 10 | 4 | 0 | [Evidence](recheck-treetap.md) |
 | twilightforest | 540 | 216 | 40 | [Evidence](recheck-twilight.md) |
 | utilitarian | 19 | 8 | 4 | [Evidence](recheck-utilitarian.md) |
+| vegandelight | 18 | 0 | 0 | [Evidence](recheck-vegandelight.md) |
+| waystones | 22 | 21 | 0 | [Evidence](recheck-waystones.md) |
 | xnet | 57 | 57 | 36 | [Evidence](recheck-xnet.md) |
 | xtonesreworked | 549 | 0 | 0 | [Evidence](recheck-decor.md) |
 | xycraft_machines | 202 | 19 | 0 | [Evidence](recheck-xycraft-machines.md) |
