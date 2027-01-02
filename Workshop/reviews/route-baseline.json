@@ -176,7 +176,7 @@
   "refinedtypes": [35, "1eef7940c6a1bf56f135e32f195451480df262c65f0f98e21bfaa703c9a2e402", true],
   "refurbished_furniture": [475, "62cbd83c68aa4b7a396f28f01e9c23a4ca31f5f83d9e2dc445ef9665d6f3d919", true],
   "relics": [1, "1c70dc68fab970c2f0b68c09189756648a1909249b9c1a6c6bf1ea88b0a6ba46", true],
-  "reliquary": [14, "c7c3412868e96f62655ac4d50cd21267b8e8dea0f81909d9e6efa35790a4ff99", false],
+  "reliquary": [14, "c7c3412868e96f62655ac4d50cd21267b8e8dea0f81909d9e6efa35790a4ff99", true],
   "restrictions": [6, "91761a4fcb2907ba6f8ab3aa84da309e4b97166f8bff49a1a7e5ce7c089b4b33", true],
   "rftoolsbase": [10, "f6c04c891007a8103581682887df5a45c78017e2c80be15f68f7103d94f23cfb", true],
   "rftoolsbuilder": [38, "5a728fa49647e418b5ea3654c70b73fc1a2379617dc4c70e6f41c621e46c92d2", true],
