@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [224aeda3dc](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/224aeda3dc4019dc401c09ab2cd735a61084f7d3).
+Source commit [09a2f9bd90](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/09a2f9bd90fb687ccdcf6682b1157e1593d72709).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 93 | 2,984 | 611 | 67 |
-| Guarded with reports | 131 | 43,775 | 8,722 | 2,322 |
+| Still flagged | 89 | 2,926 | 607 | 65 |
+| Guarded with reports | 135 | 43,833 | 8,726 | 2,324 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -33,7 +33,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | ars_additions | 30 | 17 | 2 | Pending |
 | create_dragons_plus | 6 | 2 | 2 | Pending |
 | kubejs | 56 | 5 | 2 | Pending |
-| modularrouters | 10 | 2 | 2 | Pending |
 | occultism | 114 | 29 | 2 | Pending |
 | reliquary | 14 | 12 | 2 | Pending |
 | sfm | 23 | 3 | 2 | Pending |
@@ -85,9 +84,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | logisticsnetworks | 2 | 1 | 0 | Pending |
 | luminax | 16 | 0 | 0 | Pending |
 | mcwfences | 59 | 5 | 0 | Pending |
-| mcwfurnitures | 17 | 0 | 0 | Pending |
 | mcwlights | 57 | 20 | 0 | Pending |
-| mcwroofs | 29 | 2 | 0 | Pending |
 | mffs | 6 | 0 | 0 | Pending |
 | mob_grinding_utils | 40 | 8 | 0 | Pending |
 | modularbees | 30 | 0 | 0 | Pending |
@@ -109,7 +106,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | simulatedcoasters | 31 | 5 | 0 | Pending |
 | sliceanddice | 8 | 5 | 0 | Pending |
 | sophisticatedbackpacks | 12 | 11 | 0 | Pending |
-| sophisticatedcore | 2 | 0 | 0 | Pending |
 | starbunclemania | 14 | 4 | 0 | Pending |
 | sushigocrafting | 40 | 3 | 0 | Pending |
 | treetap | 10 | 4 | 0 | Pending |
@@ -191,8 +187,10 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | lootr | 35 | 8 | 8 | [Evidence](recheck-lootr.md) |
 | mcwbridges | 7 | 6 | 0 | [Evidence](recheck-macaw.md) |
 | mcwdoors | 450 | 302 | 62 | [Evidence](recheck-macaw.md) |
+| mcwfurnitures | 17 | 0 | 0 | [Evidence](recheck-mcwfurnitures.md) |
 | mcwholidays | 203 | 94 | 19 | [Evidence](recheck-mcwholidays.md) |
 | mcwpaths | 146 | 1 | 0 | [Evidence](recheck-macaw.md) |
+| mcwroofs | 29 | 2 | 0 | [Evidence](recheck-mcwroofs.md) |
 | mcwtrpdoors | 157 | 95 | 17 | [Evidence](recheck-macaw.md) |
 | mcwwindows | 159 | 97 | 65 | [Evidence](recheck-macaw.md) |
 | megacells | 37 | 32 | 21 | [Evidence](recheck-ae-addons.md) |
@@ -205,6 +203,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | mininggadgets | 5 | 5 | 3 | [Evidence](recheck-mininggadgets.md) |
 | modern_industrialization | 278 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | moderndynamics | 4 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| modularrouters | 10 | 2 | 2 | [Evidence](recheck-modularrouters.md) |
 | mysticalagriculture | 230 | 58 | 22 | [Evidence](recheck-mysticalagriculture.md) |
 | mysticalautomation | 14 | 1 | 1 | [Evidence](recheck-mysticalautomation.md) |
 | natures_spirit | 68 | 12 | 0 | [Evidence](recheck-track-compat.md) |
@@ -235,6 +234,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | silentgear | 92 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | simplylight | 150 | 18 | 0 | [Evidence](recheck-simplylight.md) |
 | solargeneration | 14 | 0 | 0 | [Evidence](recheck-solargeneration.md) |
+| sophisticatedcore | 2 | 0 | 0 | [Evidence](recheck-sophisticatedcore.md) |
 | sophisticatedstorage | 177 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | stevescarts | 82 | 80 | 64 | [Evidence](recheck-stevescarts.md) |
 | storagedelight | 398 | 0 | 0 | [Evidence](recheck-cabinets.md) |
