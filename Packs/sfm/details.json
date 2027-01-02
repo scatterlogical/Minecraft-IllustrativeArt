@@ -1,5 +1,0 @@
-{
-  "block/manager_side": {"kind":"alloy","grid":[16,16,1,4],"dye":"y40","metadata":{"animation":{"frametime":3}},"poses":["e88266296e6a7b","7de079879c4c13","1a13ae0fb8ecec","9f031adabc2edf"],"indexes":[0,1,2,3]},
-  "block/test_barrel_tank": {"kind":"join","grid":[16,16,1,1],"dye":"g5","poses":["eecffe1777f4d6"]},
-  "block/tunnelled_manager_side": {"kind":"alloy","grid":[16,16,1,4],"dye":"y40","metadata":{"animation":{"frametime":3}},"poses":["a20584b36dd8fc","0ed619135c4d1b","0a156fea6218f4","7689518384df66"],"indexes":[0,1,2,3]}
-}
