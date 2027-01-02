@@ -1,4 +1,0 @@
-{
-  "block/dragon_breath_flow": {"kind":"liquid","grid":[16,16,1,64],"dye":"v81","metadata":{"animation":{}},"opacity":0.62},
-  "block/dragon_breath_still": {"kind":"liquid","grid":[16,16,1,32],"dye":"v70","metadata":{"animation":{"frametime":1}},"opacity":0.78}
-}
