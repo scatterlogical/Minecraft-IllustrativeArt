@@ -7,7 +7,7 @@ module.exports=kit=>{
  return key=>{
   const n=key.split('/').pop(),has=x=>n.includes(x),folder=x=>key.includes('/'+x+'/')
   const item=key.startsWith('item/'),index=Number(n.match(/[0-9]+$/)?.[0]||0)
-  if(!item)return egg+repeat(index+1,i=>rot(i*96,line(d,'M63 58L48 72 63 79 47 103',4)))
+  if(!item&&!key.startsWith('block/'))return egg+repeat(index+1,i=>rot(i*96,line(d,'M63 58L48 72 63 79 47 103',4)))
   if(has('egg'))return egg
   if(has('helmet'))return f.helm(b)
   if(has('lexicon'))return f.book(l)
