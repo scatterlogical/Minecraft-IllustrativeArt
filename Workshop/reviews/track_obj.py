@@ -16,7 +16,9 @@ def load_mesh(root, name):
     assert model['loader'] == 'neoforge:obj' and model['flip_v']
     file = resource(root, model['model'])
     bindings = {}
-    for line in file.with_suffix('.mtl').read_text().splitlines():
+    material = next((line.split()[1] for line in file.read_text().splitlines() if line.startswith('mtllib ')), None)
+    library = file.with_name(material) if material else file.with_suffix('.mtl')
+    for line in library.read_text().splitlines():
         if line.startswith('newmtl '):
             group = line.split()[1]
         if line.startswith('map_Kd '):

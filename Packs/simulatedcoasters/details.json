@@ -1,6 +1,5 @@
 {
-  "block/coaster_track/portal_track_mip": {"kind":"shine","grid":[32,32,1,1],"dye":"s50","poses":["302898169e8437"]},
-  "ui/bezier_handle": {"kind":"alloy","grid":[9,9,1,1],"dye":"d53","poses":["b04e5256f47f0f"]},
+"ui/bezier_handle": {"kind":"alloy","grid":[9,9,1,1],"dye":"d53","poses":["b04e5256f47f0f"]},
   "ui/bezier_handle_drag": {"kind":"alloy","grid":[9,9,1,1],"dye":"o90","poses":["44266703fc8f6f"]},
   "ui/bezier_handle_hover": {"kind":"alloy","grid":[9,9,1,1],"dye":"c72","poses":["d0e6789b05554f"]},
   "ui/endpoint_handle": {"kind":"alloy","grid":[9,9,1,1],"dye":"d53","poses":["df27af888abc8c"]},
