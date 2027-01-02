@@ -15,8 +15,6 @@ module.exports=kit=>{
    const trim=has('back')?slab(wood):frame(wood)+small(frame(wood),has('small')?96:has('medium')?105:114)
    return item?small(trim,109):trim
   }
-  if(has('lightroom'))return has('bottom')?slab(d):has('side')?f.strip(h):has('top')?port(d,has('printing')?j:s):
-   f.panel(h,rune(q,'field'),has('printing'))
   if(has('film'))return rot(-20,plate(d,19,18,62,92)+plate(has('color')?o:s,22,31,56,61)+
    plate(has('developed')?h:d,77,26,32,69)+repeat(4,i=>plate(q,96,29+i*17,7,8,1))+
    (has('high')?place(26,37,45,f.bolt(q)):''))

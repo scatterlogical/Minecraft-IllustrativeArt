@@ -1,11 +1,4 @@
 {
-  "block/glass_photograph_frame_large": {"kind":"pane","grid":[64,64,1,1],"dye":"o71","poses":["beed09051c5017"]},
-  "block/glass_photograph_frame_large_back": {"kind":"pane","grid":[64,64,1,1],"dye":"n61","poses":["9d2980903f23af"]},
-  "block/glass_photograph_frame_medium": {"kind":"pane","grid":[64,64,1,1],"dye":"o61","poses":["af812911a318de"]},
-  "block/glass_photograph_frame_small": {"kind":"pane","grid":[32,32,1,1],"dye":"o61","poses":["e5d3879e6fc3aa"]},
-  "block/photograph_frame_large": {"kind":"alloy","grid":[64,64,1,1],"dye":"c32","poses":["9041235253564d"]},
-  "block/photograph_frame_medium": {"kind":"alloy","grid":[64,64,1,1],"dye":"c32","poses":["58ef930ad4f755"]},
-  "block/photograph_frame_small": {"kind":"alloy","grid":[32,32,1,1],"dye":"c32","poses":["66df9bdda18bc7"]},
   "item/camera/camera": {"kind":"alloy","grid":[32,32,1,1],"dye":"c30","poses":["cdd52b49016fd7"]},
   "item/camera/camera_gold": {"kind":"alloy","grid":[32,32,1,1],"dye":"c42","poses":["cbc59352ab0f42"]},
   "item/camera/flash": {"kind":"alloy","grid":[16,16,1,1],"dye":"b20","poses":["ac1ea18bd67e01"]},
