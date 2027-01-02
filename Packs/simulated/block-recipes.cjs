@@ -94,7 +94,8 @@ function paint(name,k){
     if(part==='redstone_panel')return fill(oak)+panel(0,10,16,6,oak)+
       panel(0,10,16,1,brass)+panel(0,15,16,1,brass)+panel(0,0,2,6,off);
     return fill(dark)+ring(4,12,4,brass)+k.dial(12.75,2.75,2.75,brass,-32)+ring(7.75,2.25,2.25,steel)+
-      panel(0,4.5,7,3.5,iron)+panel(8,13,8,3,brass)+panel(8,10,8,3,brass)+panel(11,9,2,1,brass)+panel(2.5,3.5,2,1,brass);
+      panel(0,4.5,7,3.5,iron)+panel(8,13,8,3,brass)+panel(8,10,8,3,brass)+
+      panel(11,9,2,1,brass)+panel(2.5,3.5,2,1,brass);
   }
   if(name.startsWith('laser_pointer')){
     if(part==='laser_pointer')return fill(oak)+axis(0,0,4,brass)+axis(0,4,4,dark)+panel(4,0,4,4,brass);

@@ -19,7 +19,8 @@ function skin(name,k,edge){
 function paint(name,k,i,n){
   const {r,fill,pen,panel,shade,iron,ink,ring,port,repeat,spin,brass,disk}=k;
   const copper='bf6b4c',dark='3c393e',steel='69696c',blue='98d9fc',violet='a459b0',platinum='cee7f1';
-  const creative=name.startsWith('creative'),c=creative?violet:name.includes('liquid')?copper:name.startsWith('vector')?blue:brass;
+  const creative=name.startsWith('creative'),c=creative?violet:name.includes('liquid')?copper:
+    name.startsWith('vector')?blue:brass;
   const nozzle=(x,y,s,metal)=>panel(x,y,s,s,metal)+ring(x+s/2,y+s/2,s*.45,dark);
   if(name.endsWith('wing')){
     const body=skin(name,k,band=>repeat(4,j=>spin(j*90,8,8,band)));
@@ -49,7 +50,7 @@ function paint(name,k,i,n){
     panel(2,1,12,3,iron)+disk(3,2.55,1,platinum,6)))+port(8,8,5,ink,name.endsWith('hub')?blue:iron);
   if(name==='coral_generator')return fill(steel)+port(2,2,2,blue,dark)+panel(4,0,3.5,4,platinum)+
     panel(0,4.25,4,3.5,blue)+k.grate(4,4,4,4,3,steel);
-  if(name.startsWith('coral_'))return k.liquid('bc3239','fc7670',i/n*k.tau,name.endsWith('flow'),
+  if(name.startsWith('coral_'))return k.liquid('bc3239','fc7670',i/n,name.endsWith('flow'),
     name.endsWith('flow')?.895:.937);
   if(name==='lodestone_overlay')return fill('64646a')+k.grate(0,0,16,16,5,dark)+k.rim(platinum);
   if(name==='reaction_wheel')return fill(steel)+repeat(3,j=>nozzle(4*j,0,4,brass))+

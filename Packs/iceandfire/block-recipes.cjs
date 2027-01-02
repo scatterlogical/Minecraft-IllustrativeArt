@@ -6,7 +6,8 @@ module.exports=Object.entries(footprints).map(([name,layout])=>({
     return ctx.use('placed-art')(ctx,layout,(k,i,n,w,h)=>paint(name,k,i,n,w,h));
   }
 }));
-const colors={frost:'62faff',fire:'ff6f25',ice:'5de0fa',lightning:'b256ff',amethyst:'784385',black:'332c39',blue:'3973b7',
+const colors={frost:'62faff',fire:'ff6f25',ice:'5de0fa',lightning:'b256ff',amethyst:'784385',black:'332c39',
+  blue:'3973b7',
   bronze:'ab683d',copper:'c25a46',electric:'a0c9ff',gray:'767782',green:'3b8244',red:'ac3744',sapphire:'323496',
   silver:'d1cfdd',white:'e8e3dd',deepblue:'232970',purple:'813d95',teal:'42adb9'};
 function paint(name,k,i,n){
@@ -17,7 +18,8 @@ function paint(name,k,i,n){
     return fill(shade(c,-44))+repeat(16/h+1,j=>repeat(4,t=>{
       const x=(t-1)*8-1+(j%2)*4,y=(16/h-1-j)*h;
       const shape=[[0,0],[5.9,0],[5.7,h*.9],[3,h*1.25],[.28,h*.9]];
-      return k.move(x,y,k.scale(1.35,1,k.p(shape,shade(c,-36))+k.p([[.4,.3],[5.5,.3],[5.18,h*.84],[3,h*1.12],[.7,h*.84]],c)+
+      return k.move(x,y,k.scale(1.35,1,k.p(shape,shade(c,-36))+
+        k.p([[.4,.3],[5.5,.3],[5.18,h*.84],[3,h*1.12],[.7,h*.84]],c)+
         k.p([[.4,.3],[5.5,.3],[3,h*1.12],[.7,h*.84]],shade(c,21))+k.gleam(.96,h*.4,1.8,h*.4,.42)));
     }));
   }
@@ -65,6 +67,9 @@ function paint(name,k,i,n){
     name[0]==='g'?brass:name[0]==='c'?k.bronze:'c6c4d0'));
   if(name.startsWith('dragon_bone'))return stone('c4bba8')+(name.endsWith('side')?
     repeat(3,j=>panel(1+j*5,0,4,16,'dfd6bb')):k.ring(8,8,7.6,'ebdfcd')+disk(8,8,5.4,'a69a93',11));
+  if(name==='dragon_ice_spikes')return k.compose({body:tile('crystal',{color:frost,habit:'matrix',bands:3})+
+    k.gleam(1,1,10,14),opacity:242/255});
+  if(name==='crackled_overlay')return k.compose({body:stone('574e52'),opacity:149/255});
   if(name.startsWith('dragon_ice'))return tile('crystal',{color:frost,habit:'matrix',bands:3})+k.gleam(1,1,10,14);
   if(name.endsWith('block'))return tile('crystal',{habit:'matrix',bands:3,color:
     name==='amethyst_block'?'b173de':name==='sapphire_block'?'367ece':'c2bccb'})+

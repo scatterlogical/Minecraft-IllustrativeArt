@@ -52,6 +52,14 @@ function paint(name,k,i,n,w){
         }
       }
     });
+    if(model==='mercury_catalyst'){
+      // Separate the transparent catalyst windows from the metalwork in source UV units.
+      const glass=[[46,0,6,4],[28,14,12,12],[50,14,6,2],[50,22,6,2],[50,30,6,2],[32,26,6,2],
+        [14,28,24,10],[44,32,2,6],[14,38,18,2],[38,44,8,2],[0,46,10,2],[19,46,1,2],[38,46,2,4],
+        [48,46,8,2],[6,48,4,4],[15,48,5,4],[48,48,2,4],[46,49,1,6],[15,52,4,2]];
+      const mask=glass.map(rect=>k.box(...rect)).join(' ');
+      body=k.compose({body,mask,reverse:true},{body,mask,opacity:128/255});
+    }
     return k.scale(16/w,16/w,body);
   }
   if(name.endsWith('_ore'))return k.tile('ore',{color:salt,host:k.use('rock')({
@@ -66,8 +74,9 @@ function paint(name,k,i,n,w){
       k.crop(k.wood(oak),[2.8,2.8,10.4,10.4])+panel(6,6.8,4,2.4,iron));
   }
   if(name==='emitter_socket')return fill(ink)+panel(0,0,16,16,iron)+k.screws(dark);
-  if(name.endsWith('emitter'))return fill('827c86')+
-    panel(0,0,8,8,name.startsWith('caloric')?'ffae77':'f2dfff')+
+  if(name.endsWith('emitter'))return r(8,0,8,8,'827c86')+
+    k.compose({body:r(0,0,8,9,'827c86')+panel(0,0,8,8,name.startsWith('caloric')?'ffae77':'f2dfff'),
+      opacity:168/255})+
     bauble(12,3.93,3.9,name.startsWith('caloric')?'ffd941':salt,true);
   if(name==='incubator_pipe')return fill(dark)+panel(4,0,4,16,iron)+panel(0,8,12,2,bronze);
   if(name.endsWith('filter'))return k.stone('c5c1be')+k.rim('958c85',.64);

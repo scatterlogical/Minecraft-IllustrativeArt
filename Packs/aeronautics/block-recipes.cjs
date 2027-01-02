@@ -51,7 +51,8 @@ function paint(name,k,i,n){
     repeat(4,j=>panel(j*4,8,4,8,j%2?dark:brass));
   if(name.endsWith('bearing')){
     const gyro=name.startsWith('gyro'),c=gyro?ash:oak;
-    return fill(c)+panel(0,0,6,4,c)+panel(0,0,6,1,brass)+panel(6,0,3,6,dark)+port(3,gyro?8.5:7,3,brass,dark)+ring(3,13,2.84,ash)+
+    return fill(c)+panel(0,0,6,4,c)+panel(0,0,6,1,brass)+panel(6,0,3,6,dark)+
+      port(3,gyro?8.5:7,3,brass,dark)+ring(3,13,2.84,ash)+
       panel(6,8,2,8,brass)+panel(8,8,8,8,dark)+ring(12,12,3.86,brass)+
       repeat(3,j=>panel(8,j*2.52,8,2.5,j===1?brass:c));
   }

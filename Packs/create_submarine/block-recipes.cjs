@@ -50,7 +50,8 @@ function paint(name,k){
   if(name.endsWith('display'))return fill(ink)+repeat(2,j=>panel(0,j*4.5,5,4.5,dark)+
     ring(2.5,j*4.5+2.25,1.95,'629e9d')+pen('M2.5 '+(2.25+j*4.5)+'l1.1 -1',light,.29));
   if(name.includes('pressurizer'))return shell(name.startsWith('iron')?steel:copper)+
-    pen(k.box(1.76,1.76,12.48,12.48),light,1.38)+k.gleam(2,1,8,13)+panel(0,0,16,1.32,name.startsWith('iron')?iron:'db8564');
+    pen(k.box(1.76,1.76,12.48,12.48),light,1.38)+k.gleam(2,1,8,13)+
+    panel(0,0,16,1.32,name.startsWith('iron')?iron:'db8564');
   if(name==='creative_oxygenator')return shell('704465')+port(8,8,6,'be86ac','c06084')+
     repeat(3,j=>disk(6+j*2,9-j,1-j*.17,'f4b7e7',8));
   if(name.includes('decompression'))return shell(copper)+(name.endsWith('out')?
