@@ -3,21 +3,7 @@ module.exports=kit=>{
  const {liquid, bucket, flange, frame, inset, fire, seal, box, slab, glass, fill, path, plate, ring,
   pin, place, alpha, neutral}=f
  const {s, b, t, r, a, v, y, q, d, m, e, k}=f.c
- const tank=color=>glass(e)+frame(color)+plate(b,56,3,16,122,3)+pin(64,64,1)
- const cap=color=>glass(e)+frame(color)+flange(color,64,64,.74)
  const art={
-  'block/fluid_hatch':()=>
-   slab(s)+flange(b)+ring(t),
-  'block/fluid_hatch_open':()=>
-   slab(s)+inset(d)+flange(b),
-  'block/fragile_fluid_tank':()=>
-   tank(s),
-  'block/fragile_fluid_tank_top':()=>
-   cap(s),
-  'block/levitite_fragile_fluid_tank':()=>
-   tank(v),
-  'block/levitite_fragile_fluid_tank_top':()=>
-   cap(v),
   'fluid/dragon_breath_flow':()=>
    liquid(m,true),
   'fluid/dragon_breath_still':()=>
