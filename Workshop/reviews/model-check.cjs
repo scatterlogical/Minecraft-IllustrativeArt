@@ -118,14 +118,15 @@ async function raster(root,output,model,side=256) {
       if(x===u||y===v)continue;
       const coords=[[x,y],[u,y],[u,v],[x,v]];
       for(let i=0;i<(face.rotation||0)/90;i++)coords.push(coords.shift());
-      faces.push({points,coords,image:images.get(cacheKey),name});
+      const tint=part.tints?.[face.tintindex];
+      faces.push({points,coords,image:images.get(cacheKey),name,tint});
     }
   }
   const min=[0,1].map(i=>Math.min(...vertices.map(v=>v[i])));
   const span=min.map((l,i)=>Math.max(...vertices.map(v=>v[i]))-l);
   const scale=side*0.92/Math.max(...span);
   const px=Buffer.alloc(side*side*4),depth=new Float64Array(side*side).fill(-Infinity);
-  for(const {points,coords,image,name}of faces) {
+  for(const {points,coords,image,name,tint}of faces) {
     const pp=points.map(([x,y,z])=>[(x-min[0]-span[0]/2)*scale+side/2,(y-min[1]-span[1]/2)*scale+side/2,z]);
     const [a,b,,d]=pp;
     const dx=b[0]-a[0],dy=b[1]-a[1],ex=d[0]-a[0],ey=d[1]-a[1];
@@ -143,7 +144,7 @@ async function raster(root,output,model,side=256) {
       const sample=(l,n)=>clamp(Math.floor(n*((1-s-t)*coords[0][l]+s*coords[1][l]+t*coords[3][l])/16),0,n-1);
       const src=4*(sample(1,h)*w+sample(0,w));
       if(image.data[src+3]<128)continue;
-      for(let k=0;k<3;k++)px[4*dst+k]=Math.round(image.data[src+k]*light);
+      for(let k=0;k<3;k++)px[4*dst+k]=Math.round(image.data[src+k]*light*((tint?.[k]??255)/255));
       px[4*dst+3]=255;
       depth[dst]=z;
     }

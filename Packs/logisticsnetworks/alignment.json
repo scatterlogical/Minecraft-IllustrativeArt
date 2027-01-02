@@ -1,4 +1,3 @@
 {
-  "block/server_rack": {"kind":"alloy","grid":[64,64,1,1],"dye":"o20","poses":["1711743e710c93"]},
   "item/logistics_node": {"kind":"alloy","grid":[64,64,1,1],"dye":"g2","poses":["4e9518e0abc34a"]}
 }

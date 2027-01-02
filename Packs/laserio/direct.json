@@ -1,15 +1,4 @@
 {
-"block/laser_connector":{"kind":"alloy","grid":[32,32,1,1],"dye":"o50","poses":["3f7bea78c615ef"]},
-"block/laser_connector_advanced":{"kind":"alloy","grid":[32,32,1,1],"dye":"e51","poses":["fc1c2262a5e125"]},
-"block/laser_node":{
-"kind":"alloy",
-"grid":[32,32,1,2],
-"dye":"g7",
-"metadata":{"animation":{"interpolate":true,"frames":[{"index":0,"time":25},{"index":1,"time":25}]}},
-"poses":["5b6c274bd9bbde","8029e4c793097f"],
-"indexes":[0,1]
-},
-"block/laser_node_orig":{"kind":"alloy","grid":[32,64,1,1],"dye":"a70","poses":["390e2168608813"]},
 "item/card_chemical":{"kind":"token","grid":[16,16,1,1],"dye":"w60","poses":["488ffd69696b1e"]},
 "item/card_cloner":{"kind":"token","grid":[16,16,1,1],"dye":"g5","poses":["f261b92e9de817"]},
 "item/card_energy":{"kind":"token","grid":[16,16,1,1],"dye":"d70","poses":["defa0a96661369"]},
