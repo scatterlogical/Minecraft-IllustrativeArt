@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [ec5fcb134f](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/ec5fcb134f1dfcf0ffba14fd30dca26cc46368b1).
+Source commit [753ee2e542](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/753ee2e54260511b89c483d823550126fe3cbe6c).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 112 | 3,185 | 616 | 67 |
-| Guarded with reports | 112 | 43,574 | 8,717 | 2,322 |
+| Still flagged | 99 | 3,058 | 611 | 67 |
+| Guarded with reports | 125 | 43,701 | 8,722 | 2,322 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -49,15 +49,10 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | aeroworks | 63 | 2 | 0 | Pending |
 | alltheores | 124 | 0 | 0 | Pending |
 | amendments | 4 | 0 | 0 | Pending |
-| ars_creo | 1 | 0 | 0 | Pending |
-| ars_ocultas | 2 | 0 | 0 | Pending |
 | ars_technica | 5 | 0 | 0 | Pending |
 | bellsandwhistles | 52 | 49 | 0 | Pending |
 | bibliocraft | 74 | 6 | 0 | Pending |
 | botanypots | 61 | 0 | 0 | Pending |
-| buildinggadgets2 | 8 | 4 | 0 | Pending |
-| charginggadgets | 5 | 0 | 0 | Pending |
-| cloudglass | 32 | 0 | 0 | Pending |
 | coastersengineered | 20 | 3 | 0 | Pending |
 | coasterssimulatedextratypes | 8 | 3 | 0 | Pending |
 | cobblegengalore | 21 | 0 | 0 | Pending |
@@ -71,13 +66,9 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | creategeoresonance | 17 | 2 | 0 | Pending |
 | createtransmission | 5 | 1 | 0 | Pending |
 | crittersandcompanions | 2 | 2 | 0 | Pending |
-| crystalix | 24 | 0 | 0 | Pending |
 | dashpanels | 28 | 9 | 0 | Pending |
-| disenchanting_table | 2 | 0 | 0 | Pending |
 | dysoncubeproject | 6 | 0 | 0 | Pending |
 | easy_villagers | 1 | 0 | 0 | Pending |
-| energymeter | 32 | 0 | 0 | Pending |
-| entangled | 2 | 1 | 0 | Pending |
 | exposure | 16 | 3 | 0 | Pending |
 | extended_industrialization | 87 | 6 | 0 | Pending |
 | farmingforblockheads | 12 | 0 | 0 | Pending |
@@ -112,8 +103,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | parcool | 1 | 1 | 0 | Pending |
 | pipez | 5 | 5 | 0 | Pending |
 | pneumaticcraft | 72 | 13 | 0 | Pending |
-| rangedpumps | 3 | 0 | 0 | Pending |
-| redstone_computer | 1 | 0 | 0 | Pending |
 | relics | 1 | 0 | 0 | Pending |
 | restrictions | 6 | 0 | 0 | Pending |
 | rootsclassic | 21 | 3 | 0 | Pending |
@@ -124,12 +113,10 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | simulated | 176 | 30 | 0 | Pending |
 | simulatedcoasters | 31 | 5 | 0 | Pending |
 | sliceanddice | 8 | 5 | 0 | Pending |
-| solargeneration | 14 | 0 | 0 | Pending |
 | sophisticatedbackpacks | 12 | 11 | 0 | Pending |
 | sophisticatedcore | 2 | 0 | 0 | Pending |
 | starbunclemania | 14 | 4 | 0 | Pending |
 | sushigocrafting | 40 | 3 | 0 | Pending |
-| tesseract_api | 1 | 0 | 0 | Pending |
 | torchmaster | 3 | 0 | 0 | Pending |
 | treetap | 10 | 4 | 0 | Pending |
 | vegandelight | 18 | 0 | 0 | Pending |
@@ -150,18 +137,23 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | another_furniture | 18 | 0 | 0 | [Evidence](recheck-pilot.md) |
 | appmek | 1 | 1 | 0 | [Evidence](recheck-mek-addons.md) |
 | aquaculture | 6 | 5 | 2 | [Evidence](recheck-pilot.md) |
+| ars_creo | 1 | 0 | 0 | [Evidence](recheck-ars_creo.md) |
 | ars_elemental | 53 | 20 | 12 | [Evidence](recheck-world.md) |
 | ars_nouveau | 223 | 173 | 24 | [Evidence](recheck-ars-nouveau.md) |
+| ars_ocultas | 2 | 0 | 0 | [Evidence](recheck-ars_ocultas.md) |
 | arseng | 3 | 1 | 0 | [Evidence](recheck-ae-addons.md) |
 | bigreactors | 287 | 148 | 112 | [Evidence](recheck-bigreactors.md) |
 | biomesoplenty | 385 | 263 | 24 | [Evidence](recheck-biomesoplenty.md) |
 | bits_n_bobs | 403 | 105 | 0 | [Evidence](recheck-bits-n-bobs.md) |
 | blue_skies | 30 | 5 | 0 | [Evidence](recheck-track-compat.md) |
+| buildinggadgets2 | 8 | 4 | 0 | [Evidence](recheck-buildinggadgets2.md) |
 | byg | 140 | 0 | 0 | [Evidence](recheck-track-compat.md) |
 | cabletiers | 72 | 64 | 0 | [Evidence](recheck-rs-addons.md) |
 | cataclysm | 142 | 53 | 31 | [Evidence](recheck-cataclysm.md) |
+| charginggadgets | 5 | 0 | 0 | [Evidence](recheck-charginggadgets.md) |
 | chipped | 12,040 | 0 | 0 | [Evidence](recheck-decor.md) |
 | chisel | 5,050 | 0 | 0 | [Evidence](recheck-decor.md) |
+| cloudglass | 32 | 0 | 0 | [Evidence](recheck-cloudglass.md) |
 | compactmachines | 21 | 12 | 6 | [Evidence](recheck-compactmachines.md) |
 | cookingforblockheads | 183 | 115 | 18 | [Evidence](recheck-cooking.md) |
 | create | 977 | 669 | 135 | [Evidence](recheck-create.md) |
@@ -170,11 +162,15 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | create_enchantment_industry | 34 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | createaddition | 75 | 72 | 21 | [Evidence](recheck-createaddition.md) |
 | createthrusters | 224 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| crystalix | 24 | 0 | 0 | [Evidence](recheck-crystalix.md) |
 | deeperdarker | 111 | 23 | 10 | [Evidence](recheck-deeperdarker.md) |
+| disenchanting_table | 2 | 0 | 0 | [Evidence](recheck-disenchanting_table.md) |
 | dndecor | 2,469 | 284 | 4 | [Evidence](recheck-dndecor.md) |
 | dyenamics | 180 | 51 | 0 | [Evidence](recheck-world.md) |
 | dyenamicsandfriends | 1,224 | 85 | 14 | [Evidence](recheck-pilot.md) |
 | enderio | 190 | 51 | 2 | [Evidence](recheck-enderio.md) |
+| energymeter | 32 | 0 | 0 | [Evidence](recheck-energymeter.md) |
+| entangled | 2 | 1 | 0 | [Evidence](recheck-entangled.md) |
 | everythingcopper | 97 | 93 | 19 | [Evidence](recheck-everythingcopper.md) |
 | evilcraft | 86 | 52 | 19 | [Evidence](recheck-evilcraft.md) |
 | excessive_utilities | 708 | 54 | 29 | [Evidence](recheck-excessive_utilities.md) |
@@ -223,8 +219,10 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | quark | 431 | 335 | 106 | [Evidence](recheck-quark.md) |
 | railcraft | 714 | 353 | 109 | [Evidence](recheck-railcraft.md) |
 | railways | 699 | 696 | 154 | [Evidence](recheck-railways.md) |
+| rangedpumps | 3 | 0 | 0 | [Evidence](recheck-rangedpumps.md) |
 | rechiseled | 656 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | rechiseledcreate | 196 | 0 | 0 | [Evidence](recheck-rechiseledcreate.md) |
+| redstone_computer | 1 | 0 | 0 | [Evidence](recheck-redstone_computer.md) |
 | refinedstorage | 453 | 420 | 20 | [Evidence](recheck-world.md) |
 | refinedstorage_mekanism_integration | 6 | 1 | 0 | [Evidence](recheck-mek-addons.md) |
 | refinedtypes | 35 | 3 | 0 | [Evidence](recheck-rs-addons.md) |
@@ -237,11 +235,13 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | sgearmetalworks | 1 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | silentgear | 92 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | simplylight | 150 | 18 | 0 | [Evidence](recheck-simplylight.md) |
+| solargeneration | 14 | 0 | 0 | [Evidence](recheck-solargeneration.md) |
 | sophisticatedstorage | 177 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | stevescarts | 82 | 80 | 64 | [Evidence](recheck-stevescarts.md) |
 | storagedelight | 398 | 0 | 0 | [Evidence](recheck-cabinets.md) |
 | structurize | 194 | 66 | 64 | [Evidence](recheck-structurize.md) |
 | supplementaries | 629 | 93 | 10 | [Evidence](recheck-supplementaries.md) |
+| tesseract_api | 1 | 0 | 0 | [Evidence](recheck-tesseract_api.md) |
 | tfc | 100 | 0 | 0 | [Evidence](recheck-track-compat.md) |
 | titanium | 6 | 0 | 0 | [Evidence](recheck-industrial.md) |
 | twilightforest | 540 | 216 | 40 | [Evidence](recheck-twilight.md) |
