@@ -8,6 +8,12 @@ LAYOUTS = {'pieced': (5, 1), 'full': (8, 6), 'simple': (4, 4), 'horizontal': (4,
 
 # Extra resources selected by Java. Unqualified WoodType names select the minecraft sign atlas.
 RENDER_TARGETS = {
+    # 0.4.7 door models select the parent directory while sprites ship under metro/door.
+    'bellsandwhistles': {
+        'block/metro/door/' + name: 'assets/bellsandwhistles/textures/block/metro/' + name + '.png'
+        for name in ('metro_door_side', 'folding_metro_door_top', 'folding_metro_door_bottom',
+                     'sliding_metro_door_top', 'sliding_metro_door_bottom')
+    },
     'deeperdarker': {
         'entity/signs/' + name: 'assets/minecraft/textures/entity/signs/' + name + '.png'
         for name in ('bloom', 'echo', 'hanging/bloom', 'hanging/echo')
