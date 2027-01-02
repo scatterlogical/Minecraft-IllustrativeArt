@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [9c37fb27b5](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/9c37fb27b5149ad8813ac37d448f67ce123f3557).
+Source commit [2332f780ca](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/2332f780ca355f520c5f6df78f6de1a975af6e7e).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 67 | 2,759 | 576 | 63 |
-| Guarded with reports | 157 | 44,005 | 8,757 | 2,326 |
+| Still flagged | 64 | 2,732 | 561 | 63 |
+| Guarded with reports | 160 | 44,032 | 8,772 | 2,326 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -50,7 +50,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | bellsandwhistles | 52 | 49 | 0 | Pending |
 | bibliocraft | 74 | 6 | 0 | Pending |
 | coastersengineered | 20 | 3 | 0 | Pending |
-| coasterssimulatedextratypes | 8 | 3 | 0 | Pending |
 | cobblegengalore | 21 | 0 | 0 | Pending |
 | copycats | 8 | 6 | 0 | Pending |
 | create_abyss | 11 | 7 | 0 | Pending |
@@ -76,7 +75,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | naturesaura | 109 | 3 | 0 | Pending |
 | numismatics | 39 | 2 | 0 | Pending |
 | offroad | 11 | 7 | 0 | Pending |
-| oritechthings | 7 | 1 | 0 | Pending |
 | pneumaticcraft | 72 | 13 | 0 | Pending |
 | rootsclassic | 21 | 3 | 0 | Pending |
 | sable_kardanwelle | 1 | 1 | 0 | Pending |
@@ -84,7 +82,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | simulated | 176 | 30 | 0 | Pending |
 | simulatedcoasters | 31 | 5 | 0 | Pending |
 | sliceanddice | 8 | 5 | 0 | Pending |
-| sophisticatedbackpacks | 12 | 11 | 0 | Pending |
 | starbunclemania | 14 | 4 | 0 | Pending |
 | sushigocrafting | 40 | 3 | 0 | Pending |
 | vegandelight | 18 | 0 | 0 | Pending |
@@ -124,6 +121,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | chipped | 12,040 | 0 | 0 | [Evidence](recheck-decor.md) |
 | chisel | 5,050 | 0 | 0 | [Evidence](recheck-decor.md) |
 | cloudglass | 32 | 0 | 0 | [Evidence](recheck-cloudglass.md) |
+| coasterssimulatedextratypes | 8 | 3 | 0 | [Evidence](recheck-coasterssimulatedextratypes.md) |
 | compactmachines | 21 | 12 | 6 | [Evidence](recheck-compactmachines.md) |
 | cookingforblockheads | 183 | 115 | 18 | [Evidence](recheck-cooking.md) |
 | create | 977 | 669 | 135 | [Evidence](recheck-create.md) |
@@ -203,6 +201,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | natures_spirit | 68 | 12 | 0 | [Evidence](recheck-track-compat.md) |
 | neovitae | 342 | 28 | 8 | [Evidence](recheck-neovitae.md) |
 | oritech | 431 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| oritechthings | 7 | 1 | 0 | [Evidence](recheck-oritechthings.md) |
 | parcool | 1 | 1 | 0 | [Evidence](recheck-parcool.md) |
 | pipez | 5 | 5 | 0 | [Evidence](recheck-pipez.md) |
 | powah | 146 | 66 | 14 | [Evidence](recheck-powah.md) |
@@ -233,6 +232,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | silentgear | 92 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | simplylight | 150 | 18 | 0 | [Evidence](recheck-simplylight.md) |
 | solargeneration | 14 | 0 | 0 | [Evidence](recheck-solargeneration.md) |
+| sophisticatedbackpacks | 12 | 11 | 0 | [Evidence](recheck-sophisticatedbackpacks.md) |
 | sophisticatedcore | 2 | 0 | 0 | [Evidence](recheck-sophisticatedcore.md) |
 | sophisticatedstorage | 177 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | stevescarts | 82 | 80 | 64 | [Evidence](recheck-stevescarts.md) |
