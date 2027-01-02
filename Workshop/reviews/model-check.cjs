@@ -119,14 +119,14 @@ async function raster(root,output,model,side=256) {
       const coords=[[x,y],[u,y],[u,v],[x,v]];
       for(let i=0;i<(face.rotation||0)/90;i++)coords.push(coords.shift());
       const tint=part.tints?.[face.tintindex];
-      faces.push({points,coords,image:images.get(cacheKey),name,tint});
+      faces.push({points,coords,image:images.get(cacheKey),name,tint,shade:element.shade});
     }
   }
   const min=[0,1].map(i=>Math.min(...vertices.map(v=>v[i])));
   const span=min.map((l,i)=>Math.max(...vertices.map(v=>v[i]))-l);
   const scale=side*0.92/Math.max(...span);
   const px=Buffer.alloc(side*side*4),depth=new Float64Array(side*side).fill(-Infinity);
-  for(const {points,coords,image,name,tint}of faces) {
+  for(const {points,coords,image,name,tint,shade}of faces) {
     const pp=points.map(([x,y,z])=>[(x-min[0]-span[0]/2)*scale+side/2,(y-min[1]-span[1]/2)*scale+side/2,z]);
     const [a,b,,d]=pp;
     const dx=b[0]-a[0],dy=b[1]-a[1],ex=d[0]-a[0],ey=d[1]-a[1];
@@ -135,7 +135,7 @@ async function raster(root,output,model,side=256) {
     const {width:w,height:h}=image.info;
     const low=[0,1].map(i=>Math.floor(Math.min(...pp.map(v=>v[i]))));
     const high=[0,1].map(i=>Math.ceil(Math.max(...pp.map(v=>v[i]))));
-    const light={north:0.95,south:0.82,west:0.74,east:0.82,up:1,down:0.64}[name];
+    const light=shade===false?1:{north:0.95,south:0.82,west:0.74,east:0.82,up:1,down:0.64}[name];
     for(let j=low[1];j<high[1];j++)for(let i=low[0];i<high[0];i++) {
       const x=i+0.5-a[0],y=j+0.5-a[1],s=(x*ey-y*ex)/det,t=(y*dx-x*dy)/det;
       if(s<0||t<0||s>1||t>1)continue;
