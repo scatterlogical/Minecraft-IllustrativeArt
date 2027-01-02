@@ -19,15 +19,6 @@ module.exports=kit=>{
    const icon=rune(c,icons[name.replace('_cooldown','')])
    return has('cooldown')?f.seal(d,icon):icon
   }
-  if(has('block/')){
-   if(has('cloth'))return f.cushion(v)+f.star(b)
-   if(has('crosshair'))return f.aim(q)
-   if(has('barrier'))return f.rune(e,'shield')
-   if(has('circuit'))return f.spin(n+2,f.line(t,'M64 64L44 37 44 14 60 14',4))
-   const color=has('casting')?a:has('fae')?t:has('changeable')?b:c
-   return f.stroke(has('square')?'M6 6H122V122H6Z':'M64 6A58 58 0 1 1 63.9 6Z',color[3],5)+
-    f.spin(has('square')?4:has('fae')?7:n+5,f.line(color,'M64 11L96 77 32 77Z',2))
-  }
   if(blades[name])return f.tool(blades[name],has('rhong')?'spear':has('dagger')||has('ripper')?'dagger':'sword')
   if(has('bow'))return f.bow(d,has('standby')?0:n+1)
   if(has('hammer'))return f.small(f.tool(s,'hammer'),104)

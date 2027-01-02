@@ -1,13 +1,5 @@
 {
   "advancements/background-advancements": {"kind":"alloy","grid":[16,16,1,1],"dye":"a13","poses":["760249d8a63f20"]},
-  "block/black": {"kind":"alloy","grid":[16,16,1,1],"dye":"g0","poses":["41167c04b7b03d"]},
-  "block/black_fire_layer_0": {"kind":"shine","grid":[16,16,1,32],"dye":"g1","metadata":{"animation":{"frames":[16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]}},"poses":["646719f9726a2d","ec01ddc446473c","ce3a5e67fac975","5b3a6092bee46f","7f5844c07590e9","040823c13f6ffb","4b16389d44c339","ba67c9c42d8eb7","68f1d9be0c80a5","d577cfd50639bd","d5a801181f2337","679c34f0ac62ee","5ec55c7ff87cb5","7f6cce9eb3f913","2bfc70e625c034","2505cf8051b2c4","918a22d2a5327b","55cd70d9b9d9a7","bca213b60454b1","9f1f0330a33174","dea9f05102a23f","877c7c8921121f","03f0f220c7db6f","58c1391031be66","24aca904f9f78d","9cd7beed084bd3","a407264accfd97","70c4f156e8f898","88e70f5d44f44b","06cdcabfdaaa53","8ab9c50a4959a9","531659d4f94a70"],"indexes":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]},
-  "block/black_fire_layer_1": {"kind":"shine","grid":[16,16,1,32],"dye":"g0","metadata":{"animation":{}},"poses":["8a75946088f163","a0e576a0cff5d8","8f791aae3455e3","2a2e9e0060ecc5","60af4052177844","1110932b56f091","5eac19c411ff3e","e5268fe8bf0f44","0404e7cf820623","9521198d17787c","7eaeed44adca2a","56f07951bd83ed","a6389730d0a1d6","194b3bcb244d1b","f9ad1acb2de826","5cc3586a0ad0b6","00e79e4d7ccc5a","661c3dad9c7119","ca2c27a5365d73","45ffa5540ac834","609d13e21b2bcf","dbc86dbb30b597","e0a56cc61ebc77","c5a8cd4fb5755e","f94987aa2b10b9","8cb961d8859672","469d53436e2787","71447d3c7ba704","f3c61a4707cc39","5be87516589323","25c4330de4c0ad","85515d55d1da38"],"indexes":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]},
-  "block/gun_pattern": {"kind":"alloy","grid":[16,16,1,1],"dye":"g8","poses":["98899df47a468c"]},
-  "block/invisible_barrier": {"kind":"alloy","grid":[16,16,1,1],"dye":"g0","poses":["4f94a97bae22dc"]},
-  "block/murky_flow": {"kind":"liquid","grid":[32,32,1,32],"dye":"j03","metadata":{"animation":{}},"opacity":1.0},
-  "block/murky_still": {"kind":"liquid","grid":[16,16,1,32],"dye":"j13","metadata":{"animation":{"frametime":2}},"opacity":1.0},
-  "block/runes": {"kind":"alloy","grid":[199,16,1,1],"dye":"g9","poses":["6c7c342abaca1a"]},
   "item/familiar-texture1": {"kind":"alloy","grid":[32,32,1,1],"dye":"g9","poses":["0cc066d72735b2"]},
   "item/familiar-texture2": {"kind":"alloy","grid":[32,32,1,1],"dye":"g9","poses":["c7d8f1658dd37f"]},
   "item/gauntlet_color": {"kind":"alloy","grid":[16,16,1,1],"dye":"q33","poses":["27fb485416b185"]},
