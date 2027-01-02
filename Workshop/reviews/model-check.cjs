@@ -95,7 +95,7 @@ async function raster(root,output,model,side=256) {
     if(!definition.elements?.length)throw Error('No cuboids '+part.model);
     function place(point) {
       const origin=[8,8,8];
-      for(const axis of ['x','y']) {
+      for(const axis of ['x','y','z']) {
         if(part[axis])point=rotate(...point,{origin,axis,angle:-part[axis]});
       }
       return project(point.map((v,i)=>v+(part.offset?.[i]||0)));

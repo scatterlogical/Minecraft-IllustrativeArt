@@ -1,0 +1,11 @@
+'use strict';
+const strip=require('./pose-strip.cjs').strip;
+const [stage,output]=process.argv.slice(2);
+const roots=['stock','128','64'].map(name=>stage+'/'+name);
+const part=(key,props={})=>({model:'create_aquatic_ambitions:block/'+key,...props});
+const base=part('mechanical_conduit/block');
+const eye=part('conduit_eye');
+const cage=part('conduit_cage',{z:24,x:12});
+const poses=[[base,eye,part('inactive_conduit')],[base,eye,cage]];
+for(let step=0;step<11;step++)poses.push([eye,cage,part('conduit_wind',{step})]);
+strip(roots,poses,output,108);
