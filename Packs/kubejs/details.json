@@ -1,14 +1,5 @@
 {
-  "block/base": {"kind":"alloy","grid":[16,16,1,1],"dye":"g2","poses":["e5ec7cd66b9735"]},
-  "block/example_block": {"kind":"alloy","grid":[16,16,1,1],"dye":"t42","poses":["a015da4f0928b6"]},
-  "block/magical_soil_side": {"kind":"stone","grid":[16,64,1,1],"dye":"o52","poses":["67ba01d473c6ed"]},
-  "block/magical_soil_top": {"kind":"stone","grid":[16,64,1,1],"dye":"o53","poses":["d2883da999ef05"]},
-  "block/thick_fluid_flow": {"kind":"liquid","grid":[32,32,1,16],"dye":"g6","metadata":{"animation":{"frametime":3}},"opacity":1.0},
-  "block/thick_fluid_still": {"kind":"liquid","grid":[16,16,1,20],"dye":"g6","metadata":{"animation":{"frametime":2,"frames":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1]}},"opacity":1.0},
-  "block/thin_fluid_flow": {"kind":"liquid","grid":[32,32,1,32],"dye":"g8","metadata":{"animation":{}},"opacity":1.0},
-  "block/thin_fluid_still": {"kind":"liquid","grid":[16,16,1,32],"dye":"g8","metadata":{"animation":{"frametime":2}},"opacity":1.0},
-  "block/unknown": {"kind":"alloy","grid":[16,16,1,1],"dye":"v21","poses":["798da2aa4e9954"]},
-  "item/example_item": {"kind":"figurine","grid":[16,16,1,1],"dye":"t42","poses":["fa625f63657926"]},
+"item/example_item": {"kind":"figurine","grid":[16,16,1,1],"dye":"t42","poses":["fa625f63657926"]},
   "item/superthermal_transference_coil": {"kind":"alloy","grid":[16,32,1,1],"dye":"o32","poses":["8f869e2b7773db"]},
   "misc/wildcard": {"kind":"alloy","grid":[32,32,1,1],"dye":"g7","poses":["b044f0a0d135c3"]},
   "scatternauts/quest_arrow": {"kind":"alloy","grid":[16,16,1,1],"dye":"g5","poses":["80d098c522fbc6"]}
