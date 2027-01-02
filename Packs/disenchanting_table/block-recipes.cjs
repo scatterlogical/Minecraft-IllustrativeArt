@@ -1,3 +1,10 @@
 'use strict';
-module.exports=require('../../Workshop/blocks/production.cjs')(
-  __dirname,'wave1','e6d6c4f60e5936b9',{group:'a',kind:'alloy',contrast:13});
+module.exports=['top','side'].map(face=>({
+  key:'block/disenchanting_table_'+face,alpha:face==='top'?'opaque':'cutout',composition:true,
+  draw(ctx) {
+    const k=ctx.use('seasonal')(ctx);
+    return k.atlas(ctx.use('altar')(k,{
+      top:face==='top',height:12,stone:'231c30',gem:'6be2d7',cloth:'48339a'
+    }));
+  }
+}));

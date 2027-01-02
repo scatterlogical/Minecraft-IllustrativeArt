@@ -4,10 +4,6 @@ module.exports=kit=>{
  const {b, v, y}=f.c
 
  const art={
-  'block/altar_side':()=>
-   vent(v),
-  'block/altar_top':()=>
-   machine(v,spark(b)),
   'item/_glyph_template_augment':()=>
    seal(y,mark(y,"add")),
   'item/_glyph_template_component':()=>
