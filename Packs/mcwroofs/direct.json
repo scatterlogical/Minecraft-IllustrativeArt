@@ -1,17 +1,4 @@
 {
-"block/base_roof":{"kind":"alloy","grid":[16,16,1,1],"dye":"b32","poses":["5de732bb9c6ee6"]},
-"block/black_roof":{"kind":"alloy","grid":[16,16,1,1],"dye":"g1","poses":["c736ad61c4e702"]},
-"block/gray_roof":{"kind":"shine","grid":[16,16,1,1],"dye":"g3","poses":["bd6dbf9907c447"]},
-"block/light_gray_roof":{"kind":"shine","grid":[16,16,1,1],"dye":"g5","poses":["eecffe1777f4d6"]},
-"block/thatch":{"kind":"cloth","grid":[16,16,1,1],"dye":"d43","poses":["50dda4ffa9dd15"]},
-"block/water_still":{
-"kind":"liquid",
-"grid":[16,16,1,32],
-"dye":"r63",
-"metadata":{"animation":{"frametime":2}},
-"opacity":0.7
-},
-"block/white_roof":{"kind":"alloy","grid":[16,16,1,1],"dye":"g8","poses":["18152ecd4bb357"]},
 "item/rain_gutter":{"kind":"token","grid":[16,16,1,1],"dye":"q60","poses":["eb74ef581ebc83"]},
 "item/roofing_hammer":{"kind":"tool","grid":[16,16,1,1],"dye":"d30","accent":"d30","opacity":1.0}
 }
