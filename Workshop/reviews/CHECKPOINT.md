@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [b9933f9920](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/b9933f9920d3d6843f1403a03698bf260558a1f3).
+Source commit [b33415e398](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/b33415e398e8422544d50461cad319fb866e6745).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 34 | 1,959 | 409 | 51 |
-| Guarded with reports | 190 | 44,807 | 8,924 | 2,338 |
+| Still flagged | 30 | 1,754 | 392 | 49 |
+| Guarded with reports | 194 | 45,023 | 8,941 | 2,340 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -31,7 +31,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | ars_additions | 30 | 17 | 2 | Pending |
 | occultism | 114 | 29 | 2 | Pending |
 | sfm | 23 | 3 | 2 | Pending |
-| undergarden | 179 | 13 | 2 | Pending |
 | createpropulsion | 61 | 29 | 1 | Pending |
 | mahoutsukai | 26 | 8 | 1 | Pending |
 | redstonepen | 26 | 5 | 1 | Pending |
@@ -43,14 +42,11 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | coastersengineered | 20 | 3 | 0 | Pending |
 | create_submarine | 66 | 16 | 0 | Pending |
 | createdeliveryrequired | 23 | 0 | 0 | Pending |
-| dysoncubeproject | 6 | 0 | 0 | Pending |
 | interiors | 23 | 3 | 0 | Pending |
 | let_it_walk | 23 | 10 | 0 | Pending |
 | mcwlights | 57 | 20 | 0 | Pending |
-| mffs | 6 | 0 | 0 | Pending |
 | mob_grinding_utils | 40 | 8 | 0 | Pending |
 | modularbees | 30 | 0 | 0 | Pending |
-| moonlight | 14 | 4 | 0 | Pending |
 | naturesaura | 109 | 3 | 0 | Pending |
 | numismatics | 39 | 2 | 0 | Pending |
 | pneumaticcraft | 72 | 13 | 0 | Pending |
@@ -123,6 +119,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | domum_ornamentum | 53 | 8 | 3 | [Evidence](recheck-domum_ornamentum.md) |
 | dyenamics | 180 | 51 | 0 | [Evidence](recheck-world.md) |
 | dyenamicsandfriends | 1,224 | 85 | 14 | [Evidence](recheck-pilot.md) |
+| dysoncubeproject | 6 | 0 | 0 | [Evidence](recheck-dysoncubeproject.md) |
 | easy_villagers | 1 | 0 | 0 | [Evidence](recheck-easy_villagers.md) |
 | enderio | 190 | 51 | 2 | [Evidence](recheck-enderio.md) |
 | energymeter | 32 | 0 | 0 | [Evidence](recheck-energymeter.md) |
@@ -181,10 +178,12 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | mekmm | 212 | 49 | 0 | [Evidence](recheck-mekmm.md) |
 | merequester | 2 | 0 | 0 | [Evidence](recheck-ae-addons.md) |
 | merrymaking | 203 | 37 | 1 | [Evidence](recheck-merrymaking.md) |
+| mffs | 17 | 0 | 0 | [Evidence](recheck-mffs.md) |
 | mininggadgets | 5 | 5 | 3 | [Evidence](recheck-mininggadgets.md) |
 | modern_industrialization | 278 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | moderndynamics | 4 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | modularrouters | 10 | 2 | 2 | [Evidence](recheck-modularrouters.md) |
+| moonlight | 14 | 4 | 0 | [Evidence](recheck-moonlight.md) |
 | mysticalagriculture | 230 | 58 | 22 | [Evidence](recheck-mysticalagriculture.md) |
 | mysticalautomation | 14 | 1 | 1 | [Evidence](recheck-mysticalautomation.md) |
 | natures_spirit | 68 | 12 | 0 | [Evidence](recheck-track-compat.md) |
@@ -243,6 +242,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | torchmaster | 3 | 0 | 0 | [Evidence](recheck-torchmaster.md) |
 | treetap | 10 | 4 | 0 | [Evidence](recheck-treetap.md) |
 | twilightforest | 540 | 216 | 40 | [Evidence](recheck-twilight.md) |
+| undergarden | 179 | 13 | 2 | [Evidence](recheck-undergarden.md) |
 | utilitarian | 19 | 8 | 4 | [Evidence](recheck-utilitarian.md) |
 | vegandelight | 18 | 0 | 0 | [Evidence](recheck-vegandelight.md) |
 | waystones | 22 | 21 | 0 | [Evidence](recheck-waystones.md) |
