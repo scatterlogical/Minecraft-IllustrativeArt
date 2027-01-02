@@ -1,5 +1,4 @@
 {
-"block/wooden_zipline_hook":{"kind":"join","grid":[16,16,1,1],"dye":"d40","poses":["115b5aab3e2a51"]},
 "item/grappling_hook":{"kind":"token","grid":[16,16,1,1],"dye":"g4","poses":["9c1daf43411159"]},
 "item/grappling_hook_model":{"kind":"alloy","grid":[32,32,1,1],"dye":"g5","poses":["09c4158efc91ec"]},
 "item/hook":{"kind":"token","grid":[16,16,1,1],"dye":"g3","poses":["feaaf2600e04f5"]},

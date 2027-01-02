@@ -1,9 +1,4 @@
 {
-"block/energy_pipe":{"kind":"shine","grid":[16,16,1,1],"dye":"b42","poses":["dad565dbf5b345"]},
-"block/fluid_pipe":{"kind":"alloy","grid":[16,16,1,1],"dye":"n42","poses":["eb0fffd14affea"]},
-"block/gas_pipe":{"kind":"alloy","grid":[16,16,1,1],"dye":"i42","poses":["564f3c80064c6a"]},
-"block/item_pipe":{"kind":"alloy","grid":[16,16,1,1],"dye":"e42","poses":["03a9f21ce16efc"]},
-"block/universal_pipe":{"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["b4567fe916347d"]},
 "item/advanced_upgrade":{"kind":"tool","grid":[16,16,1,1],"dye":"l42","accent":"k53","opacity":1.0},
 "item/basic_upgrade":{"kind":"tool","grid":[16,16,1,1],"dye":"j51","accent":"j51","opacity":1.0},
 "item/filter_destination_tool":{"kind":"token","grid":[16,16,1,1],"dye":"y40","poses":["6e3ad0972e1055"]},

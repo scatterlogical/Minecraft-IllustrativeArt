@@ -1,17 +1,9 @@
 module.exports=kit=>{
  const f=require('../../Workshop/stamps.cjs')(kit)
- const {spark, fire, seal, handle, box, mark, filter, pulse, link, rot, ring, gear, place}=f
+ const {spark, seal, handle, box, mark, filter, pulse, link, rot, ring}=f
  const {s, b, t, l, r, a, v, y, e}=f.c
 
  const art={
-  'block/machines/multi_processing_array/overlay_front':()=>
-   place(12,12,104,gear(s,64,64,1.2)),
-  'block/machines/multi_processing_array/overlay_front_active':()=>
-   place(12,12,104,gear(t,64,64,1.2)),
-  'block/machines/pyrolyse_oven/overlay_front':()=>
-   place(17,17,94,fire(y)),
-  'block/machines/pyrolyse_oven/overlay_front_active':()=>
-   place(17,17,94,fire(a)),
   'item/terminal_build':()=>
    filter(b,mark(l,"add")),
   'item/terminal_copy_paste':()=>
