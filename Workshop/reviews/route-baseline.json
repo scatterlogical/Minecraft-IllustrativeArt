@@ -59,7 +59,7 @@
   "createaddition": [75, "0e047a127a8e68a6914767796dc53d903dd5057421bb3297a8d34d6a44c5d717", true],
   "createdeliveryrequired": [23, "942c95035e97428f4233621b27aa726b1b262838ddb546c36f22a208c9188e13", true],
   "creategeoresonance": [19, "32bd7e8fd8b686a13ff68dc7f405b773063956a970920ea7f840e2f074f05b00", true],
-  "createpropulsion": [61, "30b76e179b3040ed5a0f16ff89e02c766def551b8393cdfc8455535a9a6674cf", false],
+  "createpropulsion": [61, "30b76e179b3040ed5a0f16ff89e02c766def551b8393cdfc8455535a9a6674cf", true],
   "createthrusters": [224, "5b865a38a18f3505f5d2c021f8d503e184900168f5590d6cece935ac48699cde", true],
   "createtransmission": [5, "9df32a3f55e26325cc092388ca4b33e871438258b41372e317e9e1c9709bf2ad", true],
   "crittersandcompanions": [2, "028c72fa89d31c56ebb3ee196b43ae0215949b8c9f753821b18a7e12afdfdca8", true],
