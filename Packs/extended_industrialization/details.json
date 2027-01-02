@@ -1,11 +1,5 @@
 {
-  "block/machines/composter/overlay_top_active": {"kind":"shine","grid":[16,16,1,4],"dye":"j31","metadata":{"animation":{"frametime":2}},"poses":["dc79d219a584c4","335ac76f68b6ab","c7fc1cdfc7b664","f7a370c7301593"],"indexes":[0,1,2,3]},
-  "block/machines/large_macerator/overlay_front_active": {"kind":"shine","grid":[16,16,1,4],"dye":"b42","metadata":{"animation":{"frametime":4}},"poses":["0847e6e9990292","82d1476b829a80","0b51e2a8962ce2","a95c0d1373307c"],"indexes":[0,1,2,3]},
-  "block/machines/lethal_tesla_coil/overlay_side_active": {"kind":"shine","grid":[16,16,1,5],"dye":"p51","metadata":{"animation":{"frametime":5}},"poses":["5c6adb39d2e22b","746dd5eda3ad1a","878443fc8f4c30","1723a76db95fc9","fa0bc5ca0b547e"],"indexes":[0,1,2,3,4]},
-  "block/machines/solar_boiler/overlay_front_active": {"kind":"shine","grid":[16,16,1,4],"dye":"c53","metadata":{"animation":{"frametime":1}},"poses":["3a3212310e97ce","6ca6533aa9c7c4","41aa3387867243","773535f893adb6"],"indexes":[0,1,2,3]},
-  "block/machines/tesla_coil/overlay_side_active": {"kind":"shine","grid":[16,16,1,5],"dye":"p51","metadata":{"animation":{"frametime":5}},"poses":["5c6adb39d2e22b","746dd5eda3ad1a","878443fc8f4c30","1723a76db95fc9","fa0bc5ca0b547e"],"indexes":[0,1,2,3,4]},
-  "block/machines/tesla_receiver/overlay_side_active": {"kind":"shine","grid":[16,16,1,5],"dye":"p51","metadata":{"animation":{"frametime":5}},"poses":["c00d53037335dd","aedba7120801c7","176e7f28b04953","210feb5f3c9bd1","e9c757b2d69369"],"indexes":[0,1,2,3,4]},
-  "fluid/blazing_essence_still": {"kind":"liquid","grid":[16,16,1,20],"dye":"d52","metadata":{"animation":{"frames":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1],"frametime":2}},"opacity":0.94},
+"fluid/blazing_essence_still": {"kind":"liquid","grid":[16,16,1,20],"dye":"d52","metadata":{"animation":{"frames":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1],"frametime":2}},"opacity":0.94},
   "fluid/composted_manure_still": {"kind":"liquid","grid":[16,16,1,20],"dye":"c13","metadata":{"animation":{"frames":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1],"frametime":2}},"opacity":1.0},
   "fluid/distilled_water_still": {"kind":"liquid","grid":[16,16,1,32],"dye":"p61","metadata":{"animation":{"frametime":2}},"opacity":0.71},
   "fluid/honey_still": {"kind":"liquid","grid":[16,16,1,32],"dye":"d43","metadata":{"animation":{"frametime":2}},"opacity":0.94},

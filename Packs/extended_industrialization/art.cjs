@@ -53,24 +53,6 @@ module.exports=kit=>{
    if(has('tesla'))return f.seal(has('interdimensional')?v:on?e:s,has('generator')?f.rotor(t):f.bolt(b))
    throw Error(key)
   }
-  if(kind==='machines'){
-   if(has('arrow'))return f.arrow(b,64,64,2,{down:90,left:180,right:0,up:-90}[name.split('_').pop()])
-   if(has('solar_panel'))return has('top')?f.solar(c):plate(c,0,8,128,23)
-   const accent=on?t:d
-   const icon=has('tesla')?f.bolt(on?e:b):has('furnace')||has('smelter')?f.fire(on?a:d):
-    has('brewery')?f.flask(v):has('canning')?f.jar(h):has('composter')?f.dust(h):has('farmer')?f.tool(l,'hoe'):
-    has('honey')?f.drop(b):has('boiler')?f.drop(u):has('chainer')?f.link(s):has('bending')?f.ingot(s):
-    has('transformer')?f.coil(b):has('waste')?f.box(s):f.rotor(s)
-   if(has('side'))return repeat(4,i=>plate(accent,16,24+20*i,96,11))+plate(s,17,19,12,93)
-   if(has('top'))return ring(accent,64,64,1.5)+place(33,33,62,icon)
-   return plate(d,14,15,100,98,9)+place(25,20,78,icon)+plate(on?l:s,40,96,48,10)
-  }
-  if(has('winding'))return slab(d)+(has('end')?ring(c,64,64,1.54)+ring(c):f.coil(c))
-  if(has('bricks'))return f.pave(c,'running_bond')+frame(d)
-  if(has('crate'))return f.vent(c)+frame(d)
-  if(has('beacon'))return f.machine(s,f.spark(e))
-  if(has('generator'))return f.machine(s,f.rotor(t))
-  if(has('relay'))return f.machine(d,f.link(s))
-  return slab(c)+frame(s)
+  throw Error(key)
  }
 }
