@@ -15,6 +15,19 @@ INDEX = {row['namespace']: row for row in table(BACKLOG / 'inventory.csv')}
 HEADER = ['namespace', 'version', 'path', 'treatment', 'note']
 
 
+def shared_item_path(namespace, key, model):
+    # A placed atlas can also be sampled by its own inventory model. Only allow an explicit UV binding.
+    if not re.fullmatch(r'block/[a-z0-9_-]+', key) or not model.get('elements'):
+        raise ValueError('Invalid shared item binding ' + key)
+    for element in model['elements']:
+        for face in element['faces'].values():
+            texture = face['texture']
+            if (not texture.startswith('#') or model['textures'].get(texture[1:]) != namespace + ':' + key
+                    or len(face.get('uv', [])) != 4):
+                raise ValueError('Unbound shared item face ' + key)
+    return f"assets/{namespace}/models/item/{key[6:]}.json"
+
+
 def block_model_path(namespace, name):
     # Model keys are relative to models/block. Validate each component before constructing a member name.
     if not re.fullmatch(r'[a-z0-9_-]+(?:/[a-z0-9_-]+)*', name):
@@ -108,6 +121,12 @@ def pack(out, batch, rows, jobs, size, standalone_only=False):
                 if target in resources or ns + ':' + row['key'] not in model['textures'].values():
                     raise ValueError('Duplicate or unbound block model ' + target)
                 resources[target] = encode(model)
+            if 'sharedItemModel' in row:
+                item = row['sharedItemModel']
+                target = shared_item_path(ns, row['key'], item)
+                if target in resources:
+                    raise ValueError('Duplicate item model ' + target)
+                resources[target] = encode(item)
             for name, state in row.get('blockstates', {}).items():
                 target = multipart_path(ns, row['key'], name, state)
                 if target in resources:

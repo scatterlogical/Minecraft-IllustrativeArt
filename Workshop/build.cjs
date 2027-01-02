@@ -98,7 +98,8 @@ for(const {ns,name,keys} of entries){
     fs.mkdirSync(path.dirname(file),{recursive:true})
     fs.writeFileSync(file,svg)
     rows.push({ns,name,key,width:w,height:h,mcmeta,companion:art.companion,
-     fixedResolution:art.fixedResolution,blankCells:art.blankCells,models:art.models,blockstates:art.blockstates})
+     fixedResolution:art.fixedResolution,blankCells:art.blankCells,models:art.models,
+     sharedItemModel:art.sharedItemModel,blockstates:art.blockstates})
   }
 }
 fs.writeFileSync(path.join(out,'catalog.json'),JSON.stringify(rows,null,2)+'\n')

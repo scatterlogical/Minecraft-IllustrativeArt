@@ -98,6 +98,18 @@ class Blocks(unittest.TestCase):
     def test_animation_clip_and_strip_boundaries(self):
         subprocess.run(['node', str(ROOT / 'Workshop/blocks/sheet-test.cjs')], cwd=ROOT, check=True)
 
+    def test_item_sharing_a_placed_sheet(self):
+        from produce import shared_item_path
+        face = {'texture': '#metal', 'uv': [0, 1, 2, 3]}
+        model = {'textures': {'metal': 'example:block/fork'}, 'elements': [{'faces': {'east': face}}]}
+        self.assertEqual(shared_item_path('example', 'block/fork', model), 'assets/example/models/item/fork.json')
+        for invalid in ('item/fork', 'block/../fork', 'block/other'):
+            with self.assertRaises(ValueError):
+                shared_item_path('example', invalid, model)
+        del face['uv']
+        with self.assertRaises(ValueError):
+            shared_item_path('example', 'block/fork', model)
+
     def test_nested_model_paths(self):
         from produce import block_model_path
         key = 'cheese/wedges/cheddar_4'
