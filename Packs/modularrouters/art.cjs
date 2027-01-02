@@ -15,12 +15,6 @@ module.exports=kit=>{
  }
  return key=>{
   const name=key.split('/').pop()
-  if(key.startsWith('block/')){
-   if(name==='template_frame')return f.frame(s)
-   if(name.startsWith('port'))return f.port(s,name.endsWith('open')?ring(t):plate(d,23,23,82,82))
-   if(name.includes('front'))return f.terminal(s,gear(name.endsWith('active')?t:d,64,64))
-   return name.endsWith('side')?f.vent(s):f.slab(s)+f.frame(d)
-  }
   if(name==='manual')return f.book(t)
   const c=name.includes('augment')?v:name.includes('module')?t:name.includes('filter')?s:b
   if(/_layer[01]$/.test(name))return name.endsWith('0')?plate(c,14,14,100,100,8):f.four(gem(q,64,19,.52))

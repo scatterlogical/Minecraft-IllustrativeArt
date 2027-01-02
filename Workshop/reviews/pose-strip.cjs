@@ -23,8 +23,8 @@ if(require.main===module) {
       return [...new Set(multipart.filter(p=>p.when).map(p=>p.when.facing))].map(facing=>
         multipart.filter(p=>!p.when||p.when.facing===facing).map(p=>p.apply));
     }
-    const [name,y]=key.split('@');
-    return [[{model:namespace+':block/'+name,y:Number(y||0)}]];
+    const [name,y,step]=key.split('@');
+    return [[{model:namespace+':block/'+name,y:Number(y||0),step:Number(step||0)}]];
   });
   strip(roots,poses,file);
 }
