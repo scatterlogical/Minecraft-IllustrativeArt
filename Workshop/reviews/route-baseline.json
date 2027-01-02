@@ -40,7 +40,7 @@
   "chisel": [5050, "c3c9dd10e916d3f6f8f9dcf4bcb67e0d4afb208ea04d608540fb441babd1c10f", true],
   "cloudglass": [32, "ab7a194745a8bf71417101b24b8f802b50a2cc66fec3787c7a7524e2f9c39cbf", true],
   "coasterfins": [23, "3e0362e86dbf809b80dba087ccc0dfe9163cb3b8563a2d17a40b27d1337910b2", false],
-  "coastersengineered": [20, "a795f44ab3c4cc455e034fee707341168b8d10cd3247626f8352220a4caff6ba", false],
+  "coastersengineered": [20, "a795f44ab3c4cc455e034fee707341168b8d10cd3247626f8352220a4caff6ba", true],
   "coasterssimulatedextratypes": [8, "d67246e9a64dbbdc053d8772a17a74816255f27fecd0748eb4c3285bb928b081", true],
   "cobblegengalore": [21, "584c1e4b925971af4f51f50e40d113e509e8fad9a24c03a34014197e5d0881ac", true],
   "compactmachines": [21, "280909fabef5726dd9c7453e4674d432769fb541cb595e698ab7d04f191926ca", true],
