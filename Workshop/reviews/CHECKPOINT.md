@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [3c9d05d2ea](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/3c9d05d2eaaf660c4de68039f901fe27ea3e3312).
+Source commit [da5eafd496](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/da5eafd496967cb6b7c2c786d610c917a0723de5).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 60 | 2,719 | 554 | 63 |
-| Guarded with reports | 164 | 44,045 | 8,779 | 2,326 |
+| Still flagged | 56 | 2,696 | 547 | 63 |
+| Guarded with reports | 168 | 44,068 | 8,786 | 2,326 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -45,13 +45,10 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | aeronautics | 59 | 12 | 0 | Pending |
 | aeroworks | 63 | 2 | 0 | Pending |
 | alltheores | 124 | 0 | 0 | Pending |
-| amendments | 4 | 0 | 0 | Pending |
-| ars_technica | 5 | 0 | 0 | Pending |
 | bellsandwhistles | 52 | 49 | 0 | Pending |
 | bibliocraft | 74 | 6 | 0 | Pending |
 | coastersengineered | 20 | 3 | 0 | Pending |
 | cobblegengalore | 21 | 0 | 0 | Pending |
-| copycats | 8 | 6 | 0 | Pending |
 | create_abyss | 11 | 7 | 0 | Pending |
 | create_high_seas | 26 | 7 | 0 | Pending |
 | create_submarine | 66 | 16 | 0 | Pending |
@@ -75,7 +72,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | offroad | 11 | 7 | 0 | Pending |
 | pneumaticcraft | 72 | 13 | 0 | Pending |
 | rootsclassic | 21 | 3 | 0 | Pending |
-| sauce | 6 | 1 | 0 | Pending |
 | simulated | 176 | 30 | 0 | Pending |
 | simulatedcoasters | 31 | 5 | 0 | Pending |
 | starbunclemania | 14 | 4 | 0 | Pending |
@@ -96,6 +92,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | allthecompressed | 14 | 9 | 0 | [Evidence](recheck-pilot.md) |
 | allthemodium | 124 | 59 | 26 | [Evidence](recheck-world.md) |
 | allthetweaks | 5 | 4 | 2 | [Evidence](recheck-allthetweaks.md) |
+| amendments | 4 | 0 | 0 | [Evidence](recheck-amendments.md) |
 | another_furniture | 18 | 0 | 0 | [Evidence](recheck-pilot.md) |
 | appmek | 1 | 1 | 0 | [Evidence](recheck-mek-addons.md) |
 | aquaculture | 6 | 5 | 2 | [Evidence](recheck-pilot.md) |
@@ -103,6 +100,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | ars_elemental | 53 | 20 | 12 | [Evidence](recheck-world.md) |
 | ars_nouveau | 223 | 173 | 24 | [Evidence](recheck-ars-nouveau.md) |
 | ars_ocultas | 2 | 0 | 0 | [Evidence](recheck-ars_ocultas.md) |
+| ars_technica | 5 | 0 | 0 | [Evidence](recheck-ars_technica.md) |
 | arseng | 3 | 1 | 0 | [Evidence](recheck-ae-addons.md) |
 | bigreactors | 287 | 148 | 112 | [Evidence](recheck-bigreactors.md) |
 | biomesoplenty | 385 | 263 | 24 | [Evidence](recheck-biomesoplenty.md) |
@@ -120,6 +118,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | coasterssimulatedextratypes | 8 | 3 | 0 | [Evidence](recheck-coasterssimulatedextratypes.md) |
 | compactmachines | 21 | 12 | 6 | [Evidence](recheck-compactmachines.md) |
 | cookingforblockheads | 183 | 115 | 18 | [Evidence](recheck-cooking.md) |
+| copycats | 8 | 6 | 0 | [Evidence](recheck-copycats.md) |
 | create | 977 | 669 | 135 | [Evidence](recheck-create.md) |
 | create_aeronautics_ftb_chunks | 1 | 0 | 0 | [Evidence](recheck-create_aeronautics_ftb_chunks.md) |
 | create_aquatic_ambitions | 5 | 1 | 0 | [Evidence](recheck-create_aquatic_ambitions.md) |
@@ -226,6 +225,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | rftoolsutility | 59 | 58 | 18 | [Evidence](recheck-rftoolsutility.md) |
 | sable_kardanwelle | 1 | 1 | 0 | [Evidence](recheck-sable_kardanwelle.md) |
 | sabletrees | 3 | 0 | 0 | [Evidence](recheck-sabletrees.md) |
+| sauce | 6 | 1 | 0 | [Evidence](recheck-sauce.md) |
 | sawmill | 11 | 0 | 0 | [Evidence](recheck-sawmill.md) |
 | sgearmetalworks | 1 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | silentgear | 92 | 0 | 0 | [Evidence](recheck-legacy.md) |
