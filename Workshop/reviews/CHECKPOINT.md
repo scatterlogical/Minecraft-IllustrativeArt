@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [3c506ed610](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/3c506ed6108ef48b3646e440260498864343ec8e).
+Source commit [9ce6b30f2b](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/9ce6b30f2b6024052395acac27ebc61781825458).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 41 | 2,310 | 459 | 57 |
-| Guarded with reports | 183 | 44,454 | 8,874 | 2,332 |
+| Still flagged | 39 | 2,237 | 452 | 55 |
+| Guarded with reports | 185 | 44,529 | 8,881 | 2,334 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -30,7 +30,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | domum_ornamentum | 53 | 8 | 3 | Pending |
 | integrateddynamics | 49 | 10 | 3 | Pending |
 | ars_additions | 30 | 17 | 2 | Pending |
-| kubejs | 56 | 5 | 2 | Pending |
 | occultism | 114 | 29 | 2 | Pending |
 | sfm | 23 | 3 | 2 | Pending |
 | undergarden | 179 | 13 | 2 | Pending |
@@ -46,7 +45,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | coastersengineered | 20 | 3 | 0 | Pending |
 | create_submarine | 66 | 16 | 0 | Pending |
 | createdeliveryrequired | 23 | 0 | 0 | Pending |
-| creategeoresonance | 17 | 2 | 0 | Pending |
 | dashpanels | 28 | 9 | 0 | Pending |
 | dysoncubeproject | 6 | 0 | 0 | Pending |
 | extended_industrialization | 87 | 6 | 0 | Pending |
@@ -117,6 +115,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | create_enchantment_industry | 34 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | create_high_seas | 26 | 7 | 0 | [Evidence](recheck-create_high_seas.md) |
 | createaddition | 75 | 72 | 21 | [Evidence](recheck-createaddition.md) |
+| creategeoresonance | 19 | 2 | 0 | [Evidence](recheck-creategeoresonance.md) |
 | createthrusters | 224 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | createtransmission | 5 | 1 | 0 | [Evidence](recheck-createtransmission.md) |
 | crittersandcompanions | 2 | 2 | 0 | [Evidence](recheck-crittersandcompanions.md) |
@@ -157,6 +156,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | integratedterminals | 5 | 0 | 0 | [Evidence](recheck-integratedterminals.md) |
 | interdimensionalwirelesstransmitter | 18 | 17 | 0 | [Evidence](recheck-rs-addons.md) |
 | justdirethings | 130 | 30 | 11 | [Evidence](recheck-justdirethings.md) |
+| kubejs | 56 | 5 | 2 | [Evidence](recheck-kubejs.md) |
 | laserbridges | 6 | 0 | 0 | [Evidence](recheck-laserbridges.md) |
 | laserio | 4 | 4 | 0 | [Evidence](recheck-laserio.md) |
 | ldlib2 | 4 | 0 | 0 | [Evidence](recheck-ldlib2.md) |
