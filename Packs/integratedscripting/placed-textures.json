@@ -1,0 +1,4 @@
+{
+  "part/terminal_back": "part_terminal_scripting, terminal parent #back",
+  "part/terminal_scripting": "part_terminal_scripting, terminal parent #front"
+}

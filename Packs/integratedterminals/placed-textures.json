@@ -1,0 +1,5 @@
+{
+  "part/terminal_back": "part_terminal_storage and part_terminal_crafting_job, terminal parent #back",
+  "part/terminal_storage": "part_terminal_storage, terminal parent #front",
+  "part/terminal_crafting_job": "part_terminal_crafting_job, terminal parent #front"
+}

@@ -1,4 +1,5 @@
-"""Compare static block exports against the matching source JAR and previous production directory."""
+"""Compare block and declared placed exports against the matching source JAR and previous production directory."""
+import json
 from io import BytesIO
 from pathlib import Path
 from sys import argv
@@ -13,8 +14,12 @@ def check(namespace, source, previous, size):
     assert set(old.namelist()) == set(new.namelist())
     count = 0
     roots = tuple(f"assets/{namespace}/textures/{part}/" for part in ("block", "blocks"))
+    manifest = Path('Packs') / namespace / 'placed-textures.json'
+    placed = {f'assets/{namespace}/textures/{key}.png' for key in json.loads(manifest.read_text())} if (
+        manifest.exists()) else set()
+    assert placed.issubset(new.namelist())
     for key in new.namelist():
-        if not key.startswith(roots) or not key.endswith('.png'):
+        if (key not in placed and not key.startswith(roots)) or not key.endswith('.png'):
             assert old.read(key) == new.read(key), key
             continue
         stock = Image.open(BytesIO(source.read(key))).convert('RGBA')

@@ -18,7 +18,10 @@ def inspect(source, output, key):
     frames = [image.crop((0, i * size, size, (i + 1) * size)) for i in range(count)]
     assert len({frame.tobytes() for frame in frames}) == count, key
     assert all(frame.getbbox() for frame in frames)
-    changes = [sum(ImageStat.Stat(ImageChops.difference(frame, frames[i - 1])).mean) for i, frame in enumerate(frames)]
+    sequence = json.loads(source.read(meta))['animation'].get('frames') or range(count)
+    frames = [frames[item['index'] if isinstance(item, dict) else item] for item in sequence]
+    changes = [sum(ImageStat.Stat(ImageChops.difference(frame, frames[i - 1])).mean)
+               for i, frame in enumerate(frames)]
     print(key.split('/')[-1], size, count, 'wrap delta', round(changes[0], 2),
           'interior range', round(min(changes[1:]), 2), round(max(changes[1:]), 2))
 
@@ -27,7 +30,8 @@ if __name__ == '__main__':
     with ZipFile(sys.argv[1]) as original:
         for path in sys.argv[2:]:
             with ZipFile(path) as pack:
-                keys = [name[:-7] for name in pack.namelist() if '/textures/block/' in name
+                keys = [name[:-7] for name in pack.namelist() if '/textures/' in name
+                        and name.split('/textures/')[1].startswith(('block/', 'blocks/', 'part/'))
                         and name.endswith('.png.mcmeta') and 'animation' in json.loads(pack.read(name))]
                 assert keys
                 for sprite in keys:
