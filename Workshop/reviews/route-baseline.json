@@ -170,7 +170,7 @@
   "rechiseled": [656, "1a8c6f001c5b32fd67042deb8d91148cfb0350d88e057ab67626acf8072ef0b9", true],
   "rechiseledcreate": [196, "471214fdebb3b1facab52242a42f24c61415040576c9b1f04085a1823fb2ddff", true],
   "redstone_computer": [1, "ea3cb948dfd264e1190c4719ec4d6c4fc99e1ece5a52912d0ebd0637b4b13c8f", true],
-  "redstonepen": [26, "83cbf552f23e4fc88148e58f1f221dccb149ebdb4c37f46b404c03e8b9009873", false],
+  "redstonepen": [26, "83cbf552f23e4fc88148e58f1f221dccb149ebdb4c37f46b404c03e8b9009873", true],
   "refinedstorage": [453, "1dd7e9f10cd3ffd4ac63d295b6e8336585cfeeb2e9bce05dc28cd320baa0ab78", true],
   "refinedstorage_mekanism_integration": [6, "8e5aa4113e2d5c755fc01c390ed49d2d0ff7602583ebb2cd379f846ee9b9b248", true],
   "refinedtypes": [35, "1eef7940c6a1bf56f135e32f195451480df262c65f0f98e21bfaa703c9a2e402", true],

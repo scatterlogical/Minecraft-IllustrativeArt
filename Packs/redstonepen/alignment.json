@@ -1,5 +1,0 @@
-{
-  "block/relay_track": {"kind":"alloy","grid":[16,16,1,1],"dye":"a33","poses":["c56a985293f052"]},
-  "block/track": {"kind":"alloy","grid":[16,16,1,1],"dye":"g8","poses":["d6d994714b1b81"]},
-  "block/track_connection": {"kind":"alloy","grid":[16,16,1,1],"dye":"g7","poses":["4c3a8e8ef07e67"]}
-}
