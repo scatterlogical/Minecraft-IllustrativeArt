@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [d3f5540066](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/d3f5540066ba0ab4c33403076635f956846746de).
+Source commit [5a002b660b](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/5a002b660b1811099ce1690250bb6a9eb8a76c27).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 53 | 2,658 | 533 | 63 |
-| Guarded with reports | 171 | 44,106 | 8,800 | 2,326 |
+| Still flagged | 49 | 2,588 | 507 | 61 |
+| Guarded with reports | 175 | 44,176 | 8,826 | 2,328 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -33,7 +33,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | ars_additions | 30 | 17 | 2 | Pending |
 | kubejs | 56 | 5 | 2 | Pending |
 | occultism | 114 | 29 | 2 | Pending |
-| reliquary | 14 | 12 | 2 | Pending |
 | sfm | 23 | 3 | 2 | Pending |
 | undergarden | 179 | 13 | 2 | Pending |
 | apothic_enchanting | 86 | 1 | 1 | Pending |
@@ -49,13 +48,11 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | bibliocraft | 74 | 6 | 0 | Pending |
 | coastersengineered | 20 | 3 | 0 | Pending |
 | cobblegengalore | 21 | 0 | 0 | Pending |
-| create_high_seas | 26 | 7 | 0 | Pending |
 | create_submarine | 66 | 16 | 0 | Pending |
 | createdeliveryrequired | 23 | 0 | 0 | Pending |
 | creategeoresonance | 17 | 2 | 0 | Pending |
 | dashpanels | 28 | 9 | 0 | Pending |
 | dysoncubeproject | 6 | 0 | 0 | Pending |
-| exposure | 16 | 3 | 0 | Pending |
 | extended_industrialization | 87 | 6 | 0 | Pending |
 | framedblocks | 24 | 19 | 0 | Pending |
 | interiors | 23 | 3 | 0 | Pending |
@@ -71,7 +68,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | rootsclassic | 21 | 3 | 0 | Pending |
 | simulated | 176 | 30 | 0 | Pending |
 | simulatedcoasters | 31 | 5 | 0 | Pending |
-| starbunclemania | 14 | 4 | 0 | Pending |
 | sushigocrafting | 40 | 3 | 0 | Pending |
 | vegandelight | 18 | 0 | 0 | Pending |
 | waystones | 22 | 21 | 0 | Pending |
@@ -124,6 +120,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | create_dd | 20 | 20 | 0 | [Evidence](recheck-track-compat.md) |
 | create_dragons_plus | 6 | 2 | 2 | [Evidence](recheck-create_dragons_plus.md) |
 | create_enchantment_industry | 34 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| create_high_seas | 26 | 7 | 0 | [Evidence](recheck-create_high_seas.md) |
 | createaddition | 75 | 72 | 21 | [Evidence](recheck-createaddition.md) |
 | createthrusters | 224 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | createtransmission | 5 | 1 | 0 | [Evidence](recheck-createtransmission.md) |
@@ -142,6 +139,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | evilcraft | 86 | 52 | 19 | [Evidence](recheck-evilcraft.md) |
 | excessive_utilities | 708 | 54 | 29 | [Evidence](recheck-excessive_utilities.md) |
 | expandedae | 61 | 5 | 3 | [Evidence](recheck-ae-addons.md) |
+| exposure | 16 | 3 | 0 | [Evidence](recheck-exposure.md) |
 | extendedae | 113 | 34 | 11 | [Evidence](recheck-ae-machines.md) |
 | extradisks | 22 | 2 | 2 | [Evidence](recheck-rs-addons.md) |
 | extrastorage | 22 | 18 | 5 | [Evidence](recheck-rs-addons.md) |
@@ -217,6 +215,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | refinedtypes | 35 | 3 | 0 | [Evidence](recheck-rs-addons.md) |
 | refurbished_furniture | 475 | 249 | 0 | [Evidence](recheck-refurbished-furniture.md) |
 | relics | 1 | 0 | 0 | [Evidence](recheck-relics.md) |
+| reliquary | 14 | 12 | 2 | [Evidence](recheck-reliquary.md) |
 | restrictions | 6 | 0 | 0 | [Evidence](recheck-restrictions.md) |
 | rftoolsbase | 10 | 1 | 1 | [Evidence](recheck-xnet.md) |
 | rftoolsbuilder | 38 | 34 | 4 | [Evidence](recheck-rftoolsbuilder.md) |
@@ -235,6 +234,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | sophisticatedbackpacks | 12 | 11 | 0 | [Evidence](recheck-sophisticatedbackpacks.md) |
 | sophisticatedcore | 2 | 0 | 0 | [Evidence](recheck-sophisticatedcore.md) |
 | sophisticatedstorage | 177 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| starbunclemania | 14 | 4 | 0 | [Evidence](recheck-starbunclemania.md) |
 | stevescarts | 82 | 80 | 64 | [Evidence](recheck-stevescarts.md) |
 | storagedelight | 398 | 0 | 0 | [Evidence](recheck-cabinets.md) |
 | structurize | 194 | 66 | 64 | [Evidence](recheck-structurize.md) |
