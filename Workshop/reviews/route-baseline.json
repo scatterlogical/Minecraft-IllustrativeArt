@@ -107,7 +107,7 @@
   "integratedscripting": [5, "f33d3aac979ee2f54040b2b3bdb470104efe93f895d0d91338707a8f1e8b1f74", true],
   "integratedterminals": [5, "3f14d93577c1643d42b3cfbbff34e1c259837b793ef2c77e9813b20684b0ed99", true],
   "interdimensionalwirelesstransmitter": [18, "9de7d63ee4698907decd20fabc7a85d1e70984d24ae5cb10906fb9dc5bca2338", true],
-  "interiors": [23, "861847e116444956a2fef82038182ff0af68e64a28695bbfa788e5360612d63d", false],
+  "interiors": [23, "861847e116444956a2fef82038182ff0af68e64a28695bbfa788e5360612d63d", true],
   "justdirethings": [130, "fcc6d7a7c3217f39b2f4509e52ca8c2c3c75faf9ba9804065bceb45102f40fcd", true],
   "kubejs": [56, "0a681960d39bedc2294852f5eb17f271232c9845e3e08e871befed55313af29f", true],
   "laserbridges": [6, "0503a5681ff92024e96010d8b4e845089f113e10a48b64ea6fbd7a169cbc904d", true],
