@@ -71,6 +71,8 @@ def validate_image(row, data, size):
     metadata = scaled_metadata(row, size)
     if 'fusion' in metadata:
         columns, rows = LAYOUTS[metadata['fusion'].get('layout', 'full')]
+        if metadata['fusion'].get('layout', 'full') == 'full' and width == height:
+            rows = columns
         if (width, height) != (size * columns, size * rows):
             raise ValueError('Invalid grid for ' + asset(row))
     if row.get('companion') and (width, height) != (2 * size, 2 * size):

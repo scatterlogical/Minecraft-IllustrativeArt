@@ -69,3 +69,15 @@ const {deduplicate}=require('./collection.cjs');
 const cut='<defs><clipPath id="rim"><rect width="4"/></clipPath></defs>';
 assert.equal(deduplicate(cut+'<g/>'+cut+'<g/>'),cut+'<g/><g/>');
 assert.throws(()=>deduplicate(cut+cut.replace('"4"','"3"')),/Conflicting clip paths/);
+
+for(const size of [64,128]) {
+  const square=solid(size*8);
+  const checks={alpha:'sheet',layout:'Full',blankCells:[41]};
+  for(let i=3;i<square.data.length;i+=4) {
+    const x=(i>>2)%square.width,y=Math.floor((i>>2)/square.width);
+    if(y>=6*size||(y>=5*size&&x>=size&&x<2*size))square.data[i]=0;
+  }
+  checkPixels(square,checks,size);
+  square.data[square.data.length-1]=1;
+  assert.throws(()=>checkPixels(square,checks,size),/padding/);
+}

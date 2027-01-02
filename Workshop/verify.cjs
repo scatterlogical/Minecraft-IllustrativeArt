@@ -39,7 +39,11 @@ async function check(r,n){
   const steps=(animation.frames||[]).map(x=>x.index??x)
   if(steps.some(i=>i<0||i>=rows*columns))warn.push([src,'invalid steps',rows*columns])
  }
- const bw=w/columns,bh=h/rows
+ const padded=fusion&&(fusion.layout||'full')==='full'&&h===w
+ const bw=w/columns,bh=padded?bw:h/rows
+ if(padded)for(let i=4*w*bh*rows+3;i<data.length;i+=4){
+  if(data[i])throw Error('Paint in Fusion padding '+src)
+ }
  for(let y=0;y<rows;y++)for(let x=0;x<columns;x++){
   let count=0
   const digest=animation&&crypto.createHash('sha256')

@@ -29,7 +29,8 @@ const layouts={pieced:[5,1],vertical:[1,4],horizontal:[4,1],full:[8,6],simple:[4
 function tile(ns,k,x=0,y=0,s=128){
  const key=ns+'/'+k,row=records.get(key)
  if(!row)throw Error(key)
- const [cols,rows]=layouts[row.mcmeta?.fusion?.layout]||[1,row.height/row.width]
+ const [cols,layoutRows]=layouts[row.mcmeta?.fusion?.layout]||[1,row.height/row.width]
+ const rows=cols===8&&row.height===row.width?8:layoutRows
  if(!source[key]){
   const data=fs.readFileSync('../'+folders[ns]+'/png/128/assets/'+ns+'/textures/'+k+'.png')
     .toString('base64')

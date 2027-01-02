@@ -46,7 +46,12 @@ function checkPixels(image,checks,size) {
     const layouts=require('../../BlockGenerators/extension/layouts.cjs').layouts;
     assert(Object.hasOwn(layouts,checks.layout),'Unknown connection layout');
     const [cols,rows,masks]=layouts[checks.layout];
-    assert(width===size*cols&&height===size*rows,'Incorrect connected tile resolution');
+    // Fusion's FullLayoutHandler also accepts square sheets and crops the last two rows.
+    const padded=checks.layout==='Full'&&height===size*cols;
+    assert(width===size*cols&&(height===size*rows||padded),'Incorrect connected tile resolution');
+    if(padded)for(let i=width*size*rows*4+3;i<data.length;i+=4) {
+      if(data[i])throw Error('Paint in Fusion padding');
+    }
     const blanks=new Set(checks.blankCells||[]);
     for(const i of blanks) assert(Number.isInteger(i)&&i>=0&&i<cols*rows,'Invalid blank slot');
     function edge(cell,side) {

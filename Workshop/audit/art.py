@@ -60,6 +60,8 @@ def validate(key, size, meta):
         errors.append("chest-boat-scale")
     fusion = meta.get("fusion", {})
     grid = GRIDS.get(fusion.get("layout", "full" if fusion.get("type") == "connecting" else None))
+    if grid == (8, 6) and w == h:
+        grid = (8, 8)
     if grid and (w % grid[0] or h % grid[1] or w * grid[1] != h * grid[0]):
         errors.append("fusion-grid")
     try:

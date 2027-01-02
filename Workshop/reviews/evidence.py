@@ -63,6 +63,8 @@ def frame(png, metadata):
     if fusion.get('type', '').endswith('connecting'):
         layouts = dict(full=(8, 6), simple=(4, 4), horizontal=(4, 1), vertical=(1, 4), pieced=(5, 1))
         cols, rows = layouts[fusion.get('layout', 'full')]
+        if cols == 8 and w == h:
+            rows = cols
         return w // cols, h // rows, 'connected'
     return None, None, 'atlas' if w != h else 'face'
 

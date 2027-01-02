@@ -12,8 +12,9 @@ def check(namespace, source, previous, size):
     new = ZipFile(Path('out') / namespace / 'dist' / filename)
     assert set(old.namelist()) == set(new.namelist())
     count = 0
+    roots = tuple(f"assets/{namespace}/textures/{part}/" for part in ("block", "blocks"))
     for key in new.namelist():
-        if not key.startswith(f'assets/{namespace}/textures/block/') or not key.endswith('.png'):
+        if not key.startswith(roots) or not key.endswith('.png'):
             assert old.read(key) == new.read(key), key
             continue
         stock = Image.open(BytesIO(source.read(key))).convert('RGBA')

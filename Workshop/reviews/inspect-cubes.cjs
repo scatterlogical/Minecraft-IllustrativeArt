@@ -16,7 +16,8 @@ const layouts={
 function model(root,ns,key) {
   const data=JSON.parse(fs.readFileSync(path.join(root,ns,'models/block',key+'.json'),'utf8'));
   const parent=data.parent?.replace(/^(minecraft:)?block\//,'');
-  if(!layouts[parent]||data.elements)return resolve(root,ns+':block/'+key);
+  if(layouts[parent]&&data.elements)return data;
+  if(!layouts[parent])return resolve(root,ns+':block/'+key);
   const bindings=Object.fromEntries(faces.map((name,i)=>[name,{texture:'#'+layouts[parent][i]}]));
   return {...data,elements:[{from:[0,0,0],to:[16,16,16],faces:bindings}]};
 }
