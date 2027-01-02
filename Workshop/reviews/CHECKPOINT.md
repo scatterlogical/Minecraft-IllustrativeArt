@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [542a0b69d7](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/542a0b69d72f25ad9cce6a564ceed57a06fff03b).
+Source commit [a3fc6a9ce5](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/a3fc6a9ce5fbc31322b23c917b6eb3eecbf4e43e).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 83 | 2,851 | 600 | 65 |
-| Guarded with reports | 141 | 43,908 | 8,733 | 2,324 |
+| Still flagged | 76 | 2,830 | 589 | 65 |
+| Guarded with reports | 148 | 43,934 | 8,744 | 2,324 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -71,14 +71,9 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | ftbquests | 12 | 5 | 0 | Pending |
 | gastronomancy | 1 | 1 | 0 | Pending |
 | gatezero | 3 | 0 | 0 | Pending |
-| industrialization_overdrive | 4 | 0 | 0 | Pending |
-| integratedscripting | 3 | 0 | 0 | Pending |
-| integratedterminals | 2 | 0 | 0 | Pending |
 | interiors | 23 | 3 | 0 | Pending |
-| laserio | 4 | 4 | 0 | Pending |
 | ldlib2 | 4 | 0 | 0 | Pending |
 | let_it_walk | 23 | 10 | 0 | Pending |
-| logisticsnetworks | 2 | 1 | 0 | Pending |
 | luminax | 16 | 0 | 0 | Pending |
 | mcwlights | 57 | 20 | 0 | Pending |
 | mffs | 6 | 0 | 0 | Pending |
@@ -89,8 +84,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | numismatics | 39 | 2 | 0 | Pending |
 | offroad | 11 | 7 | 0 | Pending |
 | oritechthings | 7 | 1 | 0 | Pending |
-| parcool | 1 | 1 | 0 | Pending |
-| pipez | 5 | 5 | 0 | Pending |
 | pneumaticcraft | 72 | 13 | 0 | Pending |
 | rootsclassic | 21 | 3 | 0 | Pending |
 | sable_kardanwelle | 1 | 1 | 0 | Pending |
@@ -176,11 +169,16 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | hostilenetworks | 11 | 6 | 5 | [Evidence](recheck-hostilenetworks.md) |
 | immersiveengineering | 538 | 332 | 94 | [Evidence](recheck-immersive.md) |
 | industrialforegoing | 222 | 196 | 174 | [Evidence](recheck-industrial.md) |
+| industrialization_overdrive | 4 | 0 | 0 | [Evidence](recheck-industrialization_overdrive.md) |
+| integratedscripting | 5 | 0 | 0 | [Evidence](recheck-integratedscripting.md) |
+| integratedterminals | 5 | 0 | 0 | [Evidence](recheck-integratedterminals.md) |
 | interdimensionalwirelesstransmitter | 18 | 17 | 0 | [Evidence](recheck-rs-addons.md) |
 | justdirethings | 130 | 30 | 11 | [Evidence](recheck-justdirethings.md) |
 | laserbridges | 6 | 0 | 0 | [Evidence](recheck-laserbridges.md) |
+| laserio | 4 | 4 | 0 | [Evidence](recheck-laserio.md) |
 | little_big_redstone | 73 | 32 | 32 | [Evidence](recheck-little-big-redstone.md) |
 | livingthings | 3 | 0 | 0 | [Evidence](recheck-livingthings.md) |
+| logisticsnetworks | 2 | 1 | 0 | [Evidence](recheck-logisticsnetworks.md) |
 | lootr | 35 | 8 | 8 | [Evidence](recheck-lootr.md) |
 | mcwbridges | 7 | 6 | 0 | [Evidence](recheck-macaw.md) |
 | mcwdoors | 450 | 302 | 62 | [Evidence](recheck-macaw.md) |
@@ -207,6 +205,8 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | natures_spirit | 68 | 12 | 0 | [Evidence](recheck-track-compat.md) |
 | neovitae | 342 | 28 | 8 | [Evidence](recheck-neovitae.md) |
 | oritech | 431 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| parcool | 1 | 1 | 0 | [Evidence](recheck-parcool.md) |
+| pipez | 5 | 5 | 0 | [Evidence](recheck-pipez.md) |
 | powah | 146 | 66 | 14 | [Evidence](recheck-powah.md) |
 | productivebees | 679 | 74 | 36 | [Evidence](recheck-bees.md) |
 | productivemetalworks | 94 | 0 | 0 | [Evidence](../../Packs/productivemetalworks/block-reviews.json) |
