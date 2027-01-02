@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [9ce6b30f2b](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/9ce6b30f2b6024052395acac27ebc61781825458).
+Source commit [0fd67e32c1](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/0fd67e32c14ee40d9adeee0864f6e05bfc8bab1d).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 39 | 2,237 | 452 | 55 |
-| Guarded with reports | 185 | 44,529 | 8,881 | 2,334 |
+| Still flagged | 36 | 2,132 | 416 | 52 |
+| Guarded with reports | 188 | 44,634 | 8,917 | 2,337 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -27,7 +27,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | securitycraft | 141 | 17 | 7 | Pending |
 | iceandfire | 118 | 8 | 6 | Pending |
 | coasterfins | 23 | 10 | 5 | Pending |
-| domum_ornamentum | 53 | 8 | 3 | Pending |
 | integrateddynamics | 49 | 10 | 3 | Pending |
 | ars_additions | 30 | 17 | 2 | Pending |
 | occultism | 114 | 29 | 2 | Pending |
@@ -45,10 +44,8 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | coastersengineered | 20 | 3 | 0 | Pending |
 | create_submarine | 66 | 16 | 0 | Pending |
 | createdeliveryrequired | 23 | 0 | 0 | Pending |
-| dashpanels | 28 | 9 | 0 | Pending |
 | dysoncubeproject | 6 | 0 | 0 | Pending |
 | extended_industrialization | 87 | 6 | 0 | Pending |
-| framedblocks | 24 | 19 | 0 | Pending |
 | interiors | 23 | 3 | 0 | Pending |
 | let_it_walk | 23 | 10 | 0 | Pending |
 | mcwlights | 57 | 20 | 0 | Pending |
@@ -120,9 +117,11 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | createtransmission | 5 | 1 | 0 | [Evidence](recheck-createtransmission.md) |
 | crittersandcompanions | 2 | 2 | 0 | [Evidence](recheck-crittersandcompanions.md) |
 | crystalix | 24 | 0 | 0 | [Evidence](recheck-crystalix.md) |
+| dashpanels | 28 | 9 | 0 | [Evidence](recheck-dashpanels.md) |
 | deeperdarker | 111 | 23 | 10 | [Evidence](recheck-deeperdarker.md) |
 | disenchanting_table | 2 | 0 | 0 | [Evidence](recheck-disenchanting_table.md) |
 | dndecor | 2,469 | 284 | 4 | [Evidence](recheck-dndecor.md) |
+| domum_ornamentum | 53 | 8 | 3 | [Evidence](recheck-domum_ornamentum.md) |
 | dyenamics | 180 | 51 | 0 | [Evidence](recheck-world.md) |
 | dyenamicsandfriends | 1,224 | 85 | 14 | [Evidence](recheck-pilot.md) |
 | easy_villagers | 1 | 0 | 0 | [Evidence](recheck-easy_villagers.md) |
@@ -141,6 +140,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | farmingforblockheads | 12 | 0 | 0 | [Evidence](recheck-farmingforblockheads.md) |
 | forbidden_arcanus | 202 | 43 | 8 | [Evidence](recheck-forbidden_arcanus.md) |
 | forgeendertech | 3 | 0 | 0 | [Evidence](recheck-forgeendertech.md) |
+| framedblocks | 24 | 19 | 0 | [Evidence](recheck-framedblocks.md) |
 | ftbquests | 12 | 5 | 0 | [Evidence](recheck-ftbquests.md) |
 | functionalstorage | 67 | 33 | 12 | [Evidence](recheck-functionalstorage.md) |
 | gastronomancy | 1 | 1 | 0 | [Evidence](recheck-gastronomancy.md) |
