@@ -1,0 +1,17 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {model}=require('./inspect-cubes.cjs');
+const {strip}=require('./pose-strip.cjs');
+const [stage,out]=process.argv.slice(2);
+const roots=['stock','128','64'].map(name=>stage+'/'+name);
+const stock=roots[0]+'/sauce/';
+const plinth=require(stock+'blockstates/arcane_plinth.json');
+const poses=Object.values(plinth.variants).map(p=>[p]);
+const core=model(roots[0],'sauce','source_jar_core');
+const frame=model(roots[0],'sauce','source_jar_frame');
+const valve=model(roots[0],'sauce','source_jar_valve');
+assert.deepEqual(valve,core);
+valve.textures.all='sauce:block/source_jar_valve';
+for(const root of roots.slice(1))assert.deepEqual(model(root,'sauce','source_jar_valve'),valve);
+poses.push(...[core,frame,valve].map(definition=>[{definition}]));
+strip(roots,poses,out,155);
