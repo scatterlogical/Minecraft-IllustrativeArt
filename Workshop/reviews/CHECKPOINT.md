@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [753ee2e542](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/753ee2e54260511b89c483d823550126fe3cbe6c).
+Source commit [224aeda3dc](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/224aeda3dc4019dc401c09ab2cd735a61084f7d3).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 99 | 3,058 | 611 | 67 |
-| Guarded with reports | 125 | 43,701 | 8,722 | 2,322 |
+| Still flagged | 93 | 2,984 | 611 | 67 |
+| Guarded with reports | 131 | 43,775 | 8,722 | 2,322 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -52,7 +52,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | ars_technica | 5 | 0 | 0 | Pending |
 | bellsandwhistles | 52 | 49 | 0 | Pending |
 | bibliocraft | 74 | 6 | 0 | Pending |
-| botanypots | 61 | 0 | 0 | Pending |
 | coastersengineered | 20 | 3 | 0 | Pending |
 | coasterssimulatedextratypes | 8 | 3 | 0 | Pending |
 | cobblegengalore | 21 | 0 | 0 | Pending |
@@ -68,11 +67,9 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | crittersandcompanions | 2 | 2 | 0 | Pending |
 | dashpanels | 28 | 9 | 0 | Pending |
 | dysoncubeproject | 6 | 0 | 0 | Pending |
-| easy_villagers | 1 | 0 | 0 | Pending |
 | exposure | 16 | 3 | 0 | Pending |
 | extended_industrialization | 87 | 6 | 0 | Pending |
 | farmingforblockheads | 12 | 0 | 0 | Pending |
-| forgeendertech | 3 | 0 | 0 | Pending |
 | framedblocks | 24 | 19 | 0 | Pending |
 | ftbquests | 12 | 5 | 0 | Pending |
 | gastronomancy | 1 | 1 | 0 | Pending |
@@ -85,7 +82,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | laserio | 4 | 4 | 0 | Pending |
 | ldlib2 | 4 | 0 | 0 | Pending |
 | let_it_walk | 23 | 10 | 0 | Pending |
-| livingthings | 3 | 0 | 0 | Pending |
 | logisticsnetworks | 2 | 1 | 0 | Pending |
 | luminax | 16 | 0 | 0 | Pending |
 | mcwfences | 59 | 5 | 0 | Pending |
@@ -107,7 +103,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | restrictions | 6 | 0 | 0 | Pending |
 | rootsclassic | 21 | 3 | 0 | Pending |
 | sable_kardanwelle | 1 | 1 | 0 | Pending |
-| sabletrees | 3 | 0 | 0 | Pending |
 | sauce | 6 | 1 | 0 | Pending |
 | sawmill | 11 | 0 | 0 | Pending |
 | simulated | 176 | 30 | 0 | Pending |
@@ -117,7 +112,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | sophisticatedcore | 2 | 0 | 0 | Pending |
 | starbunclemania | 14 | 4 | 0 | Pending |
 | sushigocrafting | 40 | 3 | 0 | Pending |
-| torchmaster | 3 | 0 | 0 | Pending |
 | treetap | 10 | 4 | 0 | Pending |
 | vegandelight | 18 | 0 | 0 | Pending |
 | waystones | 22 | 21 | 0 | Pending |
@@ -146,6 +140,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | biomesoplenty | 385 | 263 | 24 | [Evidence](recheck-biomesoplenty.md) |
 | bits_n_bobs | 403 | 105 | 0 | [Evidence](recheck-bits-n-bobs.md) |
 | blue_skies | 30 | 5 | 0 | [Evidence](recheck-track-compat.md) |
+| botanypots | 61 | 0 | 0 | [Evidence](recheck-botanypots.md) |
 | buildinggadgets2 | 8 | 4 | 0 | [Evidence](recheck-buildinggadgets2.md) |
 | byg | 140 | 0 | 0 | [Evidence](recheck-track-compat.md) |
 | cabletiers | 72 | 64 | 0 | [Evidence](recheck-rs-addons.md) |
@@ -168,6 +163,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | dndecor | 2,469 | 284 | 4 | [Evidence](recheck-dndecor.md) |
 | dyenamics | 180 | 51 | 0 | [Evidence](recheck-world.md) |
 | dyenamicsandfriends | 1,224 | 85 | 14 | [Evidence](recheck-pilot.md) |
+| easy_villagers | 1 | 0 | 0 | [Evidence](recheck-easy_villagers.md) |
 | enderio | 190 | 51 | 2 | [Evidence](recheck-enderio.md) |
 | energymeter | 32 | 0 | 0 | [Evidence](recheck-energymeter.md) |
 | entangled | 2 | 1 | 0 | [Evidence](recheck-entangled.md) |
@@ -180,6 +176,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | extrastorage | 22 | 18 | 5 | [Evidence](recheck-rs-addons.md) |
 | farmersdelight | 205 | 171 | 41 | [Evidence](recheck-farmers.md) |
 | forbidden_arcanus | 202 | 43 | 8 | [Evidence](recheck-forbidden_arcanus.md) |
+| forgeendertech | 3 | 0 | 0 | [Evidence](recheck-forgeendertech.md) |
 | functionalstorage | 67 | 33 | 12 | [Evidence](recheck-functionalstorage.md) |
 | handcrafted | 917 | 397 | 0 | [Evidence](recheck-world.md) |
 | herbsandharvest | 527 | 44 | 0 | [Evidence](recheck-herbs.md) |
@@ -190,6 +187,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | interdimensionalwirelesstransmitter | 18 | 17 | 0 | [Evidence](recheck-rs-addons.md) |
 | justdirethings | 130 | 30 | 11 | [Evidence](recheck-justdirethings.md) |
 | little_big_redstone | 73 | 32 | 32 | [Evidence](recheck-little-big-redstone.md) |
+| livingthings | 3 | 0 | 0 | [Evidence](recheck-livingthings.md) |
 | lootr | 35 | 8 | 8 | [Evidence](recheck-lootr.md) |
 | mcwbridges | 7 | 6 | 0 | [Evidence](recheck-macaw.md) |
 | mcwdoors | 450 | 302 | 62 | [Evidence](recheck-macaw.md) |
@@ -232,6 +230,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | rftoolspower | 62 | 49 | 17 | [Evidence](recheck-rftoolspower.md) |
 | rftoolsstorage | 8 | 2 | 2 | [Evidence](recheck-rftoolsstorage.md) |
 | rftoolsutility | 59 | 58 | 18 | [Evidence](recheck-rftoolsutility.md) |
+| sabletrees | 3 | 0 | 0 | [Evidence](recheck-sabletrees.md) |
 | sgearmetalworks | 1 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | silentgear | 92 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | simplylight | 150 | 18 | 0 | [Evidence](recheck-simplylight.md) |
@@ -244,6 +243,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | tesseract_api | 1 | 0 | 0 | [Evidence](recheck-tesseract_api.md) |
 | tfc | 100 | 0 | 0 | [Evidence](recheck-track-compat.md) |
 | titanium | 6 | 0 | 0 | [Evidence](recheck-industrial.md) |
+| torchmaster | 3 | 0 | 0 | [Evidence](recheck-torchmaster.md) |
 | twilightforest | 540 | 216 | 40 | [Evidence](recheck-twilight.md) |
 | utilitarian | 19 | 8 | 4 | [Evidence](recheck-utilitarian.md) |
 | xnet | 57 | 57 | 36 | [Evidence](recheck-xnet.md) |
