@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [45939c401a](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/45939c401a3859ce8064f626251f31a59dfa8801).
+Source commit [ba1dc3d7b6](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/ba1dc3d7b6e8754edae3974b11afb863714e1df8).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 23 | 1,588 | 358 | 42 |
-| Guarded with reports | 201 | 45,189 | 8,975 | 2,347 |
+| Still flagged | 20 | 1,506 | 345 | 40 |
+| Guarded with reports | 204 | 45,271 | 8,988 | 2,349 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -30,8 +30,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | ars_additions | 30 | 17 | 2 | Pending |
 | occultism | 114 | 29 | 2 | Pending |
 | createpropulsion | 61 | 29 | 1 | Pending |
-| mahoutsukai | 26 | 8 | 1 | Pending |
-| redstonepen | 26 | 5 | 1 | Pending |
 | theurgy | 39 | 6 | 1 | Pending |
 | aeronautics | 59 | 12 | 0 | Pending |
 | aeroworks | 63 | 2 | 0 | Pending |
@@ -40,7 +38,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | create_submarine | 66 | 16 | 0 | Pending |
 | mcwlights | 57 | 20 | 0 | Pending |
 | mob_grinding_utils | 40 | 8 | 0 | Pending |
-| modularbees | 30 | 0 | 0 | Pending |
 | naturesaura | 109 | 3 | 0 | Pending |
 | numismatics | 39 | 2 | 0 | Pending |
 | pneumaticcraft | 72 | 13 | 0 | Pending |
@@ -160,6 +157,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | logisticsnetworks | 2 | 1 | 0 | [Evidence](recheck-logisticsnetworks.md) |
 | lootr | 35 | 8 | 8 | [Evidence](recheck-lootr.md) |
 | luminax | 16 | 0 | 0 | [Evidence](recheck-luminax.md) |
+| mahoutsukai | 26 | 8 | 1 | [Evidence](recheck-mahoutsukai.md) |
 | mcwbridges | 7 | 6 | 0 | [Evidence](recheck-macaw.md) |
 | mcwdoors | 450 | 302 | 62 | [Evidence](recheck-macaw.md) |
 | mcwfences | 59 | 5 | 0 | [Evidence](recheck-mcwfences.md) |
@@ -180,6 +178,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | mininggadgets | 5 | 5 | 3 | [Evidence](recheck-mininggadgets.md) |
 | modern_industrialization | 278 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | moderndynamics | 4 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| modularbees | 30 | 0 | 0 | [Evidence](recheck-modularbees.md) |
 | modularrouters | 10 | 2 | 2 | [Evidence](recheck-modularrouters.md) |
 | moonlight | 14 | 4 | 0 | [Evidence](recheck-moonlight.md) |
 | mysticalagriculture | 230 | 58 | 22 | [Evidence](recheck-mysticalagriculture.md) |
@@ -202,6 +201,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | rechiseled | 656 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | rechiseledcreate | 196 | 0 | 0 | [Evidence](recheck-rechiseledcreate.md) |
 | redstone_computer | 1 | 0 | 0 | [Evidence](recheck-redstone_computer.md) |
+| redstonepen | 26 | 5 | 1 | [Evidence](recheck-redstonepen.md) |
 | refinedstorage | 453 | 420 | 20 | [Evidence](recheck-world.md) |
 | refinedstorage_mekanism_integration | 6 | 1 | 0 | [Evidence](recheck-mek-addons.md) |
 | refinedtypes | 35 | 3 | 0 | [Evidence](recheck-rs-addons.md) |
