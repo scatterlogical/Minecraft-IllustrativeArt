@@ -137,7 +137,7 @@ def inspect(ns, archive, rendered):
                         break
                     visited.add(texture)
                     texture = textures.get(texture[1:], '')
-                if not texture.startswith(ns + ':block/') or 'uv' not in face:
+                if not texture.startswith((ns + ':block/', ns + ':blocks/')) or 'uv' not in face:
                     continue
                 key = texture.split(':')[1]
                 a, b, c, d = face['uv']
