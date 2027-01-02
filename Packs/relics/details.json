@@ -1,6 +1,5 @@
 {
-  "block/phantom_block": {"kind":"alloy","grid":[16,16,1,1],"dye":"u21","poses":["c30309d6feac0a"]},
-  "hud/abilities/arrow_left": {"kind":"alloy","grid":[18,48,1,1],"dye":"d53","poses":["596097e5439324"]},
+"hud/abilities/arrow_left": {"kind":"alloy","grid":[18,48,1,1],"dye":"d53","poses":["596097e5439324"]},
   "hud/abilities/arrow_left_outline": {"kind":"alloy","grid":[20,50,1,1],"dye":"d81","poses":["810af8efd403a1"]},
   "hud/abilities/arrow_right": {"kind":"alloy","grid":[18,48,1,1],"dye":"d53","poses":["d6de7f84ff596b"]},
   "hud/abilities/arrow_right_outline": {"kind":"alloy","grid":[20,50,1,1],"dye":"d81","poses":["88bc66878ca4d1"]},
