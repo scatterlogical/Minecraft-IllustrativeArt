@@ -1,7 +1,4 @@
 {
-  "block/wixie_cooking_pot_tray_side": {"kind":"shine","grid":[16,16,1,1],"dye":"c40","poses":["be6a7ec715f04b"]},
-  "block/wixie_grill": {"kind":"alloy","grid":[64,64,1,1],"dye":"y30","poses":["5e3ed4c895076d"]},
-  "block/wixie_mixer": {"kind":"alloy","grid":[64,64,1,1],"dye":"p40","poses":["3b5dd7d52d02b5"]},
   "item/alakarkinos": {"kind":"alloy","grid":[64,64,1,1],"dye":"d71","poses":["72ab3f0178829d"]},
   "item/builder_hat": {"kind":"cloth","grid":[32,32,1,1],"dye":"d63","poses":["a11b65c29d5edf"]},
   "item/chef_hat": {"kind":"cloth","grid":[16,16,1,1],"dye":"g9","poses":["7dea7d9b4cdbb7"]},
