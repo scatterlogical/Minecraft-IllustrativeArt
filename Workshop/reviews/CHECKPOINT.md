@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [0fd67e32c1](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/0fd67e32c14ee40d9adeee0864f6e05bfc8bab1d).
+Source commit [b9933f9920](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/b9933f9920d3d6843f1403a03698bf260558a1f3).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 36 | 2,132 | 416 | 52 |
-| Guarded with reports | 188 | 44,634 | 8,917 | 2,337 |
+| Still flagged | 34 | 1,959 | 409 | 51 |
+| Guarded with reports | 190 | 44,807 | 8,924 | 2,338 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -32,7 +32,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | occultism | 114 | 29 | 2 | Pending |
 | sfm | 23 | 3 | 2 | Pending |
 | undergarden | 179 | 13 | 2 | Pending |
-| apothic_enchanting | 86 | 1 | 1 | Pending |
 | createpropulsion | 61 | 29 | 1 | Pending |
 | mahoutsukai | 26 | 8 | 1 | Pending |
 | redstonepen | 26 | 5 | 1 | Pending |
@@ -45,7 +44,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | create_submarine | 66 | 16 | 0 | Pending |
 | createdeliveryrequired | 23 | 0 | 0 | Pending |
 | dysoncubeproject | 6 | 0 | 0 | Pending |
-| extended_industrialization | 87 | 6 | 0 | Pending |
 | interiors | 23 | 3 | 0 | Pending |
 | let_it_walk | 23 | 10 | 0 | Pending |
 | mcwlights | 57 | 20 | 0 | Pending |
@@ -76,6 +74,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | amendments | 4 | 0 | 0 | [Evidence](recheck-amendments.md) |
 | another_furniture | 18 | 0 | 0 | [Evidence](recheck-pilot.md) |
 | apotheosis | 20 | 13 | 3 | [Evidence](recheck-apotheosis.md) |
+| apothic_enchanting | 86 | 1 | 1 | [Evidence](recheck-apothic_enchanting.md) |
 | appmek | 1 | 1 | 0 | [Evidence](recheck-mek-addons.md) |
 | aquaculture | 6 | 5 | 2 | [Evidence](recheck-pilot.md) |
 | ars_creo | 1 | 0 | 0 | [Evidence](recheck-ars_creo.md) |
@@ -133,6 +132,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | excessive_utilities | 708 | 54 | 29 | [Evidence](recheck-excessive_utilities.md) |
 | expandedae | 61 | 5 | 3 | [Evidence](recheck-ae-addons.md) |
 | exposure | 16 | 3 | 0 | [Evidence](recheck-exposure.md) |
+| extended_industrialization | 87 | 6 | 0 | [Evidence](recheck-extended_industrialization.md) |
 | extendedae | 113 | 34 | 11 | [Evidence](recheck-ae-machines.md) |
 | extradisks | 22 | 2 | 2 | [Evidence](recheck-rs-addons.md) |
 | extrastorage | 22 | 18 | 5 | [Evidence](recheck-rs-addons.md) |
