@@ -11,21 +11,7 @@ module.exports=kit=>{
   const n=key.split('/').pop(),has=x=>n.includes(x),folder=x=>key.includes('/'+x+'/')
   const item=key.startsWith('item/'),index=Number(n.match(/[0-9]+$/)?.[0]||0)
   const c=filling(n,l),fish=filling(n.split('_')[has('tobiko_')?1:0],c)
-  if(has('stage')){
-   const height=37+index*30
-   return place(64-height/2,128-height,height,f.sprig(index<3?l:c,c))+
-    (index>1?repeat(index-1,i=>gem(c,45+36*i,88,.56)):'')
-  }
   if(has('sapling'))return small(f.sprig(l),item?108:128)
-  if(has('leaves'))return (has('logged')?f.strip(h,true):'')+f.canopy(l)+(has('ripe')?spin(4,gem(nori,34,34,.87)):'')
-  if(has('log'))return has('top')||has('bottom')?slab(b)+frame(h):f.strip(h,true)
-  if(has('cooler'))return slab(u)+plate(q,0,14,128,22)+gem(s,64,39,1)
-  if(n==='cutting_board')return f.boards(b)+frame(h)
-  if(has('barrel'))return f.strip(h,true)+plate(d,0,12,128,14)+plate(d,0,100,128,14)
-  if(has('cooker'))return f.control(q,rune(o,'mist'))
-  if(has('roller'))return f.strip(b,!has('texture'))
-  if(has('back'))return f.strip(c)
-  if(!item&&has('seaweed'))return has('side')?f.strip(nori):slab(nori)
   if(has('taste'))return rune(a,'star')
   if(has('bites'))return f.dust(q)
   if(has('hands'))return f.paw(h)
