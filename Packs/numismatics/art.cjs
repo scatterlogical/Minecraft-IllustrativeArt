@@ -15,16 +15,6 @@ module.exports=kit=>{
   if(has('outline'))return repeat(2,i=>plate(q,5,24+i*74,118,6)+plate(q,5+i*112,24,6,80))
   if(has('card'))return plate(c,5,23,118,82,9)+plate(d,8,36,112,14)+plate(b,17,61,25,25)+
    f.place(62,51,48,rune(q,has('authorized')?'yes':has('id_')?'life':'gem'))
-  const metal=has('creative')?v:has('industrial')?s:has('andesite')?d:b
-  if(has('depositor'))return control(metal,rune(q,has('select')?'aim':has('locked')?'shield':'down'))
-  if(has('glass')||has('display_case_front'))return f.glass(e)+frame(has('glass')?h:metal)
-  if(has('endcap'))return port(metal,s)
-  if(has('drum'))return f.pipe(metal,h)
-  if(has('comb'))return slab(d)+f.grille(metal,true)
-  if(has('front')||has('face'))return control(metal,rune(q,has('salepoint')?'gem':has('bank')?'chest':'field'))
-  if(has('side')||has('short'))return striped(h,metal)
-  if(has('back'))return port(h,metal)
-  if(has('block')||has('casing')||has('plate'))return slab(metal)+frame(has('top')?h:d)
   throw Error(key)
  }
 }
