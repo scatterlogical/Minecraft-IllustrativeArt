@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [a3fc6a9ce5](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/a3fc6a9ce5fbc31322b23c917b6eb3eecbf4e43e).
+Source commit [8e7bea16c2](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/8e7bea16c2d408b7588d643ba0b02b8cd65cb5ed).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 76 | 2,830 | 589 | 65 |
-| Guarded with reports | 148 | 43,934 | 8,744 | 2,324 |
+| Still flagged | 72 | 2,810 | 585 | 63 |
+| Guarded with reports | 152 | 43,954 | 8,748 | 2,326 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -31,7 +31,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | domum_ornamentum | 53 | 8 | 3 | Pending |
 | integrateddynamics | 49 | 10 | 3 | Pending |
 | ars_additions | 30 | 17 | 2 | Pending |
-| create_dragons_plus | 6 | 2 | 2 | Pending |
 | kubejs | 56 | 5 | 2 | Pending |
 | occultism | 114 | 29 | 2 | Pending |
 | reliquary | 14 | 12 | 2 | Pending |
@@ -56,12 +55,10 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | cobblegengalore | 21 | 0 | 0 | Pending |
 | copycats | 8 | 6 | 0 | Pending |
 | create_abyss | 11 | 7 | 0 | Pending |
-| create_aquatic_ambitions | 5 | 1 | 0 | Pending |
 | create_high_seas | 26 | 7 | 0 | Pending |
 | create_submarine | 66 | 16 | 0 | Pending |
 | createdeliveryrequired | 23 | 0 | 0 | Pending |
 | creategeoresonance | 17 | 2 | 0 | Pending |
-| createtransmission | 5 | 1 | 0 | Pending |
 | dashpanels | 28 | 9 | 0 | Pending |
 | dysoncubeproject | 6 | 0 | 0 | Pending |
 | exposure | 16 | 3 | 0 | Pending |
@@ -72,7 +69,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | gastronomancy | 1 | 1 | 0 | Pending |
 | gatezero | 3 | 0 | 0 | Pending |
 | interiors | 23 | 3 | 0 | Pending |
-| ldlib2 | 4 | 0 | 0 | Pending |
 | let_it_walk | 23 | 10 | 0 | Pending |
 | luminax | 16 | 0 | 0 | Pending |
 | mcwlights | 57 | 20 | 0 | Pending |
@@ -136,11 +132,14 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | cookingforblockheads | 183 | 115 | 18 | [Evidence](recheck-cooking.md) |
 | create | 977 | 669 | 135 | [Evidence](recheck-create.md) |
 | create_aeronautics_ftb_chunks | 1 | 0 | 0 | [Evidence](recheck-create_aeronautics_ftb_chunks.md) |
+| create_aquatic_ambitions | 5 | 1 | 0 | [Evidence](recheck-create_aquatic_ambitions.md) |
 | create_central_kitchen | 15 | 15 | 4 | [Evidence](recheck-create_central_kitchen.md) |
 | create_dd | 20 | 20 | 0 | [Evidence](recheck-track-compat.md) |
+| create_dragons_plus | 6 | 2 | 2 | [Evidence](recheck-create_dragons_plus.md) |
 | create_enchantment_industry | 34 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | createaddition | 75 | 72 | 21 | [Evidence](recheck-createaddition.md) |
 | createthrusters | 224 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| createtransmission | 5 | 1 | 0 | [Evidence](recheck-createtransmission.md) |
 | crittersandcompanions | 2 | 2 | 0 | [Evidence](recheck-crittersandcompanions.md) |
 | crystalix | 24 | 0 | 0 | [Evidence](recheck-crystalix.md) |
 | deeperdarker | 111 | 23 | 10 | [Evidence](recheck-deeperdarker.md) |
@@ -176,6 +175,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | justdirethings | 130 | 30 | 11 | [Evidence](recheck-justdirethings.md) |
 | laserbridges | 6 | 0 | 0 | [Evidence](recheck-laserbridges.md) |
 | laserio | 4 | 4 | 0 | [Evidence](recheck-laserio.md) |
+| ldlib2 | 4 | 0 | 0 | [Evidence](recheck-ldlib2.md) |
 | little_big_redstone | 73 | 32 | 32 | [Evidence](recheck-little-big-redstone.md) |
 | livingthings | 3 | 0 | 0 | [Evidence](recheck-livingthings.md) |
 | logisticsnetworks | 2 | 1 | 0 | [Evidence](recheck-logisticsnetworks.md) |
