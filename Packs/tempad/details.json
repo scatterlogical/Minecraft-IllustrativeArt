@@ -1,6 +1,5 @@
 {
-  "block/metronome_side": {"kind":"alloy","grid":[16,16,1,6],"dye":"c52","metadata":{"animation":{"interpolate":true,"frametime":4}},"poses":["17e38cf33d6789","40fdbda3973f9d"],"indexes":[0,0,1,1,1,1]},
-  "item/chronometer": {"kind":"figurine","grid":[16,16,1,4],"dye":"c32","metadata":{"animation":{"interpolate":true,"frametime":4}},"poses":["8b39339a8088f0","5a10dab7e4c43c","bb7d19dfa89d61","986cf8afa47b51"],"indexes":[0,1,2,3]},
+"item/chronometer": {"kind":"figurine","grid":[16,16,1,4],"dye":"c32","metadata":{"animation":{"interpolate":true,"frametime":4}},"poses":["8b39339a8088f0","5a10dab7e4c43c","bb7d19dfa89d61","986cf8afa47b51"],"indexes":[0,1,2,3]},
   "item/chronon_generator": {"kind":"figurine","grid":[16,16,1,6],"dye":"k40","metadata":{"animation":{"interpolate":true,"frametime":4}},"poses":["48623001f2b6ea","da0ab336608283","60ee4840ac9465"],"indexes":[0,0,1,1,2,2]},
   "item/creative_chronometer": {"kind":"figurine","grid":[16,16,1,4],"dye":"s30","metadata":{"animation":{"interpolate":true,"frametime":4}},"poses":["0b720728a1f66b","6b2b3b54022a59","105f4ca0ed1d66","7eca2e92b810da"],"indexes":[0,1,2,3]},
   "item/screening_device_enabled": {"kind":"figurine","grid":[16,16,1,10],"dye":"c32","metadata":{"animation":{"interpolate":true,"frametime":4}},"poses":["b6beaf72923776","453467cc467f1a","836c9700333a72","f4de691baeac55","ebcc1eff375c01"],"indexes":[0,0,1,1,2,2,3,3,4,4]},

@@ -1,9 +1,2 @@
 {
-  "block/chronomark": {"kind":"alloy","grid":[32,32,1,1],"dye":"b42","poses":["33e2b8dab47744"]},
-  "block/timedoor_marker": {"kind":"join","grid":[32,32,1,1],"dye":"g4","poses":["76f84f764b934f"]},
-  "block/timedoor_marker_gray": {"kind":"join","grid":[32,32,1,1],"dye":"g4","poses":["554a40d657b8ec"]},
-  "block/timedoor_projector_off": {"kind":"join","grid":[32,32,1,1],"dye":"c50","poses":["280e91464ce56c"]},
-  "block/timedoor_projector_on": {"kind":"join","grid":[32,32,1,1],"dye":"c50","poses":["fca1da30faf7c5"]},
-  "block/workbench": {"kind":"alloy","grid":[64,64,1,1],"dye":"c51","poses":["ec6ad5c8f93df8"]},
-  "block/workbench_with_tape": {"kind":"alloy","grid":[64,64,1,1],"dye":"c51","poses":["590154e6dbf220"]}
 }
