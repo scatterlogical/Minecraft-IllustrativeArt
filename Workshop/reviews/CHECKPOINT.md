@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [b33415e398](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/b33415e398e8422544d50461cad319fb866e6745).
+Source commit [90e936d90f](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/90e936d90f4e6c503381297c5edb0030298773af).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 30 | 1,754 | 392 | 49 |
-| Guarded with reports | 194 | 45,023 | 8,941 | 2,340 |
+| Still flagged | 27 | 1,680 | 374 | 44 |
+| Guarded with reports | 197 | 45,097 | 8,959 | 2,345 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -26,7 +26,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | morered | 79 | 37 | 8 | Pending |
 | securitycraft | 141 | 17 | 7 | Pending |
 | iceandfire | 118 | 8 | 6 | Pending |
-| coasterfins | 23 | 10 | 5 | Pending |
 | integrateddynamics | 49 | 10 | 3 | Pending |
 | ars_additions | 30 | 17 | 2 | Pending |
 | occultism | 114 | 29 | 2 | Pending |
@@ -39,7 +38,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | aeroworks | 63 | 2 | 0 | Pending |
 | bellsandwhistles | 52 | 49 | 0 | Pending |
 | bibliocraft | 74 | 6 | 0 | Pending |
-| coastersengineered | 20 | 3 | 0 | Pending |
 | create_submarine | 66 | 16 | 0 | Pending |
 | createdeliveryrequired | 23 | 0 | 0 | Pending |
 | interiors | 23 | 3 | 0 | Pending |
@@ -51,7 +49,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | numismatics | 39 | 2 | 0 | Pending |
 | pneumaticcraft | 72 | 13 | 0 | Pending |
 | simulated | 176 | 30 | 0 | Pending |
-| simulatedcoasters | 31 | 5 | 0 | Pending |
 
 ## Guarded with reports
 
@@ -92,6 +89,8 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | chipped | 12,040 | 0 | 0 | [Evidence](recheck-decor.md) |
 | chisel | 5,050 | 0 | 0 | [Evidence](recheck-decor.md) |
 | cloudglass | 32 | 0 | 0 | [Evidence](recheck-cloudglass.md) |
+| coasterfins | 23 | 10 | 5 | [Evidence](recheck-coasterfins.md) |
+| coastersengineered | 20 | 3 | 0 | [Evidence](recheck-coastersengineered.md) |
 | coasterssimulatedextratypes | 8 | 3 | 0 | [Evidence](recheck-coasterssimulatedextratypes.md) |
 | cobblegengalore | 21 | 0 | 0 | [Evidence](recheck-cobblegengalore.md) |
 | compactmachines | 21 | 12 | 6 | [Evidence](recheck-compactmachines.md) |
@@ -224,6 +223,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | sgearmetalworks | 1 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | silentgear | 92 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | simplylight | 150 | 18 | 0 | [Evidence](recheck-simplylight.md) |
+| simulatedcoasters | 31 | 5 | 0 | [Evidence](recheck-simulatedcoasters.md) |
 | sliceanddice | 8 | 5 | 0 | [Evidence](recheck-sliceanddice.md) |
 | solargeneration | 14 | 0 | 0 | [Evidence](recheck-solargeneration.md) |
 | sophisticatedbackpacks | 12 | 11 | 0 | [Evidence](recheck-sophisticatedbackpacks.md) |
