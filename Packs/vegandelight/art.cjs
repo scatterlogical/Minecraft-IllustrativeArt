@@ -7,11 +7,6 @@ module.exports=kit=>{
   const n=key.split('/').pop(),has=x=>n.includes(x),folder=x=>key.includes('/'+x+'/')
   const item=key.startsWith('item/'),index=Number(n.match(/[0-9]+$/)?.[0]||0)
   const c=has('smoked')?h:has('cooked')?b:has('silken')?q:tofu
-  if(has('stage')||has('plant')||has('wild')){
-   const size=has('stage')?29+index*14:114
-   return place(64-size/2,128-size,size,f.sprig(l,has('wild')?m:index>4?b:null))
-  }
-  if(has('bag'))return f.cushion(has('bottom')?h:b)+(has('tied')?plate(h,0,32,128,16):has('top')?ring(h):'')
   if(has('bucket'))return f.bucket(s,has('milk')?q:b)
   if(has('bottle'))return f.flask(q)
   if(has('applesauce'))return f.jar(a)
