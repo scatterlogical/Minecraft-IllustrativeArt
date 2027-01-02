@@ -99,7 +99,6 @@ module.exports=kit=>{
  const gauges=require('./gauges.json')
  const gauge=require('../../Workshop/gauges.cjs')
  return key=>{
-  if(key.startsWith('block/')&&key.endsWith('gronglet'))return require('./gronglet.cjs')(key)
   if(Object.hasOwn(gauges,key))return gauge(key,gauges[key])
   const body=render(key)
   if(!key.startsWith('item/'))return body

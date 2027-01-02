@@ -1,9 +1,3 @@
 {
-  "block/cloggrum_lantern": {"kind":"shine","grid":[32,32,1,1],"dye":"c51","poses":["36567327e74aca"]},
-  "block/depthrock_pebble": {"kind":"stone","grid":[32,32,1,1],"dye":"i21","poses":["1fdc0a9db55628"]},
-  "block/depthrock_pebbles": {"kind":"stone","grid":[32,32,1,1],"dye":"i21","poses":["fa2782665babe5"]},
-  "block/infuser_inactive": {"kind":"alloy","grid":[64,64,1,1],"dye":"f11","poses":["aa8c37d60c6500"]},
-  "block/infuser_infusing_rogdorium": {"kind":"alloy","grid":[64,64,1,1],"dye":"h21","poses":["242d2e9cec016a"]},
-  "block/infuser_infusing_utherium": {"kind":"alloy","grid":[64,64,1,1],"dye":"f11","poses":["2db7d49bbcda04"]},
-  "item/spear": {"kind":"alloy","grid":[32,32,1,1],"dye":"d30","poses":["73d9496aab63b8"]}
+"item/spear": {"kind":"alloy","grid":[32,32,1,1],"dye":"d30","poses":["73d9496aab63b8"]}
 }
