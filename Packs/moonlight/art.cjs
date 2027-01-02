@@ -10,7 +10,6 @@ module.exports=kit=>{
     has('pane')?small(frame(s),98):f.paper(q)
    return f.alpha(.58,f.neutral(icon))
   }
-  if(has('spawn'))return has('top')?port(h):f.control(h,rune(has('_on')?l:has('_off')?j:q,'life'))
   throw Error(key)
  }
 }
