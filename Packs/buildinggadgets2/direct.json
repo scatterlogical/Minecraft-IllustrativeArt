@@ -1,12 +1,4 @@
 {
-"block/construction_block":{"kind":"alloy","grid":[16,16,1,1],"dye":"g7","poses":["a5eab4d63a25d9"]},
-"block/construction_block_dense":{"kind":"alloy","grid":[16,16,1,1],"dye":"g6","poses":["5cfa2a34e9865c"]},
-"block/construction_block_powder":{"kind":"alloy","grid":[16,16,1,1],"dye":"g8","poses":["18152ecd4bb357"]},
-"block/constructionblock_dense":{"kind":"alloy","grid":[16,16,1,1],"dye":"g6","poses":["5cfa2a34e9865c"]},
-"block/template_manager_bottom":{"kind":"alloy","grid":[16,16,1,1],"dye":"g7","poses":["a5eab4d63a25d9"]},
-"block/template_manager_front":{"kind":"alloy","grid":[16,16,1,1],"dye":"g7","poses":["5b3c135c0e18f6"]},
-"block/template_manager_side":{"kind":"alloy","grid":[16,16,1,1],"dye":"g8","poses":["18152ecd4bb357"]},
-"block/template_manager_top":{"kind":"alloy","grid":[16,16,1,1],"dye":"g8","poses":["18152ecd4bb357"]},
 "book/icons/anchor":{"kind":"join","grid":[44,44,1,1],"dye":"q53","poses":["1211b01c12b389"]},
 "book/icons/bind_inventory":{"kind":"join","grid":[44,44,1,1],"dye":"q31","poses":["35d8e1c57b492f"]},
 "book/icons/place_on_top":{"kind":"join","grid":[44,44,1,1],"dye":"q31","poses":["6922c3ac2573f7"]},
