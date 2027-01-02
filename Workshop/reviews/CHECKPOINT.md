@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [09a2f9bd90](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/09a2f9bd90fb687ccdcf6682b1157e1593d72709).
+Source commit [542a0b69d7](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/542a0b69d72f25ad9cce6a564ceed57a06fff03b).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 89 | 2,926 | 607 | 65 |
-| Guarded with reports | 135 | 43,833 | 8,726 | 2,324 |
+| Still flagged | 83 | 2,851 | 600 | 65 |
+| Guarded with reports | 141 | 43,908 | 8,733 | 2,324 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -56,14 +56,12 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | cobblegengalore | 21 | 0 | 0 | Pending |
 | copycats | 8 | 6 | 0 | Pending |
 | create_abyss | 11 | 7 | 0 | Pending |
-| create_aeronautics_ftb_chunks | 1 | 0 | 0 | Pending |
 | create_aquatic_ambitions | 5 | 1 | 0 | Pending |
 | create_high_seas | 26 | 7 | 0 | Pending |
 | create_submarine | 66 | 16 | 0 | Pending |
 | createdeliveryrequired | 23 | 0 | 0 | Pending |
 | creategeoresonance | 17 | 2 | 0 | Pending |
 | createtransmission | 5 | 1 | 0 | Pending |
-| crittersandcompanions | 2 | 2 | 0 | Pending |
 | dashpanels | 28 | 9 | 0 | Pending |
 | dysoncubeproject | 6 | 0 | 0 | Pending |
 | exposure | 16 | 3 | 0 | Pending |
@@ -77,13 +75,11 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | integratedscripting | 3 | 0 | 0 | Pending |
 | integratedterminals | 2 | 0 | 0 | Pending |
 | interiors | 23 | 3 | 0 | Pending |
-| laserbridges | 6 | 0 | 0 | Pending |
 | laserio | 4 | 4 | 0 | Pending |
 | ldlib2 | 4 | 0 | 0 | Pending |
 | let_it_walk | 23 | 10 | 0 | Pending |
 | logisticsnetworks | 2 | 1 | 0 | Pending |
 | luminax | 16 | 0 | 0 | Pending |
-| mcwfences | 59 | 5 | 0 | Pending |
 | mcwlights | 57 | 20 | 0 | Pending |
 | mffs | 6 | 0 | 0 | Pending |
 | mob_grinding_utils | 40 | 8 | 0 | Pending |
@@ -96,8 +92,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | parcool | 1 | 1 | 0 | Pending |
 | pipez | 5 | 5 | 0 | Pending |
 | pneumaticcraft | 72 | 13 | 0 | Pending |
-| relics | 1 | 0 | 0 | Pending |
-| restrictions | 6 | 0 | 0 | Pending |
 | rootsclassic | 21 | 3 | 0 | Pending |
 | sable_kardanwelle | 1 | 1 | 0 | Pending |
 | sauce | 6 | 1 | 0 | Pending |
@@ -148,11 +142,13 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | compactmachines | 21 | 12 | 6 | [Evidence](recheck-compactmachines.md) |
 | cookingforblockheads | 183 | 115 | 18 | [Evidence](recheck-cooking.md) |
 | create | 977 | 669 | 135 | [Evidence](recheck-create.md) |
+| create_aeronautics_ftb_chunks | 1 | 0 | 0 | [Evidence](recheck-create_aeronautics_ftb_chunks.md) |
 | create_central_kitchen | 15 | 15 | 4 | [Evidence](recheck-create_central_kitchen.md) |
 | create_dd | 20 | 20 | 0 | [Evidence](recheck-track-compat.md) |
 | create_enchantment_industry | 34 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | createaddition | 75 | 72 | 21 | [Evidence](recheck-createaddition.md) |
 | createthrusters | 224 | 0 | 0 | [Evidence](recheck-legacy.md) |
+| crittersandcompanions | 2 | 2 | 0 | [Evidence](recheck-crittersandcompanions.md) |
 | crystalix | 24 | 0 | 0 | [Evidence](recheck-crystalix.md) |
 | deeperdarker | 111 | 23 | 10 | [Evidence](recheck-deeperdarker.md) |
 | disenchanting_table | 2 | 0 | 0 | [Evidence](recheck-disenchanting_table.md) |
@@ -182,11 +178,13 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | industrialforegoing | 222 | 196 | 174 | [Evidence](recheck-industrial.md) |
 | interdimensionalwirelesstransmitter | 18 | 17 | 0 | [Evidence](recheck-rs-addons.md) |
 | justdirethings | 130 | 30 | 11 | [Evidence](recheck-justdirethings.md) |
+| laserbridges | 6 | 0 | 0 | [Evidence](recheck-laserbridges.md) |
 | little_big_redstone | 73 | 32 | 32 | [Evidence](recheck-little-big-redstone.md) |
 | livingthings | 3 | 0 | 0 | [Evidence](recheck-livingthings.md) |
 | lootr | 35 | 8 | 8 | [Evidence](recheck-lootr.md) |
 | mcwbridges | 7 | 6 | 0 | [Evidence](recheck-macaw.md) |
 | mcwdoors | 450 | 302 | 62 | [Evidence](recheck-macaw.md) |
+| mcwfences | 59 | 5 | 0 | [Evidence](recheck-mcwfences.md) |
 | mcwfurnitures | 17 | 0 | 0 | [Evidence](recheck-mcwfurnitures.md) |
 | mcwholidays | 203 | 94 | 19 | [Evidence](recheck-mcwholidays.md) |
 | mcwpaths | 146 | 1 | 0 | [Evidence](recheck-macaw.md) |
@@ -224,6 +222,8 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | refinedstorage_mekanism_integration | 6 | 1 | 0 | [Evidence](recheck-mek-addons.md) |
 | refinedtypes | 35 | 3 | 0 | [Evidence](recheck-rs-addons.md) |
 | refurbished_furniture | 475 | 249 | 0 | [Evidence](recheck-refurbished-furniture.md) |
+| relics | 1 | 0 | 0 | [Evidence](recheck-relics.md) |
+| restrictions | 6 | 0 | 0 | [Evidence](recheck-restrictions.md) |
 | rftoolsbase | 10 | 1 | 1 | [Evidence](recheck-xnet.md) |
 | rftoolsbuilder | 38 | 34 | 4 | [Evidence](recheck-rftoolsbuilder.md) |
 | rftoolspower | 62 | 49 | 17 | [Evidence](recheck-rftoolspower.md) |
