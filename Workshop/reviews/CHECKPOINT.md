@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [2332f780ca](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/2332f780ca355f520c5f6df78f6de1a975af6e7e).
+Source commit [3c9d05d2ea](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/3c9d05d2eaaf660c4de68039f901fe27ea3e3312).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 64 | 2,732 | 561 | 63 |
-| Guarded with reports | 160 | 44,032 | 8,772 | 2,326 |
+| Still flagged | 60 | 2,719 | 554 | 63 |
+| Guarded with reports | 164 | 44,045 | 8,779 | 2,326 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -62,8 +62,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | exposure | 16 | 3 | 0 | Pending |
 | extended_industrialization | 87 | 6 | 0 | Pending |
 | framedblocks | 24 | 19 | 0 | Pending |
-| gastronomancy | 1 | 1 | 0 | Pending |
-| gatezero | 3 | 0 | 0 | Pending |
 | interiors | 23 | 3 | 0 | Pending |
 | let_it_walk | 23 | 10 | 0 | Pending |
 | luminax | 16 | 0 | 0 | Pending |
@@ -77,11 +75,9 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | offroad | 11 | 7 | 0 | Pending |
 | pneumaticcraft | 72 | 13 | 0 | Pending |
 | rootsclassic | 21 | 3 | 0 | Pending |
-| sable_kardanwelle | 1 | 1 | 0 | Pending |
 | sauce | 6 | 1 | 0 | Pending |
 | simulated | 176 | 30 | 0 | Pending |
 | simulatedcoasters | 31 | 5 | 0 | Pending |
-| sliceanddice | 8 | 5 | 0 | Pending |
 | starbunclemania | 14 | 4 | 0 | Pending |
 | sushigocrafting | 40 | 3 | 0 | Pending |
 | vegandelight | 18 | 0 | 0 | Pending |
@@ -158,6 +154,8 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | forgeendertech | 3 | 0 | 0 | [Evidence](recheck-forgeendertech.md) |
 | ftbquests | 12 | 5 | 0 | [Evidence](recheck-ftbquests.md) |
 | functionalstorage | 67 | 33 | 12 | [Evidence](recheck-functionalstorage.md) |
+| gastronomancy | 1 | 1 | 0 | [Evidence](recheck-gastronomancy.md) |
+| gatezero | 3 | 0 | 0 | [Evidence](recheck-gatezero.md) |
 | handcrafted | 917 | 397 | 0 | [Evidence](recheck-world.md) |
 | herbsandharvest | 527 | 44 | 0 | [Evidence](recheck-herbs.md) |
 | hexcasting | 5 | 1 | 0 | [Evidence](recheck-world.md) |
@@ -226,11 +224,13 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | rftoolspower | 62 | 49 | 17 | [Evidence](recheck-rftoolspower.md) |
 | rftoolsstorage | 8 | 2 | 2 | [Evidence](recheck-rftoolsstorage.md) |
 | rftoolsutility | 59 | 58 | 18 | [Evidence](recheck-rftoolsutility.md) |
+| sable_kardanwelle | 1 | 1 | 0 | [Evidence](recheck-sable_kardanwelle.md) |
 | sabletrees | 3 | 0 | 0 | [Evidence](recheck-sabletrees.md) |
 | sawmill | 11 | 0 | 0 | [Evidence](recheck-sawmill.md) |
 | sgearmetalworks | 1 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | silentgear | 92 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | simplylight | 150 | 18 | 0 | [Evidence](recheck-simplylight.md) |
+| sliceanddice | 8 | 5 | 0 | [Evidence](recheck-sliceanddice.md) |
 | solargeneration | 14 | 0 | 0 | [Evidence](recheck-solargeneration.md) |
 | sophisticatedbackpacks | 12 | 11 | 0 | [Evidence](recheck-sophisticatedbackpacks.md) |
 | sophisticatedcore | 2 | 0 | 0 | [Evidence](recheck-sophisticatedcore.md) |
