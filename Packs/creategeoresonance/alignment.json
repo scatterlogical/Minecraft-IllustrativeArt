@@ -1,5 +1,0 @@
-{
-  "block/seismic_station/seismic_station_additional": {"kind":"alloy","grid":[32,32,1,1],"dye":"c30","poses":["fd0786cbbcb1db"]},
-  "item/seismic_hammer": {"kind":"alloy","grid":[32,32,1,1],"dye":"b61","poses":["d9fd4d274b79bb"]},
-  "item/seismogram": {"kind":"alloy","grid":[16,16,1,1],"dye":"e70","poses":["8ddf2692770d80"]}
-}
