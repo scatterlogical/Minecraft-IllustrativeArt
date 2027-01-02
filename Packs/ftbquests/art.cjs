@@ -6,7 +6,7 @@ module.exports=kit=>{
   if(key.startsWith('shapes/')||key.startsWith('gui/'))return require('./nodes.cjs')(key)
   const n=key.split('/').pop(),has=x=>n.includes(x),folder=x=>key.includes('/'+x+'/')
   const item=key.startsWith('item/'),index=Number(n.match(/[0-9]+$/)?.[0]||0)
-  if(has('screen'))return fill(d,1)+frame(s)
+  if(item&&has('screen'))return fill(d,1)+frame(s)
   throw Error(key)
  }
 }
