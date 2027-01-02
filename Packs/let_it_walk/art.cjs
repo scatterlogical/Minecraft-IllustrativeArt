@@ -14,14 +14,6 @@ module.exports=kit=>{
   if(has('positioner'))return f.dial(has('limb')?t:b,-33)
   if(has('controller'))return small(control(d,rune(e,'wing')),109)
   if(key.startsWith('item'))return f.component(c,n)
-  if(has('glass'))return f.glass(t)+frame(b)
-  if(has('cage'))return f.grille(b,true)+frame(d)
-  if(has('connector')||has('anchor'))return port(has('cord')?h:s,has('activated')?t:has('anchor')?o:d)
-  if(has('control'))return control(h,rune(q,has('desk')?'field':'aim'))
-  if(has('casing'))return casing(h,c)
-  if(has('plunger'))return switcher(b,has('activated')?j:d)
-  if(has('log'))return striped(h,s)
-  if(has('lever'))return striped(s,j)
   throw Error(key)
  }
 }
