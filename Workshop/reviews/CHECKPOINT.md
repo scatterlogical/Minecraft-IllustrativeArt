@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [da5eafd496](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/da5eafd496967cb6b7c2c786d610c917a0723de5).
+Source commit [d3f5540066](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/d3f5540066ba0ab4c33403076635f956846746de).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 56 | 2,696 | 547 | 63 |
-| Guarded with reports | 168 | 44,068 | 8,786 | 2,326 |
+| Still flagged | 53 | 2,658 | 533 | 63 |
+| Guarded with reports | 171 | 44,106 | 8,800 | 2,326 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -49,7 +49,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | bibliocraft | 74 | 6 | 0 | Pending |
 | coastersengineered | 20 | 3 | 0 | Pending |
 | cobblegengalore | 21 | 0 | 0 | Pending |
-| create_abyss | 11 | 7 | 0 | Pending |
 | create_high_seas | 26 | 7 | 0 | Pending |
 | create_submarine | 66 | 16 | 0 | Pending |
 | createdeliveryrequired | 23 | 0 | 0 | Pending |
@@ -61,7 +60,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | framedblocks | 24 | 19 | 0 | Pending |
 | interiors | 23 | 3 | 0 | Pending |
 | let_it_walk | 23 | 10 | 0 | Pending |
-| luminax | 16 | 0 | 0 | Pending |
 | mcwlights | 57 | 20 | 0 | Pending |
 | mffs | 6 | 0 | 0 | Pending |
 | mob_grinding_utils | 40 | 8 | 0 | Pending |
@@ -69,7 +67,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | moonlight | 14 | 4 | 0 | Pending |
 | naturesaura | 109 | 3 | 0 | Pending |
 | numismatics | 39 | 2 | 0 | Pending |
-| offroad | 11 | 7 | 0 | Pending |
 | pneumaticcraft | 72 | 13 | 0 | Pending |
 | rootsclassic | 21 | 3 | 0 | Pending |
 | simulated | 176 | 30 | 0 | Pending |
@@ -120,6 +117,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | cookingforblockheads | 183 | 115 | 18 | [Evidence](recheck-cooking.md) |
 | copycats | 8 | 6 | 0 | [Evidence](recheck-copycats.md) |
 | create | 977 | 669 | 135 | [Evidence](recheck-create.md) |
+| create_abyss | 11 | 7 | 0 | [Evidence](recheck-create_abyss.md) |
 | create_aeronautics_ftb_chunks | 1 | 0 | 0 | [Evidence](recheck-create_aeronautics_ftb_chunks.md) |
 | create_aquatic_ambitions | 5 | 1 | 0 | [Evidence](recheck-create_aquatic_ambitions.md) |
 | create_central_kitchen | 15 | 15 | 4 | [Evidence](recheck-create_central_kitchen.md) |
@@ -173,6 +171,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | livingthings | 3 | 0 | 0 | [Evidence](recheck-livingthings.md) |
 | logisticsnetworks | 2 | 1 | 0 | [Evidence](recheck-logisticsnetworks.md) |
 | lootr | 35 | 8 | 8 | [Evidence](recheck-lootr.md) |
+| luminax | 16 | 0 | 0 | [Evidence](recheck-luminax.md) |
 | mcwbridges | 7 | 6 | 0 | [Evidence](recheck-macaw.md) |
 | mcwdoors | 450 | 302 | 62 | [Evidence](recheck-macaw.md) |
 | mcwfences | 59 | 5 | 0 | [Evidence](recheck-mcwfences.md) |
@@ -197,6 +196,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | mysticalautomation | 14 | 1 | 1 | [Evidence](recheck-mysticalautomation.md) |
 | natures_spirit | 68 | 12 | 0 | [Evidence](recheck-track-compat.md) |
 | neovitae | 342 | 28 | 8 | [Evidence](recheck-neovitae.md) |
+| offroad | 11 | 7 | 0 | [Evidence](recheck-offroad.md) |
 | oritech | 431 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | oritechthings | 7 | 1 | 0 | [Evidence](recheck-oritechthings.md) |
 | parcool | 1 | 1 | 0 | [Evidence](recheck-parcool.md) |
