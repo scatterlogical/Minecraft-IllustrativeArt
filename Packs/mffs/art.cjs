@@ -9,7 +9,6 @@ module.exports=kit=>{
  return key=>{
   const n=key.split('/').pop(),has=x=>n.includes(x),folder=x=>key.includes('/'+x+'/')
   const item=key.startsWith('item/'),index=Number(n.match(/[0-9]+$/)?.[0]||0)
-  if(!item)return has('machine')?slab(s):rot(has('vertical')?90:0,f.pipe(d,has('active')?t:s))
   if(has('module')&&!has('dome'))return f.chip(has('anti')?j:t,rune(q,badges[f.match(badges,n)]))
   if(has('battery'))return f.battery(t)
   if(has('card'))return plate(s,6,24,116,80)+plate(d,9,35,110,18)+

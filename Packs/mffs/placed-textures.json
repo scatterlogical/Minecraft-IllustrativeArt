@@ -1,0 +1,13 @@
+{
+  "model/force_cube": "ForceCubeModel and ForceTubeModel",
+  "model/holo_screen": "BiometricIdentifierRenderer",
+  "fluid/fortron": "ModFluids FORTRON",
+  "model/fortron_capacitor_off": "block/fortron_capacitor",
+  "model/fortron_capacitor_on": "block/fortron_capacitor_active",
+  "model/coercion_deriver_off": "block/coercion_deriver",
+  "model/coercion_deriver_on": "block/coercion_deriver_active",
+  "model/projector_off": "block/projector",
+  "model/projector_on": "block/projector_active",
+  "model/biometric_identifier_off": "block/biometric_identifier",
+  "model/biometric_identifier_on": "block/biometric_identifier_active"
+}
