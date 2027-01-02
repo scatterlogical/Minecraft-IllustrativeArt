@@ -14,15 +14,6 @@ module.exports=kit=>{
     selector:'shield',override:'no',smoother:'wind'}
    return f.medallion(has('lift')?b:t,rune(q,commands[f.match(commands,n)]))
   }
-  if(has('coaster_fin'))return has('frame')?frame(d):has('edge')?f.strip(s):f.cushion(c)
-  if(has('sensor'))return has('plate')?slab(s):has('side')?striped(s,b):port(d,has('top')?j:s)
-  if(has('gauge'))return f.dial(b,40)
-  if(has('heater'))return control(s,f.fire(a))
-  if(has('nozzle'))return nozzle(d,e)
-  if(has('tank'))return f.tank(s)
-  if(has('vent'))return slab(d)+f.grille(s)
-  if(has('side'))return casing(s,d)
-  if(has('front'))return control(b,rune(q,has('station')?'field':'mist'))
   throw Error(key)
  }
 }

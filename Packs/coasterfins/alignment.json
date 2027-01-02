@@ -1,5 +1,0 @@
-{
-  "block/coaster_fin_frame": {"kind":"alloy","grid":[16,16,1,1],"dye":"c42","poses":["39d3df6526889a"]},
-  "block/fog_machine_gauge": {"kind":"alloy","grid":[16,16,1,1],"dye":"c61","poses":["728cdce393a3b7"]},
-  "block/fog_machine_tank": {"kind":"alloy","grid":[16,16,1,1],"dye":"o70","poses":["2dccef8378408a"]}
-}

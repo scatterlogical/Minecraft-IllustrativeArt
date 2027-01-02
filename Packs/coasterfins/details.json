@@ -1,11 +1,4 @@
 {
-  "block/bm_inverted_cart": {"kind":"alloy","grid":[128,128,1,1],"dye":"f31","poses":["90e8c95bcdafac"]},
-  "block/toutatis_cart": {"kind":"alloy","grid":[256,256,1,1],"dye":"g3","poses":["f7d570b0583581"]},
-  "block/toutatis_cart_floor": {"kind":"alloy","grid":[16,16,1,1],"dye":"g7","poses":["107a7aabfc0025"]},
-  "block/toutatis_cart_trim": {"kind":"alloy","grid":[512,512,1,1],"dye":"g9","poses":["506f063aaf0e27"]},
-  "block/toutatis_front": {"kind":"alloy","grid":[128,128,1,1],"dye":"g5","poses":["1c9d585826685c"]},
-  "block/toutatis_front_detail": {"kind":"alloy","grid":[16,16,1,1],"dye":"g8","poses":["18152ecd4bb357"]},
-  "block/toutatis_front_trim": {"kind":"alloy","grid":[16,16,1,1],"dye":"g5","poses":["7ae98a402c7b06"]},
-  "item/drink_cup": {"kind":"alloy","grid":[16,16,1,1],"dye":"c80","poses":["0168e749ff05f4"]},
+"item/drink_cup": {"kind":"alloy","grid":[16,16,1,1],"dye":"c80","poses":["0168e749ff05f4"]},
   "item/drink_liquid": {"kind":"alloy","grid":[16,16,1,1],"dye":"g9","poses":["b38cc32bbe83be"]}
 }
