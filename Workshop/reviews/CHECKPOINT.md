@@ -2,7 +2,7 @@
 
 See the [model checks](SOLID-FACES.md) and [renderer inventory](RENDERER-CANDIDATES.md).
 
-Source commit [90e936d90f](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/90e936d90f4e6c503381297c5edb0030298773af).
+Source commit [45939c401a](https://github.com/scatterlogical/Minecraft-IllustrativeArt/commit/45939c401a3859ce8064f626251f31a59dfa8801).
 The dependency check covers the registered block recipes. Read each report for the actual
 visual checks, corrections and limits. Counts include atlases and strips once per texture path.
 A guarded pack has a regression check against the rejected drawing routes. This says nothing
@@ -10,8 +10,8 @@ about game testing. The previous master archives and first-round reviews are sup
 
 | Group | Namespaces | Paths | Old relief | Old exact grids |
 | --- | ---: | ---: | ---: | ---: |
-| Still flagged | 27 | 1,680 | 374 | 44 |
-| Guarded with reports | 197 | 45,097 | 8,959 | 2,345 |
+| Still flagged | 23 | 1,588 | 358 | 42 |
+| Guarded with reports | 201 | 45,189 | 8,975 | 2,347 |
 
 Old relief counts refer to the e240f1e build. They record the colour-region bevel route.
 Exact grids are its first-frame recipes with 64 aligned equal rectangles on an eight-by-eight grid.
@@ -29,7 +29,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | integrateddynamics | 49 | 10 | 3 | Pending |
 | ars_additions | 30 | 17 | 2 | Pending |
 | occultism | 114 | 29 | 2 | Pending |
-| sfm | 23 | 3 | 2 | Pending |
 | createpropulsion | 61 | 29 | 1 | Pending |
 | mahoutsukai | 26 | 8 | 1 | Pending |
 | redstonepen | 26 | 5 | 1 | Pending |
@@ -39,9 +38,6 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | bellsandwhistles | 52 | 49 | 0 | Pending |
 | bibliocraft | 74 | 6 | 0 | Pending |
 | create_submarine | 66 | 16 | 0 | Pending |
-| createdeliveryrequired | 23 | 0 | 0 | Pending |
-| interiors | 23 | 3 | 0 | Pending |
-| let_it_walk | 23 | 10 | 0 | Pending |
 | mcwlights | 57 | 20 | 0 | Pending |
 | mob_grinding_utils | 40 | 8 | 0 | Pending |
 | modularbees | 30 | 0 | 0 | Pending |
@@ -106,6 +102,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | create_enchantment_industry | 34 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | create_high_seas | 26 | 7 | 0 | [Evidence](recheck-create_high_seas.md) |
 | createaddition | 75 | 72 | 21 | [Evidence](recheck-createaddition.md) |
+| createdeliveryrequired | 23 | 0 | 0 | [Evidence](recheck-createdeliveryrequired.md) |
 | creategeoresonance | 19 | 2 | 0 | [Evidence](recheck-creategeoresonance.md) |
 | createthrusters | 224 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | createtransmission | 5 | 1 | 0 | [Evidence](recheck-createtransmission.md) |
@@ -151,11 +148,13 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | integratedscripting | 5 | 0 | 0 | [Evidence](recheck-integratedscripting.md) |
 | integratedterminals | 5 | 0 | 0 | [Evidence](recheck-integratedterminals.md) |
 | interdimensionalwirelesstransmitter | 18 | 17 | 0 | [Evidence](recheck-rs-addons.md) |
+| interiors | 23 | 3 | 0 | [Evidence](recheck-interiors.md) |
 | justdirethings | 130 | 30 | 11 | [Evidence](recheck-justdirethings.md) |
 | kubejs | 56 | 5 | 2 | [Evidence](recheck-kubejs.md) |
 | laserbridges | 6 | 0 | 0 | [Evidence](recheck-laserbridges.md) |
 | laserio | 4 | 4 | 0 | [Evidence](recheck-laserio.md) |
 | ldlib2 | 4 | 0 | 0 | [Evidence](recheck-ldlib2.md) |
+| let_it_walk | 23 | 10 | 0 | [Evidence](recheck-let_it_walk.md) |
 | little_big_redstone | 73 | 32 | 32 | [Evidence](recheck-little-big-redstone.md) |
 | livingthings | 3 | 0 | 0 | [Evidence](recheck-livingthings.md) |
 | logisticsnetworks | 2 | 1 | 0 | [Evidence](recheck-logisticsnetworks.md) |
@@ -220,6 +219,7 @@ A flag applies to the whole namespace if any recipe depends on a rejected module
 | sabletrees | 3 | 0 | 0 | [Evidence](recheck-sabletrees.md) |
 | sauce | 6 | 1 | 0 | [Evidence](recheck-sauce.md) |
 | sawmill | 11 | 0 | 0 | [Evidence](recheck-sawmill.md) |
+| sfm | 23 | 3 | 2 | [Evidence](recheck-sfm.md) |
 | sgearmetalworks | 1 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | silentgear | 92 | 0 | 0 | [Evidence](recheck-legacy.md) |
 | simplylight | 150 | 18 | 0 | [Evidence](recheck-simplylight.md) |
