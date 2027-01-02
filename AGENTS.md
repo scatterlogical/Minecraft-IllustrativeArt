@@ -1,5 +1,20 @@
 # Illustrated resource packs
 
+## Original textures are visual guides only
+
+- This applies to every pack, generator, recipe, helper and preprocessing step. Use original mod and donor
+  textures only for visual comparison. Never clip against their alpha channels or trace their silhouettes.
+  Never use original pixels or derived data to drive drawing, clipping, transparency or geometry. This includes
+  saved masks, occupancy grids, runs, rectangles, contours and vector paths extracted from textures.
+- Derive placement and atlas regions from model geometry, UV coordinates and renderer definitions. Use
+  animation metadata for playback. Construct silhouettes, holes and translucent details in the shared
+  generators. A UV boundary is not permission to copy the original alpha inside it.
+- Check coverage against the model and the intended design. Never require pixel or alpha agreement with
+  the original sprite. Apply these rules to existing code as well as new work.
+- If the library lacks a suitable generator, stop work on that design, mark it unfinished and tell the user
+  which generator is missing. Show a representative example and discuss the geometry and parameters with
+  the user before implementing it. Never substitute a masked fill or placeholder to claim coverage.
+
 ## Block art
 
 Follow the Productive Metalworks pilot in Packs/productivemetalworks/block-recipes.cjs and commit eb2f635.
@@ -10,14 +25,14 @@ The block or device as it appears up close in the world is the unit of work.
    both have paths under textures/block. Record missing inputs and untested cases.
 2. Study the original sprite and the corresponding vanilla BDcraft material or device. Follow its use of material,
    scale, light, uneven edges and repeating motifs. Use the references for comparison only. Keep builds independent
-   of donor archives. Preserve necessary mask boundaries, playback, anchors and the intended material relationships.
+   of donor archives. Preserve model UV placement, playback, anchors and the intended material relationships.
 3. Decide what the drawing represents before choosing a generator. Write the composition in the pack's
    block-recipes.cjs. Use the shared library through the recipe context. Add reusable components there for repeated
    structures. Give distinct parts their own material, silhouette and lighting. Preserve good shared recipes.
 4. Keep rejected art out of drawing inputs. Never call the old pack art renderer, reuse a colour-run or pose table,
-   trace pixel colours, put bevels on texels or apply a filter to turn old artwork into a new block. Restrict any
-   UV mask to controlling placement or transparency. Missing designs must surface as unfinished work. Do not
-   substitute a generic material, panel, seeded embellishment or arbitrary pattern just to fill a path.
+   trace pixel colours, put bevels on texels or apply a filter to turn old artwork into a new block.
+   Missing designs must surface as unfinished work. Do not substitute a generic material, panel,
+   seeded embellishment or arbitrary pattern just to fill a path.
 5. Check linked faces, repeats, states, tint, cutouts and connected layouts. Moving details must stay in their
    model regions. Check gear pitch and phase. Verify 128x and 64x outputs, atlas slots and animation playback.
    Keep item, GUI, entity and unrelated work intact. Do not remove vanilla packs or change installed profiles.
@@ -56,7 +71,7 @@ blank animation slots, serialization problems and bindings omitted from the ZIP.
 ## Checking a shared change
 
 - Inspect the stock UVs on the selected model, including parent substitutions. For ordinary cuboids,
-  run Workshop/reviews/check_uv.py on the pinned JAR and both packaged sizes. Check the entire sampled
+  verify UV coverage at both packaged sizes using model geometry. Check the entire sampled
   rectangle through every stored frame. A centre sample can pass while a corner is missing. Back a
   chamfer only inside the material it belongs to. Keep intentional holes, cutouts and translucent areas.
 - Follow each warning into geometry. Check fractional UVs, repeated crops, thin and zero-area faces and
