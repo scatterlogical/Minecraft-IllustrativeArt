@@ -1,6 +1,3 @@
 {
-  "block/anchor/anchor": {"kind":"alloy","grid":[64,64,1,1],"dye":"q31","poses":["cb58374c3e95ca"]},
-  "block/anchor/anchor_rope": {"kind":"alloy","grid":[64,64,1,1],"dye":"q31","poses":["15113021d012b5"]},
-  "block/ring/ring": {"kind":"alloy","grid":[256,256,1,1],"dye":"b60","poses":["51938784dd6724"]},
   "item/seaglide/water_thruster": {"kind":"shine","grid":[64,64,1,1],"dye":"b51","poses":["fb11a17a81e360"]}
 }

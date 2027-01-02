@@ -54,7 +54,7 @@
   "create_dd": [20, "f1b040f7e08f8fa8972ddc3a826c1c73c1dfc38a95a271a46c19641a5474ea45", true],
   "create_dragons_plus": [6, "0b89575cdcf4d225baba18276d1cfa6938c4aa44a52b965f3d19111e056f6681", true],
   "create_enchantment_industry": [34, "5aacb85129391469f0812fd6b46ff4272ffde114c94b4e2f5cf9636d66f465d8", true],
-  "create_high_seas": [26, "8e3b6050b17fb69e6339dc296af52c2ccb5f9c0bc900ec1e7e00433513d24475", false],
+  "create_high_seas": [26, "8e3b6050b17fb69e6339dc296af52c2ccb5f9c0bc900ec1e7e00433513d24475", true],
   "create_submarine": [66, "ee6578e82d8b9f3e54316be83e6a678294fe8dd36f1d6f1c397f6bdc6f4811ac", false],
   "createaddition": [75, "0e047a127a8e68a6914767796dc53d903dd5057421bb3297a8d34d6a44c5d717", true],
   "createdeliveryrequired": [23, "942c95035e97428f4233621b27aa726b1b262838ddb546c36f22a208c9188e13", false],

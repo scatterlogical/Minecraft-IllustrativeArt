@@ -1,7 +1,3 @@
 {
-  "block/boat_engine/boat_engine_powered": {"kind":"shine","grid":[64,64,1,2],"dye":"g3","metadata":{"animation":{"interpolate":false,"frametime":6,"frames":[0,1]}},"poses":["da086b6584d221"]},
-  "block/boat_engine/boat_engine_powered_glow": {"kind":"shine","grid":[64,64,1,2],"dye":"c53","metadata":{"animation":{"interpolate":false,"frametime":6,"frames":[0,1]}},"poses":["585499a5db169a"]},
-  "block/boat_engine/boatenginetexture": {"kind":"alloy","grid":[64,64,1,1],"dye":"g3","poses":["5b39073682e37d"]},
-  "block/wind_vane/wind_vane_rotor_vanilla_chicken": {"kind":"alloy","grid":[128,128,1,1],"dye":"b32","poses":["8f073d421221fa"]},
-  "item/seaglide/texture": {"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["b738c3ca87b782"]}
+"item/seaglide/texture": {"kind":"alloy","grid":[16,16,1,1],"dye":"g3","poses":["b738c3ca87b782"]}
 }
