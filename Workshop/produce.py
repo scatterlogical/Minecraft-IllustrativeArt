@@ -115,7 +115,7 @@ def pack(out, batch, rows, jobs, size, standalone_only=False):
             if row.get('mcmeta'):
                 resources[key + '.mcmeta'] = encode(scaled_metadata(row, size))
             for name, model in row.get('models', {}).items():
-                if not row['key'].startswith('block/'):
+                if not row['key'].startswith(('block/', 'blocks/')):
                     raise ValueError('Invalid block model binding ' + name)
                 target = block_model_path(ns, name)
                 if target in resources or ns + ':' + row['key'] not in model['textures'].values():
